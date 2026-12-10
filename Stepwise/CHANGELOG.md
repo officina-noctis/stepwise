@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/officina-noctis/stepwise/compare/v1.0.0...v1.1.0) (2026-12-10)
+
+
+### Features
+
+* Stepwise 1.0.0 ([5974612](https://github.com/officina-noctis/stepwise/commit/59746128fef75145c793b1e68065b9ad79e7c454))
+
 ## 1.0.0 (2026-12-10)
 
 First release.
