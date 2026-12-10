@@ -1,0 +1,1225 @@
+# teldrassil: Teldrassil
+# Format: guide/README.md
+
+title: Teldrassil
+zone: Teldrassil
+levels: 1–12
+sections:
+- title: 1 · Shadowglen (1–6)
+  steps:
+  - id: te001
+    k: A
+    en: '**The Balance of Nature** from Conservator Ilthalaine, in front of Aldrassil @(58.7,44.3)'
+    it: '**The Balance of Nature** da Conservator Ilthalaine, davanti ad Aldrassil @(58.7,44.3)'
+  - id: te002
+    k: A
+    en: '**The Woodland Protector** from Melithar Staghelm, by the path @(59.9,42.5)'
+    it: '**The Woodland Protector** da Melithar Staghelm, lungo il sentiero @(59.9,42.5)'
+  - id: te003
+    k: T
+    en: '**The Woodland Protector** to Tarindrella, south of the tree @(57.8,45.2)'
+    it: '**The Woodland Protector** a Tarindrella, a sud dell''albero @(57.8,45.2)'
+  - id: te004
+    k: A
+    en: the next **The Woodland Protector** and **Nature's Call** from Tarindrella. Nature's Call is new in Forever.
+    it: la **The Woodland Protector** successiva e **Nature's Call** da Tarindrella. Nature's Call è nuova in Forever.
+  - id: te005
+    k: D
+    en: '**The Balance of Nature**: 7 Young Nightsabers and 4 Young Thistle Boars around Aldrassil'
+    it: '**The Balance of Nature**: 7 Young Nightsaber e 4 Young Thistle Boar intorno ad Aldrassil'
+  - id: te006
+    k: D
+    en: '**Nature''s Call**: the Gnarlpine Totems in the woods west of the tree @(55.4,45.0)'
+    it: '**Nature''s Call**: i Gnarlpine Totem nel bosco a ovest dell''albero @(55.4,45.0)'
+  - id: te007
+    k: D
+    en: '**The Woodland Protector**: 8 Fel Moss from the Grells by the same totems'
+    it: '**The Woodland Protector**: 8 Fel Moss dai Grell vicino agli stessi totem'
+  - id: te008
+    k: T
+    en: '**The Woodland Protector** and **Nature''s Call** to Tarindrella'
+    it: '**The Woodland Protector** e **Nature''s Call** a Tarindrella'
+  - id: te009
+    k: T
+    en: '**The Balance of Nature** to Conservator Ilthalaine'
+    it: '**The Balance of Nature** a Conservator Ilthalaine'
+  - id: te010
+    k: A
+    en: the next **The Balance of Nature** from Conservator Ilthalaine
+    it: la **The Balance of Nature** successiva da Conservator Ilthalaine
+  - id: te011
+    k: A
+    class: [hunter]
+    en: '**Etched Sigil** from Conservator Ilthalaine'
+    it: '**Etched Sigil** da Conservator Ilthalaine'
+  - id: te227
+    k: A
+    class: [druid]
+    en: '**Verdant Sigil** from Conservator Ilthalaine'
+    it: '**Verdant Sigil** da Conservator Ilthalaine'
+  - id: te237
+    k: A
+    class: [warrior]
+    en: '**Simple Sigil** from Conservator Ilthalaine'
+    it: '**Simple Sigil** da Conservator Ilthalaine'
+  - id: te238
+    k: A
+    class: [rogue]
+    en: '**Encrypted Sigil** from Conservator Ilthalaine'
+    it: '**Encrypted Sigil** da Conservator Ilthalaine'
+  - id: te239
+    k: A
+    class: [priest]
+    en: '**Hallowed Sigil** from Conservator Ilthalaine'
+    it: '**Hallowed Sigil** da Conservator Ilthalaine'
+  - id: te012
+    k: A
+    en: '**Webwood Venom** from Gilshalan Windwalker, on the ramp of the tree @(57.8,41.6)'
+    it: '**Webwood Venom** da Gilshalan Windwalker, sulla rampa dell''albero @(57.8,41.6)'
+  - id: te013
+    k: A
+    en: '**The Goddess Provides** from Shanda, inside the tree and up the ramp @(59.2,40.4). It is new in Forever.'
+    it: '**The Goddess Provides** da Shanda, dentro l''albero e su per la rampa @(59.2,40.4). È nuova in Forever.'
+  - id: te014
+    k: D
+    en: '**The Goddess Provides**: cast your two racials from the spellbook, Elune''s Light and Shadowmeld'
+    it: '**The Goddess Provides**: lancia le tue due racial dallo spellbook, Elune''s Light e Shadowmeld'
+  - id: te015
+    k: T
+    en: '**The Goddess Provides** to Shanda'
+    it: '**The Goddess Provides** a Shanda'
+  - id: te016
+    k: A
+    en: '**A Good Friend** from Dirania Silvershine, east of the tree @(60.9,42.0)'
+    it: '**A Good Friend** da Dirania Silvershine, a est dell''albero @(60.9,42.0)'
+  - id: te017
+    k: D
+    en: '**The Balance of Nature**: 7 Mangy Nightsabers and 7 Thistle Boars north of the tree, on the way to the cave'
+    it: '**The Balance of Nature**: 7 Mangy Nightsaber e 7 Thistle Boar a nord dell''albero, sulla strada per la grotta'
+  - id: te018
+    k: D
+    en: '**Webwood Venom**: 10 Webwood Venom Sacs from the Webwood Spiders in Shadowthread Cave @(56.7,31.3)'
+    it: '**Webwood Venom**: 10 Webwood Venom Sac dai Webwood Spider nella Shadowthread Cave @(56.7,31.3)'
+  - id: te019
+    k: T
+    en: '**A Good Friend** to Iverron, in the trees west of the cave mouth @(54.6,33.0)'
+    it: '**A Good Friend** a Iverron, tra gli alberi a ovest dell''ingresso della grotta @(54.6,33.0)'
+  - id: te020
+    k: A
+    en: '**A Friend in Need** from Iverron'
+    it: '**A Friend in Need** da Iverron'
+  - id: te021
+    k: T
+    en: '**Webwood Venom** to Gilshalan Windwalker'
+    it: '**Webwood Venom** a Gilshalan Windwalker'
+  - id: te022
+    k: A
+    en: '**Webwood Egg** from Gilshalan Windwalker'
+    it: '**Webwood Egg** da Gilshalan Windwalker'
+  - id: te023
+    k: T
+    en: '**The Balance of Nature** to Conservator Ilthalaine'
+    it: '**The Balance of Nature** a Conservator Ilthalaine'
+  - id: te024
+    k: T
+    en: '**A Friend in Need** to Dirania Silvershine'
+    it: '**A Friend in Need** a Dirania Silvershine'
+  - id: te025
+    k: A
+    en: '**Iverron''s Antidote** from Dirania Silvershine'
+    it: '**Iverron''s Antidote** da Dirania Silvershine'
+  - id: te026
+    k: T
+    class: [hunter]
+    en: '**Etched Sigil** to Ayanna Everstride, at the top of the tree @(58.7,40.4)'
+    it: '**Etched Sigil** ad Ayanna Everstride, in cima all''albero @(58.7,40.4)'
+  - id: te027
+    k: TR
+    class: [hunter]
+    en: Track Beasts, then Serpent Sting and Aspect of the Monkey once you are 4, from Ayanna Everstride
+    it: Track Beasts, poi Serpent Sting e Aspect of the Monkey quando sei al 4, da Ayanna Everstride
+  - id: te228
+    k: T
+    class: [druid]
+    en: '**Verdant Sigil** to Mardant Strongoak, at the top of the tree @(58.6,40.3)'
+    it: '**Verdant Sigil** a Mardant Strongoak, in cima all''albero @(58.6,40.3)'
+  - id: te229
+    k: TR
+    class: [druid]
+    en: Moonfire and Rejuvenation once you are 4, from Mardant Strongoak
+    it: Moonfire e Rejuvenation quando sei al 4, da Mardant Strongoak
+  - id: te240
+    k: T
+    class: [warrior]
+    en: '**Simple Sigil** to Alyissia, on the first level of Aldrassil @(59.6,38.4)'
+    it: '**Simple Sigil** a Alyissia, al primo livello di Aldrassil @(59.6,38.4)'
+  - id: te241
+    k: TR
+    class: [warrior]
+    en: Charge and Rend once you are 4, from Alyissia
+    it: Charge e Rend quando sei al 4, da Alyissia
+  - id: te242
+    k: T
+    class: [rogue]
+    en: '**Encrypted Sigil** to Frahun Shadewhisper, on the first level of Aldrassil @(59.6,38.7)'
+    it: '**Encrypted Sigil** a Frahun Shadewhisper, al primo livello di Aldrassil @(59.6,38.7)'
+  - id: te243
+    k: TR
+    class: [rogue]
+    en: Backstab and Pick Pocket once you are 4, from Frahun Shadewhisper
+    it: Backstab e Pick Pocket quando sei al 4, da Frahun Shadewhisper
+  - id: te244
+    k: T
+    class: [priest]
+    en: '**Hallowed Sigil** to Shanda, on the second level of Aldrassil @(59.2,40.4)'
+    it: '**Hallowed Sigil** a Shanda, al secondo livello di Aldrassil @(59.2,40.4)'
+  - id: te245
+    k: TR
+    class: [priest]
+    en: 'Shadow Word: Pain and Lesser Heal (Rank 2) once you are 4, from Shanda. You need Lesser Heal Rank 2 for Garments of the Moon.'
+    it: 'Shadow Word: Pain e Lesser Heal (Rank 2) quando sei al 4, da Shanda. Lesser Heal Rank 2 ti serve per Garments of the Moon.'
+  - id: te028
+    k: D
+    en: '**Iverron''s Antidote**: 7 Hyacinth Mushrooms from the Grells and 4 Moonpetal Lilies by the ponds north of the tree @(57.0,35.5)'
+    it: '**Iverron''s Antidote**: 7 Hyacinth Mushroom dai Grell e 4 Moonpetal Lily vicino agli stagni a nord dell''albero @(57.0,35.5)'
+  - id: te029
+    k: D
+    en: '**Webwood Egg**: the egg at the back of Shadowthread Cave: take the middle path, then left up to the high ledge @(56.7,31.3)'
+    it: '**Webwood Egg**: l''uovo in fondo alla Shadowthread Cave: prendi il sentiero centrale, poi a sinistra fino alla sporgenza alta @(56.7,31.3)'
+  - id: te030
+    k: D
+    en: '**Iverron''s Antidote**: 1 Webwood Ichor from the spiders in the cave'
+    it: '**Iverron''s Antidote**: 1 Webwood Ichor dai ragni della grotta'
+  - id: te031
+    k: A
+    en: '**Fang of Githyiss** from the fang that Githyiss the Vile drops deep in the cave, if you get it. It is new in Forever.'
+    it: '**Fang of Githyiss** dalla zanna che lascia Githyiss the Vile in fondo alla grotta, se la trovi. È nuova in Forever.'
+  - id: te032
+    k: T
+    en: '**Fang of Githyiss** and **Webwood Egg** to Gilshalan Windwalker'
+    it: '**Fang of Githyiss** e **Webwood Egg** a Gilshalan Windwalker'
+  - id: te033
+    k: A
+    en: '**Tenaron''s Summons** from Gilshalan Windwalker'
+    it: '**Tenaron''s Summons** da Gilshalan Windwalker'
+  - id: te034
+    k: T
+    en: '**Iverron''s Antidote** to Dirania Silvershine'
+    it: '**Iverron''s Antidote** a Dirania Silvershine'
+  - id: te035
+    k: T
+    en: '**Tenaron''s Summons** to Tenaron Stormgrip, at the top of the tree @(59.1,39.4)'
+    it: '**Tenaron''s Summons** a Tenaron Stormgrip, in cima all''albero @(59.1,39.4)'
+  - id: te036
+    k: A
+    en: '**Crown of the Earth** from Tenaron Stormgrip'
+    it: '**Crown of the Earth** da Tenaron Stormgrip'
+  - id: te037
+    k: D
+    en: '**Crown of the Earth**: fill the Crystal Phial at the moonwell north of the tree @(60.0,33.0)'
+    it: '**Crown of the Earth**: riempi la Crystal Phial al moonwell a nord dell''albero @(60.0,33.0)'
+  - id: te038
+    k: T
+    en: '**Crown of the Earth** to Tenaron Stormgrip'
+    it: '**Crown of the Earth** a Tenaron Stormgrip'
+  - id: te039
+    k: A
+    en: the next **Crown of the Earth** from Tenaron Stormgrip
+    it: la **Crown of the Earth** successiva da Tenaron Stormgrip
+  - id: te246
+    k: A
+    class: [priest]
+    en: '**In Favor of Elune** from Shanda, on your way down the tree (from level 5). Laurna Morninglight takes it in Dolanaar'
+    it: '**In Favor of Elune** da Shanda, mentre scendi dall''albero (dal livello 5). La prende Laurna Morninglight a Dolanaar'
+  - id: te040
+    k: A
+    en: '**The Adventurer** from the Lost Journal beside him @(59.1,39.6). It is new in Forever.'
+    it: '**The Adventurer** dal Lost Journal accanto a lui @(59.1,39.6). È nuova in Forever.'
+  - id: te041
+    k: A
+    en: 'the second **Iverron''s Antidote** from Dirania Silvershine, at the foot of the tree, only now on the way out: it lasts five minutes'
+    it: 'la seconda **Iverron''s Antidote** da Dirania Silvershine, ai piedi dell''albero, solo adesso mentre esci: dura cinque minuti'
+  - id: te042
+    k: T
+    en: '**Iverron''s Antidote** to Iverron, straight away @(54.6,33.0)'
+    it: '**Iverron''s Antidote** a Iverron, subito @(54.6,33.0)'
+  - id: te043
+    k: A
+    en: '**Dolanaar Delivery** from Porthannius, where the path leaves Shadowglen to the south-east @(61.2,47.6)'
+    it: '**Dolanaar Delivery** da Porthannius, dove il sentiero lascia Shadowglen verso sud-est @(61.2,47.6)'
+- title: 2 · Dolanaar (6–7)
+  steps:
+  - id: te044
+    k: A
+    en: '**Zenn''s Bidding** from Zenn Foulhoof, by the road just east of Dolanaar @(60.3,56.2)'
+    it: '**Zenn''s Bidding** da Zenn Foulhoof, lungo la strada appena a est di Dolanaar @(60.3,56.2)'
+  - id: te045
+    k: T
+    en: '**The Adventurer** to Lyreena Duskblade, by the campfire @(57.6,56.6)'
+    it: '**The Adventurer** a Lyreena Duskblade, vicino al falò @(57.6,56.6)'
+  - id: te046
+    k: A
+    en: '**The Great Outdoors** from Lyreena Duskblade'
+    it: '**The Great Outdoors** da Lyreena Duskblade'
+  - id: te047
+    k: D
+    en: '**The Great Outdoors**: sit by her campfire until you get Boosted Rest'
+    it: '**The Great Outdoors**: siediti al suo falò finché ottieni Boosted Rest'
+  - id: te048
+    k: T
+    en: '**The Great Outdoors** to Lyreena Duskblade'
+    it: '**The Great Outdoors** a Lyreena Duskblade'
+  - id: te049
+    k: A
+    en: '**Camping 101: Cooking** from Lyreena Duskblade: it asks you to learn Cooking'
+    it: '**Camping 101: Cooking** da Lyreena Duskblade: ti chiede di imparare Cooking'
+  - id: te050
+    k: D
+    en: '**Camping 101: Cooking**: learn Cooking from Zarrin, south of the inn @(57.1,61.3)'
+    it: '**Camping 101: Cooking**: impara Cooking da Zarrin, a sud della locanda @(57.1,61.3)'
+  - id: te051
+    k: T
+    en: '**Camping 101: Cooking** to Zarrin'
+    it: '**Camping 101: Cooking** a Zarrin'
+  - id: te052
+    k: A
+    en: '**Recipe of the Kaldorei** from Zarrin'
+    it: '**Recipe of the Kaldorei** da Zarrin'
+  - id: te053
+    k: T
+    en: '**Crown of the Earth** to Corithras Moonrage, south of the inn @(56.1,61.7)'
+    it: '**Crown of the Earth** a Corithras Moonrage, a sud della locanda @(56.1,61.7)'
+  - id: te054
+    k: A
+    en: the next **Crown of the Earth** from Corithras Moonrage
+    it: la **Crown of the Earth** successiva da Corithras Moonrage
+  - id: te055
+    k: H
+    en: set your hearthstone with Innkeeper Keldamyr @(55.6,59.8)
+    it: imposta la hearthstone da Innkeeper Keldamyr @(55.6,59.8)
+  - id: te056
+    k: T
+    en: '**Dolanaar Delivery** to Innkeeper Keldamyr'
+    it: '**Dolanaar Delivery** a Innkeeper Keldamyr'
+  - id: te057
+    k: A
+    en: '**The Lost Runner** from Sentinel Kyra Starsong @(56.0,59.5). It is new in Forever.'
+    it: '**The Lost Runner** da Sentinel Kyra Starsong @(56.0,59.5). È nuova in Forever.'
+  - id: te058
+    k: TR
+    class: [hunter]
+    en: Arcane Shot and Hunter's Mark at 6 from Dazalar @(56.7,59.5)
+    it: Arcane Shot e Hunter's Mark al 6 da Dazalar @(56.7,59.5)
+  - id: te230
+    k: TR
+    class: [druid]
+    en: Thorns at 6 from Kal, beside the moonwell @(55.9,61.6)
+    it: Thorns al 6 da Kal, accanto al moonwell @(55.9,61.6)
+  - id: te247
+    k: TR
+    class: [warrior]
+    en: Thunder Clap at level 6 from Kyra Windblade @(56.2,59.2)
+    it: Thunder Clap al livello 6 da Kyra Windblade @(56.2,59.2)
+  - id: te248
+    k: TR
+    class: [rogue]
+    en: Gouge and Sinister Strike (Rank 2) at level 6 from Jannok Breezesong @(56.4,60.1)
+    it: Gouge and Sinister Strike (Rank 2) al livello 6 da Jannok Breezesong @(56.4,60.1)
+  - id: te249
+    k: T
+    class: [priest]
+    en: '**In Favor of Elune** to Laurna Morninglight, inside the inn @(55.6,56.7)'
+    it: '**In Favor of Elune** a Laurna Morninglight, dentro la locanda @(55.6,56.7)'
+  - id: te250
+    k: A
+    class: [priest]
+    en: '**Garments of the Moon** from Laurna Morninglight'
+    it: '**Garments of the Moon** da Laurna Morninglight'
+  - id: te251
+    k: TR
+    class: [priest]
+    en: 'Power Word: Shield at level 6 from Laurna Morninglight'
+    it: 'Power Word: Shield al livello 6 da Laurna Morninglight'
+  - id: te059
+    k: A
+    en: '**Denalan''s Earth** from Syral Bladeleaf @(56.1,57.7)'
+    it: '**Denalan''s Earth** da Syral Bladeleaf @(56.1,57.7)'
+  - id: te060
+    k: A
+    en: '**A Troubling Breeze** from Athridas Bearmantle @(56.0,57.3)'
+    it: '**A Troubling Breeze** da Athridas Bearmantle @(56.0,57.3)'
+  - id: te061
+    k: A
+    en: '**Soft Saber Pelts** from Aldia, upstairs in the inn @(55.5,57.2). It is new in Forever.'
+    it: '**Soft Saber Pelts** da Aldia, al piano di sopra della locanda @(55.5,57.2). È nuova in Forever.'
+  - id: te062
+    k: A
+    en: '**The Emerald Dreamcatcher** and **Twisted Hatred** from Tallonkai Swiftroot, upstairs @(55.6,57.0)'
+    it: '**The Emerald Dreamcatcher** e **Twisted Hatred** da Tallonkai Swiftroot, al piano di sopra @(55.6,57.0)'
+  - id: te063
+    k: A
+    en: '**The Sisterhood of Elune** from Laurna Morninglight, inside @(55.6,56.7). It is new in Forever.'
+    it: '**The Sisterhood of Elune** da Laurna Morninglight, dentro @(55.6,56.7). È nuova in Forever.'
+  - id: te064
+    k: A
+    en: '**The Road to Darnassus** from Moon Priestess Amara, who walks the road west of the village @(52.9,57.2)'
+    it: '**The Road to Darnassus** da Moon Priestess Amara, che percorre la strada a ovest del villaggio @(52.9,57.2)'
+- title: {en: '3 · East: Starbreeze and Lake Al''Ameth (7–9)', it: '3 · Est: Starbreeze e Lake Al''Ameth (7–9)'}
+  steps:
+  - id: te065
+    k: D
+    en: '**Zenn''s Bidding**: 3 Nightsaber Fangs, 3 Strigid Owl Feathers and 3 Webwood Spider Silks from the beasts around Dolanaar and along the road east'
+    it: '**Zenn''s Bidding**: 3 Nightsaber Fang, 3 Strigid Owl Feather e 3 Webwood Spider Silk dalle bestie intorno a Dolanaar e lungo la strada verso est'
+  - id: te066
+    k: D
+    en: '**Soft Saber Pelts**: the pelts from the same Nightsabers'
+    it: '**Soft Saber Pelts**: le pelli dagli stessi Nightsaber'
+  - id: te067
+    k: D
+    en: '**Recipe of the Kaldorei**: 7 Small Spider Legs from the Webwood Lurkers'
+    it: '**Recipe of the Kaldorei**: 7 Small Spider Leg dai Webwood Lurker'
+  - k: N
+    en: 'The Befouled Webwoods (10–11) north-west of Dolanaar are too high for now: they are for Twisted Hatred, later and only with a group.'
+    it: 'I Befouled Webwood (10–11) a nord-ovest di Dolanaar sono troppo alti per ora: servono per Twisted Hatred, più avanti e solo con un gruppo.'
+  - id: te068
+    k: T
+    en: '**Zenn''s Bidding** to Zenn Foulhoof'
+    it: '**Zenn''s Bidding** a Zenn Foulhoof'
+  - id: te069
+    k: D
+    en: '**Crown of the Earth**: fill the Jade Phial at the moonwell on the west edge of Starbreeze Village @(63.4,58.1)'
+    it: '**Crown of the Earth**: riempi la Jade Phial al moonwell sul lato ovest di Starbreeze Village @(63.4,58.1)'
+  - id: te070
+    k: T
+    en: '**A Troubling Breeze** to Gaerolas Talvethren, upstairs in a house east of the moonwell @(66.3,58.5)'
+    it: '**A Troubling Breeze** a Gaerolas Talvethren, al piano di sopra di una casa a est del moonwell @(66.3,58.5)'
+  - id: te071
+    k: A
+    en: '**Gnarlpine Corruption** from Gaerolas Talvethren'
+    it: '**Gnarlpine Corruption** da Gaerolas Talvethren'
+  - id: te072
+    k: D
+    en: '**The Emerald Dreamcatcher**: Tallonkai''s Dresser, inside the house on the hill at the east end of the village @(68.0,59.6)'
+    it: '**The Emerald Dreamcatcher**: il Tallonkai''s Dresser, dentro la casa sulla collina all''estremità est del villaggio @(68.0,59.6)'
+  - id: te073
+    k: T
+    en: '**Denalan''s Earth** to Denalan, on the shore of Lake Al''Ameth @(60.9,68.5)'
+    it: '**Denalan''s Earth** a Denalan, sulla riva del Lake Al''Ameth @(60.9,68.5)'
+  - id: te074
+    k: A
+    en: '**Timberling Seeds** and **Timberling Sprouts** from Denalan'
+    it: '**Timberling Seeds** e **Timberling Sprouts** da Denalan'
+  - id: te075
+    k: D
+    en: '**Timberling Seeds** and **Timberling Sprouts**: 8 seeds from the Timberlings and 12 Timberling Sprouts that grow among them, around Denalan'
+    it: '**Timberling Seeds** e **Timberling Sprouts**: 8 semi dai Timberling e 12 Timberling Sprout che crescono in mezzo a loro, intorno a Denalan'
+  - id: te076
+    k: T
+    en: '**Timberling Seeds** to Denalan'
+    it: '**Timberling Seeds** a Denalan'
+  - id: te077
+    k: A
+    en: '**Rellian Greenspyre** from Denalan. Rellian is in Darnassus, on the west loop.'
+    it: '**Rellian Greenspyre** da Denalan. Rellian è a Darnassus, sul giro a ovest.'
+  - id: te078
+    k: T
+    en: '**Timberling Sprouts** to Denalan'
+    it: '**Timberling Sprouts** a Denalan'
+  - id: te252
+    k: D
+    class: [priest]
+    en: '**Garments of the Moon**: Sentinel Shaya kneels wounded on the rocks at the north edge of Lake Al''Ameth. Cast Lesser Heal (Rank 2) on her, then Power Word: Fortitude @(57.2,63.5)'
+    it: '**Garments of the Moon**: Sentinel Shaya è in ginocchio, ferita, sulle rocce al bordo nord del Lake Al''Ameth. Lanciale Lesser Heal (Rank 2), poi Power Word: Fortitude @(57.2,63.5)'
+  - id: te079
+    k: T
+    en: '**Recipe of the Kaldorei** to Zarrin'
+    it: '**Recipe of the Kaldorei** a Zarrin'
+  - id: te080
+    k: T
+    en: '**Crown of the Earth** to Corithras Moonrage'
+    it: '**Crown of the Earth** a Corithras Moonrage'
+  - id: te253
+    k: T
+    class: [priest]
+    en: '**Garments of the Moon** to Laurna Morninglight: you get the Moon Robes of Elune'
+    it: '**Garments of the Moon** a Laurna Morninglight: ricevi le Moon Robes of Elune'
+  - id: te081
+    k: A
+    en: the next **Crown of the Earth** from Corithras Moonrage
+    it: la **Crown of the Earth** successiva da Corithras Moonrage
+  - id: te082
+    k: A
+    en: '**Seek Redemption!** from Sentinel Kyra Starsong'
+    it: '**Seek Redemption!** da Sentinel Kyra Starsong'
+  - id: te083
+    k: T
+    en: '**Soft Saber Pelts** to Aldia, upstairs'
+    it: '**Soft Saber Pelts** ad Aldia, al piano di sopra'
+  - id: te084
+    k: T
+    en: '**The Emerald Dreamcatcher** to Tallonkai Swiftroot, upstairs'
+    it: '**The Emerald Dreamcatcher** a Tallonkai Swiftroot, al piano di sopra'
+  - id: te085
+    k: A
+    en: '**Ferocitas the Dream Eater** from Tallonkai Swiftroot'
+    it: '**Ferocitas the Dream Eater** da Tallonkai Swiftroot'
+  - id: te086
+    k: T
+    en: '**Gnarlpine Corruption** to Athridas Bearmantle'
+    it: '**Gnarlpine Corruption** ad Athridas Bearmantle'
+  - id: te087
+    k: A
+    en: '**The Relics of Wakening** from Athridas Bearmantle'
+    it: '**The Relics of Wakening** da Athridas Bearmantle'
+  - id: te088
+    k: TR
+    class: [hunter]
+    en: Concussive Shot, Parry and Raptor Strike (Rank 2) at 8 from Dazalar
+    it: Concussive Shot, Parry e Raptor Strike (Rank 2) all'8 da Dazalar
+  - id: te231
+    k: TR
+    class: [druid]
+    en: Entangling Roots at 8 from Kal @(55.9,61.6)
+    it: Entangling Roots all'8 da Kal @(55.9,61.6)
+  - id: te254
+    k: TR
+    class: [warrior]
+    en: Hamstring and Heroic Strike (Rank 2) at level 8 from Kyra Windblade
+    it: Hamstring and Heroic Strike (Rank 2) al livello 8 da Kyra Windblade
+  - id: te255
+    k: TR
+    class: [rogue]
+    en: Evasion and Eviscerate (Rank 2) at level 8 from Jannok Breezesong
+    it: Evasion and Eviscerate (Rank 2) al livello 8 da Jannok Breezesong
+  - id: te256
+    k: TR
+    class: [priest]
+    en: Fade and Renew at level 8 from Laurna Morninglight
+    it: Fade and Renew al livello 8 da Laurna Morninglight
+- title:
+    en: '4 · West: Fel Rock, Darnassus and the barrow (8–10)'
+    it: '4 · Ovest: Fel Rock, Darnassus e il barrow (8–10)'
+    _flow: false
+  steps:
+  - id: te089
+    k: D
+    en: '**Twisted Hatred**: Melenas'' Head from Lord Melenas, inside Fel Rock. Keep to the right; he waits at the bottom or up on the ledge. @(54.6,52.1)'
+    it: '**Twisted Hatred**: la Melenas'' Head da Lord Melenas, dentro Fel Rock. Tieni la destra; aspetta in fondo o sulla sporgenza. @(54.6,52.1)'
+  - id: te090
+    k: D
+    en: '**The Road to Darnassus**: 6 Gnarlpine Ambushers along the road west of Fel Rock'
+    it: '**The Road to Darnassus**: 6 Gnarlpine Ambusher lungo la strada a ovest di Fel Rock'
+  - id: te091
+    k: A
+    en: '**Bounty: Gnarlpine Furbolg** from Sentinel Shayla Nightbreeze, who walks the road towards the city @(40.5,50.7). It is new in Forever.'
+    it: '**Bounty: Gnarlpine Furbolg** da Sentinel Shayla Nightbreeze, che percorre la strada verso la città @(40.5,50.7). È nuova in Forever.'
+  - k: N
+    en: 'Every Gnarlpine furbolg from here on drops the fangs for Shayla: kill the ones on your path.'
+    it: 'Da qui ogni furbolg Gnarlpine lascia le zanne per Shayla: uccidi quelli sulla tua strada.'
+  - id: te092
+    k: G
+    en: into Darnassus through the gate
+    it: entra a Darnassus dalla porta
+  - id: te093
+    k: T
+    en: '**Rellian Greenspyre** to Rellian Greenspyre, just south of the Cenarion Enclave @(38.2,21.7|Darnassus)'
+    it: '**Rellian Greenspyre** a Rellian Greenspyre, appena a sud del Cenarion Enclave @(38.2,21.7|Darnassus)'
+  - id: te094
+    k: A
+    en: '**Tumors** from Rellian Greenspyre'
+    it: '**Tumors** da Rellian Greenspyre'
+  - id: te095
+    k: T
+    en: '**The Sisterhood of Elune** to Sister Aquinne, in the west of the city @(28.9,45.8|Darnassus)'
+    it: '**The Sisterhood of Elune** a Sister Aquinne, nella parte ovest della città @(28.9,45.8|Darnassus)'
+  - id: te096
+    k: A
+    en: '**The Temple of the Moon** from Sister Aquinne'
+    it: '**The Temple of the Moon** da Sister Aquinne'
+  - id: te097
+    k: T
+    en: '**The Temple of the Moon** to Priestess A''moora, in the Temple of the Moon @(36.6,85.9|Darnassus)'
+    it: '**The Temple of the Moon** a Priestess A''moora, nel Temple of the Moon @(36.6,85.9|Darnassus)'
+  - id: te098
+    k: A
+    en: '**Tears of the Moon** from Priestess A''moora'
+    it: '**Tears of the Moon** da Priestess A''moora'
+  - id: te099
+    k: A
+    en: '**Eyes of the Sentinels** from Sentinel Dalia Sunblade, beside her @(39.7,89.5|Darnassus). It is new in Forever.'
+    it: '**Eyes of the Sentinels** da Sentinel Dalia Sunblade, accanto a lei @(39.7,89.5|Darnassus). È nuova in Forever.'
+  - id: te100
+    k: D
+    en: '**Eyes of the Sentinels**: use the Lunar Pendant at the bank and at the city gate on your way out. The other two spots come on the next visit. @(41.0,43.6|Darnassus)'
+    it: '**Eyes of the Sentinels**: usa il Lunar Pendant alla banca e alla porta della città mentre esci. Gli altri due punti li fai alla prossima visita. @(41.0,43.6|Darnassus)'
+  - id: te101
+    k: G
+    en: back out of the gate and east along the road to Ban'ethil Barrow Den, south of the road @(44.3,57.9)
+    it: di nuovo fuori dalla porta e a est lungo la strada fino al Ban'ethil Barrow Den, a sud della strada @(44.3,57.9)
+  - id: te102
+    k: D
+    en: '**The Relics of Wakening**: the Raven Claw Talisman, Black Feather Quill, Sapphire of Sky and Rune of Nesting from the four chests in the lower rooms of the barrow'
+    it: '**The Relics of Wakening**: il Raven Claw Talisman, la Black Feather Quill, il Sapphire of Sky e la Rune of Nesting dalle quattro casse nelle stanze inferiori del barrow'
+  - k: N
+    en: The Gnarlpine Defenders, Augurs and Shamans (7–9) stand in threes in the narrow tunnels. Pull each group back toward the entrance.
+    it: I Gnarlpine Defender, Augur e Shaman (7–9) stanno a gruppi di tre nei tunnel stretti. Tira ogni gruppo verso l'ingresso.
+  - id: te103
+    k: A
+    en: '**The Sleeping Druid** from Oben Rageclaw, asleep in the depths of the barrow @(44.9,61.6)'
+    it: '**The Sleeping Druid** da Oben Rageclaw, addormentato nel fondo del barrow @(44.9,61.6)'
+  - id: te104
+    k: D
+    en: '**The Sleeping Druid**: the Shaman Voodoo Charm from the Gnarlpine Shamans'
+    it: '**The Sleeping Druid**: lo Shaman Voodoo Charm dai Gnarlpine Shaman'
+  - id: te105
+    k: T
+    en: '**The Sleeping Druid** to Oben Rageclaw'
+    it: '**The Sleeping Druid** a Oben Rageclaw'
+  - id: te106
+    k: A
+    en: '**Druid of the Claw** from Oben Rageclaw'
+    it: '**Druid of the Claw** da Oben Rageclaw'
+  - id: te107
+    k: D
+    en: '**Druid of the Claw**: kill Rageclaw (10), who walks around Ban''ethil Hollow in the den, then use the Voodoo Charm on him @(45.5,58.6)'
+    it: '**Druid of the Claw**: uccidi Rageclaw (10), che gira intorno a Ban''ethil Hollow nella tana, poi usa il Voodoo Charm su di lui @(45.5,58.6)'
+  - id: te108
+    k: T
+    en: '**Druid of the Claw** to Oben Rageclaw'
+    it: '**Druid of the Claw** a Oben Rageclaw'
+  - id: te109
+    k: A
+    en: '**Escaping Ban''ethil** from Sentinel Lynessa Duskblossom, held inside the barrow @(44.7,58.9). It is new in Forever.'
+    it: '**Escaping Ban''ethil** da Sentinel Lynessa Duskblossom, prigioniera nel barrow @(44.7,58.9). È nuova in Forever.'
+  - id: te110
+    k: D
+    en: '**Escaping Ban''ethil**: walk her out of the barrow and keep her alive'
+    it: '**Escaping Ban''ethil**: accompagnala fuori dal barrow e tienila in vita'
+  - id: te111
+    k: D
+    en: '**Crown of the Earth**: fill the Tourmaline Phial at the moonwell of the Pools of Arlithrien, south-west of the barrow @(42.4,67.1)'
+    it: '**Crown of the Earth**: riempi la Tourmaline Phial al moonwell delle Pools of Arlithrien, a sud-ovest del barrow @(42.4,67.1)'
+  - id: te112
+    k: A
+    en: '**The Glowing Fruit** from the Strange Fruited Plant by Gnarlpine Hold, south of the pools @(42.6,76.2)'
+    it: '**The Glowing Fruit** dalla Strange Fruited Plant vicino a Gnarlpine Hold, a sud delle pozze @(42.6,76.2)'
+  - k: N
+    en: The Gnarlpine Avengers and Augurs (9–10) at the Hold stand close together. Pull them one at a time.
+    it: I Gnarlpine Avenger e Augur (9–10) di Gnarlpine Hold stanno vicini. Tirali uno alla volta.
+  - id: te113
+    k: D
+    en: '**Bounty: Gnarlpine Furbolg**: finish the fangs at Gnarlpine Hold'
+    it: '**Bounty: Gnarlpine Furbolg**: completa le zanne a Gnarlpine Hold'
+- title:
+    en: 5 · Dolanaar, Ferocitas and the Oracle Glade (10–11)
+    it: 5 · Dolanaar, Ferocitas e l'Oracle Glade (10–11)
+    _flow: false
+  steps:
+  - id: te114
+    k: T
+    en: '**The Road to Darnassus** to Moon Priestess Amara, on the road west of Dolanaar'
+    it: '**The Road to Darnassus** a Moon Priestess Amara, sulla strada a ovest di Dolanaar'
+  - id: te115
+    k: T
+    en: '**Twisted Hatred** to Tallonkai Swiftroot, upstairs'
+    it: '**Twisted Hatred** a Tallonkai Swiftroot, al piano di sopra'
+  - id: te116
+    k: T
+    en: '**The Relics of Wakening** to Athridas Bearmantle'
+    it: '**The Relics of Wakening** ad Athridas Bearmantle'
+  - id: te117
+    k: A
+    en: '**Ursal the Mauler** from Athridas Bearmantle'
+    it: '**Ursal the Mauler** da Athridas Bearmantle'
+  - id: te118
+    k: T
+    en: '**Escaping Ban''ethil** to Sentinel Kyra Starsong'
+    it: '**Escaping Ban''ethil** a Sentinel Kyra Starsong'
+  - id: te119
+    k: T
+    en: '**Crown of the Earth** to Corithras Moonrage'
+    it: '**Crown of the Earth** a Corithras Moonrage'
+  - id: te120
+    k: A
+    en: the next **Crown of the Earth** from Corithras Moonrage
+    it: la **Crown of the Earth** successiva da Corithras Moonrage
+  - id: te121
+    k: A
+    class: [hunter]
+    en: '**Taming the Beast** from Dazalar @(56.7,59.5)'
+    it: '**Taming the Beast** da Dazalar @(56.7,59.5)'
+  - id: te122
+    k: TR
+    class: [hunter]
+    en: Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) at 10 from Dazalar
+    it: Aspect of the Hawk, Track Humanoids e Serpent Sting (Rank 2) al 10 da Dazalar
+  - id: te232
+    k: TR
+    class: [druid]
+    en: 'Nature''s Grasp and Demoralizing Roar at 10 from Kal @(55.9,61.6). First talent point: Furor.'
+    it: 'Nature''s Grasp e Demoralizing Roar al 10 da Kal @(55.9,61.6). Primo punto talento: Furor.'
+  - id: te257
+    k: TR
+    class: [warrior]
+    en: 'Bloodrage and Rend (Rank 2) at level 10 from Kyra Windblade. First talent point: Shield Specialization.'
+    it: 'Bloodrage and Rend (Rank 2) al livello 10 da Kyra Windblade. Primo punto talento: Shield Specialization.'
+  - id: te258
+    k: A
+    class: [warrior]
+    en: '**Elanaria** from Kyra Windblade. Elanaria is in Darnassus: you meet her on the visit at 12'
+    it: '**Elanaria** da Kyra Windblade. Elanaria è a Darnassus: la incontri alla visita del 12'
+  - id: te259
+    k: TR
+    class: [rogue]
+    en: 'Slice and Dice, Sprint, Sap and Dual Wield at level 10 from Jannok Breezesong. First talent point: Remorseless Attacks.'
+    it: 'Slice and Dice, Sprint, Sap and Dual Wield al livello 10 da Jannok Breezesong. Primo punto talento: Remorseless Attacks.'
+  - id: te260
+    k: TR
+    class: [priest]
+    en: 'Mind Blast and Resurrection at level 10 from Laurna Morninglight. First talent point: Wand Specialization.'
+    it: 'Mind Blast and Resurrection al livello 10 da Laurna Morninglight. Primo punto talento: Wand Specialization.'
+  - id: te261
+    k: A
+    class: [priest]
+    en: '**Returning Home** from Laurna Morninglight. Priestess Alathea takes it in Darnassus, on the visit at 12'
+    it: '**Returning Home** da Laurna Morninglight. La prende Priestess Alathea a Darnassus, alla visita del 12'
+  - id: te233
+    k: A
+    class: [druid]
+    en: '**Heeding the Call** from Kal. It goes to Mathrengyl Bearwalker in Darnassus and starts your Bear Form chain: keep it for the Darnassus visit at 12.'
+    it: '**Heeding the Call** da Kal. Va a Mathrengyl Bearwalker a Darnassus e apre la catena della Bear Form: tienila per la visita a Darnassus al 12.'
+  - id: te123
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: use the Taming Rod on a Webwood Lurker around the village'
+    it: '**Taming the Beast**: usa la Taming Rod su un Webwood Lurker intorno al villaggio'
+  - id: te124
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Dazalar'
+    it: '**Taming the Beast** a Dazalar'
+  - id: te125
+    k: A
+    class: [hunter]
+    en: the next **Taming the Beast** from Dazalar
+    it: la **Taming the Beast** successiva da Dazalar
+  - id: te126
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Nightsaber Stalker in the woods south of the village'
+    it: '**Taming the Beast**: doma un Nightsaber Stalker nel bosco a sud del villaggio'
+  - id: te127
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Dazalar'
+    it: '**Taming the Beast** a Dazalar'
+  - id: te128
+    k: A
+    class: [hunter]
+    en: the last **Taming the Beast** from Dazalar
+    it: l'ultima **Taming the Beast** da Dazalar
+  - id: te129
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Strigid Screecher in the same woods'
+    it: '**Taming the Beast**: doma uno Strigid Screecher nello stesso bosco'
+  - id: te130
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Dazalar: you learn Tame Beast, Call Pet, Feed Pet and Revive Pet'
+    it: '**Taming the Beast** a Dazalar: impari Tame Beast, Call Pet, Feed Pet e Revive Pet'
+  - id: te131
+    k: A
+    class: [hunter]
+    en: '**Training the Beast** from Dazalar. Jocaste takes it in Darnassus.'
+    it: '**Training the Beast** da Dazalar. La prende Jocaste a Darnassus.'
+  - k: N
+    class: [hunter]
+    en: 'Now tame your own pet: a Nightsaber Stalker is a good first choice, because cats hit hardest of the early families. You keep the pet when the quests are done.'
+    it: 'Ora doma il tuo pet: un Nightsaber Stalker è una buona prima scelta, perché i felini sono la famiglia che colpisce più forte all''inizio. Il pet resta con te quando le quest sono finite.'
+  - id: te132
+    k: D
+    en: '**Seek Redemption!**: 3 Fel Cones from under the trees around Dolanaar and Zenn @(61.6,53.4)'
+    it: '**Seek Redemption!**: 3 Fel Cone sotto gli alberi intorno a Dolanaar e a Zenn @(61.6,53.4)'
+  - id: te133
+    k: T
+    en: '**Seek Redemption!** to Zenn Foulhoof'
+    it: '**Seek Redemption!** a Zenn Foulhoof'
+  - id: te134
+    k: D
+    en: '**Ferocitas the Dream Eater**: 7 Gnarlpine Mystics and Ferocitas, at the camp north-east of Starbreeze Village. Open the necklace he drops for Tallonkai''s Jewel. @(69.4,53.4)'
+    it: '**Ferocitas the Dream Eater**: 7 Gnarlpine Mystic e Ferocitas, al campo a nord-est di Starbreeze Village. Apri la collana che lascia per il Tallonkai''s Jewel. @(69.4,53.4)'
+  - k: N
+    en: Ferocitas stands by the fire with mystics around him. Pull the mystics first.
+    it: Ferocitas sta vicino al fuoco con i mystic intorno. Tira prima i mystic.
+  - id: te135
+    k: T
+    en: '**Ferocitas the Dream Eater** to Tallonkai Swiftroot, upstairs'
+    it: '**Ferocitas the Dream Eater** a Tallonkai Swiftroot, al piano di sopra'
+  - k: N
+    en: 'Tallonkai now offers a second **Twisted Hatred**: Befouled Webwoods and the moss of Xethorr the Wicked, a level 12 elite. Take it only with a group.'
+    it: 'Ora Tallonkai offre una seconda **Twisted Hatred**: Befouled Webwood e il muschio di Xethorr the Wicked, un elite di livello 12. Prendila solo con un gruppo.'
+  - id: te136
+    k: D
+    en: '**Tumors**: 5 Mossy Tumors from the Timberlings along the Wellspring River, on the way north to the Oracle Glade'
+    it: '**Tumors**: 5 Mossy Tumor dai Timberling lungo il Wellspring River, sulla strada verso nord per l''Oracle Glade'
+  - id: te137
+    k: A
+    en: '**The Enchanted Glade** from Sentinel Arynia Cloudsbreak, by the moonwell of the Oracle Glade @(38.3,34.4)'
+    it: '**The Enchanted Glade** da Sentinel Arynia Cloudsbreak, vicino al moonwell dell''Oracle Glade @(38.3,34.4)'
+  - id: te138
+    k: D
+    en: '**Crown of the Earth**: fill the Amethyst Phial at the same moonwell @(38.4,34.1)'
+    it: '**Crown of the Earth**: riempi l''Amethyst Phial allo stesso moonwell @(38.4,34.1)'
+  - id: te139
+    k: T
+    en: '**The Lost Runner** to Sentinel Eralya Leafshadow, lying south of the moonwell @(37.5,36.8)'
+    it: '**The Lost Runner** a Sentinel Eralya Leafshadow, a terra a sud del moonwell @(37.5,36.8)'
+  - id: te140
+    k: A
+    en: '**Not Dead Yet** from Sentinel Eralya Leafshadow'
+    it: '**Not Dead Yet** da Sentinel Eralya Leafshadow'
+  - id: te141
+    k: D
+    en: '**The Enchanted Glade**: 6 Bloodfeather Belts from the harpies on the slopes west and north of the glade'
+    it: '**The Enchanted Glade**: 6 Bloodfeather Belt dalle arpie sui pendii a ovest e a nord della radura'
+  - id: te142
+    k: A
+    en: '**Mist** from Mist, an injured sabercat by the glade''s west wall @(31.5,31.6)'
+    it: '**Mist** da Mist, una felina ferita vicino alla parete ovest della radura @(31.5,31.6)'
+  - id: te143
+    k: D
+    en: '**Mist**: lead her back to Sentinel Arynia before the timer runs out'
+    it: '**Mist**: riportala da Sentinel Arynia prima che scada il tempo'
+  - id: te144
+    k: T
+    en: '**The Enchanted Glade** and **Mist** to Sentinel Arynia Cloudsbreak'
+    it: '**The Enchanted Glade** e **Mist** a Sentinel Arynia Cloudsbreak'
+  - id: te145
+    k: A
+    en: '**Darkness in the Glade** from Sentinel Arynia Cloudsbreak. It is new in Forever.'
+    it: '**Darkness in the Glade** da Sentinel Arynia Cloudsbreak. È nuova in Forever.'
+  - id: te146
+    k: D
+    en: '**Darkness in the Glade**: the amulets of Hatescreech and Windmistress Gaedress, who fly just west of the moonwell'
+    it: '**Darkness in the Glade**: gli amuleti di Hatescreech e di Windmistress Gaedress, che volano appena a ovest del moonwell'
+  - id: te147
+    k: A
+    en: '**The Shimmering Frond** from the Strange Fronded Plant at the north end of the glade @(34.6,28.8)'
+    it: '**The Shimmering Frond** dalla Strange Fronded Plant all''estremità nord della radura @(34.6,28.8)'
+  - id: te148
+    k: D
+    en: '**Tears of the Moon**: Silvery Spinnerets from Lady Sathrah (12), a spider along the island''s north edge by Wellspring Lake'
+    it: '**Tears of the Moon**: le Silvery Spinneret da Lady Sathrah (12), un ragno lungo il bordo nord dell''isola vicino al Wellspring Lake'
+  - id: te149
+    k: D
+    en: '**Darkness in the Glade**: Witchmother Arysa''s amulet (12), on the slopes north-west of the moonwell, among Bloodfeather Matriarchs. Pull the harpies around her first.'
+    it: '**Darkness in the Glade**: l''amuleto di Witchmother Arysa (12), sui pendii a nord-ovest del moonwell, tra le Bloodfeather Matriarch. Tira prima le arpie intorno a lei.'
+  - id: te150
+    k: T
+    en: '**Darkness in the Glade** to Sentinel Arynia Cloudsbreak'
+    it: '**Darkness in the Glade** a Sentinel Arynia Cloudsbreak'
+  - id: te151
+    k: A
+    en: '**The Oracle Tree** from Sentinel Arynia Cloudsbreak'
+    it: '**The Oracle Tree** da Sentinel Arynia Cloudsbreak'
+  - id: te152
+    k: T
+    en: '**The Oracle Tree** at the Oracle Tree Bark, just west of the moonwell @(37.0,34.0)'
+    it: '**The Oracle Tree** all''Oracle Tree Bark, appena a ovest del moonwell @(37.0,34.0)'
+  - id: te153
+    k: A
+    en: '**Teldrassil** from the Oracle Tree Bark. Fandral takes it in Darnassus.'
+    it: '**Teldrassil** dall''Oracle Tree Bark. La prende Fandral a Darnassus.'
+- title:
+    en: 6 · Ursal and the last round of Dolanaar (11–12)
+    it: 6 · Ursal e l'ultimo giro di Dolanaar (11–12)
+    _flow: false
+  steps:
+  - id: te154
+    k: T
+    en: '**Bounty: Gnarlpine Furbolg** to Sentinel Shayla Nightbreeze, on the road west of Dolanaar'
+    it: '**Bounty: Gnarlpine Furbolg** a Sentinel Shayla Nightbreeze, sulla strada a ovest di Dolanaar'
+  - id: te155
+    k: T
+    en: '**Not Dead Yet** to Byancie, inside the inn @(55.3,56.8)'
+    it: '**Not Dead Yet** a Byancie, dentro la locanda @(55.3,56.8)'
+  - id: te156
+    k: A
+    en: '**The Great Tree Provides** from Byancie'
+    it: '**The Great Tree Provides** da Byancie'
+  - id: te157
+    k: D
+    en: '**The Great Tree Provides**: buy an Empty Vial from Narret Shadowgrove beside her and a Refreshing Spring Water from Innkeeper Keldamyr'
+    it: '**The Great Tree Provides**: compra un Empty Vial da Narret Shadowgrove accanto a lei e una Refreshing Spring Water da Innkeeper Keldamyr'
+  - id: te158
+    k: T
+    en: '**Crown of the Earth** to Corithras Moonrage'
+    it: '**Crown of the Earth** a Corithras Moonrage'
+  - id: te159
+    k: A
+    en: the next **Crown of the Earth** from Corithras Moonrage. Fandral takes it in Darnassus.
+    it: la **Crown of the Earth** successiva da Corithras Moonrage. La prende Fandral a Darnassus.
+  - id: te160
+    k: TR
+    class: [hunter]
+    en: Distracting Shot, Mend Pet, Wing Clip and Arcane Shot (Rank 2) at 12 from Dazalar, if you are already 12. Otherwise you train in Darnassus.
+    it: Distracting Shot, Mend Pet, Wing Clip e Arcane Shot (Rank 2) al 12 da Dazalar, se sei già al 12. Altrimenti ti alleni a Darnassus.
+  - id: te161
+    k: T
+    en: '**The Glowing Fruit** and **The Shimmering Frond** to Denalan, at Lake Al''Ameth'
+    it: '**The Glowing Fruit** e **The Shimmering Frond** a Denalan, al Lake Al''Ameth'
+  - id: te162
+    k: T
+    en: '**The Sprouted Fronds** at the Sprouted Frond beside him @(60.7,68.6)'
+    it: '**The Sprouted Fronds** alla Sprouted Frond accanto a lui @(60.7,68.6)'
+  - id: te163
+    k: D
+    en: '**The Great Tree Provides**: a Dewy Lasher Frond from the Lasher Sproutlings around Denalan'
+    it: '**The Great Tree Provides**: una Dewy Lasher Frond dai Lasher Sproutling intorno a Denalan'
+  - id: te164
+    k: D
+    en: '**Ursal the Mauler**: kill Ursal, in the far south of the island past the Pools of Arlithrien. Gnarlpine of 9–11 crowd his camp: clear them one by one first.'
+    it: '**Ursal the Mauler**: uccidi Ursal, nell''estremo sud dell''isola oltre le Pools of Arlithrien. Il suo campo è pieno di Gnarlpine di 9–11: ripuliscili uno alla volta prima.'
+  - id: te165
+    k: T
+    en: '**Ursal the Mauler** to Athridas Bearmantle'
+    it: '**Ursal the Mauler** ad Athridas Bearmantle'
+  - id: te166
+    k: T
+    en: '**The Great Tree Provides** to Byancie'
+    it: '**The Great Tree Provides** a Byancie'
+  - id: te167
+    k: A
+    en: '**Easing Suffering** from Byancie'
+    it: '**Easing Suffering** da Byancie'
+  - id: te168
+    k: T
+    en: '**Easing Suffering** to Sentinel Eralya Leafshadow, on the road north-west towards Darnassus @(37.5,36.8)'
+    it: '**Easing Suffering** a Sentinel Eralya Leafshadow, sulla strada verso nord-ovest per Darnassus @(37.5,36.8)'
+- title: {en: 7 · Darnassus and Rut'theran Village (12), it: 7 · Darnassus e Rut'theran Village (12)}
+  steps:
+  - id: te169
+    k: G
+    en: into Darnassus through the gate
+    it: entra a Darnassus dalla porta
+  - id: te262
+    k: T
+    class: [warrior]
+    en: '**Elanaria** to Elanaria, on the Warrior''s Terrace @(57.3,34.6|Darnassus)'
+    it: '**Elanaria** a Elanaria, sul Warrior''s Terrace @(57.3,34.6|Darnassus)'
+  - id: te263
+    k: A
+    class: [warrior]
+    en: '**Vorlus Vilehoof** from Elanaria'
+    it: '**Vorlus Vilehoof** da Elanaria'
+  - id: te264
+    k: G
+    class: [warrior]
+    en: back out of the city gate and east along the road to Ban'ethil Hollow
+    it: esci di nuovo dal cancello della città e vai a est lungo la strada fino a Ban'ethil Hollow
+  - id: te265
+    k: D
+    class: [warrior]
+    en: '**Vorlus Vilehoof**: kill him south of the road by Ban''ethil Hollow and take the Horn of Vorlus @(47.2,63.6)'
+    it: '**Vorlus Vilehoof**: uccidilo a sud della strada vicino a Ban''ethil Hollow e prendi l''Horn of Vorlus @(47.2,63.6)'
+  - id: te266
+    k: G
+    class: [warrior]
+    en: back into Darnassus through the gate
+    it: rientra a Darnassus dal cancello
+  - id: te267
+    k: T
+    class: [warrior]
+    en: '**Vorlus Vilehoof** to Elanaria @(57.3,34.6|Darnassus): you learn Defensive Stance'
+    it: '**Vorlus Vilehoof** a Elanaria @(57.3,34.6|Darnassus): impari Defensive Stance'
+  - id: te268
+    k: TR
+    class: [warrior]
+    en: Overpower, Shield Bash and Battle Shout (Rank 2) at 12 from the warrior trainers beside Elanaria @(58.7,34.9|Darnassus)
+    it: Overpower, Shield Bash e Battle Shout (Rank 2) al 12 dai warrior trainer accanto a Elanaria @(58.7,34.9|Darnassus)
+  - id: te170
+    k: A
+    en: '**Nessa Shadowsong** from Mydrannul, on the Craftsmen''s Terrace just inside the city @(70.7,45.4|Darnassus)'
+    it: '**Nessa Shadowsong** da Mydrannul, sulla Craftsmen''s Terrace appena dentro la città @(70.7,45.4|Darnassus)'
+  - id: te171
+    k: D
+    en: '**Eyes of the Sentinels**: use the Lunar Pendant at the inn on the Craftsmen''s Terrace @(66.5,15.4|Darnassus)'
+    it: '**Eyes of the Sentinels**: usa il Lunar Pendant alla locanda della Craftsmen''s Terrace @(66.5,15.4|Darnassus)'
+  - id: te172
+    k: T
+    en: '**Crown of the Earth** and **Teldrassil** to Arch Druid Fandral Staghelm, in the Cenarion Enclave @(34.8,9.3|Darnassus)'
+    it: '**Crown of the Earth** e **Teldrassil** ad Arch Druid Fandral Staghelm, nel Cenarion Enclave @(34.8,9.3|Darnassus)'
+  - id: te173
+    k: A
+    en: '**Grove of the Ancients** and the next **Crown of the Earth** from Arch Druid Fandral Staghelm. Grove of the Ancients is a Darkshore quest: you can abandon it.'
+    it: '**Grove of the Ancients** e la **Crown of the Earth** successiva da Arch Druid Fandral Staghelm. Grove of the Ancients è una quest di Darkshore: puoi abbandonarla.'
+  - id: te174
+    k: T
+    class: [hunter]
+    en: '**Training the Beast** to Jocaste, in the Cenarion Enclave: you learn Beast Training @(40.4,8.5|Darnassus)'
+    it: '**Training the Beast** a Jocaste, nel Cenarion Enclave: impari Beast Training @(40.4,8.5|Darnassus)'
+  - id: te175
+    k: TR
+    class: [hunter]
+    en: the level 12 spells, if you didn't train them in Dolanaar, from Jeen'ra Nightrunner in the Cenarion Enclave @(39.7,5.4|Darnassus)
+    it: le spell del livello 12, se non le hai prese a Dolanaar, da Jeen'ra Nightrunner nel Cenarion Enclave @(39.7,5.4|Darnassus)
+  - id: te269
+    k: TR
+    class: [rogue]
+    en: Kick, Parry and Backstab (Rank 2) at 12 from Erion Shadewhisper, near the Cenarion Enclave @(34.5,25.9|Darnassus)
+    it: Kick, Parry e Backstab (Rank 2) al 12 da Erion Shadewhisper, vicino al Cenarion Enclave @(34.5,25.9|Darnassus)
+  - id: te234
+    k: TR
+    class: [druid]
+    en: Enrage, Regrowth and Revive at 12 from Denatharion, upstairs in the druids' building of the Cenarion Enclave @(34.8,7.3|Darnassus)
+    it: Enrage, Regrowth e Revive al 12 da Denatharion, al piano di sopra dell'edificio dei druidi nel Cenarion Enclave @(34.8,7.3|Darnassus)
+  - id: te235
+    k: T
+    class: [druid]
+    en: '**Heeding the Call** to Mathrengyl Bearwalker, beside him @(35.4,8.4|Darnassus)'
+    it: '**Heeding the Call** a Mathrengyl Bearwalker, accanto a lui @(35.4,8.4|Darnassus)'
+  - id: te236
+    k: A
+    class: [druid]
+    en: '**Moonglade** from Mathrengyl Bearwalker: he teaches you Teleport: Moonglade, in the Balance tab of your spellbook. You use it at Auberdine.'
+    it: '**Moonglade** da Mathrengyl Bearwalker: ti insegna Teleport: Moonglade, nella scheda Balance dello spellbook. La usi ad Auberdine.'
+  - id: te176
+    k: D
+    en: '**Eyes of the Sentinels**: use the Lunar Pendant at the tunnel mouth below the Cenarion Enclave, on the way south @(33.4,16.8|Darnassus)'
+    it: '**Eyes of the Sentinels**: usa il Lunar Pendant all''imbocco del tunnel sotto il Cenarion Enclave, andando verso sud @(33.4,16.8|Darnassus)'
+  - id: te177
+    k: T
+    en: '**Tumors** to Rellian Greenspyre'
+    it: '**Tumors** a Rellian Greenspyre'
+  - id: te178
+    k: T
+    en: '**Crown of the Earth** to Lariia, in the Temple of the Moon @(40.3,88.7|Darnassus)'
+    it: '**Crown of the Earth** a Lariia, nel Temple of the Moon @(40.3,88.7|Darnassus)'
+  - id: te179
+    k: A
+    en: the last **Crown of the Earth** from Lariia
+    it: l'ultima **Crown of the Earth** da Lariia
+  - id: te180
+    k: T
+    en: '**Crown of the Earth** to Tyrande Whisperwind, above Lariia @(39.1,81.6|Darnassus)'
+    it: '**Crown of the Earth** a Tyrande Whisperwind, sopra Lariia @(39.1,81.6|Darnassus)'
+  - id: te181
+    k: T
+    en: '**Tears of the Moon** to Priestess A''moora'
+    it: '**Tears of the Moon** a Priestess A''moora'
+  - id: te182
+    k: A
+    en: '**Sathrah''s Sacrifice** from Priestess A''moora'
+    it: '**Sathrah''s Sacrifice** da Priestess A''moora'
+  - id: te183
+    k: D
+    en: '**Sathrah''s Sacrifice**: use it standing in the temple''s central fountain @(39.2,85.6|Darnassus)'
+    it: '**Sathrah''s Sacrifice**: usalo stando nella fontana centrale del tempio @(39.2,85.6|Darnassus)'
+  - id: te184
+    k: T
+    en: '**Sathrah''s Sacrifice** to Priestess A''moora'
+    it: '**Sathrah''s Sacrifice** a Priestess A''moora'
+  - id: te270
+    k: T
+    class: [priest]
+    en: '**Returning Home** to Priestess Alathea, in the Temple of the Moon @(39.5,81.2|Darnassus): you learn Starshards'
+    it: '**Returning Home** a Priestess Alathea, nel Temple of the Moon @(39.5,81.2|Darnassus): impari Starshards'
+  - id: te271
+    k: TR
+    class: [priest]
+    en: Inner Fire at 12 from the priest trainers beside her
+    it: Inner Fire al 12 dai priest trainer accanto a lei
+  - id: te185
+    k: T
+    en: '**Eyes of the Sentinels** to Sentinel Dalia Sunblade'
+    it: '**Eyes of the Sentinels** a Sentinel Dalia Sunblade'
+  - id: te186
+    k: D
+    class: [hunter]
+    en: 'learn Staves from Ilyenia Moonfire on the Warrior''s Terrace, 10 silver: a two-handed staff carries the most stats while you level @(57.6,46.7|Darnassus)'
+    it: 'impara Staves da Ilyenia Moonfire sulla Warrior''s Terrace, 10 silver: un bastone a due mani porta più statistiche mentre sali di livello @(57.6,46.7|Darnassus)'
+  - id: te187
+    k: G
+    en: take the portal in the west of the city down to Rut'theran Village @(29.1,41.2|Darnassus)
+    it: prendi il portale nella parte ovest della città per scendere a Rut'theran Village @(29.1,41.2|Darnassus)
+  - id: te188
+    k: T
+    en: '**Nessa Shadowsong** to Nessa Shadowsong, on the dock @(56.3,92.4)'
+    it: '**Nessa Shadowsong** a Nessa Shadowsong, sul molo @(56.3,92.4)'
+  - id: te189
+    k: A
+    en: '**The Bounty of Teldrassil** from Nessa Shadowsong'
+    it: '**The Bounty of Teldrassil** da Nessa Shadowsong'
+  - id: te190
+    k: D
+    en: learn the Rut'theran Village flight path from Vesprystus @(58.4,94.0)
+    it: impara il flight path di Rut'theran Village da Vesprystus @(58.4,94.0)
+  - id: te191
+    k: T
+    en: '**The Bounty of Teldrassil** to Vesprystus'
+    it: '**The Bounty of Teldrassil** a Vesprystus'
+  - id: te192
+    k: A
+    en: '**Flight to Auberdine** from Vesprystus'
+    it: '**Flight to Auberdine** da Vesprystus'
+  - id: te193
+    k: G
+    en: 'talk to Vesprystus again and fly to Auberdine: the flight is free with the quest'
+    it: 'parla di nuovo con Vesprystus e vola ad Auberdine: con la quest il volo è gratis'
+- title: {en: 8 · To the Eastern Kingdoms (12), it: 8 · Verso gli Eastern Kingdoms (12)}
+  steps:
+  - id: te194
+    k: T
+    en: '**Flight to Auberdine** to Laird, at his fish stall north of the flight master @(36.8,44.3|Darkshore)'
+    it: '**Flight to Auberdine** a Laird, al suo banco del pesce a nord del flight master @(36.8,44.3|Darkshore)'
+  - id: te195
+    k: A
+    en: '**Return to Nessa** from Laird'
+    it: '**Return to Nessa** da Laird'
+  - id: te196
+    k: D
+    en: learn the Auberdine flight path from Caylais Moonfeather, where you land @(36.3,45.6|Darkshore)
+    it: impara il flight path di Auberdine da Caylais Moonfeather, dove atterri @(36.3,45.6|Darkshore)
+  - id: te211
+    k: G
+    class: [druid]
+    en: 'cast Teleport: Moonglade. You land in Nighthaven, beside Dendrite Starblaze''s building.'
+    it: 'lancia Teleport: Moonglade. Atterri a Nighthaven, accanto all''edificio di Dendrite Starblaze.'
+  - id: te212
+    k: T
+    class: [druid]
+    en: '**Moonglade** to Dendrite Starblaze, upstairs in the building @(56.2,30.6|Moonglade)'
+    it: '**Moonglade** a Dendrite Starblaze, al piano di sopra dell''edificio @(56.2,30.6|Moonglade)'
+  - id: te213
+    k: A
+    class: [druid]
+    en: '**Great Bear Spirit** from Dendrite Starblaze'
+    it: '**Great Bear Spirit** da Dendrite Starblaze'
+  - id: te214
+    k: D
+    class: [druid]
+    en: '**Great Bear Spirit**: speak to the spirit in the woods north-west of Nighthaven and go through all of its words @(39.1,27.5|Moonglade)'
+    it: '**Great Bear Spirit**: parla con lo spirito nel bosco a nord-ovest di Nighthaven e ascolta tutte le sue parole @(39.1,27.5|Moonglade)'
+  - id: te215
+    k: T
+    class: [druid]
+    en: '**Great Bear Spirit** to Dendrite Starblaze @(56.2,30.6|Moonglade)'
+    it: '**Great Bear Spirit** a Dendrite Starblaze @(56.2,30.6|Moonglade)'
+  - id: te216
+    k: A
+    class: [druid]
+    en: '**Back to Darnassus** from Dendrite Starblaze'
+    it: '**Back to Darnassus** da Dendrite Starblaze'
+  - id: te217
+    k: D
+    class: [druid]
+    en: 'learn the Moonglade flight path from Sindrayl, south of the lake: you need it for your later trips @(48.1,67.3|Moonglade)'
+    it: 'impara il flight path di Moonglade da Sindrayl, a sud del lago: ti serve per i viaggi successivi @(48.1,67.3|Moonglade)'
+  - id: te218
+    k: G
+    class: [druid]
+    en: 'Silva Fil''naveth, in the middle of Nighthaven, flies druids straight to Rut''theran Village from her talk window: no flight path needed @(44.2,45.2|Moonglade)'
+    it: 'Silva Fil''naveth, al centro di Nighthaven, porta i druidi dritti a Rut''theran Village dalla sua finestra di dialogo: non serve un flight path @(44.2,45.2|Moonglade)'
+  - id: te197
+    k: G
+    class: [hunter, warrior, rogue, priest]
+    en: fly back to Rut'theran Village
+    it: torna in volo a Rut'theran Village
+  - id: te198
+    k: T
+    en: '**Return to Nessa** to Nessa Shadowsong, on the dock: 1,050 XP for two short flights'
+    it: '**Return to Nessa** a Nessa Shadowsong, sul molo: 1.050 XP per due voli brevi'
+  - id: te219
+    k: G
+    class: [druid]
+    en: take the portal up to Darnassus
+    it: prendi il portale per salire a Darnassus
+  - id: te220
+    k: T
+    class: [druid]
+    en: '**Back to Darnassus** to Mathrengyl Bearwalker @(35.4,8.4|Darnassus)'
+    it: '**Back to Darnassus** a Mathrengyl Bearwalker @(35.4,8.4|Darnassus)'
+  - id: te221
+    k: A
+    class: [druid]
+    en: '**Body and Heart** from Mathrengyl Bearwalker'
+    it: '**Body and Heart** da Mathrengyl Bearwalker'
+  - id: te222
+    k: G
+    class: [druid]
+    en: portal down to Rut'theran Village and fly to Auberdine
+    it: scendi con il portale a Rut'theran Village e vola ad Auberdine
+  - id: te223
+    k: D
+    class: [druid]
+    en: '**Body and Heart**: the Moonkin Stone is inside the nearest moonkin cave east of Auberdine, where the Auberdine road meets the main road. Use the Cenarion Moondust beside it, defeat Lunaclaw (12–13) and talk to her spirit. @(43.5,46.0|Darkshore)'
+    it: '**Body and Heart**: la Moonkin Stone è nella grotta dei moonkin più vicina a est di Auberdine, dove la strada di Auberdine incontra quella principale. Usa la Cenarion Moondust accanto alla pietra, sconfiggi Lunaclaw (12–13) e parla con il suo spirito. @(43.5,46.0|Darkshore)'
+  - id: te224
+    k: G
+    class: [druid]
+    en: fly back to Rut'theran Village and take the portal up to Darnassus
+    it: torna in volo a Rut'theran Village e prendi il portale per Darnassus
+  - id: te225
+    k: T
+    class: [druid]
+    en: '**Body and Heart** to Mathrengyl Bearwalker: Bear Form, Growl and Maul @(35.4,8.4|Darnassus)'
+    it: '**Body and Heart** a Mathrengyl Bearwalker: Bear Form, Growl e Maul @(35.4,8.4|Darnassus)'
+  - id: te226
+    k: G
+    class: [druid]
+    en: portal down to Rut'theran Village and fly to Auberdine
+    it: scendi con il portale a Rut'theran Village e vola ad Auberdine
+  - id: te199
+    k: G
+    class: [hunter, warrior, rogue, priest]
+    en: fly to Auberdine
+    it: vola ad Auberdine
+  - id: te200
+    k: G
+    en: take the boat to Stormwind Harbor, at the end of the long pier west of Auberdine @(30.8,40.9|Darkshore)
+    it: prendi la nave per Stormwind Harbor, in fondo al lungo pontile a ovest di Auberdine @(30.8,40.9|Darkshore)
+  - k: N
+    en: 'Two boats leave from Auberdine''s piers: this one goes to Stormwind Harbor. The other one goes to Menethil Harbor.'
+    it: 'Dai pontili di Auberdine partono due navi: questa va a Stormwind Harbor. L''altra va a Menethil Harbor.'
+  - id: te201
+    k: A
+    en: '**Philmor''s Favor** from Manifest Clerk Philmor, on the harbor where you land @(30.5,28.8|Stormwind City). It is new in Forever.'
+    it: '**Philmor''s Favor** da Manifest Clerk Philmor, sul porto dove sbarchi @(30.5,28.8|Stormwind City). È nuova in Forever.'
+  - id: te202
+    k: D
+    en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City)
+    it: impara il flight path di Stormwind da Dungar Longdrink, al Gryphon Roost accanto al Trade District @(71.0,72.5|Stormwind City)
+  - id: te203
+    k: T
+    en: '**Philmor''s Favor** to Elaine Trias, in her cheese shop beside the flight master'
+    it: '**Philmor''s Favor** a Elaine Trias, nel suo negozio di formaggi accanto al flight master'
+  - id: te204
+    k: A
+    en: '**Gatehouse Goods** from Elaine Trias'
+    it: '**Gatehouse Goods** da Elaine Trias'
+  - id: te205
+    k: D
+    en: '**Gatehouse Goods**: leave the shipment at the Gatehouse Door, up the stairs in her shop'
+    it: '**Gatehouse Goods**: lascia la spedizione alla Gatehouse Door, su per le scale del suo negozio'
+  - id: te206
+    k: T
+    en: '**Gatehouse Goods** to Elaine Trias'
+    it: '**Gatehouse Goods** a Elaine Trias'
+  - id: te207
+    k: G
+    en: take the Deeprun Tram from the Dwarven District to Ironforge
+    it: prendi il Deeprun Tram dal Dwarven District per Ironforge
+  - id: te208
+    k: D
+    en: learn the Ironforge flight path from Gryth Thurden, in the Great Forge @(55.5,47.7|Ironforge)
+    it: impara il flight path di Ironforge da Gryth Thurden, nella Great Forge @(55.5,47.7|Ironforge)
+  - id: te209
+    k: TR
+    class: [hunter]
+    en: your new spells from Olmin Burningbeard in the Hall of Arms, if you have any @(70.9,83.6|Ironforge)
+    it: le tue nuove spell da Olmin Burningbeard nella Hall of Arms, se ne hai @(70.9,83.6|Ironforge)
+  - id: te210
+    k: G
+    en: leave Ironforge by the front gate and follow the road east through Dun Morogh, past Kharanos and through the South Gate Pass, into Loch Modan
+    it: esci da Ironforge dalla porta principale e segui la strada verso est attraverso Dun Morogh, oltre Kharanos e per il South Gate Pass, fino a Loch Modan

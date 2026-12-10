@@ -1,0 +1,324 @@
+# loch-modan-2: Loch Modan II
+# Format: guide/README.md
+
+title: Loch Modan II
+zone: Loch Modan
+levels: 19–20
+sections:
+- title: {en: 1 · Thelsamar and the loch (19), it: 1 · Thelsamar e il lago (19)}
+  steps:
+  - id: l2001
+    k: G
+    en: fly from Ironforge to Thelsamar
+    it: vola da Ironforge a Thelsamar
+  - id: l2002
+    k: A
+    en: '**Mercenaries** from Magistrate Bluntnose, only if you have a group for the Mo''grosh ogres @(34.7,43.2)'
+    it: '**Mercenaries** da Magistrate Bluntnose, solo se hai un gruppo per gli ogre Mo''grosh @(34.7,43.2)'
+  - id: l2029
+    k: A
+    en: '**WANTED: Chok''sul** from the poster in Thelsamar, only with your group @(37.2,46.5)'
+    it: '**WANTED: Chok''sul** dal cartello a Thelsamar, solo con il tuo gruppo @(37.2,46.5)'
+  - id: l2037
+    k: A
+    en: '**Ingredients for the Forge** from Morhan Coppertongue, only if you have 10 Bronze Bars: they need Mining 65 to smelt, or the Auction House @(34.0,46.6)'
+    it: '**Ingredients for the Forge** da Morhan Coppertongue, solo se hai 10 Bronze Bar: per fonderle serve Mining 65, altrimenti l''Auction House @(34.0,46.6)'
+  - id: l2038
+    k: T
+    en: '**Ingredients for the Forge** to Morhan Coppertongue: 2,450 XP and 10 Tin Bars'
+    it: '**Ingredients for the Forge** a Morhan Coppertongue: 2.450 XP e 10 Tin Bar'
+  - id: l2003
+    k: A
+    en: '**Silver of the Waves**: swim to the bottom of the loch, east of Thelsamar, and open the Discarded Fishing Toolbox @(48.0,39.8). You get the Monogrammed Silver Hair Clip.'
+    it: '**Silver of the Waves**: nuota fino al fondo del lago, a est di Thelsamar, e apri il Discarded Fishing Toolbox @(48.0,39.8). Ricevi il Monogrammed Silver Hair Clip.'
+  - k: N
+    en: Stay clear of the Young Threshadons (19–20) while you dive.
+    it: Stai lontano dagli Young Threshadon (19–20) mentre sei sott'acqua.
+  - id: l2004
+    k: T
+    en: '**Silver of the Waves** to Khara Deepwater, the fishing supplies vendor on the shore north of Thelsamar @(39.5,39.2). Reward: Repurposed Hair Band, cloth wrists with 2 Intellect and 2 Spirit.'
+    it: '**Silver of the Waves** a Khara Deepwater, la venditrice di articoli da pesca sulla riva a nord di Thelsamar @(39.5,39.2). Reward: Repurposed Hair Band, cloth wrists con 2 Intellect e 2 Spirit.'
+- title: 2 · Stonewrought Dam (19)
+  steps:
+  - id: l2005
+    k: G
+    en: north to Stonewrought Dam
+    it: a nord fino alla Stonewrought Dam
+  - id: l2006
+    k: A
+    en: '**A Dark Threat Looms** from Chief Engineer Hinderweir VII, under the tent in the middle of the dam @(46.0,13.6)'
+    it: '**A Dark Threat Looms** da Chief Engineer Hinderweir VII, sotto la tenda al centro della diga @(46.0,13.6)'
+  - id: l2007
+    k: D
+    en: '**A Dark Threat Looms**: search the Suspicious Barrel at the eastern ramp of the dam @(56.1,13.2)'
+    it: '**A Dark Threat Looms**: ispeziona il Suspicious Barrel alla rampa est della diga @(56.1,13.2)'
+  - k: N
+    en: Two Dark Iron Sappers (17) guard the barrel, and Dark Iron Insurgents (18–19) camp just east. Pull the sappers one at a time and stay out of the camp.
+    it: Due Dark Iron Sapper (17) fanno la guardia al barile, e i Dark Iron Insurgent (18–19) sono accampati subito a est. Tira i sapper uno alla volta e resta fuori dal campo.
+  - id: l2008
+    k: A
+    en: the next **A Dark Threat Looms** from the barrel
+    it: la **A Dark Threat Looms** successiva dal barile
+  - id: l2009
+    k: T
+    en: '**A Dark Threat Looms** to Chief Engineer Hinderweir VII'
+    it: '**A Dark Threat Looms** a Chief Engineer Hinderweir VII'
+  - id: l2010
+    k: A
+    en: 'the next **A Dark Threat Looms** from Hinderweir: take the powder to Ashlan Stonesmirk in Dun Modr, in the Wetlands'
+    it: 'la **A Dark Threat Looms** successiva da Hinderweir: porta la polvere ad Ashlan Stonesmirk a Dun Modr, nelle Wetlands'
+  - k: N
+    en: The rest of the chain sends you to Dun Modr, needs a Mo'grosh Crystal that drops only from elite ogres, and ends with two melee weapons. Unless you group for Mercenaries, you abandon it at the start of *Wetlands I*.
+    it: Il resto della chain ti manda a Dun Modr, richiede un Mo'grosh Crystal che droppa solo dagli ogre elite e finisce con due armi da mischia. Se non fai Mercenaries in gruppo, la abbandoni all'inizio di *Wetlands I*.
+  - id: l2011
+    k: D
+    en: '**Mercenaries**: with your group, 4 Mo''grosh Ogres, 4 Brutes and 4 Enforcers at the ogre camp northeast of the loch @(74.8,25.1). Brutes live only in the caves: hunt the two small caves and avoid the northeast one.'
+    it: '**Mercenaries**: con il gruppo, 4 Mo''grosh Ogre, 4 Brute e 4 Enforcer al campo degli ogre a nord-est del lago @(74.8,25.1). I Brute stanno solo nelle grotte: cacciate nelle due grotte piccole ed evitate quella a nord-est.'
+  - id: l2030
+    k: D
+    en: '**WANTED: Chok''sul**: with your group, kill Chok''sul, the ogre leader in the same camp, and take his head'
+    it: '**WANTED: Chok''sul**: con il tuo gruppo, uccidi Chok''sul, il capo degli ogre nello stesso campo, e prendi la sua testa'
+- title:
+    en: 3 · East shore and Ironband's Excavation (19–20)
+    it: 3 · Sponda est e Ironband's Excavation (19–20)
+    _flow: false
+  steps:
+  - id: l2012
+    k: G
+    en: south along the east shore to the Farstrider Lodge
+    it: a sud lungo la sponda est fino alla Farstrider Lodge
+  - id: l2013
+    k: A
+    en: '**A Hunter''s Challenge** from Daryl the Youngling @(83.5,65.4)'
+    it: '**A Hunter''s Challenge** da Daryl the Youngling @(83.5,65.4)'
+  - id: l2014
+    k: D
+    en: '**A Hunter''s Challenge**: 5 Elder Mountain Boars @(69.5,39.2)'
+    it: '**A Hunter''s Challenge**: 5 Elder Mountain Boar @(69.5,39.2)'
+  - k: N
+    en: 'You have 12 minutes, return included. The boars charge for 40–100 damage: shield before they reach you.'
+    it: 'Hai 12 minuti, ritorno compreso. I cinghiali caricano per 40–100 danni: metti lo shield prima che ti raggiungano.'
+  - id: l2015
+    k: T
+    en: '**A Hunter''s Challenge** to Daryl the Youngling'
+    it: '**A Hunter''s Challenge** a Daryl the Youngling'
+  - id: l2016
+    k: A
+    en: '**Vyrin''s Revenge** from Vyrin Swiftwind, only with a group @(81.7,64.1)'
+    it: '**Vyrin''s Revenge** da Vyrin Swiftwind, solo con il gruppo @(81.7,64.1)'
+  - id: l2017
+    k: G
+    en: Ironband's Excavation, southwest of the lodge
+    it: Ironband's Excavation, a sud-ovest della lodge
+  - id: l2018
+    k: A
+    en: '**Gathering Idols** from Magmar Fellhew @(64.9,66.7)'
+    it: '**Gathering Idols** da Magmar Fellhew @(64.9,66.7)'
+  - id: l2019
+    k: A
+    en: '**Excavation Tools** at the dig, east of Magmar. It is new in Forever.'
+    it: '**Excavation Tools** allo scavo, a est di Magmar. È nuova di Forever.'
+  - id: l2020
+    k: D
+    en: '**Excavation Tools**: collect the Excavation Tools at the dig @(69.8,65.0)'
+    it: '**Excavation Tools**: raccogli gli Excavation Tools allo scavo @(69.8,65.0)'
+  - id: l2021
+    k: D
+    en: '**Gathering Idols**: 8 Carved Stone Idols from the Stonesplinter Geomancers (17–18) and Berserk Troggs (19–20) at the dig @(70.4,62.8)'
+    it: '**Gathering Idols**: 8 Carved Stone Idol dagli Stonesplinter Geomancer (17–18) e dai Berserk Trogg (19–20) allo scavo @(70.4,62.8)'
+  - id: l2022
+    k: T
+    en: '**Gathering Idols** and **Excavation Tools** to Magmar Fellhew'
+    it: '**Gathering Idols** ed **Excavation Tools** a Magmar Fellhew'
+  - id: l2023
+    k: D
+    en: '**Vyrin''s Revenge**: with your group, kill Ol'' Sooty (20, elite) and take his head @(36.7,61.1). He often walks the trail below his cave.'
+    it: '**Vyrin''s Revenge**: con il gruppo, uccidi Ol'' Sooty (20, elite) e prendi la sua testa @(36.7,61.1). Spesso cammina sul sentiero sotto la sua grotta.'
+  - k: N
+    en: 'Ol'' Sooty is on the west side of the loch and both turn-ins are back at the Farstrider Lodge: the round trip is only worth it with a group.'
+    it: 'Ol'' Sooty è sul lato ovest del lago e le due consegne sono alla Farstrider Lodge: l''andata e ritorno conviene solo in gruppo.'
+  - id: l2024
+    k: T
+    en: '**Vyrin''s Revenge** to Daryl the Youngling'
+    it: '**Vyrin''s Revenge** a Daryl the Youngling'
+  - id: l2031
+    k: A
+    en: the second **Vyrin's Revenge** from Daryl the Youngling
+    it: la seconda **Vyrin's Revenge** da Daryl the Youngling
+  - id: l2032
+    k: T
+    en: '**Vyrin''s Revenge** to Vyrin Swiftwind'
+    it: '**Vyrin''s Revenge** a Vyrin Swiftwind'
+  - id: l2025
+    k: D
+    en: '**In Defense of the King''s Lands**: if you left Grawmug, Gnasher and Brawler in Loch Modan I, at 19 you can do them now @(34.7,90.6)'
+    it: '**In Defense of the King''s Lands**: se in Loch Modan I hai lasciato Grawmug, Gnasher e Brawler, al 19 puoi farli ora @(34.7,90.6)'
+  - id: l2026
+    k: T
+    en: '**In Defense of the King''s Lands** to Captain Rugelfuss'
+    it: '**In Defense of the King''s Lands** a Captain Rugelfuss'
+  - id: l2027
+    k: T
+    en: '**Mercenaries** and **WANTED: Chok''sul** to Magistrate Bluntnose'
+    it: '**Mercenaries** e **WANTED: Chok''sul** a Magistrate Bluntnose'
+- title: {en: 4 · Stormwind and on to Redridge (20), it: 4 · Stormwind e verso Redridge (20)}
+  steps:
+  - id: l2028
+    k: G
+    class: [priest, hunter, rogue, druid]
+    en: fly from Thelsamar to Stormwind
+    it: vola da Thelsamar a Stormwind
+  - id: l2039
+    k: G
+    class: [warrior, shaman, mage, warlock, paladin]
+    en: fly from Thelsamar to Ironforge
+    it: vola da Thelsamar a Ironforge
+  - id: l2040
+    k: TR
+    class: [warrior]
+    en: at level 20 Kelv Sternhammer in the Hall of Arms teaches Victory Rush, Slam, Cleave, Retaliation and Rend (Rank 3). Spend your 20th talent point. @(70.3,90.6|Ironforge)
+    it: al livello 20 Kelv Sternhammer nella Hall of Arms insegna Victory Rush, Slam, Cleave, Retaliation e Rend (Rank 3). Spendi il punto talento del 20. @(70.3,90.6|Ironforge)
+  - id: l2045
+    k: TR
+    class: [shaman]
+    en: at level 20 Eldrun Stormbreaker in the Forlorn Cavern teaches Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall and Call of the Elements. Spend your 20th talent point. @(47.1,13.8|Ironforge)
+    it: al livello 20 Eldrun Stormbreaker nella Forlorn Cavern insegna Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall e Call of the Elements. Spendi il 20° punto talento. @(47.1,13.8|Ironforge)
+  - id: l2052
+    k: TR
+    class: [paladin]
+    en: Consecration, Exorcism, Flash of Light, Voice of Truth and Blessing of Kings at 20; plus your other 20 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Consecration, Exorcism, Flash of Light, Voice of Truth e Blessing of Kings al 20; più gli altri rank del 20, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: l2053
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Valor** from Tiza Battleforge, upstairs in the Hall of Mysteries: it sends you to Duthorian Rall in Stormwind, by the tram @(27.6,12.2|Ironforge)'
+    it: '**The Tome of Valor** da Tiza Battleforge, al piano di sopra della Hall of Mysteries: ti manda da Duthorian Rall a Stormwind, con il tram @(27.6,12.2|Ironforge)'
+  - id: l2051
+    k: TR
+    class: [warlock]
+    en: Curse of the Elements, Demon Armor, Ritual of Summoning and Rain of Fire at 20; plus your other 20 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Curse of the Elements, Demon Armor, Ritual of Summoning e Rain of Fire al 20; più gli altri rank del 20, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: l2049
+    k: TR
+    class: [mage]
+    en: Blink, Evocation, Mana Shield, Blizzard and Fire Ward at 20; plus your other 20 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Blink, Evocation, Mana Shield, Blizzard e Fire Ward al 20; più gli altri rank del 20, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: l2050
+    k: TR
+    class: [mage]
+    en: 'Teleport: Ironforge at 20 from Milstaff Stormeye, the portal trainer beside the mage trainers @(25.5,7.1|Ironforge)'
+    it: 'Teleport: Ironforge al 20 da Milstaff Stormeye, il portal trainer accanto ai mage trainer @(25.5,7.1|Ironforge)'
+  - id: l2046
+    k: A
+    class: [shaman]
+    en: '**Call of Water** from Eldrun Stormbreaker. It opens your Water Totem chain: Norric Lochthane takes it on the way to the Wetlands, in *Wetlands I*. Keep it.'
+    it: '**Call of Water** da Eldrun Stormbreaker. Apre la catena del Water Totem: la prende Norric Lochthane sulla strada per le Wetlands, in *Wetlands I*. Tienila.'
+  - id: l2041
+    k: A
+    class: [warrior]
+    en: '**Yorus Barleybrew** from Kelv Sternhammer. Yorus waits at the Lakeshire inn, where the route goes next.'
+    it: '**Yorus Barleybrew** da Kelv Sternhammer. Yorus ti aspetta nella locanda di Lakeshire, la prossima tappa del percorso.'
+  - id: l2042
+    k: G
+    class: [warrior, shaman, mage, warlock, paladin]
+    en: take the Deeprun Tram from Tinker Town to Stormwind
+    it: prendi il Deeprun Tram da Tinker Town per Stormwind
+  - id: l2056
+    k: A
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Valor** from Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City)'
+    it: '**The Tome of Valor** da Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City)'
+  - id: l2054
+    k: T
+    class: [paladin]
+    en: '**The Tome of Valor** to Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City): he hands you the Tome of Valor. Right-click it and give the quest straight back'
+    it: '**The Tome of Valor** a Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City): ti dà il Tome of Valor. Clic destro e riconsegnagli subito la quest'
+  - id: l2055
+    k: A
+    class: [paladin]
+    en: '**The Tome of Valor** from Duthorian Rall: Daphne Stilwell in Westfall, in *Westfall II*'
+    it: '**The Tome of Valor** da Duthorian Rall: Daphne Stilwell nel Westfall, in *Westfall II*'
+  - id: l2033
+    k: TR
+    class: [priest]
+    en: 'at level 20 the trainers in Stormwind Cathedral teach Flash Heal, Holy Fire, Devouring Plague and Fear Ward. Shackle Undead and Mind Soothe only matter in dungeons: skip them if you won''t run any, to save gold for the mount. Spend your 20th talent point.'
+    it: 'al 20 i trainer della Stormwind Cathedral insegnano Flash Heal, Holy Fire, Devouring Plague e Fear Ward. Shackle Undead e Mind Soothe servono solo nei dungeon: saltale se non ne farai, per risparmiare gold per la mount. Spendi il punto talento del 20.'
+  - id: l2043
+    k: TR
+    class: [hunter]
+    en: at level 20 Einris Brightspear in the Dwarven District teaches Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap and the new ranks of Arcane Shot and Mend Pet. Spend your 20th talent point. @(67.4,36.2|Stormwind City)
+    it: al livello 20 Einris Brightspear nel Dwarven District insegna Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap e i nuovi rank di Arcane Shot e Mend Pet. Spendi il 20° punto talento. @(67.4,36.2|Stormwind City)
+  - id: l2044
+    k: TR
+    class: [rogue]
+    en: at level 20 Osborne the Night Man in Old Town teaches Rupture and the new ranks of Stealth and Backstab. Spend your 20th talent point. Poisons come with a class quest in *Westfall II*. @(77.4,65.3|Stormwind City)
+    it: al livello 20 Osborne the Night Man a Old Town insegna Rupture e i nuovi rank di Stealth e Backstab. Spendi il 20° punto talento. I poison arrivano con una class quest in *Westfall II*. @(77.4,65.3|Stormwind City)
+  - id: l2047
+    k: TR
+    class: [druid]
+    en: at level 20 Sheldras Moontree teaches Starfire, Omen of Clarity, Shred and Rebirth, plus Faerie Fire and Hibernate if you missed them at 18. Cat Form comes from a quest, in *Redridge Mountains I*. Spend your 20th talent point. @(35.9,67.4|Stormwind City)
+    it: al livello 20 Sheldras Moontree insegna Starfire, Omen of Clarity, Shred e Rebirth, più Faerie Fire e Hibernate se li hai persi al 18. La Cat Form arriva da una quest, in *Redridge Mountains I*. Spendi il 20° punto talento. @(35.9,67.4|Stormwind City)
+  - id: l2034
+    k: D
+    en: 'only if you plan to run The Deadmines in *Westfall II*: buy 10 Rough Dynamite at the Auction House in the Trade District while you are here. They are for A Dynamite Plan, a Deadmines quest: its text says Coarse Dynamite, but the objective asks for Rough Dynamite.'
+    it: 'solo se pensi di fare i Deadmines in *Westfall II*: già che sei qui, compra 10 Rough Dynamite all''Auction House nel Trade District. Servono per A Dynamite Plan, una quest dei Deadmines: il testo dice Coarse Dynamite, ma l''obiettivo chiede Rough Dynamite.'
+  - id: l2035
+    k: A
+    class: [priest]
+    race: [gnome]
+    en: '**Contingency Plan** from the priest trainer in Stormwind Cathedral. You turn it in to High Priestess Mims in Ironforge when you pass through on the way to the Wetlands.'
+    it: '**Contingency Plan** dal priest trainer della Stormwind Cathedral. La consegni a High Priestess Mims a Ironforge quando ci passi andando verso le Wetlands.'
+  - id: l2048
+    k: A
+    class: [priest]
+    race: [dwarf]
+    en: '**A Lack of Fear** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City). You turn it in to High Priest Rohan in Ironforge when you pass through on the way to the Wetlands.'
+    it: '**A Lack of Fear** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City). La consegni a High Priest Rohan a Ironforge quando ci passi andando verso le Wetlands.'
+  - id: l2057
+    k: A
+    class: [priest]
+    race: [human]
+    en: '**Arcane Feedback** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City)'
+    it: '**Arcane Feedback** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City)'
+  - id: l2058
+    k: T
+    class: [priest]
+    race: [human]
+    en: '**Arcane Feedback** to High Priestess Laurena: you learn Feedback'
+    it: '**Arcane Feedback** a High Priestess Laurena: impari Feedback'
+  - id: l2036
+    k: G
+    en: leave Stormwind by the main gate and follow the road east through Elwynn Forest into Redridge Mountains, to Lakeshire
+    it: esci da Stormwind dal cancello principale e segui la strada verso est attraverso Elwynn Forest fino a Lakeshire, in Redridge Mountains
+  - id: l2059
+    k: G
+    class: [paladin]
+    race: [human]
+    en: 'on the way, past the Tower of Azora, take the path north to Stone Cairn Lake: Heroes'' Vigil is the island with the stone circle'
+    it: 'lungo la strada, dopo la Tower of Azora, prendi il sentiero a nord fino a Stone Cairn Lake: Heroes'' Vigil è l''isola con il cerchio di pietre'
+  - id: l2060
+    k: D
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity**: Henze Faulk lies dead on top of one of the mounds around the stone circle. Target him, use the Symbol of Life, then talk to him. @(72.6,51.4|Elwynn Forest)'
+    it: '**The Tome of Divinity**: Henze Faulk giace morto in cima a uno dei tumuli intorno al cerchio di pietre. Selezionalo, usa il Symbol of Life, poi parlagli. @(72.6,51.4|Elwynn Forest)'
+  - id: l2061
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Henze Faulk'
+    it: '**The Tome of Divinity** a Henze Faulk'
+  - id: l2062
+    k: A
+    class: [paladin]
+    race: [human]
+    en: 'the next **The Tome of Divinity** from Henze Faulk: the Defias Script'
+    it: 'la **The Tome of Divinity** successiva da Henze Faulk: il Defias Script'
+  - id: l2063
+    k: D
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity**: the Defias Script drops from the Defias Rogue Wizards around the big stone tablet east of Henze, about one in two. Keep it for Gazin, on your next Stormwind stop in *Westfall II*. @(74.2,52.0|Elwynn Forest)'
+    it: '**The Tome of Divinity**: il Defias Script cade dai Defias Rogue Wizard intorno alla grande tavola di pietra a est di Henze, circa uno su due. Tienilo per Gazin, alla prossima tappa a Stormwind in *Westfall II*. @(74.2,52.0|Elwynn Forest)'

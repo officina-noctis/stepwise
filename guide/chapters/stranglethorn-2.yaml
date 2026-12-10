@@ -1,0 +1,277 @@
+# stranglethorn-2: Stranglethorn Vale II
+# Format: guide/README.md
+
+title: Stranglethorn Vale II
+zone: Stranglethorn Vale
+levels: 35–37
+sections:
+- title: 1 · Booty Bay (35)
+  steps:
+  - id: s2001
+    k: A
+    en: '**Singing Blue Shards** from Crank Fizzlebub, in the inn'
+    it: '**Singing Blue Shards** da Crank Fizzlebub, nella inn'
+  - id: s2002
+    k: A
+    en: '**Bloodscalp Ears** and **Hostile Takeover** from Kebok, in the inn'
+    it: '**Bloodscalp Ears** e **Hostile Takeover** da Kebok, nella inn'
+  - id: s2003
+    k: A
+    en: '**Supplies to Private Thorsen** from Krazek, on the top floor of the inn @(26.9,77.2)'
+    it: '**Supplies to Private Thorsen** da Krazek, all''ultimo piano della inn @(26.9,77.2)'
+  - id: s2004
+    k: A
+    en: '**The Haunted Isle** from Krazek'
+    it: '**The Haunted Isle** da Krazek'
+  - id: s2005
+    k: T
+    en: '**The Haunted Isle** to Baron Revilgaz, on the balcony at the top of the inn @(27.2,76.9)'
+    it: '**The Haunted Isle** a Baron Revilgaz, sul balcone in cima alla inn @(27.2,76.9)'
+  - id: s2006
+    k: A
+    en: '**The Stone of the Tides** from Baron Revilgaz'
+    it: '**The Stone of the Tides** da Baron Revilgaz'
+  - id: s2007
+    k: A
+    en: '**Supply and Demand** from Drizzlik in Tan-Your-Hide Leatherworks, down the ramp from the flight master'
+    it: '**Supply and Demand** da Drizzlik nella Tan-Your-Hide Leatherworks, giù per la rampa dal flight master'
+- title: {en: 2 · Lake Nazferiti and Nesingwary (35–36), it: 2 · Lake Nazferiti e Nesingwary (35–36)}
+  steps:
+  - id: s2008
+    k: D
+    en: '**Panther Mastery**: 10 Shadowmaw Panthers around @(48.0,21.0)'
+    it: '**Panther Mastery**: 10 Shadowmaw Panther intorno a @(48.0,21.0)'
+  - id: s2009
+    k: D
+    en: '**Hostile Takeover**: 8 Tumbled Crystals from the Venture Co. Geologists at the Venture Co. Base Camp on Lake Nazferiti @(43.0,18.0)'
+    it: '**Hostile Takeover**: 8 Tumbled Crystal dai Venture Co. Geologist al Venture Co. Base Camp sul Lake Nazferiti @(43.0,18.0)'
+  - id: s2010
+    k: D
+    en: '**Raptor Mastery**: 10 Lashtail Raptors around @(37.0,22.0)'
+    it: '**Raptor Mastery**: 10 Lashtail Raptor intorno a @(37.0,22.0)'
+  - id: s2011
+    k: D
+    en: '**Tiger Mastery**: 10 Elder Stranglethorn Tigers around @(33.0,18.0)'
+    it: '**Tiger Mastery**: 10 Elder Stranglethorn Tiger intorno a @(33.0,18.0)'
+  - id: s2012
+    k: D
+    en: '**Supply and Demand**: 2 Large River Crocolisk Skins from the River Crocolisks near Nesingwary''s Expedition'
+    it: '**Supply and Demand**: 2 Large River Crocolisk Skin dai River Crocolisk vicino a Nesingwary''s Expedition'
+  - id: s2013
+    k: T
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery** at Nesingwary''s Expedition @(35.6,10.6)'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery** a Nesingwary''s Expedition @(35.6,10.6)'
+  - id: s2014
+    k: A
+    en: the next **Tiger Mastery**, the next **Panther Mastery** and the next **Raptor Mastery**
+    it: la successiva **Tiger Mastery**, la successiva **Panther Mastery** e la successiva **Raptor Mastery**
+  - id: s2015
+    k: D
+    en: '**Tiger Mastery**: the Paw of Sin''Dall, from Sin''Dall on the hilltop to the south @(32.0,17.0)'
+    it: '**Tiger Mastery**: la Paw of Sin''Dall, da Sin''Dall in cima alla collina a sud @(32.0,17.0)'
+  - id: s2016
+    k: T
+    en: '**Tiger Mastery** at Nesingwary''s Expedition'
+    it: '**Tiger Mastery** a Nesingwary''s Expedition'
+  - k: N
+    en: Keep the new Panther Mastery (Bhag'thera, elite) and Raptor Mastery for the third visit.
+    it: Tieni la nuova Panther Mastery (Bhag'thera, elite) e la Raptor Mastery per la terza visita.
+- title:
+    en: 3 · Private Thorsen, the Rebel Camp and the Kurzen cave (36)
+    it: 3 · Private Thorsen, il Rebel Camp e la grotta Kurzen (36)
+    _flow: false
+  steps:
+  - id: s2017
+    k: T
+    en: '**Supplies to Private Thorsen** to Private Thorsen in the Rebel Camp @(38.0,3.4)'
+    it: '**Supplies to Private Thorsen** a Private Thorsen nel Rebel Camp @(38.0,3.4)'
+  - id: s2018
+    k: A
+    en: '**Jungle Secrets** from Private Thorsen'
+    it: '**Jungle Secrets** da Private Thorsen'
+  - id: s2019
+    k: T
+    en: '**Jungle Secrets** to Lieutenant Doren @(38.0,3.0)'
+    it: '**Jungle Secrets** a Lieutenant Doren @(38.0,3.0)'
+  - id: s2020
+    k: A
+    en: '**Bookie Herod** from Lieutenant Doren'
+    it: '**Bookie Herod** da Lieutenant Doren'
+  - id: s2021
+    k: T
+    en: '**Return to Corporal Kaleb** to Corporal Kaleb, if you did Favor for Krazek: take the helm'
+    it: '**Return to Corporal Kaleb** a Corporal Kaleb, se hai fatto Favor for Krazek: prendi l''elmo'
+  - id: s2022
+    k: A
+    en: '**Special Forces** from Sergeant Yohwa'
+    it: '**Special Forces** da Sergeant Yohwa'
+  - id: s2023
+    k: T
+    en: '**Bookie Herod** at Bookie Herod''s Records, the book on the second floor of the building at the Kurzen camp @(43.7,9.4)'
+    it: '**Bookie Herod** ai Bookie Herod''s Records, il libro al secondo piano dell''edificio al campo Kurzen @(43.7,9.4)'
+  - id: s2024
+    k: A
+    en: '**The Hidden Key** from Bookie Herod''s Records'
+    it: '**The Hidden Key** dai Bookie Herod''s Records'
+  - id: s2025
+    k: D
+    en: '**Special Forces**: 6 Kurzen Headhunters and 10 Kurzen Commandos in the cave @(45.0,7.0)'
+    it: '**Special Forces**: 6 Kurzen Headhunter e 10 Kurzen Commando nella grotta @(45.0,7.0)'
+  - id: s2026
+    k: T
+    en: '**The Hidden Key** at Bookie Herod''s Strongbox, down one level in the cave @(49.6,7.6)'
+    it: '**The Hidden Key** al Bookie Herod''s Strongbox, un livello più in basso nella grotta @(49.6,7.6)'
+  - id: s2027
+    k: A
+    en: '**The Spy Revealed!** from Bookie Herod''s Strongbox'
+    it: '**The Spy Revealed!** dal Bookie Herod''s Strongbox'
+  - id: s2028
+    k: T
+    en: '**Special Forces** and **The Spy Revealed!** in the Rebel Camp, to Sergeant Yohwa and Lieutenant Doren'
+    it: '**Special Forces** e **The Spy Revealed!** nel Rebel Camp, a Sergeant Yohwa e a Lieutenant Doren'
+  - id: s2029
+    k: A
+    en: '**Patrol Schedules** from Lieutenant Doren'
+    it: '**Patrol Schedules** da Lieutenant Doren'
+  - id: s2030
+    k: T
+    en: '**Patrol Schedules** to Corporal Sethman, in the same camp @(37.7,3.4)'
+    it: '**Patrol Schedules** a Corporal Sethman, nello stesso campo @(37.7,3.4)'
+  - id: s2031
+    k: A
+    en: '**Report to Doren** from Corporal Sethman'
+    it: '**Report to Doren** da Corporal Sethman'
+  - id: s2032
+    k: T
+    en: '**Report to Doren** to Lieutenant Doren'
+    it: '**Report to Doren** a Lieutenant Doren'
+  - k: N
+    en: 'Doren then offers Colonel Kurzen: skip it, it''s elite.'
+    it: 'Doren poi offre Colonel Kurzen: saltala, è elite.'
+  - k: N
+    en: 'Forever adds Wendel Mathers, locked in a cage in the tower of the Kurzen camp @(44.2,8.0): freeing him takes the Compound Cage Key and a Kurzen Fighter''s Uniform, and his quests The Cook in the Cage and Returning to Port are worth 2,850 XP each. Sources don''t explain the steps yet: try it only if you find the key and the uniform.'
+    it: 'Forever aggiunge Wendel Mathers, chiuso in una gabbia nella torre del campo Kurzen @(44.2,8.0): per liberarlo servono la Compound Cage Key e una Kurzen Fighter''s Uniform, e le sue quest The Cook in the Cage e Returning to Port valgono 2.850 XP l''una. Le fonti non spiegano ancora i passaggi: provaci solo se trovi la chiave e l''uniforme.'
+- title:
+    en: 4 · Bloodscalp trolls, basilisks, the haunted island and the troll legends (36–37)
+    it: 4 · Troll Bloodscalp, basilischi, l'isola infestata e le leggende dei troll (36–37)
+    _flow: false
+  steps:
+  - id: s2033
+    k: D
+    en: '**Bloodscalp Ears**: 15 ears from the Bloodscalp trolls at the ruins @(29.0,19.0). Expect to clear the area two or three times.'
+    it: '**Bloodscalp Ears**: 15 orecchie dai troll Bloodscalp alle rovine @(29.0,19.0). Conta di ripulire la zona due o tre volte.'
+  - id: s2051
+    k: D
+    en: '**Kurzen''s Mystery**: the first legend, Moon Over the Vale, on the tablet in the same ruins @(29.5,19.1)'
+    it: '**Kurzen''s Mystery**: la prima leggenda, Moon Over the Vale, sulla tavola nelle stesse rovine @(29.5,19.1)'
+  - id: s2034
+    k: D
+    en: '**Singing Blue Shards**: 10 Singing Crystal Shards from the Crystal Spine Basilisks west of the river and above the shore'
+    it: '**Singing Blue Shards**: 10 Singing Crystal Shard dai Crystal Spine Basilisk a ovest del fiume e sopra la riva'
+  - id: s2052
+    k: D
+    en: '**Kurzen''s Mystery**: the second legend, Gri''lek the Wanderer, in the ruins to the southwest @(24.8,23.0)'
+    it: '**Kurzen''s Mystery**: la seconda leggenda, Gri''lek the Wanderer, nelle rovine a sud-ovest @(24.8,23.0)'
+  - id: s2035
+    k: D
+    en: '**The Stone of the Tides**: go to the small island off the coast and walk to its south end until the quest completes'
+    it: '**The Stone of the Tides**: vai sull''isoletta al largo della costa e cammina fino alla sua punta sud finché la quest si completa'
+  - k: N
+    en: The Thoroughly Scavenged Supplies in the zeppelin debris @(31.5,12.8) start Anything of Value, but only for the Horde.
+    it: I Thoroughly Scavenged Supplies tra i rottami dello zeppelin @(31.5,12.8) danno Anything of Value, ma solo all'Orda.
+  - id: s2045
+    k: A
+    en: '**Where''s the Key?** from Zimmix Sputterspark, the goblin held in the Ruins of Zul''Kunda @(23.4,12.7). It''s new in Forever.'
+    it: '**Where''s the Key?** da Zimmix Sputterspark, il goblin prigioniero nelle Ruins of Zul''Kunda @(23.4,12.7). È nuova di Forever.'
+  - id: s2046
+    k: D
+    en: '**Where''s the Key?**: the Primitive Key from the trolls in the Ruins of Zul''Kunda'
+    it: '**Where''s the Key?**: la Primitive Key dai troll delle Ruins of Zul''Kunda'
+  - id: s2053
+    k: D
+    en: '**Kurzen''s Mystery**: the last two legends in the Ruins of Zul''Kunda, Fall of Gurubashi @(22.9,12.0) and The Emperor''s Tomb @(24.7,8.9)'
+    it: '**Kurzen''s Mystery**: le ultime due leggende nelle Ruins of Zul''Kunda, Fall of Gurubashi @(22.9,12.0) e The Emperor''s Tomb @(24.7,8.9)'
+  - id: s2047
+    k: T
+    en: '**Where''s the Key?** to Zimmix Sputterspark'
+    it: '**Where''s the Key?** a Zimmix Sputterspark'
+  - id: s2048
+    k: A
+    en: '**Zimmix''s Great Escape** from Zimmix Sputterspark'
+    it: '**Zimmix''s Great Escape** da Zimmix Sputterspark'
+  - id: s2049
+    k: D
+    en: '**Zimmix''s Great Escape**: guard Zimmix while he walks out of the ruins. He stops just east of them @(26.8,11.4).'
+    it: '**Zimmix''s Great Escape**: fai la guardia a Zimmix mentre esce dalle rovine. Si ferma subito a est @(26.8,11.4).'
+  - id: s2054
+    k: G
+    en: walk east to the Rebel Camp @(38.0,3.3)
+    it: vai a est fino al Rebel Camp @(38.0,3.3)
+  - id: s2055
+    k: T
+    en: '**Kurzen''s Mystery** to Brother Nimetz @(37.8,3.4)'
+    it: '**Kurzen''s Mystery** a Brother Nimetz @(37.8,3.4)'
+  - id: s2056
+    k: A
+    en: '**Troll Witchery** from Brother Nimetz. Keep it for the third visit: the fetishes drop from the Skullsplitter trolls, which are 39–42.'
+    it: '**Troll Witchery** da Brother Nimetz. Tienila per la terza visita: i feticci li lasciano i troll Skullsplitter, che sono 39–42.'
+  - id: s2036
+    k: H
+    en: hearth to Booty Bay
+    it: hearthstone per Booty Bay
+- title: {en: 5 · Booty Bay turn-ins and out (37), it: 5 · Consegne a Booty Bay e partenza (37)}
+  steps:
+  - id: s2037
+    k: T
+    en: '**Singing Blue Shards** to Crank Fizzlebub'
+    it: '**Singing Blue Shards** a Crank Fizzlebub'
+  - k: N
+    en: 'Crank then offers Venture Company Mining: take it at the next visit.'
+    it: 'Crank poi offre Venture Company Mining: prendila alla prossima visita.'
+  - id: s2038
+    k: T
+    en: '**Bloodscalp Ears** and **Hostile Takeover** to Kebok'
+    it: '**Bloodscalp Ears** e **Hostile Takeover** a Kebok'
+  - id: s2039
+    k: T
+    en: '**The Stone of the Tides** to Baron Revilgaz @(27.2,76.9)'
+    it: '**The Stone of the Tides** a Baron Revilgaz @(27.2,76.9)'
+  - id: s2040
+    k: A
+    en: '**Water Elementals** from Baron Revilgaz: keep it for the third visit'
+    it: '**Water Elementals** da Baron Revilgaz: tienila per la terza visita'
+  - id: s2041
+    k: T
+    en: '**Supply and Demand** to Drizzlik'
+    it: '**Supply and Demand** a Drizzlik'
+  - id: s2042
+    k: A
+    en: '**Some Assembly Required** from Drizzlik: keep it for the third visit'
+    it: '**Some Assembly Required** da Drizzlik: tienila per la terza visita'
+  - id: s2050
+    k: T
+    en: '**Zimmix''s Great Escape** to Wharfmaster Lozgil, on the docks @(26.4,73.5)'
+    it: '**Zimmix''s Great Escape** a Wharfmaster Lozgil, sui moli @(26.4,73.5)'
+  - k: N
+    en: 'Lozgil then offers Twice Misplaced Trust (41), for the Riverglades: take it only if you''ll go there after 40.'
+    it: 'Lozgil poi offre Twice Misplaced Trust (41), per le Riverglades: prendila solo se ci andrai dopo il 40.'
+  - id: s2057
+    k: G
+    class: [druid]
+    en: fly from Booty Bay to Stormwind instead
+    it: vola invece da Booty Bay a Stormwind
+  - id: s2058
+    k: TR
+    class: [druid]
+    en: Frenzied Regeneration and Pounce at 36, and the 34 ranks, from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: Frenzied Regeneration e Pounce al 36, e i rank del 34, da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - id: s2059
+    k: G
+    class: [druid]
+    en: take the Deeprun Tram to Ironforge for *Alterac · Arathi Highlands*
+    it: prendi il Deeprun Tram per Ironforge per *Alterac · Arathi Highlands*
+  - id: s2043
+    k: G
+    class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
+    en: fly from Booty Bay to Ironforge
+    it: vola da Booty Bay a Ironforge

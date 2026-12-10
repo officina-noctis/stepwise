@@ -1,0 +1,327 @@
+# tanaris: Tanaris · Zul'Farrak and Darnassus
+# Format: guide/README.md
+
+title: Tanaris · Zul'Farrak and Darnassus
+zone: Tanaris
+levels: 46–48
+sections:
+- title: {en: '1 · Into Tanaris: Gadgetzan (46)', it: '1 · Ingresso a Tanaris: Gadgetzan (46)'}
+  steps:
+  - id: tn001
+    k: G
+    en: from Thalanaar, ride east through Thousand Needles to the Shimmering Flats, then south over the border into Tanaris and on to Gadgetzan @(51.6,26.8)
+    it: da Thalanaar vai a est attraverso Thousand Needles fino agli Shimmering Flats, poi a sud oltre il confine con Tanaris e fino a Gadgetzan @(51.6,26.8)
+  - id: tn002
+    k: D
+    en: learn the Gadgetzan flight path from Bera Stonehammer @(51.0,29.3)
+    it: impara il flight path di Gadgetzan da Bera Stonehammer @(51.0,29.3)
+  - id: tn003
+    k: H
+    en: set your hearthstone with Innkeeper Fizzgrimble @(52.5,27.9)
+    it: imposta la hearthstone da Innkeeper Fizzgrimble @(52.5,27.9)
+  - id: tn004
+    k: A
+    en: '**Gadgetzan Water Survey** from Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**Gadgetzan Water Survey** da Senior Surveyor Fizzledowser @(50.2,27.5)'
+  - id: tn005
+    k: A
+    en: '**Wastewander Justice** from Chief Engineer Bilgewhizzle, by the water tower @(52.5,28.5)'
+    it: '**Wastewander Justice** da Chief Engineer Bilgewhizzle, vicino alla torre dell''acqua @(52.5,28.5)'
+  - id: tn006
+    k: A
+    en: '**Water Pouch Bounty** from Spigot Operator Luglunket, next to him @(52.5,28.4)'
+    it: '**Water Pouch Bounty** da Spigot Operator Luglunket, accanto a lui @(52.5,28.4)'
+  - id: tn007
+    k: A
+    en: '**Divino-matic Rod** from Chief Engineer Bilgewhizzle, for Zul''Farrak (12,978 XP)'
+    it: '**Divino-matic Rod** da Chief Engineer Bilgewhizzle, per Zul''Farrak (12.978 XP)'
+  - id: tn008
+    k: A
+    en: '**Troll Temper** from Trenton Lighthammer @(51.4,28.7), for Zul''Farrak (8,034 XP)'
+    it: '**Troll Temper** da Trenton Lighthammer @(51.4,28.7), per Zul''Farrak (8.034 XP)'
+  - id: tn009
+    k: A
+    en: '**Handle With Care** from Curgle Cranklehop @(52.4,26.9). His crate goes to Rut''theran Village, at the end of the chapter.'
+    it: '**Handle With Care** da Curgle Cranklehop @(52.4,26.9). La sua cassa va a Rut''theran Village, alla fine del capitolo.'
+- title:
+    en: 2 · Steamwheedle Port and the Noonshade bandits (46)
+    it: 2 · Steamwheedle Port e i banditi di Noonshade (46)
+    _flow: false
+  steps:
+  - id: tn010
+    k: G
+    en: ride east across the dunes to Steamwheedle Port, the goblin harbour on the north-east coast @(67.1,23.9)
+    it: vai a est attraverso le dune fino a Steamwheedle Port, il porto dei goblin sulla costa nord-est @(67.1,23.9)
+  - id: tn011
+    k: A
+    en: '**Pirate Hats Ahoy!** from Haughty Modiste @(66.6,22.3)'
+    it: '**Pirate Hats Ahoy!** da Haughty Modiste @(66.6,22.3)'
+  - id: tn012
+    k: A
+    en: '**WANTED: Andre Firebeard** and **WANTED: Caliph Scorpidsting** from the Wanted poster beside him @(66.8,22.3)'
+    it: '**WANTED: Andre Firebeard** e **WANTED: Caliph Scorpidsting** dal manifesto Wanted accanto a lui @(66.8,22.3)'
+  - id: tn013
+    k: A
+    en: '**Southsea Shakedown** and **Dunemaul Dues** from Security Chief Bilgewhizzle, inside @(67.1,23.9)'
+    it: '**Southsea Shakedown** e **Dunemaul Dues** da Security Chief Bilgewhizzle, all''interno @(67.1,23.9)'
+  - id: tn014
+    k: D
+    en: '**Wastewander Justice**: 10 Wastewander Bandits and 10 Wastewander Thieves in the dunes of the Noonshade Ruins, on the way back west @(63.6,31.2) and @(60.3,23.6). Wastewander Rogues (43–44) move stealthed.'
+    it: '**Wastewander Justice**: 10 Wastewander Bandit e 10 Wastewander Thief nelle dune delle Noonshade Ruins, tornando verso ovest @(63.6,31.2) e @(60.3,23.6). I Wastewander Rogue (43–44) si muovono in stealth.'
+  - id: tn015
+    k: D
+    en: '**Water Pouch Bounty**: 5 Wastewander Water Pouches, which any Wastewander can drop'
+    it: '**Water Pouch Bounty**: 5 Wastewander Water Pouch, che può lasciare qualsiasi Wastewander'
+  - id: tn016
+    k: T
+    en: '**Water Pouch Bounty** to Spigot Operator Luglunket, in Gadgetzan'
+    it: '**Water Pouch Bounty** a Spigot Operator Luglunket, a Gadgetzan'
+  - id: tn017
+    k: T
+    en: '**Wastewander Justice** to Chief Engineer Bilgewhizzle'
+    it: '**Wastewander Justice** a Chief Engineer Bilgewhizzle'
+  - id: tn018
+    k: A
+    en: '**More Wastewander Justice** from Chief Engineer Bilgewhizzle'
+    it: '**More Wastewander Justice** da Chief Engineer Bilgewhizzle'
+- title:
+    en: 3 · Waterspring Field and Lost Rigger Cove (46–47)
+    it: 3 · Waterspring Field e Lost Rigger Cove (46–47)
+    _flow: false
+  steps:
+  - id: tn019
+    k: D
+    en: '**More Wastewander Justice**: 8 Wastewander Rogues, 6 Wastewander Assassins and 10 Wastewander Shadow Mages at Waterspring Field, south-east of Gadgetzan @(59.6,37.4). Leave Caliph Scorpidsting, in the middle of the southern camp, for later.'
+    it: '**More Wastewander Justice**: 8 Wastewander Rogue, 6 Wastewander Assassin e 10 Wastewander Shadow Mage a Waterspring Field, a sud-est di Gadgetzan @(59.6,37.4). Lascia Caliph Scorpidsting, al centro del campo sud, per dopo.'
+  - id: tn020
+    k: D
+    en: '**Southsea Shakedown**: 10 Southsea Pirates, 10 Southsea Freebooters, 10 Southsea Dock Workers and 10 Southsea Swashbucklers at Lost Rigger Cove, down the coast to the south-east @(72.6,46.2). Work along the edge and pull one at a time.'
+    it: '**Southsea Shakedown**: 10 Southsea Pirate, 10 Southsea Freebooter, 10 Southsea Dock Worker e 10 Southsea Swashbuckler a Lost Rigger Cove, più a sud-est lungo la costa @(72.6,46.2). Lavora dal margine e tirali uno alla volta.'
+  - id: tn021
+    k: D
+    en: '**Pirate Hats Ahoy!**: 20 Southsea Pirate Hats from the same pirates'
+    it: '**Pirate Hats Ahoy!**: 20 Southsea Pirate Hat dagli stessi pirati'
+  - id: tn022
+    k: D
+    en: '**WANTED: Andre Firebeard**: Firebeard''s Head from Andre Firebeard, on the far side of the cove @(73.4,47.1). Two or three pirates stand with him, and more join from the town once the fight starts.'
+    it: '**WANTED: Andre Firebeard**: Firebeard''s Head da Andre Firebeard, dall''altra parte della baia @(73.4,47.1). Ha con sé due o tre pirati, e quando inizia il combattimento ne arrivano altri dal villaggio.'
+  - k: N
+    en: 'If a pirate drops a Ship Schedule, accept Ship Schedules from it: it goes to Security Chief Bilgewhizzle (4,850 XP).'
+    it: 'Se un pirata ti lascia una Ship Schedule, prendi da lì Ship Schedules: va a Security Chief Bilgewhizzle (4.850 XP).'
+  - id: tn023
+    k: T
+    en: '**WANTED: Andre Firebeard** and **Southsea Shakedown**, to Security Chief Bilgewhizzle in Steamwheedle Port'
+    it: '**WANTED: Andre Firebeard** e **Southsea Shakedown**, a Security Chief Bilgewhizzle a Steamwheedle Port'
+  - id: tn024
+    k: T
+    en: '**Pirate Hats Ahoy!** to Haughty Modiste'
+    it: '**Pirate Hats Ahoy!** a Haughty Modiste'
+  - id: tn025
+    k: T
+    en: '**More Wastewander Justice** to Chief Engineer Bilgewhizzle, back in Gadgetzan'
+    it: '**More Wastewander Justice** a Chief Engineer Bilgewhizzle, di nuovo a Gadgetzan'
+- title: {en: 4 · The pool and Zul'Farrak (47), it: 4 · La pozza e Zul'Farrak (47)}
+  steps:
+  - id: tn026
+    k: D
+    en: '**Gadgetzan Water Survey**: use the Untapped Dowsing Widget at the pool in the Sandfury troll camp at Sandsorrow Watch, north-west of Gadgetzan @(39.9,28.4). Tapping it brings Scarabs (44–47) out of the sand: step away from the trolls and fight them one by one.'
+    it: '**Gadgetzan Water Survey**: usa l''Untapped Dowsing Widget alla pozza nel campo dei troll Sandfury a Sandsorrow Watch, a nord-ovest di Gadgetzan @(39.9,28.4). Quando la tocchi escono dalla sabbia degli Scarab (44–47): allontanati dai troll e combattili uno alla volta.'
+  - id: tn027
+    k: G
+    en: enter Zul'Farrak, the gate north of the pool @(38.7,20.1)
+    it: entra a Zul'Farrak, la porta a nord della pozza @(38.7,20.1)
+  - id: tn028
+    k: D
+    en: '**Troll Temper**: 20 Troll Temper from the Sandfury trolls inside'
+    it: '**Troll Temper**: 20 Troll Temper dai troll Sandfury all''interno'
+  - id: tn029
+    k: D
+    en: '**Divino-matic Rod**: Sergeant Bly carries the rod; he''s one of the prisoners on the stairs event'
+    it: '**Divino-matic Rod**: la verga ce l''ha Sergeant Bly, uno dei prigionieri dell''evento delle scale'
+  - id: tn030
+    k: T
+    en: '**Gadgetzan Water Survey** to Senior Surveyor Fizzledowser, in Gadgetzan'
+    it: '**Gadgetzan Water Survey** a Senior Surveyor Fizzledowser, a Gadgetzan'
+  - k: N
+    en: 'Fizzledowser then offers Noxious Lair Investigation: the Centipaar are 48–50. Take it only if you''ll do it on the way to Un''Goro at about 49.'
+    it: 'Fizzledowser poi offre Noxious Lair Investigation: i Centipaar sono 48–50. Prendila solo se la farai sulla strada per Un''Goro, intorno al 49.'
+  - id: tn031
+    k: T
+    en: '**Divino-matic Rod** to Chief Engineer Bilgewhizzle, if you ran Zul''Farrak'
+    it: '**Divino-matic Rod** a Chief Engineer Bilgewhizzle, se hai fatto Zul''Farrak'
+  - id: tn032
+    k: T
+    en: '**Troll Temper** to Trenton Lighthammer, if you ran Zul''Farrak'
+    it: '**Troll Temper** a Trenton Lighthammer, se hai fatto Zul''Farrak'
+- title:
+    en: 5 · The Broken Pillar, the ogres and Tooga (47–48)
+    it: 5 · Il Broken Pillar, gli ogre e Tooga (47–48)
+    _flow: false
+  steps:
+  - id: tn033
+    k: A
+    en: '**Gahz''ridian** from Marvon Rivetseeker, at the dig camp by the Broken Pillar to the south @(52.7,45.9)'
+    it: '**Gahz''ridian** da Marvon Rivetseeker, al campo dello scavo vicino al Broken Pillar, a sud @(52.7,45.9)'
+  - id: tn034
+    k: T
+    en: '**The Sunken Temple** to Marvon Rivetseeker, if you took it in Feathermoon'
+    it: '**The Sunken Temple** a Marvon Rivetseeker, se l''hai presa a Feathermoon'
+  - id: tn035
+    k: A
+    en: '**The Stone Circle** from Marvon Rivetseeker. The Stone Circle is in Ratchet: keep it for the way to Un''Goro.'
+    it: '**The Stone Circle** da Marvon Rivetseeker. Lo Stone Circle è a Ratchet: tienila per la strada verso Un''Goro.'
+  - id: tn036
+    k: D
+    en: '**Gahz''ridian**: put on the detector helm he gives you and dig up 30 Gahz''ridian Ornaments from the mounds around the camp and south-west toward the ogres @(52.4,50.8)'
+    it: '**Gahz''ridian**: indossa l''elmo rilevatore che ti dà e scava 30 Gahz''ridian Ornament dai cumuli intorno al campo e a sud-ovest verso gli ogre @(52.4,50.8)'
+  - id: tn037
+    k: T
+    en: '**Gahz''ridian** to Marvon Rivetseeker'
+    it: '**Gahz''ridian** a Marvon Rivetseeker'
+  - id: tn038
+    k: D
+    en: '**Dunemaul Dues**: a Brilliantly Polished Bangle from any Dunemaul ogre at the south end of their compound, south-west of the dig @(41.0,56.7). Keep to the south end: the Brutes and Enforcers inside are 46–48.'
+    it: '**Dunemaul Dues**: un Brilliantly Polished Bangle da un qualsiasi ogre Dunemaul all''estremità sud del loro complesso, a sud-ovest dello scavo @(41.0,56.7). Resta all''estremità sud: i Brute e gli Enforcer all''interno sono 46–48.'
+  - id: tn039
+    k: A
+    en: '**Tooga''s Quest** from Tooga, the little turtle who wanders the west edge of the Thistleshrub Valley @(30.0,67.0). Take him from the edge and leave the Thistleshrubs (48–50) alone.'
+    it: '**Tooga''s Quest** da Tooga, la tartarughina che gira sul margine ovest della Thistleshrub Valley @(30.0,67.0). Prendilo dal margine e lascia stare i Thistleshrub (48–50).'
+  - id: tn040
+    k: D
+    en: '**Tooga''s Quest**: lead Tooga home to his wife Torta, by the water just east of Steamwheedle Port. He walks slowly and beasts go for him: keep him alive.'
+    it: '**Tooga''s Quest**: riporta Tooga a casa da sua moglie Torta, vicino all''acqua appena a est di Steamwheedle Port. Cammina piano e le bestie lo attaccano: tienilo in vita.'
+  - id: tn041
+    k: T
+    en: '**Tooga''s Quest** to Torta @(66.6,25.7)'
+    it: '**Tooga''s Quest** a Torta @(66.6,25.7)'
+  - id: tn042
+    k: A
+    en: '**Oasis** from Tooga, beside her'
+    it: '**Oasis** da Tooga, accanto a lei'
+  - id: tn043
+    k: T
+    en: '**Oasis** to Tooga'
+    it: '**Oasis** a Tooga'
+  - id: tn044
+    k: T
+    en: '**Dunemaul Dues** to Security Chief Bilgewhizzle, just west in Steamwheedle Port'
+    it: '**Dunemaul Dues** a Security Chief Bilgewhizzle, appena a ovest a Steamwheedle Port'
+  - id: tn045
+    k: D
+    en: '**WANTED: Caliph Scorpidsting**: Caliph''s Head, at Waterspring Field @(61.8,38.2). Two stealthed Wastewander Rogues travel with him: clear around him first, or catch him out by the towers.'
+    it: '**WANTED: Caliph Scorpidsting**: la testa di Caliph, a Waterspring Field @(61.8,38.2). Con lui viaggiano due Wastewander Rogue in stealth: ripulisci prima intorno, o prendilo da solo vicino alle torri.'
+  - id: tn046
+    k: T
+    en: '**WANTED: Caliph Scorpidsting** to Chief Engineer Bilgewhizzle, in Gadgetzan'
+    it: '**WANTED: Caliph Scorpidsting** a Chief Engineer Bilgewhizzle, a Gadgetzan'
+- title: 6 · Darnassus (48)
+  steps:
+  - id: tn047
+    k: G
+    en: fly from Gadgetzan to Auberdine. The flight changes at Theramore.
+    it: vola da Gadgetzan ad Auberdine. Il volo fa scalo a Theramore.
+  - id: tn049
+    k: G
+    en: take the boat from Auberdine's dock to Rut'theran Village
+    it: prendi la barca dal molo di Auberdine per Rut'theran Village
+  - id: tn050
+    k: D
+    en: learn the Rut'theran Village flight path from Vesprystus, on the rise east of the landing @(58.4,94.0|Teldrassil)
+    it: impara il flight path di Rut'theran Village da Vesprystus, sul rialzo a est dell'approdo @(58.4,94.0|Teldrassil)
+  - id: tn051
+    k: T
+    en: '**In Search of Knowledge** to Daryn Lightwind, upstairs @(55.4,92.2|Teldrassil), if you took it in Feathermoon'
+    it: '**In Search of Knowledge** a Daryn Lightwind, al piano di sopra @(55.4,92.2|Teldrassil), se l''hai presa a Feathermoon'
+  - id: tn052
+    k: A
+    en: '**Feralas: A History** from the book on the table there'
+    it: '**Feralas: A History** dal libro sul tavolo lì'
+  - id: tn053
+    k: T
+    en: '**Feralas: A History** to Daryn Lightwind'
+    it: '**Feralas: A History** a Daryn Lightwind'
+  - id: tn054
+    k: A
+    en: '**The Borrower** from Daryn Lightwind. It goes to Curgle Cranklehop in Gadgetzan: keep it for the way to Un''Goro.'
+    it: '**The Borrower** da Daryn Lightwind. Va a Curgle Cranklehop a Gadgetzan: tienila per la strada verso Un''Goro.'
+  - id: tn055
+    k: T
+    en: '**Handle With Care** to Erelas Ambersky, below Daryn @(55.5,92.0|Teldrassil)'
+    it: '**Handle With Care** a Erelas Ambersky, sotto Daryn @(55.5,92.0|Teldrassil)'
+  - id: tn056
+    k: A
+    en: '**Favored of Elune?** from Erelas Ambersky. The feathers are in the Hinterlands, next.'
+    it: '**Favored of Elune?** da Erelas Ambersky. Le piume sono nelle Hinterlands, la prossima tappa.'
+  - id: tn057
+    k: G
+    en: take the portal to Darnassus @(55.9,89.3|Teldrassil)
+    it: prendi il portale per Darnassus @(55.9,89.3|Teldrassil)
+  - id: tn058
+    k: T
+    en: '**Doling Justice** to Tyrande Whisperwind, in the Temple of the Moon @(39.1,81.6|Darnassus)'
+    it: '**Doling Justice** a Tyrande Whisperwind, nel Temple of the Moon @(39.1,81.6|Darnassus)'
+  - id: tn059
+    k: T
+    en: '**Rise of the Silithid** to Gracina Spiritmight, in the temple @(41.8,85.6|Darnassus)'
+    it: '**Rise of the Silithid** a Gracina Spiritmight, nel tempio @(41.8,85.6|Darnassus)'
+  - id: tn060
+    k: A
+    en: '**Assisting Arch Druid Staghelm** from Innkeeper Saelienne, on the Craftsmen''s Terrace @(67.4,15.6|Darnassus), at 47'
+    it: '**Assisting Arch Druid Staghelm** da Innkeeper Saelienne, sul Craftsmen''s Terrace @(67.4,15.6|Darnassus), al 47'
+  - id: tn061
+    k: T
+    en: '**Assisting Arch Druid Staghelm** to Arch Druid Fandral Staghelm, at the top of the druids'' building in the Cenarion Enclave @(34.8,9.3|Darnassus). Go in by its south door.'
+    it: '**Assisting Arch Druid Staghelm** ad Arch Druid Fandral Staghelm, in cima all''edificio dei druidi nel Cenarion Enclave @(34.8,9.3|Darnassus). Entra dalla porta sud.'
+  - id: tn062
+    k: A
+    en: '**Un''Goro Soil** from Arch Druid Fandral Staghelm. The soil is in Un''Goro Crater: keep it.'
+    it: '**Un''Goro Soil** da Arch Druid Fandral Staghelm. La terra è a Un''Goro Crater: tienila.'
+  - id: tn063
+    k: G
+    en: 'take the portal back to Rut''theran Village, fly to Auberdine and take the boat to Southshore. It calls at Menethil Harbor first: stay on board.'
+    it: 'prendi il portale per tornare a Rut''theran Village, vola ad Auberdine e prendi la nave per Southshore. Prima fa scalo a Menethil Harbor: resta a bordo.'
+  - id: tn064
+    k: TR
+    class: [priest]
+    en: train your 46 and 48 ranks with the priest trainers in the Temple of the Moon, before you leave Darnassus
+    it: i rank del 46 e del 48 dai priest trainer nel Temple of the Moon, prima di lasciare Darnassus
+  - id: tn069
+    k: A
+    class: [priest]
+    race: [nightelf]
+    en: '**Elune''s Grace** from Priestess Alathea, in the Temple of the Moon @(39.5,81.2|Darnassus). It opens at 20, but this is the route''s first visit to Darnassus since then'
+    it: '**Elune''s Grace** da Priestess Alathea, nel Temple of the Moon @(39.5,81.2|Darnassus). Si apre al 20, ma è la prima visita a Darnassus del percorso da allora'
+  - id: tn070
+    k: T
+    class: [priest]
+    race: [nightelf]
+    en: '**Elune''s Grace** to Priestess Alathea: you learn Elune''s Grace'
+    it: '**Elune''s Grace** a Priestess Alathea: impari Elune''s Grace'
+  - id: tn065
+    k: TR
+    class: [warrior]
+    en: train your 46 and 48 ranks with the warrior trainers on the Warrior's Terrace, before you leave Darnassus
+    it: i rank del 46 e del 48 dai warrior trainer sul Warrior's Terrace, prima di lasciare Darnassus
+  - id: tn066
+    k: TR
+    class: [hunter]
+    en: Aspect of the Wild, Immolation Trap (Rank 4), Viper Sting (Rank 2) and Scare Beast (Rank 3) at 46, and Raptor Strike (Rank 7), Aspect of the Hawk (Rank 5) and Disengage (Rank 3) at 48, from Jeen'ra Nightrunner in the Cenarion Enclave @(39.7,5.4|Darnassus), before you leave Darnassus
+    it: Aspect of the Wild, Immolation Trap (Rank 4), Viper Sting (Rank 2) e Scare Beast (Rank 3) al 46, e Raptor Strike (Rank 7), Aspect of the Hawk (Rank 5) e Disengage (Rank 3) al 48, da Jeen'ra Nightrunner nel Cenarion Enclave @(39.7,5.4|Darnassus), prima di lasciare Darnassus
+  - id: tn067
+    k: TR
+    class: [rogue]
+    en: Deadly Poison III, Sinister Strike (Rank 7), Garrote (Rank 5), Gouge (Rank 4) and Expose Armor (Rank 4) at 46, and Wound Poison III, Eviscerate (Rank 7) and Sap (Rank 3) at 48, from Erion Shadewhisper in the Cenarion Enclave @(34.5,25.9|Darnassus), before you leave Darnassus
+    it: Deadly Poison III, Sinister Strike (Rank 7), Garrote (Rank 5), Gouge (Rank 4) ed Expose Armor (Rank 4) al 46, e Wound Poison III, Eviscerate (Rank 7) e Sap (Rank 3) al 48, da Erion Shadewhisper nel Cenarion Enclave @(34.5,25.9|Darnassus), prima di lasciare Darnassus
+  - id: tn068
+    k: TR
+    class: [druid]
+    en: your 46 and 48 ranks from Denatharion in the Cenarion Enclave @(34.8,7.3|Darnassus), before you leave Darnassus
+    it: i rank del 46 e del 48 da Denatharion nel Cenarion Enclave @(34.8,7.3|Darnassus), prima di lasciare Darnassus
+  - id: tn071
+    k: TR
+    class: [mage]
+    en: 'Teleport: Darnassus from Elissa Dumas, the portal trainer: Darnassus has no mage trainer, but she teaches the teleport (from 30) @(40.6,82.2|Darnassus)'
+    it: 'Teleport: Darnassus da Elissa Dumas, il portal trainer: Darnassus non ha un mage trainer, ma lei insegna il teletrasporto (dal 30) @(40.6,82.2|Darnassus)'
+  - k: N
+    en: 'Next: the Hinterlands, from Southshore (chapter *The Hinterlands · Stranglethorn Vale*).'
+    it: 'Prossima tappa: le Hinterlands, da Southshore (capitolo *The Hinterlands · Stranglethorn Vale*).'

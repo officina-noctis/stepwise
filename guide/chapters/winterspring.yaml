@@ -1,0 +1,438 @@
+# winterspring: Winterspring · Un'Goro Crater
+# Format: guide/README.md
+
+title: Winterspring · Un'Goro Crater
+zone: Winterspring
+levels: 53–54
+sections:
+- title: {en: 1 · Everlook and Donova (53), it: 1 · Everlook e Donova (53)}
+  steps:
+  - id: ws001
+    k: H
+    en: hearth to Everlook
+    it: hearthstone per Everlook
+  - id: ws002
+    k: A
+    en: '**Trouble in Winterspring!** from Meggi Peppinrocker, who walks around Everlook @(60.7,38.2)'
+    it: '**Trouble in Winterspring!** da Meggi Peppinrocker, che gira per Everlook @(60.7,38.2)'
+  - id: ws003
+    k: A
+    en: '**Are We There, Yeti?** from Umi Rumplesnicker @(60.9,37.6)'
+    it: '**Are We There, Yeti?** da Umi Rumplesnicker @(60.9,37.6)'
+  - id: ws004
+    k: D
+    en: '**Chillwind Horns**: 8 Uncracked Chillwind Horns from the Fledgling Chillwinds along the road west of Everlook, about one in five @(46.4,38.5)'
+    it: '**Chillwind Horns**: 8 Uncracked Chillwind Horn dalle Fledgling Chillwind lungo la strada a ovest di Everlook, circa una su cinque @(46.4,38.5)'
+  - id: ws005
+    k: D
+    en: '**Are We There, Yeti?**: 10 Thick Yeti Furs from the Rogue Ice Thistles on the same road, about one in three @(39.6,39.7)'
+    it: '**Are We There, Yeti?**: 10 Thick Yeti Fur dai Rogue Ice Thistle sulla stessa strada, circa uno su tre @(39.6,39.7)'
+  - id: ws006
+    k: D
+    en: '**Moontouched Wildkin**: 10 Moontouched Feathers on the ground along the road west, where the Ragged Owlbeasts (53) roam @(32.8,44.1)'
+    it: '**Moontouched Wildkin**: 10 Moontouched Feather a terra lungo la strada verso ovest, dove girano i Ragged Owlbeast (53) @(32.8,44.1)'
+  - k: N
+    en: 'The Ice Thistles and Chillwinds are 53–55: pull the lower ones, one at a time.'
+    it: 'Ice Thistle e Chillwind sono 53–55: prendi quelli più bassi, uno alla volta.'
+  - id: ws007
+    k: T
+    en: '**The Videre Elixir** to Donova Snowden, beside the hot springs at the western end of the road @(31.3,45.2)'
+    it: '**The Videre Elixir** a Donova Snowden, accanto alle sorgenti calde in fondo alla strada verso ovest @(31.3,45.2)'
+  - id: ws008
+    k: A
+    en: '**Meet at the Grave** from Donova Snowden. Gaeriyan haunts Gadgetzan''s graveyard: keep it for section 2.'
+    it: '**Meet at the Grave** da Donova Snowden. Gaeriyan infesta il cimitero di Gadgetzan: tienila per la sezione 2.'
+  - id: ws009
+    k: T
+    en: '**Trouble in Winterspring!** to Donova Snowden'
+    it: '**Trouble in Winterspring!** a Donova Snowden'
+  - id: ws010
+    k: A
+    en: '**Threat of the Winterfall** from Donova Snowden'
+    it: '**Threat of the Winterfall** da Donova Snowden'
+  - id: ws011
+    k: D
+    en: '**Threat of the Winterfall**: 8 Winterfall Pathfinders, 8 Winterfall Den Watchers and 8 Winterfall Totemics at the Winterfall camp in the hills between Donova and the tunnel @(31.8,36.7). The Pathfinders are 53, the Totemics 54 and the Den Watchers 55: take the camp from its edge.'
+    it: '**Threat of the Winterfall**: 8 Winterfall Pathfinder, 8 Winterfall Den Watcher e 8 Winterfall Totemic al campo Winterfall sulle colline tra Donova e il tunnel @(31.8,36.7). I Pathfinder sono 53, i Totemic 54 e i Den Watcher 55: prendi il campo dal margine.'
+  - id: ws012
+    k: A
+    en: '**Winterfall Firewater** from the Empty Firewater Flask a furbolg drops, about one in ten'
+    it: '**Winterfall Firewater** dall''Empty Firewater Flask che lascia un furbolg, circa uno su dieci'
+  - id: ws013
+    k: T
+    en: '**Threat of the Winterfall** and **Winterfall Firewater** to Donova Snowden @(31.3,45.2)'
+    it: '**Threat of the Winterfall** e **Winterfall Firewater** a Donova Snowden @(31.3,45.2)'
+  - id: ws014
+    k: A
+    en: '**Falling to Corruption** from Donova Snowden'
+    it: '**Falling to Corruption** da Donova Snowden'
+  - id: ws015
+    k: G
+    en: walk through Timbermaw Hold's tunnel, just north of Donova, to Felwood
+    it: attraversa il tunnel di Timbermaw Hold, appena a nord di Donova, fino a Felwood
+  - id: ws016
+    k: T
+    en: '**Falling to Corruption** at the Deadwood Cauldron, at the top of Felpaw Village just west of the cave mouth @(60.2,5.8|Felwood)'
+    it: '**Falling to Corruption** al Deadwood Cauldron, in cima a Felpaw Village appena a ovest dell''ingresso della grotta @(60.2,5.8|Felwood)'
+  - id: ws017
+    k: A
+    en: '**Mystery Goo** from the Deadwood Cauldron. It goes back to Donova: keep it for the next chapter.'
+    it: '**Mystery Goo** dal Deadwood Cauldron. Torna a Donova: tienila per il prossimo capitolo.'
+- title: {en: 2 · Ratchet and Gadgetzan (53), it: 2 · Ratchet e Gadgetzan (53)}
+  steps:
+  - id: ws018
+    k: G
+    en: ride south to Talonbranch Glade and fly to Ratchet
+    it: vai a sud fino a Talonbranch Glade e vola a Ratchet
+  - id: ws019
+    k: A
+    en: '**Volcanic Activity** from Liv Rizzlefix, inside @(62.5,38.7|The Barrens)'
+    it: '**Volcanic Activity** da Liv Rizzlefix, all''interno @(62.5,38.7|The Barrens)'
+  - id: ws020
+    k: T
+    en: '**Seeking Spiritual Aid** to Islen Waterseer, on the coast south-east of town @(65.8,43.8|The Barrens)'
+    it: '**Seeking Spiritual Aid** a Islen Waterseer, sulla costa a sud-est della città @(65.8,43.8|The Barrens)'
+  - id: ws021
+    k: A
+    en: '**Cleansed Water Returns to Felwood** from Islen Waterseer. It goes to Greta in Felwood: keep it.'
+    it: '**Cleansed Water Returns to Felwood** da Islen Waterseer. Va a Greta a Felwood: tienila.'
+  - id: ws022
+    k: G
+    en: fly from Ratchet to Gadgetzan
+    it: vola da Ratchet a Gadgetzan
+  - id: ws023
+    k: T
+    en: '**March of the Silithid** to Alchemist Pestlezugg, inside @(50.9,27.0|Tanaris)'
+    it: '**March of the Silithid** all''Alchemist Pestlezugg, all''interno @(50.9,27.0|Tanaris)'
+  - id: ws024
+    k: A
+    en: '**Bungle in the Jungle** from Alchemist Pestlezugg'
+    it: '**Bungle in the Jungle** dall''Alchemist Pestlezugg'
+  - id: ws025
+    k: A
+    en: '**Super Sticky** from Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Super Sticky** da Tran''rek @(51.6,26.8|Tanaris)'
+  - id: ws026
+    k: D
+    en: '**Meet at the Grave**: at the graveyard just east of town, drink a Videre Elixir. It kills you: release your spirit and talk to Gaeriyan as a ghost @(54.0,28.7|Tanaris)'
+    it: '**Meet at the Grave**: al cimitero appena a est della città bevi un Videre Elixir. Ti uccide: rilascia lo spirito e parla con Gaeriyan da fantasma @(54.0,28.7|Tanaris)'
+  - id: ws027
+    k: T
+    en: '**Meet at the Grave** to Gaeriyan @(54.0,23.2|Tanaris)'
+    it: '**Meet at the Grave** a Gaeriyan @(54.0,23.2|Tanaris)'
+  - id: ws028
+    k: A
+    en: '**A Grave Situation** from Gaeriyan, then run back to your body'
+    it: '**A Grave Situation** da Gaeriyan, poi torna di corsa al tuo corpo'
+  - id: ws029
+    k: T
+    en: '**A Grave Situation** at A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
+    it: '**A Grave Situation** ad A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
+  - id: ws030
+    k: A
+    en: '**Linken''s Sword** from A Conspicuous Gravestone'
+    it: '**Linken''s Sword** da A Conspicuous Gravestone'
+  - k: N
+    en: 'A-Me 01''s escort in Un''Goro (Chasing A-Me 01, 6,550 XP) needs a Mithril Casing, an Engineering item. Gadgetzan''s Auction House is the last before the crater: buy one here only if you want it.'
+    it: 'La scorta di A-Me 01 a Un''Goro (Chasing A-Me 01, 6.550 XP) richiede un Mithril Casing, un oggetto di Engineering. L''Auction House di Gadgetzan è l''ultima prima del cratere: compralo qui solo se vuoi fare la scorta.'
+  - id: ws031
+    k: G
+    en: fly from Gadgetzan to Marshal's Refuge
+    it: vola da Gadgetzan a Marshal's Refuge
+- title: {en: 3 · Marshal's Refuge and the north (53–54), it: 3 · Marshal's Refuge e il nord (53–54)}
+  steps:
+  - id: ws032
+    k: A
+    en: '**Lost!** from Spraggle Frock @(43.6,8.5)'
+    it: '**Lost!** da Spraggle Frock @(43.6,8.5)'
+  - id: ws033
+    k: A
+    en: '**Beware of Pterrordax** from the wooden sign beside him @(43.5,8.4)'
+    it: '**Beware of Pterrordax** dal cartello di legno accanto a lui @(43.5,8.4)'
+  - id: ws034
+    k: T
+    en: '**Linken''s Sword** to Linken, at the back of the refuge @(44.7,8.1)'
+    it: '**Linken''s Sword** a Linken, in fondo al rifugio @(44.7,8.1)'
+  - id: ws035
+    k: A
+    en: '**A Gnome''s Assistance** from Linken'
+    it: '**A Gnome''s Assistance** da Linken'
+  - id: ws036
+    k: T
+    en: '**A Gnome''s Assistance** to J.D. Collie, in the cave behind him @(41.9,2.7)'
+    it: '**A Gnome''s Assistance** a J.D. Collie, nella grotta dietro di lui @(41.9,2.7)'
+  - id: ws037
+    k: A
+    en: '**Linken''s Memory** from J.D. Collie. It goes to Eridan Bluewind in Felwood: keep it.'
+    it: '**Linken''s Memory** da J.D. Collie. Va a Eridan Bluewind a Felwood: tienila.'
+  - id: ws038
+    k: A
+    en: '**The Northern Pylon**, **The Eastern Pylon** and **The Western Pylon** from J.D. Collie'
+    it: '**The Northern Pylon**, **The Eastern Pylon** e **The Western Pylon** da J.D. Collie'
+  - id: ws039
+    k: A
+    en: '**Roll the Bones** from Spark Nilminer @(43.5,7.4)'
+    it: '**Roll the Bones** da Spark Nilminer @(43.5,7.4)'
+  - id: ws040
+    k: A
+    en: '**Alien Ecology** from Hol''anyee Marshal @(43.9,7.2)'
+    it: '**Alien Ecology** da Hol''anyee Marshal @(43.9,7.2)'
+  - id: ws041
+    k: A
+    en: '**Expedition Salvation** from Williden Marshal @(44.0,7.1)'
+    it: '**Expedition Salvation** da Williden Marshal @(44.0,7.1)'
+  - id: ws042
+    k: A
+    en: '**Chasing A-Me 01** from Karna Remtravel, just outside the refuge on the way east @(46.4,13.4)'
+    it: '**Chasing A-Me 01** da Karna Remtravel, appena fuori dal rifugio verso est @(46.4,13.4)'
+  - id: ws043
+    k: D
+    en: '**Super Sticky**: 12 Super Sticky Tar from the Tar Beasts in the Lakkari Tar Pits, south-east of the refuge @(46.9,19.5)'
+    it: '**Super Sticky**: 12 Super Sticky Tar dai Tar Beast nei Lakkari Tar Pits, a sud-est del rifugio @(46.9,19.5)'
+  - id: ws044
+    k: D
+    en: '**The Northern Pylon**: the Northern Crystal Pylon on the slope east of the refuge @(56.5,12.5)'
+    it: '**The Northern Pylon**: il Northern Crystal Pylon sul pendio a est del rifugio @(56.5,12.5)'
+  - id: ws045
+    k: D
+    en: '**Beware of Pterrordax**: 10 Pterrordax on the slopes around the pylon @(56.9,9.8); the 15 Frenzied Pterrordax glide over the west of the crater, later in the chapter @(35.0,41.1)'
+    it: '**Beware of Pterrordax**: 10 Pterrordax sui pendii intorno al pilastro @(56.9,9.8); i 15 Frenzied Pterrordax volano nell''ovest del cratere, più avanti nel capitolo @(35.0,41.1)'
+  - id: ws046
+    k: T
+    en: '**Chasing A-Me 01** to A-Me 01, among the gorillas of Ironstone Plateau @(67.7,16.8). Stay out of the deep cave.'
+    it: '**Chasing A-Me 01** ad A-Me 01, tra i gorilla dell''Ironstone Plateau @(67.7,16.8). Resta fuori dalla grotta profonda.'
+  - k: N
+    en: 'A-Me 01''s next quests need the Mithril Casing: skip them unless you bought one.'
+    it: 'Le quest successive di A-Me 01 richiedono il Mithril Casing: saltale se non l''hai comprato.'
+- title: {en: 4 · The east and Torwa (54), it: 4 · L'est e Torwa (54)}
+  steps:
+  - id: ws047
+    k: D
+    en: '**Bungle in the Jungle**: 5 Un''Goro Soil, which every creature in the crater can drop, and the dirt piles @(58.2,35.1)'
+    it: '**Bungle in the Jungle**: 5 Un''Goro Soil, che può lasciare qualsiasi creatura del cratere, e dai mucchi di terra @(58.2,35.1)'
+  - id: ws048
+    k: D
+    en: '**Roll the Bones**: 8 Dinosaur Bones from the Diemetradons of the eastern jungle @(70.5,32.5), or from the ground in the south-west later @(32.7,73.5)'
+    it: '**Roll the Bones**: 8 Dinosaur Bone dai Diemetradon della giungla est @(70.5,32.5), o da terra nel sud-ovest più avanti @(32.7,73.5)'
+  - id: ws049
+    k: D
+    en: '**Expedition Salvation**: the Crate of Foodstuffs at the abandoned camp in the eastern jungle @(68.5,36.5)'
+    it: '**Expedition Salvation**: la Crate of Foodstuffs al campo abbandonato nella giungla est @(68.5,36.5)'
+  - id: ws050
+    k: G
+    en: ride south along the east side to Torwa Pathfinder, at the foot of the ramp @(71.6,76.0)
+    it: vai a sud lungo il lato est fino a Torwa Pathfinder, ai piedi della rampa @(71.6,76.0)
+  - id: ws051
+    k: A
+    en: '**The Bait for Lar''korwi** and **Uncanny Crystal** from Torwa Pathfinder @(71.6,76.0)'
+    it: '**The Bait for Lar''korwi** e **Uncanny Crystal** da Torwa Pathfinder @(71.6,76.0)'
+  - k: N
+    en: If a ravasaur dropped a Crystal Infused Scale, Torwa takes it too (Microcrystal Contamination, 5,650 XP).
+    it: Se un ravasaur ti ha lasciato una Crystal Infused Scale, Torwa prende anche quella (Microcrystal Contamination, 5.650 XP).
+  - id: ws084
+    k: T
+    class: [druid]
+    en: '**Torwa Pathfinder** to Torwa Pathfinder'
+    it: '**Torwa Pathfinder** a Torwa Pathfinder'
+  - id: ws085
+    k: A
+    class: [druid]
+    en: '**Bloodpetal Poison** from Torwa Pathfinder: 8 Gorishi Stings and 8 Bloodcap, both on this chapter''s way through the south and west of the crater'
+    it: '**Bloodpetal Poison** da Torwa Pathfinder: 8 Gorishi Sting e 8 Bloodcap, tutti e due lungo il giro del capitolo nel sud e nell''ovest del cratere'
+  - id: ws052
+    k: D
+    en: '**Uncanny Crystal**: the Damaged Blue Crystal, a short ride west of Torwa''s camp @(66.3,75.2)'
+    it: '**Uncanny Crystal**: il Damaged Blue Crystal, poco a ovest del campo di Torwa @(66.3,75.2)'
+  - id: ws053
+    k: T
+    en: '**Uncanny Crystal** to Torwa Pathfinder'
+    it: '**Uncanny Crystal** a Torwa Pathfinder'
+  - id: ws054
+    k: D
+    en: '**The Eastern Pylon**: the Eastern Crystal Pylon on the eastern cliffs @(77.2,50.0)'
+    it: '**The Eastern Pylon**: l''Eastern Crystal Pylon sulle scogliere est @(77.2,50.0)'
+  - id: ws055
+    k: D
+    en: '**The Bait for Lar''korwi**: at Lar''korwi''s lair just below the pylon, open Torwa''s Pouch and set down the meat and the pheromone mixture; Lar''korwi (56) comes. Kill him and take his head @(79.6,49.8). Raptors surround the lair: clear them first.'
+    it: '**The Bait for Lar''korwi**: nella tana di Lar''korwi appena sotto il pilastro apri il Torwa''s Pouch e posa la carne e la miscela di feromoni; arriva Lar''korwi (56). Uccidilo e prendi la sua testa @(79.6,49.8). Intorno alla tana ci sono dei raptor: ripuliscili prima.'
+  - id: ws056
+    k: T
+    en: '**The Bait for Lar''korwi** to Torwa Pathfinder @(71.6,76.0)'
+    it: '**The Bait for Lar''korwi** a Torwa Pathfinder @(71.6,76.0)'
+- title:
+    en: 5 · The south, the west and Fire Plume Ridge (54)
+    it: 5 · Il sud, l'ovest e Fire Plume Ridge (54)
+    _flow: false
+  steps:
+  - id: ws057
+    k: D
+    en: '**Alien Ecology**: use the Scraping Vial on a hatchery, a chamber with hanging larvae, in the Gorishi hive of the Slithering Scar in the south @(48.6,85.2)'
+    it: '**Alien Ecology**: usa la Scraping Vial su una hatchery, una camera con larve appese, nell''alveare Gorishi dello Slithering Scar a sud @(48.6,85.2)'
+  - id: ws058
+    k: D
+    en: '**Bungle in the Jungle**: a Gorishi Scent Gland from the Gorishi wasps of the same hive @(53.4,85.8). Gorishi Workers below 45% health may call friends.'
+    it: '**Bungle in the Jungle**: una Gorishi Scent Gland dalle vespe Gorishi dello stesso alveare @(53.4,85.8). I Gorishi Worker sotto il 45% di vita possono chiamare aiuto.'
+  - id: ws086
+    k: D
+    class: [druid]
+    en: '**Bloodpetal Poison**: 8 Gorishi Stings from the Gorishi Wasps and Stingers (51–52) in and around the hive, about one kill in seven. Kill whatever bug stands near you to make room for more wasps; their Silithid Pox makes you take more physical damage for 30 minutes. @(53.4,85.8)'
+    it: '**Bloodpetal Poison**: 8 Gorishi Sting dai Gorishi Wasp e Stinger (51–52) dentro e intorno all''alveare, circa uno ogni sette uccisioni. Uccidi qualsiasi insetto ti stia vicino per far spazio ad altre vespe; il loro Silithid Pox ti fa subire più danno fisico per 30 minuti. @(53.4,85.8)'
+  - id: ws059
+    k: D
+    en: '**Expedition Salvation**: the Research Equipment in the south-west jungle @(38.5,66.1)'
+    it: '**Expedition Salvation**: la Research Equipment nella giungla sud-ovest @(38.5,66.1)'
+  - id: ws060
+    k: D
+    en: '**Roll the Bones**: the Dinosaur Bones you still need, on the ground among the stegodons of the south-west @(32.7,73.5). The stegodons are elite: pick the bones up around them. Gruff (57), a rare devilsaur, prowls around 38,75.'
+    it: '**Roll the Bones**: le Dinosaur Bone che ti mancano, a terra tra gli stegodon del sud-ovest @(32.7,73.5). Gli stegodon sono elite: raccogli le ossa intorno a loro. Gruff (57), un devilsaur raro, gira intorno a 38,75.'
+  - id: ws061
+    k: D
+    en: '**The Western Pylon**: the Western Crystal Pylon on the western cliffs @(23.9,59.2)'
+    it: '**The Western Pylon**: il Western Crystal Pylon sulle scogliere ovest @(23.9,59.2)'
+  - id: ws062
+    k: A
+    en: '**Finding the Source** from Krakle, by the water at Golakka Hot Springs @(30.9,50.4)'
+    it: '**Finding the Source** da Krakle, vicino all''acqua alle Golakka Hot Springs @(30.9,50.4)'
+  - id: ws087
+    k: D
+    class: [druid]
+    en: '**Bloodpetal Poison**: 8 Bloodcap from the Bloodpetal Sprouts all over the western half of the crater, here around Golakka and on the way to Fire Plume Ridge. About every other sprout gives one.'
+    it: '**Bloodpetal Poison**: 8 Bloodcap dai Bloodpetal Sprout in tutta la metà ovest del cratere, qui intorno a Golakka e sulla strada per Fire Plume Ridge. Circa un germoglio su due ne dà uno.'
+  - k: N
+    en: 'King Mosh (60), a rare devilsaur, roams the crater''s west around 27,46: if you meet him, ride away.'
+    it: 'King Mosh (60), un devilsaur raro, gira nell''ovest del cratere intorno a 27,46: se lo incontri, allontanati in sella.'
+  - id: ws063
+    k: D
+    en: '**Beware of Pterrordax**: the 15 Frenzied Pterrordax over the west of the crater, between Golakka and Fire Plume Ridge @(35.0,41.1)'
+    it: '**Beware of Pterrordax**: i 15 Frenzied Pterrordax nell''ovest del cratere, tra Golakka e Fire Plume Ridge @(35.0,41.1)'
+  - id: ws064
+    k: D
+    en: '**Finding the Source**: use Krakle''s Thermometer on the hot spot near the top of Fire Plume Ridge @(49.7,45.6)'
+    it: '**Finding the Source**: usa il termometro di Krakle sul punto caldo vicino alla cima di Fire Plume Ridge @(49.7,45.6)'
+  - id: ws065
+    k: D
+    en: '**Volcanic Activity**: 9 Un''Goro Ash from the fire elementals on Fire Plume Ridge @(49.4,48.0)'
+    it: '**Volcanic Activity**: 9 Un''Goro Ash dagli elementali del fuoco di Fire Plume Ridge @(49.4,48.0)'
+  - id: ws066
+    k: T
+    en: '**Finding the Source** to Krakle @(30.9,50.4)'
+    it: '**Finding the Source** a Krakle @(30.9,50.4)'
+  - id: ws067
+    k: A
+    en: '**The New Springs** from Krakle. It ends with Donova in Winterspring: keep it.'
+    it: '**The New Springs** da Krakle. Finisce con Donova a Winterspring: tienila.'
+  - id: ws088
+    k: G
+    class: [druid]
+    en: ride south-east to Torwa Pathfinder, at the foot of the ramp @(71.6,76.0)
+    it: cavalca a sud-est fino a Torwa Pathfinder, ai piedi della rampa @(71.6,76.0)
+  - id: ws089
+    k: T
+    class: [druid]
+    en: '**Bloodpetal Poison** to Torwa Pathfinder'
+    it: '**Bloodpetal Poison** a Torwa Pathfinder'
+  - id: ws090
+    k: A
+    class: [druid]
+    en: '**Toxic Test** from Torwa Pathfinder: he gives you the Devilsaur Barb'
+    it: '**Toxic Test** da Torwa Pathfinder: ti dà il Devilsaur Barb'
+  - id: ws093
+    k: G
+    class: [druid]
+    en: back north-west to Ringo on Fire Plume Ridge
+    it: torna a nord-ovest da Ringo su Fire Plume Ridge
+  - id: ws068
+    k: T
+    en: '**Lost!** to Ringo, on the south-east slope of Fire Plume Ridge @(51.9,49.9)'
+    it: '**Lost!** a Ringo, sul pendio sud-est di Fire Plume Ridge @(51.9,49.9)'
+  - id: ws069
+    k: A
+    en: '**A Little Help From My Friends** from Ringo'
+    it: '**A Little Help From My Friends** da Ringo'
+  - id: ws070
+    k: D
+    en: '**A Little Help From My Friends**: walk Ringo to Marshal''s Refuge. He faints on the way: wake him with Spraggle''s Canteen.'
+    it: '**A Little Help From My Friends**: accompagna Ringo a Marshal''s Refuge. Lungo la strada sviene: sveglialo con la Spraggle''s Canteen.'
+- title:
+    en: 6 · Back to Marshal's Refuge, Gadgetzan and Ratchet (54)
+    it: 6 · Ritorno a Marshal's Refuge, Gadgetzan e Ratchet (54)
+    _flow: false
+  steps:
+  - id: ws071
+    k: T
+    en: '**A Little Help From My Friends** to Spraggle Frock @(43.6,8.5)'
+    it: '**A Little Help From My Friends** a Spraggle Frock @(43.6,8.5)'
+  - id: ws072
+    k: T
+    en: '**Beware of Pterrordax** to Spraggle Frock'
+    it: '**Beware of Pterrordax** a Spraggle Frock'
+  - id: ws073
+    k: T
+    en: '**Roll the Bones** to Spark Nilminer @(43.5,7.4)'
+    it: '**Roll the Bones** a Spark Nilminer @(43.5,7.4)'
+  - id: ws074
+    k: T
+    en: '**Alien Ecology** to Hol''anyee Marshal @(43.9,7.2)'
+    it: '**Alien Ecology** a Hol''anyee Marshal @(43.9,7.2)'
+  - id: ws075
+    k: T
+    en: '**Expedition Salvation** to Williden Marshal @(44.0,7.1)'
+    it: '**Expedition Salvation** a Williden Marshal @(44.0,7.1)'
+  - id: ws076
+    k: T
+    en: '**The Northern Pylon**, **The Eastern Pylon** and **The Western Pylon** to J.D. Collie @(41.9,2.7)'
+    it: '**The Northern Pylon**, **The Eastern Pylon** e **The Western Pylon** a J.D. Collie @(41.9,2.7)'
+  - id: ws077
+    k: A
+    en: '**Making Sense of It** from J.D. Collie'
+    it: '**Making Sense of It** da J.D. Collie'
+  - id: ws078
+    k: T
+    en: '**Making Sense of It** to J.D. Collie'
+    it: '**Making Sense of It** a J.D. Collie'
+  - id: ws091
+    k: D
+    class: [druid]
+    en: '**Toxic Test**: stab any Devilsaur with the Devilsaur Barb. They are elites (54–55) with Mighty Blow and they outrun Travel Form: Hibernate or Entangling Roots one from range, walk in, stab and leave. One walks the north-east of the crater, south-east of Marshal''s Refuge. @(57.3,23.7)'
+    it: '**Toxic Test**: colpisci un Devilsaur qualsiasi con il Devilsaur Barb. Sono elite (54–55) con Mighty Blow e sono più veloci della Travel Form: Hibernate o Entangling Roots da lontano, avvicinati, colpisci e vattene. Uno gira nel nord-est del cratere, a sud-est di Marshal''s Refuge. @(57.3,23.7)'
+  - id: ws092
+    k: T
+    class: [druid]
+    en: '**Toxic Test** to Torwa Pathfinder, south along the east side @(71.6,76.0)'
+    it: '**Toxic Test** a Torwa Pathfinder, a sud lungo il lato est @(71.6,76.0)'
+  - k: N
+    class: [druid]
+    en: 'Torwa then offers A Better Ingredient: Atal''alarion in the Sunken Temple, a dungeon off this route. Take it only if you''ll run the temple.'
+    it: 'Poi Torwa offre A Better Ingredient: Atal''alarion nel Sunken Temple, un dungeon fuori da questo percorso. Prendila solo se farai il tempio.'
+  - id: ws094
+    k: G
+    class: [druid]
+    en: ride up the ramp behind Torwa and east to Gadgetzan @(51.0,29.3|Tanaris)
+    it: sali la rampa dietro Torwa e vai a est fino a Gadgetzan @(51.0,29.3|Tanaris)
+  - id: ws079
+    k: G
+    class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
+    en: fly from Marshal's Refuge to Gadgetzan
+    it: vola da Marshal's Refuge a Gadgetzan
+  - id: ws080
+    k: T
+    en: '**Bungle in the Jungle** to Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
+    it: '**Bungle in the Jungle** all''Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
+  - k: N
+    en: 'Pestlezugg then offers Pawn Captures Queen, for the Gorishi Hive Queen: skip it.'
+    it: 'Pestlezugg poi offre Pawn Captures Queen, per la Gorishi Hive Queen: saltala.'
+  - id: ws081
+    k: T
+    en: '**Super Sticky** to Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Super Sticky** a Tran''rek @(51.6,26.8|Tanaris)'
+  - id: ws082
+    k: G
+    en: fly from Gadgetzan to Ratchet
+    it: vola da Gadgetzan a Ratchet
+  - id: ws083
+    k: T
+    en: '**Volcanic Activity** to Liv Rizzlefix @(62.5,38.7|The Barrens)'
+    it: '**Volcanic Activity** a Liv Rizzlefix @(62.5,38.7|The Barrens)'
+  - k: N
+    en: 'Next: Felwood and Winterspring, from Ratchet by the flight to Astranaar (chapter *Felwood · Winterspring*).'
+    it: 'Prossima tappa: Felwood e Winterspring, da Ratchet con il volo per Astranaar (capitolo *Felwood · Winterspring*).'

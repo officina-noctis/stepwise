@@ -1,0 +1,265 @@
+# hinterlands: The Hinterlands · Stranglethorn Vale
+# Format: guide/README.md
+
+title: The Hinterlands · Stranglethorn Vale
+zone: The Hinterlands
+levels: 48–49
+sections:
+- title: 1 · Aerie Peak (48)
+  steps:
+  - id: hi001
+    k: G
+    en: off the boat in Southshore, ride north-east on the road into the Hinterlands. Aerie Peak sits just past the border @(11.8,46.8)
+    it: sceso dalla nave a Southshore, prendi la strada a nord-est che entra nelle Hinterlands. Aerie Peak è appena oltre il confine @(11.8,46.8)
+  - id: hi002
+    k: D
+    en: learn the Aerie Peak flight path from Guthrum Thunderfist, at the top of the town @(11.1,46.1)
+    it: impara il flight path di Aerie Peak da Guthrum Thunderfist, in cima al paese @(11.1,46.1)
+  - id: hi003
+    k: H
+    en: set your hearthstone with Innkeeper Thulfram @(14.2,41.6)
+    it: imposta la hearthstone da Innkeeper Thulfram @(14.2,41.6)
+  - id: hi004
+    k: A
+    en: '**Witherbark Cages** and **Fledgling Rescue** from Gryphon Master Talonaxe, inside by the aviary @(9.8,44.5)'
+    it: '**Witherbark Cages** e **Fledgling Rescue** da Gryphon Master Talonaxe, all''interno vicino all''aviario @(9.8,44.5)'
+  - id: hi005
+    k: A
+    en: '**Troll Necklace Bounty** and **Skulk Rock Clean-up** from Fraggar Thundermantle @(14.8,44.6)'
+    it: '**Troll Necklace Bounty** e **Skulk Rock Clean-up** da Fraggar Thundermantle @(14.8,44.6)'
+  - id: hi006
+    k: A
+    en: '**Repurposed Totems** from Farseer Maret Firetend, just east of the aviary @(14.4,42.6)'
+    it: '**Repurposed Totems** da Farseer Maret Firetend, appena a est dell''aviario @(14.4,42.6)'
+- title: {en: 2 · The Witherbark villages (48), it: 2 · I villaggi Witherbark (48)}
+  steps:
+  - id: hi007
+    k: D
+    en: '**Fledgling Rescue**: 6 Lost Gryphon Eggs on the ground in the hills just east of Aerie Peak @(15.6,50.5) and @(18.4,47.3)'
+    it: '**Fledgling Rescue**: 6 Lost Gryphon Egg a terra sulle colline appena a est di Aerie Peak @(15.6,50.5) e @(18.4,47.3)'
+  - id: hi008
+    k: D
+    en: '**Favored of Elune?**: 15 Wildkin Feathers on the ground where the owlbeasts roam, east and south-east of Aerie Peak @(18.4,49.8) and @(25.9,53.2). Pick them up as you ride through this chapter; Erelas takes them in Rut''theran Village later.'
+    it: '**Favored of Elune?**: 15 Wildkin Feather a terra dove girano gli owlbeast, a est e a sud-est di Aerie Peak @(18.4,49.8) e @(25.9,53.2). Raccoglile mentre attraversi la zona; Erelas le prende più avanti a Rut''theran Village.'
+  - id: hi009
+    k: D
+    en: '**Witherbark Cages**: the first two cages stand together in the Witherbark village south-east of Aerie Peak @(23.3,58.7), the third in the next village east @(32.0,57.4)'
+    it: '**Witherbark Cages**: le prime due gabbie sono insieme nel villaggio Witherbark a sud-est di Aerie Peak @(23.3,58.7), la terza nel villaggio successivo a est @(32.0,57.4)'
+  - id: hi010
+    k: D
+    en: '**Troll Necklace Bounty**: 5 Troll Tribal Necklaces from any Witherbark troll in the two villages @(24.3,57.9). Witch Doctor Ti''ik (49) and his Hexed Larvae keep to the huts of the western village, around 25,64: take your trolls outside.'
+    it: '**Troll Necklace Bounty**: 5 Troll Tribal Necklace da qualsiasi troll Witherbark dei due villaggi @(24.3,57.9). Witch Doctor Ti''ik (49) e le sue Hexed Larvae restano nelle capanne del villaggio ovest, intorno a 25,64: prendi i troll fuori.'
+  - id: hi011
+    k: G
+    en: ride back to Aerie Peak
+    it: torna ad Aerie Peak
+  - id: hi012
+    k: T
+    en: '**Witherbark Cages** to Gryphon Master Talonaxe @(9.8,44.5)'
+    it: '**Witherbark Cages** a Gryphon Master Talonaxe @(9.8,44.5)'
+  - id: hi013
+    k: A
+    en: '**The Altar of Zul** from Gryphon Master Talonaxe'
+    it: '**The Altar of Zul** da Gryphon Master Talonaxe'
+  - id: hi014
+    k: T
+    en: '**Fledgling Rescue** to Gryphon Master Talonaxe'
+    it: '**Fledgling Rescue** a Gryphon Master Talonaxe'
+  - id: hi015
+    k: T
+    en: '**Troll Necklace Bounty** to Fraggar Thundermantle @(14.8,44.6)'
+    it: '**Troll Necklace Bounty** a Fraggar Thundermantle @(14.8,44.6)'
+  - k: N
+    en: 'Fraggar offers Troll Necklace Bounty again: worth only 390 XP. Take it only if you have five more necklaces.'
+    it: 'Fraggar offre di nuovo Troll Necklace Bounty: vale solo 390 XP. Prendila solo se hai già altre cinque collane.'
+- title: {en: 3 · Skulk Rock and the Altar of Zul (48), it: 3 · Skulk Rock e l'Altar of Zul (48)}
+  steps:
+  - id: hi016
+    k: D
+    en: '**Skulk Rock Clean-up**: 10 Green Sludges and 10 Jade Oozes around Skulk Rock, in the middle of the Hinterlands @(48.8,51.4) and north of it @(47.0,41.6). Panthers move around here in stealth.'
+    it: '**Skulk Rock Clean-up**: 10 Green Sludge e 10 Jade Ooze intorno a Skulk Rock, al centro delle Hinterlands @(48.8,51.4) e a nord @(47.0,41.6). Qui girano pantere in stealth.'
+  - k: N
+    en: 'If a mob drops an OOX-09/HL Distress Beacon, accept Find OOX-09/HL! from it: the robot sits at the head of the river west of Skulk Rock @(49.4,37.7). Its escort, Rescue OOX-09/HL!, runs east to the shore with two ambushes, and Oglethorpe Obnoticus in Booty Bay pays for it (9,850 XP in all).'
+    it: 'Se un mob ti lascia un OOX-09/HL Distress Beacon, prendi da lì Find OOX-09/HL!: il robot è alla sorgente del fiume a ovest di Skulk Rock @(49.4,37.7). La scorta, Rescue OOX-09/HL!, va a est fino alla costa con due imboscate, e Oglethorpe Obnoticus a Booty Bay la paga (9.850 XP in tutto).'
+  - id: hi017
+    k: D
+    en: '**Repurposed Totems**: 12 Vilebranch Totems from the Vilebranch Soothsayers (46–47) around the foot of the Altar of Zul, and from the ground among them @(47.1,65.9). Take the Soothsayers on its west side.'
+    it: '**Repurposed Totems**: 12 Vilebranch Totem dai Vilebranch Soothsayer (46–47) ai piedi dell''Altar of Zul, e da terra tra di loro @(47.1,65.9). Prendi i Soothsayer sul lato ovest.'
+  - id: hi018
+    k: D
+    en: '**The Altar of Zul**: climb to the top of the stepped temple and come straight back down @(48.9,68.4). Qiaga the Keeper and Morta''gya the Keeper (elite, 50) stand up there with Soothsayers: don''t fight, just touch the top.'
+    it: '**The Altar of Zul**: sali in cima al tempio a gradoni e torna subito giù @(48.9,68.4). In cima ci sono Qiaga the Keeper e Morta''gya the Keeper (elite, 50) con dei Soothsayer: non combattere, tocca solo la cima.'
+  - id: hi019
+    k: H
+    en: hearth to Aerie Peak
+    it: hearthstone per Aerie Peak
+  - id: hi020
+    k: T
+    en: '**The Altar of Zul** to Gryphon Master Talonaxe @(9.8,44.5)'
+    it: '**The Altar of Zul** a Gryphon Master Talonaxe @(9.8,44.5)'
+  - k: N
+    en: 'Talonaxe then offers Thadius Grimshade, for Nethergarde Keep in the Blasted Lands: skip it.'
+    it: 'Talonaxe poi offre Thadius Grimshade, per Nethergarde Keep nelle Blasted Lands: saltala.'
+  - id: hi021
+    k: T
+    en: '**Skulk Rock Clean-up** to Fraggar Thundermantle @(14.8,44.6)'
+    it: '**Skulk Rock Clean-up** a Fraggar Thundermantle @(14.8,44.6)'
+  - id: hi022
+    k: T
+    en: '**Repurposed Totems** to Farseer Maret Firetend @(14.4,42.6)'
+    it: '**Repurposed Totems** a Farseer Maret Firetend @(14.4,42.6)'
+- title: 4 · Ironforge (48)
+  steps:
+  - id: hi023
+    k: G
+    en: fly from Aerie Peak to Ironforge
+    it: vola da Aerie Peak a Ironforge
+  - id: hi024
+    k: TR
+    class: [priest]
+    en: train your 48 ranks with High Priestess Mims, if you weren't 48 yet in Darnassus @(24.8,10.0|Ironforge)
+    it: i rank del 48 da High Priestess Mims, se a Darnassus non eri ancora al 48 @(24.8,10.0|Ironforge)
+  - id: hi025
+    k: TR
+    class: [warrior]
+    en: train your 48 ranks with Kelv Sternhammer, if you weren't 48 yet in Darnassus @(70.3,90.6|Ironforge)
+    it: i rank del 48 da Kelv Sternhammer, se a Darnassus non eri ancora al 48 @(70.3,90.6|Ironforge)
+  - id: hi050
+    k: TR
+    class: [hunter]
+    en: your 48 ranks, if you weren't 48 yet in Darnassus, from Olmin Burningbeard @(70.9,83.6|Ironforge)
+    it: i rank del 48, se a Darnassus non eri ancora al 48, da Olmin Burningbeard @(70.9,83.6|Ironforge)
+  - id: hi051
+    k: TR
+    class: [rogue]
+    en: your 48 ranks, if you weren't 48 yet in Darnassus, from Fenthwick @(51.5,15.3|Ironforge)
+    it: i rank del 48, se a Darnassus non eri ancora al 48, da Fenthwick @(51.5,15.3|Ironforge)
+  - id: hi052
+    k: TR
+    class: [shaman]
+    en: your 46 and 48 ranks from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: i rank del 46 e del 48 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: hi055
+    k: TR
+    class: [paladin]
+    en: Blessing of Sacrifice at 46; plus your other 46 and 48 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Blessing of Sacrifice al 46; più gli altri rank del 46 e 48, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: hi054
+    k: TR
+    class: [warlock]
+    en: Soul Fire at 48; plus your other 46 and 48 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Soul Fire al 48; più gli altri rank del 46 e 48, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: hi053
+    k: TR
+    class: [mage]
+    en: Conjure Mana Citrine at 48; plus your other 46 and 48 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Conjure Mana Citrine al 48; più gli altri rank del 46 e 48, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: hi026
+    k: H
+    en: set your hearthstone with Innkeeper Firebrew, in the Stonefire Tavern @(18.1,51.4|Ironforge). *Searing Gorge* starts with the hearth back here.
+    it: imposta la hearthstone da Innkeeper Firebrew, nella Stonefire Tavern @(18.1,51.4|Ironforge). *Searing Gorge* comincia con la hearthstone per tornare qui.
+  - id: hi027
+    k: G
+    en: take the Deeprun Tram to Stormwind, then fly from Stormwind to Booty Bay
+    it: prendi il Deeprun Tram per Stormwind, poi vola da Stormwind a Booty Bay
+- title: {en: '5 · Booty Bay: the Bloodsail ships (48)', it: '5 · Booty Bay: le navi Bloodsail (48)'}
+  steps:
+  - id: hi028
+    k: A
+    en: the next **The Bloodsail Buccaneers** from First Mate Crazz, on the docks @(28.1,76.2|Stranglethorn Vale)
+    it: la successiva **The Bloodsail Buccaneers** da First Mate Crazz, sul molo @(28.1,76.2|Stranglethorn Vale)
+  - id: hi029
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn, upstairs @(27.2,77.0|Stranglethorn Vale)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn, al piano di sopra @(27.2,77.0|Stranglethorn Vale)'
+  - id: hi030
+    k: A
+    en: the next **The Bloodsail Buccaneers** from Fleet Master Seahorn
+    it: la successiva **The Bloodsail Buccaneers** da Fleet Master Seahorn
+  - id: hi031
+    k: A
+    en: '**Voodoo Dues** from "Sea Wolf" MacKinley @(27.8,77.1|Stranglethorn Vale)'
+    it: '**Voodoo Dues** da "Sea Wolf" MacKinley @(27.8,77.1|Stranglethorn Vale)'
+  - id: hi032
+    k: A
+    en: '**Akiris by the Bundle** from Privateer Bloads @(26.8,76.4|Stranglethorn Vale)'
+    it: '**Akiris by the Bundle** da Privateer Bloads @(26.8,76.4|Stranglethorn Vale)'
+  - id: hi033
+    k: A
+    en: '**Zanzil''s Secret** from Crank Fizzlebub, inside @(27.1,77.2|Stranglethorn Vale)'
+    it: '**Zanzil''s Secret** da Crank Fizzlebub, all''interno @(27.1,77.2|Stranglethorn Vale)'
+  - id: hi034
+    k: A
+    en: '**Stranglethorn Fever** from Fin Fizracket, beside the inn @(27.6,76.7|Stranglethorn Vale), only with your group'
+    it: '**Stranglethorn Fever** da Fin Fizracket, accanto alla inn @(27.6,76.7|Stranglethorn Vale), solo con il tuo gruppo'
+  - k: N
+    en: 'Stranglethorn Fever ends with three waves of gorillas and Mokk the Savage at Witch Doctor Unbagwa: in players'' recordings, 12 of 27 who started it died there. Take it only with a friend or two.'
+    it: 'Stranglethorn Fever finisce con tre ondate di gorilla e Mokk the Savage da Witch Doctor Unbagwa: nelle registrazioni dei giocatori, 12 su 27 sono morti lì. Prendila solo con uno o due amici.'
+  - k: N
+    en: 'If you escorted the robot in Feralas or in the Hinterlands, Oglethorpe Obnoticus pays for it here @(28.4,76.4|Stranglethorn Vale): hand in Rescue OOX-22/FE! or Rescue OOX-09/HL!.'
+    it: 'Se hai scortato il robot a Feralas o nelle Hinterlands, Oglethorpe Obnoticus ti paga qui @(28.4,76.4|Stranglethorn Vale): consegna Rescue OOX-22/FE! o Rescue OOX-09/HL!.'
+  - id: hi035
+    k: D
+    en: '**The Bloodsail Buccaneers**: 10 Bloodsail Swashbucklers, the Bloodsail Charts and the Bloodsail Orders at the pirate camp on the Wild Shore, just south of Booty Bay @(28.4,82.2|Stranglethorn Vale). The charts and orders lie in the camp @(27.2,82.7|Stranglethorn Vale).'
+    it: '**The Bloodsail Buccaneers**: 10 Bloodsail Swashbuckler, le Bloodsail Charts e i Bloodsail Orders al campo dei pirati sulla Wild Shore, appena a sud di Booty Bay @(28.4,82.2|Stranglethorn Vale). Charts e Orders sono nel campo @(27.2,82.7|Stranglethorn Vale).'
+  - id: hi036
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn @(27.2,77.0|Stranglethorn Vale)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn @(27.2,77.0|Stranglethorn Vale)'
+  - id: hi037
+    k: A
+    en: the last **The Bloodsail Buccaneers** from Fleet Master Seahorn
+    it: l'ultima **The Bloodsail Buccaneers** da Fleet Master Seahorn
+  - id: hi038
+    k: D
+    en: '**The Bloodsail Buccaneers**: the three captains on the ships anchored off the coast south of Booty Bay. Captain Stillwater (45) @(33.1,88.3|Stranglethorn Vale) and Captain Keelhaul (46) @(29.2,88.4|Stranglethorn Vale) on the nearer decks, Fleet Master Firallon (48) on the flagship @(30.6,90.6|Stranglethorn Vale), each with a crew of 42–45 pirates. Swim out and clear each deck from the edge.'
+    it: '**The Bloodsail Buccaneers**: i tre capitani sulle navi ancorate al largo della costa a sud di Booty Bay. Captain Stillwater (45) @(33.1,88.3|Stranglethorn Vale) e Captain Keelhaul (46) @(29.2,88.4|Stranglethorn Vale) sui ponti più vicini, Fleet Master Firallon (48) sull''ammiraglia @(30.6,90.6|Stranglethorn Vale), ognuno con una ciurma di pirati di 42–45. Raggiungile a nuoto e ripulisci ogni ponte partendo dal bordo.'
+  - id: hi039
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn @(27.2,77.0|Stranglethorn Vale)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn @(27.2,77.0|Stranglethorn Vale)'
+- title: {en: 6 · The coast north of Booty Bay (48–49), it: 6 · La costa a nord di Booty Bay (48–49)}
+  steps:
+  - id: hi040
+    k: D
+    en: '**Akiris by the Bundle**: 10 Akiris Reeds from the Naga Explorers on the beaches north of the Bloodsail camp, through the tunnel and up the coast @(26.0,62.5|Stranglethorn Vale)'
+    it: '**Akiris by the Bundle**: 10 Akiris Reed dai Naga Explorer sulle spiagge a nord del campo Bloodsail, oltre il tunnel e su per la costa @(26.0,62.5|Stranglethorn Vale)'
+  - id: hi041
+    k: D
+    en: '**Zanzil''s Secret**: 12 Zanzil''s Mixture from any Zanzil follower, at the troll ruins inland @(39.7,58.4|Stranglethorn Vale) and further north @(34.7,51.6|Stranglethorn Vale)'
+    it: '**Zanzil''s Secret**: 12 Zanzil''s Mixture da qualsiasi seguace di Zanzil, alle rovine dei troll nell''entroterra @(39.7,58.4|Stranglethorn Vale) e più a nord @(34.7,51.6|Stranglethorn Vale)'
+  - id: hi042
+    k: D
+    en: '**Voodoo Dues**: Chucky''s Huge Ring from Chucky "Ten Thumbs", in the southern ruins @(40.1,58.3|Stranglethorn Vale); Maury''s Clubbed Foot from Maury "Club Foot" Wilkins and Jon-Jon''s Golden Spyglass from Jon-Jon the Crow, standing together in the northern ruins @(35.2,51.1|Stranglethorn Vale)'
+    it: '**Voodoo Dues**: Chucky''s Huge Ring da Chucky "Ten Thumbs", nelle rovine sud @(40.1,58.3|Stranglethorn Vale); Maury''s Clubbed Foot da Maury "Club Foot" Wilkins e Jon-Jon''s Golden Spyglass da Jon-Jon the Crow, che stanno insieme nelle rovine nord @(35.2,51.1|Stranglethorn Vale)'
+  - id: hi043
+    k: D
+    en: '**Stranglethorn Fever**, with your group: 10 Gorilla Fangs from the Elder Mistvale Gorillas in the hills above Booty Bay, then hand them to Witch Doctor Unbagwa in the Spirit Den @(35.3,60.4|Stranglethorn Vale) and fight the waves until Mokk the Savage drops his heart'
+    it: '**Stranglethorn Fever**, con il tuo gruppo: 10 Gorilla Fang dagli Elder Mistvale Gorilla sulle colline sopra Booty Bay, poi consegnali a Witch Doctor Unbagwa nella Spirit Den @(35.3,60.4|Stranglethorn Vale) e combatti le ondate finché Mokk the Savage non lascia il suo cuore'
+  - id: hi044
+    k: G
+    en: ride back to Booty Bay
+    it: torna a Booty Bay
+  - id: hi045
+    k: T
+    en: '**Akiris by the Bundle** to Privateer Bloads @(26.8,76.4|Stranglethorn Vale)'
+    it: '**Akiris by the Bundle** a Privateer Bloads @(26.8,76.4|Stranglethorn Vale)'
+  - id: hi046
+    k: A
+    en: 'the next **Akiris by the Bundle** from Privateer Bloads. It goes to Privateer Groy in Theramore: keep it for *Tanaris · Un''Goro Crater*.'
+    it: 'la successiva **Akiris by the Bundle** da Privateer Bloads. Va a Privateer Groy a Theramore: tienila per *Tanaris · Un''Goro Crater*.'
+  - id: hi047
+    k: T
+    en: '**Zanzil''s Secret** to Crank Fizzlebub @(27.1,77.2|Stranglethorn Vale)'
+    it: '**Zanzil''s Secret** a Crank Fizzlebub @(27.1,77.2|Stranglethorn Vale)'
+  - id: hi048
+    k: T
+    en: '**Voodoo Dues** to "Sea Wolf" MacKinley @(27.8,77.1|Stranglethorn Vale)'
+    it: '**Voodoo Dues** a "Sea Wolf" MacKinley @(27.8,77.1|Stranglethorn Vale)'
+  - id: hi049
+    k: T
+    en: '**Stranglethorn Fever** to Fin Fizracket @(27.6,76.7|Stranglethorn Vale), if you did it'
+    it: '**Stranglethorn Fever** a Fin Fizracket @(27.6,76.7|Stranglethorn Vale), se l''hai fatta'
+  - k: N
+    en: 'Next: Searing Gorge, starting with the hearth to Ironforge (chapter *Searing Gorge*).'
+    it: 'Prossima tappa: Searing Gorge, che comincia con la hearthstone per Ironforge (capitolo *Searing Gorge*).'

@@ -1,0 +1,374 @@
+# felwood: Felwood · Darnassus · Feralas
+# Format: guide/README.md
+
+title: Felwood · Darnassus · Feralas
+zone: Felwood
+levels: 52–53
+sections:
+- title: {en: 1 · The Emerald Sanctuary (52), it: 1 · L'Emerald Sanctuary (52)}
+  steps:
+  - id: fw001
+    k: G
+    en: from Talrendis Point ride west along the road past Forest Song, then north-west into Felwood. The Emerald Sanctuary is the druids' camp by the road just past the Ashenvale border @(51.1,81.8)
+    it: da Talrendis Point vai a ovest lungo la strada oltre Forest Song, poi a nord-ovest fino a Felwood. L'Emerald Sanctuary è il campo dei druidi sulla strada appena oltre il confine con Ashenvale @(51.1,81.8)
+  - id: fw002
+    k: A
+    en: '**The Corruption of the Jadefire** from Eridan Bluewind, inside @(51.4,81.5)'
+    it: '**The Corruption of the Jadefire** da Eridan Bluewind, all''interno @(51.4,81.5)'
+  - id: fw003
+    k: A
+    en: '**Verifying the Corruption** from Taronn Redfeather @(50.9,81.6)'
+    it: '**Verifying the Corruption** da Taronn Redfeather @(50.9,81.6)'
+  - id: fw004
+    k: A
+    en: '**Forces of Jaedenar** from Greta Mosshoof @(51.2,82.1)'
+    it: '**Forces of Jaedenar** da Greta Mosshoof @(51.2,82.1)'
+  - id: fw005
+    k: A
+    en: '**A Sampling of Putrescence** from Kelek Skykeeper @(51.1,81.8)'
+    it: '**A Sampling of Putrescence** da Kelek Skykeeper @(51.1,81.8)'
+  - id: fw006
+    k: A
+    en: '**Timbermaw Ally** from Grazle, the furbolg by the road just south of the Sanctuary @(50.9,85.0)'
+    it: '**Timbermaw Ally** da Grazle, il furbolg sulla strada appena a sud del Sanctuary @(50.9,85.0)'
+  - id: fw007
+    k: A
+    en: '**Cleansing Felwood** from Arathandris Silversky, in the ruins just east of Grazle @(54.2,86.8)'
+    it: '**Cleansing Felwood** da Arathandris Silversky, tra le rovine appena a est di Grazle @(54.2,86.8)'
+  - id: fw008
+    k: D
+    en: '**Timbermaw Ally**: 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners in Deadwood Village, just south-west of Grazle @(48.5,91.4)'
+    it: '**Timbermaw Ally**: 6 Deadwood Warrior, 6 Deadwood Pathfinder e 6 Deadwood Gardener a Deadwood Village, appena a sud-ovest di Grazle @(48.5,91.4)'
+  - id: fw009
+    k: T
+    en: '**Timbermaw Ally** to Grazle @(50.9,85.0)'
+    it: '**Timbermaw Ally** a Grazle @(50.9,85.0)'
+  - id: fw010
+    k: A
+    en: '**Speak to Nafien** from Grazle. Nafien guards Timbermaw Hold, at the north end of Felwood: keep it.'
+    it: '**Speak to Nafien** da Grazle. Nafien sorveglia Timbermaw Hold, all''estremità nord di Felwood: tienila.'
+  - k: N
+    en: 'Keep the Deadwood Headdress Feathers the furbolgs drop: Grazle and Nafien each take five for a small quest (550 XP).'
+    it: 'Tieni le Deadwood Headdress Feather che lasciano i furbolg: Grazle e Nafien ne prendono cinque ciascuno per una piccola quest (550 XP).'
+- title: {en: 2 · Jadefire Glen and Jaedenar (52), it: 2 · Jadefire Glen e Jaedenar (52)}
+  steps:
+  - id: fw011
+    k: D
+    en: '**The Corruption of the Jadefire**: 11 Jadefire Felsworn in Jadefire Glen, west of the road @(41.7,86.2); 9 Jadefire Shadowstalkers and 9 Jadefire Rogues in the Ruins of Constellas @(37.2,67.4); and Xavathras (54), at the back of the ruins @(32.5,67.0). Clear his Shadowstalkers one at a time, then pull him alone at full health.'
+    it: '**The Corruption of the Jadefire**: 11 Jadefire Felsworn nella Jadefire Glen, a ovest della strada @(41.7,86.2); 9 Jadefire Shadowstalker e 9 Jadefire Rogue nelle Ruins of Constellas @(37.2,67.4); e Xavathras (54), in fondo alle rovine @(32.5,67.0). Abbatti i suoi Shadowstalker uno alla volta, poi tiralo da solo con la vita piena.'
+  - id: fw012
+    k: D
+    en: '**A Little Slime Goes a Long Way**: 6 Filled Cursed Ooze Jars. Use Laris'' empty jar on the Cursed Oozes in the glen''s streams @(40.4,72.5)'
+    it: '**A Little Slime Goes a Long Way**: 6 Filled Cursed Ooze Jar. Usa il vaso vuoto di Laris sui Cursed Ooze nei ruscelli della valle @(40.4,72.5)'
+  - id: fw013
+    k: D
+    en: '**Forces of Jaedenar**: 4 Jaedenar Hounds, 4 Jaedenar Guardians, 6 Jaedenar Adepts and 6 Jaedenar Cultists at Jaedenar, the ruined temple north of the glen @(38.1,60.5). The Spirit of Trey Lightforge (elite, 53) haunts its west end around 35,60.'
+    it: '**Forces of Jaedenar**: 4 Jaedenar Hound, 4 Jaedenar Guardian, 6 Jaedenar Adept e 6 Jaedenar Cultist a Jaedenar, il tempio in rovina a nord della valle @(38.1,60.5). Lo Spirit of Trey Lightforge (elite, 53) infesta l''estremità ovest intorno a 35,60.'
+  - id: fw014
+    k: D
+    en: '**A Little Slime Goes a Long Way**: 6 Filled Tainted Ooze Jars. Use the empty jar on the Tainted Oozes around Jaedenar''s fel pools @(40.3,58.9). Laris takes the jars in Ironforge: keep them.'
+    it: '**A Little Slime Goes a Long Way**: 6 Filled Tainted Ooze Jar. Usa il vaso vuoto sui Tainted Ooze intorno alle pozze di vil di Jaedenar @(40.3,58.9). Laris prende i vasi a Ironforge: tienili.'
+  - id: fw015
+    k: D
+    en: '**A Sampling of Putrescence**: 8 Putrescent Bear Organs and 10 Putrescent Wolf Organs from the Angerclaw bears and Felpaw wolves you meet along the road @(45.3,84.3) and @(50.8,86.4)'
+    it: '**A Sampling of Putrescence**: 8 Putrescent Bear Organ e 10 Putrescent Wolf Organ dagli orsi Angerclaw e dai lupi Felpaw che incontri lungo la strada @(45.3,84.3) e @(50.8,86.4)'
+  - id: fw016
+    k: G
+    en: ride back to the Emerald Sanctuary
+    it: torna all'Emerald Sanctuary
+  - id: fw017
+    k: T
+    en: '**Forces of Jaedenar** to Greta Mosshoof @(51.2,82.1)'
+    it: '**Forces of Jaedenar** a Greta Mosshoof @(51.2,82.1)'
+  - id: fw018
+    k: A
+    en: '**Collection of the Corrupt Water** from Greta Mosshoof'
+    it: '**Collection of the Corrupt Water** da Greta Mosshoof'
+  - id: fw019
+    k: T
+    en: '**The Corruption of the Jadefire** to Eridan Bluewind @(51.4,81.5)'
+    it: '**The Corruption of the Jadefire** a Eridan Bluewind @(51.4,81.5)'
+  - id: fw020
+    k: A
+    en: '**Further Corruption** from Eridan Bluewind'
+    it: '**Further Corruption** da Eridan Bluewind'
+  - id: fw021
+    k: T
+    en: '**A Sampling of Putrescence** to Kelek Skykeeper @(51.1,81.8)'
+    it: '**A Sampling of Putrescence** a Kelek Skykeeper @(51.1,81.8)'
+- title: {en: 3 · North Felwood (52–53), it: 3 · Felwood nord (52–53)}
+  steps:
+  - id: fw022
+    k: D
+    en: '**Verifying the Corruption**: follow the road north to Shatter Scar Vale, walk to each crater and kill 2 Entropic Beasts and 2 Entropic Horrors between them @(40.9,41.3). An Infernal Sentry (elite, 53) stands among the craters: walk round it.'
+    it: '**Verifying the Corruption**: segui la strada a nord fino alla Shatter Scar Vale, vai a ogni cratere e uccidi 2 Entropic Beast e 2 Entropic Horror tra un cratere e l''altro @(40.9,41.3). Tra i crateri c''è un Infernal Sentry (elite, 53): giragli intorno.'
+  - id: fw023
+    k: D
+    en: learn the Talonbranch Glade flight path from Mishellena, on the road north @(62.5,24.2)
+    it: impara il flight path di Talonbranch Glade da Mishellena, sulla strada verso nord @(62.5,24.2)
+  - id: fw024
+    k: D
+    en: '**Cleansing Felwood**: 15 Blood Amber from the Warpwood treants of Irontree Woods, west of Talonbranch Glade @(57.2,18.6)'
+    it: '**Cleansing Felwood**: 15 Blood Amber dai treant Warpwood degli Irontree Woods, a ovest di Talonbranch Glade @(57.2,18.6)'
+  - id: fw025
+    k: D
+    en: '**Further Corruption**: 8 Jadefire Tricksters, 8 Jadefire Betrayers and 8 Jadefire Hellcallers at Jadefire Run, the satyr valley in the north-west @(42.1,17.3), and Xavaric (55) at its far end @(39.1,22.1). Clear his Hellcallers (53–54) one at a time before you pull him.'
+    it: '**Further Corruption**: 8 Jadefire Trickster, 8 Jadefire Betrayer e 8 Jadefire Hellcaller alla Jadefire Run, la valle dei satiri a nord-ovest @(42.1,17.3), e Xavaric (55) in fondo @(39.1,22.1). Abbatti i suoi Hellcaller (53–54) uno alla volta prima di tirare lui.'
+  - id: fw026
+    k: A
+    en: '**Flute of Xavaric** from the flute Xavaric drops'
+    it: '**Flute of Xavaric** dal flauto che lascia Xavaric'
+  - id: fw027
+    k: D
+    en: '**Flute of Xavaric**: 5 Jadefire Felbind from any Jadefire satyr of the valley @(42.6,16.9)'
+    it: '**Flute of Xavaric**: 5 Jadefire Felbind da qualsiasi satiro Jadefire della valle @(42.6,16.9)'
+  - id: fw028
+    k: D
+    en: '**Collection of the Corrupt Water**: use the Empty Canteen at the corrupted moonwell in the middle of Jaedenar @(35.2,59.8)'
+    it: '**Collection of the Corrupt Water**: usa l''Empty Canteen al pozzo lunare corrotto al centro di Jaedenar @(35.2,59.8)'
+  - id: fw029
+    k: G
+    en: ride south-east to the Emerald Sanctuary
+    it: torna a sud-est all'Emerald Sanctuary
+  - id: fw030
+    k: T
+    en: '**Verifying the Corruption** to Taronn Redfeather @(50.9,81.6)'
+    it: '**Verifying the Corruption** a Taronn Redfeather @(50.9,81.6)'
+  - id: fw031
+    k: T
+    en: '**Further Corruption** and **Flute of Xavaric** to Eridan Bluewind @(51.4,81.5)'
+    it: '**Further Corruption** e **Flute of Xavaric** a Eridan Bluewind @(51.4,81.5)'
+  - id: fw032
+    k: A
+    en: '**Felbound Ancients** from Eridan Bluewind. You fill the vial in Darnassus, later in this chapter: keep it.'
+    it: '**Felbound Ancients** da Eridan Bluewind. Riempi la fiala a Darnassus, più avanti in questo capitolo: tienila.'
+  - id: fw033
+    k: T
+    en: '**Collection of the Corrupt Water** to Greta Mosshoof @(51.2,82.1)'
+    it: '**Collection of the Corrupt Water** a Greta Mosshoof @(51.2,82.1)'
+  - id: fw034
+    k: A
+    en: '**Seeking Spiritual Aid** from Greta Mosshoof. It ends in Ratchet: keep it for the next chapter.'
+    it: '**Seeking Spiritual Aid** da Greta Mosshoof. Finisce a Ratchet: tienila per il prossimo capitolo.'
+  - id: fw035
+    k: T
+    en: '**Cleansing Felwood** to Arathandris Silversky @(54.2,86.8)'
+    it: '**Cleansing Felwood** ad Arathandris Silversky @(54.2,86.8)'
+- title: 4 · Timbermaw Hold (53)
+  steps:
+  - id: fw036
+    k: G
+    en: ride north up the road from the Sanctuary, all the way to the cave mouth of Timbermaw Hold
+    it: dal Sanctuary sali la strada verso nord fino all'ingresso della grotta di Timbermaw Hold
+  - id: fw037
+    k: T
+    en: '**Speak to Nafien** to Nafien, who guards the cave mouth @(64.8,8.2)'
+    it: '**Speak to Nafien** a Nafien, che sorveglia l''ingresso della grotta @(64.8,8.2)'
+  - id: fw038
+    k: A
+    en: '**Deadwood of the North** from Nafien'
+    it: '**Deadwood of the North** da Nafien'
+  - id: fw039
+    k: D
+    en: '**Deadwood of the North**: 6 Deadwood Den Watchers, 6 Deadwood Avengers and 6 Deadwood Shamans in Felpaw Village, in the hills west of the cave @(62.5,8.4). Den Watchers are 53–54 and Avengers 54–55; they call friends within 25 yards below half health and run for help below 15%.'
+    it: '**Deadwood of the North**: 6 Deadwood Den Watcher, 6 Deadwood Avenger e 6 Deadwood Shaman a Felpaw Village, sulle colline a ovest della grotta @(62.5,8.4). I Den Watcher sono 53–54 e gli Avenger 54–55; sotto metà vita chiamano aiuto entro 25 yard e sotto il 15% scappano a chiamare aiuto.'
+  - id: fw040
+    k: T
+    en: '**Deadwood of the North** to Nafien @(64.8,8.2)'
+    it: '**Deadwood of the North** a Nafien @(64.8,8.2)'
+  - id: fw041
+    k: A
+    en: '**Speak to Salfa** from Nafien'
+    it: '**Speak to Salfa** da Nafien'
+  - k: N
+    en: 'Any Deadwood here can drop a Deadwood Ritual Totem: its quest needs Neutral with the Timbermaw, so leave it unless you have it.'
+    it: 'Qualsiasi Deadwood qui può lasciare un Deadwood Ritual Totem: la sua quest richiede Neutral con i Timbermaw, quindi lascialo stare se non ce l''hai.'
+- title: {en: 5 · Western Winterspring and Everlook (53), it: 5 · Winterspring ovest ed Everlook (53)}
+  steps:
+  - id: fw042
+    k: G
+    en: walk through Timbermaw Hold's tunnel to its Winterspring end
+    it: attraversa il tunnel di Timbermaw Hold fino all'uscita su Winterspring
+  - id: fw043
+    k: T
+    en: '**Speak to Salfa** to Salfa, right at the tunnel''s exit @(27.7,34.5|Winterspring)'
+    it: '**Speak to Salfa** a Salfa, proprio all''uscita del tunnel @(27.7,34.5|Winterspring)'
+  - id: fw044
+    k: G
+    en: ride south to Donova Snowden's camp beside the hot springs @(31.3,45.2|Winterspring)
+    it: vai a sud fino al campo di Donova Snowden accanto alle sorgenti calde @(31.3,45.2|Winterspring)
+  - id: fw045
+    k: T
+    en: '**It''s a Secret to Everybody** to Donova Snowden @(31.3,45.2|Winterspring)'
+    it: '**It''s a Secret to Everybody** a Donova Snowden @(31.3,45.2|Winterspring)'
+  - id: fw046
+    k: A
+    en: '**The Videre Elixir** from Donova Snowden. Gregan, in Feralas later in this chapter, brews it: keep it.'
+    it: '**The Videre Elixir** da Donova Snowden. Gregan, a Feralas più avanti in questo capitolo, lo prepara: tienila.'
+  - id: fw047
+    k: G
+    en: ride east along the road to Everlook @(61.4,38.8|Winterspring)
+    it: vai a est lungo la strada fino a Everlook @(61.4,38.8|Winterspring)
+  - id: fw048
+    k: D
+    en: learn the Everlook flight path from Maethrya @(62.3,36.6|Winterspring)
+    it: impara il flight path di Everlook da Maethrya @(62.3,36.6|Winterspring)
+  - id: fw049
+    k: H
+    en: set your hearthstone with Innkeeper Vizzie @(61.4,38.8|Winterspring). The next chapter starts in Winterspring.
+    it: imposta la hearthstone da Innkeeper Vizzie @(61.4,38.8|Winterspring). Il prossimo capitolo comincia a Winterspring.
+  - id: fw050
+    k: T
+    en: '**Felnok Steelspring** to Felnok Steelspring @(61.6,38.6|Winterspring)'
+    it: '**Felnok Steelspring** a Felnok Steelspring @(61.6,38.6|Winterspring)'
+  - id: fw051
+    k: A
+    en: '**Chillwind Horns** from Felnok Steelspring. The Chillwind Chimaeras are on Winterspring''s road, in the next chapter: keep it.'
+    it: '**Chillwind Horns** da Felnok Steelspring. Le Chillwind Chimaera sono sulla strada di Winterspring, nel prossimo capitolo: tienila.'
+- title: {en: 6 · Teldrassil and Darnassus (53), it: 6 · Teldrassil e Darnassus (53)}
+  steps:
+  - id: fw052
+    k: G
+    en: fly from Everlook to Rut'theran Village. The flight changes at Talonbranch Glade and Auberdine.
+    it: vola da Everlook a Rut'theran Village. Il volo fa scalo a Talonbranch Glade e ad Auberdine.
+  - id: fw053
+    k: T
+    en: '**Favored of Elune?** to Erelas Ambersky @(55.5,92.0|Teldrassil)'
+    it: '**Favored of Elune?** a Erelas Ambersky @(55.5,92.0|Teldrassil)'
+  - id: fw054
+    k: A
+    en: '**Moontouched Wildkin** from Erelas Ambersky. The wildkin are on Winterspring''s road: keep it.'
+    it: '**Moontouched Wildkin** da Erelas Ambersky. I wildkin sono sulla strada di Winterspring: tienila.'
+  - id: fw055
+    k: G
+    en: take the portal to Darnassus @(55.9,89.3|Teldrassil)
+    it: prendi il portale per Darnassus @(55.9,89.3|Teldrassil)
+  - id: fw056
+    k: D
+    en: '**Felbound Ancients**: fill Eridan''s Vial at the moonwell inside the Temple of the Moon @(39.2,85.6|Darnassus)'
+    it: '**Felbound Ancients**: riempi la fiala di Eridan al pozzo lunare dentro il Temple of the Moon @(39.2,85.6|Darnassus)'
+  - id: fw057
+    k: T
+    en: '**Rise of the Silithid** to Gracina Spiritmight, beside Tyrande in the temple @(41.8,85.6|Darnassus)'
+    it: '**Rise of the Silithid** a Gracina Spiritmight, accanto a Tyrande nel tempio @(41.8,85.6|Darnassus)'
+  - id: fw058
+    k: A
+    en: '**March of the Silithid** from Gracina Spiritmight. It goes to Alchemist Pestlezugg in Gadgetzan: keep it.'
+    it: '**March of the Silithid** da Gracina Spiritmight. Va all''Alchemist Pestlezugg a Gadgetzan: tienila.'
+  - id: fw059
+    k: TR
+    class: [priest]
+    en: train your 52 ranks with the priest trainers in the Temple of the Moon
+    it: i rank del 52 dai priest trainer nel Temple of the Moon
+  - id: fw060
+    k: TR
+    class: [warrior]
+    en: train your 52 ranks with the warrior trainers on the Warrior's Terrace
+    it: i rank del 52 dai warrior trainer sul Warrior's Terrace
+  - id: fw080
+    k: TR
+    class: [hunter]
+    en: Arcane Shot (Rank 7), Scorpid Sting (Rank 4) and Mend Pet (Rank 6) at 52 from Jeen'ra Nightrunner in the Cenarion Enclave @(39.7,5.4|Darnassus)
+    it: Arcane Shot (Rank 7), Scorpid Sting (Rank 4) e Mend Pet (Rank 6) al 52 da Jeen'ra Nightrunner nel Cenarion Enclave @(39.7,5.4|Darnassus)
+  - id: fw081
+    k: TR
+    class: [rogue]
+    en: Instant Poison V, Mind-numbing Poison III, Backstab (Rank 7), Rupture (Rank 5) and Feint (Rank 4) at 52 from Erion Shadewhisper in the Cenarion Enclave @(34.5,25.9|Darnassus)
+    it: Instant Poison V, Mind-numbing Poison III, Backstab (Rank 7), Rupture (Rank 5) e Feint (Rank 4) al 52 da Erion Shadewhisper nel Cenarion Enclave @(34.5,25.9|Darnassus)
+  - id: fw082
+    k: TR
+    class: [druid]
+    en: 'your 50 and 52 ranks from Denatharion in the Cenarion Enclave @(34.8,7.3|Darnassus). Gift of the Wild isn''t trained: it comes from Book: Gift of the Wild, a rare drop from level 46+ elites (Zul''Farrak and the Sunken Temple among them) that also sells on the Auction House.'
+    it: 'i rank del 50 e del 52 da Denatharion nel Cenarion Enclave @(34.8,7.3|Darnassus). Gift of the Wild non si impara dal trainer: arriva dal Book: Gift of the Wild, un drop raro degli elite dal 46 in su (anche a Zul''Farrak e nel Sunken Temple) che si trova anche all''Auction House.'
+  - id: fw083
+    k: A
+    class: [druid]
+    en: '**Torwa Pathfinder** from Mathrengyl Bearwalker, beside him. Torwa camps in Un''Goro Crater, which you cross again in *Winterspring · Un''Goro*: keep it. @(35.4,8.4|Darnassus)'
+    it: '**Torwa Pathfinder** da Mathrengyl Bearwalker, accanto a lui. Torwa è accampato nell''Un''Goro Crater, che riattraversi in *Winterspring · Un''Goro*: tienila. @(35.4,8.4|Darnassus)'
+  - id: fw061
+    k: T
+    en: '**Un''Goro Soil** to Jenal, in the Cenarion Enclave, west of the druids'' building @(31.5,8.3|Darnassus)'
+    it: '**Un''Goro Soil** a Jenal, nel Cenarion Enclave, a ovest dell''edificio dei druidi @(31.5,8.3|Darnassus)'
+  - id: fw062
+    k: A
+    en: '**Morrowgrain Research** from Arch Druid Fandral Staghelm, at the top of the druids'' building @(34.8,9.3|Darnassus). Go in by its south door @(35.8,11.6|Darnassus).'
+    it: '**Morrowgrain Research** dall''Arch Druid Fandral Staghelm, in cima all''edificio dei druidi @(34.8,9.3|Darnassus). Entra dalla porta sud @(35.8,11.6|Darnassus).'
+  - id: fw063
+    k: T
+    en: '**Morrowgrain Research** and **Beneath Nordrassil** to Mathrengyl Bearwalker, lower down in the same building @(35.4,8.4|Darnassus)'
+    it: '**Morrowgrain Research** e **Beneath Nordrassil** a Mathrengyl Bearwalker, più in basso nello stesso edificio @(35.4,8.4|Darnassus)'
+  - k: N
+    en: 'Mathrengyl''s next task grows ten Morrowgrain over several hours: skip it.'
+    it: 'Il compito successivo di Mathrengyl fa crescere dieci Morrowgrain in diverse ore: saltalo.'
+- title: {en: '7 · Feralas, second visit (53)', it: '7 · Feralas, seconda visita (53)'}
+  steps:
+  - id: fw064
+    k: G
+    en: take the portal back to Rut'theran Village and fly to Feathermoon Stronghold, then take the boat to the Forgotten Coast
+    it: prendi il portale per tornare a Rut'theran Village e vola a Feathermoon Stronghold, poi prendi la barca per la Forgotten Coast
+  - id: fw065
+    k: A
+    en: '**Zapped Giants** and **Fuel for the Zapping** from Zorbin Fandazzle, on the dock where the boat lands @(44.8,43.4|Feralas)'
+    it: '**Zapped Giants** e **Fuel for the Zapping** da Zorbin Fandazzle, sul molo dove arriva la barca @(44.8,43.4|Feralas)'
+  - id: fw066
+    k: D
+    en: '**Fuel for the Zapping**: 10 Water Elemental Cores from the Sea Sprays (46–47) and Sea Elementals along the shore just south of the dock @(44.9,48.6|Feralas)'
+    it: '**Fuel for the Zapping**: 10 Water Elemental Core dai Sea Spray (46–47) e dai Sea Elemental lungo la riva appena a sud del molo @(44.9,48.6|Feralas)'
+  - id: fw067
+    k: D
+    en: '**Zapped Giants**: zap the Wave and Deep Striders wading off the same beach with Zorbin''s Ultra-Shrinker first: shrunken, they lose their elite strength @(44.1,49.1|Feralas). The Shrinker lasts two hours.'
+    it: '**Zapped Giants**: prima colpisci con l''Ultra-Shrinker di Zorbin i Wave e Deep Strider che camminano nell''acqua davanti alla stessa spiaggia: rimpiccioliti perdono la forza da elite @(44.1,49.1|Feralas). Lo Shrinker dura due ore.'
+  - id: fw068
+    k: T
+    en: '**Zapped Giants** and **Fuel for the Zapping** to Zorbin Fandazzle @(44.8,43.4|Feralas)'
+    it: '**Zapped Giants** e **Fuel for the Zapping** a Zorbin Fandazzle @(44.8,43.4|Feralas)'
+  - id: fw069
+    k: G
+    en: ride north-east from the dock past the Twin Colossals to Gregan's camp @(45.1,25.6|Feralas)
+    it: dal molo vai a nord-est oltre i Twin Colossals fino al campo di Gregan @(45.1,25.6|Feralas)
+  - id: fw070
+    k: T
+    en: '**A Visit to Gregan** to Gregan Brewspewer @(45.1,25.6|Feralas)'
+    it: '**A Visit to Gregan** a Gregan Brewspewer @(45.1,25.6|Feralas)'
+  - id: fw071
+    k: A
+    en: 'the second **The Videre Elixir** from Gregan Brewspewer: he brews it from an Evoroot'
+    it: 'la seconda **The Videre Elixir** da Gregan Brewspewer: la prepara da una Evoroot'
+  - id: fw072
+    k: A
+    en: '**The Giant Guardian** from Rockbiter, the giant just north-west of Gregan''s camp @(42.4,22.0|Feralas)'
+    it: '**The Giant Guardian** da Rockbiter, il gigante appena a nord-ovest del campo di Gregan @(42.4,22.0|Feralas)'
+  - id: fw073
+    k: D
+    en: '**The Videre Elixir**: the Evoroot grows inside a ruined building north of Rockbiter @(44.5,10.2|Feralas). Climb in through the break in its wall from the ledge beside it, or use the Bait Gregan sells beside Miblon Snarltooth, who guards the front door, to draw him off.'
+    it: '**The Videre Elixir**: la Evoroot cresce dentro un edificio in rovina a nord di Rockbiter @(44.5,10.2|Feralas). Entra dalla breccia nel muro dalla cengia accanto, oppure usa la Bait che vende Gregan accanto a Miblon Snarltooth, che sorveglia la porta principale, per allontanarlo.'
+  - id: fw074
+    k: T
+    en: '**The Giant Guardian** to Shay Leafrunner, in the small round building at the back of the Ravenwind Ruins @(38.2,10.3|Feralas)'
+    it: '**The Giant Guardian** a Shay Leafrunner, nel piccolo edificio rotondo in fondo alle Ravenwind Ruins @(38.2,10.3|Feralas)'
+  - id: fw075
+    k: A
+    en: '**Wandering Shay** from Shay Leafrunner. Open the chest beside her for Shay''s Bell: it lasts 15 minutes, like the quest.'
+    it: '**Wandering Shay** da Shay Leafrunner. Apri la cassa accanto a lei per Shay''s Bell: dura 15 minuti, come la quest.'
+  - id: fw076
+    k: D
+    en: '**Wandering Shay**: lead Shay back to Rockbiter at walking pace. She wanders off: ring the bell to call her back (not in combat) and clear the harpies before she reaches them @(42.3,21.9|Feralas)'
+    it: '**Wandering Shay**: riporta Shay da Rockbiter al passo. Si allontana: suona la campana per richiamarla (non in combattimento) e ripulisci le arpie prima che le raggiunga @(42.3,21.9|Feralas)'
+  - id: fw077
+    k: T
+    en: '**Wandering Shay** to Rockbiter @(42.4,22.0|Feralas)'
+    it: '**Wandering Shay** a Rockbiter @(42.4,22.0|Feralas)'
+  - id: fw078
+    k: T
+    en: '**The Videre Elixir** to Gregan Brewspewer @(45.1,25.6|Feralas)'
+    it: '**The Videre Elixir** a Gregan Brewspewer @(45.1,25.6|Feralas)'
+  - k: N
+    en: 'Gregan gives you three Videre Elixirs: keep them. Donova takes one for The Videre Elixir in the next chapter.'
+    it: 'Gregan ti dà tre Videre Elixir: tienili. Donova ne prende uno per The Videre Elixir nel prossimo capitolo.'
+  - id: fw079
+    k: G
+    en: ride east along the road to Thalanaar, on the Thousand Needles border
+    it: vai a est lungo la strada fino a Thalanaar, al confine con Thousand Needles
+  - k: N
+    en: 'Next: Winterspring and Un''Goro Crater, from the hearth to Everlook (chapter *Winterspring · Un''Goro Crater*).'
+    it: 'Prossima tappa: Winterspring e Un''Goro Crater, con la hearthstone per Everlook (capitolo *Winterspring · Un''Goro Crater*).'

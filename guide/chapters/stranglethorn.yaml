@@ -1,0 +1,152 @@
+# stranglethorn: Stranglethorn Vale I
+# Format: guide/README.md
+
+title: Stranglethorn Vale I
+zone: Stranglethorn Vale
+levels: 32–33
+sections:
+- title: {en: 1 · Stormwind and the road south (32), it: 1 · Stormwind e la strada verso sud (32)}
+  steps:
+  - id: s1001
+    k: G
+    en: take the Deeprun Tram from Ironforge to Stormwind
+    it: prendi il Deeprun Tram da Ironforge a Stormwind
+  - id: s1002
+    k: T
+    en: '**Reassignment** to Major Samuelson in Stormwind Keep'
+    it: '**Reassignment** a Major Samuelson nello Stormwind Keep'
+  - id: s1033
+    k: TR
+    class: [druid]
+    en: Ferocious Bite, Ravage, Poised and Track Humanoids at 32 from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: Ferocious Bite, Ravage, Poised e Track Humanoids al 32 da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - id: s1003
+    k: T
+    en: '**Power Overwhelming** and **A Green Sample**, if you finished them in the City of Dalaran: the first to High Sorcerer Andromath @(48.9,87.7|Stormwind City), the second to Shylamiir @(31.4,63.0|Stormwind City)'
+    it: '**Power Overwhelming** e **A Green Sample**, se le hai finite nella City of Dalaran: la prima a High Sorcerer Andromath @(48.9,87.7|Stormwind City), la seconda a Shylamiir @(31.4,63.0|Stormwind City)'
+  - id: s1004
+    k: G
+    en: fly from Stormwind to Darkshire
+    it: vola da Stormwind a Darkshire
+  - id: s1005
+    k: S
+    en: 'abandon **Finding the Shadowy Figure**: the rest of the chain is worth too little at this level and goes back to the far west of Duskwood'
+    it: 'abbandona **Finding the Shadowy Figure**: il resto della catena rende troppo poco a questo livello e torna nell''estremo ovest di Duskwood'
+  - id: s1006
+    k: G
+    en: take the road south out of Duskwood into Stranglethorn Vale. After the bridge, turn right up the hill to the Rebel Camp @(38.0,3.0|Stranglethorn Vale)
+    it: prendi la strada a sud di Duskwood fino a Stranglethorn Vale. Dopo il ponte, gira a destra su per la collina fino al Rebel Camp @(38.0,3.0|Stranglethorn Vale)
+- title:
+    en: 2 · Rebel Camp and Nesingwary's Expedition (32)
+    it: 2 · Rebel Camp e Nesingwary's Expedition (32)
+    _flow: false
+  steps:
+  - id: s1007
+    k: A
+    en: '**The Second Rebellion**, **Bad Medicine** and **Krazek''s Cookery** in the Rebel Camp: the first two from Sergeant Yohwa @(38.0,3.3), the third from Corporal Kaleb @(37.7,3.3)'
+    it: '**The Second Rebellion**, **Bad Medicine** e **Krazek''s Cookery** nel Rebel Camp: le prime due da Sergeant Yohwa @(38.0,3.3), la terza da Corporal Kaleb @(37.7,3.3)'
+  - id: s1008
+    k: G
+    en: go south over the first bridge, then west down the hill to Nesingwary's Expedition, at the river's edge @(35.6,10.6)
+    it: vai a sud oltre il primo ponte, poi a ovest giù per la collina fino a Nesingwary's Expedition, sulla riva del fiume @(35.6,10.6)
+  - id: s1009
+    k: A
+    en: '**Welcome to the Jungle** from Barnil Stonepot'
+    it: '**Welcome to the Jungle** da Barnil Stonepot'
+  - id: s1010
+    k: T
+    en: '**Welcome to the Jungle** to Hemet Nesingwary Jr.'
+    it: '**Welcome to the Jungle** a Hemet Nesingwary Jr.'
+  - id: s1011
+    k: A
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery**, from Ajeck Rouack, Sir S. J. Erlgadin and Hemet Nesingwary Jr.'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery**, da Ajeck Rouack, Sir S. J. Erlgadin e Hemet Nesingwary Jr.'
+  - id: s1012
+    k: D
+    en: '**Tiger Mastery**: 10 Young Stranglethorn Tigers, around and behind the camp'
+    it: '**Tiger Mastery**: 10 Young Stranglethorn Tiger, intorno e dietro al campo'
+  - id: s1013
+    k: D
+    en: '**Panther Mastery**: 10 Young Panthers, east along the road @(41.0,9.0)'
+    it: '**Panther Mastery**: 10 Young Panther, a est lungo la strada @(41.0,9.0)'
+  - id: s1014
+    k: D
+    en: '**The Second Rebellion**: Kurzen Jungle Fighters at the Kurzen camp @(44.0,10.0)'
+    it: '**The Second Rebellion**: Kurzen Jungle Fighter al campo Kurzen @(44.0,10.0)'
+  - id: s1015
+    k: D
+    en: '**Bad Medicine**: Jungle Remedies from the Kurzen Medicine Men, and the Venom Fern Extract from the Kurzen Supplies crate in front of the inn-like building @(44.0,9.0). The remedies drop rarely.'
+    it: '**Bad Medicine**: Jungle Remedy dai Kurzen Medicine Man, e il Venom Fern Extract dalla cassa Kurzen Supplies davanti all''edificio simile a una locanda @(44.0,9.0). I remedy droppano di rado.'
+  - id: s1016
+    k: T
+    en: '**The Second Rebellion** and **Bad Medicine** to Sergeant Yohwa in the Rebel Camp @(38.0,3.3)'
+    it: '**The Second Rebellion** e **Bad Medicine** a Sergeant Yohwa nel Rebel Camp @(38.0,3.3)'
+  - id: s1017
+    k: A
+    en: '**Kurzen''s Mystery** from Brother Nimetz @(37.8,3.4). Keep it for the second visit: the four troll legends are in the Bloodscalp ruins you''ll clear then. It''s the start of the Alliance chain for The Drowned City (Kurzen''s Mystery → Troll Witchery → An Acquaintance in Southshore → Loremaster Dibbs).'
+    it: '**Kurzen''s Mystery** da Brother Nimetz @(37.8,3.4). Tienila per la seconda visita: le quattro leggende dei troll sono nelle rovine dei Bloodscalp che ripulirai allora. È l''inizio della catena Alliance per The Drowned City (Kurzen''s Mystery → Troll Witchery → An Acquaintance in Southshore → Loremaster Dibbs).'
+  - k: N
+    en: 'Sergeant Yohwa then offers Special Forces: skip it for now, it''s level 38.'
+    it: 'Sergeant Yohwa poi offre Special Forces: per ora saltala, è di livello 38.'
+  - id: s1018
+    k: T
+    en: '**Tiger Mastery** and **Panther Mastery**, to Ajeck Rouack and Sir S. J. Erlgadin @(35.6,10.6)'
+    it: '**Tiger Mastery** e **Panther Mastery**, ad Ajeck Rouack e a Sir S. J. Erlgadin @(35.6,10.6)'
+  - id: s1019
+    k: A
+    en: the next **Tiger Mastery** and the next **Panther Mastery**
+    it: la successiva **Tiger Mastery** e la successiva **Panther Mastery**
+  - id: s1020
+    k: D
+    en: '**Tiger Mastery**: 10 Stranglethorn Tigers on the hill to the west @(29.0,10.0)'
+    it: '**Tiger Mastery**: 10 Stranglethorn Tiger sulla collina a ovest @(29.0,10.0)'
+  - id: s1021
+    k: D
+    en: '**Panther Mastery**: 10 Panthers on the same hill @(28.0,12.0)'
+    it: '**Panther Mastery**: 10 Panther sulla stessa collina @(28.0,12.0)'
+  - id: s1022
+    k: D
+    en: '**Raptor Mastery**: 10 Stranglethorn Raptors on the hill to the southwest @(26.0,15.0)'
+    it: '**Raptor Mastery**: 10 Stranglethorn Raptor sulla collina a sud-ovest @(26.0,15.0)'
+  - id: s1023
+    k: T
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery** at Nesingwary''s Expedition'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery** a Nesingwary''s Expedition'
+  - id: s1024
+    k: A
+    en: the next **Tiger Mastery**, the next **Panther Mastery** and the next **Raptor Mastery**. Keep all three for the second visit.
+    it: la successiva **Tiger Mastery**, la successiva **Panther Mastery** e la successiva **Raptor Mastery**. Tienile tutte e tre per la seconda visita.
+- title: 3 · Booty Bay (33)
+  steps:
+  - id: s1025
+    k: G
+    en: follow the road south to Booty Bay, at the southern tip of the zone
+    it: segui la strada a sud fino a Booty Bay, sulla punta meridionale della zona
+  - id: s1026
+    k: D
+    en: learn the Booty Bay flight path from Gyll @(27.5,77.8)
+    it: impara il flight path di Booty Bay da Gyll @(27.5,77.8)
+  - id: s1027
+    k: T
+    en: '**Krazek''s Cookery** to Krazek, on the top floor of the inn @(27.0,77.2)'
+    it: '**Krazek''s Cookery** a Krazek, all''ultimo piano della inn @(27.0,77.2)'
+  - id: s1028
+    k: A
+    en: '**Favor for Krazek** from Krazek, only if you brought 4 Lesser Bloodstone Ore'
+    it: '**Favor for Krazek** da Krazek, solo se hai 4 Lesser Bloodstone Ore'
+  - id: s1031
+    k: T
+    en: '**Favor for Krazek** to Krazek, right away'
+    it: '**Favor for Krazek** a Krazek, subito'
+  - id: s1032
+    k: A
+    en: '**Return to Corporal Kaleb** from Krazek. Keep it: Kaleb gives a helm for it at the Rebel Camp on the second visit.'
+    it: '**Return to Corporal Kaleb** da Krazek. Tienila: Kaleb ti dà un elmo al Rebel Camp nella seconda visita.'
+  - id: s1029
+    k: H
+    en: 'set your hearthstone at the Booty Bay inn: you''ll come back with it from Desolace'
+    it: 'imposta la hearthstone nella inn di Booty Bay: ci torni con essa da Desolace'
+  - id: s1030
+    k: G
+    en: take the boat from Booty Bay to Ratchet, at the end of the docks
+    it: prendi la nave da Booty Bay a Ratchet, in fondo ai moli

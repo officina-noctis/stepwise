@@ -1,0 +1,194 @@
+# dg-drowned-city: The Drowned City
+# Format: guide/README.md
+
+title: The Drowned City
+zone: Stranglethorn Vale
+levels: 35–42
+sections:
+- title: {en: 1 · The Rebel Camp (34+), it: 1 · Il Rebel Camp (34+)}
+  steps:
+  - id: xdc001
+    k: G
+    loc: out
+    en: fly to Darkshire and ride south along the road into Stranglethorn Vale, to the Rebel Camp in the north
+    it: vola a Darkshire e vai a sud lungo la strada fino a Stranglethorn Vale, al Rebel Camp nel nord
+  - id: xdc002
+    k: A
+    loc: out
+    en: '**The Second Rebellion** and **Bad Medicine** from Sergeant Yohwa @(38.0,3.3|Stranglethorn Vale)'
+    it: '**The Second Rebellion** e **Bad Medicine** dal Sergeant Yohwa @(38.0,3.3|Stranglethorn Vale)'
+  - id: xdc003
+    k: D
+    loc: out
+    en: '**The Second Rebellion**: Kurzen Jungle Fighters at the Kurzen camp @(44.0,10.0|Stranglethorn Vale)'
+    it: '**The Second Rebellion**: Kurzen Jungle Fighter al campo Kurzen @(44.0,10.0|Stranglethorn Vale)'
+  - id: xdc004
+    k: D
+    loc: out
+    en: '**Bad Medicine**: Jungle Remedies from the Kurzen Medicine Men, and the Venom Fern Extract from the Kurzen Supplies crate in the same camp @(44.0,9.0|Stranglethorn Vale)'
+    it: '**Bad Medicine**: Jungle Remedy dai Kurzen Medicine Man e il Venom Fern Extract dalla cassa Kurzen Supplies nello stesso campo @(44.0,9.0|Stranglethorn Vale)'
+  - id: xdc005
+    k: T
+    loc: out
+    en: '**The Second Rebellion** and **Bad Medicine** to Sergeant Yohwa @(38.0,3.3|Stranglethorn Vale)'
+    it: '**The Second Rebellion** e **Bad Medicine** al Sergeant Yohwa @(38.0,3.3|Stranglethorn Vale)'
+  - id: xdc006
+    k: A
+    loc: out
+    en: '**Kurzen''s Mystery** from Brother Nimetz, beside him @(37.8,3.4|Stranglethorn Vale)'
+    it: '**Kurzen''s Mystery** dal Brother Nimetz, accanto a lui @(37.8,3.4|Stranglethorn Vale)'
+  - id: xdc007
+    k: D
+    loc: out
+    en: '**Kurzen''s Mystery**: the four troll legends. Moon Over the Vale on the tablet in the Bloodscalp ruins @(29.5,19.1|Stranglethorn Vale), Gri''lek the Wanderer in the ruins to the south-west @(24.8,23.0|Stranglethorn Vale), Fall of Gurubashi @(22.9,12.0|Stranglethorn Vale) and The Emperor''s Tomb @(24.7,8.9|Stranglethorn Vale) in the Ruins of Zul''Kunda'
+    it: '**Kurzen''s Mystery**: le quattro leggende troll. Moon Over the Vale sulla tavoletta nelle rovine Bloodscalp @(29.5,19.1|Stranglethorn Vale), Gri''lek the Wanderer nelle rovine a sud-ovest @(24.8,23.0|Stranglethorn Vale), Fall of Gurubashi @(22.9,12.0|Stranglethorn Vale) e The Emperor''s Tomb @(24.7,8.9|Stranglethorn Vale) nelle Ruins of Zul''Kunda'
+  - id: xdc008
+    k: T
+    loc: out
+    en: '**Kurzen''s Mystery** to Brother Nimetz @(37.8,3.4|Stranglethorn Vale)'
+    it: '**Kurzen''s Mystery** al Brother Nimetz @(37.8,3.4|Stranglethorn Vale)'
+  - id: xdc009
+    k: A
+    loc: out
+    en: '**Troll Witchery** from Brother Nimetz'
+    it: '**Troll Witchery** dal Brother Nimetz'
+  - id: xdc010
+    k: D
+    loc: out
+    en: '**Troll Witchery**: 4 Skullsplitter Fetishes from the Skullsplitter Mystics (39–40) and Witch Doctors (41–42), in the camps of central Stranglethorn @(46.5,41.5|Stranglethorn Vale)'
+    it: '**Troll Witchery**: 4 Skullsplitter Fetish dagli Skullsplitter Mystic (39–40) e Witch Doctor (41–42), nei campi di Stranglethorn centrale @(46.5,41.5|Stranglethorn Vale)'
+  - id: xdc011
+    k: T
+    loc: out
+    en: '**Troll Witchery** to Brother Nimetz @(37.8,3.4|Stranglethorn Vale)'
+    it: '**Troll Witchery** al Brother Nimetz @(37.8,3.4|Stranglethorn Vale)'
+  - id: xdc012
+    k: A
+    loc: out
+    en: '**An Acquaintance in Southshore** from Brother Nimetz'
+    it: '**An Acquaintance in Southshore** dal Brother Nimetz'
+- title: 2 · Southshore
+  steps:
+  - id: xdc013
+    k: G
+    loc: out
+    en: ride north to Darkshire and fly to Southshore
+    it: torna a nord a Darkshire e vola a Southshore
+  - id: xdc014
+    k: T
+    loc: out
+    en: '**An Acquaintance in Southshore** to Loremaster Dibbs, in the house north of the inn @(50.6,57.0|Hillsbrad Foothills)'
+    it: '**An Acquaintance in Southshore** al Loremaster Dibbs, nella casa a nord della locanda @(50.6,57.0|Hillsbrad Foothills)'
+  - id: xdc015
+    k: A
+    loc: out
+    en: '**Take Two With Water** and **Magics of the Drowned City** from Loremaster Dibbs'
+    it: '**Take Two With Water** e **Magics of the Drowned City** dal Loremaster Dibbs'
+- title: 3 · Dalaran
+  steps:
+  - id: xdc016
+    k: G
+    loc: out
+    en: ride north-west to Dalaran, on the shore of Lordamere Lake
+    it: vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake
+  - id: xdc017
+    k: A
+    loc: out
+    en: '**Ancient Gurubashi Secrets** from Archmage Timear, outside the Violet Hold @(15.4,74.1|Alterac Mountains)'
+    it: '**Ancient Gurubashi Secrets** dall''Archmage Timear, fuori dalla Violet Hold @(15.4,74.1|Alterac Mountains)'
+  - id: xdc018
+    k: G
+    loc: out
+    en: back to Southshore and fly to Booty Bay
+    it: torna a Southshore e vola a Booty Bay
+- title: 4 · Booty Bay
+  steps:
+  - id: xdc019
+    k: A
+    loc: out
+    en: '**Shady Saltseers** and **The Saltseer Captain** from Krazek, on the top floor of the inn @(27.0,77.2|Stranglethorn Vale)'
+    it: '**Shady Saltseers** e **The Saltseer Captain** da Krazek, all''ultimo piano della locanda @(27.0,77.2|Stranglethorn Vale)'
+  - id: xdc020
+    k: H
+    loc: out
+    en: 'set your hearthstone at the Booty Bay inn: you come back here after the run'
+    it: 'imposta la hearthstone alla locanda di Booty Bay: ci torni dopo la run'
+  - id: xdc021
+    k: G
+    loc: out
+    en: swim down into the Sunken Hollow cave, west of the Vile Reef, with a big stone tablet in front of it. Bring water breathing if you can. @(21.4,27.8|Stranglethorn Vale)
+    it: tuffati nella grotta sommersa di Sunken Hollow, a ovest del Vile Reef, con una grande tavoletta di pietra davanti. Porta il respiro subacqueo se puoi. @(21.4,27.8|Stranglethorn Vale)
+- title: {en: 5 · Inside, it: 5 · Dentro}
+  steps:
+  - id: xdc022
+    k: D
+    loc: in
+    en: '**Take Two With Water**: the rubbings of the four I''lalai tablets'
+    it: '**Take Two With Water**: i calchi delle quattro tavolette I''lalai'
+  - id: xdc023
+    k: D
+    loc: in
+    en: '**Magics of the Drowned City**: 5 I''lalai Fetishes from the trolls'
+    it: '**Magics of the Drowned City**: 5 I''lalai Fetish dai troll'
+  - id: xdc024
+    k: D
+    loc: in
+    en: '**Ancient Gurubashi Secrets**: the Ancient Gurubashi Idol from the Primeval Elemental'
+    it: '**Ancient Gurubashi Secrets**: l''Ancient Gurubashi Idol dal Primeval Elemental'
+  - id: xdc025
+    k: D
+    loc: in
+    en: '**Shady Saltseers**: 10 Voodoo-Infused Artifacts from the Saltseer pirates'
+    it: '**Shady Saltseers**: 10 Voodoo-Infused Artifact dai pirati Saltseer'
+  - id: xdc026
+    k: D
+    loc: in
+    en: '**The Saltseer Captain**: Captain Dreadrise and 3 Saltseer Coroners'
+    it: '**The Saltseer Captain**: Captain Dreadrise e 3 Saltseer Coroner'
+- title: {en: 6 · After the run, it: 6 · Dopo la run}
+  steps:
+  - id: xdc027
+    k: H
+    loc: out
+    en: hearth to Booty Bay
+    it: hearthstone per Booty Bay
+  - id: xdc028
+    k: T
+    loc: out
+    en: '**Shady Saltseers** and **The Saltseer Captain** to Krazek @(27.0,77.2|Stranglethorn Vale)'
+    it: '**Shady Saltseers** e **The Saltseer Captain** a Krazek @(27.0,77.2|Stranglethorn Vale)'
+  - id: xdc029
+    k: G
+    loc: out
+    en: fly from Booty Bay to Southshore
+    it: vola da Booty Bay a Southshore
+  - id: xdc030
+    k: T
+    loc: out
+    en: '**Take Two With Water** and **Magics of the Drowned City** to Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills)'
+    it: '**Take Two With Water** e **Magics of the Drowned City** al Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills)'
+  - id: xdc031
+    k: A
+    loc: out
+    en: '**Findings for the Explorer''s League** and **The Web of Magic** from Loremaster Dibbs'
+    it: '**Findings for the Explorer''s League** e **The Web of Magic** dal Loremaster Dibbs'
+  - id: xdc032
+    k: G
+    loc: out
+    en: ride north-west to Dalaran
+    it: vai a nord-ovest fino a Dalaran
+  - id: xdc033
+    k: T
+    loc: out
+    en: '**Ancient Gurubashi Secrets** to Archmage Timear @(15.4,74.1|Alterac Mountains)'
+    it: '**Ancient Gurubashi Secrets** all''Archmage Timear @(15.4,74.1|Alterac Mountains)'
+  - id: xdc034
+    k: T
+    loc: out
+    en: '**The Web of Magic** to Abra Cadabra, in Dalaran @(12.0,70.4|Alterac Mountains)'
+    it: '**The Web of Magic** ad Abra Cadabra, a Dalaran @(12.0,70.4|Alterac Mountains)'
+  - id: xdc035
+    k: T
+    loc: out
+    en: '**Findings for the Explorer''s League** to Historian Karnik, on your next visit to Ironforge''s Hall of Explorers @(77.5,11.8|Ironforge)'
+    it: '**Findings for the Explorer''s League** all''Historian Karnik, alla prossima visita alla Hall of Explorers di Ironforge @(77.5,11.8|Ironforge)'

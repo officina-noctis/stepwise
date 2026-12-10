@@ -1,0 +1,173 @@
+# dg-scholomance: Scholomance
+# Format: guide/README.md
+
+title: Scholomance
+zone: Western Plaguelands
+levels: 58–60
+sections:
+- title: {en: 1 · The Skeleton Key (55+), it: 1 · La Skeleton Key (55+)}
+  steps:
+  - id: xsc001
+    k: T
+    loc: out
+    en: '**Skeletal Fragments** to Alchemist Arbington, at Chillwind Camp, if you haven''t yet @(42.7,83.8|Western Plaguelands)'
+    it: '**Skeletal Fragments** all''Alchemist Arbington, a Chillwind Camp, se non l''hai già fatto @(42.7,83.8|Western Plaguelands)'
+  - id: xsc002
+    k: A
+    loc: out
+    en: '**Mold Rhymes With...** from Alchemist Arbington'
+    it: '**Mold Rhymes With...** dall''Alchemist Arbington'
+  - id: xsc003
+    k: D
+    loc: out
+    en: buy 2 Thorium Bars at the Auction House, or mine and smelt them, and carry 15 gold for Krinkle
+    it: compra 2 Thorium Bar all'Auction House, o estraili e fondili, e porta 15 monete d'oro per Krinkle
+  - id: xsc004
+    k: G
+    loc: out
+    en: fly to Gadgetzan
+    it: vola a Gadgetzan
+  - id: xsc005
+    k: T
+    loc: out
+    en: '**Mold Rhymes With...** to Krinkle Goodsteel, paying the 15 gold @(51.5,28.8|Tanaris)'
+    it: '**Mold Rhymes With...** a Krinkle Goodsteel, pagando le 15 monete d''oro @(51.5,28.8|Tanaris)'
+  - id: xsc006
+    k: A
+    loc: out
+    en: '**Fire Plume Forged** from Krinkle Goodsteel'
+    it: '**Fire Plume Forged** da Krinkle Goodsteel'
+  - id: xsc007
+    k: D
+    loc: out
+    en: '**Fire Plume Forged**: at Fire Plume Ridge in Un''Goro Crater, use the Unfinished Skeleton Key by the lava lake, with the 2 Thorium Bars'
+    it: '**Fire Plume Forged**: a Fire Plume Ridge, a Un''Goro Crater, usa la Unfinished Skeleton Key vicino al lago di lava, con i 2 Thorium Bar'
+  - id: xsc008
+    k: G
+    loc: out
+    en: fly back to Chillwind Camp
+    it: torna in volo a Chillwind Camp
+  - id: xsc009
+    k: T
+    loc: out
+    en: '**Fire Plume Forged** to Alchemist Arbington @(42.7,83.8|Western Plaguelands)'
+    it: '**Fire Plume Forged** all''Alchemist Arbington @(42.7,83.8|Western Plaguelands)'
+  - id: xsc010
+    k: A
+    loc: out
+    en: '**Araj''s Scarab** from Alchemist Arbington'
+    it: '**Araj''s Scarab** dall''Alchemist Arbington'
+  - id: xsc011
+    k: D
+    loc: out
+    en: '**Araj''s Scarab**: kill Araj the Summoner (elite, 61) in the ruins of Andorhal, with your group, and loot Araj''s Scarab from his Phylactery @(45.3,69.2|Western Plaguelands)'
+    it: '**Araj''s Scarab**: uccidi Araj the Summoner (elite, 61) tra le rovine di Andorhal, con il gruppo, e prendi l''Araj''s Scarab dalla sua Phylactery @(45.3,69.2|Western Plaguelands)'
+  - id: xsc012
+    k: T
+    loc: out
+    en: '**Araj''s Scarab** to Alchemist Arbington'
+    it: '**Araj''s Scarab** all''Alchemist Arbington'
+  - id: xsc013
+    k: A
+    loc: out
+    en: '**The Key to Scholomance** from Alchemist Arbington'
+    it: '**The Key to Scholomance** dall''Alchemist Arbington'
+  - id: xsc014
+    k: T
+    loc: out
+    en: '**The Key to Scholomance** to Alchemist Arbington: you get the Skeleton Key'
+    it: '**The Key to Scholomance** all''Alchemist Arbington: ricevi la Skeleton Key'
+- title: {en: 2 · The quests (52+), it: 2 · Le quest (52+)}
+  steps:
+  - id: xsc015
+    k: A
+    loc: out
+    en: '**Barov Family Fortune** from Weldon Barov, at Chillwind Camp @(43.4,83.7|Western Plaguelands)'
+    it: '**Barov Family Fortune** da Weldon Barov, a Chillwind Camp @(43.4,83.7|Western Plaguelands)'
+  - id: xsc016
+    k: A
+    loc: out
+    en: '**Plagued Hatchlings** from Betina Bigglezink, at Light''s Hope Chapel, if you pass there @(71.7,49.9|Eastern Plaguelands)'
+    it: '**Plagued Hatchlings** da Betina Bigglezink, alla Light''s Hope Chapel, se passi di lì @(71.7,49.9|Eastern Plaguelands)'
+  - id: xsc017
+    k: G
+    loc: out
+    en: south to Caer Darrow, the island in the lake east of Chillwind Camp
+    it: a sud fino a Caer Darrow, l'isola nel lago a est di Chillwind Camp
+  - id: xsc018
+    k: A
+    loc: out
+    en: '**Doctor Theolen Krastinov, the Butcher** from Eva Sarkhoff, on Caer Darrow @(70.2,73.7|Western Plaguelands)'
+    it: '**Doctor Theolen Krastinov, the Butcher** da Eva Sarkhoff, a Caer Darrow @(70.2,73.7|Western Plaguelands)'
+  - id: xsc019
+    k: G
+    loc: out
+    en: the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it
+    it: la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xsc020
+    k: D
+    loc: in
+    en: '**Barov Family Fortune**: the four deeds. Southshore on the back-left table in the Reliquary, the first room. Tarren Mill in the room past the Chamber of Summoning, opposite the entrance. Brill on the west wall of the Laboratory near Ras Frostwhisper. Caer Darrow on the slab beside Lord Alexei Barov, in the Barov Family Vault at the end.'
+    it: '**Barov Family Fortune**: i quattro atti. Southshore sul tavolo in fondo a sinistra nella Reliquary, la prima stanza. Tarren Mill nella stanza oltre la Chamber of Summoning, di fronte all''ingresso. Brill sulla parete ovest del Laboratory vicino a Ras Frostwhisper. Caer Darrow sulla lastra accanto a Lord Alexei Barov, nella Barov Family Vault alla fine.'
+  - id: xsc021
+    k: D
+    loc: in
+    en: '**Plagued Hatchlings**: 20 Plagued Hatchlings in the Great Ossuary'
+    it: '**Plagued Hatchlings**: 20 Plagued Hatchling nella Great Ossuary'
+  - k: N
+    en: 'Healthy Dragon Scale, a hatchling drop that starts a quest for Betina, only appears once Plagued Hatchlings is handed in: look for it on a later run.'
+    it: 'La Healthy Dragon Scale, un drop dei draghetti che avvia una quest per Betina, compare solo dopo la consegna di Plagued Hatchlings: cercala in una run successiva.'
+  - id: xsc023
+    k: D
+    loc: in
+    en: '**Doctor Theolen Krastinov, the Butcher**: kill Doctor Theolen Krastinov, then destroy the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff in his room. Don''t kill Jandice Barov or Kirtonos yet.'
+    it: '**Doctor Theolen Krastinov, the Butcher**: uccidi il Doctor Theolen Krastinov, poi distruggi i Remains of Eva Sarkhoff e i Remains of Lucien Sarkhoff nella sua stanza. Non uccidere ancora Jandice Barov né Kirtonos.'
+  - id: xsc024
+    k: T
+    loc: out
+    en: '**Doctor Theolen Krastinov, the Butcher** to Eva Sarkhoff, just outside'
+    it: '**Doctor Theolen Krastinov, the Butcher** a Eva Sarkhoff, appena fuori'
+  - id: xsc025
+    k: A
+    loc: out
+    en: '**Krastinov''s Bag of Horrors** from Eva Sarkhoff'
+    it: '**Krastinov''s Bag of Horrors** da Eva Sarkhoff'
+  - id: xsc026
+    k: D
+    loc: in
+    en: '**Krastinov''s Bag of Horrors**: kill Jandice Barov and loot the bag'
+    it: '**Krastinov''s Bag of Horrors**: uccidi Jandice Barov e prendi la borsa'
+  - id: xsc027
+    k: T
+    loc: out
+    en: '**Krastinov''s Bag of Horrors** to Eva Sarkhoff, outside again'
+    it: '**Krastinov''s Bag of Horrors** a Eva Sarkhoff, di nuovo fuori'
+  - id: xsc028
+    k: A
+    loc: out
+    en: '**Kirtonos the Herald** from Eva Sarkhoff'
+    it: '**Kirtonos the Herald** da Eva Sarkhoff'
+  - id: xsc029
+    k: D
+    loc: in
+    en: '**Kirtonos the Herald**: use the Blood of Innocents on the Brazier of the Herald, on the north balcony of the Chamber of Summoning, and kill Kirtonos'
+    it: '**Kirtonos the Herald**: usa il Blood of Innocents sul Brazier of the Herald, sul balcone nord della Chamber of Summoning, e uccidi Kirtonos'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xsc030
+    k: T
+    loc: out
+    en: '**Kirtonos the Herald** to Eva Sarkhoff @(70.2,73.7|Western Plaguelands)'
+    it: '**Kirtonos the Herald** a Eva Sarkhoff @(70.2,73.7|Western Plaguelands)'
+  - id: xsc031
+    k: T
+    loc: out
+    en: '**Barov Family Fortune** to Weldon Barov @(43.4,83.7|Western Plaguelands)'
+    it: '**Barov Family Fortune** a Weldon Barov @(43.4,83.7|Western Plaguelands)'
+  - id: xsc032
+    k: T
+    loc: out
+    en: '**Plagued Hatchlings** to Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+    it: '**Plagued Hatchlings** a Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'

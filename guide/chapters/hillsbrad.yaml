@@ -1,0 +1,346 @@
+# hillsbrad: Hillsbrad · Alterac · City of Dalaran
+# Format: guide/README.md
+
+title: Hillsbrad · Alterac · City of Dalaran
+zone: Hillsbrad Foothills
+levels: 30–32
+sections:
+- title: {en: '1 · Stormwind, Lakeshire and the boat (30)', it: '1 · Stormwind, Lakeshire e la nave (30)'}
+  steps:
+  - id: hb001
+    k: G
+    en: take the Deeprun Tram from Ironforge to Stormwind
+    it: prendi il Deeprun Tram da Ironforge a Stormwind
+  - id: hb002
+    k: A
+    en: '**Power Overwhelming** from High Sorcerer Andromath in the Wizard''s Sanctum, for the City of Dalaran @(48.9,87.7|Stormwind City)'
+    it: '**Power Overwhelming** da High Sorcerer Andromath nel Wizard''s Sanctum, per la City of Dalaran @(48.9,87.7|Stormwind City)'
+  - id: hb003
+    k: A
+    en: '**A Green Sample** from Shylamiir in Stormwind Park, for the City of Dalaran @(31.4,63.0|Stormwind City)'
+    it: '**A Green Sample** da Shylamiir nello Stormwind Park, per la City of Dalaran @(31.4,63.0|Stormwind City)'
+  - k: N
+    en: Take these two only if you plan to run the City of Dalaran in section 4.
+    it: Prendile solo se pensi di fare la City of Dalaran nella sezione 4.
+  - id: hb059
+    k: TR
+    class: [druid]
+    en: Travel Form and Tranquility at 30, and Challenging Roar and Cower if you missed them at 28, from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: Travel Form e Tranquility al 30, e Challenging Roar e Cower se li hai persi al 28, da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - id: hb060
+    k: G
+    class: [shaman]
+    en: fly from Stormwind to Sentinel Hill and ride south to Stendel's Pond, just north of Moonbrook
+    it: vola da Stormwind a Sentinel Hill e cavalca a sud fino allo Stendel's Pond, appena a nord di Moonbrook
+  - id: hb061
+    k: D
+    class: [shaman]
+    en: '**Call of Water**: drink the Water Sapta beside the Forgotten Shrine and defeat the Corrupt Minor Manifestation of Water (22, Frost Shock and Frost Nova) for its bracers @(45.6,59.9|Westfall)'
+    it: '**Call of Water**: bevi la Water Sapta accanto al Forgotten Shrine e sconfiggi la Corrupt Minor Manifestation of Water (22, Frost Shock e Frost Nova) per i suoi bracciali @(45.6,59.9|Westfall)'
+  - id: hb062
+    k: T
+    class: [shaman]
+    en: '**Call of Water** at the Forgotten Shrine'
+    it: '**Call of Water** al Forgotten Shrine'
+  - id: hb063
+    k: A
+    class: [shaman]
+    en: the next **Call of Water** from the shrine
+    it: la **Call of Water** successiva dal santuario
+  - id: hb070
+    k: T
+    class: [shaman]
+    en: '**Call of Water** to the Minor Manifestation of Water, beside the shrine'
+    it: '**Call of Water** alla Minor Manifestation of Water, accanto al santuario'
+  - id: hb064
+    k: A
+    class: [shaman]
+    en: 'the last **Call of Water** from the Minor Manifestation of Water: the Shard of Water, for Norric. You take it to him at the end of the chapter.'
+    it: 'l''ultima **Call of Water** dalla Minor Manifestation of Water: lo Shard of Water, per Norric. Glielo porti alla fine del capitolo.'
+  - id: hb065
+    k: G
+    class: [shaman]
+    en: fly from Sentinel Hill to Lakeshire
+    it: vola da Sentinel Hill a Lakeshire
+  - id: hb004
+    k: G
+    class: [priest, warrior, hunter, rogue, druid, mage, warlock, paladin]
+    en: fly from Stormwind to Lakeshire
+    it: vola da Stormwind a Lakeshire
+  - id: hb005
+    k: T
+    en: '**Fallen in the Fen** to Dorin Songblade @(25.6,46.6|Redridge Mountains)'
+    it: '**Fallen in the Fen** a Dorin Songblade @(25.6,46.6|Redridge Mountains)'
+  - id: hb006
+    k: T
+    en: '**What Comes Around...** to Guard Berton, if you ran The Stockade @(21.2,46.6|Redridge Mountains)'
+    it: '**What Comes Around...** a Guard Berton, se hai fatto The Stockade @(21.2,46.6|Redridge Mountains)'
+  - id: hb007
+    k: G
+    en: fly from Lakeshire to Menethil Harbor
+    it: vola da Lakeshire a Menethil Harbor
+  - id: hb008
+    k: G
+    en: take the boat from Menethil Harbor to Southshore. It's new in Forever.
+    it: prendi la nave da Menethil Harbor a Southshore. È nuova di Forever.
+- title: 2 · Southshore (30)
+  steps:
+  - id: hb009
+    k: D
+    en: learn the Southshore flight path from Darla Harris @(49.3,52.3)
+    it: impara il flight path di Southshore da Darla Harris @(49.3,52.3)
+  - id: hb010
+    k: H
+    en: set your hearthstone at Innkeeper Anderson in the Southshore inn @(51.2,58.9)
+    it: imposta la hearthstone da Innkeeper Anderson nella inn di Southshore @(51.2,58.9)
+  - id: hb011
+    k: A
+    en: '**An Alarming Request** from Emissary Jacques in the town hall @(48.3,60.1). It''s new in Forever and opens the City of Dalaran.'
+    it: '**An Alarming Request** da Emissary Jacques nel municipio @(48.3,60.1). È nuova di Forever e apre la City of Dalaran.'
+  - id: hb012
+    k: A
+    en: '**Down the Coast** from Lieutenant Farren Orinelle, in the inn'
+    it: '**Down the Coast** da Lieutenant Farren Orinelle, nella inn'
+  - id: hb013
+    k: A
+    en: '**Soothing Turtle Bisque** from Chef Jessen, in the inn. Buy a Soothing Spices from the trade goods vendor in town.'
+    it: '**Soothing Turtle Bisque** da Chef Jessen, nella inn. Compra una Soothing Spices dal venditore di trade goods in paese.'
+  - id: hb014
+    k: A
+    en: '**Syndicate Assassins** from Magistrate Henry Maleb, in the town hall'
+    it: '**Syndicate Assassins** da Magistrate Henry Maleb, nel municipio'
+  - id: hb015
+    k: A
+    en: '**Costly Menace** from Darren Malvew, in the barn east of the flight master'
+    it: '**Costly Menace** da Darren Malvew, nel fienile a est del flight master'
+  - k: N
+    class: [rogue]
+    en: 'Ravenholdt Manor is in the hills east of Southshore, but don''t go yet: *Alterac · Arathi Highlands* takes you there at 37, when Myrokos''s jobs open. Keep The Manor, Ravenholdt in your log.'
+    it: 'Ravenholdt Manor è sulle colline a est di Southshore, ma non andarci ancora: *Alterac · Arathi Highlands* ti ci porta al 37, quando si aprono i lavori di Myrokos. Tieni The Manor, Ravenholdt nel log.'
+- title: {en: 3 · The coast (30–31), it: 3 · La costa (30–31)}
+  steps:
+  - id: hb016
+    k: D
+    en: '**Down the Coast**: 10 Torn Fin Oracles and 10 Torn Fin Tidehunters on the Western Strand, southwest of Southshore'
+    it: '**Down the Coast**: 10 Torn Fin Oracle e 10 Torn Fin Tidehunter sul Western Strand, a sud-ovest di Southshore'
+  - id: hb017
+    k: D
+    en: '**Soothing Turtle Bisque**: Turtle Meat from the Snapjaws on the same shore and in the river'
+    it: '**Soothing Turtle Bisque**: Turtle Meat dagli Snapjaw sulla stessa riva e nel fiume'
+  - id: hb018
+    k: T
+    en: '**Down the Coast** to Lieutenant Farren Orinelle'
+    it: '**Down the Coast** a Lieutenant Farren Orinelle'
+  - id: hb019
+    k: A
+    en: '**Farren''s Proof** from Lieutenant Farren Orinelle'
+    it: '**Farren''s Proof** da Lieutenant Farren Orinelle'
+  - id: hb020
+    k: D
+    en: '**Farren''s Proof**: 10 Murloc Heads from the same murlocs'
+    it: '**Farren''s Proof**: 10 Murloc Head dagli stessi murloc'
+  - id: hb021
+    k: T
+    en: '**Farren''s Proof** to Lieutenant Farren Orinelle'
+    it: '**Farren''s Proof** a Lieutenant Farren Orinelle'
+  - id: hb022
+    k: A
+    en: 'the next **Farren''s Proof** from Lieutenant Farren Orinelle: show the heads to Marshal Redpath, outside the inn'
+    it: 'la successiva **Farren''s Proof** da Lieutenant Farren Orinelle: mostra le teste a Marshal Redpath, fuori dalla inn'
+  - id: hb023
+    k: T
+    en: '**Farren''s Proof** to Marshal Redpath'
+    it: '**Farren''s Proof** a Marshal Redpath'
+  - id: hb024
+    k: A
+    en: 'the last **Farren''s Proof** from Marshal Redpath: back to Farren'
+    it: 'l''ultima **Farren''s Proof** da Marshal Redpath: torna da Farren'
+  - id: hb025
+    k: T
+    en: '**Farren''s Proof** to Lieutenant Farren Orinelle'
+    it: '**Farren''s Proof** a Lieutenant Farren Orinelle'
+  - id: hb026
+    k: A
+    en: '**Stormwind Ho!** from Lieutenant Farren Orinelle'
+    it: '**Stormwind Ho!** da Lieutenant Farren Orinelle'
+  - id: hb027
+    k: T
+    en: '**Soothing Turtle Bisque** to Chef Jessen'
+    it: '**Soothing Turtle Bisque** a Chef Jessen'
+  - id: hb028
+    k: D
+    en: '**Stormwind Ho!**: 10 Daggerspine Shorehunters and 10 Daggerspine Sirens on the Eastern Strand, southeast of the dock'
+    it: '**Stormwind Ho!**: 10 Daggerspine Shorehunter e 10 Daggerspine Siren sull''Eastern Strand, a sud-est del molo'
+  - id: hb029
+    k: T
+    en: '**Stormwind Ho!** to Lieutenant Farren Orinelle'
+    it: '**Stormwind Ho!** a Lieutenant Farren Orinelle'
+  - id: hb030
+    k: A
+    en: '**Reassignment** from Lieutenant Farren Orinelle, for Stormwind. Keep it: you turn it in at the start of the next chapter, and it''s worth 3,200 XP.'
+    it: '**Reassignment** da Lieutenant Farren Orinelle, per Stormwind. Tienila: la consegni all''inizio del prossimo capitolo, e vale 3.200 XP.'
+- title:
+    en: 4 · Alterac Mountains and the City of Dalaran (31)
+    it: 4 · Alterac Mountains e la City of Dalaran (31)
+    _flow: false
+  steps:
+  - id: hb031
+    k: G
+    en: take the north road out of Southshore, turn east at the first fork and go north past the tower into Alterac Mountains
+    it: prendi la strada a nord di Southshore, al primo bivio gira a est e prosegui a nord oltre la torre fino alle Alterac Mountains
+  - id: hb032
+    k: D
+    en: '**Costly Menace**: 8 Mountain Lions and 10 Hulking Mountain Lions on the plateaus of Gavin''s Naze and The Headland, along the southern edge of the zone @(64.0,38.0|Alterac Mountains)'
+    it: '**Costly Menace**: 8 Mountain Lion e 10 Hulking Mountain Lion sugli altipiani di Gavin''s Naze e The Headland, lungo il bordo sud della zona @(64.0,38.0|Alterac Mountains)'
+  - id: hb033
+    k: D
+    en: '**Syndicate Assassins**: 12 Syndicate Footpads and 8 Syndicate Thieves at the Corrahn''s Dagger camp @(55.0,67.0|Alterac Mountains)'
+    it: '**Syndicate Assassins**: 12 Syndicate Footpad e 8 Syndicate Thief al campo di Corrahn''s Dagger @(55.0,67.0|Alterac Mountains)'
+  - id: hb034
+    k: A
+    en: '**Foreboding Plans** and **Encrypted Letter** from the Syndicate Documents on the table in the same camp'
+    it: '**Foreboding Plans** ed **Encrypted Letter** dai Syndicate Documents sul tavolo dello stesso campo'
+  - id: hb035
+    k: T
+    en: '**An Alarming Request** to the Image of Archmage Modera, outside the Dalaran sewers on the shore of Lordamere Lake @(68.6,45.1|Silverpine Forest)'
+    it: '**An Alarming Request** all''Image of Archmage Modera, fuori dalle fogne di Dalaran sulla riva del Lordamere Lake @(68.6,45.1|Silverpine Forest)'
+  - id: hb036
+    k: A
+    en: '**Heart of Disruption** and **Starving Arcane** from the Image of Archmage Modera, if you''ll run the dungeon'
+    it: '**Heart of Disruption** e **Starving Arcane** dall''Image of Archmage Modera, se farai il dungeon'
+  - id: hb037
+    k: G
+    en: with your group, go into the City of Dalaran through the sewers
+    it: con il tuo gruppo entra nella City of Dalaran dalle fogne
+  - id: hb038
+    k: D
+    en: '**Starving Arcane**: 8 Seeking Remnants, 8 Saturated Remnants and 8 Mana Echoes. One run often isn''t enough: finish what you can.'
+    it: '**Starving Arcane**: 8 Seeking Remnant, 8 Saturated Remnant e 8 Mana Echo. Spesso una run non basta: finisci quello che puoi.'
+  - id: hb039
+    k: D
+    en: '**A Green Sample**: a Fel Infused Blossom from the big green fel plants in Runeweaver Square. Magus Fansy Goodbringer lowers the shield after the Fel Ancient.'
+    it: '**A Green Sample**: un Fel Infused Blossom dalle grandi piante verdi di fel in Runeweaver Square. Magus Fansy Goodbringer toglie lo scudo dopo il Fel Ancient.'
+  - id: hb040
+    k: D
+    en: '**Power Overwhelming**: kill the Arcanic Enigma, a mana elemental that patrols the northeast of the city near the Path of Renewal'
+    it: '**Power Overwhelming**: uccidi l''Arcanic Enigma, un elementale di mana che pattuglia il nord-est della città vicino al Path of Renewal'
+  - id: hb041
+    k: D
+    en: '**Heart of Disruption**: the Arcane Mote from the Shade of the Archmage, the last boss, in the Violet Chamber. Archmage Modera opens the portal on the steps of the Violet Citadel.'
+    it: '**Heart of Disruption**: l''Arcane Mote dallo Shade of the Archmage, l''ultimo boss, nella Violet Chamber. Archmage Modera apre il portale sui gradini della Violet Citadel.'
+  - id: hb042
+    k: T
+    en: '**Heart of Disruption** and **Starving Arcane** to the Image of Archmage Modera'
+    it: '**Heart of Disruption** e **Starving Arcane** all''Image of Archmage Modera'
+  - id: hb043
+    k: A
+    en: '**Friend of the Kirin Tor** from the Image of Archmage Modera'
+    it: '**Friend of the Kirin Tor** dall''Image of Archmage Modera'
+  - id: hb044
+    k: T
+    en: '**Friend of the Kirin Tor** to Archmage Celindra in the City of Dalaran. From now on the Kirin Tor let you into the city itself: you''ll need it at 37.'
+    it: '**Friend of the Kirin Tor** ad Archmage Celindra nella City of Dalaran. Da qui in poi il Kirin Tor ti lascia entrare nella città vera e propria: ti servirà al 37.'
+  - k: N
+    en: 'Keep Power Overwhelming and A Green Sample: you turn them in when you pass through Stormwind at the start of the next chapter.'
+    it: 'Tieni Power Overwhelming e A Green Sample: le consegni quando passi da Stormwind all''inizio del prossimo capitolo.'
+- title: {en: 5 · Back to Southshore and Ironforge (32), it: 5 · Ritorno a Southshore e a Ironforge (32)}
+  steps:
+  - id: hb045
+    k: H
+    en: hearth to Southshore
+    it: hearthstone per Southshore
+  - id: hb046
+    k: T
+    en: '**Syndicate Assassins** and **Foreboding Plans** to Magistrate Henry Maleb'
+    it: '**Syndicate Assassins** e **Foreboding Plans** a Magistrate Henry Maleb'
+  - k: N
+    en: 'Maleb then offers Noble Deaths: skip it for now, you''ll take it at 37.'
+    it: 'Maleb poi offre Noble Deaths: per ora saltala, la prendi al 37.'
+  - id: hb047
+    k: T
+    en: '**Encrypted Letter** to Loremaster Dibbs, in the house north of the inn @(50.6,57.0)'
+    it: '**Encrypted Letter** a Loremaster Dibbs, nella casa a nord della inn @(50.6,57.0)'
+  - id: hb048
+    k: A
+    en: '**Letter to Stormpike** from Loremaster Dibbs'
+    it: '**Letter to Stormpike** da Loremaster Dibbs'
+  - id: hb049
+    k: T
+    en: '**Costly Menace** to Darren Malvew'
+    it: '**Costly Menace** a Darren Malvew'
+  - id: hb050
+    k: G
+    en: fly from Southshore to Ironforge
+    it: vola da Southshore a Ironforge
+  - id: hb051
+    k: T
+    en: '**Letter to Stormpike** to Prospector Stormpike in the Hall of Explorers'
+    it: '**Letter to Stormpike** a Prospector Stormpike nella Hall of Explorers'
+  - id: hb052
+    k: A
+    en: '**Further Mysteries** from Prospector Stormpike: it goes back to Southshore, keep it for 37'
+    it: '**Further Mysteries** da Prospector Stormpike: torna a Southshore, tienila per il 37'
+  - id: hb053
+    k: A
+    en: '**Reclaimers'' Business in Desolace** from Roetten Stonehammer, in the Hall of Explorers'
+    it: '**Reclaimers'' Business in Desolace** da Roetten Stonehammer, nella Hall of Explorers'
+  - id: hb054
+    k: TR
+    class: [priest]
+    en: 'train your 30 and 32 ranks with High Priestess Mims @(24.8,10.0|Ironforge). Shadow Word: Death comes at 32.'
+    it: 'i rank del 30 e del 32 da High Priestess Mims @(24.8,10.0|Ironforge). Al 32 arriva Shadow Word: Death.'
+  - id: hb055
+    k: TR
+    class: [warrior]
+    en: train your 30 and 32 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: i rank del 30 e del 32 da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: hb057
+    k: TR
+    class: [hunter]
+    en: Flare, Track Demons, Raptor Strike (Rank 5) and Scorpid Sting (Rank 2) at 32 from Olmin Burningbeard @(70.9,83.6|Ironforge)
+    it: Flare, Track Demons, Raptor Strike (Rank 5) e Scorpid Sting (Rank 2) al 32 da Olmin Burningbeard @(70.9,83.6|Ironforge)
+  - id: hb058
+    k: TR
+    class: [rogue]
+    en: Wound Poison, Eviscerate (Rank 5) and Gouge (Rank 3) at 32 from Fenthwick @(51.5,15.3|Ironforge)
+    it: Wound Poison, Eviscerate (Rank 5) e Gouge (Rank 3) al 32 da Fenthwick @(51.5,15.3|Ironforge)
+  - id: hb066
+    k: TR
+    class: [shaman]
+    en: Chain Lightning and Windfury Totem at 32 from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Chain Lightning e Windfury Totem al 32 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: hb073
+    k: TR
+    class: [paladin]
+    en: Frost Resistance Aura at 32; plus your other 32 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Frost Resistance Aura al 32; più gli altri rank del 32, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: hb072
+    k: TR
+    class: [warlock]
+    en: Shadow Ward at 32; plus your other 32 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Shadow Ward al 32; più gli altri rank del 32, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: hb071
+    k: TR
+    class: [mage]
+    en: your 32 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: i rank del 32, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: hb067
+    k: G
+    class: [shaman]
+    en: fly from Ironforge to Thelsamar and ride north to Norric's hut below Stonewrought Dam @(41.8,19.1|Loch Modan)
+    it: vola da Ironforge a Thelsamar e cavalca a nord fino alla tana di Norric sotto la Stonewrought Dam @(41.8,19.1|Loch Modan)
+  - id: hb068
+    k: T
+    class: [shaman]
+    en: '**Call of Water** to Norric Lochthane: Healing Stream Totem and your Water Totem. Keep the totem in your bags for good.'
+    it: '**Call of Water** a Norric Lochthane: Healing Stream Totem e il tuo Water Totem. Tieni il totem nelle borse per sempre.'
+  - id: hb069
+    k: G
+    class: [shaman]
+    en: fly back from Thelsamar to Ironforge. If you'd rather save these ten minutes, *Alterac · Arathi Highlands* passes Stonewrought Dam at 36.
+    it: torna in volo da Thelsamar a Ironforge. Se preferisci risparmiare questi dieci minuti, *Alterac · Arathi Highlands* passa dalla Stonewrought Dam al 36.
+  - id: hb056
+    k: A
+    class: [warrior]
+    en: '**The Islander** from Kelv Sternhammer: it takes you to Fray Island in The Barrens for Berserker Stance, on the way through Kalimdor in two chapters'
+    it: '**The Islander** da Kelv Sternhammer: ti porta a Fray Island nelle Barrens per la Berserker Stance, durante il giro in Kalimdor tra due capitoli'

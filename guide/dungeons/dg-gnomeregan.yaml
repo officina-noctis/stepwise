@@ -1,0 +1,215 @@
+# dg-gnomeregan: Gnomeregan
+# Format: guide/README.md
+
+title: Gnomeregan
+zone: Dun Morogh
+levels: 29–38
+sections:
+- title: {en: 1 · Stormwind and Ironforge (25+), it: 1 · Stormwind e Ironforge (25+)}
+  steps:
+  - id: xgn001
+    k: A
+    loc: out
+    en: '**Gyrodrillmatic Excavationators** from Shoni the Shilent, in the Dwarven District @(62.6,34.1|Stormwind City)'
+    it: '**Gyrodrillmatic Excavationators** da Shoni the Shilent, nel Dwarven District @(62.6,34.1|Stormwind City)'
+  - id: xgn002
+    k: A
+    loc: out
+    en: '**Tinkmaster Overspark** from Brother Sarno, in the Cathedral @(51.0,48.4|Stormwind City)'
+    it: '**Tinkmaster Overspark** dal Brother Sarno, nella Cattedrale @(51.0,48.4|Stormwind City)'
+  - id: xgn003
+    k: G
+    loc: out
+    en: take the Deeprun Tram to Ironforge and walk into Tinker Town
+    it: prendi il Deeprun Tram per Ironforge ed entra a Tinker Town
+  - id: xgn004
+    k: T
+    loc: out
+    en: '**Tinkmaster Overspark** to Tinkmaster Overspark @(69.6,50.4|Ironforge)'
+    it: '**Tinkmaster Overspark** al Tinkmaster Overspark @(69.6,50.4|Ironforge)'
+  - id: xgn005
+    k: A
+    loc: out
+    en: '**Save Techbot''s Brain!** from Tinkmaster Overspark'
+    it: '**Save Techbot''s Brain!** dal Tinkmaster Overspark'
+  - id: xgn006
+    k: A
+    loc: out
+    en: '**The Grand Betrayal** from High Tinker Mekkatorque @(68.7,48.9|Ironforge)'
+    it: '**The Grand Betrayal** dall''High Tinker Mekkatorque @(68.7,48.9|Ironforge)'
+  - id: xgn007
+    k: A
+    loc: out
+    en: '**Data Rescue** from Master Mechanic Castpipe @(69.8,48.1|Ironforge)'
+    it: '**Data Rescue** dal Master Mechanic Castpipe @(69.8,48.1|Ironforge)'
+  - id: xgn008
+    k: A
+    loc: out
+    en: '**Essential Artificials** from Klockmort Spannerspan @(67.9,46.1|Ironforge)'
+    it: '**Essential Artificials** da Klockmort Spannerspan @(67.9,46.1|Ironforge)'
+  - id: xgn009
+    k: A
+    loc: out
+    en: '**The Day After** from Gnoarn, next to the tram @(69.2,50.6|Ironforge)'
+    it: '**The Day After** da Gnoarn, accanto al tram @(69.2,50.6|Ironforge)'
+  - id: xgn010
+    k: G
+    loc: out
+    en: ride out of Ironforge to Kharanos
+    it: esci da Ironforge fino a Kharanos
+- title: {en: 2 · Kharanos and the Gnomeregan approach, it: 2 · Kharanos e l'avvicinamento a Gnomeregan}
+  steps:
+  - id: xgn011
+    k: T
+    loc: out
+    en: '**The Day After** to Ozzie Togglevolt, in the inn @(45.9,49.4|Dun Morogh)'
+    it: '**The Day After** a Ozzie Togglevolt, nella locanda @(45.9,49.4|Dun Morogh)'
+  - id: xgn012
+    k: A
+    loc: out
+    en: '**Gnogaine** from Ozzie Togglevolt'
+    it: '**Gnogaine** da Ozzie Togglevolt'
+  - id: xgn013
+    k: G
+    loc: out
+    en: west along the road to the Gnomeregan approach, past the troggs at the airfield
+    it: a ovest lungo la strada fino all'avvicinamento a Gnomeregan, oltre i troggs dell'aeroporto
+  - id: xgn014
+    k: D
+    loc: out
+    en: '**Gnogaine**: kill an Irradiated Invader and use the Empty Leaden Collection Phial on its corpse @(19.3,38.8|Dun Morogh)'
+    it: '**Gnogaine**: uccidi un Irradiated Invader e usa la Empty Leaden Collection Phial sul suo corpo @(19.3,38.8|Dun Morogh)'
+  - id: xgn015
+    k: D
+    loc: out
+    en: '**Save Techbot''s Brain!**: kill Techbot, in the outer area before the portal, for his Memory Core @(19.8,31.9|Dun Morogh)'
+    it: '**Save Techbot''s Brain!**: uccidi Techbot, nell''area esterna prima del portale, per il suo Memory Core @(19.8,31.9|Dun Morogh)'
+  - id: xgn016
+    k: D
+    loc: out
+    en: '**Data Rescue**: loot a White Punch Card from the leper gnomes and machines in the outer area, then insert it into Matrix Punchograph 3005-A to make it yellow @(22.0,32.6|Dun Morogh)'
+    it: '**Data Rescue**: prendi una White Punch Card dai leper gnome e dalle macchine dell''area esterna, poi inseriscila nella Matrix Punchograph 3005-A per farla diventare gialla @(22.0,32.6|Dun Morogh)'
+  - id: xgn017
+    k: G
+    loc: out
+    en: back east to Kharanos
+    it: torna a est verso Kharanos
+  - id: xgn018
+    k: T
+    loc: out
+    en: '**Gnogaine** to Ozzie Togglevolt @(45.9,49.4|Dun Morogh)'
+    it: '**Gnogaine** a Ozzie Togglevolt @(45.9,49.4|Dun Morogh)'
+  - id: xgn019
+    k: A
+    loc: out
+    en: '**The Only Cure is More Green Glow** from Ozzie Togglevolt'
+    it: '**The Only Cure is More Green Glow** da Ozzie Togglevolt'
+  - id: xgn020
+    k: G
+    loc: out
+    en: back west to the Gnomeregan portal
+    it: di nuovo a ovest fino al portale di Gnomeregan
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xgn021
+    k: D
+    loc: in
+    en: '**Gyrodrillmatic Excavationators**: 24 Robo-mechanical Guts from the troggs, slimes, leper gnomes and machines'
+    it: '**Gyrodrillmatic Excavationators**: 24 Robo-mechanical Guts da troggs, melme, leper gnome e macchine'
+  - id: xgn022
+    k: D
+    loc: in
+    en: '**Essential Artificials**: 12 Essential Artificials from the Artificial Extrapolators'
+    it: '**Essential Artificials**: 12 Essential Artificial dagli Artificial Extrapolator'
+  - id: xgn023
+    k: D
+    loc: in
+    en: '**The Only Cure is More Green Glow**: use the Heavy Leaden Collection Phial on a living irradiated mob for the High Potency Radioactive Fallout. **From now you have two hours** to give it to Ozzie.'
+    it: '**The Only Cure is More Green Glow**: usa la Heavy Leaden Collection Phial su un mob irradiato vivo per la High Potency Radioactive Fallout. **Da qui hai due ore** per darla a Ozzie.'
+  - id: xgn024
+    k: A
+    loc: in
+    en: '**A Fine Mess** from Kernobee, in the Dormitory'
+    it: '**A Fine Mess** da Kernobee, nel Dormitory'
+  - id: xgn025
+    k: D
+    loc: in
+    en: '**A Fine Mess**: escort Kernobee out of the dungeon. He doesn''t fight and doesn''t respawn if he dies.'
+    it: '**A Fine Mess**: scorta Kernobee fuori dal dungeon. Non combatte e se muore non ricompare.'
+  - id: xgn026
+    k: D
+    loc: in
+    en: '**Data Rescue**: upgrade the card at Matrix Punchograph 3005-B in the Dormitory south of the Clean Room (blue), 3005-C in the Launch Bay where you fight Electrocutioner 6000 (red), and 3005-D in the lower Engineering Labs with Crowd Pummeler 9-60 (prismatic)'
+    it: '**Data Rescue**: migliora la scheda alla Matrix Punchograph 3005-B nel Dormitory a sud della Clean Room (blu), alla 3005-C nella Launch Bay dove combatti l''Electrocutioner 6000 (rossa) e alla 3005-D negli Engineering Labs inferiori con il Crowd Pummeler 9-60 (prismatica)'
+  - id: xgn027
+    k: A
+    loc: in
+    en: '**Grime-Encrusted Ring**: right-click the ring that Dark Iron Agents sometimes drop'
+    it: '**Grime-Encrusted Ring**: clic destro sull''anello che a volte lasciano i Dark Iron Agent'
+  - id: xgn028
+    k: T
+    loc: in
+    en: '**Grime-Encrusted Ring** to the Sparklematic 5200, in the Clean Room near Viscous Fallout'
+    it: '**Grime-Encrusted Ring** allo Sparklematic 5200, nella Clean Room vicino a Viscous Fallout'
+  - id: xgn029
+    k: A
+    loc: in
+    en: '**Return of the Ring** from the Sparklematic 5200'
+    it: '**Return of the Ring** dallo Sparklematic 5200'
+  - id: xgn030
+    k: D
+    loc: in
+    en: '**The Grand Betrayal**: kill Mekgineer Thermaplugg, the last boss'
+    it: '**The Grand Betrayal**: uccidi il Mekgineer Thermaplugg, l''ultimo boss'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xgn031
+    k: G
+    loc: out
+    en: 'straight back to Kharanos: the fallout timer is running'
+    it: 'dritto a Kharanos: il timer del fallout corre'
+  - id: xgn032
+    k: T
+    loc: out
+    en: '**The Only Cure is More Green Glow** to Ozzie Togglevolt @(45.9,49.4|Dun Morogh)'
+    it: '**The Only Cure is More Green Glow** a Ozzie Togglevolt @(45.9,49.4|Dun Morogh)'
+  - id: xgn033
+    k: G
+    loc: out
+    en: ride to Ironforge
+    it: vai a Ironforge
+  - id: xgn034
+    k: T
+    loc: out
+    en: '**Save Techbot''s Brain!** to Tinkmaster Overspark @(69.6,50.4|Ironforge)'
+    it: '**Save Techbot''s Brain!** al Tinkmaster Overspark @(69.6,50.4|Ironforge)'
+  - id: xgn035
+    k: T
+    loc: out
+    en: '**The Grand Betrayal** to High Tinker Mekkatorque @(68.7,48.9|Ironforge)'
+    it: '**The Grand Betrayal** all''High Tinker Mekkatorque @(68.7,48.9|Ironforge)'
+  - id: xgn036
+    k: T
+    loc: out
+    en: '**Data Rescue** to Master Mechanic Castpipe @(69.8,48.1|Ironforge)'
+    it: '**Data Rescue** al Master Mechanic Castpipe @(69.8,48.1|Ironforge)'
+  - id: xgn037
+    k: T
+    loc: out
+    en: '**Essential Artificials** to Klockmort Spannerspan @(67.9,46.1|Ironforge)'
+    it: '**Essential Artificials** a Klockmort Spannerspan @(67.9,46.1|Ironforge)'
+  - id: xgn038
+    k: T
+    loc: out
+    en: '**Return of the Ring** to Talvash del Kissel, in the Mystic Ward @(36.4,3.7|Ironforge)'
+    it: '**Return of the Ring** a Talvash del Kissel, nel Mystic Ward @(36.4,3.7|Ironforge)'
+  - id: xgn039
+    k: T
+    loc: out
+    en: '**Gyrodrillmatic Excavationators** to Shoni the Shilent, on your next visit to Stormwind @(62.6,34.1|Stormwind City)'
+    it: '**Gyrodrillmatic Excavationators** a Shoni the Shilent, alla prossima visita a Stormwind @(62.6,34.1|Stormwind City)'
+  - id: xgn040
+    k: T
+    loc: out
+    en: '**A Fine Mess** to Scooty, the goblin engineer in Booty Bay, on your next visit @(27.6,77.5|Stranglethorn Vale)'
+    it: '**A Fine Mess** a Scooty, l''ingegnere goblin di Booty Bay, alla prossima visita @(27.6,77.5|Stranglethorn Vale)'

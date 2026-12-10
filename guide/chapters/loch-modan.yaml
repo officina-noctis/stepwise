@@ -1,0 +1,588 @@
+# loch-modan: Loch Modan
+# Format: guide/README.md
+
+title: Loch Modan
+zone: Loch Modan
+levels: 11–16
+sections:
+- title:
+    en: 1 · Thelsamar and the Ironforge round trip (11–12)
+    it: 1 · Thelsamar e il giro a Ironforge (11–12)
+    _flow: false
+  steps:
+  - id: lm001
+    k: G
+    en: from South Gate Pass, follow the road east to Thelsamar
+    it: da South Gate Pass segui la strada verso est fino a Thelsamar
+  - id: lm002
+    k: A
+    race: [gnome, dwarf]
+    en: '**Honor Students** from Brock Stoneseeker @(37.0,47.8)'
+    it: '**Honor Students** da Brock Stoneseeker @(37.0,47.8)'
+  - id: lm003
+    k: T
+    race: [gnome, dwarf]
+    en: '**Stout to Kadrell** to Mountaineer Kadrell @(36.8,46.2). He patrols the road through town.'
+    it: '**Stout to Kadrell** a Mountaineer Kadrell @(36.8,46.2). Fa la ronda sulla strada che attraversa il paese.'
+  - id: lm004
+    k: D
+    en: learn the Thelsamar flight path from Thorgrum Borrelson @(33.9,50.8)
+    it: impara il flight path di Thelsamar da Thorgrum Borrelson @(33.9,50.8)
+  - id: lm005
+    k: T
+    race: [gnome, dwarf]
+    en: '**Honor Students** to Thorgrum Borrelson'
+    it: '**Honor Students** a Thorgrum Borrelson'
+  - id: lm006
+    k: A
+    race: [gnome, dwarf]
+    en: '**Ride to Ironforge** from Thorgrum Borrelson'
+    it: '**Ride to Ironforge** da Thorgrum Borrelson'
+  - id: lm007
+    k: G
+    race: [gnome, dwarf]
+    en: fly to Ironforge
+    it: vola a Ironforge
+  - id: lm008
+    k: T
+    race: [gnome, dwarf]
+    en: '**Ride to Ironforge** to Golnir Bouldertoe in Ironforge'
+    it: '**Ride to Ironforge** a Golnir Bouldertoe a Ironforge'
+  - id: lm009
+    k: A
+    race: [gnome, dwarf]
+    en: '**Gryth Thurden** from Golnir Bouldertoe'
+    it: '**Gryth Thurden** da Golnir Bouldertoe'
+  - id: lm010
+    k: T
+    race: [gnome, dwarf]
+    en: '**Gryth Thurden** to Gryth Thurden @(55.9,47.9|Ironforge)'
+    it: '**Gryth Thurden** a Gryth Thurden @(55.9,47.9|Ironforge)'
+  - id: lm011
+    k: A
+    race: [gnome, dwarf]
+    en: '**Return to Brock** from Gryth Thurden'
+    it: '**Return to Brock** da Gryth Thurden'
+  - id: lm012
+    k: G
+    race: [gnome, dwarf]
+    en: fly back to Thelsamar
+    it: torna in volo a Thelsamar
+  - id: lm013
+    k: T
+    race: [gnome, dwarf]
+    en: '**Return to Brock** to Brock Stoneseeker'
+    it: '**Return to Brock** a Brock Stoneseeker'
+- title:
+    en: 2 · Thelsamar quests and Silver Stream Mine (12–13)
+    it: 2 · Quest di Thelsamar e Silver Stream Mine (12–13)
+    _flow: false
+  steps:
+  - id: lm014
+    k: A
+    en: '**Rat Catching** and **Mountaineer Stormpike''s Task** from Mountaineer Kadrell'
+    it: '**Rat Catching** e **Mountaineer Stormpike''s Task** da Mountaineer Kadrell'
+  - id: lm015
+    k: A
+    en: '**Snowbound** from Grenhild Darktalon @(36.5,48.3). It is new in Forever.'
+    it: '**Snowbound** da Grenhild Darktalon @(36.5,48.3). È nuova di Forever.'
+  - id: lm016
+    k: A
+    en: '**Thelsamar Blood Sausages** from Vidra Hearthstove, inside the Stoutlager Inn @(34.8,49.3)'
+    it: '**Thelsamar Blood Sausages** da Vidra Hearthstove, dentro la Stoutlager Inn @(34.8,49.3)'
+  - id: lm017
+    k: H
+    en: set your hearthstone with Innkeeper Hearthstove @(35.5,48.4)
+    it: imposta l'hearthstone da Innkeeper Hearthstove @(35.5,48.4)
+  - id: lm018
+    k: G
+    en: the southern guard tower, west of Thelsamar
+    it: la torre di guardia a sud, a ovest di Thelsamar
+  - id: lm019
+    k: A
+    en: '**The Trogg Threat** from Captain Rugelfuss, at the top of the tower @(23.2,73.7)'
+    it: '**The Trogg Threat** da Captain Rugelfuss, in cima alla torre @(23.2,73.7)'
+  - id: lm020
+    k: A
+    en: '**In Defense of the King''s Lands** from Mountaineer Cobbleflint @(22.1,73.1)'
+    it: '**In Defense of the King''s Lands** da Mountaineer Cobbleflint @(22.1,73.1)'
+  - id: lm083
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Braldir Ashmantle. Just past the tunnel, a path marked by stones climbs the hills on the right of the road north to his camp. @(32.2,66.0)'
+    it: '**Call of Fire** a Braldir Ashmantle. Appena dopo il tunnel, un sentiero segnato da pietre sale sulle colline a destra della strada verso nord fino al suo campo. @(32.2,66.0)'
+  - id: lm084
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Fire** from Braldir: the Fire Tar from the Tunnel Rat Geomancers in Silver Stream Mine and a Reagent Pouch from the Stonesplinter Seers in Stonesplinter Valley. Both are on this chapter''s way.'
+    it: 'la **Call of Fire** successiva da Braldir: il Fire Tar dai Tunnel Rat Geomancer nella Silver Stream Mine e una Reagent Pouch dagli Stonesplinter Seer nella Stonesplinter Valley. Sono tutti e due lungo questo capitolo.'
+  - id: lm021
+    k: D
+    en: '**Snowbound**: use the Ceramic Jar on the snow where South Gate Pass opens @(19.6,63.1)'
+    it: '**Snowbound**: usa il Ceramic Jar sulla neve dove si apre South Gate Pass @(19.6,63.1)'
+  - k: N
+    en: The jar expires after 10 minutes. Head straight north to Norric Lochthane without stopping to quest.
+    it: Il vaso scade dopo 10 minuti. Vai dritto a nord da Norric Lochthane senza fermarti a fare quest.
+  - id: lm022
+    k: T
+    en: '**Snowbound** to Norric Lochthane @(41.8,19.0)'
+    it: '**Snowbound** a Norric Lochthane @(41.8,19.0)'
+  - id: lm023
+    k: T
+    en: '**Mountaineer Stormpike''s Task** to Mountaineer Stormpike @(24.8,18.4)'
+    it: '**Mountaineer Stormpike''s Task** a Mountaineer Stormpike @(24.8,18.4)'
+  - id: lm024
+    k: A
+    en: '**Filthy Paws** and **Stormpike''s Order** from Mountaineer Stormpike. Keep Stormpike''s Order: it goes to Furen Longbeard in Stormwind, on your way to Westfall.'
+    it: '**Filthy Paws** e **Stormpike''s Order** da Mountaineer Stormpike. Tieni Stormpike''s Order: va consegnata a Furen Longbeard a Stormwind, sulla strada per Westfall.'
+  - id: lm025
+    k: D
+    en: '**Filthy Paws**: 4 loads of Miners'' Gear from the crates in Silver Stream Mine, entering from the north mouth @(35.9,22.6)'
+    it: '**Filthy Paws**: 4 carichi di Miners'' Gear dalle casse della Silver Stream Mine, entrando dall''ingresso nord @(35.9,22.6)'
+  - k: N
+    en: Tunnel Rat kobolds in the mine go up to level 14, and Geomancers cast Fire Blast from range. Pull Geomancers first.
+    it: I kobold Tunnel Rat nella miniera arrivano al livello 14, e i Geomancer lanciano Fire Blast a distanza. Tira prima i Geomancer.
+  - id: lm085
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: the Fire Tar from the Tunnel Rat Geomancers (12–13) inside the mine. They cast Fire Blast behind a Fire Shield and run for help at low health.'
+    it: '**Call of Fire**: il Fire Tar dai Tunnel Rat Geomancer (12–13) dentro la miniera. Lanciano Fire Blast dietro un Fire Shield e scappano a chiamare aiuto con poca vita.'
+  - id: lm026
+    k: D
+    en: '**Rat Catching**: 12 Tunnel Rat Ears from the kobolds in and around the mine @(25.1,30.2)'
+    it: '**Rat Catching**: 12 Tunnel Rat Ear dai kobold dentro e intorno alla miniera @(25.1,30.2)'
+  - id: lm027
+    k: T
+    en: '**Filthy Paws** to Mountaineer Stormpike'
+    it: '**Filthy Paws** a Mountaineer Stormpike'
+  - id: lm028
+    k: D
+    en: '**Thelsamar Blood Sausages**: 3 Boar Intestines from Mountain Boars, 3 Bear Meat from Elder Black Bears and 3 Spider Ichor from Forest Lurkers @(27.7,25.3)'
+    it: '**Thelsamar Blood Sausages**: 3 Boar Intestine dai Mountain Boar, 3 Bear Meat dagli Elder Black Bear e 3 Spider Ichor dai Forest Lurker @(27.7,25.3)'
+  - id: lm029
+    k: T
+    en: '**Rat Catching** to Mountaineer Kadrell'
+    it: '**Rat Catching** a Mountaineer Kadrell'
+  - id: lm030
+    k: T
+    en: '**Thelsamar Blood Sausages** to Vidra Hearthstove'
+    it: '**Thelsamar Blood Sausages** a Vidra Hearthstove'
+- title:
+    en: 3 · Stonesplinter troggs and Ironband's Excavation (13–14)
+    it: 3 · Trogg Stonesplinter e Ironband's Excavation (13–14)
+    _flow: false
+  steps:
+  - id: lm031
+    k: D
+    en: '**In Defense of the King''s Lands**: 10 Stonesplinter Troggs and 10 Stonesplinter Scouts @(27.3,56.7)'
+    it: '**In Defense of the King''s Lands**: 10 Stonesplinter Trogg e 10 Stonesplinter Scout @(27.3,56.7)'
+  - id: lm032
+    k: D
+    en: '**The Trogg Threat**: 8 Trogg Stone Teeth from the same troggs'
+    it: '**The Trogg Threat**: 8 Trogg Stone Tooth dagli stessi trogg'
+  - k: N
+    en: The troggs respawn around @(26.7,56.9). Rest and drink away from that spot.
+    it: I trogg respawnano intorno a @(26.7,56.9). Riposa e bevi lontano da quel punto.
+  - id: lm033
+    k: T
+    en: '**The Trogg Threat** to Captain Rugelfuss'
+    it: '**The Trogg Threat** a Captain Rugelfuss'
+  - id: lm034
+    k: T
+    en: '**In Defense of the King''s Lands** to Mountaineer Cobbleflint'
+    it: '**In Defense of the King''s Lands** a Mountaineer Cobbleflint'
+  - id: lm035
+    k: A
+    en: '**In Defense of the King''s Lands** from Mountaineer Gravelgaw @(23.5,76.4)'
+    it: '**In Defense of the King''s Lands** da Mountaineer Gravelgaw @(23.5,76.4)'
+  - id: lm036
+    k: D
+    en: '**In Defense of the King''s Lands**: 10 Stonesplinter Skullthumpers and 10 Stonesplinter Seers in Stonesplinter Valley @(32.9,85.0)'
+    it: '**In Defense of the King''s Lands**: 10 Stonesplinter Skullthumper e 10 Stonesplinter Seer nella Stonesplinter Valley @(32.9,85.0)'
+  - id: lm086
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: the Reagent Pouch from the same Stonesplinter Seers'
+    it: '**Call of Fire**: la Reagent Pouch dagli stessi Stonesplinter Seer'
+  - id: lm037
+    k: T
+    en: '**In Defense of the King''s Lands** to Mountaineer Gravelgaw'
+    it: '**In Defense of the King''s Lands** a Mountaineer Gravelgaw'
+  - id: lm087
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Braldir Ashmantle, up the trail above the tunnel @(32.2,66.0)'
+    it: '**Call of Fire** a Braldir Ashmantle, su per il sentiero sopra il tunnel @(32.2,66.0)'
+  - id: lm088
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Fire** from Braldir: he gives you the Fire Sapta'
+    it: 'la **Call of Fire** successiva da Braldir: ti dà la Fire Sapta'
+  - id: lm089
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: climb on to the peak, drink the Fire Sapta beside the rock statue and defeat the Minor Manifestation of Fire (12) for the Glowing Ember. It waits until you strike, but grows stronger the longer you leave it, and fire doesn''t hurt it. @(31.9,64.5)'
+    it: '**Call of Fire**: sali fino alla cima, bevi la Fire Sapta accanto alla statua di roccia e sconfiggi la Minor Manifestation of Fire (12) per la Glowing Ember. Aspetta che colpisca tu, ma diventa più forte più la lasci lì, e il fuoco non le fa danno. @(31.9,64.5)'
+  - id: lm090
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** at the Brazier of the Dormant Flame, atop the shrine @(31.8,64.5)'
+    it: '**Call of Fire** al Brazier of the Dormant Flame, in cima al santuario @(31.8,64.5)'
+  - id: lm091
+    k: A
+    class: [shaman]
+    en: 'the last **Call of Fire** from the Brazier: click it again for the lit Torch of Eternal Flame'
+    it: 'l''ultima **Call of Fire** dal Brazier: cliccalo di nuovo per la Torch of Eternal Flame accesa'
+  - id: lm092
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Bruegs Kindleborn, back west through the tunnel and up behind the farm: Searing Totem, your Fire Totem and Forever''s Totem of Charged Flames. Keep the Fire Totem in your bags for good. @(19.4,46.8)'
+    it: '**Call of Fire** a Bruegs Kindleborn, di nuovo a ovest attraverso il tunnel e su dietro la fattoria: Searing Totem, il tuo Fire Totem e il Totem of Charged Flames di Forever. Tieni il Fire Totem nelle borse per sempre. @(19.4,46.8)'
+  - id: lm038
+    k: A
+    en: '**In Defense of the King''s Lands** from Mountaineer Wallbang @(23.5,74.5). You do it in section 4.'
+    it: '**In Defense of the King''s Lands** da Mountaineer Wallbang @(23.5,74.5). La fai nella sezione 4.'
+  - id: lm039
+    k: A
+    en: '**Ironband''s Excavation** from Jern Hornhelm in Thelsamar @(37.2,47.4)'
+    it: '**Ironband''s Excavation** da Jern Hornhelm a Thelsamar @(37.2,47.4)'
+  - id: lm040
+    k: T
+    en: '**Ironband''s Excavation** to Magmar Fellhew @(64.9,66.7)'
+    it: '**Ironband''s Excavation** a Magmar Fellhew @(64.9,66.7)'
+  - k: N
+    en: Geomancers and Diggers of level 17–19 work the dig just east of Magmar. Stay on its west edge for now.
+    it: Geomancer e Digger di livello 17–19 lavorano allo scavo subito a est di Magmar. Per ora resta sul lato ovest.
+  - id: lm041
+    k: A
+    en: '**Excavation Progress Report** from Prospector Ironband @(65.9,65.6)'
+    it: '**Excavation Progress Report** da Prospector Ironband @(65.9,65.6)'
+  - id: lm042
+    k: T
+    en: '**Excavation Progress Report** to Jern Hornhelm in Thelsamar'
+    it: '**Excavation Progress Report** a Jern Hornhelm a Thelsamar'
+  - id: lm043
+    k: A
+    en: '**Report to Ironforge** from Jern Hornhelm'
+    it: '**Report to Ironforge** da Jern Hornhelm'
+  - id: lm044
+    k: G
+    en: fly to Ironforge
+    it: vola a Ironforge
+  - id: lm045
+    k: T
+    en: '**Report to Ironforge** to Prospector Stormpike in the Hall of Explorers'
+    it: '**Report to Ironforge** a Prospector Stormpike nella Hall of Explorers'
+  - id: lm046
+    k: A
+    en: '**Powder to Ironband** from Prospector Stormpike'
+    it: '**Powder to Ironband** da Prospector Stormpike'
+  - id: lm047
+    k: TR
+    class: [priest]
+    en: Inner Fire (12), and Psychic Scream and Cure Disease if you are 14, in the Hall of Mysteries @(24.8,10.0|Ironforge)
+    it: Inner Fire (12), e Psychic Scream e Cure Disease se sei al 14, nella Hall of Mysteries @(24.8,10.0|Ironforge)
+  - id: lm081
+    k: TR
+    class: [hunter]
+    en: Distracting Shot, Mend Pet and Wing Clip (12), and Eagle Eye, Eyes of the Beast and Scare Beast if you are 14, from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge)
+    it: Distracting Shot, Mend Pet e Wing Clip (12), ed Eagle Eye, Eyes of the Beast e Scare Beast se sei al 14, da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge)
+  - id: lm094
+    k: T
+    class: [hunter]
+    race: [dwarf]
+    en: '**Training the Beast** to Belia Thundergranite, beside Olmin in the Hall of Arms @(70.9,85.8|Ironforge): you learn Beast Training'
+    it: '**Training the Beast** a Belia Thundergranite, accanto a Olmin nella Hall of Arms @(70.9,85.8|Ironforge): impari Beast Training'
+  - id: lm082
+    k: TR
+    class: [rogue]
+    en: Kick and Parry (12), and Expose Armor, Garrote and Sinister Strike (Rank 3) if you are 14, from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge)
+    it: Kick e Parry (12), ed Expose Armor, Garrote e Sinister Strike (Rank 3) se sei al 14, da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge)
+  - id: lm093
+    k: TR
+    class: [shaman]
+    en: Fire Nova, Purge and Ancestral Spirit at 12 from Eldrun Stormbreaker in the Forlorn Cavern @(47.1,13.8|Ironforge)
+    it: Fire Nova, Purge e Ancestral Spirit al 12 da Eldrun Stormbreaker nella Forlorn Cavern @(47.1,13.8|Ironforge)
+  - id: lm098
+    k: TR
+    class: [paladin]
+    en: Blessing of Wisdom at 14; plus your other 12 and 14 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Blessing of Wisdom al 14; più gli altri rank del 12 e 14, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: lm112
+    k: A
+    class: [paladin]
+    race: [human]
+    en: '**Tome of Divinity** from Brandur Ironhammer, once you are 12: Duthorian Rall in Stormwind takes it, on your way through in *Westfall I* @(23.1,6.1|Ironforge)'
+    it: '**Tome of Divinity** da Brandur Ironhammer, quando sei al 12: la prende Duthorian Rall a Stormwind, quando ci passi in *Westfall I* @(23.1,6.1|Ironforge)'
+  - id: lm099
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: '**Tome of Divinity** from Brandur Ironhammer in the Mystic Ward, once you are 12 @(23.1,6.1|Ironforge)'
+    it: '**Tome of Divinity** da Brandur Ironhammer nel Mystic Ward, quando sei al 12 @(23.1,6.1|Ironforge)'
+  - id: lm100
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**Tome of Divinity** to Tiza Battleforge, upstairs in the Hall of Mysteries @(27.6,12.2|Ironforge): she hands you the Tome of Divinity'
+    it: '**Tome of Divinity** a Tiza Battleforge, al piano di sopra della Hall of Mysteries @(27.6,12.2|Ironforge): ti dà il Tome of Divinity'
+  - id: lm101
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity**: right-click the book in your bags'
+    it: '**The Tome of Divinity**: clic destro sul libro nelle borse'
+  - id: lm111
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** to Tiza Battleforge'
+    it: '**The Tome of Divinity** a Tiza Battleforge'
+  - id: lm102
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** from Tiza Battleforge: John Turner'
+    it: '**The Tome of Divinity** da Tiza Battleforge: John Turner'
+  - id: lm103
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** to John Turner, who walks the outer ring of the Commons @(23.3,61.8|Ironforge)'
+    it: '**The Tome of Divinity** a John Turner, che gira lungo l''anello esterno delle Commons @(23.3,61.8|Ironforge)'
+  - id: lm104
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: 'the next **The Tome of Divinity** from John Turner: 10 Linen Cloth. Humanoids drop it; if you''re short, buy the rest at the Auction House in the Commons and hand it in now'
+    it: 'la **The Tome of Divinity** successiva da John Turner: 10 Linen Cloth. La lasciano gli umanoidi; se te ne manca, compra il resto all''Auction House delle Commons e consegnala subito'
+  - id: lm105
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** to John Turner'
+    it: '**The Tome of Divinity** a John Turner'
+  - id: lm106
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: the next **The Tome of Divinity** from John Turner, back to Tiza
+    it: la **The Tome of Divinity** successiva da John Turner, di nuovo da Tiza
+  - id: lm107
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** to Tiza Battleforge, upstairs in the Hall of Mysteries @(27.6,12.2|Ironforge): she gives you the Symbol of Life'
+    it: '**The Tome of Divinity** a Tiza Battleforge, al piano di sopra della Hall of Mysteries @(27.6,12.2|Ironforge): ti dà il Symbol of Life'
+  - id: lm108
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: the next **The Tome of Divinity** from Tiza, for her husband Muiredon on the same floor
+    it: la **The Tome of Divinity** successiva da Tiza, per suo marito Muiredon sullo stesso piano
+  - id: lm109
+    k: T
+    class: [paladin]
+    race: [dwarf]
+    en: '**The Tome of Divinity** to Muiredon Battleforge @(23.5,8.3|Ironforge)'
+    it: '**The Tome of Divinity** a Muiredon Battleforge @(23.5,8.3|Ironforge)'
+  - id: lm110
+    k: A
+    class: [paladin]
+    race: [dwarf]
+    en: 'the next **The Tome of Divinity** from Muiredon: Narm Faulk lies in eastern Dun Morogh, where *Dun Morogh II* takes you at 16. Keep the Symbol of Life.'
+    it: 'la **The Tome of Divinity** successiva da Muiredon: Narm Faulk giace nel Dun Morogh orientale, dove ti porta *Dun Morogh II* al 16. Tieni il Symbol of Life.'
+  - id: lm097
+    k: TR
+    class: [warlock]
+    en: Health Funnel at 12; Curse of Recklessness and Drain Life at 14; plus your other 12 and 14 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Health Funnel al 12; Curse of Recklessness e Drain Life al 14; più gli altri rank del 12 e 14, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: lm095
+    k: TR
+    class: [mage]
+    en: Dampen Magic and Slow Fall at 12; Arcane Explosion at 14; plus your other 12 and 14 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Dampen Magic e Slow Fall al 12; Arcane Explosion al 14; più gli altri rank del 12 e 14, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: lm096
+    k: T
+    class: [mage]
+    race: [gnome]
+    en: '**Mage-tastic Gizmonitor** to Bink in the Mystic Ward @(27.2,8.3|Ironforge): take the Arcane Orb or the Arcane Staff'
+    it: '**Mage-tastic Gizmonitor** a Bink nel Mystic Ward @(27.2,8.3|Ironforge): scegli l''Arcane Orb o l''Arcane Staff'
+  - k: N
+    class: [druid]
+    en: 'Ironforge has no druid trainer. For Bash at 14, cast Teleport: Moonglade here, train with Loganaar in Nighthaven @(52.5,40.6|Moonglade), then use the hearth to Thelsamar below as usual.'
+    it: 'Ironforge non ha un trainer da druido. Per Bash al 14, lancia qui Teleport: Moonglade, allenati da Loganaar a Nighthaven @(52.5,40.6|Moonglade), poi usa come sempre la hearth per Thelsamar qui sotto.'
+  - id: lm076
+    k: T
+    class: [warrior]
+    race: [gnome, dwarf]
+    en: '**Vejrek** to Muren Stormpike in the Hall of Arms: you learn Defensive Stance, Taunt and Sunder Armor @(70.8,90.3|Ironforge)'
+    it: '**Vejrek** a Muren Stormpike nella Hall of Arms: impari Defensive Stance, Taunt e Sunder Armor @(70.8,90.3|Ironforge)'
+  - id: lm077
+    k: A
+    class: [warrior]
+    race: [gnome, dwarf, nightelf, human]
+    en: '**Tormus Deepforge** from Muren Stormpike'
+    it: '**Tormus Deepforge** da Muren Stormpike'
+  - id: lm078
+    k: TR
+    class: [warrior]
+    en: Overpower, Shield Bash and Battle Shout (Rank 2) at 12, and Demoralizing Shout, Revenge and Tactical Mastery if you are 14, from Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: Overpower, Shield Bash e Battle Shout (Rank 2) al 12, e Demoralizing Shout, Revenge e Tactical Mastery se sei al 14, da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: lm079
+    k: T
+    class: [warrior]
+    race: [gnome, dwarf, nightelf, human]
+    en: '**Tormus Deepforge** to Tormus Deepforge at the Great Forge @(48.6,42.5|Ironforge)'
+    it: '**Tormus Deepforge** a Tormus Deepforge alla Great Forge @(48.6,42.5|Ironforge)'
+  - id: lm080
+    k: A
+    class: [warrior]
+    race: [gnome, dwarf, nightelf, human]
+    en: '**Ironband''s Compound** from Tormus Deepforge. Keep it: the compound is on your way in *Dun Morogh II*, at 16.'
+    it: '**Ironband''s Compound** da Tormus Deepforge. Tienila: il compound è sulla tua strada in *Dun Morogh II*, al 16.'
+  - id: lm048
+    k: H
+    en: hearth to Thelsamar
+    it: hearth a Thelsamar
+  - id: lm049
+    k: T
+    en: '**Powder to Ironband** to Jern Hornhelm'
+    it: '**Powder to Ironband** a Jern Hornhelm'
+  - id: lm050
+    k: A
+    en: '**Resupplying the Excavation** from Jern Hornhelm'
+    it: '**Resupplying the Excavation** da Jern Hornhelm'
+- title:
+    en: 4 · Excavation convoy and the east shore (14–16)
+    it: 4 · Il convoglio dello scavo e la sponda est (14–16)
+    _flow: false
+  steps:
+  - id: lm051
+    k: T
+    en: '**Resupplying the Excavation** to Huldar @(52.2,69.3)'
+    it: '**Resupplying the Excavation** a Huldar @(52.2,69.3)'
+  - id: lm052
+    k: A
+    en: '**After the Ambush** from Huldar'
+    it: '**After the Ambush** da Huldar'
+  - id: lm053
+    k: T
+    en: '**After the Ambush** to Miran, next to him'
+    it: '**After the Ambush** a Miran, lì accanto'
+  - id: lm054
+    k: A
+    en: '**Protecting the Shipment** from Miran'
+    it: '**Protecting the Shipment** da Miran'
+  - id: lm055
+    k: D
+    en: '**Protecting the Shipment**: stay beside Miran all the way to the dig @(65.1,65.8). Level 10 Dark Iron Ambushers attack the shipment on the way.'
+    it: '**Protecting the Shipment**: resta accanto a Miran fino allo scavo @(65.1,65.8). Lungo la strada dei Dark Iron Ambusher di livello 10 attaccano il carico.'
+  - id: lm056
+    k: T
+    en: '**Protecting the Shipment** to Prospector Ironband'
+    it: '**Protecting the Shipment** a Prospector Ironband'
+  - id: lm057
+    k: G
+    en: the Farstrider Lodge, on the east shore
+    it: la Farstrider Lodge, sulla sponda est
+  - id: lm058
+    k: A
+    en: '**Crocolisk Hunting** and **Twisting the Knife** from Marek Ironheart @(81.8,61.7). Twisting the Knife is new in Forever.'
+    it: '**Crocolisk Hunting** e **Twisting the Knife** da Marek Ironheart @(81.8,61.7). Twisting the Knife è nuova di Forever.'
+  - id: lm059
+    k: A
+    en: '**A Hunter''s Boast** from Daryl the Youngling @(83.5,65.4)'
+    it: '**A Hunter''s Boast** da Daryl the Youngling @(83.5,65.4)'
+  - id: lm060
+    k: D
+    en: '**A Hunter''s Boast**: 6 Mountain Buzzards @(76.7,62.3)'
+    it: '**A Hunter''s Boast**: 6 Mountain Buzzard @(76.7,62.3)'
+  - k: N
+    en: 'A Hunter''s Boast has a 15-minute timer that includes the walk back. If it runs out, abandon and take it again. The elites Gradok, Thragomm and Haren Swifthoof (19–21) patrol the east shore: keep an eye on the minimap.'
+    it: 'A Hunter''s Boast ha un timer di 15 minuti che comprende il ritorno. Se scade, abbandonala e riprendila. Gli elite Gradok, Thragomm e Haren Swifthoof (19–21) pattugliano la sponda est: tieni d''occhio la minimappa.'
+  - id: lm061
+    k: T
+    en: '**A Hunter''s Boast** to Daryl the Youngling'
+    it: '**A Hunter''s Boast** a Daryl the Youngling'
+  - id: lm062
+    k: A
+    en: '**Bingles'' Missing Supplies** from Bingles Blastenheimer @(63.6,47.9). If you have Find Bingles in your log, turn it in first.'
+    it: '**Bingles'' Missing Supplies** da Bingles Blastenheimer @(63.6,47.9). Se hai Find Bingles in log, consegnala prima.'
+  - id: lm063
+    k: D
+    en: '**Crocolisk Hunting**: 5 Crocolisk Meat and 6 Crocolisk Skins from the Loch Crocolisks on the island @(54.7,38.1)'
+    it: '**Crocolisk Hunting**: 5 Crocolisk Meat e 6 Crocolisk Skin dai Loch Crocolisk sull''isola @(54.7,38.1)'
+  - k: N
+    en: Young Threshadons (19–20) swim south and west of the island, and a rare Large Loch Crocolisk (22) may lie on the east shore. Swim around them.
+    it: Gli Young Threshadon (19–20) nuotano a sud e a ovest dell'isola, e sulla sponda est può esserci un rare, il Large Loch Crocolisk (22). Giraci intorno a nuoto.
+  - id: lm064
+    k: D
+    en: '**Twisting the Knife**: take Marek''s Croc-Hunting Knife from Daggerfang (15), who roams the east shore @(62.0,44.0)'
+    it: '**Twisting the Knife**: prendi Marek''s Croc-Hunting Knife da Daggerfang (15), che gira sulla sponda est @(62.0,44.0)'
+  - id: lm065
+    k: T
+    en: '**Crocolisk Hunting** and **Twisting the Knife** to Marek Ironheart'
+    it: '**Crocolisk Hunting** e **Twisting the Knife** a Marek Ironheart'
+  - id: lm066
+    k: D
+    en: '**Bingles'' Missing Supplies**: Screwdriver, Hammer, Blastencapper and Wrench at the Stonesplinter camp southeast of the dam @(48.4,20.5)'
+    it: '**Bingles'' Missing Supplies**: Screwdriver, Hammer, Blastencapper e Wrench al campo Stonesplinter a sud-est della diga @(48.4,20.5)'
+  - k: N
+    en: Stonesplinter Shamans and Bonesnappers (15–16) stand around the Blastencapper. Clear them one at a time.
+    it: Stonesplinter Shaman e Bonesnapper (15–16) stanno intorno al Blastencapper. Puliscili uno alla volta.
+  - id: lm067
+    k: T
+    en: '**Bingles'' Missing Supplies** to Bingles Blastenheimer'
+    it: '**Bingles'' Missing Supplies** a Bingles Blastenheimer'
+  - id: lm068
+    k: A
+    en: '**Banner of the Fallen** from the body of Mountaineer Ylva in Stonesplinter Valley @(31.8,86.3). It is new in Forever.'
+    it: '**Banner of the Fallen** dal corpo di Mountaineer Ylva nella Stonesplinter Valley @(31.8,86.3). È nuova di Forever.'
+  - id: lm069
+    k: D
+    en: '**Banner of the Fallen**: plant the Banner of Ironforge next to Ylva @(32.4,86.5) and kill Headsplitter (15–17) when he appears'
+    it: '**Banner of the Fallen**: pianta il Banner of Ironforge accanto a Ylva @(32.4,86.5) e uccidi Headsplitter (15–17) quando compare'
+  - id: lm070
+    k: D
+    en: '**In Defense of the King''s Lands**: 10 Stonesplinter Shamans and 10 Stonesplinter Bonesnappers @(35.9,91.8)'
+    it: '**In Defense of the King''s Lands**: 10 Stonesplinter Shaman e 10 Stonesplinter Bonesnapper @(35.9,91.8)'
+  - k: N
+    en: Grawmug (17) never moves without Gnasher and Brawler (16), so the three always fight together. Don't pull them by accident while you clear the shamans.
+    it: Grawmug (17) non si muove mai senza Gnasher e Brawler (16), quindi combattono sempre insieme. Non tirarli per sbaglio mentre pulisci gli shaman.
+  - id: lm071
+    k: T
+    en: '**In Defense of the King''s Lands** to Mountaineer Wallbang'
+    it: '**In Defense of the King''s Lands** a Mountaineer Wallbang'
+  - id: lm072
+    k: T
+    en: '**Banner of the Fallen** to Captain Rugelfuss'
+    it: '**Banner of the Fallen** a Captain Rugelfuss'
+  - id: lm073
+    k: A
+    en: '**In Defense of the King''s Lands** from Captain Rugelfuss: kill Grawmug, Gnasher and Brawler'
+    it: '**In Defense of the King''s Lands** da Captain Rugelfuss: uccidi Grawmug, Gnasher e Brawler'
+  - id: lm074
+    k: D
+    en: '**In Defense of the King''s Lands**: kill Grawmug, Gnasher and Brawler @(34.7,90.6)'
+    it: '**In Defense of the King''s Lands**: uccidi Grawmug, Gnasher e Brawler @(34.7,90.6)'
+  - k: N
+    class: [priest]
+    en: 'Three level 16–17 mobs at once are hard for a solo Priest. Do it with a group, or at 17 with Power Word: Shield, Psychic Scream and your racial spell ready. Otherwise leave it for Loch Modan II.'
+    it: 'Tre mob di livello 16–17 insieme sono duri per un Priest in solo. Falla in gruppo, oppure al 17 con Power Word: Shield, Psychic Scream e la spell razziale pronti. Altrimenti lasciala per Loch Modan II.'
+  - k: N
+    class: [warrior]
+    en: 'Three level 16–17 mobs at once: at 16, with Shield Block, Thunder Clap and Demoralizing Shout, a Warrior can take them one after the other. Below 16, do it with a group or leave it for Loch Modan II.'
+    it: 'Tre mob di livello 16–17 insieme: al 16, con Shield Block, Thunder Clap e Demoralizing Shout, un Warrior li regge uno dopo l''altro. Sotto il 16 falla in gruppo o lasciala per Loch Modan II.'
+  - k: N
+    class: [hunter]
+    en: 'Three level 16–17 mobs at once: send the pet on Grawmug, Freezing or Immolation Trap on a second one (Immolation from 16), and shoot. Below 16, do it with a group or leave it for Loch Modan II.'
+    it: 'Tre mob di livello 16–17 insieme: manda il pet su Grawmug, una trap sul secondo (Immolation dal 16) e spara. Sotto il 16, falla con un gruppo o lasciala a Loch Modan II.'
+  - k: N
+    class: [rogue]
+    en: 'Three level 16–17 mobs at once are too many for a Rogue: Sap one, Gouge another and use Evasion, or do it with a group. Otherwise leave it for Loch Modan II.'
+    it: 'Tre mob di livello 16–17 insieme sono troppi per un Rogue: Sap su uno, Gouge su un altro ed Evasion, oppure falla con un gruppo. Altrimenti lasciala a Loch Modan II.'
+  - id: lm075
+    k: T
+    en: '**In Defense of the King''s Lands** to Captain Rugelfuss'
+    it: '**In Defense of the King''s Lands** a Captain Rugelfuss'

@@ -1,0 +1,202 @@
+# dg-excavation-site: Excavation Site
+# Format: guide/README.md
+
+title: Excavation Site
+zone: Wetlands
+levels: 26–33
+sections:
+- title: 1 · Lakeshire (24+)
+  steps:
+  - id: xes001
+    k: A
+    loc: out
+    en: '**Songblade Search** from Dorin Songblade, the armorer @(25.6,46.6|Redridge Mountains)'
+    it: '**Songblade Search** da Dorin Songblade, l''armaiolo @(25.6,46.6|Redridge Mountains)'
+  - id: xes002
+    k: G
+    loc: out
+    en: fly from Lakeshire to Menethil Harbor
+    it: vola da Lakeshire a Menethil Harbor
+- title: 2 · Menethil Harbor
+  steps:
+  - id: xes003
+    k: A
+    loc: out
+    en: '**Young Crocolisk Skins** from James Halloran, if you never did it @(8.6,55.7|Wetlands)'
+    it: '**Young Crocolisk Skins** da James Halloran, se non l''hai mai fatta @(8.6,55.7|Wetlands)'
+  - id: xes004
+    k: A
+    loc: out
+    en: '**Lost in the Thicket Things** from Caitlin Grassman @(11.9,58.8|Wetlands)'
+    it: '**Lost in the Thicket Things** da Caitlin Grassman @(11.9,58.8|Wetlands)'
+  - id: xes005
+    k: A
+    loc: out
+    en: '**The Greenwarden** from First Mate Fitzsimmons, if you''ve never met Rethiel @(10.9,59.6|Wetlands)'
+    it: '**The Greenwarden** dal First Mate Fitzsimmons, se non hai mai incontrato Rethiel @(10.9,59.6|Wetlands)'
+  - id: xes006
+    k: D
+    loc: out
+    en: '**Young Crocolisk Skins**: 6 Young Crocolisk Skins from the Young Wetlands Crocolisks along the coast east of town @(20.5,45.7|Wetlands)'
+    it: '**Young Crocolisk Skins**: 6 Young Crocolisk Skin dagli Young Wetlands Crocolisk lungo la costa a est del paese @(20.5,45.7|Wetlands)'
+  - id: xes007
+    k: T
+    loc: out
+    en: '**Young Crocolisk Skins** to James Halloran @(8.6,55.7|Wetlands)'
+    it: '**Young Crocolisk Skins** a James Halloran @(8.6,55.7|Wetlands)'
+  - id: xes008
+    k: A
+    loc: out
+    en: '**Highland Hides** from James Halloran'
+    it: '**Highland Hides** da James Halloran'
+- title: 3 · Rethiel the Greenwarden
+  steps:
+  - id: xes009
+    k: T
+    loc: out
+    en: '**The Greenwarden** to Rethiel the Greenwarden, on the hill in the middle of the zone @(56.3,40.4|Wetlands)'
+    it: '**The Greenwarden** a Rethiel the Greenwarden, sulla collina al centro della zona @(56.3,40.4|Wetlands)'
+  - id: xes010
+    k: A
+    loc: out
+    en: '**Tramping Paws** from Rethiel the Greenwarden'
+    it: '**Tramping Paws** da Rethiel the Greenwarden'
+  - id: xes011
+    k: D
+    loc: out
+    en: '**Tramping Paws**: 15 Mosshide Gnolls and 10 Mosshide Mongrels, south-east of Thelgen Rock @(62.3,69.3|Wetlands)'
+    it: '**Tramping Paws**: 15 Mosshide Gnoll e 10 Mosshide Mongrel, a sud-est di Thelgen Rock @(62.3,69.3|Wetlands)'
+  - id: xes012
+    k: T
+    loc: out
+    en: '**Tramping Paws** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+    it: '**Tramping Paws** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+  - id: xes013
+    k: A
+    loc: out
+    en: '**Fire Taboo** from Rethiel the Greenwarden'
+    it: '**Fire Taboo** da Rethiel the Greenwarden'
+  - id: xes014
+    k: D
+    loc: out
+    en: '**Fire Taboo**: 9 Crude Flints from the Mosshide gnolls in the camps of the middle north. The drop rate is low: kill every gnoll on the way. @(37.8,29.6|Wetlands)'
+    it: '**Fire Taboo**: 9 Crude Flint dagli gnoll Mosshide nei campi del centro-nord. Cadono poco: uccidi ogni gnoll sulla strada. @(37.8,29.6|Wetlands)'
+  - id: xes015
+    k: T
+    loc: out
+    en: '**Fire Taboo** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+    it: '**Fire Taboo** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+  - id: xes016
+    k: A
+    loc: out
+    en: '**Blisters on the Land** from Rethiel the Greenwarden'
+    it: '**Blisters on the Land** da Rethiel the Greenwarden'
+  - id: xes017
+    k: D
+    loc: out
+    en: '**Blisters on the Land**: 12 Fen Creepers. They are stealthed and stay in the streams around Rethiel''s hill: walk through the water to find them. @(54.0,41.4|Wetlands)'
+    it: '**Blisters on the Land**: 12 Fen Creeper. Sono in stealth e stanno nei torrenti intorno alla collina di Rethiel: cammina nell''acqua per trovarli. @(54.0,41.4|Wetlands)'
+  - id: xes018
+    k: T
+    loc: out
+    en: '**Blisters on the Land** to Rethiel the Greenwarden'
+    it: '**Blisters on the Land** a Rethiel the Greenwarden'
+  - id: xes019
+    k: A
+    loc: out
+    en: '**Horrors in the Highland** from Rethiel the Greenwarden'
+    it: '**Horrors in the Highland** da Rethiel the Greenwarden'
+  - id: xes020
+    k: G
+    loc: out
+    en: 'the Excavation Site: the path starts just south of Thelgen Rock. A Highland Lurker (29, elite) waits outside: pull it with your group. @(47.5,57.0|Wetlands)'
+    it: 'l''Excavation Site: il sentiero parte appena a sud di Thelgen Rock. Fuori aspetta un Highland Lurker (29, elite): tiralo con il gruppo. @(47.5,57.0|Wetlands)'
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xes021
+    k: D
+    loc: in
+    en: '**Highland Hides**: 4 Thicket Raptor Hides from the Thicket raptors in Stalker''s Thicket, around Shadetooth'
+    it: '**Highland Hides**: 4 Thicket Raptor Hide dai raptor Thicket nello Stalker''s Thicket, intorno a Shadetooth'
+  - id: xes022
+    k: T
+    loc: in
+    en: '**Songblade Search** at Daewyn Songblade''s body, in a tent in the Dragonmaw camp just after Shadetooth'
+    it: '**Songblade Search** al corpo di Daewyn Songblade, in una tenda nel campo Dragonmaw subito dopo Shadetooth'
+  - id: xes023
+    k: A
+    loc: in
+    en: '**Fallen in the Fen** from Daewyn''s body'
+    it: '**Fallen in the Fen** dal corpo di Daewyn'
+  - id: xes024
+    k: D
+    loc: in
+    en: '**Lost in the Thicket Things**: find Ardin Grassman, on a wooden structure near the last boss''s arena'
+    it: '**Lost in the Thicket Things**: trova Ardin Grassman, su una struttura di legno vicino all''arena dell''ultimo boss'
+  - id: xes025
+    k: T
+    loc: in
+    en: '**Lost in the Thicket Things** to Ardin Grassman'
+    it: '**Lost in the Thicket Things** ad Ardin Grassman'
+  - id: xes026
+    k: A
+    loc: in
+    en: '**Heartwoven** from Ardin Grassman'
+    it: '**Heartwoven** da Ardin Grassman'
+  - id: xes027
+    k: D
+    loc: in
+    en: '**Horrors in the Highland**: the Horrible Rootcore from the Highland Horror, the third boss'
+    it: '**Horrors in the Highland**: il Horrible Rootcore dall''Highland Horror, il terzo boss'
+  - id: xes028
+    k: A
+    loc: in
+    en: '**Lost Relic Carry** from the Titan Relic that the Relic Guardian, the last boss, drops'
+    it: '**Lost Relic Carry** dalla Titan Relic che lascia il Relic Guardian, l''ultimo boss'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xes029
+    k: T
+    loc: out
+    en: '**Horrors in the Highland** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+    it: '**Horrors in the Highland** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
+  - id: xes030
+    k: T
+    loc: out
+    en: '**Lost Relic Carry** to Prospector Whelgar, at his dig on the way west @(38.8,52.4|Wetlands)'
+    it: '**Lost Relic Carry** al Prospector Whelgar, al suo scavo sulla strada verso ovest @(38.8,52.4|Wetlands)'
+  - id: xes031
+    k: A
+    loc: out
+    en: '**Prehistoric Prism** from Prospector Whelgar'
+    it: '**Prehistoric Prism** dal Prospector Whelgar'
+  - id: xes032
+    k: G
+    loc: out
+    en: west along the road to Menethil Harbor
+    it: a ovest lungo la strada fino a Menethil Harbor
+  - id: xes033
+    k: T
+    loc: out
+    en: '**Highland Hides** to James Halloran @(8.6,55.7|Wetlands)'
+    it: '**Highland Hides** a James Halloran @(8.6,55.7|Wetlands)'
+  - id: xes034
+    k: T
+    loc: out
+    en: '**Heartwoven** to Caitlin Grassman @(11.9,58.8|Wetlands)'
+    it: '**Heartwoven** a Caitlin Grassman @(11.9,58.8|Wetlands)'
+  - id: xes035
+    k: G
+    loc: out
+    en: fly from Menethil Harbor to Ironforge
+    it: vola da Menethil Harbor a Ironforge
+  - id: xes036
+    k: T
+    loc: out
+    en: '**Prehistoric Prism** to High Explorer Magellas, in the Hall of Explorers @(69.9,18.5|Ironforge)'
+    it: '**Prehistoric Prism** all''High Explorer Magellas, nella Hall of Explorers @(69.9,18.5|Ironforge)'
+  - id: xes037
+    k: T
+    loc: out
+    en: '**Fallen in the Fen** to Dorin Songblade in Lakeshire, on your next pass @(25.6,46.6|Redridge Mountains)'
+    it: '**Fallen in the Fen** a Dorin Songblade a Lakeshire, al prossimo passaggio @(25.6,46.6|Redridge Mountains)'

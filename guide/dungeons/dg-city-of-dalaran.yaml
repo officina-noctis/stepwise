@@ -1,0 +1,98 @@
+# dg-city-of-dalaran: City of Dalaran
+# Format: guide/README.md
+
+title: City of Dalaran
+zone: Alterac Mountains
+levels: 28–35
+sections:
+- title: 1 · Stormwind (28+)
+  steps:
+  - id: xcd001
+    k: A
+    loc: out
+    en: '**Power Overwhelming** from High Sorcerer Andromath, at the top of the Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
+    it: '**Power Overwhelming** dall''High Sorcerer Andromath, in cima al Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
+  - id: xcd002
+    k: A
+    loc: out
+    en: '**A Green Sample** from Shylamiir, the herbalism trainer in Stormwind Park @(31.4,63.0|Stormwind City)'
+    it: '**A Green Sample** da Shylamiir, l''istruttrice di Herbalism nello Stormwind Park @(31.4,63.0|Stormwind City)'
+  - id: xcd003
+    k: G
+    loc: out
+    en: 'fly from Stormwind to Southshore. Without that flight path: tram to Ironforge, fly to Menethil Harbor and take the boat, whose first stop is Southshore.'
+    it: 'vola da Stormwind a Southshore. Senza quel flight path: tram per Ironforge, volo per Menethil Harbor e la nave, la cui prima fermata è Southshore.'
+- title: {en: 2 · Southshore and the sewers, it: 2 · Southshore e le fogne}
+  steps:
+  - id: xcd004
+    k: A
+    loc: out
+    en: '**An Alarming Request** from Emissary Jacques, in the town hall @(48.3,60.1|Hillsbrad Foothills)'
+    it: '**An Alarming Request** dall''Emissary Jacques, nel municipio @(48.3,60.1|Hillsbrad Foothills)'
+  - id: xcd005
+    k: G
+    loc: out
+    en: ride north-west out of Hillsbrad and follow the shore of Lordamere Lake round to the Dalaran sewer entrance, below the walls on the west shore
+    it: esci da Hillsbrad a nord-ovest e segui la riva del Lordamere Lake fino all'ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest
+  - id: xcd006
+    k: T
+    loc: out
+    en: '**An Alarming Request** to the Image of Archmage Modera, outside the sewers @(68.6,45.1|Silverpine Forest)'
+    it: '**An Alarming Request** all''Image of Archmage Modera, fuori dalle fogne @(68.6,45.1|Silverpine Forest)'
+  - id: xcd007
+    k: A
+    loc: out
+    en: '**Heart of Disruption** and **Starving Arcane** from the Image of Archmage Modera'
+    it: '**Heart of Disruption** e **Starving Arcane** dall''Image of Archmage Modera'
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xcd008
+    k: D
+    loc: in
+    en: '**Starving Arcane**: 8 Seeking Remnants, 8 Saturated Remnants and 8 Mana Echoes on the streets. One run often isn''t enough: finish what you can.'
+    it: '**Starving Arcane**: 8 Seeking Remnant, 8 Saturated Remnant e 8 Mana Echo per le strade. Spesso una run non basta: finisci quello che puoi.'
+  - id: xcd009
+    k: D
+    loc: in
+    en: '**A Green Sample**: a Fel Infused Blossom from the big fel plants in Runeweaver Square. Magus Fansy Goodbringer lowers the shield after the Fel Ancient.'
+    it: '**A Green Sample**: un Fel Infused Blossom dalle grandi piante fel di Runeweaver Square. Magus Fansy Goodbringer abbassa lo scudo dopo il Fel Ancient.'
+  - id: xcd010
+    k: D
+    loc: in
+    en: '**Power Overwhelming**: kill the Arcanic Enigma, a mana elemental that patrols the north-east of the city near the Path of Renewal'
+    it: '**Power Overwhelming**: uccidi l''Arcanic Enigma, un elementale di mana che gira nel nord-est della città vicino al Path of Renewal'
+  - id: xcd011
+    k: D
+    loc: in
+    en: '**Heart of Disruption**: the Arcane Mote from the Shade of the Archmage, the last boss, in the Violet Chamber. Archmage Modera opens the portal on the steps of the Violet Citadel.'
+    it: '**Heart of Disruption**: l''Arcane Mote dallo Shade of the Archmage, l''ultimo boss, nella Violet Chamber. Archmage Modera apre il portale sui gradini della Violet Citadel.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xcd012
+    k: T
+    loc: out
+    en: '**Heart of Disruption** and **Starving Arcane** to the Image of Archmage Modera @(68.6,45.1|Silverpine Forest)'
+    it: '**Heart of Disruption** e **Starving Arcane** all''Image of Archmage Modera @(68.6,45.1|Silverpine Forest)'
+  - id: xcd013
+    k: A
+    loc: out
+    en: '**Friend of the Kirin Tor** from the Image of Archmage Modera'
+    it: '**Friend of the Kirin Tor** dall''Image of Archmage Modera'
+  - id: xcd014
+    k: T
+    loc: out
+    en: '**Friend of the Kirin Tor** to Archmage Celindra, in the Violet Citadel of Dalaran @(14.2,60.1|Alterac Mountains)'
+    it: '**Friend of the Kirin Tor** ad Archmage Celindra, nella Violet Citadel di Dalaran @(14.2,60.1|Alterac Mountains)'
+  - k: N
+    en: 'While you''re in Dalaran, look at the quest givers for later dungeons: Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) and Ranath Nightstride at the inn (Krol''dok, 37+).'
+    it: 'Già che sei a Dalaran, guarda i quest giver dei dungeon successivi: Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) e Ranath Nightstride nella locanda (Krol''dok, 37+).'
+  - id: xcd015
+    k: T
+    loc: out
+    en: '**Power Overwhelming** to High Sorcerer Andromath, on your next visit to Stormwind @(48.9,87.7|Stormwind City)'
+    it: '**Power Overwhelming** all''High Sorcerer Andromath, alla prossima visita a Stormwind @(48.9,87.7|Stormwind City)'
+  - id: xcd016
+    k: T
+    loc: out
+    en: '**A Green Sample** to Shylamiir @(31.4,63.0|Stormwind City)'
+    it: '**A Green Sample** a Shylamiir @(31.4,63.0|Stormwind City)'

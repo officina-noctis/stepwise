@@ -1,0 +1,558 @@
+# riverglades: The Riverglades I · Farholde Keep and Sunnyglade
+# Format: guide/README.md
+
+title: The Riverglades I · Farholde Keep and Sunnyglade
+zone: The Riverglades
+levels: 40–43
+sections:
+- title: {en: 1 · Into the Riverglades (40), it: 1 · Ingresso nelle Riverglades (40)}
+  steps:
+  - id: rg122
+    k: D
+    en: 'only if you plan to run Krol''dok Stronghold at 44: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Ironforge before you leave. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them. The key it gives is only a shortcut for later runs.'
+    it: 'solo se pensi di fare Krol''dok Stronghold al 44: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Ironforge prima di partire. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende. La chiave che ricevi è solo una scorciatoia per le run successive.'
+  - id: rg001
+    k: G
+    en: fly from Ironforge to Lakeshire, then ride north out of town and up through Blackrock Pass @(44.8,8.9|Redridge Mountains). The road comes down into the western Riverglades.
+    it: vola da Ironforge a Lakeshire, poi esci dal villaggio verso nord e sali per Blackrock Pass @(44.8,8.9|Redridge Mountains). La strada scende nella parte ovest delle Riverglades.
+  - id: rg002
+    k: A
+    en: '**The Lost Scout** from Scout Bolain, beside the road east of the pass @(23.7,67.8)'
+    it: '**The Lost Scout** da Scout Bolain, accanto alla strada a est del passo @(23.7,67.8)'
+  - id: rg003
+    k: T
+    en: '**The Lost Scout** to Cedric Dalton at Southern Watch, the outpost above the river @(39.6,74.7)'
+    it: '**The Lost Scout** a Cedric Dalton a Southern Watch, l''avamposto sopra il fiume @(39.6,74.7)'
+  - id: rg004
+    k: A
+    en: '**Gnoll Infestation** and **Southern Watch Gnoll Report** from Cedric Dalton. Keep the report: it goes to Demar Brant in Farholde Keep.'
+    it: '**Gnoll Infestation** e **Southern Watch Gnoll Report** da Cedric Dalton. Tieni il rapporto: va a Demar Brant a Farholde Keep.'
+  - id: rg005
+    k: A
+    en: '**Snargl''s Snout** from Cedric Dalton, with your group: Snargl is an elite gnoll (40)'
+    it: '**Snargl''s Snout** da Cedric Dalton, con il gruppo: Snargl è uno gnoll elite (40)'
+  - id: rg006
+    k: A
+    en: '**Unsavory Plant Food** and **Stolen Saws** from Halligan Turner, north up the road at Turner''s Logging Camp @(41.2,62.9)'
+    it: '**Unsavory Plant Food** e **Stolen Saws** da Halligan Turner, più a nord lungo la strada a Turner''s Logging Camp @(41.2,62.9)'
+- title:
+    en: 2 · The Bristle Hills and Southern Watch (40–41)
+    it: 2 · Le Bristle Hills e Southern Watch (40–41)
+    _flow: false
+  steps:
+  - id: rg007
+    k: D
+    en: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes in the gnoll camps on the slopes west of the lumber camp @(21.0,65.0), all the way back to the pass'
+    it: '**Gnoll Infestation**: 8 Redridge Mystic, 8 Redridge Trapper e 6 Redridge Brute nei campi degli gnoll sui pendii a ovest del campo dei taglialegna @(21.0,65.0), fino al passo'
+  - id: rg008
+    k: D
+    en: '**Stolen Saws**: 8 Saw Blades, which lie only in the western camps near the pass @(19.5,70.5)'
+    it: '**Stolen Saws**: 8 Saw Blade, che si trovano solo nei campi a ovest vicino al passo @(19.5,70.5)'
+  - k: N
+    en: 'Snargl, the elite, roams the south-western camps: pull the gnolls away from him.'
+    it: 'Snargl, l''elite, gira per i campi a sud-ovest: allontana gli gnoll da lui prima di attaccarli.'
+  - id: rg009
+    k: D
+    en: '**Snargl''s Snout**: kill Snargl with your group @(16.1,73.2)'
+    it: '**Snargl''s Snout**: uccidi Snargl con il gruppo @(16.1,73.2)'
+  - id: rg010
+    k: T
+    en: '**Gnoll Infestation** and **Snargl''s Snout**, to Cedric Dalton at Southern Watch'
+    it: '**Gnoll Infestation** e **Snargl''s Snout**, a Cedric Dalton a Southern Watch'
+  - id: rg011
+    k: A
+    en: '**Clear ''em Out** and **Proof of Profit** from Gelinda Coppergleam, the prospector camped south-west of Southern Watch @(30.2,69.1)'
+    it: '**Clear ''em Out** e **Proof of Profit** da Gelinda Coppergleam, la cercatrice accampata a sud-ovest di Southern Watch @(30.2,69.1)'
+  - id: rg012
+    k: D
+    en: '**Clear ''em Out**: 8 Cinderscale Whelps and 4 Cinderscale Warriors in the hollow @(29.8,72.5)'
+    it: '**Clear ''em Out**: 8 Cinderscale Whelp e 4 Cinderscale Warrior nella conca @(29.8,72.5)'
+  - id: rg013
+    k: D
+    en: '**Proof of Profit**: the Cubic Draconia at the back of the hollow, by the warriors @(30.1,73.3)'
+    it: '**Proof of Profit**: il Cubic Draconia in fondo alla conca, vicino ai warrior @(30.1,73.3)'
+  - k: N
+    en: 'Scaldaron, a rare elite drake, can be in the hollow: leave him alone.'
+    it: 'Nella conca può esserci Scaldaron, un drago rare elite: lascialo stare.'
+  - id: rg014
+    k: T
+    en: '**Clear ''em Out** and **Proof of Profit**, to Gelinda Coppergleam'
+    it: '**Clear ''em Out** e **Proof of Profit**, a Gelinda Coppergleam'
+- title: {en: 3 · The river farms (41), it: 3 · Le fattorie sul fiume (41)}
+  steps:
+  - id: rg015
+    k: A
+    en: '**Eyes for the Watchman** and **Hats Off**, from Eleanor and Robbie Holmsby at their farm by the river @(43.4,82.4)'
+    it: '**Eyes for the Watchman** e **Hats Off**, da Eleanor e Robbie Holmsby alla loro fattoria sul fiume @(43.4,82.4)'
+  - id: rg016
+    k: A
+    en: '**Freshwater Fiends** from Benjy Wheeler, north-east across the fields at Wheeler''s Grange @(54.9,73.0)'
+    it: '**Freshwater Fiends** da Benjy Wheeler, a nord-est attraverso i campi a Wheeler''s Grange @(54.9,73.0)'
+  - k: N
+    en: 'Benjy also offers My Kingdom for a Horse: take it on the next visit, after Farholde Keep.'
+    it: 'Benjy offre anche My Kingdom for a Horse: prendila alla visita successiva, dopo Farholde Keep.'
+  - id: rg017
+    k: A
+    en: '**If a Tree Falls, and No One Hears...** from Curly, a lumberjack stuck on the riverbank north-west of the murlocs @(46.1,71.0)'
+    it: '**If a Tree Falls, and No One Hears...** da Curly, un taglialegna bloccato sulla riva a nord-ovest dei murloc @(46.1,71.0)'
+  - id: rg018
+    k: D
+    en: '**Freshwater Fiends** and **Unsavory Plant Food**: 8 Mudfin Warriors and 8 Mudfin Oracles on the banks south-west of the farm @(50.0,79.5). They drop the 8 Mudfin Murloc Heads.'
+    it: '**Freshwater Fiends** e **Unsavory Plant Food**: 8 Mudfin Warrior e 8 Mudfin Oracle sulle rive a sud-ovest della fattoria @(50.0,79.5). Lasciano le 8 Mudfin Murloc Head.'
+  - id: rg019
+    k: D
+    en: '**Unsavory Plant Food**: 4 Jumbo Crawfish Shells from the crawfish in the shallows, and 4 Fresh Manure in the fields of Meadowsbrook, between the river and the farm @(45.5,80.2)'
+    it: '**Unsavory Plant Food**: 4 Jumbo Crawfish Shell dai gamberi nell''acqua bassa, e 4 Fresh Manure nei campi di Meadowsbrook, tra il fiume e la fattoria @(45.5,80.2)'
+  - id: rg020
+    k: D
+    en: '**Hats Off**: Robbie''s Hat, on the riverbank among the murlocs @(49.3,78.7)'
+    it: '**Hats Off**: Robbie''s Hat, sulla riva tra i murloc @(49.3,78.7)'
+  - k: N
+    en: 'Ghostmaw, an elite (42), prowls the river: if he comes your way, back off and let him pass.'
+    it: 'Ghostmaw, un elite (42), gira lungo il fiume: se viene verso di te, allontanati e lascialo passare.'
+  - id: rg021
+    k: T
+    en: '**Hats Off** to Robbie Holmsby'
+    it: '**Hats Off** a Robbie Holmsby'
+  - id: rg022
+    k: T
+    en: '**Eyes for the Watchman** to Watcher Fredericks, at the west end of Southern Watch @(36.4,75.8)'
+    it: '**Eyes for the Watchman** a Watcher Fredericks, all''estremità ovest di Southern Watch @(36.4,75.8)'
+  - id: rg023
+    k: T
+    en: '**Stolen Saws** and **Unsavory Plant Food**, to Halligan Turner at the lumber camp'
+    it: '**Stolen Saws** e **Unsavory Plant Food**, a Halligan Turner al campo dei taglialegna'
+  - id: rg024
+    k: A
+    en: '**From Seed to Sprout** from Halligan Turner'
+    it: '**From Seed to Sprout** da Halligan Turner'
+  - id: rg025
+    k: D
+    en: '**From Seed to Sprout**: use the Tree Sprouting Kit on bare ground around the camp, five times @(38.7,62.6)'
+    it: '**From Seed to Sprout**: usa il Tree Sprouting Kit sul terreno libero intorno al campo, cinque volte @(38.7,62.6)'
+  - id: rg026
+    k: T
+    en: '**If a Tree Falls, and No One Hears...** to Hurley, at the camp''s south end @(41.4,64.5)'
+    it: '**If a Tree Falls, and No One Hears...** a Hurley, all''estremità sud del campo @(41.4,64.5)'
+  - id: rg027
+    k: A
+    en: '**Helping Hands** from Hurley'
+    it: '**Helping Hands** da Hurley'
+  - id: rg028
+    k: D
+    en: '**Helping Hands**: go with Hurley to Curly, south-east of the camp @(46.0,70.8), and keep the attackers off him. If it fails, Hurley offers it again.'
+    it: '**Helping Hands**: accompagna Hurley da Curly, a sud-est del campo @(46.0,70.8), e tienigli lontani gli attaccanti. Se fallisce, Hurley te la offre di nuovo.'
+  - id: rg029
+    k: T
+    en: '**From Seed to Sprout** and **Helping Hands**, to Halligan Turner'
+    it: '**From Seed to Sprout** e **Helping Hands**, a Halligan Turner'
+  - id: rg030
+    k: T
+    en: '**Freshwater Fiends** to Benjy Wheeler, on your way east'
+    it: '**Freshwater Fiends** a Benjy Wheeler, andando verso est'
+- title: 4 · Farholde Keep (41)
+  steps:
+  - id: rg031
+    k: D
+    en: learn the Farholde Keep flight path from Gretchen Mayberry, at the western gate @(60.6,81.5)
+    it: impara il flight path di Farholde Keep da Gretchen Mayberry, alla porta ovest @(60.6,81.5)
+  - id: rg032
+    k: A
+    en: '**Foreman''s Plight** from Bertrand Ironbrow, just inside the western gate @(63.4,80.6)'
+    it: '**Foreman''s Plight** da Bertrand Ironbrow, appena dentro la porta ovest @(63.4,80.6)'
+  - id: rg033
+    k: T
+    en: '**Southern Watch Gnoll Report** to Demar Brant, in the keep at the east end @(66.7,81.0)'
+    it: '**Southern Watch Gnoll Report** a Demar Brant, nella fortezza all''estremità est @(66.7,81.0)'
+  - id: rg034
+    k: A
+    en: '**My Kingdom for a Horse** and **Saving Sunnyglade** from Demar Brant'
+    it: '**My Kingdom for a Horse** e **Saving Sunnyglade** da Demar Brant'
+  - id: rg035
+    k: A
+    en: '**Curious Trinkets** and **Scraps of Knowledge** from Ashe Amberhall, beside him @(66.7,81.1). Both are for Sunnyglade, later.'
+    it: '**Curious Trinkets** e **Scraps of Knowledge** da Ashe Amberhall, accanto a lui @(66.7,81.1). Sono tutte e due per Sunnyglade, più avanti.'
+  - id: rg123
+    k: A
+    en: '**Stuff ''Em and Stick ''Em** from Ember Bladewhisper, the weapons trainer at the training grounds in the north-east of the keep, a few steps north of Demar Brant @(66.2,79.6)'
+    it: '**Stuff ''Em and Stick ''Em** da Ember Bladewhisper, la weapons trainer nei campi di addestramento nell''angolo nord-est della fortezza, pochi passi a nord di Demar Brant @(66.2,79.6)'
+  - id: rg036
+    k: A
+    en: '**Love Thy Neighbor** from Cassandra Wheeler, by the inn @(64.7,82.9). Keep it: it goes to Halligan Turner.'
+    it: '**Love Thy Neighbor** da Cassandra Wheeler, vicino alla inn @(64.7,82.9). Tienila: va a Halligan Turner.'
+  - id: rg037
+    k: H
+    en: set your hearthstone with Barracks Master Harlan, at the inn @(64.6,84.2)
+    it: imposta la hearthstone da Barracks Master Harlan, alla inn @(64.6,84.2)
+  - id: rg038
+    k: A
+    en: '**Bats in the Belfry** from Sister Rowland, in the old cathedral at the south-west corner of the keep @(61.8,83.1)'
+    it: '**Bats in the Belfry** da Sister Rowland, nella vecchia cattedrale all''angolo sud-ovest della fortezza @(61.8,83.1)'
+  - id: rg039
+    k: D
+    en: '**Bats in the Belfry**: 5 Roosting Duskbats in the upper floor of the cathedral @(60.3,84.7). Abbot Schuncke (elite 53) stands inside: never attack him, and pull the bats away from him.'
+    it: '**Bats in the Belfry**: 5 Roosting Duskbat al piano alto della cattedrale @(60.3,84.7). Dentro c''è Abbot Schuncke (elite 53): non attaccarlo mai, e tira i pipistrelli lontano da lui.'
+  - id: rg040
+    k: T
+    en: '**Bats in the Belfry** to Sister Rowland'
+    it: '**Bats in the Belfry** a Sister Rowland'
+  - id: rg041
+    k: A
+    en: '**Keeping the Light On** from Sister Rowland'
+    it: '**Keeping the Light On** da Sister Rowland'
+  - id: rg042
+    k: D
+    en: buy 5 Holy Candle from Marla Bell, beside the cathedral @(62.2,86.0)
+    it: compra 5 Holy Candle da Marla Bell, accanto alla cattedrale @(62.2,86.0)
+  - id: rg043
+    k: T
+    en: '**Keeping the Light On** to Sister Rowland'
+    it: '**Keeping the Light On** a Sister Rowland'
+  - id: rg044
+    k: A
+    en: '**In Memoriam** from Sister Rowland'
+    it: '**In Memoriam** da Sister Rowland'
+  - id: rg045
+    k: D
+    en: '**In Memoriam**: use the Bundle of Candles on the graves in the chapel graveyard @(61.9,83.7)'
+    it: '**In Memoriam**: usa il Bundle of Candles sulle tombe del cimitero della cappella @(61.9,83.7)'
+  - id: rg046
+    k: T
+    en: '**In Memoriam** to Sister Rowland'
+    it: '**In Memoriam** a Sister Rowland'
+- title: {en: 5 · Wheeler's Grange and the plains (41–42), it: 5 · Wheeler's Grange e le pianure (41–42)}
+  steps:
+  - id: rg047
+    k: T
+    en: '**My Kingdom for a Horse** to Benjy Wheeler, west at Wheeler''s Grange @(54.9,73.0)'
+    it: '**My Kingdom for a Horse** a Benjy Wheeler, a ovest a Wheeler''s Grange @(54.9,73.0)'
+  - id: rg048
+    k: A
+    en: '**Foal Play** from Benjy Wheeler'
+    it: '**Foal Play** da Benjy Wheeler'
+  - id: rg049
+    k: D
+    en: '**Foal Play**: the Pawprint Tracing, around the stables south of the farmhouse @(54.8,78.0)'
+    it: '**Foal Play**: la Pawprint Tracing, intorno alle stalle a sud della casa @(54.8,78.0)'
+  - id: rg050
+    k: D
+    en: '**Stuff ''Em and Stick ''Em**: 3 Bundles of Hay around the farm @(54.8,75.3)'
+    it: '**Stuff ''Em and Stick ''Em**: 3 Bundle of Hay intorno alla fattoria @(54.8,75.3)'
+  - id: rg051
+    k: T
+    en: '**Foal Play** to Benjy Wheeler'
+    it: '**Foal Play** a Benjy Wheeler'
+  - id: rg052
+    k: A
+    en: '**Coyote Huntin''** and **Wheeler''s Fleeing Steeds** from Benjy Wheeler'
+    it: '**Coyote Huntin''** e **Wheeler''s Fleeing Steeds** da Benjy Wheeler'
+  - id: rg053
+    k: D
+    en: '**Coyote Huntin''**: Sootfur''s Pelt from Sootfur, the big dark coyote at the back of the den in the hills south of the farm @(54.5,85.6)'
+    it: '**Coyote Huntin''**: Sootfur''s Pelt da Sootfur, il grosso coyote scuro in fondo alla tana sulle colline a sud della fattoria @(54.5,85.6)'
+  - id: rg054
+    k: T
+    en: '**Wheeler''s Fleeing Steeds** at the Lost Horse, which ran north up the river past the farm: give it the feed @(53.7,66.4)'
+    it: '**Wheeler''s Fleeing Steeds** al Lost Horse, scappato a nord lungo il fiume oltre la fattoria: dagli il mangime @(53.7,66.4)'
+  - id: rg055
+    k: A
+    en: '**Rescue Roundup** from the Lost Horse'
+    it: '**Rescue Roundup** dal Lost Horse'
+  - id: rg056
+    k: D
+    en: '**Rescue Roundup**: walk the horse back to Wheeler''s Grange @(54.9,73.0)'
+    it: '**Rescue Roundup**: riporta il cavallo a Wheeler''s Grange @(54.9,73.0)'
+  - id: rg057
+    k: T
+    en: '**Rescue Roundup** and **Coyote Huntin''**, to Benjy Wheeler'
+    it: '**Rescue Roundup** e **Coyote Huntin''**, a Benjy Wheeler'
+  - id: rg058
+    k: D
+    en: '**Foreman''s Plight**: the Foreman''s Crate, by the track north towards Terral''s Watch @(51.1,57.2)'
+    it: '**Foreman''s Plight**: la Foreman''s Crate, accanto al sentiero verso nord per Terral''s Watch @(51.1,57.2)'
+  - id: rg059
+    k: A
+    en: '**Hunting the Hunters** and **A Fur Trade** from Watcher Cornelius, at Terral''s Watch, the tower on the plains north-east of the crate @(59.5,64.0)'
+    it: '**Hunting the Hunters** e **A Fur Trade** da Watcher Cornelius, a Terral''s Watch, la torre nelle pianure a nord-est della cassa @(59.5,64.0)'
+  - id: rg060
+    k: A
+    en: '**A Feast for Buzzards** from the Picked Carcass in the grass north-east of the tower, on the way to the poachers @(61.6,58.8)'
+    it: '**A Feast for Buzzards** dal Picked Carcass nell''erba a nord-est della torre, sulla strada verso i bracconieri @(61.6,58.8)'
+  - id: rg061
+    k: D
+    en: '**Hunting the Hunters**: 12 Rog''mar Poachers on the plains north of the tower @(58.0,57.0)'
+    it: '**Hunting the Hunters**: 12 Rog''mar Poacher nelle pianure a nord della torre @(58.0,57.0)'
+  - id: rg062
+    k: D
+    en: '**A Fur Trade**: 8 Prized Lion Hides from the Wildplains lions among the poachers @(59.4,53.8)'
+    it: '**A Fur Trade**: 8 Prized Lion Hide dai leoni Wildplains tra i bracconieri @(59.4,53.8)'
+  - k: N
+    en: 'Ombassa, an elite lion (41), prowls these plains: pull away from him.'
+    it: 'Ombassa, un leone elite (41), gira per queste pianure: allontanati da lui.'
+  - id: rg063
+    k: T
+    en: '**Hunting the Hunters**, **A Fur Trade** and **A Feast for Buzzards**, to Watcher Cornelius'
+    it: '**Hunting the Hunters**, **A Fur Trade** e **A Feast for Buzzards**, a Watcher Cornelius'
+  - id: rg064
+    k: A
+    en: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** and **Rog''mar Supplies** from Watcher Cornelius'
+    it: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** e **Rog''mar Supplies** da Watcher Cornelius'
+  - k: N
+    en: Keep A Few Furs for Friz (Powderfuse Port) and In Need of Relief (Dunston Willis in Bolder'ok) for the next chapter. The other three are done in the north, later in this chapter.
+    it: Tieni A Few Furs for Friz (Powderfuse Port) e In Need of Relief (Dunston Willis a Bolder'ok) per il prossimo capitolo. Le altre tre si fanno a nord, più avanti in questo capitolo.
+  - id: rg065
+    k: T
+    en: '**Stuff ''Em and Stick ''Em** and **Foreman''s Plight**, back south in Farholde Keep: to Ember Bladewhisper at the training grounds @(66.2,79.6) and Bertrand Ironbrow by the western gate @(63.4,80.6)'
+    it: '**Stuff ''Em and Stick ''Em** e **Foreman''s Plight**, di nuovo a sud a Farholde Keep: a Ember Bladewhisper nei campi di addestramento @(66.2,79.6) e a Bertrand Ironbrow vicino alla porta ovest @(63.4,80.6)'
+  - id: rg066
+    k: A
+    en: '**High Stakes** from Bertrand Ironbrow. It''s for Turner''s Logging Camp, in the next chapter.'
+    it: '**High Stakes** da Bertrand Ironbrow. È per Turner''s Logging Camp, nel prossimo capitolo.'
+  - id: rg067
+    k: A
+    en: '**WANTED: Ghostmaw** from the poster by the keep @(65.6,80.8), with your group: he''s an elite (42) on the river between Wheeler''s Grange and Terral''s Watch'
+    it: '**WANTED: Ghostmaw** dal manifesto vicino alla fortezza @(65.6,80.8), con il gruppo: è un elite (42) sul fiume tra Wheeler''s Grange e Terral''s Watch'
+  - id: rg068
+    k: A
+    en: '**WANTED: Blademaster Kaijo** from the poster, with your group: he''s an elite (42) on the Rog''mar training grounds, later in this chapter'
+    it: '**WANTED: Blademaster Kaijo** dal manifesto, con il gruppo: è un elite (42) nei campi di addestramento di Rog''mar, più avanti in questo capitolo'
+  - id: rg069
+    k: D
+    en: '**WANTED: Ghostmaw**: Ghostmaw''s Fang, with your group, on your way north along the river @(51.6,67.4)'
+    it: '**WANTED: Ghostmaw**: Ghostmaw''s Fang, con il gruppo, andando a nord lungo il fiume @(51.6,67.4)'
+- title: 6 · Sunnyglade (42)
+  steps:
+  - k: N
+    en: 'Sunnyglade is the farm town north of Terral''s Watch, across the river. Keep clear of Rog''mar, the Horde fort east of it: its guards are level 55.'
+    it: 'Sunnyglade è il villaggio a nord di Terral''s Watch, oltre il fiume. Stai lontano da Rog''mar, il forte Horde a est: le sue guardie sono di livello 55.'
+  - id: rg070
+    k: A
+    en: '**Biting the Hand** from Fuzzle, the kobold in a cage at the south edge of town @(47.3,51.4)'
+    it: '**Biting the Hand** da Fuzzle, il kobold in gabbia al margine sud del villaggio @(47.3,51.4)'
+  - id: rg071
+    k: A
+    en: '**Abominable Magics** and **Indiscriminate Purge** from Apprentice Claire, in the cave under the eastern edge of town. The way in is at @(50.0,46.0).'
+    it: '**Abominable Magics** e **Indiscriminate Purge** da Apprentice Claire, nella grotta sotto il margine est del villaggio. L''ingresso è a @(50.0,46.0).'
+  - id: rg072
+    k: A
+    en: '**What We Lost** from Farmer Elbrim, at his farm on the north-eastern edge @(52.8,42.4)'
+    it: '**What We Lost** da Farmer Elbrim, alla sua fattoria al margine nord-est @(52.8,42.4)'
+  - id: rg073
+    k: D
+    en: '**Abominable Magics**: fill the Crystal Catalyst at the ritual circles in the middle of town @(47.8,50.0)'
+    it: '**Abominable Magics**: riempi il Crystal Catalyst ai cerchi rituali al centro del villaggio @(47.8,50.0)'
+  - id: rg074
+    k: D
+    en: '**Indiscriminate Purge**: 5 Empowered Brutes and 5 Twilight Ritualists, around the ritual circles @(47.7,50.4)'
+    it: '**Indiscriminate Purge**: 5 Empowered Brute e 5 Twilight Ritualist, intorno ai cerchi rituali @(47.7,50.4)'
+  - id: rg075
+    k: D
+    en: '**Saving Sunnyglade**: 8 Twilight Raiders, 8 Twilight Shadowmancers and 8 Twilight Neophytes in the streets and fields @(48.0,48.5)'
+    it: '**Saving Sunnyglade**: 8 Twilight Raider, 8 Twilight Shadowmancer e 8 Twilight Neophyte nelle strade e nei campi @(48.0,48.5)'
+  - id: rg076
+    k: D
+    en: '**Scraps of Knowledge**, **Curious Trinkets** and **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms and 20 Twilight Finger Bones, which any cultist can drop'
+    it: '**Scraps of Knowledge**, **Curious Trinkets** e **Biting the Hand**: 5 Twilight Page, 25 Twilight Charm e 20 Twilight Finger Bone, che può lasciare qualsiasi cultista'
+  - k: N
+    en: 'The Twilight Raiders also drop Farmers'' Mementos (one for each of Elbrim''s graves) and, sometimes, a Field Marshal''s Log: if it drops, accept Field Marshal''s Log from it and keep it for Demar Brant.'
+    it: 'I Twilight Raider lasciano anche i Farmers'' Mementos (uno per ogni tomba di Elbrim) e, a volte, un Field Marshal''s Log: se lo trovi, prendi da lì Field Marshal''s Log e tienila per Demar Brant.'
+  - k: N
+    en: 'Keep the Mageweave Cloth from the cultists: Brother Lowley in Farholde Keep wants 20 later.'
+    it: 'Tieni la Mageweave Cloth dei cultisti: Brother Lowley a Farholde Keep ne vuole 20 più avanti.'
+  - k: N
+    en: 'Danger: Chogg''Zac, an elite two-headed ogre (41), walks the western streets around 44–47, 47–52. More players die here than anywhere else in the zone.'
+    it: 'Pericolo: Chogg''Zac, un ogre elite a due teste (41), cammina per le strade a ovest intorno a 44–47, 47–52. Qui muoiono più giocatori che in qualsiasi altro punto della zona.'
+  - id: rg077
+    k: D
+    en: '**What We Lost**: put a memento on each of the 5 Loose Soil graves west of Elbrim''s farm @(48.2,44.5)'
+    it: '**What We Lost**: metti un ricordo su ognuna delle 5 tombe di Loose Soil a ovest della fattoria di Elbrim @(48.2,44.5)'
+  - id: rg078
+    k: T
+    en: '**Abominable Magics** and **Indiscriminate Purge**, to Apprentice Claire in the cave @(50.0,46.0)'
+    it: '**Abominable Magics** e **Indiscriminate Purge**, ad Apprentice Claire nella grotta @(50.0,46.0)'
+  - id: rg079
+    k: A
+    en: '**Cut Off the Heads** from Apprentice Claire, with your group'
+    it: '**Cut Off the Heads** da Apprentice Claire, con il gruppo'
+  - id: rg080
+    k: D
+    en: '**Cut Off the Heads**: Chogg''s Head and Zac''s Head from Chogg''Zac, with your group, at the western edge of town @(44.8,51.2)'
+    it: '**Cut Off the Heads**: Chogg''s Head e Zac''s Head da Chogg''Zac, con il gruppo, al margine ovest del villaggio @(44.8,51.2)'
+  - id: rg081
+    k: T
+    en: '**Cut Off the Heads** to Apprentice Claire'
+    it: '**Cut Off the Heads** ad Apprentice Claire'
+  - id: rg082
+    k: A
+    en: '**An Unsettling Discovery** from Apprentice Claire. Keep it for Ashe Amberhall.'
+    it: '**An Unsettling Discovery** da Apprentice Claire. Tienila per Ashe Amberhall.'
+  - k: N
+    en: Without the group, Claire still gives An Unsettling Discovery only after Cut Off the Heads, so it stays out.
+    it: Senza gruppo Claire dà An Unsettling Discovery solo dopo Cut Off the Heads, quindi resta fuori.
+  - id: rg083
+    k: T
+    en: '**Biting the Hand** to Fuzzle in his cage'
+    it: '**Biting the Hand** a Fuzzle nella gabbia'
+  - id: rg084
+    k: A
+    en: the next **Biting the Hand** from Fuzzle
+    it: la successiva **Biting the Hand** da Fuzzle
+  - id: rg085
+    k: D
+    en: '**Biting the Hand**: lead Fuzzle west out of town to his treasure and keep the cultists off him @(41.6,47.7)'
+    it: '**Biting the Hand**: porta Fuzzle fuori dal villaggio verso ovest fino al suo tesoro e tienigli lontani i cultisti @(41.6,47.7)'
+  - id: rg086
+    k: T
+    en: '**Biting the Hand** at Fuzzle''s Treasure'
+    it: '**Biting the Hand** al Fuzzle''s Treasure'
+  - id: rg087
+    k: T
+    en: '**What We Lost** to Farmer Elbrim, back east at his farm'
+    it: '**What We Lost** a Farmer Elbrim, di nuovo a est alla sua fattoria'
+  - id: rg088
+    k: A
+    en: '**All That''s Left** from Farmer Elbrim'
+    it: '**All That''s Left** da Farmer Elbrim'
+  - id: rg089
+    k: D
+    en: '**All That''s Left**: the Discarded Doll and the Damaged Locket in the burnt farmhouse beside the farm @(53.6,44.9)'
+    it: '**All That''s Left**: la Discarded Doll e il Damaged Locket nella casa bruciata accanto alla fattoria @(53.6,44.9)'
+  - id: rg090
+    k: T
+    en: '**All That''s Left** to Farmer Elbrim'
+    it: '**All That''s Left** a Farmer Elbrim'
+- title:
+    en: 7 · Rog'mar's training grounds and Sleebo (42–43)
+    it: 7 · I campi di addestramento di Rog'mar e Sleebo (42–43)
+    _flow: false
+  steps:
+  - id: rg091
+    k: D
+    en: '**Preventative Measures**: 12 Rog''mar Trainees on the drill grounds north of the fort @(59.9,36.5)'
+    it: '**Preventative Measures**: 12 Rog''mar Trainee nei campi di addestramento a nord del forte @(59.9,36.5)'
+  - id: rg092
+    k: D
+    en: '**Rog''mar Supplies**: 8 Rog''mar Supply Crates around the drill grounds @(60.0,36.5)'
+    it: '**Rog''mar Supplies**: 8 Rog''mar Supply Crate intorno ai campi di addestramento @(60.0,36.5)'
+  - k: N
+    en: 'Rog''mar Grunts (55) guard the fort''s north wall, around 59–61, 39–41: take the crates and trainees further north.'
+    it: 'I Rog''mar Grunt (55) fanno la guardia al muro nord del forte, intorno a 59–61, 39–41: prendi casse e reclute più a nord.'
+  - id: rg093
+    k: D
+    en: '**WANTED: Blademaster Kaijo**: the Blademaster''s Banner from Blademaster Kaijo, with your group, on the training grounds @(58.3,38.8)'
+    it: '**WANTED: Blademaster Kaijo**: il Blademaster''s Banner da Blademaster Kaijo, con il gruppo, nei campi di addestramento @(58.3,38.8)'
+  - id: rg094
+    k: A
+    en: '**Gaseous Gold** from Sleebo Fizzlespout, at his workshop on the hill south-east of Rog''mar @(68.2,48.6). Let Komuk and the Bolder''ok ogres (Horde elites) pass before you cross the road east of the fort.'
+    it: '**Gaseous Gold** da Sleebo Fizzlespout, al suo laboratorio sulla collina a sud-est di Rog''mar @(68.2,48.6). Lascia passare Komuk e gli ogre di Bolder''ok (elite Horde) prima di attraversare la strada a est del forte.'
+  - id: rg095
+    k: D
+    en: '**Song of the Strider**: an Intact Tallstrider Beak from the Roving Tallstriders in the meadows south-west of the workshop @(63.7,58.0)'
+    it: '**Song of the Strider**: un Intact Tallstrider Beak dai Roving Tallstrider nei prati a sud-ovest del laboratorio @(63.7,58.0)'
+  - id: rg096
+    k: D
+    en: '**Gaseous Gold**: fill 8 Marsh Gas Vials at the vents in the marsh further south-west @(62.1,58.7)'
+    it: '**Gaseous Gold**: riempi 8 Marsh Gas Vial agli sfiati della palude, più a sud-ovest @(62.1,58.7)'
+  - id: rg097
+    k: T
+    en: '**Song of the Strider**, **Preventative Measures** and **Rog''mar Supplies**, to Watcher Cornelius, just south-west of the marsh'
+    it: '**Song of the Strider**, **Preventative Measures** e **Rog''mar Supplies**, a Watcher Cornelius, appena a sud-ovest della palude'
+  - id: rg098
+    k: A
+    en: '**The Rog''mar Situation** from Watcher Cornelius. Keep it for Demar Brant.'
+    it: '**The Rog''mar Situation** da Watcher Cornelius. Tienila per Demar Brant.'
+  - id: rg099
+    k: T
+    en: '**The Rog''mar Situation** and **Saving Sunnyglade**, to Demar Brant in Farholde Keep'
+    it: '**The Rog''mar Situation** e **Saving Sunnyglade**, a Demar Brant a Farholde Keep'
+  - id: rg100
+    k: T
+    en: '**Curious Trinkets** and **Scraps of Knowledge**, to Ashe Amberhall'
+    it: '**Curious Trinkets** e **Scraps of Knowledge**, ad Ashe Amberhall'
+  - id: rg101
+    k: A
+    en: '**A Small Favor** from Ashe Amberhall. It''s for the Western Front, in the next chapter.'
+    it: '**A Small Favor** da Ashe Amberhall. È per il Western Front, nel prossimo capitolo.'
+  - id: rg102
+    k: T
+    en: '**An Unsettling Discovery** to Ashe Amberhall, if you did Cut Off the Heads'
+    it: '**An Unsettling Discovery** ad Ashe Amberhall, se hai fatto Cut Off the Heads'
+  - id: rg103
+    k: T
+    en: '**Field Marshal''s Log** to Demar Brant, if it dropped'
+    it: '**Field Marshal''s Log** a Demar Brant, se l''hai trovato'
+  - id: rg104
+    k: A
+    en: '**Saving Marshal Ryan** from Demar Brant, if you handed in the log'
+    it: '**Saving Marshal Ryan** da Demar Brant, se gli hai consegnato il registro'
+  - id: rg105
+    k: A
+    en: '**Out in the Field** and **The Western Front** from Demar Brant. Keep them for the next chapter.'
+    it: '**Out in the Field** e **The Western Front** da Demar Brant. Tienile per il prossimo capitolo.'
+  - id: rg106
+    k: A
+    en: '**Wound Dressings** from Brother Lowley, by the barracks @(65.6,79.0). He wants 20 Mageweave Cloth: hand it in when you have it.'
+    it: '**Wound Dressings** da Brother Lowley, vicino alle caserme @(65.6,79.0). Vuole 20 Mageweave Cloth: consegnala quando le hai.'
+  - id: rg107
+    k: T
+    en: '**WANTED: Blademaster Kaijo** to Ember Bladewhisper, if you got the banner'
+    it: '**WANTED: Blademaster Kaijo** a Ember Bladewhisper, se hai lo stendardo'
+  - id: rg108
+    k: T
+    en: '**WANTED: Ghostmaw** to Wheatley, south of the inn @(63.5,85.1), if you got the fang'
+    it: '**WANTED: Ghostmaw** a Wheatley, a sud della inn @(63.5,85.1), se hai la zanna'
+  - id: rg109
+    k: A
+    en: '**Apple of My Eye** from Tessa Dawnbright, west of the inn by the orchard @(63.9,82.2)'
+    it: '**Apple of My Eye** da Tessa Dawnbright, a ovest della inn vicino al frutteto @(63.9,82.2)'
+  - id: rg110
+    k: D
+    en: '**Apple of My Eye**: 6 Fresh Apples from the trees around the orchard @(63.0,83.8)'
+    it: '**Apple of My Eye**: 6 Fresh Apple dagli alberi intorno al frutteto @(63.0,83.8)'
+  - id: rg111
+    k: T
+    en: '**Apple of My Eye** to Tessa Dawnbright'
+    it: '**Apple of My Eye** a Tessa Dawnbright'
+  - id: rg112
+    k: A
+    en: '**Fit for a Princess** from Tessa Dawnbright'
+    it: '**Fit for a Princess** da Tessa Dawnbright'
+  - id: rg113
+    k: D
+    en: '**Fit for a Princess**: 3 Coyote Pelts from the Plains Coyotes west and south-west of the keep, towards Wheeler''s Grange @(54.6,84.0)'
+    it: '**Fit for a Princess**: 3 Coyote Pelt dai Plains Coyote a ovest e a sud-ovest della fortezza, verso Wheeler''s Grange @(54.6,84.0)'
+  - id: rg114
+    k: T
+    en: '**Fit for a Princess** to Tessa Dawnbright'
+    it: '**Fit for a Princess** a Tessa Dawnbright'
+  - id: rg115
+    k: A
+    en: '**Stepped Out** from Tessa Dawnbright. Keep it for Gray Dawnbright in Powderfuse Port.'
+    it: '**Stepped Out** da Tessa Dawnbright. Tienila per Gray Dawnbright a Powderfuse Port.'
+  - id: rg116
+    k: A
+    en: '**King of the Wild Plains** from Watcher Cornelius at Terral''s Watch, with your group: Ombassa is an elite lion (41)'
+    it: '**King of the Wild Plains** da Watcher Cornelius a Terral''s Watch, con il gruppo: Ombassa è un leone elite (41)'
+  - id: rg117
+    k: D
+    en: '**King of the Wild Plains**: Ombassa''s Hide, with your group, on the plains north of Terral''s Watch @(59.5,53.8)'
+    it: '**King of the Wild Plains**: Ombassa''s Hide, con il gruppo, nelle pianure a nord di Terral''s Watch @(59.5,53.8)'
+  - id: rg118
+    k: T
+    en: '**Gaseous Gold** to Sleebo Fizzlespout, at his workshop'
+    it: '**Gaseous Gold** a Sleebo Fizzlespout, al suo laboratorio'
+  - id: rg119
+    k: A
+    en: '**Rock ''em and Sock ''em** from Sleebo Fizzlespout'
+    it: '**Rock ''em and Sock ''em** da Sleebo Fizzlespout'
+  - id: rg120
+    k: D
+    en: '**Rock ''em and Sock ''em**: beat his G45-B4G in the stress test beside the workshop @(68.2,48.6)'
+    it: '**Rock ''em and Sock ''em**: batti il suo G45-B4G nella prova accanto al laboratorio @(68.2,48.6)'
+  - id: rg121
+    k: T
+    en: '**Rock ''em and Sock ''em** to Sleebo Fizzlespout'
+    it: '**Rock ''em and Sock ''em** a Sleebo Fizzlespout'
+  - k: N
+    en: 'Next: Powderfuse Port, down the road east (chapter *The Riverglades II*).'
+    it: 'Prossima tappa: Powderfuse Port, lungo la strada verso est (capitolo *The Riverglades II*).'

@@ -1,0 +1,356 @@
+# hyjal: Mount Hyjal I · Tainted Foothills
+# Format: guide/README.md
+
+title: Mount Hyjal I · Tainted Foothills
+zone: Mount Hyjal
+levels: 56–57
+sections:
+- title: {en: 1 · Into Mount Hyjal (56), it: 1 · Ingresso a Mount Hyjal (56)}
+  steps:
+  - id: hj001
+    k: G
+    en: from Everlook, ride south down the road through Frostwhisper Gorge @(62.3,67.0|Winterspring) to the mouth of Darkwhisper Gorge @(60.3,73.0|Winterspring)
+    it: da Everlook vai a sud lungo la strada della Frostwhisper Gorge @(62.3,67.0|Winterspring) fino all'imbocco della Darkwhisper Gorge @(60.3,73.0|Winterspring)
+  - id: hj002
+    k: G
+    en: 'follow Darkwhisper Gorge south to its bend @(58.3,82.2|Winterspring), turn west @(53.5,84.6|Winterspring) and ride on into Mount Hyjal @(50.5,83.2|Winterspring). Elites line the whole way: full speed, no stops.'
+    it: 'segui la Darkwhisper Gorge verso sud fino alla curva @(58.3,82.2|Winterspring), gira a ovest @(53.5,84.6|Winterspring) e prosegui fino a Mount Hyjal @(50.5,83.2|Winterspring). Gli elite sono lungo tutta la strada: massima velocità, nessuna sosta.'
+  - id: hj003
+    k: A
+    en: '**Venom Maws** from Quintus Wainworth, by the road a little inside the zone @(79.8,70.7)'
+    it: '**Venom Maws** da Quintus Wainworth, sulla strada poco dentro la zona @(79.8,70.7)'
+  - id: hj004
+    k: A
+    en: '**One Person''s Trash** from the Loose Cog, by the path south-west of him @(75.3,77.4)'
+    it: '**One Person''s Trash** dal Loose Cog, sul sentiero a sud-ovest di lui @(75.3,77.4)'
+  - id: hj005
+    k: T
+    en: '**Venom Maws** and **One Person''s Trash** to Ketharas, the hermit, at the Hermit''s Abode a little further south-west @(73.3,81.9)'
+    it: '**Venom Maws** e **One Person''s Trash** a Ketharas, l''eremita, all''Hermit''s Abode poco più a sud-ovest @(73.3,81.9)'
+  - id: hj006
+    k: A
+    en: '**Seeds for a New Season**, **Hope for Hatchlings** and **Woods Workshop** from Ketharas'
+    it: '**Seeds for a New Season**, **Hope for Hatchlings** e **Woods Workshop** da Ketharas'
+  - id: hj007
+    k: D
+    en: '**Seeds for a New Season**: 10 Untainted Seeds on the slopes north-east of the Hermit''s Abode, up towards the road you came in on @(78.6,71.7)'
+    it: '**Seeds for a New Season**: 10 Untainted Seed sui pendii a nord-est dell''Hermit''s Abode, salendo verso la strada da cui sei arrivato @(78.6,71.7)'
+  - id: hj008
+    k: D
+    en: '**Hope for Hatchlings**: 12 Hyjal Owl Eggs on the same slopes @(77.6,74.0)'
+    it: '**Hope for Hatchlings**: 12 Hyjal Owl Egg sugli stessi pendii @(77.6,74.0)'
+  - id: hj009
+    k: T
+    en: '**Seeds for a New Season** and **Hope for Hatchlings** to Ketharas @(73.3,81.9)'
+    it: '**Seeds for a New Season** e **Hope for Hatchlings** a Ketharas @(73.3,81.9)'
+  - id: hj010
+    k: A
+    en: '**Violence Into Verdure** and **The Bounty of Nature** from Ketharas'
+    it: '**Violence Into Verdure** e **The Bounty of Nature** da Ketharas'
+- title: {en: 2 · Kaylaena and the ancients' outpost (56), it: 2 · Kaylaena e l'avamposto degli antichi (56)}
+  steps:
+  - id: hj011
+    k: G
+    en: 'ride north-west over the shrub field to Kaylaena Springwhisper''s workshop on the slope above it @(60.1,61.2). Celastrus the Bitter (elite, 57) patrols the field, Sunderbark (elite, 56) stands in its middle, and Ghansurok (elite, 61) prowls around the workshop: give them room.'
+    it: 'vai a nord-ovest attraverso il campo di arbusti fino al laboratorio di Kaylaena Springwhisper, sul pendio sopra il campo @(60.1,61.2). Celastrus the Bitter (elite, 57) pattuglia il campo, Sunderbark (elite, 56) sta al centro e Ghansurok (elite, 61) gira intorno al laboratorio: stagli lontano.'
+  - id: hj012
+    k: T
+    en: '**Woods Workshop** to Kaylaena Springwhisper @(60.1,61.2)'
+    it: '**Woods Workshop** a Kaylaena Springwhisper @(60.1,61.2)'
+  - id: hj013
+    k: A
+    en: '**Kindling, Kinda** and **Premiere Parts** from Kaylaena Springwhisper. Premiere Parts goes to Nami in Everlook, in section 4: keep it.'
+    it: '**Kindling, Kinda** e **Premiere Parts** da Kaylaena Springwhisper. Premiere Parts va a Nami a Everlook, nella sezione 4: tienila.'
+  - id: hj014
+    k: G
+    en: ride south down the west side of the shrub field to the ancients' outpost @(54.0,84.4)
+    it: scendi a sud lungo il lato ovest del campo di arbusti fino all'avamposto degli antichi @(54.0,84.4)
+  - id: hj015
+    k: D
+    en: learn the Tainted Foothills flight path from Bluebell @(55.0,82.8)
+    it: impara il flight path delle Tainted Foothills da Bluebell @(55.0,82.8)
+  - id: hj016
+    k: A
+    en: '**Rub Some Dirt In It** and **Leaves to Ligatures** from Hyacinth @(54.0,84.4)'
+    it: '**Rub Some Dirt In It** e **Leaves to Ligatures** da Hyacinth @(54.0,84.4)'
+  - k: N
+    en: 'Thylaen, beside her, offers Celastrus the Bitter: an elite, with a group only.'
+    it: 'Thylaen, accanto a lei, offre Celastrus the Bitter: un elite, solo in gruppo.'
+  - id: hj017
+    k: D
+    en: '**Rub Some Dirt In It**: 6 Untainted Soil in the fields south and east of the outpost @(56.8,87.2) and @(61.1,83.3)'
+    it: '**Rub Some Dirt In It**: 6 Untainted Soil nei campi a sud e a est dell''avamposto @(56.8,87.2) e @(61.1,83.3)'
+  - id: hj018
+    k: D
+    en: '**The Bounty of Nature**: 2 Hyjal Venison Cuts from the Hyjal Stags in the same fields @(65.2,81.1)'
+    it: '**The Bounty of Nature**: 2 Hyjal Venison Cut dagli Hyjal Stag negli stessi campi @(65.2,81.1)'
+  - id: hj019
+    k: D
+    en: '**Violence Into Verdure**: use the Bag of Enchanted Seeds beside the three wrecks at the east end of the fields: the Ruined Catapult @(62.9,82.9), the Ruined Flying Machine @(66.1,83.5) and the Ruined Ballista a little north @(66.3,79.2)'
+    it: '**Violence Into Verdure**: usa il Bag of Enchanted Seeds accanto ai tre relitti all''estremità est dei campi: il Ruined Catapult @(62.9,82.9), il Ruined Flying Machine @(66.1,83.5) e il Ruined Ballista poco più a nord @(66.3,79.2)'
+  - id: hj020
+    k: D
+    en: '**Kindling, Kinda**: 15 Tainted Shrubbery in the shrub field, north of the wrecks @(60.9,70.3)'
+    it: '**Kindling, Kinda**: 15 Tainted Shrubbery nel campo di arbusti, a nord dei relitti @(60.9,70.3)'
+  - id: hj021
+    k: D
+    en: '**Leaves to Ligatures**: 12 Verdant Leaves from the Tainted Shrubbery. They drop only while you have the quest @(65.0,70.7)'
+    it: '**Leaves to Ligatures**: 12 Verdant Leaves dalle Tainted Shrubbery. Cadono solo mentre hai la quest @(65.0,70.7)'
+  - id: hj022
+    k: D
+    en: '**The Bounty of Nature**: 6 Scarlet Dart Tubers in the open ground of the shrub field, most in its western half @(59.5,73.5)'
+    it: '**The Bounty of Nature**: 6 Scarlet Dart Tuber nel terreno aperto del campo di arbusti, quasi tutti nella metà ovest @(59.5,73.5)'
+  - id: hj023
+    k: G
+    en: ride south-east back to the Hermit's Abode
+    it: torna a sud-est all'Hermit's Abode
+  - id: hj024
+    k: T
+    en: '**Violence Into Verdure** and **The Bounty of Nature** to Ketharas @(73.3,81.9)'
+    it: '**Violence Into Verdure** e **The Bounty of Nature** a Ketharas @(73.3,81.9)'
+  - id: hj025
+    k: A
+    en: '**Rites of Respect** from Ketharas'
+    it: '**Rites of Respect** da Ketharas'
+  - id: hj026
+    k: D
+    en: '**Rites of Respect**: at Ketharas''s shrine, the pair of standing stones west of the Hermit''s Abode @(66.7,84.3)'
+    it: '**Rites of Respect**: al santuario di Ketharas, la coppia di pietre a ovest dell''Hermit''s Abode @(66.7,84.3)'
+  - id: hj027
+    k: T
+    en: '**Rites of Respect** to Ketharas'
+    it: '**Rites of Respect** a Ketharas'
+  - id: hj028
+    k: A
+    en: '**Ancient Allies** from Ketharas'
+    it: '**Ancient Allies** da Ketharas'
+  - id: hj029
+    k: T
+    en: '**Ancient Allies** to Fraxinus, at the ancients'' outpost @(53.4,84.3)'
+    it: '**Ancient Allies** a Fraxinus, all''avamposto degli antichi @(53.4,84.3)'
+  - id: hj030
+    k: T
+    en: '**Rub Some Dirt In It** and **Leaves to Ligatures** to Hyacinth @(54.0,84.4)'
+    it: '**Rub Some Dirt In It** e **Leaves to Ligatures** a Hyacinth @(54.0,84.4)'
+  - id: hj031
+    k: A
+    en: '**Bark Bite** from Hyacinth'
+    it: '**Bark Bite** da Hyacinth'
+  - id: hj032
+    k: D
+    en: '**Bark Bite**: put the poultice on Fraxinus @(53.4,84.3)'
+    it: '**Bark Bite**: metti l''impiastro su Fraxinus @(53.4,84.3)'
+  - id: hj033
+    k: T
+    en: '**Bark Bite** to Fraxinus'
+    it: '**Bark Bite** a Fraxinus'
+  - k: N
+    en: 'Fraxinus then offers The Dying Ancients, against Sunderbark (elite, 56): with a group only.'
+    it: 'Fraxinus poi offre The Dying Ancients, contro Sunderbark (elite, 56): solo in gruppo.'
+- title: 3 · Felblood Scar (57)
+  steps:
+  - id: hj034
+    k: A
+    en: '**Notation, Notation, Notation** and **A Curious Question** from the Curious Crow, at the southern end of Felblood Scar, west of the outpost @(48.3,85.7)'
+    it: '**Notation, Notation, Notation** e **A Curious Question** dal Curious Crow, all''estremità sud di Felblood Scar, a ovest dell''avamposto @(48.3,85.7)'
+  - id: hj035
+    k: T
+    en: '**A Curious Question** to Felflick, the demon caged in the middle of the scar @(49.3,77.1)'
+    it: '**A Curious Question** a Felflick, il demone in gabbia al centro della cicatrice @(49.3,77.1)'
+  - id: hj036
+    k: A
+    en: '**Taste of Ash** from Felflick'
+    it: '**Taste of Ash** da Felflick'
+  - id: hj037
+    k: D
+    en: '**Taste of Ash**: 12 Ashen Acolytes at the camp in the north of the scar @(49.5,71.7). Awakened Fel Ash Slimes (elite, 58) ooze about: pull the Acolytes away from them.'
+    it: '**Taste of Ash**: 12 Ashen Acolyte al campo nel nord della cicatrice @(49.5,71.7). In giro ci sono gli Awakened Fel Ash Slime (elite, 58): tira gli Acolyte lontano da loro.'
+  - id: hj038
+    k: D
+    en: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes from the same Acolytes. Not every one carries notes: keep going until you have twelve.'
+    it: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes dagli stessi Acolyte. Non tutti le hanno: continua finché non ne hai dodici.'
+  - id: hj039
+    k: T
+    en: '**Taste of Ash** to Felflick @(49.3,77.1)'
+    it: '**Taste of Ash** a Felflick @(49.3,77.1)'
+  - id: hj040
+    k: A
+    en: '**Crystalline Collection** from Felflick'
+    it: '**Crystalline Collection** da Felflick'
+  - id: hj041
+    k: D
+    en: '**Crystalline Collection**: 8 Fel-Slime Crystals in the scar west and south of Felflick @(47.5,74.5), and the Pristine Fel-Slime Crystal at the scar''s southern end, close to the Crow @(48.1,82.7)'
+    it: '**Crystalline Collection**: 8 Fel-Slime Crystal nella cicatrice a ovest e a sud di Felflick @(47.5,74.5), e il Pristine Fel-Slime Crystal all''estremità sud, vicino al Crow @(48.1,82.7)'
+  - id: hj042
+    k: T
+    en: '**Notation, Notation, Notation** to the Curious Crow @(48.3,85.7)'
+    it: '**Notation, Notation, Notation** al Curious Crow @(48.3,85.7)'
+  - id: hj043
+    k: A
+    en: '**A Prolific Source** and **Prickly Pinecones** from the Curious Crow'
+    it: '**A Prolific Source** e **Prickly Pinecones** dal Curious Crow'
+  - id: hj044
+    k: T
+    en: '**Crystalline Collection** to Felflick @(49.3,77.1)'
+    it: '**Crystalline Collection** a Felflick @(49.3,77.1)'
+  - id: hj045
+    k: A
+    en: '**The Hydra''s Head** and **A Revenge So Sweet** from Felflick'
+    it: '**The Hydra''s Head** e **A Revenge So Sweet** da Felflick'
+  - id: hj046
+    k: D
+    en: '**The Hydra''s Head**: the bones of the three warlocks in and around the Ashen camp: Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) and Frezzlie Popwhiz @(42.5,72.6)'
+    it: '**The Hydra''s Head**: le ossa dei tre warlock dentro e intorno al campo Ashen: Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) e Frezzlie Popwhiz @(42.5,72.6)'
+  - id: hj047
+    k: D
+    en: '**A Revenge So Sweet**: Brashann Grimdark, in the Ashen camp @(49.5,69.6)'
+    it: '**A Revenge So Sweet**: Brashann Grimdark, nel campo Ashen @(49.5,69.6)'
+  - id: hj048
+    k: T
+    en: '**The Hydra''s Head** and **A Revenge So Sweet** to Felflick @(49.3,77.1)'
+    it: '**The Hydra''s Head** e **A Revenge So Sweet** a Felflick @(49.3,77.1)'
+  - id: hj049
+    k: A
+    en: '**A Fitting End** from Felflick'
+    it: '**A Fitting End** da Felflick'
+  - id: hj050
+    k: D
+    en: '**A Fitting End**: use the bones at the bone pile on the scar''s south-western rim @(40.8,80.3)'
+    it: '**A Fitting End**: usa le ossa al mucchio di ossa sul bordo sud-ovest della cicatrice @(40.8,80.3)'
+  - id: hj051
+    k: T
+    en: '**A Fitting End** at the Bone Pile. The hand-in wakes the Awakened Fel Ash Slime (elite, 58): leave it, unless you have a group for Amalgamated Marrow.'
+    it: '**A Fitting End** al Bone Pile. La consegna risveglia l''Awakened Fel Ash Slime (elite, 58): lascialo stare, a meno che tu non abbia un gruppo per Amalgamated Marrow.'
+  - id: hj052
+    k: D
+    en: '**Prickly Pinecones**: 10 Prickly Pinecones under the healthy trees just south of the bone pile @(40.0,83.5) and east of the Crow @(50.4,82.7)'
+    it: '**Prickly Pinecones**: 10 Prickly Pinecone sotto gli alberi sani appena a sud del mucchio di ossa @(40.0,83.5) e a est del Crow @(50.4,82.7)'
+  - id: hj053
+    k: D
+    en: '**A Prolific Source**: 8 Fel-Slime Ooze from the Noxious Slimes of the scar''s southern half, thickest in its south-western corner @(44.5,83.5). Not every slime leaves ooze.'
+    it: '**A Prolific Source**: 8 Fel-Slime Ooze dai Noxious Slime della metà sud della cicatrice, più fitti nell''angolo sud-ovest @(44.5,83.5). Non tutti lasciano la melma.'
+  - id: hj054
+    k: T
+    en: '**A Prolific Source** and **Prickly Pinecones** to the Curious Crow @(48.3,85.7)'
+    it: '**A Prolific Source** e **Prickly Pinecones** al Curious Crow @(48.3,85.7)'
+  - id: hj055
+    k: A
+    en: '**The Experimental Method** from the Curious Crow'
+    it: '**The Experimental Method** dal Curious Crow'
+  - id: hj056
+    k: D
+    en: '**The Experimental Method**: use the Crow''s item at the four Ashen workstations in the camp @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) and @(42.7,71.9)'
+    it: '**The Experimental Method**: usa l''oggetto del Crow ai quattro banchi di lavoro Ashen nel campo @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) e @(42.7,71.9)'
+  - id: hj057
+    k: T
+    en: '**The Experimental Method** to the Curious Crow @(48.3,85.7)'
+    it: '**The Experimental Method** al Curious Crow @(48.3,85.7)'
+  - id: hj058
+    k: A
+    en: '**The Western Post** from the Curious Crow. It goes to Sefira Everbright in Elderwild, in the next chapter: keep it.'
+    it: '**The Western Post** dal Curious Crow. Va a Sefira Everbright a Elderwild, nel prossimo capitolo: tienila.'
+  - id: hj059
+    k: A
+    en: '**The Dying God** from Velician, who waits alone west across the slope from the scar @(36.7,78.3)'
+    it: '**The Dying God** da Velician, che aspetta da solo a ovest della cicatrice, attraverso il pendio @(36.7,78.3)'
+  - id: hj060
+    k: T
+    en: '**The Dying God** to the Curious Crow @(48.3,85.7)'
+    it: '**The Dying God** al Curious Crow @(48.3,85.7)'
+  - id: hj061
+    k: A
+    en: '**An Oldstone But An Old Friend** from the Curious Crow'
+    it: '**An Oldstone But An Old Friend** dal Curious Crow'
+  - id: hj062
+    k: T
+    en: '**An Oldstone But An Old Friend** to Ketharas, east across the foothills @(73.3,81.9)'
+    it: '**An Oldstone But An Old Friend** a Ketharas, a est attraverso le colline @(73.3,81.9)'
+  - id: hj063
+    k: A
+    en: '**Aid from Moonglade** from Ketharas'
+    it: '**Aid from Moonglade** da Ketharas'
+- title: {en: 4 · Moonglade and Everlook (57), it: 4 · Moonglade ed Everlook (57)}
+  steps:
+  - id: hj064
+    k: H
+    en: hearth to Everlook
+    it: hearthstone per Everlook
+  - id: hj065
+    k: G
+    en: ride west along the road to the Timbermaw Hold tunnel at Winterspring's western end, where Salfa stands @(27.7,34.5|Winterspring), and take the tunnel's Moonglade branch down to Moonglade
+    it: vai a ovest lungo la strada fino al tunnel di Timbermaw Hold all'estremità ovest di Winterspring, dove sta Salfa @(27.7,34.5|Winterspring), e prendi il ramo del tunnel che scende a Moonglade
+  - id: hj066
+    k: T
+    en: '**Aid from Moonglade** to Dendrite Starblaze, upstairs in his building in the north-east of Nighthaven @(56.2,30.6|Moonglade)'
+    it: '**Aid from Moonglade** a Dendrite Starblaze, al piano di sopra del suo edificio nel nord-est di Nighthaven @(56.2,30.6|Moonglade)'
+  - id: hj067
+    k: A
+    en: '**The Ancient, Orokai** from Dendrite Starblaze'
+    it: '**The Ancient, Orokai** da Dendrite Starblaze'
+  - id: hj068
+    k: T
+    en: '**The Ancient, Orokai** to Orokai, the ancient, south-west of the village @(41.4,43.6|Moonglade)'
+    it: '**The Ancient, Orokai** a Orokai, l''antico, a sud-ovest del villaggio @(41.4,43.6|Moonglade)'
+  - id: hj069
+    k: A
+    en: '**Stolen Power** from Orokai'
+    it: '**Stolen Power** da Orokai'
+  - id: hj070
+    k: D
+    en: '**Stolen Power**: talk to Orokai again when you''re ready and watch what he shows you'
+    it: '**Stolen Power**: parla di nuovo con Orokai quando sei pronto e guarda cosa ti mostra'
+  - id: hj071
+    k: T
+    en: '**Stolen Power** to Dendrite Starblaze @(56.2,30.6|Moonglade)'
+    it: '**Stolen Power** a Dendrite Starblaze @(56.2,30.6|Moonglade)'
+  - id: hj072
+    k: A
+    en: '**The Pact** from Dendrite Starblaze. It goes to Ketharas: keep it.'
+    it: '**The Pact** da Dendrite Starblaze. Va a Ketharas: tienila.'
+  - id: hj073
+    k: T
+    en: '**Rabine Saturna** to Rabine Saturna, in her house in Nighthaven @(51.7,45.1|Moonglade)'
+    it: '**Rabine Saturna** a Rabine Saturna, nella sua casa a Nighthaven @(51.7,45.1|Moonglade)'
+  - id: hj074
+    k: A
+    en: '**Wasteland** from Rabine Saturna. It goes to Layo Starstrike in Silithus, the last chapter: keep it.'
+    it: '**Wasteland** da Rabine Saturna. Va a Layo Starstrike a Silithus, l''ultimo capitolo: tienila.'
+  - id: hj075
+    k: D
+    en: learn the Moonglade flight path from Sindrayl, south of the lake @(48.1,67.3|Moonglade)
+    it: impara il flight path di Moonglade da Sindrayl, a sud del lago @(48.1,67.3|Moonglade)
+  - id: hj076
+    k: G
+    en: fly from Moonglade to Everlook
+    it: vola da Moonglade a Everlook
+  - id: hj077
+    k: T
+    en: '**Premiere Parts** to Nami, between Everlook''s flight masters @(61.3,36.9|Winterspring)'
+    it: '**Premiere Parts** a Nami, tra i due flight master di Everlook @(61.3,36.9|Winterspring)'
+  - id: hj078
+    k: A
+    en: '**Crate Expectations** from Nami. Her crate''s cells fizzle out with time and knocks: fly straight to the Tainted Foothills and take it to Kaylaena, with no detours or fights (about four minutes).'
+    it: '**Crate Expectations** da Nami. Le celle della sua cassa si esauriscono con il tempo e con gli urti: vola dritto alle Tainted Foothills e portala a Kaylaena, senza deviazioni né combattimenti (circa quattro minuti).'
+  - id: hj079
+    k: G
+    en: fly from Everlook to the Tainted Foothills
+    it: vola da Everlook alle Tainted Foothills
+  - id: hj080
+    k: T
+    en: '**Crate Expectations** and **Kindling, Kinda** to Kaylaena Springwhisper, north of Bluebell @(60.1,61.2)'
+    it: '**Crate Expectations** e **Kindling, Kinda** a Kaylaena Springwhisper, a nord di Bluebell @(60.1,61.2)'
+  - id: hj081
+    k: A
+    en: '**Rubble Rummage** from Kaylaena Springwhisper. The rubble is in Dae''gun, in the next chapter: keep it.'
+    it: '**Rubble Rummage** da Kaylaena Springwhisper. Le macerie sono a Dae''gun, nel prossimo capitolo: tienila.'
+  - id: hj082
+    k: T
+    en: '**The Pact** to Ketharas, south-east at the Hermit''s Abode @(73.3,81.9)'
+    it: '**The Pact** a Ketharas, a sud-est all''Hermit''s Abode @(73.3,81.9)'
+  - id: hj083
+    k: A
+    en: '**The Capricious Corvid** and **Taking to New Heights** from Ketharas. They go to the Curious Crow and to Skylord Omnuron, in the next chapter: keep them.'
+    it: '**The Capricious Corvid** e **Taking to New Heights** da Ketharas. Vanno al Curious Crow e allo Skylord Omnuron, nel prossimo capitolo: tienile.'
+  - k: N
+    en: 'Next: Malorne''s Retreat, Barkskin Burrow, Elderwild, the Cradle of Tranquility and the Summit of Eternity (chapter *Mount Hyjal II · Elderwild and the Summit*).'
+    it: 'Prossima tappa: Malorne''s Retreat, Barkskin Burrow, Elderwild, il Cradle of Tranquility e il Summit of Eternity (capitolo *Mount Hyjal II · Elderwild and the Summit*).'

@@ -1,0 +1,177 @@
+# dg-dire-maul: Dire Maul
+# Format: guide/README.md
+
+title: Dire Maul
+zone: Feralas
+levels: 54–60
+sections:
+- title:
+    en: 1 · Moonglade and Silithus (only if you pass by, 56+)
+    it: 1 · Moonglade e Silithus (solo se passi di lì, 56+)
+    _flow: false
+  steps:
+  - id: xdi001
+    k: A
+    loc: out
+    en: '**A Reliquary of Purity** from Rabine Saturna, in her house in Nighthaven @(51.7,45.1|Moonglade)'
+    it: '**A Reliquary of Purity** da Rabine Saturna, nella sua casa a Nighthaven @(51.7,45.1|Moonglade)'
+  - id: xdi002
+    k: D
+    loc: out
+    en: '**A Reliquary of Purity**: the Reliquary of Purity, from the Dusty Reliquary in a building in Southwind Village, Silithus @(63.2,55.3|Silithus)'
+    it: '**A Reliquary of Purity**: il Reliquary of Purity, dal Dusty Reliquary in un edificio di Southwind Village, a Silithus @(63.2,55.3|Silithus)'
+  - id: xdi003
+    k: T
+    loc: out
+    en: '**A Reliquary of Purity** to Rabine Saturna @(51.7,45.1|Moonglade)'
+    it: '**A Reliquary of Purity** a Rabine Saturna @(51.7,45.1|Moonglade)'
+  - id: xdi004
+    k: A
+    loc: out
+    en: '**Shards of the Felvine** from Rabine Saturna'
+    it: '**Shards of the Felvine** da Rabine Saturna'
+- title: 2 · Feralas (54+)
+  steps:
+  - id: xdi005
+    k: G
+    loc: out
+    en: fly to Feathermoon Stronghold
+    it: vola a Feathermoon Stronghold
+  - id: xdi006
+    k: A
+    loc: out
+    en: '**Lethtendris''s Web** from Latronicus Moonspear @(30.4,46.2|Feralas)'
+    it: '**Lethtendris''s Web** da Latronicus Moonspear @(30.4,46.2|Feralas)'
+  - id: xdi007
+    k: A
+    loc: out
+    en: '**Elven Legends** from Scholar Runethorn, who walks the road in Feathermoon @(31.6,43.5|Feralas)'
+    it: '**Elven Legends** dalla Scholar Runethorn, che percorre la strada di Feathermoon @(31.6,43.5|Feralas)'
+  - id: xdi008
+    k: G
+    loc: out
+    en: take the boat to the mainland and ride east past Dire Maul to Lariss Pavilion
+    it: prendi la barca per la terraferma e vai a est oltre Dire Maul fino al Lariss Pavilion
+  - id: xdi009
+    k: A
+    loc: out
+    en: '**Pusillin and the Elder Azj''Tordin** from Azj''Tordin @(76.9,37.3|Feralas)'
+    it: '**Pusillin and the Elder Azj''Tordin** da Azj''Tordin @(76.9,37.3|Feralas)'
+  - id: xdi010
+    k: G
+    loc: out
+    en: back west to Dire Maul, the ruined city in the middle of Feralas
+    it: torna a ovest fino a Dire Maul, la città in rovina al centro di Feralas
+- title: 3 · East
+  steps:
+  - id: xdi011
+    k: D
+    loc: in
+    en: '**Pusillin and the Elder Azj''Tordin**: talk to Pusillin by the entrance several times as he runs off to the platform at the back, then kill him for the Book of Incantations. He also drops the Crescent Key.'
+    it: '**Pusillin and the Elder Azj''Tordin**: parla più volte con Pusillin vicino all''ingresso mentre scappa verso la piattaforma in fondo, poi uccidilo per il Book of Incantations. Lascia anche la Crescent Key.'
+  - id: xdi012
+    k: D
+    loc: in
+    en: '**Lethtendris''s Web**: Lethtendris''s Web, from Lethtendris'
+    it: '**Lethtendris''s Web**: la Lethtendris''s Web, da Lethtendris'
+  - id: xdi013
+    k: D
+    loc: in
+    en: '**Shards of the Felvine**: kill Alzzinn the Wildshaper, loot a Felvine Shard and use the Reliquary of Purity on it'
+    it: '**Shards of the Felvine**: uccidi Alzzinn the Wildshaper, prendi un Felvine Shard e usa il Reliquary of Purity su di esso'
+- title: 4 · West
+  steps:
+  - id: xdi014
+    k: A
+    loc: in
+    en: '**The Madness Within** from the Shen''dralar Ancient, on the bridge in the upper Court of the Highborne'
+    it: '**The Madness Within** dallo Shen''dralar Ancient, sul ponte nella parte alta della Court of the Highborne'
+  - id: xdi015
+    k: D
+    loc: in
+    en: '**Elven Legends**: in the Athenaeum, click the skeletal remains beside Lorekeeper Lydros and choose to mourn'
+    it: '**Elven Legends**: nell''Athenaeum clicca i resti scheletrici accanto al Lorekeeper Lydros e scegli di piangerli'
+  - id: xdi016
+    k: D
+    loc: in
+    en: '**The Madness Within**: kill Immol''thar and Prince Tortheldrin'
+    it: '**The Madness Within**: uccidi Immol''thar e Prince Tortheldrin'
+  - id: xdi017
+    k: T
+    loc: in
+    en: '**The Madness Within** to the Shen''dralar Ancient'
+    it: '**The Madness Within** allo Shen''dralar Ancient'
+  - id: xdi018
+    k: A
+    loc: in
+    en: '**The Treasure of the Shen''dralar** from the Shen''dralar Ancient'
+    it: '**The Treasure of the Shen''dralar** dallo Shen''dralar Ancient'
+  - id: xdi019
+    k: T
+    loc: in
+    en: '**The Treasure of the Shen''dralar** at the chest under the ramp in the Athenaeum'
+    it: '**The Treasure of the Shen''dralar** al forziere sotto la rampa dell''Athenaeum'
+- title: 5 · North
+  steps:
+  - id: xdi020
+    k: A
+    loc: in
+    en: '**A Broken Trap** from the Broken Trap, if you brought a Thorium Widget and a Frost Oil'
+    it: '**A Broken Trap** dalla Broken Trap, se hai portato un Thorium Widget e un Frost Oil'
+  - id: xdi021
+    k: T
+    loc: in
+    en: '**A Broken Trap**: the trap catches Guard Slip''kik, so you can keep going without killing him'
+    it: '**A Broken Trap**: la trappola blocca la Guard Slip''kik, così puoi proseguire senza ucciderla'
+  - id: xdi022
+    k: A
+    loc: in
+    en: '**The Gordok Ogre Suit** from Knot Thimblejack. Don''t take Free Knot! first: Knot leaves and the suit is gone.'
+    it: '**The Gordok Ogre Suit** da Knot Thimblejack. Non prendere prima Free Knot!: Knot se ne va e la tuta sparisce.'
+  - id: xdi023
+    k: D
+    loc: in
+    en: '**The Gordok Ogre Suit**: the Ogre Tannin, from the basket upstairs in the corner after the first ramp'
+    it: '**The Gordok Ogre Suit**: l''Ogre Tannin, dal cesto al piano di sopra nell''angolo dopo la prima rampa'
+  - id: xdi024
+    k: T
+    loc: in
+    en: '**The Gordok Ogre Suit** to Knot Thimblejack, with the leather, cloth and thread'
+    it: '**The Gordok Ogre Suit** a Knot Thimblejack, con cuoio, stoffa e filo'
+  - id: xdi025
+    k: A
+    loc: in
+    en: '**Unfinished Gordok Business** from Captain Kromcrush, while you wear the suit'
+    it: '**Unfinished Gordok Business** dal Captain Kromcrush, mentre indossi la tuta'
+  - id: xdi026
+    k: D
+    loc: in
+    en: '**Unfinished Gordok Business**: the Gauntlet of Gordok Might, from the chest behind Prince Tortheldrin in West'
+    it: '**Unfinished Gordok Business**: il Gauntlet of Gordok Might, dal forziere dietro Prince Tortheldrin in West'
+  - id: xdi027
+    k: T
+    loc: in
+    en: '**Unfinished Gordok Business** to Captain Kromcrush'
+    it: '**Unfinished Gordok Business** al Captain Kromcrush'
+- title: {en: 6 · After the run, it: 6 · Dopo la run}
+  steps:
+  - id: xdi028
+    k: T
+    loc: out
+    en: '**Pusillin and the Elder Azj''Tordin** to Azj''Tordin @(76.9,37.3|Feralas)'
+    it: '**Pusillin and the Elder Azj''Tordin** ad Azj''Tordin @(76.9,37.3|Feralas)'
+  - id: xdi029
+    k: T
+    loc: out
+    en: '**Lethtendris''s Web** to Latronicus Moonspear @(30.4,46.2|Feralas)'
+    it: '**Lethtendris''s Web** a Latronicus Moonspear @(30.4,46.2|Feralas)'
+  - id: xdi030
+    k: T
+    loc: out
+    en: '**Elven Legends** to Scholar Runethorn @(31.6,43.5|Feralas)'
+    it: '**Elven Legends** alla Scholar Runethorn @(31.6,43.5|Feralas)'
+  - id: xdi031
+    k: T
+    loc: out
+    en: '**Shards of the Felvine** to Rabine Saturna, on your next visit to Moonglade @(51.7,45.1|Moonglade)'
+    it: '**Shards of the Felvine** a Rabine Saturna, alla prossima visita a Moonglade @(51.7,45.1|Moonglade)'

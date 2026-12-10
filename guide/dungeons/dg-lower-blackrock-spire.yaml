@@ -1,0 +1,139 @@
+# dg-lower-blackrock-spire: Lower Blackrock Spire
+# Format: guide/README.md
+
+title: Lower Blackrock Spire
+zone: Burning Steppes
+levels: 55–60
+sections:
+- title: {en: 1 · Morgan's Vigil and Flame Crest (55+), it: 1 · Morgan's Vigil e Flame Crest (55+)}
+  steps:
+  - id: xlb001
+    k: A
+    loc: out
+    en: '**Put Her Down** from Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    it: '**Put Her Down** da Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+  - id: xlb002
+    k: G
+    loc: out
+    en: west along the road to Flame Crest
+    it: a ovest lungo la strada fino a Flame Crest
+  - id: xlb003
+    k: A
+    loc: out
+    en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** from Kibler, in the Flame Crest cave @(65.9,21.9|Burning Steppes)'
+    it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** da Kibler, nella grotta di Flame Crest @(65.9,21.9|Burning Steppes)'
+  - id: xlb004
+    k: A
+    loc: out
+    en: '**Mother''s Milk** from Ragged John, just outside the cave @(65.0,23.8|Burning Steppes)'
+    it: '**Mother''s Milk** da Ragged John, appena fuori dalla grotta @(65.0,23.8|Burning Steppes)'
+  - id: xlb005
+    k: G
+    loc: out
+    en: west into Blackrock Mountain and up to Lower Blackrock Spire
+    it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: xlb006
+    k: D
+    loc: in
+    en: '**Kibler''s Exotic Pets**: cage a Bloodaxe Worg Pup with Kibler''s cage'
+    it: '**Kibler''s Exotic Pets**: metti in gabbia un Bloodaxe Worg Pup con la gabbia di Kibler'
+  - id: xlb007
+    k: D
+    loc: in
+    en: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs from the egg sacs in the Skitterweb Tunnels'
+    it: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Egg dalle sacche di uova negli Skitterweb Tunnels'
+  - id: xlb008
+    k: D
+    loc: in
+    en: '**Mother''s Milk**: let Mother Smolderweb poison you, then keep the debuff until you reach Ragged John'
+    it: '**Mother''s Milk**: fatti avvelenare da Mother Smolderweb, poi tieni il debuff fino a Ragged John'
+  - id: xlb009
+    k: A
+    loc: in
+    en: '**Urok Doomhowl** from Warosh, in Hordemar City'
+    it: '**Urok Doomhowl** da Warosh, a Hordemar City'
+  - id: xlb010
+    k: D
+    loc: in
+    en: '**Urok Doomhowl**: a Roughshod Pike and Omokk''s Head; use the head at Urok''s Tribute Pile past the Skitterweb Tunnels and kill Urok for Warosh''s Mojo'
+    it: '**Urok Doomhowl**: una Roughshod Pike e la testa di Omokk; usa la testa all''Urok''s Tribute Pile oltre gli Skitterweb Tunnels e uccidi Urok per il Warosh''s Mojo'
+  - id: xlb011
+    k: T
+    loc: in
+    en: '**Urok Doomhowl** to Warosh'
+    it: '**Urok Doomhowl** a Warosh'
+  - id: xlb012
+    k: A
+    loc: in
+    en: '**Bijou''s Belongings** from Bijou, on a ledge over Hordemar City, up the ramp from Tazz''Alaor'
+    it: '**Bijou''s Belongings** da Bijou, su una sporgenza sopra Hordemar City, su per la rampa da Tazz''Alaor'
+  - id: xlb013
+    k: D
+    loc: in
+    en: '**Bijou''s Belongings**: the treasure box in a corner of Hordemar City; its spot changes'
+    it: '**Bijou''s Belongings**: la cassa del tesoro in un angolo di Hordemar City; il punto cambia'
+  - id: xlb014
+    k: T
+    loc: in
+    en: '**Bijou''s Belongings** to Bijou'
+    it: '**Bijou''s Belongings** a Bijou'
+  - id: xlb015
+    k: A
+    loc: in
+    en: '**Message to Maxwell** from Bijou'
+    it: '**Message to Maxwell** da Bijou'
+  - k: N
+    en: 'For Maxwell''s Mission in the same run, leave before you kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak: run to Maxwell at Morgan''s Vigil (about four minutes), then come back. Otherwise take it for a second run.'
+    it: 'Per Maxwell''s Mission nella stessa run, esci prima di uccidere War Master Voone, Highlord Omokk e Overlord Wyrmthalak: corri da Maxwell a Morgan''s Vigil (circa quattro minuti), poi torna. Altrimenti tienila per una seconda run.'
+  - id: xlb016
+    k: D
+    loc: in
+    en: '**Put Her Down**: kill Halycon'
+    it: '**Put Her Down**: uccidi Halycon'
+  - id: xlb017
+    k: D
+    loc: in
+    en: '**Maxwell''s Mission**: kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak'
+    it: '**Maxwell''s Mission**: uccidi War Master Voone, Highlord Omokk e Overlord Wyrmthalak'
+  - id: xlb018
+    k: A
+    loc: in
+    en: '**General Drakkisath''s Command**: right-click the order that Overlord Wyrmthalak drops. It goes to Maxwell, and leads to Upper Blackrock Spire.'
+    it: '**General Drakkisath''s Command**: clic destro sull''ordine che lascia Overlord Wyrmthalak. Va a Maxwell e porta a Upper Blackrock Spire.'
+- title:
+    en: 3 · Morgan's Vigil, in the middle or after the run
+    it: 3 · Morgan's Vigil, a metà o dopo la run
+    _flow: false
+  steps:
+  - id: xlb019
+    k: T
+    loc: out
+    en: '**Message to Maxwell** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+    it: '**Message to Maxwell** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+  - id: xlb020
+    k: A
+    loc: out
+    en: '**Maxwell''s Mission** from Marshal Maxwell'
+    it: '**Maxwell''s Mission** dal Marshal Maxwell'
+  - id: xlb021
+    k: T
+    loc: out
+    en: '**Mother''s Milk** to Ragged John, still poisoned @(65.0,23.8|Burning Steppes)'
+    it: '**Mother''s Milk** a Ragged John, ancora avvelenato @(65.0,23.8|Burning Steppes)'
+  - id: xlb022
+    k: T
+    loc: out
+    en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** to Kibler @(65.9,21.9|Burning Steppes)'
+    it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** a Kibler @(65.9,21.9|Burning Steppes)'
+  - id: xlb023
+    k: T
+    loc: out
+    en: '**Put Her Down** to Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    it: '**Put Her Down** a Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+  - id: xlb024
+    k: T
+    loc: out
+    en: '**Maxwell''s Mission** and **General Drakkisath''s Command** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+    it: '**Maxwell''s Mission** e **General Drakkisath''s Command** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'

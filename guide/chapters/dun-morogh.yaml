@@ -1,0 +1,1125 @@
+# dun-morogh: Dun Morogh
+# Format: guide/README.md
+
+title: Dun Morogh
+zone: Dun Morogh
+levels: 1–11
+sections:
+- title: 1 · Coldridge Valley (1–3)
+  steps:
+  - id: dm001
+    k: A
+    en: '**Dwarven Outfitters** from Sten Stoutarm @(29.9,71.2)'
+    it: '**Dwarven Outfitters** da Sten Stoutarm @(29.9,71.2)'
+  - id: dm002
+    k: D
+    en: 8 Tough Wolf Meat from Ragged Young Wolves @(32.3,70.8)
+    it: 8 Tough Wolf Meat dai Ragged Young Wolf @(32.3,70.8)
+  - id: dm003
+    k: T
+    en: '**Dwarven Outfitters** to Sten Stoutarm'
+    it: '**Dwarven Outfitters** a Sten Stoutarm'
+  - id: dm004
+    k: A
+    en: '**Coldridge Valley Mail Delivery** from Sten Stoutarm'
+    it: '**Coldridge Valley Mail Delivery** da Sten Stoutarm'
+  - id: dm005
+    k: A
+    class: [priest]
+    race: [gnome]
+    en: '**Hallowed Memorandum** from Sten Stoutarm'
+    it: '**Hallowed Memorandum** da Sten Stoutarm'
+  - id: dm141
+    k: A
+    class: [warrior]
+    race: [dwarf]
+    en: '**Simple Rune** from Sten Stoutarm'
+    it: '**Simple Rune** da Sten Stoutarm'
+  - id: dm152
+    k: A
+    class: [shaman]
+    en: '**Archaic Rune** from Sten Stoutarm'
+    it: '**Archaic Rune** da Sten Stoutarm'
+  - id: dm231
+    k: A
+    class: [paladin]
+    en: '**Consecrated Rune** from Sten Stoutarm'
+    it: '**Consecrated Rune** da Sten Stoutarm'
+  - id: dm210
+    k: A
+    class: [warlock]
+    en: '**Tainted Memorandum** from Sten Stoutarm'
+    it: '**Tainted Memorandum** da Sten Stoutarm'
+  - id: dm200
+    k: A
+    class: [mage]
+    en: '**Glyphic Memorandum** from Sten Stoutarm'
+    it: '**Glyphic Memorandum** da Sten Stoutarm'
+  - id: dm171
+    k: A
+    class: [priest]
+    race: [dwarf]
+    en: '**Hallowed Rune** from Sten Stoutarm'
+    it: '**Hallowed Rune** da Sten Stoutarm'
+  - id: dm172
+    k: A
+    class: [warrior]
+    race: [gnome]
+    en: '**Simple Memorandum** from Sten Stoutarm'
+    it: '**Simple Memorandum** da Sten Stoutarm'
+  - id: dm173
+    k: A
+    class: [hunter]
+    en: '**Etched Rune** from Sten Stoutarm'
+    it: '**Etched Rune** da Sten Stoutarm'
+  - id: dm174
+    k: A
+    class: [rogue]
+    race: [dwarf]
+    en: '**Encrypted Rune** from Sten Stoutarm'
+    it: '**Encrypted Rune** da Sten Stoutarm'
+  - id: dm175
+    k: A
+    class: [rogue]
+    race: [gnome]
+    en: '**Encrypted Memorandum** from Sten Stoutarm'
+    it: '**Encrypted Memorandum** da Sten Stoutarm'
+  - id: dm006
+    k: A
+    en: '**A New Threat** from Balir Frosthammer @(29.7,71.3)'
+    it: '**A New Threat** da Balir Frosthammer @(29.7,71.3)'
+  - id: dm007
+    k: T
+    en: '**Coldridge Valley Mail Delivery** to Talin Keeneye @(22.6,71.4)'
+    it: '**Coldridge Valley Mail Delivery** a Talin Keeneye @(22.6,71.4)'
+  - id: dm008
+    k: A
+    en: '**The Boar Hunter** and the second **Coldridge Valley Mail Delivery** from Talin Keeneye'
+    it: '**The Boar Hunter** e la seconda **Coldridge Valley Mail Delivery** da Talin Keeneye'
+  - id: dm009
+    k: D
+    en: '**A New Threat**: 6 Rockjaw Troggs and 6 Burly Rockjaw Troggs @(32.4,74.5)'
+    it: '**A New Threat**: 6 Rockjaw Trogg e 6 Burly Rockjaw Trogg @(32.4,74.5)'
+  - id: dm010
+    k: D
+    en: '**The Boar Hunter**: 12 Small Crag Boars @(32.3,71.7)'
+    it: '**The Boar Hunter**: 12 Small Crag Boar @(32.3,71.7)'
+  - id: dm011
+    k: T
+    en: '**A New Threat** to Balir Frosthammer'
+    it: '**A New Threat** a Balir Frosthammer'
+  - id: dm012
+    k: T
+    class: [priest]
+    race: [gnome]
+    en: '**Hallowed Memorandum** to Branstock Khalder in Anvilmar'
+    it: '**Hallowed Memorandum** a Branstock Khalder in Anvilmar'
+  - id: dm176
+    k: T
+    class: [priest]
+    race: [dwarf]
+    en: '**Hallowed Rune** to Branstock Khalder in Anvilmar @(28.6,66.4)'
+    it: '**Hallowed Rune** a Branstock Khalder ad Anvilmar @(28.6,66.4)'
+  - id: dm013
+    k: TR
+    class: [priest]
+    en: 'Shadow Word: Pain and Lesser Heal (Rank 2) at level 4 from Branstock Khalder. You need Lesser Heal Rank 2 for Garments of the Light.'
+    it: 'Shadow Word: Pain e Lesser Heal (Rank 2) al 4 da Branstock Khalder. Lesser Heal Rank 2 serve per Garments of the Light.'
+  - id: dm142
+    k: T
+    class: [warrior]
+    race: [dwarf]
+    en: '**Simple Rune** to Thran Khorman in Anvilmar @(28.8,67.3)'
+    it: '**Simple Rune** a Thran Khorman ad Anvilmar @(28.8,67.3)'
+  - id: dm177
+    k: T
+    class: [warrior]
+    race: [gnome]
+    en: '**Simple Memorandum** to Thran Khorman in Anvilmar @(28.8,67.3)'
+    it: '**Simple Memorandum** a Thran Khorman ad Anvilmar @(28.8,67.3)'
+  - id: dm143
+    k: TR
+    class: [warrior]
+    en: Charge and Rend at level 4 from Thran Khorman
+    it: Charge e Rend al livello 4 da Thran Khorman
+  - id: dm153
+    k: T
+    class: [shaman]
+    en: '**Archaic Rune** to Teo Hammerstorm in Anvilmar @(28.8,66.2)'
+    it: '**Archaic Rune** a Teo Hammerstorm ad Anvilmar @(28.8,66.2)'
+  - id: dm154
+    k: TR
+    class: [shaman]
+    en: Earth Shock at level 4 from Teo Hammerstorm
+    it: Earth Shock al livello 4 da Teo Hammerstorm
+  - id: dm155
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from Teo Hammerstorm, at level 4'
+    it: '**Call of Earth** da Teo Hammerstorm, al livello 4'
+  - id: dm232
+    k: T
+    class: [paladin]
+    en: '**Consecrated Rune** to Bromos Grummner in Anvilmar @(28.8,68.3)'
+    it: '**Consecrated Rune** a Bromos Grummner ad Anvilmar @(28.8,68.3)'
+  - id: dm233
+    k: TR
+    class: [paladin]
+    en: Blessing of Might and Judgement at level 4 from Bromos Grummner
+    it: Blessing of Might and Judgement al livello 4 da Bromos Grummner
+  - id: dm211
+    k: T
+    class: [warlock]
+    en: '**Tainted Memorandum** to Alamar Grimm, upstairs in Anvilmar @(28.7,66.1)'
+    it: '**Tainted Memorandum** a Alamar Grimm, al piano di sopra di Anvilmar @(28.7,66.1)'
+  - id: dm212
+    k: TR
+    class: [warlock]
+    en: Corruption and Curse of Weakness at level 4 from Alamar Grimm
+    it: Corruption and Curse of Weakness al livello 4 da Alamar Grimm
+  - id: dm213
+    k: A
+    class: [warlock]
+    en: '**Beginnings** from Alamar Grimm: 3 Feather Charms from the troll cave'
+    it: '**Beginnings** da Alamar Grimm: 3 Feather Charm dalla grotta dei troll'
+  - id: dm201
+    k: T
+    class: [mage]
+    en: '**Glyphic Memorandum** to Marryk Nurribit in Anvilmar @(28.7,66.4)'
+    it: '**Glyphic Memorandum** a Marryk Nurribit ad Anvilmar @(28.7,66.4)'
+  - id: dm202
+    k: TR
+    class: [mage]
+    en: Conjure Water and Frostbolt at level 4 from Marryk Nurribit
+    it: Conjure Water and Frostbolt al livello 4 da Marryk Nurribit
+  - id: dm178
+    k: T
+    class: [hunter]
+    en: '**Etched Rune** to Thorgas Grimson in Anvilmar @(29.2,67.4)'
+    it: '**Etched Rune** a Thorgas Grimson ad Anvilmar @(29.2,67.4)'
+  - id: dm179
+    k: TR
+    class: [hunter]
+    en: Aspect of the Monkey and Serpent Sting at level 4 from Thorgas Grimson
+    it: Aspect of the Monkey and Serpent Sting al livello 4 da Thorgas Grimson
+  - id: dm180
+    k: T
+    class: [rogue]
+    race: [dwarf]
+    en: '**Encrypted Rune** to Solm Hargrin in Anvilmar @(28.4,67.5)'
+    it: '**Encrypted Rune** a Solm Hargrin ad Anvilmar @(28.4,67.5)'
+  - id: dm181
+    k: T
+    class: [rogue]
+    race: [gnome]
+    en: '**Encrypted Memorandum** to Solm Hargrin in Anvilmar @(28.4,67.5)'
+    it: '**Encrypted Memorandum** a Solm Hargrin ad Anvilmar @(28.4,67.5)'
+  - id: dm182
+    k: TR
+    class: [rogue]
+    en: Backstab and Pick Pocket at level 4 from Solm Hargrin
+    it: Backstab and Pick Pocket al livello 4 da Solm Hargrin
+  - id: dm014
+    k: A
+    en: '**A Refugee''s Quandary** from Felix Whindlebolt @(28.6,67.6)'
+    it: '**A Refugee''s Quandary** da Felix Whindlebolt @(28.6,67.6)'
+  - id: dm015
+    k: T
+    en: '**The Boar Hunter** to Talin Keeneye'
+    it: '**The Boar Hunter** a Talin Keeneye'
+  - id: dm016
+    k: T
+    en: the second **Coldridge Valley Mail Delivery** to Grelin Whitebeard @(25.1,75.7)
+    it: la seconda **Coldridge Valley Mail Delivery** a Grelin Whitebeard @(25.1,75.7)
+  - id: dm017
+    k: A
+    en: '**The Troll Cave** from Grelin Whitebeard'
+    it: '**The Troll Cave** da Grelin Whitebeard'
+- title: {en: 2 · Troll cave and Coldridge Pass (3–5), it: 2 · Troll cave e Coldridge Pass (3–5)}
+  steps:
+  - id: dm018
+    k: D
+    en: '**A Refugee''s Quandary**: Felix''s Box, Felix''s Chest and Felix''s Bucket of Bolts in the three troll camps southwest of Anvilmar'
+    it: '**A Refugee''s Quandary**: Felix''s Box, Felix''s Chest e Felix''s Bucket of Bolts nei tre campi troll a sud-ovest di Anvilmar'
+  - id: dm019
+    k: D
+    en: '**The Troll Cave**: 14 Frostmane Troll Whelps in the cave @(27.3,79.6)'
+    it: '**The Troll Cave**: 14 Frostmane Troll Whelp nella grotta @(27.3,79.6)'
+  - id: dm214
+    k: D
+    class: [warlock]
+    en: '**Beginnings**: 3 Feather Charms from the Frostmane Novices at the back of the cave, by Grik''nir''s chamber: take the left tunnel. Most drop one, but only two or three Novices stand there at a time. @(30.5,80.2)'
+    it: '**Beginnings**: 3 Feather Charm dai Frostmane Novice in fondo alla grotta, vicino alla stanza di Grik''nir: prendi il tunnel a sinistra. Quasi tutti ne lasciano uno, ma ce ne sono solo due o tre alla volta. @(30.5,80.2)'
+  - id: dm156
+    k: D
+    class: [shaman]
+    en: '**Call of Earth**: 2 Iceclaw Bear Pendants from the Frostmane Troll Whelps and Novices in and around the cave'
+    it: '**Call of Earth**: 2 Iceclaw Bear Pendant dai Frostmane Troll Whelp e Novice dentro e intorno alla grotta'
+  - id: dm020
+    k: T
+    en: '**The Troll Cave** to Grelin Whitebeard'
+    it: '**The Troll Cave** a Grelin Whitebeard'
+  - id: dm021
+    k: A
+    en: '**The Stolen Journal** from Grelin Whitebeard'
+    it: '**The Stolen Journal** da Grelin Whitebeard'
+  - id: dm022
+    k: D
+    en: '**The Stolen Journal**: kill Grik''nir the Cold in the back chamber of the cave @(30.5,80.2)'
+    it: '**The Stolen Journal**: uccidi Grik''nir the Cold nella camera in fondo alla grotta @(30.5,80.2)'
+  - k: N
+    en: 'Grik''nir is level 5 and casts Frost Shock, which slows you: once you pull him, you can''t run away. Go in with full health and mana.'
+    it: 'Grik''nir è livello 5 e usa Frost Shock, che rallenta: una volta iniziato il pull non riesci a scappare. Entra con vita e mana pieni.'
+  - id: dm023
+    k: T
+    en: '**The Stolen Journal** to Grelin Whitebeard'
+    it: '**The Stolen Journal** a Grelin Whitebeard'
+  - id: dm024
+    k: A
+    en: '**Senir''s Observations** from Grelin Whitebeard'
+    it: '**Senir''s Observations** da Grelin Whitebeard'
+  - id: dm025
+    k: A
+    en: '**Scalding Mornbrew Delivery** from Nori Pridedrift @(25.0,76.0)'
+    it: '**Scalding Mornbrew Delivery** da Nori Pridedrift @(25.0,76.0)'
+  - k: N
+    en: You have 5 minutes, and the timer keeps running while you are logged out. Go straight to Anvilmar.
+    it: Hai 5 minuti, e il timer corre anche se ti scolleghi. Vai subito ad Anvilmar senza fermarti.
+  - id: dm026
+    k: T
+    en: '**Scalding Mornbrew Delivery** to Durnan Furcutter in Anvilmar'
+    it: '**Scalding Mornbrew Delivery** a Durnan Furcutter in Anvilmar'
+  - id: dm027
+    k: A
+    en: '**Bring Back the Mug** from Durnan Furcutter'
+    it: '**Bring Back the Mug** da Durnan Furcutter'
+  - id: dm028
+    k: T
+    en: '**A Refugee''s Quandary** to Felix Whindlebolt'
+    it: '**A Refugee''s Quandary** a Felix Whindlebolt'
+  - id: dm029
+    k: A
+    en: '**Grund and Gozwin** from Grund Drokda at Anvilmar. This is Forever''s new bag quest.'
+    it: '**Grund and Gozwin** da Grund Drokda ad Anvilmar. È la bag quest nuova di Forever.'
+  - id: dm030
+    k: D
+    en: '**Grund and Gozwin**: get Gozwin''s log and kill the Snow Leopard Prowler @(27.4,63.6)'
+    it: '**Grund and Gozwin**: recupera il log di Gozwin e uccidi lo Snow Leopard Prowler @(27.4,63.6)'
+  - id: dm031
+    k: T
+    en: '**Grund and Gozwin** to Grund Drokda: you get the Canvas Latchbag (6 slots)'
+    it: '**Grund and Gozwin** a Grund Drokda: ricevi la Canvas Latchbag (6 slot)'
+  - id: dm215
+    k: T
+    class: [warlock]
+    en: '**Beginnings** to Alamar Grimm, upstairs in Anvilmar @(28.7,66.1): you learn Summon Imp. Summon it now: it costs nothing.'
+    it: '**Beginnings** a Alamar Grimm, al piano di sopra di Anvilmar @(28.7,66.1): impari Summon Imp. Evocalo subito: non costa nulla.'
+  - id: dm157
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Teo Hammerstorm @(28.8,66.2)'
+    it: '**Call of Earth** a Teo Hammerstorm @(28.8,66.2)'
+  - id: dm158
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Earth** from Teo: he gives you the Earth Sapta. Don''t drink it yet.'
+    it: 'la **Call of Earth** successiva da Teo: ti dà la Earth Sapta. Non berla ancora.'
+  - id: dm159
+    k: D
+    class: [shaman]
+    en: '**Call of Earth**: the Spirit Stone stands on a snowy ridge north-west of Anvilmar. The trail climbs from the valley floor; at the small camp near the top turn left. Drink the Sapta beside the stone. @(24.8,61.8)'
+    it: '**Call of Earth**: la Spirit Stone è su una cresta innevata a nord-ovest di Anvilmar. Il sentiero sale dal fondo della valle; al piccolo campo vicino alla cima gira a sinistra. Bevi la Sapta accanto alla pietra. @(24.8,61.8)'
+  - id: dm160
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to the Minor Manifestation of Earth'
+    it: '**Call of Earth** alla Minor Manifestation of Earth'
+  - id: dm161
+    k: A
+    class: [shaman]
+    en: 'the last **Call of Earth** from the Minor Manifestation of Earth: it hands you the Rough Quartz'
+    it: 'l''ultima **Call of Earth** dalla Minor Manifestation of Earth: ti dà il Rough Quartz'
+  - id: dm162
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Teo Hammerstorm: Stoneskin Totem and your Earth Totem. Keep the totem in your bags for good: every earth totem needs it. @(28.8,66.2)'
+    it: '**Call of Earth** a Teo Hammerstorm: Stoneskin Totem e il tuo Earth Totem. Tieni il totem nelle borse per sempre: ogni totem della terra ne ha bisogno. @(28.8,66.2)'
+  - id: dm032
+    k: A
+    class: [priest]
+    en: '**In Favor of the Light** from Branstock Khalder (optional, from level 4). You turn it in at Kharanos.'
+    it: '**In Favor of the Light** da Branstock Khalder (opzionale, dal 4). Si consegna a Kharanos.'
+  - id: dm033
+    k: T
+    en: '**Bring Back the Mug** to Nori Pridedrift'
+    it: '**Bring Back the Mug** a Nori Pridedrift'
+  - id: dm034
+    k: A
+    en: '**Supplies to Tannok** from Hands Springsprocket @(33.9,72.2)'
+    it: '**Supplies to Tannok** da Hands Springsprocket @(33.9,72.2)'
+  - id: dm035
+    k: T
+    en: '**Senir''s Observations** to Mountaineer Thalos @(33.5,71.8)'
+    it: '**Senir''s Observations** a Mountaineer Thalos @(33.5,71.8)'
+  - id: dm036
+    k: A
+    en: the second **Senir's Observations** and **The Adventurer** from Mountaineer Thalos
+    it: la seconda **Senir's Observations** e **The Adventurer** da Mountaineer Thalos
+  - id: dm037
+    k: G
+    en: through Coldridge Pass to Kharanos
+    it: attraversa Coldridge Pass fino a Kharanos
+- title: 3 · Kharanos (5–6)
+  steps:
+  - id: dm038
+    k: T
+    en: '**Senir''s Observations** to Senir Whitebeard @(46.7,53.8)'
+    it: '**Senir''s Observations** a Senir Whitebeard @(46.7,53.8)'
+  - id: dm039
+    k: A
+    en: '**Secure the Mountain** from Senir Whitebeard'
+    it: '**Secure the Mountain** da Senir Whitebeard'
+  - id: dm040
+    k: T
+    en: '**The Adventurer** to Eric Brighthammer'
+    it: '**The Adventurer** a Eric Brighthammer'
+  - id: dm041
+    k: A
+    en: '**The Great Outdoors** from Eric Brighthammer'
+    it: '**The Great Outdoors** da Eric Brighthammer'
+  - id: dm042
+    k: D
+    en: '**The Great Outdoors**: sit near Eric''s Basic Campfire until you get Boosted Rest'
+    it: '**The Great Outdoors**: siediti vicino all''Eric''s Basic Campfire finché non ottieni Boosted Rest'
+  - id: dm043
+    k: T
+    en: '**The Great Outdoors** to Eric Brighthammer'
+    it: '**The Great Outdoors** a Eric Brighthammer'
+  - k: N
+    en: Eric offers the Camping 101 lessons (Cooking, First Aid, Fishing, Herbalism, Mining, Skinning). Take only the ones for professions you plan to use. Gremlock Pilsnor teaches Cooking for 1 silver.
+    it: Eric offre le lezioni Camping 101 (Cooking, First Aid, Fishing, Herbalism, Mining, Skinning). Prendi solo quelle delle professioni che vuoi fare. Gremlock Pilsnor insegna Cooking per 1 silver.
+  - id: dm137
+    k: D
+    en: learn **Cooking** from Gremlock Pilsnor in Kharanos. Cooked food gives Well Fed, +5% XP from kills, so cook the meat you loot at every campfire. At Cooking 25 the Venomous Smoothie becomes the Priest's drink (see the *Overview*)
+    it: impara **Cooking** da Gremlock Pilsnor a Kharanos. Il cibo cucinato dà Well Fed, +5% di XP dalle uccisioni, quindi cucina la carne che raccogli a ogni campfire. A Cooking 25 il Venomous Smoothie diventa la bevanda del Priest (vedi la *Overview*)
+  - id: dm044
+    k: H
+    en: set your hearthstone with Innkeeper Belm in the Thunderbrew Distillery
+    it: imposta l'hearthstone da Innkeeper Belm, nella Thunderbrew Distillery
+  - id: dm045
+    k: T
+    en: '**Supplies to Tannok** to Tannok Frosthammer'
+    it: '**Supplies to Tannok** a Tannok Frosthammer'
+  - id: dm046
+    k: T
+    class: [priest]
+    en: '**In Favor of the Light** to Maxan Anvol @(47.3,52.2)'
+    it: '**In Favor of the Light** a Maxan Anvol @(47.3,52.2)'
+  - id: dm047
+    k: A
+    class: [priest]
+    en: '**Garments of the Light** from Maxan Anvol'
+    it: '**Garments of the Light** da Maxan Anvol'
+  - id: dm048
+    k: D
+    class: [priest]
+    en: '**Garments of the Light**: heal Mountaineer Dolf, just south of town, with Lesser Heal (Rank 2), then cast Power Word: Fortitude on him @(45.8,54.4)'
+    it: '**Garments of the Light**: cura Mountaineer Dolf a sud del paese con Lesser Heal (Rank 2), poi lanciagli Power Word: Fortitude @(45.8,54.4)'
+  - id: dm049
+    k: T
+    class: [priest]
+    en: '**Garments of the Light** to Maxan Anvol: you get Friar''s Robes of the Light'
+    it: '**Garments of the Light** a Maxan Anvol: ricevi le Friar''s Robes of the Light'
+  - id: dm050
+    k: TR
+    class: [priest]
+    en: 'Power Word: Shield at level 6 from Maxan Anvol'
+    it: 'Power Word: Shield al 6 da Maxan Anvol'
+  - id: dm144
+    k: TR
+    class: [warrior]
+    en: Thunder Clap at level 6 from Granis Swiftaxe in the Thunderbrew Distillery @(47.4,52.6)
+    it: Thunder Clap al livello 6 da Granis Swiftaxe nella Thunderbrew Distillery @(47.4,52.6)
+  - id: dm163
+    k: TR
+    class: [shaman]
+    en: Earthbind Totem at level 6 from Ingrid Dunwald in Kharanos @(47.6,52.0)
+    it: Earthbind Totem al livello 6 da Ingrid Dunwald a Kharanos @(47.6,52.0)
+  - id: dm234
+    k: TR
+    class: [paladin]
+    en: Divine Protection, Holy Strike and Seal of the Crusader at level 6 from Azar Stronghammer in the Thunderbrew Distillery @(47.6,52.1)
+    it: Divine Protection, Holy Strike and Seal of the Crusader al livello 6 da Azar Stronghammer nella Thunderbrew Distillery @(47.6,52.1)
+  - id: dm216
+    k: TR
+    class: [warlock]
+    en: Life Tap at level 6 from Gimrizz Shadowcog in the Thunderbrew Distillery @(47.3,53.7)
+    it: Life Tap al livello 6 da Gimrizz Shadowcog nella Thunderbrew Distillery @(47.3,53.7)
+  - id: dm203
+    k: TR
+    class: [mage]
+    en: Conjure Food and Fire Blast at level 6 from Magis Sparkmantle in the Thunderbrew Distillery @(47.5,52.1)
+    it: Conjure Food and Fire Blast al livello 6 da Magis Sparkmantle nella Thunderbrew Distillery @(47.5,52.1)
+  - id: dm183
+    k: TR
+    class: [hunter]
+    en: Arcane Shot and Hunter's Mark at level 6 from Grif Wildheart, at the smithy in Kharanos @(45.8,53.0)
+    it: Arcane Shot and Hunter's Mark al livello 6 da Grif Wildheart, alla forgia di Kharanos @(45.8,53.0)
+  - id: dm184
+    k: TR
+    class: [rogue]
+    en: Gouge and Sinister Strike (Rank 2) at level 6 from Hogral Bakkan in the Thunderbrew Distillery @(47.6,52.6)
+    it: Gouge and Sinister Strike (Rank 2) al livello 6 da Hogral Bakkan nella Thunderbrew Distillery @(47.6,52.6)
+  - id: dm051
+    k: A
+    en: '**Dawn in the Mountains** from Maxan Anvol. It is new in Forever: the candles go to Father Gavin in the east, so keep it in your log.'
+    it: '**Dawn in the Mountains** da Maxan Anvol. È nuova di Forever: le candele vanno a Father Gavin, a est. Tienila in log.'
+  - id: dm052
+    k: A
+    en: '**Tools for Steelgrill** from Tharek Blackstone'
+    it: '**Tools for Steelgrill** da Tharek Blackstone'
+  - id: dm053
+    k: A
+    en: '**Flintfire''s Shipment** from Tognus Flintfire'
+    it: '**Flintfire''s Shipment** da Tognus Flintfire'
+  - id: dm054
+    k: A
+    en: '**Beer Basted Boar Ribs** from Ragnar Thunderbrew. Buy a Rhapsody Malt at the inn.'
+    it: '**Beer Basted Boar Ribs** da Ragnar Thunderbrew. Compra una Rhapsody Malt all''inn.'
+  - id: dm055
+    k: G
+    en: Steelgrill's Depot, east of Kharanos
+    it: Steelgrill's Depot, a est di Kharanos
+  - id: dm056
+    k: T
+    en: '**Tools for Steelgrill** to Beldin Steelgrill @(50.4,49.1)'
+    it: '**Tools for Steelgrill** a Beldin Steelgrill @(50.4,49.1)'
+  - id: dm057
+    k: A
+    en: '**Stocking Jetsteam** from Pilot Bellowfiz @(49.4,48.4)'
+    it: '**Stocking Jetsteam** da Pilot Bellowfiz @(49.4,48.4)'
+  - id: dm058
+    k: A
+    en: '**The Grizzled Den** from Pilot Stonegear'
+    it: '**The Grizzled Den** da Pilot Stonegear'
+  - id: dm059
+    k: A
+    en: '**Ammo for Rumbleshot** from Loslor Rudge'
+    it: '**Ammo for Rumbleshot** da Loslor Rudge'
+- title:
+    en: 4 · Grizzled Den and Secure the Mountain (6–7)
+    it: 4 · Grizzled Den e Secure the Mountain (6–7)
+    _flow: false
+  steps:
+  - id: dm060
+    k: T
+    en: '**Secure the Mountain** to Mountaineer Gretchen, west of Kharanos @(44.1,57.1)'
+    it: '**Secure the Mountain** a Mountaineer Gretchen, a ovest di Kharanos @(44.1,57.1)'
+  - id: dm138
+    k: A
+    en: the second **Secure the Mountain** from Mountaineer Gretchen
+    it: la seconda **Secure the Mountain** da Mountaineer Gretchen
+  - id: dm061
+    k: D
+    en: '**Secure the Mountain**: find Mountaineer Cornelius in the Grizzled Den. He lies dead on the ice in the first nook on the right, just past the entrance @(43.0,49.6)'
+    it: '**Secure the Mountain**: trova Mountaineer Cornelius nella Grizzled Den. È a terra, morto, sul ghiaccio nella prima rientranza a destra, appena dopo l''ingresso @(43.0,49.6)'
+  - id: dm062
+    k: D
+    en: '**The Grizzled Den**: 8 Wendigo Manes'
+    it: '**The Grizzled Den**: 8 Wendigo Mane'
+  - id: dm063
+    k: D
+    en: '**Flintfire''s Shipment**: 8 Flintfire Shipments in the Grizzled Den'
+    it: '**Flintfire''s Shipment**: 8 Flintfire Shipment nella Grizzled Den'
+  - k: N
+    en: 'Wendigos go up to level 8. Frosthowl (9) sits at the far west end: leave him for later.'
+    it: 'I wendigo arrivano al livello 8. Frosthowl (9) è in fondo, a ovest: lascialo per dopo.'
+  - id: dm139
+    k: T
+    en: '**Secure the Mountain** to Mountaineer Gretchen on your way south'
+    it: '**Secure the Mountain** a Mountaineer Gretchen mentre scendi verso sud'
+  - id: dm140
+    k: A
+    en: 'the third **Secure the Mountain** from Mountaineer Gretchen: her report for Senir'
+    it: 'la terza **Secure the Mountain** da Mountaineer Gretchen: il suo report per Senir'
+  - id: dm064
+    k: T
+    en: '**Ammo for Rumbleshot** to Hegnar Rumbleshot'
+    it: '**Ammo for Rumbleshot** a Hegnar Rumbleshot'
+  - id: dm065
+    k: D
+    en: '**Stocking Jetsteam** and **Beer Basted Boar Ribs**: 4 Chunks of Boar Meat, 2 Thick Bear Furs and 6 Crag Boar Ribs from boars and bears between Kharanos and the depot'
+    it: '**Stocking Jetsteam** e **Beer Basted Boar Ribs**: 4 Chunk of Boar Meat, 2 Thick Bear Fur e 6 Crag Boar Rib da cinghiali e orsi tra Kharanos e il depot'
+  - id: dm066
+    k: T
+    en: '**Secure the Mountain** to Senir Whitebeard, with Gretchen''s report'
+    it: '**Secure the Mountain** a Senir Whitebeard, con il report di Gretchen'
+  - id: dm067
+    k: T
+    en: '**Flintfire''s Shipment** to Tognus Flintfire'
+    it: '**Flintfire''s Shipment** a Tognus Flintfire'
+  - id: dm068
+    k: T
+    en: '**Beer Basted Boar Ribs** to Ragnar Thunderbrew'
+    it: '**Beer Basted Boar Ribs** a Ragnar Thunderbrew'
+  - id: dm069
+    k: T
+    en: '**Stocking Jetsteam** to Pilot Bellowfiz'
+    it: '**Stocking Jetsteam** a Pilot Bellowfiz'
+  - id: dm070
+    k: A
+    en: '**Evershine** from Pilot Bellowfiz'
+    it: '**Evershine** da Pilot Bellowfiz'
+  - id: dm071
+    k: T
+    en: '**The Grizzled Den** to Pilot Stonegear'
+    it: '**The Grizzled Den** a Pilot Stonegear'
+- title: {en: 5 · Brewnall Village and Frostmane Hold (7–9), it: 5 · Brewnall Village e Frostmane Hold (7–9)}
+  steps:
+  - id: dm072
+    k: A
+    en: '**Frostmane Hold** from Senir Whitebeard'
+    it: '**Frostmane Hold** da Senir Whitebeard'
+  - id: dm073
+    k: A
+    en: '**Operation Recombobulation** from Razzle Sprysprocket @(45.9,49.4)'
+    it: '**Operation Recombobulation** da Razzle Sprysprocket @(45.9,49.4)'
+  - id: dm074
+    k: G
+    en: Brewnall Village, to the west
+    it: Brewnall Village, a ovest
+  - id: dm075
+    k: T
+    en: '**Evershine** to Rejold Barleybrew @(30.2,45.7)'
+    it: '**Evershine** a Rejold Barleybrew @(30.2,45.7)'
+  - id: dm076
+    k: A
+    en: '**A Favor for Evershine** and **The Perfect Stout** from Rejold Barleybrew'
+    it: '**A Favor for Evershine** e **The Perfect Stout** da Rejold Barleybrew'
+  - id: dm077
+    k: A
+    en: '**Bitter Rivals** from Marleth Barleybrew'
+    it: '**Bitter Rivals** da Marleth Barleybrew'
+  - id: dm078
+    k: A
+    en: '**Frosthowl** from Gretta Ganter @(31.5,44.6)'
+    it: '**Frosthowl** da Gretta Ganter @(31.5,44.6)'
+  - id: dm079
+    k: D
+    en: '**The Perfect Stout**: 6 Shimmerweed from Frostmane Seers on Shimmer Ridge @(40.3,42.9)'
+    it: '**The Perfect Stout**: 6 Shimmerweed dai Frostmane Seer a Shimmer Ridge @(40.3,42.9)'
+  - id: dm080
+    k: D
+    en: '**Operation Recombobulation**: 8 Restabilization Cogs and 8 Gyromechanic Gears from the leper gnomes outside Gnomeregan'
+    it: '**Operation Recombobulation**: 8 Restabilization Cog e 8 Gyromechanic Gear dai leper gnome fuori da Gnomeregan'
+  - id: dm081
+    k: D
+    en: '**Frostmane Hold**: explore the cave and kill 5 Frostmane Headhunters'
+    it: '**Frostmane Hold**: esplora la grotta e uccidi 5 Frostmane Headhunter'
+  - k: N
+    en: Great Father Arctikus, a level 11 rare, can show up in the cave.
+    it: Nella grotta può comparire Great Father Arctikus, rare di livello 11.
+  - id: dm082
+    k: D
+    en: '**A Favor for Evershine**: 6 Ice Claw Bears, 8 Elder Crag Boars and 8 Snow Leopards'
+    it: '**A Favor for Evershine**: 6 Ice Claw Bear, 8 Elder Crag Boar e 8 Snow Leopard'
+  - id: dm083
+    k: T
+    en: '**A Favor for Evershine** to Rejold Barleybrew'
+    it: '**A Favor for Evershine** a Rejold Barleybrew'
+  - id: dm084
+    k: A
+    en: '**Return to Bellowfiz** from Rejold Barleybrew'
+    it: '**Return to Bellowfiz** da Rejold Barleybrew'
+  - id: dm085
+    k: T
+    en: '**The Perfect Stout** to Rejold Barleybrew'
+    it: '**The Perfect Stout** a Rejold Barleybrew'
+  - id: dm086
+    k: A
+    en: '**Shimmer Stout** from Rejold Barleybrew. Keep it: the chain continues toward Loch Modan.'
+    it: '**Shimmer Stout** da Rejold Barleybrew. Tienila: la chain continua verso Loch Modan.'
+  - id: dm087
+    k: T
+    en: '**Operation Recombobulation** to Razzle Sprysprocket'
+    it: '**Operation Recombobulation** a Razzle Sprysprocket'
+  - id: dm088
+    k: T
+    en: '**Frostmane Hold** to Senir Whitebeard'
+    it: '**Frostmane Hold** a Senir Whitebeard'
+  - id: dm089
+    k: A
+    en: '**The Reports** from Senir Whitebeard'
+    it: '**The Reports** da Senir Whitebeard'
+  - id: dm090
+    k: D
+    en: '**Bitter Rivals**: buy a Thunder Ale at the inn and give it to Jarven Thunderbrew to distract him (Distracting Jarven). Then, in the distillery basement, swap the Thunder Ale barrel for the Barrel of Barleybrew Scalder.'
+    it: '**Bitter Rivals**: compra una Thunder Ale all''inn e dalla a Jarven Thunderbrew per distrarlo (Distracting Jarven). Poi, nel seminterrato della distilleria, scambia il barile di Thunder Ale con il Barrel of Barleybrew Scalder.'
+  - id: dm091
+    k: A
+    en: '**Return to Marleth** from the Unguarded Thunder Ale Barrel'
+    it: '**Return to Marleth** dall''Unguarded Thunder Ale Barrel'
+  - id: dm092
+    k: D
+    en: '**Frosthowl**: kill the level 9 wendigo in the Grizzled Den and loot the Sack of Fish @(39.6,48.6)'
+    it: '**Frosthowl**: uccidi il wendigo di livello 9 nella Grizzled Den e prendi il Sack of Fish @(39.6,48.6)'
+  - id: dm093
+    k: T
+    en: '**Return to Marleth** to Marleth Barleybrew'
+    it: '**Return to Marleth** a Marleth Barleybrew'
+  - id: dm094
+    k: T
+    en: '**Frosthowl** to Gretta Ganter'
+    it: '**Frosthowl** a Gretta Ganter'
+  - id: dm095
+    k: T
+    en: '**Return to Bellowfiz** to Pilot Bellowfiz'
+    it: '**Return to Bellowfiz** a Pilot Bellowfiz'
+  - id: dm096
+    k: A
+    class: [priest]
+    race: [gnome]
+    en: '**Confounding Flash** from Maxan Anvol (at level 10)'
+    it: '**Confounding Flash** da Maxan Anvol (al 10)'
+  - id: dm169
+    k: A
+    class: [priest]
+    race: [dwarf]
+    en: '**Desperate Prayer** from Maxan Anvol (at level 10)'
+    it: '**Desperate Prayer** da Maxan Anvol (al 10)'
+  - id: dm145
+    k: TR
+    class: [warrior]
+    en: Hamstring and Heroic Strike (Rank 2) at level 8 from Granis Swiftaxe
+    it: Hamstring e Heroic Strike (Rank 2) al livello 8 da Granis Swiftaxe
+  - id: dm164
+    k: TR
+    class: [shaman]
+    en: Stoneclaw Totem and Lightning Shield at level 8 from Ingrid Dunwald @(47.6,52.0)
+    it: Stoneclaw Totem e Lightning Shield al livello 8 da Ingrid Dunwald @(47.6,52.0)
+  - id: dm235
+    k: TR
+    class: [paladin]
+    en: Purify and Hammer of Justice at level 8 from Azar Stronghammer
+    it: Purify and Hammer of Justice al livello 8 da Azar Stronghammer
+  - id: dm217
+    k: TR
+    class: [warlock]
+    en: Bane of Agony and Fear at level 8 from Gimrizz Shadowcog
+    it: Bane of Agony and Fear al livello 8 da Gimrizz Shadowcog
+  - id: dm204
+    k: TR
+    class: [mage]
+    en: Arcane Missiles and Polymorph at level 8 from Magis Sparkmantle
+    it: Arcane Missiles and Polymorph al livello 8 da Magis Sparkmantle
+  - id: dm185
+    k: TR
+    class: [hunter]
+    en: Concussive Shot, Parry and Raptor Strike (Rank 2) at level 8 from Grif Wildheart
+    it: Concussive Shot, Parry and Raptor Strike (Rank 2) al livello 8 da Grif Wildheart
+  - id: dm186
+    k: TR
+    class: [rogue]
+    en: Evasion and Eviscerate (Rank 2) at level 8 from Hogral Bakkan
+    it: Evasion and Eviscerate (Rank 2) al livello 8 da Hogral Bakkan
+  - id: dm146
+    k: A
+    class: [warrior]
+    en: '**Muren Stormpike** from Granis Swiftaxe (at level 10)'
+    it: '**Muren Stormpike** da Granis Swiftaxe (al livello 10)'
+  - id: dm205
+    k: A
+    class: [mage]
+    race: [gnome]
+    en: '**Speak with Bink** from Magis Sparkmantle (at level 10)'
+    it: '**Speak with Bink** da Magis Sparkmantle (al 10)'
+  - id: dm165
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Ingrid Dunwald (at level 10). Bruegs Kindleborn takes it, above the South Gate Outpost at the end of the chapter.'
+    it: '**Call of Fire** da Ingrid Dunwald (al livello 10). La prende Bruegs Kindleborn, sopra il South Gate Outpost alla fine del capitolo.'
+  - id: dm097
+    k: A
+    en: '**A Visitor to Dun Morogh** from Beldin Steelgrill (from level 9). It starts the Hall of Thanes chain.'
+    it: '**A Visitor to Dun Morogh** da Beldin Steelgrill (dal 9). È l''inizio della chain di Hall of Thanes.'
+- title: 6 · Ironforge (9–10)
+  steps:
+  - id: dm098
+    k: G
+    en: Ironforge, northeast of Kharanos
+    it: Ironforge, a nord-est di Kharanos
+  - id: dm099
+    k: T
+    en: '**The Reports** to Senator Barin Redstone @(39.5,57.5|Ironforge)'
+    it: '**The Reports** a Senator Barin Redstone @(39.5,57.5|Ironforge)'
+  - id: dm100
+    k: D
+    en: learn the flight path from Gryth Thurden @(55.9,47.9|Ironforge)
+    it: impara il flight path da Gryth Thurden @(55.9,47.9|Ironforge)
+  - id: dm101
+    k: T
+    class: [priest]
+    race: [gnome]
+    en: '**Confounding Flash** to High Priestess Mims in the Hall of Mysteries @(24.8,10.0|Ironforge). Just talk to her: the spell goes into your spellbook.'
+    it: '**Confounding Flash** a High Priestess Mims nella Hall of Mysteries @(24.8,10.0|Ironforge). Basta parlarle: la spell va nello spellbook.'
+  - id: dm170
+    k: T
+    class: [priest]
+    race: [dwarf]
+    en: '**Desperate Prayer** to High Priest Rohan in the Mystic Ward, beside the Hall of Mysteries @(24.7,8.2|Ironforge). Just talk to him: the spell goes into your spellbook.'
+    it: '**Desperate Prayer** a High Priest Rohan nel Mystic Ward, accanto alla Hall of Mysteries @(24.7,8.2|Ironforge). Basta parlargli: la spell va nello spellbook.'
+  - id: dm102
+    k: TR
+    class: [priest]
+    en: 'Mind Blast and Resurrection at level 10. First talent point: Wand Specialization.'
+    it: 'Mind Blast e Resurrection al 10. Primo punto talento: Wand Specialization.'
+  - id: dm147
+    k: T
+    class: [warrior]
+    en: '**Muren Stormpike** to Muren Stormpike in the Hall of Arms, in the Military Ward @(70.8,90.3|Ironforge)'
+    it: '**Muren Stormpike** a Muren Stormpike nella Hall of Arms, nel Military Ward @(70.8,90.3|Ironforge)'
+  - id: dm148
+    k: A
+    class: [warrior]
+    en: '**Vejrek** from Muren Stormpike'
+    it: '**Vejrek** da Muren Stormpike'
+  - id: dm149
+    k: TR
+    class: [warrior]
+    en: 'Bloodrage and Rend (Rank 2) at level 10 from Kelv Sternhammer, next to Muren @(70.3,90.6|Ironforge). First talent point: Shield Specialization.'
+    it: 'Bloodrage e Rend (Rank 2) al livello 10 da Kelv Sternhammer, accanto a Muren @(70.3,90.6|Ironforge). Primo punto talento: Shield Specialization.'
+  - id: dm166
+    k: TR
+    class: [shaman]
+    en: 'Flame Shock, Flametongue Weapon and Strength of Earth Totem at level 10 from Eldrun Stormbreaker, at the south end of the Forlorn Cavern @(47.1,13.8|Ironforge). First talent point: Thundering Strikes.'
+    it: 'Flame Shock, Flametongue Weapon e Strength of Earth Totem al livello 10 da Eldrun Stormbreaker, all''estremità sud della Forlorn Cavern @(47.1,13.8|Ironforge). Primo punto talento: Thundering Strikes.'
+  - id: dm236
+    k: TR
+    class: [paladin]
+    en: 'Lay on Hands, Blessing of Protection, Righteous Fury and Seal of Fury at level 10 from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge). First talent point: Benediction.'
+    it: 'Lay on Hands, Blessing of Protection, Righteous Fury and Seal of Fury al livello 10 da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge). Primo punto talento: Benediction.'
+  - id: dm218
+    k: TR
+    class: [warlock]
+    en: 'Drain Soul and Create Healthstone at level 10 from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge). First talent point: Improved Corruption.'
+    it: 'Drain Soul and Create Healthstone al livello 10 da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge). Primo punto talento: Improved Corruption.'
+  - id: dm206
+    k: T
+    class: [mage]
+    race: [gnome]
+    en: '**Speak with Bink** to Bink in the Mystic Ward @(27.2,8.3|Ironforge)'
+    it: '**Speak with Bink** a Bink nel Mystic Ward @(27.2,8.3|Ironforge)'
+  - id: dm207
+    k: A
+    class: [mage]
+    race: [gnome]
+    en: '**Mage-tastic Gizmonitor** from Bink'
+    it: '**Mage-tastic Gizmonitor** da Bink'
+  - id: dm208
+    k: TR
+    class: [mage]
+    en: 'Frost Nova at level 10 from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge). First talent point: Improved Frostbolt.'
+    it: 'Frost Nova al livello 10 da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge). Primo punto talento: Improved Frostbolt.'
+  - id: dm209
+    k: D
+    class: [mage]
+    race: [gnome]
+    en: '**Mage-tastic Gizmonitor**: Bink''s Toolbox lies on the ground floor of the taller hut, the one with the lift, just north of the Gnomeregan entrance: about ten minutes west of Kharanos and back. Skip it if your weapon is good enough. @(27.7,36.4)'
+    it: '**Mage-tastic Gizmonitor**: il Bink''s Toolbox è al piano terra della capanna più alta, quella con l''ascensore, appena a nord dell''ingresso di Gnomeregan: una deviazione di una decina di minuti a ovest di Kharanos. Saltala se la tua arma va già bene. @(27.7,36.4)'
+  - id: dm187
+    k: TR
+    class: [hunter]
+    en: 'Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) at level 10 from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge). First talent point: Deadly Aspects.'
+    it: 'Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) al livello 10 da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge). Primo punto talento: Deadly Aspects.'
+  - id: dm188
+    k: TR
+    class: [rogue]
+    en: 'Slice and Dice, Sprint, Sap and Dual Wield at level 10 from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge). First talent point: Remorseless Attacks.'
+    it: 'Slice and Dice, Sprint, Sap and Dual Wield al livello 10 da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge). Primo punto talento: Remorseless Attacks.'
+  - id: dm150
+    k: D
+    class: [warrior]
+    en: '**Vejrek**: kill the troll south of the Frostmane camp in front of Frostmane Hold, west of Kharanos, and take his head @(27.8,58.0)'
+    it: '**Vejrek**: uccidi il troll a sud del campo Frostmane davanti a Frostmane Hold, a ovest di Kharanos, e prendi la sua testa @(27.8,58.0)'
+  - k: N
+    class: [warrior]
+    en: 'Vejrek is level 11 and has a hut in the foothills just south of Frostmane Hold. The hills look impassable, but there is a way up: look for it. Pull him away from the other trolls, then keep the head: you turn it in when the route takes you back to Ironforge in *Loch Modan I*.'
+    it: 'Vejrek è di livello 11 e ha una capanna sulle colline appena a sud di Frostmane Hold. Le colline sembrano invalicabili, ma c''è un passaggio: cercalo. Tiralo lontano dagli altri troll, poi tieni la testa: la consegni quando il percorso ti riporta a Ironforge in *Loch Modan I*.'
+  - id: dm151
+    k: H
+    class: [warrior]
+    en: hearth to Kharanos if your hearthstone is ready, then go on east to Misty Pine Refuge
+    it: hearth a Kharanos se la hearthstone è pronta, poi prosegui verso est fino a Misty Pine Refuge
+  - id: dm219
+    k: A
+    class: [warlock]
+    en: '**The Slaughtered Lamb** from Lago Blackwrench, beside Briarthorn (at level 10) @(47.6,9.2|Ironforge)'
+    it: '**The Slaughtered Lamb** da Lago Blackwrench, accanto a Briarthorn (al 10) @(47.6,9.2|Ironforge)'
+  - id: dm220
+    k: G
+    class: [warlock]
+    en: 'take the Deeprun Tram from Tinker Town to Stormwind: your Voidwalker is there and in Elwynn Forest, about 25 minutes there and back'
+    it: 'prendi il Deeprun Tram da Tinker Town per Stormwind: il tuo Voidwalker è lì e nell''Elwynn Forest, circa 25 minuti andata e ritorno'
+  - id: dm221
+    k: T
+    class: [warlock]
+    en: '**The Slaughtered Lamb** to Gakin the Darkbinder, in the cellar of the Slaughtered Lamb in the Mage Quarter @(39.2,85.2|Stormwind City)'
+    it: '**The Slaughtered Lamb** a Gakin the Darkbinder, nella cantina dello Slaughtered Lamb nel Mage Quarter @(39.2,85.2|Stormwind City)'
+  - id: dm222
+    k: A
+    class: [warlock]
+    en: '**Surena Caledon** from Gakin the Darkbinder'
+    it: '**Surena Caledon** da Gakin the Darkbinder'
+  - id: dm223
+    k: G
+    class: [warlock]
+    en: out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch, by the road to Redridge
+    it: esci da Stormwind e vai a est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch, vicino alla strada per Redridge
+  - id: dm224
+    k: D
+    class: [warlock]
+    en: '**Surena Caledon**: she is inside the farmhouse with Morgan the Collector (10) and a warrior, who join the fight. Fear one, kill Surena and take Surena''s Choker. @(71.0,80.8|Elwynn Forest)'
+    it: '**Surena Caledon**: è dentro la fattoria con Morgan the Collector (10) e un warrior, che si uniscono al combattimento. Fear su uno, uccidi Surena e prendi il Surena''s Choker. @(71.0,80.8|Elwynn Forest)'
+  - id: dm225
+    k: G
+    class: [warlock]
+    en: back to Stormwind and down to Gakin
+    it: torna a Stormwind e scendi da Gakin
+  - id: dm226
+    k: T
+    class: [warlock]
+    en: '**Surena Caledon** to Gakin the Darkbinder'
+    it: '**Surena Caledon** a Gakin the Darkbinder'
+  - id: dm227
+    k: A
+    class: [warlock]
+    en: '**The Binding** from Gakin: he gives you the Bloodstone Choker'
+    it: '**The Binding** da Gakin: ti dà il Bloodstone Choker'
+  - id: dm228
+    k: D
+    class: [warlock]
+    en: '**The Binding**: take the stairs behind Gakin down to the crypt; along the lowest corridor a side stair on the left leads to a room with a purple circle. Use the Bloodstone Choker on it and kill the Summoned Voidwalker. @(39.1,84.4|Stormwind City)'
+    it: '**The Binding**: scendi le scale dietro Gakin fino alla cripta; lungo il corridoio più basso una scala laterale a sinistra porta a una stanza con un cerchio viola. Usa lì il Bloodstone Choker e uccidi il Summoned Voidwalker. @(39.1,84.4|Stormwind City)'
+  - id: dm229
+    k: T
+    class: [warlock]
+    en: '**The Binding** to Gakin the Darkbinder: you learn Summon Voidwalker, your leveling pet from now on'
+    it: '**The Binding** a Gakin the Darkbinder: impari Summon Voidwalker, il tuo pet da leveling da qui in avanti'
+  - id: dm230
+    k: G
+    class: [warlock]
+    en: take the tram back to Ironforge, then go on east to Misty Pine Refuge
+    it: riprendi il tram per Ironforge, poi prosegui a est fino a Misty Pine Refuge
+  - id: dm189
+    k: G
+    class: [hunter]
+    en: 'back to Kharanos from Ironforge: Grif Wildheart stands at the smithy @(45.8,53.0)'
+    it: 'torna a Kharanos da Ironforge: Grif Wildheart sta alla forgia @(45.8,53.0)'
+  - id: dm190
+    k: A
+    class: [hunter]
+    en: '**Taming the Beast** from Grif Wildheart: he gives you a Taming Rod'
+    it: '**Taming the Beast** da Grif Wildheart: ti dà una Taming Rod'
+  - id: dm191
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Large Crag Boar with the Taming Rod, in the fields south and east of Kharanos'
+    it: '**Taming the Beast**: addomestica un Large Crag Boar con la Taming Rod, nei campi a sud e a est di Kharanos'
+  - id: dm192
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Grif Wildheart'
+    it: '**Taming the Beast** a Grif Wildheart'
+  - id: dm193
+    k: A
+    class: [hunter]
+    en: the next **Taming the Beast** from Grif Wildheart
+    it: la **Taming the Beast** successiva da Grif Wildheart
+  - id: dm194
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Snow Leopard in the same fields'
+    it: '**Taming the Beast**: addomestica uno Snow Leopard negli stessi campi'
+  - id: dm195
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Grif Wildheart'
+    it: '**Taming the Beast** a Grif Wildheart'
+  - id: dm196
+    k: A
+    class: [hunter]
+    en: the last **Taming the Beast** from Grif Wildheart
+    it: l'ultima **Taming the Beast** da Grif Wildheart
+  - id: dm197
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame an Ice Claw Bear in the same fields'
+    it: '**Taming the Beast**: addomestica un Ice Claw Bear negli stessi campi'
+  - id: dm198
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Grif Wildheart: you learn Tame Beast, Call Pet, Feed Pet and Revive Pet'
+    it: '**Taming the Beast** a Grif Wildheart: impari Tame Beast, Call Pet, Feed Pet e Revive Pet'
+  - id: dm199
+    k: A
+    class: [hunter]
+    en: '**Training the Beast** from Grif Wildheart. Belia Thundergranite takes it in Ironforge, on your visit in *Loch Modan I*'
+    it: '**Training the Beast** da Grif Wildheart. La prende Belia Thundergranite a Ironforge, alla visita di *Loch Modan I*'
+  - k: N
+    class: [hunter]
+    en: 'Now tame your own pet: a Snow Leopard is a good first choice, because cats hit hardest of the early families. You keep the pet when the quests are done.'
+    it: 'Ora addomestica il tuo pet: uno Snow Leopard è una buona prima scelta, perché i felini sono la famiglia che colpisce più forte all''inizio. Il pet resta con te finite le quest.'
+- title: {en: 7 · Eastern Dun Morogh (10–11), it: 7 · Dun Morogh orientale (10–11)}
+  steps:
+  - id: dm103
+    k: G
+    en: Misty Pine Refuge, east of Kharanos
+    it: Misty Pine Refuge, a est di Kharanos
+  - id: dm104
+    k: T
+    en: '**Dawn in the Mountains** to Father Gavin @(57.6,44.8)'
+    it: '**Dawn in the Mountains** a Father Gavin @(57.6,44.8)'
+  - id: dm105
+    k: A
+    en: '**Finding Warmth**, **Rime''s Wrath** and **Treacherous Cold** from Father Gavin'
+    it: '**Finding Warmth**, **Rime''s Wrath** e **Treacherous Cold** da Father Gavin'
+  - id: dm106
+    k: D
+    en: '**Finding Warmth**: 14 pieces of firewood from the fallen white trunks south of the refuge'
+    it: '**Finding Warmth**: 14 pezzi di firewood dai tronchi bianchi caduti a sud della refuge'
+  - id: dm107
+    k: D
+    en: '**Rime''s Wrath**: destroy 10 minor ice elementals'
+    it: '**Rime''s Wrath**: distruggi 10 minor ice elemental'
+  - id: dm108
+    k: D
+    en: '**Treacherous Cold**: recover the rifles of the fallen mountaineers'
+    it: '**Treacherous Cold**: recupera i fucili dei mountaineer caduti'
+  - id: dm109
+    k: T
+    en: '**Finding Warmth**, **Rime''s Wrath** and **Treacherous Cold** to Father Gavin'
+    it: '**Finding Warmth**, **Rime''s Wrath** e **Treacherous Cold** a Father Gavin'
+  - id: dm110
+    k: A
+    en: 'the second **Rime''s Wrath** from Father Gavin: kill Avala and take its core. If you can''t finish it now, turn it in when you come back at 16.'
+    it: 'la seconda **Rime''s Wrath** da Father Gavin: uccidi Avala e prendi il suo core. Se non la chiudi adesso, la consegni quando torni al 16.'
+  - id: dm111
+    k: G
+    en: Amberstill Ranch
+    it: Amberstill Ranch
+  - id: dm112
+    k: A
+    en: '**Never Saddle on Quality** and **Protecting the Herd** from Rudra Amberstill'
+    it: '**Never Saddle on Quality** e **Protecting the Herd** da Rudra Amberstill'
+  - id: dm113
+    k: D
+    en: '**Never Saddle on Quality**: 6 Pristine Leopard Pelts'
+    it: '**Never Saddle on Quality**: 6 Pristine Leopard Pelt'
+  - id: dm114
+    k: D
+    en: '**Protecting the Herd**: kill Vagash and bring his fang to Rudra'
+    it: '**Protecting the Herd**: uccidi Vagash e porta la zanna a Rudra'
+  - k: N
+    en: Vagash is a level 11-12 elite and stuns anyone close with Glacial Roar. Fight him next to the ranch guards or with a group. Solo below 11, skip him.
+    it: Vagash è un elite di livello 11-12 e stordisce chi gli sta vicino con Glacial Roar. Affrontalo vicino alle guardie del ranch o in gruppo. In solo sotto l'11, saltalo.
+  - id: dm115
+    k: G
+    en: Gol'Bolar Quarry
+    it: Gol'Bolar Quarry
+  - id: dm116
+    k: A
+    en: '**Those Blasted Troggs!** from Foreman Stonebrow'
+    it: '**Those Blasted Troggs!** da Foreman Stonebrow'
+  - id: dm117
+    k: A
+    en: '**The Public Servant** from Senator Mehr Stonehallow'
+    it: '**The Public Servant** da Senator Mehr Stonehallow'
+  - id: dm118
+    k: A
+    en: '**Stolen Blasting Powder** from Quarrymaster Thesten'
+    it: '**Stolen Blasting Powder** da Quarrymaster Thesten'
+  - id: dm119
+    k: D
+    en: '**Those Blasted Troggs!**: 6 Rockjaw Skullthumpers at the quarry'
+    it: '**Those Blasted Troggs!**: 6 Rockjaw Skullthumper alla cava'
+  - id: dm120
+    k: D
+    en: '**The Public Servant**: 10 Rockjaw Bonesnappers in the mine'
+    it: '**The Public Servant**: 10 Rockjaw Bonesnapper nella miniera'
+  - id: dm121
+    k: D
+    en: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder from the troggs east of Gol''Bolar'
+    it: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder dai trogg a est di Gol''Bolar'
+  - id: dm122
+    k: T
+    en: '**Those Blasted Troggs!**, **The Public Servant** and **Stolen Blasting Powder** at the quarry'
+    it: '**Those Blasted Troggs!**, **The Public Servant** e **Stolen Blasting Powder** alla cava'
+  - id: dm123
+    k: D
+    en: '**A Visitor to Dun Morogh**: investigate the campsite overlooking Gol''Bolar Quarry'
+    it: '**A Visitor to Dun Morogh**: indaga sul campo che domina Gol''Bolar Quarry'
+  - id: dm124
+    k: T
+    en: '**A Visitor to Dun Morogh** to Earthseer Farsen @(64.8,58.4)'
+    it: '**A Visitor to Dun Morogh** a Earthseer Farsen @(64.8,58.4)'
+  - id: dm125
+    k: A
+    en: '**Farsen''s Watch** and **Nip ''Em in the Bud** from Earthseer Farsen'
+    it: '**Farsen''s Watch** e **Nip ''Em in the Bud** da Earthseer Farsen'
+  - k: N
+    en: These are level 13 quests. If the Dark Iron Spies are too tough at 11, leave them for the *Dun Morogh II · Hall of Thanes* chapter. The spies drop the Underground Map (level 15), which starts the dungeon quest.
+    it: Sono quest di livello 13. Se all'11 i Dark Iron Spy sono troppo duri, lasciale per il capitolo *Dun Morogh II · Hall of Thanes*. Gli spy droppano l'Underground Map (livello 15), da cui parte la quest del dungeon.
+  - id: dm126
+    k: G
+    en: North Gate Outpost
+    it: North Gate Outpost
+  - id: dm127
+    k: A
+    en: '**The Lost Pilot** from Pilot Hammerfoot'
+    it: '**The Lost Pilot** da Pilot Hammerfoot'
+  - id: dm128
+    k: D
+    en: '**The Lost Pilot**: find Pilot Hildelve''s body'
+    it: '**The Lost Pilot**: trova il cadavere di Pilot Hildelve'
+  - id: dm129
+    k: A
+    en: '**A Pilot''s Revenge** from the body'
+    it: '**A Pilot''s Revenge** dal cadavere'
+  - id: dm130
+    k: D
+    en: '**A Pilot''s Revenge**: kill Mangeclaw and take his claw'
+    it: '**A Pilot''s Revenge**: uccidi Mangeclaw e prendi l''artiglio'
+  - id: dm131
+    k: T
+    en: '**A Pilot''s Revenge** to Pilot Hammerfoot'
+    it: '**A Pilot''s Revenge** a Pilot Hammerfoot'
+  - id: dm132
+    k: T
+    en: '**Never Saddle on Quality** (and **Protecting the Herd** if you did it) to Rudra Amberstill'
+    it: '**Never Saddle on Quality** (e **Protecting the Herd** se l''hai fatta) a Rudra Amberstill'
+  - id: dm133
+    k: S
+    en: '**Tundra MacGrann''s Stolen Stash**: Old Icebeard, a level 11 elite, guards the cave. Do it only with a group, or by waiting for his patrol to move away.'
+    it: '**Tundra MacGrann''s Stolen Stash**: Old Icebeard è un elite di livello 11 che fa da guardia alla caverna. Falla solo in gruppo, o aspettando che la sua patrol si allontani.'
+  - id: dm134
+    k: T
+    en: '**Shimmer Stout** to Mountaineer Barleybrew, on the road east'
+    it: '**Shimmer Stout** a Mountaineer Barleybrew, sulla strada verso est'
+  - id: dm135
+    k: A
+    en: '**Stout to Kadrell** from Mountaineer Barleybrew. You turn it in at Thelsamar.'
+    it: '**Stout to Kadrell** da Mountaineer Barleybrew. Si consegna a Thelsamar.'
+  - id: dm167
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Bruegs Kindleborn, in a cave above the farm north-west of the South Gate Outpost. Out of the first tunnel, keep left past Mountaineer Barleybrew and the tower: the slim trail up starts behind the farm. @(19.4,46.8|Loch Modan)'
+    it: '**Call of Fire** a Bruegs Kindleborn, in una grotta sopra la fattoria a nord-ovest del South Gate Outpost. Uscito dal primo tunnel, tieni la sinistra oltre Mountaineer Barleybrew e la torre: lo stretto sentiero che sale parte dietro la fattoria. @(19.4,46.8|Loch Modan)'
+  - id: dm168
+    k: A
+    class: [shaman]
+    en: the next **Call of Fire** from Bruegs Kindleborn. Braldir Ashmantle takes it, just inside Loch Modan.
+    it: la **Call of Fire** successiva da Bruegs Kindleborn. La prende Braldir Ashmantle, appena dentro Loch Modan.
+  - id: dm136
+    k: G
+    en: through South Gate Pass to Loch Modan, around level 11
+    it: South Gate Pass verso Loch Modan, intorno all'11
