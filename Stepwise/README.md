@@ -22,6 +22,11 @@ Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60.
 race steps only show for the characters they're written for. 26 dungeon prep guides can be
 opened as a detour from the route and bring you back to it when you're done.
 
+A character that already has some levels when the addon is first installed starts at the
+chapter and section of its level (a level 7 dwarf: Dun Morogh, *Brewnall Village and Frostmane
+Hold (7–9)*): the steps before it count as done. Right-click a step to change it, or
+`/sw reset confirm` to place the guide for your level again.
+
 ## Overview and talents
 
 The book button in the guide window switches it to the guide's Overview: your class's leveling
@@ -63,7 +68,7 @@ without it the addon uses the game's own waypoint.
 | `/sw check` | Quest log against the route |
 | `/sw verify` | Check the route's quest IDs with the server |
 | `/sw ids`, `/sw log` | Copyable list of quest IDs and recent quest log |
-| `/sw reset confirm` | Clear this character's checks |
+| `/sw reset confirm` | Clear this character's checks and start again at your level's section |
 
 ## Credits and license
 

@@ -21,7 +21,7 @@
 - **XP recap.** Three figures at a glance: XP turned in this section, ready to turn in, and still to do. Hover for the quests behind each one and where to turn them in.
 - **Dungeon prep guides.** 26 short guides that get you ready for a dungeon (quests to pick up, where to find them) as a detour from the route. Finish or leave one and you're back where you were. Each dungeon in the menu shows the quest XP it still gives at your level, to decide whether it's worth the detour.
 - **Quest log check.** Tells you which quests to abandon, which turn-ins you left behind and when your quest log is nearly full.
-- **Two styles.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step. The window keeps the size you give it, whatever the steps: small, medium, large, compact, or any size you drag it to. A thin scroll bar shows where you are in the chapter.
+- **Two styles.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step and the same icons on the right. The window keeps the size you give it, whatever the steps: small, medium, large, or any size you drag it to; compact shows only the current step, whole. A thin scroll bar shows where you are in the chapter.
 - **Light.** Only the game's own textures and fonts, and nothing running every frame.
 
 ## Commands

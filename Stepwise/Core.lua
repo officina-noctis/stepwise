@@ -123,6 +123,16 @@ local CDB_DEFAULTS = {
 -- Indexes built from Data.lua
 -- ---------------------------------------------------------------------------
 
+-- "11–16" -> 11, 16; "33" -> 33, 33; nothing -> 1, 60
+function FG.LevelRange(s)
+    s = s or ""
+    local lo, hi = s:match("(%d+)%D+(%d+)")
+    if lo then return tonumber(lo), tonumber(hi) end
+    local one = tonumber(s:match("(%d+)") or "")
+    if one then return one, one end
+    return 1, 60
+end
+
 local function keySlug(key) return key and key:match(":(.+)$") end
 local function keyPrefix(key) return key and key:match("^(%a+)%d") end
 local function keyNum(key) return tonumber(key and key:match("^%a+(%d+)") or "") end
@@ -232,8 +242,7 @@ function FG:BuildIndexes()
         ch.id = cid
         ch.index = ci
         self.routeIndex[cid] = ci
-        local lo, hi = (ch.levels or ""):match("(%d+)%D+(%d+)")
-        ch.minLevel, ch.maxLevel = tonumber(lo) or 1, tonumber(hi) or 60
+        ch.minLevel, ch.maxLevel = FG.LevelRange(ch.levels)
         for si, step in ipairs(ch.steps) do
             step.chapter = cid
             step.index = si
@@ -257,8 +266,7 @@ function FG:BuildIndexes()
             ch.id = cid
             ch.index = pi
             ch.prep = true
-            local lo, hi = (ch.levels or ""):match("(%d+)%D+(%d+)")
-            ch.minLevel, ch.maxLevel = tonumber(lo) or tonumber(ch.levels) or 1, tonumber(hi) or tonumber(ch.levels) or 60
+            ch.minLevel, ch.maxLevel = FG.LevelRange(ch.levels)
             tinsert(self.prepOrder, cid)
             for si, step in ipairs(ch.steps) do
                 step.chapter = cid
@@ -587,7 +595,14 @@ end
 function FG:IsDone(step)
     local manual = self.CDB.done[step.id]
     if manual ~= nil then return manual end
+    return self:ImplicitDone(step)
+end
+
+-- Done without a check by hand: the quest state, the bind location, catching up, or a step
+-- before the place the guide started from (the section of your level, CDB.startAt).
+function FG:ImplicitDone(step)
     if self:AutoDone(step) then return true end
+    if self:BeforeStart(step) then return true end
     if step.set then return self:BindDone(step) end
     -- catching up skips Go / Train / plain Do steps, but not a flight path: one you didn't learn
     -- would leave you stuck at the next "fly" step (it is checked when you learn it, or when a
@@ -621,7 +636,7 @@ end
 function FG:ToggleStep(step)
     if not isCheckable(step) then return end
     local want = not self:IsDone(step)
-    if want == self:AutoDone(step) then
+    if want == self:ImplicitDone(step) then
         self.CDB.done[step.id] = nil
     else
         self.CDB.done[step.id] = want
@@ -757,12 +772,99 @@ function FG:ShiftChapter(delta)
     if nid then self:SetChapter(nid) end
 end
 
-function FG:PickStartChapter()
-    local level = UnitLevel("player") or 1
+-- A level range fits a level: from its first level up to (not with) its last one, so a level-10
+-- character goes to "10–11", not "9–10"; a single level ("33") fits that level.
+local function fitsLevel(level, lo, hi)
+    if lo == hi then return level <= hi end
+    return level < hi
+end
+
+function FG:PickStartChapter(level)
+    level = level or UnitLevel("player") or 1
     for _, cid in ipairs(Data.route) do
-        if level < Data.chapters[cid].maxLevel then return cid end
+        local ch = Data.chapters[cid]
+        if fitsLevel(level, ch.minLevel or 1, ch.maxLevel or 60) then return cid end
     end
     return Data.route[#Data.route]
+end
+
+-- Levels of each section of a chapter, from the English titles: "3 · Kharanos (5–6)" -> 5, 6.
+-- Sections with no levels ("Sources", "Rares and dangers") are left out.
+function FG:SectionLevels(ch)
+    local out = {}
+    local titles = ch and ch.sections and (ch.sections.en or ch.sections) or {}
+    for i, t in ipairs(titles) do
+        local r = type(t) == "string" and t:match("%(([%d%s%-–]+)%)%s*$")
+        if r and r:find("%d") then
+            local lo, hi = FG.LevelRange(r)
+            out[#out + 1] = { sec = i, lo = lo, hi = hi }
+        end
+    end
+    return out
+end
+
+-- The first step of the chapter's section for your level (nil: the chapter's start). A character
+-- that installs the addon mid-route starts there, not at the chapter's first step.
+function FG:PickStartStep(cid, level)
+    local ch = Data.chapters[cid]
+    if not ch or ch.prep then return nil end
+    level = level or UnitLevel("player") or 1
+    local secs = self:SectionLevels(ch)
+    if #secs == 0 then return nil end
+    local pick
+    for _, s in ipairs(secs) do
+        if fitsLevel(level, s.lo, s.hi) then pick = s.sec break end
+    end
+    if not pick then
+        -- past the last section's levels: the last one; under the first one: the start
+        if level >= secs[#secs].lo then pick = secs[#secs].sec else return nil end
+    end
+    if ch.steps[1] and ch.steps[1].sec == pick then return nil end
+    for _, step in ipairs(ch.steps) do
+        if step.sec == pick and self:IsVisible(step) then return step end
+    end
+    return nil
+end
+
+-- Place the guide for this character's level: chapter, and the section in it. Steps before that
+-- section count as done (CDB.startAt); a step checked or unchecked by hand keeps its check.
+-- Returns the chapter and the start step (nil at the chapter's start).
+function FG:PlaceForLevel(level)
+    level = level or UnitLevel("player") or 1
+    local cid = self:PickStartChapter(level)
+    local step = self:PickStartStep(cid, level)
+    if not step and cid ~= Data.route[1] then
+        -- the start of a later chapter: the chapters before it count as done
+        for _, st in ipairs(Data.chapters[cid].steps) do
+            if self:IsVisible(st) then step = st break end
+        end
+    end
+    self.CDB.chapter = cid
+    self.CDB.startAt = step and step.id or nil
+    return cid, step
+end
+
+-- Steps before the start point: in an earlier chapter of the route, or earlier in its chapter.
+function FG:BeforeStart(step)
+    local id = self.CDB.startAt
+    if not id or not step.gi then return false end
+    local s = self.stepById[id]
+    if not s or not s.gi or not self:InRoute(s.chapter) then return false end
+    local ch = step.chapter and Data.chapters[step.chapter]
+    if not ch or ch.prep then return false end
+    return step.gi < s.gi
+end
+
+function FG:SayStart(cid, step)
+    local ch = Data.chapters[cid]
+    if not ch then return end
+    if step then
+        local name = self:Sections(ch)[step.sec] or ""
+        self:Print("level %d: the guide starts at |cffffd100%s|r, %s. The steps before it count as done (right-click a step to change it, /sw reset confirm to start over).",
+            UnitLevel("player") or 1, self:ChapterTitle(ch), name)
+    elseif (UnitLevel("player") or 1) > 1 then
+        self:Print("level %d: the guide starts at |cffffd100%s|r.", UnitLevel("player") or 1, self:ChapterTitle(ch))
+    end
 end
 
 -- The guide's language: the one set in the options, else the game client's (Italian on an
@@ -1389,6 +1491,7 @@ FG.MAX_MARKERS = 1
 FG.CLEAR_RADIUS = 1     -- map units (% of the zone map) around the player that count as "this spawn"
 FG.CLEARED_FOR = 150    -- seconds a cleared spawn is skipped (about a respawn)
 FG.EMPTY_AFTER = 150    -- seconds at a spawn with nothing cleared before moving on
+FG.TOMTOM_RETRY = 5     -- seconds between two tries of TomTom when it refused the waypoint
 
 local function pointId(p)
     return p[1] .. "," .. p[2] .. "," .. p[3]
@@ -1489,17 +1592,26 @@ function FG:NearestPoints(pts, n)
     return out
 end
 
-function FG:ShowPoints(pts, title, quiet)
+-- force: set it again even when it's the spot already shown (a click on a step, after a loading
+-- screen).
+function FG:ShowPoints(pts, title, quiet, force)
     local mode = self.CDB.wp
     if mode == "off" or not pts or #pts == 0 then self:ClearWaypoint() return false end
     pts = self:NearestPoints(pts, self.MAX_MARKERS)
     local nearest = self:NearestPoint(pts)
     local key = pointsKey(pts)
-    -- same spot as before (the next step is at the same NPC): keep it, unless the waypoint is gone
-    if key == self.shownPoints and nearest == self.shownNearest and not self:WaypointGone() then return true end
+    local useTomTom = TomTom and TomTom.AddWaypoint and (mode == "auto" or mode == "tomtom")
+    -- same spot as before (the next step is at the same NPC): keep it, unless the waypoint is gone,
+    -- or it's the game's own waypoint while TomTom is wanted (TomTom refused it, e.g. during the
+    -- login: try it again, every few seconds at most)
+    local retryTomTom = useTomTom and not self.tomtomArrow
+        and (not self.tomtomFailedAt or now() - self.tomtomFailedAt >= self.TOMTOM_RETRY)
+    if not force and key == self.shownPoints and nearest == self.shownNearest and not self:WaypointGone()
+        and not retryTomTom then
+        return true
+    end
     self:ClearWaypoint()
     local ok = false
-    local useTomTom = TomTom and TomTom.AddWaypoint and (mode == "auto" or mode == "tomtom")
     if useTomTom then
         self.tomtomUids = {}
         for i, p in ipairs(pts) do
@@ -1513,6 +1625,7 @@ function FG:ShowPoints(pts, title, quiet)
                 if i == nearest then ok, self.tomtomArrow = true, uid end
             end
         end
+        self.tomtomFailedAt = (not ok) and now() or nil
     end
     if not ok and mode ~= "tomtom" then
         local p = pts[nearest]
@@ -1543,14 +1656,14 @@ function FG:SetWaypoint(step, _, quiet)
         return false
     end
     self.manualStep = step.id
-    return self:ShowPoints(pts, stepTitle(self, step), quiet)
+    return self:ShowPoints(pts, stepTitle(self, step), quiet, true)
 end
 
-function FG:UpdateWaypoint()
+function FG:UpdateWaypoint(force)
     self.manualStep = nil
     local pts, step = self:TargetPoints()
     if pts then
-        self:ShowPoints(pts, stepTitle(self, step), true)
+        self:ShowPoints(pts, stepTitle(self, step), true, force)
     else
         self:ClearWaypoint()
     end
@@ -2096,8 +2209,11 @@ function handlers.PLAYER_LOGIN()
         FG:Print("the %s steps are written for a %s %s: race-specific quests may not auto-check",
             FG.classToken, table.concat(names, "/"), cap(FG.classToken))
     end
+    -- first start on this character (or its chapter left the route): the chapter and the
+    -- section of its level
+    local placed, startStep
     if not FG.CDB.chapter or not FG:InRoute(FG.CDB.chapter) then
-        FG.CDB.chapter = FG:PickStartChapter()
+        placed, startStep = FG:PlaceForLevel()
     end
     if FG.CreateUI then FG:CreateUI() end
     if FG.CreateMinimapButton then FG:CreateMinimapButton() end
@@ -2105,6 +2221,7 @@ function handlers.PLAYER_LOGIN()
     FG.ready = true
     FG:ScanQuestLog()
     FG:Refresh()
+    if placed then FG:SayStart(placed, startStep) end
     if C_Timer.NewTicker then C_Timer.NewTicker(4, function() FG:TickWaypoint() end) end
     C_Timer.After(5, function() FG:SayUnspentTalents(UnitLevel("player")) end)
 end
@@ -2194,9 +2311,28 @@ handlers.ZONE_CHANGED = zoneChanged
 handlers.ZONE_CHANGED_INDOORS = zoneChanged
 handlers.ZONE_CHANGED_NEW_AREA = zoneChanged
 
--- Entering a dungeon (loading screen)
+-- After a loading screen (the login too): the step's waypoint is set again, once TomTom and the
+-- game's map data are ready (a waypoint set during the login can be lost), and the guide is
+-- drawn again with what the game knows by then (completed quests, quest log, quest XP).
+function FG:AfterLoadingScreen()
+    if not self.ready then return end
+    self:CheckGoStep()
+    self.frontierCache = nil
+    local manual = self.manualStep and self.stepById[self.manualStep]
+    self:ClearWaypoint()
+    if manual then
+        self:SetWaypoint(manual, nil, true)    -- the step you clicked keeps its waypoint
+    else
+        self:UpdateWaypoint(true)
+    end
+    self:Refresh()
+end
+
+-- Entering the world or a dungeon (loading screen)
 function handlers.PLAYER_ENTERING_WORLD()
-    if FG.ready then C_Timer.After(1, zoneChanged) end
+    if not FG.ready then return end
+    C_Timer.After(1, zoneChanged)
+    C_Timer.After(3, function() FG:AfterLoadingScreen() end)
 end
 
 -- Boss kills: the encounter events, and the dead target once the fight is over
@@ -2292,7 +2428,7 @@ local HELP = {
     "/sw verify  check the quest IDs of your route with the server (one per second, about 20 min)",
     "/sw ids  quest IDs learned so far (copyable)",
     "/sw log  recent quest log (copyable)",
-    "/sw reset confirm  clear this character's checks",
+    "/sw reset confirm  clear this character's checks, start again at your level's section",
 }
 
 -- /sw route: which route (starting zone) the guide follows; /sw route <name> sets it by hand,
@@ -2315,7 +2451,7 @@ function FG:RouteCommand(arg)
         self:ApplyRoute()
         self:BuildIndexes()
         if not self:InRoute(self.CDB.chapter) then
-            self.CDB.chapter = self:PickStartChapter()
+            self:PlaceForLevel()
         end
         self.lastCurrent, self.manualStep = nil, nil
         self:ClearWaypoint()
@@ -2424,10 +2560,11 @@ SlashCmdList.STEPWISE = function(msg)
         if FG.ShowExport then FG:ShowExport(FG:ExportLog(tonumber(arg) or 300)) end
     elseif cmd == "reset" and arg == "confirm" then
         wipe(FG.CDB.done)
-        FG.CDB.chapter = FG:PickStartChapter()
+        local cid, step = FG:PlaceForLevel()
         FG.lastCurrent = nil
         FG:Refresh()
         FG:Print("checks cleared")
+        FG:SayStart(cid, step)
     else
         for _, line in ipairs(HELP) do FG:Print(line) end
     end

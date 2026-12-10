@@ -1896,9 +1896,20 @@ do
         string.format("three-line steps: %d rows instead of %d, the window keeps its size", FG.rowsShown, before))
     for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 12 end end
     FG:RenderUI()
-    -- compact: fixed too, one row
+    -- compact: one row, shown whole (the window takes the height it needs, 120 px at least)
     FG:SetCompact(true)
-    check(f._h == FG.COMPACT_HEIGHT and FG.rowsShown == 1, "compact: " .. FG.COMPACT_HEIGHT .. " px, current step only")
+    local function fits() return f.contentBottom - 2 + 8 <= f._h end
+    check(f._h >= FG.COMPACT_HEIGHT and f._h <= FG.COMPACT_HEIGHT + 10 and FG.rowsShown == 1 and fits(),
+        string.format("compact: %d px, current step only, inside the window", f._h))
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 80 end end
+    FG:RenderUI()
+    check(f._h > FG.COMPACT_HEIGHT + 40 and FG.rowsShown == 1 and fits(),
+        string.format("compact: a long current step is shown whole, the window grows to %d px", f._h))
+    FG:SetStyle("modern")
+    check(FG.rowsShown == 1 and fits(), "compact, modern: the step and its tag inside the window")
+    FG:SetStyle("classic")
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 12 end end
+    FG:RenderUI()
     FG:SetCompact(false)
     check(f._h == H, "back to medium")
     -- size presets
@@ -2000,4 +2011,139 @@ do
     FG:SetWindowSize("medium")
     wipe(FG.CDB.done)
     realprint("ALL OK styles and options")
+end
+
+-- First start mid-route: the section of your level; TomTom at login; icons and options
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.route, FG.CDB.collapsed, FG.CDB.startAt = nil, nil, false, nil
+    UnitClass = function() return "Priest", "PRIEST" end
+    UnitRace = function() return "Gnome", "Gnome" end
+    local D = ns.Data
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local function firstLogin(lvl)
+        level = lvl
+        FG.CDB.chapter, FG.CDB.startAt = nil, nil
+        wipe(FG.CDB.done)
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function secTitle(step) return FG:Sections(D.chapters[step.chapter])[step.sec] or "" end
+
+    check(select(1, FG.LevelRange("33")) == 33 and select(2, FG.LevelRange("33")) == 33
+        and select(2, FG.LevelRange("11–16")) == 16, "level ranges: \"33\" is 33-33, not 1-60")
+
+    firstLogin(1)
+    check(FG.CDB.chapter == "dun-morogh" and FG.CDB.startAt == nil and FG:CurrentStep().id == "dm001",
+        "level 1: Dun Morogh from its first step")
+    check(not said("the guide starts at"), "level 1: no message")
+
+    firstLogin(7)
+    local cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and cur and secTitle(cur):find("%(7–9%)"),
+        "level 7: Dun Morogh, section " .. secTitle(cur or {}))
+    check(FG.CDB.startAt == cur.id and said("the guide starts at"), "level 7: starts at the section's first step, told in chat")
+    local dm001 = FG.stepById["dm001"]
+    check(FG:IsDone(dm001) and FG.CDB.done["dm001"] == nil, "steps before the section count as done, not checked by hand")
+    FG:ToggleStep(dm001)
+    check(not FG:IsDone(dm001) and FG.CDB.done["dm001"] == false, "a skipped step can be unchecked by hand")
+    FG:ToggleStep(dm001)
+    check(FG:IsDone(dm001) and FG.CDB.done["dm001"] == nil, "and checked again")
+    local r = FG:XPRecap()
+    check(r.section and r.section:find("%(7–9%)"), "XP recap: the section of your level")
+
+    firstLogin(10)
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and secTitle(cur):find("%(10–11%)"), "level 10: Dun Morogh, " .. secTitle(cur))
+
+    firstLogin(11)
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "loch-modan" and cur.chapter == "loch-modan" and cur.index == 1,
+        "level 11: Loch Modan from its start (section 11–12)")
+    check(FG:IsDone(FG.stepById["dm001"]), "level 11: Dun Morogh counts as done")
+
+    firstLogin(33)
+    local ch = FG:Chapter()
+    check(ch.levels == "33" and ch.minLevel == 33 and ch.maxLevel == 33, "level 33: the chapter of level 33 (" .. ch.id .. ")")
+    firstLogin(34)
+    ch = FG:Chapter()
+    check(ch.levels == "33–35", "level 34: the 33–35 chapter (" .. ch.id .. ")")
+    firstLogin(40)
+    ch = FG:Chapter()
+    check(ch.minLevel <= 40 and 40 < ch.maxLevel, "level 40: " .. ch.id .. " (" .. ch.levels .. ")")
+    cur = FG:CurrentStep()
+    local secs = FG:SectionLevels(ch)
+    local want
+    for _, s in ipairs(secs) do if 40 < s.hi or (s.lo == s.hi and s.lo == 40) then want = s.sec break end end
+    check(cur.sec == (want or secs[#secs].sec), "level 40: the section of level 40, " .. secTitle(cur))
+
+    -- the saved chapter is kept on the next logins, whatever the level
+    level = 45
+    fire("PLAYER_LOGIN")
+    check(FG:Chapter() == ch, "later logins keep the chapter")
+    -- /sw reset confirm: back to the section of your level
+    level = 7
+    printed = {}
+    SlashCmdList.STEPWISE("reset confirm")
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and secTitle(cur):find("%(7–9%)") and said("checks cleared"),
+        "/sw reset confirm: the section of your level")
+
+    -- TomTom refuses the waypoint at login (not ready): the game's waypoint meanwhile, TomTom once it works
+    firstLogin(1)
+    local ready, live, seq = false, {}, 0
+    TomTom = {
+        AddWaypoint = function(_, m, x, y, o)
+            if not ready then error("TomTom not ready") end
+            seq = seq + 1; live[seq] = { m, x, y } return seq
+        end,
+        RemoveWaypoint = function(_, uid) live[uid] = nil end,
+        IsValidWaypoint = function(_, uid) return live[uid] ~= nil end,
+    }
+    FG:ClearWaypoint(); FG.lastCurrent = nil; FG:Refresh()
+    check(FG.nativeSet and not FG.tomtomArrow and lastWaypoint, "TomTom not ready: the game's waypoint")
+    FG:Refresh()
+    check(not FG.tomtomArrow and FG.nativeSet, "TomTom still refusing: the game's waypoint stays, no retry at every refresh")
+    ready = true
+    for _ = 1, 200 do GetTime() end            -- a few seconds later
+    FG:Refresh()
+    check(FG.tomtomArrow and next(live) ~= nil and not FG.nativeSet and lastWaypoint == nil,
+        "TomTom ready: the waypoint moves to TomTom without completing a step")
+    -- a click on the step sets it again, even on the same spot
+    local before = seq
+    FG:SetWaypoint(FG:CurrentStep(), 1, true)
+    check(seq == before + 1 and next(live) ~= nil, "click on the step: the waypoint is set again")
+    -- after a loading screen the waypoint is set again
+    before = seq
+    fire("PLAYER_ENTERING_WORLD")
+    check(seq == before + 1 and FG.tomtomArrow == seq, "loading screen: the waypoint is set again")
+    TomTom = nil
+    FG:ClearWaypoint()
+
+    -- step icons: left of the text in classic (the current step's edge doesn't run under the
+    -- check box), right of the text in modern
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    if FG.ovMode then FG:ToggleOverview() end
+    FG:SetStyle("classic")
+    local row = FG.frame.rows[1]
+    check(row.icon:IsShown() and row.textX >= 42, "classic: the icon left of the text, after the check box")
+    FG:SetStyle("modern")
+    row = FG.frame.rows[1]
+    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27, "modern: the step kind's icon too, on the right")
+    FG:SetStyle("classic")
+
+    -- options: Overview, Dungeon prep and Quest log check are not in the footer any more
+    FG:ToggleOptions()
+    local labels = {}
+    for _, b in ipairs(FG.optionsFrame.buttons) do labels[b.label:GetText()] = true end
+    check(labels["Reset position"] and not labels["Overview"] and not labels["Dungeon prep"] and not labels["Quest log check"],
+        "options: only Reset position in the footer")
+    FG:ToggleOptions()
+
+    level = 1
+    firstLogin(1)
+    realprint("ALL OK first start for your level, TomTom at login, icons, options")
 end
