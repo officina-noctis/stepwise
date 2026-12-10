@@ -1,0 +1,26 @@
+name: CI
+
+# The addon's tests (tools/harness.lua: the addon in a mock of the WoW API) on every pull
+# request and every push, with an English, a German and an Italian client.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        locale: [enUS, deDE, itIT]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leafo/gh-actions-lua@v10
+        with:
+          luaVersion: "5.1"
+      - name: Test (${{ matrix.locale }})
+        run: |
+          lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise ${{ matrix.locale }} > test.log \
+            || { tail -n 40 test.log; exit 1; }
+          echo "$(grep -c '^ALL OK' test.log) test blocks passed"

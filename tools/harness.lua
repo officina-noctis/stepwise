@@ -1,0 +1,2003 @@
+-- Minimal WoW API mock to exercise Stepwise outside the game (texlua / Lua 5.3).
+local dir = arg[1]
+local LOCALE = arg[2] or "enUS"
+
+-- ---- generic frame mock --------------------------------------------------
+local function newObj()
+    local o = { _scripts = {}, _shown = true, _text = "" }
+    o.Show = function(self) self._shown = true end
+    o.Hide = function(self) self._shown = false end
+    o.IsShown = function(self) return self._shown end
+    return setmetatable(o, { __index = function(t, k)
+        return function(self, ...)
+            return nil
+        end
+    end })
+end
+local frames = {}
+function CreateFrame(kind, name, parent, template)
+    local f = newObj()
+    f.SetScript = function(self, ev, fn) self._scripts[ev] = fn end
+    f.GetScript = function(self, ev) return self._scripts[ev] end
+    f.Show = function(self) self._shown = true end
+    f.Hide = function(self) self._shown = false end
+    f.IsShown = function(self) return self._shown end
+    f.SetText = function(self, t) self._text = t end
+    f.GetText = function(self) return self._text end
+    f.CreateFontString = function(self)
+        local fs = newObj()
+        fs.SetText = function(s, t) s._text = t end
+        fs.GetText = function(s) return s._text end
+        fs.GetStringHeight = function() return 12 end
+        return fs
+    end
+    f.CreateTexture = function() return newObj() end
+    f.GetPoint = function() return "CENTER", nil, "CENTER", 0, 0 end
+    f.SetHeight = function(self, h) self._h = h end
+    f.RegisterEvent = function(self, ev) local e = rawget(self, "_events") or {}; rawset(self, "_events", e); e[ev] = true end
+    f.RegisterUnitEvent = f.RegisterEvent
+    frames[#frames + 1] = f
+    if name then _G[name] = f end
+    return f
+end
+UIParent = newObj()
+GameTooltip = newObj()
+GameFontNormalSmall, GameFontHighlightSmall, ChatFontNormal = {}, {}, {}
+UISpecialFrames = {}
+local uiErrors = {}
+UIErrorsFrame = { AddMessage = function(_, m) uiErrors[#uiErrors + 1] = m end }
+SlashCmdList = {}
+Minimap = CreateFrame("Frame", "Minimap")
+Minimap.GetWidth = function() return 140 end
+Minimap.GetHeight = function() return 140 end
+
+-- ---- globals ----------------------------------------------------------------
+local printed = {}
+local realprint = print
+function print(...) local t = { ... } for i = 1, #t do t[i] = tostring(t[i]) end printed[#printed + 1] = table.concat(t, " ") realprint("  [chat] " .. printed[#printed]) end
+function strsplit(sep, s)
+    local out = {}
+    for part in (s .. sep):gmatch("(.-)" .. sep:gsub("%-", "%%-")) do out[#out + 1] = part end
+    return table.unpack(out)
+end
+function wipe(t) for k in pairs(t) do t[k] = nil end return t end
+tinsert, tremove = table.insert, table.remove
+time, date = os.time, os.date
+function GetLocale() return LOCALE end
+function UnitClass() return "Priest", "PRIEST" end
+function UnitRace() return "Gnome", "Gnome" end
+local level = 1
+function UnitLevel() return level end
+local npcName, npcGuid = nil, nil
+local targetName, targetDead, inInstanceNow = nil, false, false
+function UnitName(u) if u == "npc" or u == "questnpc" then return npcName end if u == "target" then return targetName end return "Rob" end
+function UnitIsDead(u) return u == "target" and targetDead end
+function IsInInstance() return inInstanceNow, inInstanceNow and "party" or "none" end
+function UnitGUID(u) if u == "npc" or u == "questnpc" then return npcGuid end end
+local zone, subzone = "Dun Morogh", "Coldridge Valley"
+function GetZoneText() return zone end
+function GetSubZoneText() return subzone end
+function GetMinimapZoneText() return subzone end
+local bindLoc = "Coldridge Valley"
+function GetBindLocation() return bindLoc end
+local currentQuestFrameId
+function GetQuestID() return currentQuestFrameId end
+
+-- ---- quests ---------------------------------------------------------------
+local qlog, qorder, qdone = {}, {}, {}
+C_QuestLog = {}
+local serverTitles, serverLoaded, serverAnswer = {}, {}, true
+function C_QuestLog.GetTitleForQuestID(id) return (qlog[id] and qlog[id].title) or (serverLoaded[id] and serverTitles[id]) or nil end
+function C_QuestLog.IsQuestFlaggedCompleted(id) return qdone[id] == true end
+function C_QuestLog.GetLogIndexForQuestID(id)
+    for i, q in ipairs(qorder) do if q == id then return i end end
+end
+function C_QuestLog.ReadyForTurnIn(id) return qlog[id] and qlog[id].complete or false end
+function C_QuestLog.IsComplete(id) return qlog[id] and qlog[id].complete or false end
+function C_QuestLog.GetNumQuestLogEntries() return #qorder, #qorder end
+function C_QuestLog.GetMaxNumQuestsCanAccept() return 25 end
+local questPOIs = {}   -- uiMapID -> { {questID, x, y} }
+function C_QuestLog.GetQuestsOnMap(m) return questPOIs[m] or {} end
+local nextWaypoint = {}
+function C_QuestLog.GetNextWaypoint(id) local w = nextWaypoint[id] if w then return w[1], w[2], w[3] end end
+function C_QuestLog.GetInfo(i) local id = qorder[i] return id and { questID = id, title = qlog[id].title, isHeader = false } end
+
+-- ---- maps -------------------------------------------------------------------
+Enum = { UIMapType = { Cosmic = 0, World = 1, Continent = 2, Zone = 3 } }
+local maps = {
+    [1414] = { name = "Kalimdor", mapType = 2, parentMapID = 947 },
+    [1415] = { name = "Eastern Kingdoms", mapType = 2, parentMapID = 947 },
+    [947] = { name = "Azeroth", mapType = 1, parentMapID = 946 },
+    [1426] = { name = "Dun Morogh", mapType = 3, parentMapID = 1415 },
+    [1455] = { name = "Ironforge", mapType = 3, parentMapID = 1415 },
+    [1432] = { name = "Loch Modan", mapType = 3, parentMapID = 1415 },
+    [1436] = { name = "Westfall", mapType = 3, parentMapID = 1415 },
+    [2548] = { name = "Riverglades", mapType = 3, parentMapID = 1415 },
+    [1452] = { name = "Winterspring", mapType = 3, parentMapID = 1414 },
+    [1438] = { name = "Teldrassil", mapType = 3, parentMapID = 1414 },
+    [2521] = { name = "Zephras Isle", mapType = 3, parentMapID = 947 },
+}
+C_Map = {}
+function C_Map.GetBestMapForUnit() return 1426 end
+function C_Map.GetPlayerMapPosition() return { GetXY = function() return 0.299, 0.712 end } end
+function C_Map.GetMapInfo(id) local m = maps[id] if m then return { mapID = id, name = m.name, mapType = m.mapType, parentMapID = m.parentMapID } end end
+function C_Map.GetMapChildrenInfo(root)
+    local out = {}
+    for id, m in pairs(maps) do if m.mapType == 3 then out[#out + 1] = { mapID = id, name = m.name, mapType = 3 } end end
+    return out
+end
+function C_Map.CanSetUserWaypointOnMap() return true end
+local lastWaypoint
+function C_Map.SetUserWaypoint(p) lastWaypoint = p end
+function C_Map.ClearUserWaypoint() lastWaypoint = nil end
+UiMapPoint = { CreateFromCoordinates = function(m, x, y) return { m = m, x = x, y = y } end }
+C_SuperTrack = { SetSuperTrackedUserWaypoint = function() end }
+
+local timers = {}
+C_Timer = { After = function(d, fn) timers[#timers + 1] = fn end }
+local function flush() while #timers > 0 do local t = timers; timers = {}; for _, fn in ipairs(t) do fn() end end end
+
+-- ---- load addon ---------------------------------------------------------------
+local ns = {}
+for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua" }) do
+    local chunk = assert(loadfile(dir .. "/" .. file))
+    chunk("Stepwise", ns)
+end
+local FG = ns.FG
+local ev = FG.events
+local function fire(e, ...) ev:GetScript("OnEvent")(ev, e, ...) flush() end
+local clock = 0
+function GetTime() clock = clock + 0.05 return clock end
+local requestTimes = {}
+function C_QuestLog.RequestLoadQuestByID(id)
+    requestTimes[#requestTimes + 1] = clock
+    if not serverAnswer then return end
+    C_Timer.After(0.1, function()
+        local ok = serverTitles[id] ~= nil
+        serverLoaded[id] = ok
+        ev:GetScript("OnEvent")(ev, "QUEST_DATA_LOAD_RESULT", id, ok)
+    end)
+end
+
+local function check(cond, msg)
+    if not cond then error("FAIL: " .. msg, 2) end
+    realprint("ok   " .. msg)
+end
+
+fire("ADDON_LOADED", "Stepwise")
+check(StepwiseDB.ui.style == "classic" and StepwiseDB.ui.size == "medium" and StepwiseCharDB.wp == "auto", "fresh install: default settings")
+fire("PLAYER_LOGIN")
+check(FG.CDB.chapter == "dun-morogh", "starts in Dun Morogh at level 1")
+check(FG:CurrentStep().id == "dm001", "current step is dm001")
+check(lastWaypoint and lastWaypoint.m == 1426 and math.abs(lastWaypoint.x - 0.299) < 1e-6, "native waypoint set for dm001 on map 1426")
+
+local function accept(id, title, npc, npcId)
+    npcName, npcGuid = npc, npcId and ("Creature-0-1-2-3-" .. npcId .. "-0") or nil
+    currentQuestFrameId = id
+    fire("QUEST_DETAIL")
+    qlog[id] = { title = title, complete = false }
+    qorder[#qorder + 1] = id
+    fire("QUEST_ACCEPTED", id)
+end
+local function complete(id) qlog[id].complete = true fire("QUEST_LOG_UPDATE") end
+local function turnin(id)
+    currentQuestFrameId = id
+    fire("QUEST_COMPLETE")
+    for i, q in ipairs(qorder) do if q == id then table.remove(qorder, i) break end end
+    qdone[id] = true
+    fire("QUEST_TURNED_IN", id, 100, 0)
+    qlog[id] = nil
+end
+
+local function idOf(key) return assert(ns.Data.quests[key].id, key) end
+local DO, MAIL1, HALLOW, THREAT, BOAR, MAIL2 = idOf("dm001:dwarven-outfitters"), idOf("dm004:coldridge-valley-mail-delivery"),
+    idOf("dm005:hallowed-memorandum"), idOf("dm006:a-new-threat"), idOf("dm008:the-boar-hunter"), idOf("dm008:coldridge-valley-mail-delivery")
+check(DO == 179 and MAIL1 == 233 and MAIL2 == 234, "QuestieDB IDs baked into Data.lua")
+check(lastWaypoint and lastWaypoint.m == 1426, "waypoint at start")
+accept(DO, "Dwarven Outfitters", "Sten Stoutarm", 658)
+check(FG:CurrentStep().id == "dm002", "dm001 auto-checked, current dm002")
+check(FG.DB.log[#FG.DB.log].npcId == 658, "log keeps the quest giver NPC id")
+FG:ToggleStep(FG:CurrentStep())
+check(FG:CurrentStep().id == "dm003", "manual check of dm002")
+complete(DO)
+turnin(DO)
+check(FG:CurrentStep().id == "dm004", "turn-in auto-checks dm003")
+
+accept(MAIL1, "Coldridge Valley Mail Delivery")
+accept(HALLOW, "Hallowed Memorandum")
+accept(THREAT, "A New Threat")
+check(FG:CurrentStep().id == "dm007", "dm004-dm006 checked, current dm007")
+check(lastWaypoint and math.abs(lastWaypoint.x - 0.226) < 1e-6, "T step without coords in text... uses its own @() coords")
+complete(MAIL1) turnin(MAIL1)
+accept(BOAR, "The Boar Hunter")
+-- database says 234 for the second Mail Delivery; the game hands out 9006: fix it
+accept(9006, "Coldridge Valley Mail Delivery")
+check(FG.idByKey["dm008:coldridge-valley-mail-delivery"] == 9006, "wrong database ID is fixed in game")
+check(FG.srcByKey["dm008:coldridge-valley-mail-delivery"] == "fix", "flagged as fix")
+check(FG:CurrentStep().id == "dm009", "dm008 needs both quests and is checked")
+complete(THREAT)
+check(FG:CurrentStep().id == "dm010", "C step checked when objectives are complete")
+
+-- quest not in the guide
+accept(9999, "Some Random Quest")
+check(FG.DB.log[#FG.DB.log].unmatched == true, "unknown quest logged as unmatched")
+
+-- uncheck an auto step by hand, then re-check
+local s9 = FG.stepById["dm009"]
+FG:ToggleStep(s9)
+check(FG:IsDone(s9) == false and FG.CDB.done["dm009"] == false, "auto step can be forced unchecked")
+FG:ToggleStep(s9)
+check(FG:IsDone(s9) == true and FG.CDB.done["dm009"] == nil, "re-checking clears the override")
+
+-- Go step by zone change
+FG:SetChapter("dun-morogh")
+for _, st in ipairs(FG:Chapter().steps) do if st.index < FG.stepById["dm037"].index then FG.CDB.done[st.id] = true end end
+FG:Refresh()
+check(FG:CurrentStep().id == "dm037", "current is the Go step dm037 (to Kharanos)")
+zone, subzone = "Dun Morogh", "Coldridge Pass"
+fire("ZONE_CHANGED")
+check(FG:CurrentStep().id == "dm037", "passing Coldridge Pass does not complete it")
+subzone = "Kharanos"
+fire("ZONE_CHANGED")
+check(FG:CurrentStep().id == "dm038", "arriving in Kharanos completes it")
+
+-- Hearth bind
+for _, st in ipairs(FG:Chapter().steps) do if st.index < FG.stepById["dm044"].index then FG.CDB.done[st.id] = true end end
+FG:Refresh()
+check(FG:CurrentStep().id == "dm044", "current is H dm044")
+check(not FG:IsDone(FG.stepById["dm044"]), "dm044 not done before binding")
+bindLoc = "Kharanos"
+fire("HEARTHSTONE_BOUND")
+check(FG:CurrentStep().id == "dm045", "binding the hearthstone checks dm044")
+
+-- chapter auto-advance on the last step
+for _, st in ipairs(FG:Chapter().steps) do FG.CDB.done[st.id] = true end
+FG.CDB.done["dm136"] = nil
+FG:Refresh()
+check(FG:CurrentStep().id == "dm136", "last step dm136")
+FG:ToggleStep(FG:CurrentStep())
+check(FG.CDB.chapter == "loch-modan", "auto-advance to Loch Modan")
+FG:SetChapter("dun-morogh")
+check(FG.CDB.chapter == "dun-morogh", "viewing a finished chapter does not bounce")
+
+-- database points: an Accept step with no coordinates in the text goes to the quest giver
+FG:SetChapter("dun-morogh")
+wipe(FG.CDB.done)
+for _, st in ipairs(FG:Chapter().steps) do if st.index < FG.stepById["dm039"].index then FG.CDB.done[st.id] = true end end
+FG:Refresh()
+check(FG:CurrentStep().id == "dm039", "current dm039 (A: Secure the Mountain, no coords)")
+check(lastWaypoint and lastWaypoint.m == 1426 and math.abs(lastWaypoint.x - 0.467) < 0.01, "waypoint on Senir Whitebeard from QuestieDB")
+-- Do step with objective spawns: nearest point to the player
+for _, st in ipairs(FG:Chapter().steps) do if st.index < FG.stepById["dm062"].index then FG.CDB.done[st.id] = true end end
+FG:Refresh()
+local pts = FG:StepPoints(FG.stepById["dm062"])
+check(pts and #pts > 1, "C step has several objective points")
+-- TomTom: markers for every point, arrow on the nearest
+local added = {}
+TomTom = { AddWaypoint = function(_, m, x, y, o) added[#added + 1] = { m, x, y, o.crazy } return #added end,
+           RemoveWaypoint = function() end }
+FG:ClearWaypoint(); FG.lastCurrent = nil; FG:Refresh()
+local crazy = 0
+for _, a in ipairs(added) do if a[4] then crazy = crazy + 1 end end
+check(#added == math.min(#pts, FG.MAX_MARKERS) and crazy == 1,
+    string.format("TomTom gets the %d nearest of %d points and one arrow", #added, #pts))
+TomTom = nil
+FG:ClearWaypoint()
+
+-- waypoint on another zone
+FG:SetChapter("hall-of-thanes")
+local ht013 = FG.stepById["ht013"]
+FG.CDB.wp = "auto"
+check(FG:SetWaypoint(ht013, 1, true) and lastWaypoint.m == 1455, "waypoint in Ironforge resolves to 1455")
+
+-- exports
+local ids = FG:ExportIds()
+check(ids:find("dm008:coldridge%-valley%-mail%-delivery = 9006") ~= nil, "export lists learned IDs")
+check(ids:find("%[fix%]") ~= nil and ids:find("%[db%]") ~= nil, "export marks sources")
+check(ids:find("%? 9999") ~= nil, "export lists unmatched quests")
+local log = FG:ExportLog(50)
+check(log:find("Sten Stoutarm") ~= nil, "log export has NPC names")
+
+-- slash commands
+SlashCmdList.STEPWISE("goto westfall")
+check(FG.CDB.chapter == "westfall", "/fg goto")
+SlashCmdList.STEPWISE("wp off")
+check(FG.CDB.wp == "off", "/fg wp off")
+SlashCmdList.STEPWISE("ids")
+check(StepwiseExport and StepwiseExport.box:GetText():find("9006"), "/fg ids opens the export")
+SlashCmdList.STEPWISE("show")
+check(not StepwiseFrame:IsShown(), "/fg show hides the window when it's shown")
+SlashCmdList.STEPWISE("hide")
+check(not StepwiseFrame:IsShown(), "/fg hide leaves it hidden")
+SlashCmdList.STEPWISE("window")
+check(not StepwiseFrame:IsShown(), "/fg window is gone (help only)")
+
+-- every chapter renders
+SlashCmdList.STEPWISE("show")
+check(StepwiseFrame:IsShown(), "/fg show shows it again")
+for _, cid in ipairs(ns.Data.route) do FG:SetChapter(cid) end
+check(true, "all chapters render")
+realprint("ALL OK (" .. LOCALE .. ")")
+if LOCALE ~= "enUS" then
+    FG:SetChapter("loch-modan")
+    for _, st in ipairs(FG:Chapter().steps) do FG.CDB.done[st.id] = nil end
+    FG:Refresh()
+    realprint("current", FG:CurrentStep().id, FG:CurrentStep().k)
+    local hs = ns.Data.quests["lm002:honor-students"].id
+    accept(hs, "Ehrenschüler")
+    check(FG.keyById[hs] == "lm002:honor-students", "non-English client: database ID matches with no title")
+    local lm002 = FG.stepById["lm002"]
+    if LOCALE == "itIT" then
+        check(FG:StepText(lm002) == lm002.it and lm002.it ~= lm002.en, "Italian client: the guide in Italian")
+    else
+        check(FG:StepText(lm002) == lm002.en, "other clients: the guide in English")
+    end
+    check(FG:StepText(lm002):find("Honor Students") ~= nil, "quest titles stay as the game names them in English")
+    realprint("ALL OK non-English client extra")
+end
+
+-- catching up at level 12: quests already turned in before the addon was installed
+do
+    wipe(FG.CDB.done)
+    local lm = ns.Data.chapters["loch-modan"]
+    -- pretend every quest up to lm024 is done in the game
+    local stop = FG.stepById["lm024"].index
+    for i = 1, stop do
+        local st = lm.steps[i]
+        for _, key in ipairs(st.q or {}) do qdone[FG.idByKey[key]] = true end
+    end
+    FG:SetChapter("loch-modan")
+    local cur = FG:CurrentStep()
+    check(cur.id == "lm004", "catch-up does not skip a flight path you may not have learned (now " .. cur.id .. ")")
+    FG.CDB.done["lm004"] = true
+    FG:Refresh()
+    cur = FG:CurrentStep()
+    check(cur.id == "lm017", "catch-up stops on 'set your hearthstone' when bound elsewhere (now " .. cur.id .. ")")
+    bindLoc = "Stoutlager Inn"
+    FG:Refresh()
+    cur = FG:CurrentStep()
+    check(FG:IsDone(FG.stepById["lm017"]), "lm017 done when the game says Stoutlager Inn")
+    bindLoc = "Thelsamar"
+    check(FG:IsDone(FG.stepById["lm017"]), "lm017 done when the game says Thelsamar")
+    bindLoc = "Some Unknown Inn"
+    FG.DB.bindNames = { lm017 = "Some Unknown Inn" }
+    check(FG:IsDone(FG.stepById["lm017"]), "lm017 done with a name learned at the innkeeper")
+    check(cur.index > stop, "catch-up: Go/Train steps before the last done quest are skipped (now " .. cur.id .. ")")
+    local g = FG.stepById["lm001"]
+    check(FG:IsDone(g), "catch-up: lm001 (Go) counts as done")
+    realprint("ALL OK catch-up")
+end
+
+-- an early Accept far ahead must not skip Go steps
+do
+    wipe(FG.CDB.done)
+    for k in pairs(qdone) do qdone[k] = nil end
+    wipe(FG.CDB.turned)
+    local lm = ns.Data.chapters["loch-modan"]
+    local stop = FG.stepById["lm043"].index
+    for i = 1, stop do
+        local st = lm.steps[i]
+        for _, key in ipairs(st.q or {}) do
+            local id = FG.idByKey[key]
+            if st.k == "T" then
+                qdone[id] = true
+                for j, q in ipairs(qorder) do if q == id then table.remove(qorder, j) break end end
+            elseif st.k == "A" and not qdone[id] and not qlog[id] then
+                qlog[id] = { title = "x", complete = false }; qorder[#qorder + 1] = id
+            end
+        end
+    end
+    -- quests from section 4 already in the log
+    local early = FG.idByKey[FG.stepById["lm058"].q[1]]
+    qlog[early] = { title = "x", complete = false }; qorder[#qorder + 1] = early
+    bindLoc = "Thelsamar"
+    FG.CDB.done["lm004"] = true             -- Thelsamar flight path learned (not caught up any more)
+    FG:SetChapter("loch-modan")
+    check(not FG:IsDone(FG.stepById["lm044"]), "early Accept ahead does not skip 'fly to Ironforge' (lm044)")
+    check(FG:CurrentStep().id == "lm044", "current is lm044 (now " .. FG:CurrentStep().id .. ")")
+    check(FG:IsDone(FG.stepById["lm007"]), "lm007 (first flight) still counts as done")
+    realprint("ALL OK early-accept")
+end
+
+-- "hearth to X" when you are already in X (start of Wetlands II after Duskwood)
+do
+    wipe(FG.CDB.done)
+    FG:SetChapter("wetlands-2")
+    check(FG:CurrentStep().id == "wt001", "Wetlands II starts with wt001")
+    zone, subzone = "Wetlands", "Menethil Harbor"
+    FG.lastCurrent = nil
+    FG:Refresh()
+    check(FG:IsDone(FG.stepById["wt001"]), "wt001 done when already in Menethil Harbor")
+    realprint("ALL OK hearth-arrival")
+end
+
+-- notes: no N rows any more; an "i" on the step opens the note window
+do
+    local hasN = false
+    for _, cid in ipairs(ns.Data.route) do
+        for _, st in ipairs(ns.Data.chapters[cid].steps) do if st.k == "N" then hasN = true end end
+    end
+    check(not hasN, "no N steps left in the data")
+    local st = FG.stepById["lm040"]
+    check(st.notes and st.notes.en[1]:find("Geomancers"), "lm040 carries its note")
+    FG:SetChapter("loch-modan")
+    FG:ToggleNote(st)
+    check(StepwiseNote:IsShown() and StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true),
+        "note window shows the note (in the guide's language)")
+    FG:ToggleNote(st)
+    check(not StepwiseNote:IsShown(), "second click closes it")
+    FG:ShowNote(st)
+    check(StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true), "ShowNote opens it again")
+    realprint("ALL OK notes")
+end
+
+-- quest log check against the route
+do
+    local function clearLog() wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done) end
+    local function has(list, key) for _, e in ipairs(list) do if e.key == key then return true end end return false end
+    clearLog()
+    -- abandon: A Dark Threat Looms (l2010) is held through Loch Modan II, abandoned in Wetlands
+    local threat = FG.idByKey["l2010:a-dark-threat-looms"]
+    qlog[threat] = { title = "A Dark Threat Looms", complete = false }; qorder[#qorder + 1] = threat
+    FG:SetChapter(FG.stepById["l2010"].chapter)
+    check(#FG.issues.abandon == 0, "A Dark Threat Looms not flagged before Wetlands")
+    FG:SetChapter("wetlands")
+    check(has(FG.issues.abandon, "l2010:a-dark-threat-looms"), "A Dark Threat Looms flagged to abandon in Wetlands")
+    check(FG:IssueSummary():find("1 to abandon"), "banner: " .. tostring(FG:IssueSummary()))
+    check(StepwiseFrame.banner:IsShown(), "banner shown in the guide window")
+    -- optional (Skip only) and off-route quests
+    local stash = FG.idByKey["dm133:tundra-macgranns-stolen-stash"]
+    qlog[stash] = { title = "Tundra MacGrann's Stolen Stash", complete = false }; qorder[#qorder + 1] = stash
+    qlog[99999] = { title = "Some Other Quest", complete = false }; qorder[#qorder + 1] = 99999
+    FG:Refresh()
+    check(has(FG.issues.optional, "dm133:tundra-macgranns-stolen-stash"), "Skip-only quest listed as optional")
+    check(#FG.issues.offroute == 1 and FG.issues.offroute[1].id == 99999, "unknown quest listed as off-route")
+    check(#FG.issues.behind == 0, "optional and off-route quests are not 'left behind'")
+    -- turn-in left behind: a Dun Morogh quest still in the log once in Wetlands
+    clearLog()
+    qlog[DO] = { title = "Dwarven Outfitters", complete = true }; qorder[#qorder + 1] = DO
+    FG:SetChapter("wetlands")
+    check(has(FG.issues.behind, "dm001:dwarven-outfitters"), "Dwarven Outfitters left behind")
+    check(not FG:IssueSummary():find("abandon"), "nothing to abandon any more")
+    FG:SetChapter("dun-morogh")
+    check(not has(FG.issues.behind, "dm001:dwarven-outfitters"), "not behind while its Turn in is ahead")
+    -- not picked up: Accept checked by hand, Turn in still ahead in the same chapter
+    clearLog()
+    local pick
+    for _, st in ipairs(ns.Data.chapters["dun-morogh"].steps) do
+        if st.k == "A" and st.q and FG:IsVisible(st) and not pick then
+            local ks = FG.keySteps[st.q[1]]
+            if ks.T[1] and ks.T[1].chapter == "dun-morogh" and ks.T[1].index > st.index + 2 then pick = st end
+        end
+    end
+    for _, st in ipairs(ns.Data.chapters["dun-morogh"].steps) do
+        if st.index <= pick.index then FG.CDB.done[st.id] = true end
+    end
+    FG:Refresh()
+    check(has(FG.issues.notpicked, pick.q[1]), "Accept checked by hand but not taken: " .. pick.id)
+    -- quest log nearly full
+    clearLog()
+    for i = 1, 23 do qlog[90000 + i] = { title = "q" .. i, complete = false }; qorder[#qorder + 1] = 90000 + i end
+    FG:Refresh()
+    check(FG.issues.full and FG:IssueSummary():find("log 23/25"), "quest log 23/25 flagged")
+    clearLog()
+    FG:Refresh()
+    check(FG:IssueSummary() == nil and not StepwiseFrame.banner:IsShown(), "clean log: no banner")
+    -- no departure reminder any more: flight map, hearth cast or arrival with steps still open
+    -- print nothing in red, on screen or in the window
+    local ch, fly = nil, nil
+    for _, cid in ipairs(ns.Data.route) do
+        for _, st in ipairs(ns.Data.chapters[cid].steps) do
+            if not fly and st.k == "G" and st.en:lower():find("fly") and st.index > 4 then ch, fly = cid, st end
+        end
+    end
+    FG:SetChapter(ch)
+    for _, st in ipairs(ns.Data.chapters[ch].steps) do
+        if st.index < fly.index - 3 then FG.CDB.done[st.id] = true end
+    end
+    FG:Refresh()
+    local before, said = #uiErrors, #printed
+    fire("TAXIMAP_OPENED")
+    fire("UNIT_SPELLCAST_START", "player", "cast", 8690)
+    zone, subzone = "Somewhere", "Else"
+    fire("ZONE_CHANGED")
+    zone, subzone = "Dun Morogh", "Coldridge Valley"
+    local red = false
+    for i = said + 1, #printed do if printed[i]:find("still open") then red = true end end
+    check(#uiErrors == before and not red, "steps still open before a flight: no red reminder in chat or on screen")
+    check(FG.WarnDeparture == nil and FG.OnTaxiOpened == nil and FG.OnHearthCast == nil and FG.OnArrival == nil, "departure check removed")
+    check(not (FG:IssueSummary() or ""):find("open"), "no open-steps line in the window")
+    wipe(FG.CDB.done)
+    SlashCmdList.STEPWISE("check")
+    check(StepwiseNote:IsShown() and StepwiseNote.title:GetText() == "Quest log check", "/fg check opens the report")
+    wipe(FG.CDB.done)
+    realprint("ALL OK quest-log-check")
+end
+
+-- QuestieDB first; the game's quest POI only where QuestieDB has nothing
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.wp = "auto"
+    FG:SetChapter("dun-morogh")
+    local st = FG.stepById["dm062"]          -- C step without coordinates in the text
+    local key = st.q[1]
+    local id = FG.idByKey[key]
+    qlog[id] = { title = "x", complete = false }; qorder[#qorder + 1] = id
+    questPOIs[1426] = { { questID = id, x = 0.412, y = 0.355 } }
+    local p, src = FG:StepPoints(st)
+    check(src == "db" and #p > FG.MAX_MARKERS, string.format("Do step: all %d QuestieDB spawns, even with a game POI", #p))
+    -- nearest subset
+    local near = FG:NearestPoints(p, FG.MAX_MARKERS)
+    local function d(q) return (q[1] - 29.9) ^ 2 + (q[2] - 71.2) ^ 2 end
+    local worstNear = 0
+    for _, q in ipairs(near) do if q[3] == 1426 then worstNear = math.max(worstNear, d(q)) end end
+    local closerLeft = 0
+    local inNear = {}
+    for _, q in ipairs(near) do inNear[q] = true end
+    for _, q in ipairs(p) do if q[3] == 1426 and not inNear[q] and d(q) < worstNear then closerLeft = closerLeft + 1 end end
+    check(#near == FG.MAX_MARKERS and closerLeft == 0, "the markers are the nearest spawns to the player")
+    -- a quest without QuestieDB objective points: the game's POI fills the gap
+    local saved = ns.Data.quests[key].o
+    ns.Data.quests[key].o = nil
+    p, src = FG:StepPoints(st)
+    check(src == "game" and p[1][1] == 41.2 and p[1][3] == 1426, "no QuestieDB points: the game's POI")
+    questPOIs[1426] = nil
+    nextWaypoint[id] = { 1455, 0.3, 0.4 }
+    p, src = FG:StepPoints(st)
+    check(src == "game" and p[1][3] == 1455, "no QuestieDB points, objective in another zone: the game's next waypoint")
+    nextWaypoint[id] = nil
+    ns.Data.quests[key].o = saved
+    -- one waypoint on the nearest spawn; it moves on only once that spawn is cleared
+    questPOIs[1426] = nil
+    for _, s2 in ipairs(FG:Chapter().steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    local live, seq, added, opts = {}, 0, {}, nil
+    TomTom = {
+        AddWaypoint = function(_, m, x, y, o) seq = seq + 1; live[seq] = { m, x, y }; added[#added + 1] = { x, y }; opts = o return seq end,
+        RemoveWaypoint = function(_, uid) live[uid] = nil end,
+        IsValidWaypoint = function(_, uid) return live[uid] ~= nil end,
+    }
+    FG:ClearWaypoint(); FG.lastCurrent = nil; FG:Refresh()
+    local n = 0
+    for _ in pairs(live) do n = n + 1 end
+    check(FG:CurrentStep() == st and n == 1, "a single TomTom waypoint")
+    check(opts.cleardistance == 0, "TomTom doesn't drop it on arrival")
+    local first = added[#added]
+    local nearest = FG:NearestPoints(FG:StepPoints(st), 1)[1]
+    check(math.abs(first[1] - nearest[1] / 100) < 1e-9 and math.abs(first[2] - nearest[2] / 100) < 1e-9,
+        "on the nearest spawn")
+    FG:TickWaypoint()
+    check(#added == 1, "no churn while you walk towards it")
+    -- walk to the spawn, kill and loot
+    local px, py = nearest[1], nearest[2]
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return px / 100, py / 100 end } end
+    FG:TickWaypoint()
+    check(#added == 1, "arriving is not enough: the arrow stays until you clear the spawn")
+    fire("LOOT_OPENED")
+    local second = added[#added]
+    check(#added == 2 and (second[1] ~= first[1] or second[2] ~= first[2]), "looted: the arrow goes to the next spawn")
+    check(FG:IsVisited(nearest), "the cleared spawn is skipped")
+    -- objective progress clears the spawn you're at
+    local target = FG:NearestPoints(FG:StepPoints(st), 1)[1]
+    px, py = target[1], target[2]
+    local fulfilled = 0
+    C_QuestLog.GetQuestObjectives = function(qid) if qid == id then return { { numFulfilled = fulfilled, numRequired = 10 } } end end
+    fire("QUEST_LOG_UPDATE")
+    for _ = 1, 100 do GetTime() end           -- a few seconds after the loot
+    fulfilled = 1
+    fire("QUEST_LOG_UPDATE")
+    check(FG:IsVisited(target) and #added == 3, "objective +1 at a spawn: cleared, arrow to the next")
+    -- loot and objective +1 from the same kill clear one spawn, not two
+    target = FG:NearestPoints(FG:StepPoints(st), 1)[1]
+    px, py = target[1], target[2]
+    for _ = 1, 100 do GetTime() end
+    local before = 0
+    for _ in pairs(FG.visited) do before = before + 1 end
+    fire("LOOT_OPENED")
+    fulfilled = 2
+    fire("QUEST_LOG_UPDATE")
+    local after = 0
+    for _ in pairs(FG.visited) do after = after + 1 end
+    check(after == before + 1, "loot + objective from one kill: one spawn cleared")
+    for _ = 1, 100 do GetTime() end
+    -- an empty spawn: 2.5 minutes there with nothing to clear
+    target = FG:NearestPoints(FG:StepPoints(st), 1)[1]
+    px, py = target[1], target[2]
+    for _ = 1, 4000 do FG:TickWaypoint() end   -- GetTime moves 0.05 s per call in the mock
+    check(FG:IsVisited(target), "a spawn with nothing to clear is skipped after a while")
+    -- TomTom waypoint removed by hand or by another addon: set again
+    live = {}
+    FG:TickWaypoint()
+    n = 0
+    for _ in pairs(live) do n = n + 1 end
+    check(n == 1, "waypoint set again if it disappears")
+    C_QuestLog.GetQuestObjectives = nil
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.299, 0.712 end } end
+    FG.lastCurrent = "x"; FG:Refresh()
+    check(FG.visited == nil, "cleared spawns reset when the step changes")
+    TomTom = nil
+    FG:ClearWaypoint()
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK points")
+end
+
+-- quest IDs checked with the server
+do
+    for key, id in pairs(FG.idByKey) do serverTitles[id] = FG.titleByKey[key] end
+    local wrongKey, goneKey = "dm001:dwarven-outfitters", "dm005:hallowed-memorandum"
+    serverTitles[FG.idByKey[wrongKey]] = "Something Else"
+    serverTitles[FG.idByKey[goneKey]] = nil
+    wipe(requestTimes)
+    SlashCmdList.STEPWISE("verify")
+    flush()
+    local v = FG.verify
+    local minGap = math.huge
+    for i = 2, #requestTimes do minGap = math.min(minGap, requestTimes[i] - requestTimes[i - 1]) end
+    check(#requestTimes == #v.list and minGap >= FG.VERIFY_DELAY - 1e-9,
+        string.format("one request per ID, at least %.2f s apart (min %.2f)", FG.VERIFY_DELAY, minGap))
+    check(v and not v.running and v.done == #v.list, string.format("verify finished: %d IDs", v and #v.list or 0))
+    if LOCALE == "enUS" then
+        check(v.count.mismatch == 1 and v.count.missing == 1 and v.count.ok == #v.list - 2,
+            string.format("ok %d, wrong %d, missing %d", v.count.ok, v.count.mismatch, v.count.missing))
+        local rep = StepwiseExport and StepwiseExport.box:GetText() or ""
+        check(rep:find("Something Else") and rep:find("Hallowed Memorandum"), "report lists both problems")
+    else
+        check(v.count.missing == 1 and v.count.localized == #v.list - 1, "non-English client: only unknown IDs flagged")
+    end
+    check(#FG.DB.verify.problems == (LOCALE == "enUS" and 2 or 1), "result kept in SavedVariables")
+    -- no answer from the server: timeout
+    serverAnswer = false
+    wipe(serverLoaded)
+    SlashCmdList.STEPWISE("verify")
+    flush()
+    check(not FG.verify.running and FG.verify.count.missing == #FG.verify.list, "no answer: every ID times out as unknown")
+    serverAnswer = true
+    realprint("ALL OK verify")
+end
+
+-- Go to a dungeon, Go by coordinates, boss kills
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local function upTo(id)
+        local st = FG.stepById[id]
+        FG:SetChapter(st.chapter)
+        for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+        FG:Refresh()
+        return st
+    end
+    -- ht014: the Hall of Thanes entrance, done when you enter the instance
+    local st = upTo("ht014")
+    check(FG:CurrentStep() == st and st.inst, "current is ht014 (Go to the dungeon entrance)")
+    zone, subzone = "Ironforge", "The Great Forge"
+    fire("ZONE_CHANGED")
+    check(not FG:IsDone(st), "not done in the Great Forge")
+    inInstanceNow = true
+    zone, subzone = "Hall of Thanes", ""
+    fire("PLAYER_ENTERING_WORLD")
+    check(FG:IsDone(st), "done on entering the instance")
+    inInstanceNow = false
+    -- lm018: no place name and no coordinates: done at the next step's NPC (lm019, the tower)
+    st = upTo("lm018")
+    check(FG:CurrentStep() == st and not st.dest and not st.c, "current is lm018 (Go with no place)")
+    local c = FG.stepById["lm019"].c[1]
+    local mapOf = FG:MapIdFor(c[3])
+    C_Map.GetBestMapForUnit = function() return mapOf end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 5) / 100, c[2] / 100 end } end
+    FG:TickWaypoint()
+    check(not FG:IsDone(st), "not done 5 units away")
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 0.5) / 100, c[2] / 100 end } end
+    FG:TickWaypoint()
+    check(FG:IsDone(st), "done at the tower")
+    -- a Go step with its own coordinates: ht014 is also done at the entrance
+    st = upTo("ht014")
+    c = st.c[1]
+    mapOf = FG:MapIdFor(c[3])
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return c[1] / 100, c[2] / 100 end } end
+    FG:TickWaypoint()
+    check(FG:IsDone(st), "ht014 done at the entrance coordinates too")
+    C_Map.GetBestMapForUnit = function() return 1426 end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.299, 0.712 end } end
+    -- wf004: "... then west into Westfall": done on arrival in Westfall
+    st = upTo("wf004")
+    check(st.dest == "Westfall", "wf004 goes to Westfall")
+    zone, subzone = "Westfall", ""
+    fire("ZONE_CHANGED_NEW_AREA")
+    check(FG:IsDone(st), "wf004 done in Westfall")
+    -- bosses with no quest
+    st = upTo("ht022")
+    check(st.kill and st.kill[1] == "Magmatus", "ht022 knows its boss")
+    fire("ENCOUNTER_END", 3001, "Dark Iron Overseer", 1, 5, 1)
+    check(not FG:IsDone(st), "another boss doesn't check it")
+    fire("ENCOUNTER_END", 3002, "Magmatus", 1, 5, 0)
+    check(not FG:IsDone(st), "a wipe doesn't check it")
+    fire("ENCOUNTER_END", 3002, "Magmatus", 1, 5, 1)
+    check(FG:IsDone(st), "Magmatus killed: ht022 done")
+    st = FG.stepById["ht023"]
+    targetName, targetDead = "Plunder", false
+    fire("PLAYER_REGEN_ENABLED")
+    check(not FG:IsDone(st), "Plunder alive: not done")
+    targetDead = true
+    fire("PLAYER_REGEN_ENABLED")
+    check(FG:IsDone(st), "Plunder dead in your target after the fight: ht023 done")
+    targetName, targetDead = nil, false
+    zone, subzone = "Dun Morogh", "Coldridge Valley"
+    wipe(FG.CDB.done)
+    realprint("ALL OK go-and-kill")
+end
+
+-- Flight paths: learned at the flight master even when the step isn't the current one
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    ERR_NEWTAXIPATH = "New flight path discovered!"
+    local taxiNodes = {}
+    function GetTaxiMapID() return 1415 end
+    C_TaxiMap = { GetAllTaxiNodes = function() return taxiNodes end }
+    local wf = FG.stepById["wf011"]
+    check(FG:FlightPlace(wf) == "Sentinel Hill" and FG:FlightNpc(wf) == "Thor", "wf011: Sentinel Hill, Thor")
+    check(FG:FlightPlace(FG.stepById["dm100"]) == "Ironforge", "dm100: place from its coordinates (Ironforge)")
+    check(FG:FlightNpc(FG.stepById["wf061"]) == "Dungar Longdrink", "wf061: NPC name stops at the comma")
+    -- current step is wf009 (two steps before): the old code checked only the current step
+    FG:SetChapter(wf.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[wf.chapter].steps) do if s2.index < wf.index - 2 then FG.CDB.done[s2.id] = true end end
+    FG:Refresh()
+    check(FG:CurrentStep() ~= wf, "wf011 is not the current step")
+    local c = wf.c[1]
+    local mapOf = FG:MapIdFor(c[3])
+    C_Map.GetBestMapForUnit = function() return mapOf end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 10) / 100, c[2] / 100 end } end
+    fire("UI_INFO_MESSAGE", 0, "Quest accepted")
+    check(not FG:IsDone(wf), "other messages: not done")
+    fire("UI_INFO_MESSAGE", 0, ERR_NEWTAXIPATH)
+    check(not FG:IsDone(wf), "learned a path 10 units away (another flight master): not done")
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 1) / 100, (c[2] - 1) / 100 end } end
+    fire("UI_INFO_MESSAGE", 0, ERR_NEWTAXIPATH)
+    check(FG:IsDone(wf), "learned next to Thor: wf011 done")
+    -- by NPC name when the position is off
+    FG.CDB.done = {}
+    FG:Refresh()
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 10) / 100, c[2] / 100 end } end
+    npcName = "Thor"
+    fire("TAXIMAP_OPENED")
+    check(FG:IsDone(wf), "flight map opened by Thor: wf011 done")
+    npcName = nil
+    -- a step behind you, fixed the next time you open any flight map
+    FG.CDB.done = {}
+    FG:Refresh()
+    C_Map.GetBestMapForUnit = function() return 1426 end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.299, 0.712 end } end
+    -- the flight map lists every node of the continent: state 0 current, 1 reachable, 2 not discovered
+    taxiNodes = { { name = "Ironforge, Dun Morogh", state = 0 }, { name = "Sentinel Hill, Westfall", state = 1 },
+                  { name = "Thelsamar, Loch Modan", state = 2 }, { name = "Aerie Peak, The Hinterlands", state = 2 } }
+    fire("TAXIMAP_OPENED")
+    check(FG:IsDone(wf) and FG:IsDone(FG.stepById["dm100"]), "known nodes in the flight map: wf011 and dm100 done")
+    check(not FG:IsDone(FG.stepById["lm004"]), "Thelsamar listed but not discovered: lm004 still open")
+    check(not FG:IsDone(FG.stepById["hi002"]), "Aerie Peak listed but not discovered: hi002 still open")
+    -- a node without a state says nothing
+    FG.CDB.done = {}
+    taxiNodes = { { name = "Aerie Peak, The Hinterlands" } }
+    fire("TAXIMAP_OPENED")
+    check(not FG:IsDone(FG.stepById["hi002"]), "node without state: hi002 still open")
+    -- checks saved by older versions are reviewed by the next flight map that lists the place
+    FG.CDB.done = { hi002 = true, wf011 = true, lm004 = true, fw048 = true }
+    FG.CDB.flightReview, FG.CDB.flightCheck = nil, nil
+    FG:MarkFlightChecksForReview()
+    check(FG.CDB.flightCheck.hi002 and FG.CDB.flightCheck.wf011, "old flight checks put up for review")
+    taxiNodes = { { name = "Ironforge, Dun Morogh", state = 0 }, { name = "Sentinel Hill, Westfall", state = 1 },
+                  { name = "Thelsamar, Loch Modan", state = 1 }, { name = "Aerie Peak, The Hinterlands", state = 2 } }
+    printed = {}
+    fire("TAXIMAP_OPENED")
+    check(not FG:IsDone(FG.stepById["hi002"]) and FG.CDB.done.hi002 == nil, "Aerie Peak not discovered: old check removed")
+    check(FG:IsDone(wf) and FG:IsDone(FG.stepById["lm004"]), "Sentinel Hill and Thelsamar known: kept")
+    check(FG.CDB.done.fw048 == true and FG.CDB.flightCheck.fw048, "Everlook, not on this map (other continent): kept until a map lists it")
+    local told = false
+    for _, l in ipairs(printed) do if l:find("not learned") then told = true end end
+    check(not told, "nothing said in chat: the step just shows unchecked")
+    FG.CDB.flightReview, FG.CDB.flightCheck = nil, nil
+    -- a step forced to 'not done' by hand stays so
+    FG.CDB.done = { wf011 = false }
+    fire("TAXIMAP_OPENED")
+    check(not FG:IsDone(wf), "manual 'not done' wins")
+    FG.CDB.done = {}
+    taxiNodes = {}
+    C_TaxiMap = nil
+    GetTaxiMapID = nil
+    realprint("ALL OK flight paths")
+end
+
+-- One quest, two Do steps: each checks off on its own objective (The State of the Mines)
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local key = "wf039:the-state-of-the-mines"
+    local q = ns.Data.quests[key]
+    local id = q.id
+    local miners, diggers = FG.stepById["wf041"], FG.stepById["wf040"]
+    check(q.on and q.on[1] == "Kobold Digger" and q.on[2] == "Riverpaw Miner", "objectives known: Kobold Digger, Riverpaw Miner")
+    check(miners.obj[key][1] == 2 and diggers.obj[key][1] == 1, "wf041 = Riverpaw Miners, wf040 = Kobold Diggers")
+    check(miners.index < diggers.index, "the guide now does the miners first")
+    FG:SetChapter(miners.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[miners.chapter].steps) do if s2.index < miners.index then FG.CDB.done[s2.id] = true end end
+    qlog[id] = { title = q.title, complete = false }; qorder[#qorder + 1] = id
+    local dig, min = 0, 0
+    local en = LOCALE == "enUS"
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= id then return nil end
+        return {
+            { text = (en and "Kobold Digger slain" or "Koboldbuddler getötet") .. ": " .. dig .. "/4", numFulfilled = dig, numRequired = 4, finished = dig >= 4 },
+            { text = (en and "Riverpaw Miner slain" or "Bergmann der Flusspfoten getötet") .. ": " .. min .. "/6", numFulfilled = min, numRequired = 6, finished = min >= 6 },
+        }
+    end
+    FG:Refresh()
+    check(FG:CurrentStep() == miners, "current is wf041 (miners)")
+    dig = 4
+    fire("QUEST_LOG_UPDATE")
+    check(FG:IsDone(diggers) and FG:CurrentStep() == miners, "4 diggers killed first: wf040 done, still on the miners")
+    dig, min = 0, 6
+    FG.CDB.done[diggers.id] = nil
+    fire("QUEST_LOG_UPDATE")
+    check(FG:IsDone(miners) and not FG:IsDone(diggers), "6 miners: wf041 done, wf040 still open")
+    -- the whole-quest steps are unchanged
+    check(not FG:IsDone(FG.stepById["wf046"]), "turn-in not done")
+    -- points: a Do step about one objective only gets that objective's spawns
+    local saved = diggers.c
+    diggers.c = nil
+    local pts = FG:StepPoints(diggers)
+    local only1 = true
+    for _, p in ipairs(pts) do if p[4] ~= 1 then only1 = false end end
+    check(#pts > 0 and only1, string.format("wf040 without text coordinates: %d Kobold Digger spawns only", #pts))
+    diggers.c = saved
+    -- Redridge Goulash: rr025 covers snouts and spider meat; once the snouts are done only the spiders are left
+    local gk = "rr014:redridge-goulash"
+    local gq = ns.Data.quests[gk]
+    local gs = FG.stepById["rr025"]
+    local snout, condor, spider = 0, 0, 0
+    qlog[gq.id] = { title = gq.title, complete = false }; qorder[#qorder + 1] = gq.id
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= gq.id then return nil end
+        return {
+            { text = "Great Goretusk Snout: " .. snout .. "/5", numFulfilled = snout, numRequired = 5, finished = snout >= 5 },
+            { text = "Tough Condor Meat: " .. condor .. "/5", numFulfilled = condor, numRequired = 5, finished = condor >= 5 },
+            { text = "Crisp Spider Meat: " .. spider .. "/5", numFulfilled = spider, numRequired = 5, finished = spider >= 5 },
+        }
+    end
+    local saved2 = gs.c
+    gs.c = nil
+    local function kinds(p)
+        local k = {}
+        for _, x in ipairs(p) do k[x[4]] = true end
+        return k
+    end
+    local k = kinds(FG:StepPoints(gs))
+    check(k[1] and k[4] and not k[2], "rr025: snout and spider spawns, no condors (masks 1 and 4)")
+    snout = 5
+    k = kinds(FG:StepPoints(gs))
+    check(k[4] and not k[1] and not k[2], "snouts done: only spider spawns")
+    check(not FG:IsDone(gs), "rr025 not done with only the snouts")
+    spider = 5
+    check(FG:IsDone(gs) and not FG:IsDone(FG.stepById["rr034"]), "snouts and spiders: rr025 done, rr034 (condors) still open")
+    gs.c = saved2
+    C_QuestLog.GetQuestObjectives = nil
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK split objectives")
+end
+
+-- Written coordinates of a Do step with several objectives: left once their objectives are done
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local st = FG.stepById["lm028"]          -- Thelsamar Blood Sausages @(27.7,25.3): boars and bears there
+    local key = st.ck
+    local q = ns.Data.quests[key]
+    check(key == "lm016:thelsamar-blood-sausages" and st.c[1][4] == 3, "lm028: the written spot is for intestines and bear meat (mask 3)")
+    check(q.ot[1] == "item" and q.oi[3] and q.oi[3] > 0, "objective types and item IDs in Data.lua")
+    qlog[q.id] = { title = q.title, complete = false }; qorder[#qorder + 1] = q.id
+    local have = { 0, 0, 0 }
+    local en = LOCALE == "enUS"
+    local names = en and { "Boar Intestines", "Bear Meat", "Spider Ichor" } or { "Eberdärme", "Bärenfleisch", "Spinnensekret" }
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= q.id then return nil end
+        local out = {}
+        for i = 1, 3 do out[i] = { text = names[i] .. ": " .. have[i] .. "/3", type = "item", numFulfilled = have[i], numRequired = 3, finished = have[i] >= 3 } end
+        return out
+    end
+    local p, src = FG:StepPoints(st)
+    check(src == "text" and p[1][1] == 27.7, "nothing done: the written spot")
+    have[1] = 3
+    p, src = FG:StepPoints(st)
+    check(src == "text", "intestines done, bear meat still open: still the written spot")
+    have[2] = 3
+    p, src = FG:StepPoints(st)
+    local allIchor = #p > 0
+    for _, x in ipairs(p) do if not FG.hasBit(x[4], 3) then allIchor = false end end
+    check(src == "db" and allIchor, string.format("intestines and meat done: %d Spider Ichor spawns, not the written spot", #p))
+    -- non-English client, item objectives listed in another order: found by the item's name
+    if not en then
+        names = { "Spinnensekret", "Eberdärme", "Bärenfleisch" }
+        local itemNames = { [q.oi[1]] = "Eberdärme", [q.oi[2]] = "Bärenfleisch", [q.oi[3]] = "Spinnensekret" }
+        C_Item = { GetItemNameByID = function(id) return itemNames[id] end }
+        have = { 0, 3, 3 }   -- game order: ichor 0, intestines 3, meat 3
+        check(FG:ObjectiveDone(key, 1) == true and FG:ObjectiveDone(key, 3) == false, "localized item names: right objective whatever the order")
+        C_Item = nil
+    end
+    -- the same mob drops two objectives (Crocolisk Meat and Skin): its spawns carry both bits
+    local cq = ns.Data.quests["lm058:crocolisk-hunting"]
+    check(cq.o[1][4] == 3, "Crocolisk spawns count for both objectives (mask 3)")
+    -- "Black Ravager" vs "Young Black Ravager": the longest name wins
+    local ik = "dw035:iras-dagger"
+    local iq = ns.Data.quests[ik]
+    qlog[iq.id] = { title = iq.title, complete = false }; qorder[#qorder + 1] = iq.id
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= iq.id then return nil end
+        return { { text = "Young Black Ravager slain: 0/1", type = "monster", numFulfilled = 0, numRequired = 1 },
+                 { text = "Black Ravager slain: 1/1", type = "monster", numFulfilled = 1, numRequired = 1 } }
+    end
+    if en then
+        check(FG:ObjectiveDone(ik, 1) == false and FG:ObjectiveDone(ik, 2) == true, "Black Ravager is not Young Black Ravager")
+    end
+    C_QuestLog.GetQuestObjectives = nil
+    wipe(qlog) wipe(qorder)
+    realprint("ALL OK written spots")
+end
+
+-- Wetlands I: the flight path step is not skipped by quests turned in after it; the waypoint
+-- comes back when the next step is at the same NPC and the old one was dropped
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local fp = FG.stepById["wl011"]
+    check(FG:FlightNpc(fp) == "Shellei Brondir", "wl011 names its flight master")
+    local ch = ns.Data.chapters[fp.chapter]
+    for _, st in ipairs(ch.steps) do
+        if st.index > fp.index and st.index < fp.index + 25 then
+            for _, key in ipairs(st.q or {}) do qdone[FG.idByKey[key]] = true end
+        end
+    end
+    FG:SetChapter(fp.chapter)
+    check(not FG:IsDone(fp), "wl011 stays open after later turn-ins")
+    check(FG:IsDone(FG.stepById["wl010"]) or FG.stepById["wl010"].q, "a Go step before it is still caught up")
+    wipe(qdone)
+    -- Daily Delivery: two Accept steps for the same quest share its state
+    local a1, a2 = FG.stepById["wl058"], FG.stepById["wl061"]
+    check(FG.idByKey[a1.q[1]] == 469 and FG.idByKey[a2.q[1]] == 469, "wl058 and wl061 are both Daily Delivery (469)")
+    qlog[469] = { title = "Daily Delivery", complete = false }; qorder[#qorder + 1] = 469
+    check(FG:IsDone(a1) and FG:IsDone(a2), "taken on the way in: the second chance is done too")
+    wipe(qlog) wipe(qorder)
+    -- same point for two steps in a row, TomTom dropped the waypoint: set again on the step change
+    local live, seq = {}, 0
+    TomTom = {
+        AddWaypoint = function(_, m, x, y, o) seq = seq + 1; live[seq] = true return seq end,
+        RemoveWaypoint = function(_, uid) live[uid] = nil end,
+        IsValidWaypoint = function(_, uid) return live[uid] ~= nil end,
+    }
+    FG.CDB.wp = "auto"
+    local tp = FG.stepById["wl049"]
+    for _, st in ipairs(ch.steps) do if st.index < tp.index then FG.CDB.done[st.id] = true end end
+    FG:ClearWaypoint(); FG.lastCurrent = nil; FG:Refresh()
+    check(FG:CurrentStep() == tp and next(live) ~= nil, "waypoint on Rethiel for wl049")
+    live = {}                                   -- TomTom cleared it on arrival
+    FG.CDB.done[tp.id] = true
+    FG:Refresh()
+    check(FG:CurrentStep().id == "wl050" and next(live) ~= nil, "wl050 at the same spot: waypoint set again")
+    TomTom = nil
+    FG:ClearWaypoint()
+    wipe(FG.CDB.done)
+    realprint("ALL OK wetlands fixes")
+end
+
+-- Warrior support: the class comes from the character, steps and notes follow it
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race or "Gnome", race or "Gnome" end
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local function has(t, x) for _, v in ipairs(t or {}) do if v == x then return true end end return false end
+    check(has(ns.Data.races.priest, "gnome") and has(ns.Data.races.warrior, "dwarf"), "data: Gnome Priest, Dwarf Warrior")
+    login("Warrior", "WARRIOR", "Dwarf")
+    check(FG.classToken == "warrior" and FG.raceToken == "dwarf", "class and race read from the character: dwarf warrior")
+    check(not said("written for") and not said("no steps written"), "dwarf warrior: no warning at login")
+    check(not FG:IsVisible(FG.stepById["dm005"]) and FG:IsVisible(FG.stepById["dm141"]), "warrior: Simple Rune, not Hallowed Memorandum")
+    check(ns.Data.quests["dm141:simple-rune"].id == 3106 and ns.Data.quests["dm146:muren-stormpike"].id == 1679,
+        "warrior quests matched to the dwarf warrior IDs (3106, 1679)")
+    FG:SetChapter("dun-morogh")
+    for _, st in ipairs(FG:Chapter().steps) do if st.index < FG.stepById["dm005"].index then FG.CDB.done[st.id] = true end end
+    FG:Refresh()
+    check(FG:CurrentStep().id == "dm141", "warrior: the current step skips the priest step (now " .. FG:CurrentStep().id .. ")")
+    -- a step with a priest note and a warrior note: each class reads its own
+    local both
+    for _, cid in ipairs(ns.Data.route) do
+        for _, st in ipairs(ns.Data.chapters[cid].steps) do
+            local f = st.notes and st.notes.f
+            if f and not st.f then
+                local p, w = false, false
+                for _, x in ipairs(f) do if x and x.class == "priest" then p = true end if x and x.class == "warrior" then w = true end end
+                if p and w and not both then both = st end
+            end
+        end
+    end
+    check(both ~= nil, "a step with one note per class: " .. (both and both.id or "none"))
+    local wn = table.concat(FG:StepNotes(both), " ")
+    check(not wn:find("Priest") or wn:find("Warrior"), "warrior sees the warrior note")
+    local wcount = #FG:StepNotes(both)
+    -- the warrior-only note of Vejrek sits on a warrior step
+    local vej = FG.stepById["dm150"]
+    check(FG:StepNotes(vej) and FG:StepNotes(vej)[1]:find("Vejrek"), "dm150 carries the Vejrek note")
+    -- back on the priest: same data, other steps and notes
+    login("Priest", "PRIEST", "Gnome")
+    check(not said("written for"), "gnome priest: no warning at login")
+    check(FG.classToken == "priest" and FG:IsVisible(FG.stepById["dm005"]) and not FG:IsVisible(FG.stepById["dm141"]), "priest again: Hallowed Memorandum")
+    check(not FG:IsVisible(FG.stepById["dm150"]), "priest doesn't see Vejrek")
+    local pn = FG:StepNotes(both)
+    check(pn and #pn == wcount and table.concat(pn, " ") ~= wn, "priest reads the priest note on the same step")
+    -- a class the guide isn't written for: told at login
+    login("Monk", "MONK")
+    local told = false
+    for _, l in ipairs(printed) do if l:find("no steps written for your class") then told = true end end
+    check(told and not FG:IsVisible(FG.stepById["dm005"]) and not FG:IsVisible(FG.stepById["dm141"]), "monk: warned, no class steps")
+    -- a gnome warrior is one of the guide's pairs now: no warning
+    login("Warrior", "WARRIOR", "Gnome")
+    check(not said("written for") and not FG:IsVisible(FG.stepById["dm141"]) and FG:IsVisible(FG.stepById["dm172"]), "gnome warrior: no warning, Simple Memorandum, not the dwarf's Simple Rune")
+    -- a race the guide doesn't pair with the class: class steps still shown, told
+    login("Paladin", "PALADIN", "Gnome")
+    check(said("written for a Human/Dwarf Paladin"), "gnome paladin: warned (Human/Dwarf Paladin)")
+    login("Priest", "PRIEST", "Gnome")
+    wipe(FG.CDB.done)
+    realprint("ALL OK warrior")
+end
+
+-- 2026-11-20 guide: chapters to 40, Go / hearth targets read from the text
+do
+    local D = ns.Data
+    check(#D.route >= 19 and D.chapters["stranglethorn-3"] ~= nil, "route goes at least to Stranglethorn III")
+    check(FG.stepById["dm044"].bind[1] == "Kharanos" and FG.stepById["dm151"].dest == "Kharanos", "\"Kharanos if your hearthstone is ready\" -> Kharanos")
+    check(FG.stepById["dw001"].dest == "Darkshire" and FG.stepById["hb008"].dest == "Southshore", "Go: last place named (Darkshire), first sentence only (Southshore)")
+    check(FG.stepById["ar028"].dest == "Refuge Pointe", "into Arathi Highlands and on to Refuge Pointe -> Refuge Pointe")
+    check(FG.stepById["hb037"].inst and FG.stepById["s3015"].inst, "City of Dalaran and The Drowned City: done on entering the instance")
+    check(FG.stepById["ar007"].c[1][3] == "Hillsbrad Foothills", "ar007: the Southshore inn is in Hillsbrad, not Arathi")
+    local bb = FG.stepById["s1029"]
+    bindLoc = "The Salty Sailor Tavern"
+    check(FG:BindDone(bb), "Booty Bay hearth: the tavern's name counts")
+    bindLoc = "Coldridge Valley"
+    check(D.quests["s3048:an-acquaintance-in-southshore"].id == 95786 and D.quests["s1017:kurzens-mystery"].id == 207, "quests new in Forever: QuestieDB (Dec 9) has An Acquaintance in Southshore (95786)")
+    -- 2026-11-20b: "G: go to Howin Kindfeather @(49.4,42.1)": an NPC, not a place: done at the coordinates
+    local hw = FG.stepById["wt023"]
+    check(hw.k == "G" and hw.dest == nil and hw.c and hw.c[1][1] == 49.4, "wt023: Go to an NPC has no place name, only its coordinates")
+    check(#FG.stepById["wt005"].q == 2, "wt005: This Land Was Their Land no longer taken")
+    realprint("ALL OK 2026-11-20 guide")
+end
+
+-- "hearth to X" counts only once the step before it is done (not caught up by later turn-ins,
+-- not by a hearth used earlier)
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local hs, prev = FG.stepById["wt044"], FG.stepById["wt043"]
+    check(hs.k == "H" and not hs.set and FG:PrevStep(hs) == prev and prev.k == "A", "wt044 hearth, wt043 Accept before it")
+    local skip = {}
+    for _, key in ipairs(prev.q) do skip[FG.idByKey[key]] = true end
+    local ch = ns.Data.chapters[hs.chapter]
+    for _, st in ipairs(ch.steps) do
+        for _, key in ipairs(st.q or {}) do
+            local id = FG.idByKey[key]
+            if id and not skip[id] then qdone[id] = true end
+        end
+    end
+    FG:SetChapter(hs.chapter)
+    check(FG:Frontier(ch) > hs.index, "quests after the hearth turned in: the catch-up passes it")
+    check(not FG:IsDone(prev) and not FG:IsDone(hs), "wt043 not taken: wt044 stays open")
+    check(FG:CurrentStep() == prev, "current is wt043")
+    fire("UNIT_SPELLCAST_SUCCEEDED", "player", "cast", 8690)
+    check(not FG:IsDone(hs), "hearth used with wt043 still open: wt044 not checked")
+    local id = FG.idByKey[prev.q[1]]
+    qlog[id] = { title = "x", complete = false }; qorder[#qorder + 1] = id
+    for i = 2, #prev.q do local j = FG.idByKey[prev.q[i]]; qlog[j] = { title = "x", complete = false }; qorder[#qorder + 1] = j end
+    FG:Refresh()
+    check(FG:IsDone(prev) and FG:IsDone(hs), "wt043 taken: wt044 caught up")
+    -- the hearth as the current step: checked on the cast
+    wipe(qdone) wipe(FG.CDB.done)
+    for _, st in ipairs(ch.steps) do if st.index < hs.index then FG.CDB.done[st.id] = true end end
+    zone, subzone = "Wetlands", "Dun Modr"
+    FG:Refresh()
+    check(FG:CurrentStep() == hs and not FG:IsDone(hs), "current is wt044")
+    fire("UNIT_SPELLCAST_SUCCEEDED", "player", "cast", 8690)
+    check(FG:IsDone(hs), "hearth cast on the current step: wt044 done")
+    zone, subzone = "Dun Morogh", "Coldridge Valley"
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK hearth order")
+end
+
+-- 2026-11-30 guide: The Riverglades I and II (40-45), quests not in QuestieDB yet
+do
+    local D = ns.Data
+    check(#D.route >= 21 and D.chapters["riverglades-2"] ~= nil, "route goes at least to The Riverglades II")
+    check(FG:MapIdFor("The Riverglades") == 2548 or D.zoneMaps["The Riverglades"] == 2548, "The Riverglades -> uiMap 2548")
+    local missing, withC = 0, 0
+    for _, cid in ipairs({ "riverglades", "riverglades-2" }) do
+        for _, st in ipairs(D.chapters[cid].steps) do
+            if st.q then
+                for _, key in ipairs(st.q) do if not D.quests[key].id then missing = missing + 1 end end
+                if st.c then withC = withC + 1 end
+            end
+        end
+    end
+    check(missing == 0 and FG:StepPoints(FG.stepById["rg002"]) ~= nil, "Riverglades quests: every one has a QuestieDB ID now (Dec 9), rg002 has points")
+    -- a quest without ID still points at the written coordinates
+    local rk = FG.stepById["rg002"].q[1]
+    local saved = D.quests[rk].id
+    D.quests[rk].id = nil
+    check(FG:StepPoints(FG.stepById["rg002"]) ~= nil, "a Riverglades quest without ID still points at the written coordinates")
+    D.quests[rk].id = saved
+    check(FG.stepById["rg037"].set and FG.stepById["rg037"].bind[1] == "Farholde Keep", "hearthstone at Farholde Keep")
+    check(FG.stepById["rv092"].inst, "Krol'dok Stronghold: done on entering the instance")
+    realprint("ALL OK riverglades")
+end
+
+-- 2026-12-02 guide: 45-60. Go steps with written coordinates are also done there; place
+-- names trimmed; "hearth to the X"; Return to Chillwind Camp matched cauldron by cauldron
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local D = ns.Data
+    check(D.chapters["silithus"] ~= nil and D.route[#D.route] == "silithus", "route ends in Silithus (60)")
+    check(FG.stepById["sd001"].dest == "Auberdine" and FG.stepById["sd002"].dest == "Valley of Bones", "place names without the tail")
+    check(FG.stepById["hk149"].dest == "Summit of Eternity" and FG.stepById["hk140"].bind[1] == "Summit of Eternity", "hearth to the Summit of Eternity")
+    local ids = {}
+    for _, k in ipairs({ "pl022", "pl059", "pl075", "pl106" }) do
+        ids[#ids + 1] = D.quests[k .. ":return-to-chillwind-camp"].id
+    end
+    check(ids[1] == 5217 and ids[2] == 5220 and ids[3] == 5223 and ids[4] == 5226, "Return to Chillwind Camp: 5217, 5220, 5223, 5226")
+    -- fw044: "Donova Snowden's camp" isn't a subzone name: done at its coordinates
+    local st = FG.stepById["fw044"]
+    FG:SetChapter(st.chapter)
+    for _, s2 in ipairs(D.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    C_Map.GetBestMapForUnit = function() return 1452 end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.40, 0.45 end } end
+    zone, subzone = "Winterspring", "Frostfire Hot Springs"
+    FG:Refresh()
+    check(FG:CurrentStep() == st and not FG:IsDone(st), "fw044 current, not there yet")
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.313, 0.452 end } end
+    FG:TickWaypoint()
+    check(FG:IsDone(st), "fw044 done at Donova's coordinates")
+    C_Map.GetBestMapForUnit = function() return 1426 end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.299, 0.712 end } end
+    zone, subzone = "Dun Morogh", "Coldridge Valley"
+    wipe(FG.CDB.done)
+    realprint("ALL OK 45-60")
+end
+
+-- Dungeon prep guides: a detour from the route, back to it when done or left
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.prepDone = nil, {}
+    local D = ns.Data
+    check(#D.prep == 26 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "26 prep guides, the how-it-works page left out")
+    for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
+    -- a quest the route also has: same key, same state
+    local sa = FG.stepById["xdm001"]
+    local key = sa.q[1]
+    check(not key:find("^x") and FG.idByKey[key] == 2040, "xdm001 Underground Assault uses the route's key (2040)")
+    check(FG:FindPrep("deadmines") == "dg-deadmines" and FG:FindPrep("zul") == "dg-zulfarrak" and FG:FindPrep("Gnome") == "dg-gnomeregan", "prep names: deadmines, zul, Gnome")
+    -- route at Westfall I, then the detour
+    FG:SetChapter("westfall")
+    local mainCur = FG:CurrentStep()
+    printed = {}
+    check(FG:StartPrep("dg-deadmines"), "prep opened")
+    check(FG:InPrep() and FG:Chapter().id == "dg-deadmines" and FG:MainChapter().id == "westfall", "showing the prep, the route stays at Westfall I")
+    check(FG:CurrentStep() == sa, "current step is the prep's first: xdm001")
+    check(StepwiseFrame.back:IsShown() and not StepwiseFrame.prevBtn:IsShown(), "window: Back to route line, no chapter arrows")
+    -- taking the quest checks the prep step and the route's Accept of the same quest
+    accept(2040, "Underground Assault")
+    check(FG:IsDone(sa), "xdm001 done")
+    local routeA
+    for _, cid in ipairs(D.route) do
+        for _, st in ipairs(D.chapters[cid].steps) do
+            if not routeA and st.k == "A" and st.q then
+                for _, k in ipairs(st.q) do if k == key then routeA = st end end
+            end
+        end
+    end
+    check(routeA and FG:IsDone(routeA), "the route's Accept of Underground Assault is done too (" .. (routeA and routeA.id or "?") .. ")")
+    check(FG:CurrentStep().id == "xdm002", "prep moves on: xdm002")
+    -- the quest log check still measures the route
+    FG:CheckLog()
+    check(FG:MainChapter().id == "westfall" and FG.issues ~= nil, "quest log check runs against the route during a prep")
+    -- leave halfway: back to the route where it was, prep checks kept
+    FG:ToggleStep(FG:CurrentStep())
+    local prepAt = FG:CurrentStep().id
+    check(FG:EndPrep("left"), "Back to route")
+    check(not FG:InPrep() and FG:Chapter().id == "westfall", "the guide shows the route again")
+    check(not StepwiseFrame.back:IsShown() and StepwiseFrame.prevBtn:IsShown(), "window: route again")
+    check(not FG.CDB.prepDone["dg-deadmines"], "left, not done")
+    FG:StartPrep("dg-deadmines")
+    check(FG:CurrentStep().id == prepAt, "opened again: carries on at " .. prepAt)
+    -- /fg goto a route chapter leaves the prep too
+    SlashCmdList.STEPWISE("goto loch-modan")
+    check(not FG:InPrep() and FG:Chapter().id == "loch-modan", "/fg goto leaves the prep")
+    FG:SetChapter("westfall")
+    -- finishing the prep: back to the route on its own
+    SlashCmdList.STEPWISE("prep hall")
+    local ht = D.chapters["dg-hall-of-thanes"]
+    check(FG:Chapter() == ht, "/fg prep hall opens Hall of Thanes")
+    local lastStep
+    for _, st in ipairs(ht.steps) do if st.k ~= "N" and FG:IsVisible(st) then lastStep = st end end
+    for _, st in ipairs(ht.steps) do if st ~= lastStep then FG.CDB.done[st.id] = true end end
+    FG:Refresh()
+    check(FG:CurrentStep() == lastStep, "last prep step current: " .. lastStep.id)
+    printed = {}
+    FG:ToggleStep(lastStep)
+    local said = false
+    for _, l in ipairs(printed) do if l:find("dungeon prep done") then said = true end end
+    check(not FG:InPrep() and FG:Chapter().id == "westfall" and FG.CDB.prepDone["dg-hall-of-thanes"] and said,
+        "prep finished: back to Westfall I, marked done, told in chat")
+    -- a prep-only quest learned in game goes to the prep's key, not off-route (QuestieDB knows
+    -- them all now: the first one is made ID-less for the test)
+    local pk, pstep
+    for _, cid in ipairs(D.prep) do
+        for _, st in ipairs(D.chapters[cid].steps) do
+            if not pk and st.k == "A" and st.q and st.q[1]:find("^x") and FG:IsVisible(st) then
+                pk, pstep = st.q[1], st
+            end
+        end
+    end
+    check(pk ~= nil, "a prep-only quest: " .. tostring(pk))
+    local savedP = D.quests[pk].id
+    D.quests[pk].id = nil
+    FG:BuildIndexes()
+    FG:StartPrep(pstep.chapter)
+    for _, st in ipairs(D.chapters[pstep.chapter].steps) do if st.index < pstep.index then FG.CDB.done[st.id] = true end end
+    FG:Refresh()
+    if LOCALE == "enUS" then
+        accept(99001, D.quests[pk].title)
+        check(FG.keyById[99001] == pk and FG:IsDone(pstep), "learned in the prep: " .. pk)
+        FG:CheckLog()
+        local off = false
+        for _, e in ipairs(FG.issues.offroute) do if e.id == 99001 then off = true end end
+        check(not off, "a prep quest in the log isn't off-route")
+        FG.DB.learned[pk] = nil
+        wipe(qlog) wipe(qorder)
+    end
+    D.quests[pk].id = savedP
+    FG:BuildIndexes()
+    -- the menu
+    FG:EndPrep("left")
+    SlashCmdList.STEPWISE("prep")
+    local shown = 0
+    for _, r in ipairs(StepwisePrepMenu.rows) do if r:IsShown() then shown = shown + 1 end end
+    check(StepwisePrepMenu:IsShown() and shown == 26, "/fg prep opens the list of 26 guides")
+    StepwisePrepMenu.rows[4]:GetScript("OnClick")(StepwisePrepMenu.rows[4])
+    check(FG:Chapter().id == D.prep[4] and not StepwisePrepMenu:IsShown(), "click: opens " .. D.prep[4])
+    SlashCmdList.STEPWISE("prep stop")
+    check(not FG:InPrep(), "/fg prep stop")
+    -- the route's chapter finished during the prep (shared quests): back on the next one
+    local hall = ns.Data.chapters["hall-of-thanes"]
+    FG:SetChapter("hall-of-thanes")
+    FG:StartPrep("dg-stockade")
+    for _, st in ipairs(hall.steps) do FG.CDB.done[st.id] = true end
+    FG:EndPrep("left")
+    check(FG:Chapter().id == ns.Data.route[hall.index + 1], "route chapter done meanwhile: back on the next one (" .. FG:Chapter().id .. ")")
+    for _, st in ipairs(hall.steps) do FG.CDB.done[st.id] = nil end
+    FG:SetChapter("westfall")
+    -- a saved prep that no longer exists falls back to the route
+    FG.CDB.prep = { id = "dg-gone" }
+    check(FG:Chapter().id == "westfall" and FG.CDB.prep == nil, "unknown saved prep: back to the route")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done) FG.CDB.prepDone = {}
+    realprint("ALL OK dungeon prep")
+end
+
+-- An ID learned in game follows its quest when the guide moves it to another step
+-- (Stuff 'Em and Stick 'Em: rg032 until 0.6.5, rg123 since 0.6.6), and IDs in the log link
+-- quests that never had one
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local D = ns.Data
+    local newKey = "rg123:stuff-em-and-stick-em"
+    check(D.quests[newKey] and not D.quests["rg032:stuff-em-and-stick-em"], "Stuff 'Em has a new key")
+    -- pretend it has no ID (QuestieDB may know it now): the learned one must follow the move
+    local savedId = D.quests[newKey].id
+    D.quests[newKey].id = nil
+    FG.DB.learned["rg032:stuff-em-and-stick-em"] = { id = 99500, title = "Stuff 'Em and Stick 'Em", how = "title" }
+    qdone[99500] = true
+    FG:BuildIndexes()
+    check(FG.idByKey[newKey] == 99500 and FG.DB.learned["rg032:stuff-em-and-stick-em"].movedTo == newKey, "the learned ID moved to " .. newKey)
+    check(FG:IsDone(FG.stepById["rg123"]), "rg123 (A Stuff 'Em) done: turned in before")
+    FG:BuildIndexes()
+    check(FG.idByKey[newKey] == 99500, "stable on the next login")
+    -- the log: a quest of the guide without ID, turned in once
+    local fk = "rg032:foremans-plight"
+    local savedF = D.quests[fk].id
+    D.quests[fk].id = nil
+    FG:BuildIndexes()
+    check(not FG.idByKey[fk], "Foreman's Plight without an ID")
+    local n0 = #FG.DB.log
+    FG.DB.log[#FG.DB.log + 1] = { ev = "turnin", id = 99501, title = "Foreman's Plight", t = 1 }
+    qdone[99501] = true
+    FG:BuildIndexes()
+    check(FG.idByKey[fk] == 99501 and FG.srcByKey[fk] == "log", "Foreman's Plight linked from the log")
+    check(FG:IsDone(FG.stepById["rg032"]), "rg032 done")
+    -- clean up
+    while #FG.DB.log > n0 do table.remove(FG.DB.log) end
+    for _, k in ipairs({ "rg032:stuff-em-and-stick-em", newKey, fk }) do FG.DB.learned[k] = nil end
+    D.quests[newKey].id, D.quests[fk].id = savedId, savedF
+    wipe(qdone)
+    FG:BuildIndexes()
+    check(FG.idByKey[newKey] == savedId and FG.idByKey[fk] == savedF, "cleaned up")
+    realprint("ALL OK learned IDs follow moved quests")
+end
+
+-- 0.8.0: one route per starting zone (Dun Morogh, Teldrassil, Zephras Isle), from the race
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep = nil
+    local D = ns.Data
+    local function login(name, token, race, lvl)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        level = lvl or 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    check(D.routes.ironforge[1] == "dun-morogh" and D.routes.teldrassil[1] == "teldrassil" and D.routes.zephras[1] == "zephras"
+        and D.routes.elwynn[1] == "elwynn", "four routes, four starting zones")
+    check(#D.routes.teldrassil == #D.routes.ironforge and D.routes.teldrassil[2] == "loch-modan" and D.routes.zephras[2] == "loch-modan",
+        "after the starting zone every route goes on to Loch Modan")
+    check(D.raceRoute.nightelf == "teldrassil" and D.raceRoute.skyborne == "zephras" and D.raceRoute.gnome == "ironforge",
+        "races: Night Elf -> Teldrassil, Skyborne -> Zephras Isle")
+    local function has(t, x) for _, v in ipairs(t or {}) do if v == x then return true end end return false end
+    check(has(D.races.hunter, "nightelf") and has(D.races.rogue, "skyborne"), "data: Night Elf Hunter, High Order Skyborne Rogue")
+    check(D.quests["te011:etched-sigil"].id == 3117 and D.quests["zi012:at-home-in-the-shadows"].id == 92483,
+        "class quests matched for the new races (Etched Sigil 3117, At Home in the Shadows 92483)")
+
+    -- Night Elf Hunter, with a Dun Morogh chapter saved from the gnome priest
+    FG.CDB.chapter = "dun-morogh"
+    login("Hunter", "HUNTER", "NightElf")
+    check(FG.raceToken == "nightelf" and FG.routeName == "teldrassil" and FG.routeWhy == "race", "night elf: Teldrassil route")
+    check(FG.CDB.chapter == "teldrassil" and FG:CurrentStep().id == "te001", "starts in Teldrassil at te001, not in the saved Dun Morogh")
+    check(not said("written for") and not said("no steps written"), "night elf hunter: no warning at login")
+    check(FG:IsVisible(FG.stepById["te011"]) and FG:IsVisible(FG.stepById["te027"]), "hunter sees Etched Sigil and the hunter trainer")
+    check(FG.stepById["dm001"] == nil and not FG:SetChapter("dun-morogh") and FG.CDB.chapter == "teldrassil",
+        "Dun Morogh is not in the night elf's guide (/fg goto refuses it)")
+    check(not FG:IsVisible(FG.stepById["lm003"]) and not FG:IsVisible(FG.stepById["wf084"]),
+        "Loch Modan: the gnome/dwarf steps hidden; Westfall: the Skyborne step hidden")
+    accept(456, "The Balance of Nature")
+    check(FG:IsDone(FG.stepById["te001"]) and FG:CurrentStep().id == "te002", "accepting The Balance of Nature checks te001")
+    FG:ShiftChapter(1)
+    check(FG.CDB.chapter == "loch-modan", "next chapter after Teldrassil: Loch Modan")
+    FG:ShiftChapter(-1)
+    check(FG.CDB.chapter == "teldrassil", "previous chapter from Loch Modan: Teldrassil")
+    -- a level 13 night elf starts after Teldrassil
+    FG.CDB.chapter = nil
+    login("Hunter", "HUNTER", "NightElf", 13)
+    check(FG.CDB.chapter == "loch-modan", "level 13 night elf: Loch Modan (now " .. tostring(FG.CDB.chapter) .. ")")
+    wipe(qlog) wipe(qorder)
+
+    -- High Order Skyborne Rogue (a new character: nothing saved): every spelling of the race token
+    FG.CDB.chapter = nil
+    for _, tok in ipairs({ "Skyborne", "HighOrderSkyborne", "High Order Skyborne", "SKYBORNE_ALLIANCE" }) do
+        login("Rogue", "ROGUE", tok)
+        check(FG.raceToken == "skyborne" and FG.routeName == "zephras", "race token " .. tok .. " -> skyborne, Zephras Isle")
+    end
+    check(not said("written for") and not said("no steps written"), "skyborne rogue: no warning at login")
+    check(FG.CDB.chapter == "zephras" and FG:CurrentStep().id == "zi001", "starts in Zephras Isle at zi001")
+    check(FG:IsVisible(FG.stepById["zi012"]) and FG:IsVisible(FG.stepById["zi018"]) and FG.stepById["te011"] == nil,
+        "rogue sees its class steps")
+    check(FG:IsVisible(FG.stepById["wf084"]), "Westfall: the skyborne turns in Journey to Sentinel Hill")
+    -- a race the guide isn't written for: the route of the class's first race, with a warning
+    login("Rogue", "ROGUE", "Draenei")
+    check(FG.routeName == "elwynn" and FG.routeWhy == "class" and said("written for a Human/Dwarf/Gnome/Night Elf/High Order Skyborne Rogue"),
+        "draenei rogue: Elwynn route of the Human Rogue, warned with the guide's race names")
+    -- /fg route
+    login("Rogue", "ROGUE", "Skyborne")
+    printed = {}
+    SlashCmdList.STEPWISE("route")
+    check(said("route: |cffffd100zephras|r %(your race%)"), "/fg route says the route and why")
+    SlashCmdList.STEPWISE("route ironforge")
+    check(FG.routeName == "ironforge" and FG.CDB.route == "ironforge" and FG.CDB.chapter == "dun-morogh", "/fg route ironforge: Dun Morogh")
+    login("Rogue", "ROGUE", "Skyborne")
+    check(FG.routeName == "ironforge" and FG.routeWhy == "set", "the route set by hand stays after a login")
+    SlashCmdList.STEPWISE("route auto")
+    check(FG.routeName == "zephras" and FG.CDB.route == nil and FG.CDB.chapter == "zephras", "/fg route auto: back to Zephras Isle")
+    printed = {}
+    SlashCmdList.STEPWISE("route nowhere")
+    check(said("unknown route") and FG.routeName == "zephras", "/fg route with an unknown name changes nothing")
+
+    -- back to the gnome priest: unchanged
+    login("Priest", "PRIEST", "Gnome")
+    check(FG.routeName == "ironforge" and FG.CDB.chapter == "dun-morogh" and FG:CurrentStep().id == "dm001", "gnome priest: Dun Morogh as before")
+    check(FG:IsVisible(FG.stepById["lm003"]) and not FG:IsVisible(FG.stepById["wf084"]) and FG.stepById["te001"] == nil,
+        "gnome priest: gnome/dwarf steps shown, other starting zones left out")
+    check(FG:IsVisible(FG.stepById["dm005"]), "gnome priest: Hallowed Memorandum")
+    -- every chapter of every route renders
+    for name, list in pairs(D.routes) do
+        FG.CDB.route = name
+        FG:ApplyRoute() FG:BuildIndexes()
+        local n = 0
+        for _, cid in ipairs(list) do if FG:SetChapter(cid) then n = n + 1 end end
+        check(n == #list, string.format("%s: all %d chapters render", name, #list))
+    end
+    FG.CDB.route = nil
+    login("Priest", "PRIEST", "Gnome")
+    level = 1
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    realprint("ALL OK race routes")
+end
+
+-- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local pairs_n = 0
+    for _, list in pairs(D.races) do pairs_n = pairs_n + #list end
+    check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 race/class pairs (" .. pairs_n .. ")")
+    -- every pair logs in on its race's route without a warning
+    for cls, races in pairs(D.races) do
+        for _, race in ipairs(races) do
+            login(cls, cls:upper(), race)
+            check(FG.routeName == D.raceRoute[race] and FG.routeWhy == "race" and not said("written for") and not said("no steps written"),
+                race .. " " .. cls .. ": " .. tostring(FG.routeName) .. ", no warning")
+        end
+    end
+    -- Human: Elwynn Forest
+    FG.CDB.chapter = nil
+    login("Warrior", "WARRIOR", "Human")
+    check(FG.routeName == "elwynn" and FG.CDB.chapter == "elwynn" and FG:CurrentStep().id == "el001", "human warrior: Elwynn Forest at el001")
+    check(D.routes.elwynn[2] == "loch-modan" and FG.stepById["dm001"] == nil, "Elwynn goes on to Loch Modan; Dun Morogh left out")
+    -- class steps of the new classes
+    login("Shaman", "SHAMAN", "Dwarf")
+    check(FG:IsVisible(FG.stepById["dm152"]) and not FG:IsVisible(FG.stepById["dm141"]), "dwarf shaman: Archaic Rune, not the warrior's Simple Rune")
+    login("Mage", "MAGE", "Gnome")
+    check(FG:IsVisible(FG.stepById["dm200"]) and not FG:IsVisible(FG.stepById["dm210"]), "gnome mage: Glyphic Memorandum, not the warlock's")
+    login("Warlock", "WARLOCK", "Human")
+    check(FG:IsVisible(FG.stepById["el226"]) and D.quests["el226:the-binding"].id == 1689, "human warlock: The Binding (1689)")
+    login("Warlock", "WARLOCK", "Gnome")
+    check(D.quests["dm227:the-binding"].id == 1689, "gnome warlock: the same level-10 The Binding (1689), not the Felsteed one")
+    -- druids: the Moonglade quest Zephras opens is turned in at Redridge, Teldrassil's at home
+    login("Druid", "DRUID", "Skyborne")
+    check(FG:IsVisible(FG.stepById["rr082"]) and FG.stepById["rr082"].q[1] == "zi274:moonglade", "skyborne druid: Moonglade from Zephras turned in at Redridge")
+    login("Druid", "DRUID", "NightElf")
+    check(FG:IsVisible(FG.stepById["te236"]) and not FG:IsVisible(FG.stepById["rr082"]), "night elf druid: Moonglade in Teldrassil, not at Redridge")
+    check(FG.stepById["lm094"] and FG.stepById["lm094"].q[1] == "dm199:training-the-beast", "dwarf hunter: Training the Beast from Dun Morogh, not Elwynn's")
+    -- class quests that differ by race: one key per race, or one ID per race on the shared step
+    login("Paladin", "PALADIN", "Human")
+    check(D.quests["lm112:tome-of-divinity"].id == 3681 and D.quests["lm099:tome-of-divinity"].id == 2999,
+        "Tome of Divinity: human 3681, dwarf 2999")
+    check(FG.stepById["wf096"].q[1] == "lm112:tome-of-divinity" and FG.stepById["lm100"].q[1] == "lm099:tome-of-divinity",
+        "each race turns in its own Tome of Divinity")
+    check(FG:IsVisible(FG.stepById["lm112"]) and not FG:IsVisible(FG.stepById["lm099"]), "human paladin: the human Tome of Divinity step")
+    check(FG.stepById["l2054"].q[1] == "l2056:the-tome-of-valor" and FG.idByKey["l2056:the-tome-of-valor"] == 1793,
+        "human paladin: The Tome of Valor turn-in checks 1793")
+    login("Paladin", "PALADIN", "Dwarf")
+    check(FG.idByKey["l2056:the-tome-of-valor"] == 1794 and FG.keyById[1794] == "l2056:the-tome-of-valor",
+        "dwarf paladin: the same turn-in step checks 1794")
+    qdone[1794] = true
+    check(FG:IsDone(FG.stepById["l2054"]), "dwarf paladin: 1794 turned in -> l2054 done")
+    qdone[1794] = nil
+    login("Paladin", "PALADIN", "Gnome")
+    check(said("written for a Human/Dwarf Paladin"), "gnome paladin: warned with the guide's pairs")
+    -- back to the gnome priest
+    FG.CDB.chapter = nil
+    login("Priest", "PRIEST", "Gnome")
+    check(FG.routeName == "ironforge" and FG.CDB.chapter == "dun-morogh", "gnome priest: Dun Morogh again")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    realprint("ALL OK 0.9.2 races and classes")
+end
+
+-- 0.9.3: Overview mode in the guide window, talent point in chat at level-up
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route, FG.CDB.ovPage = nil, nil, nil, nil
+    local function login(name, token, race, lvl)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        level = lvl or 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat, 1, true) then return true end end
+        return false
+    end
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    login("Priest", "PRIEST", "Gnome", 12)
+    local pages = FG:OverviewPages()
+    local titles = {}
+    for _, p in ipairs(pages) do titles[#titles + 1] = p.title end
+    check(pages[1] and pages[1].id == "leveling-talents", "overview: the class's talents first (" .. table.concat(titles, ", ") .. ")")
+    local training = 0
+    for _, p in ipairs(pages) do if p.id == "training" then training = training + 1 end end
+    check(training == 1, "overview: one Training page, the priest's")
+    local racials
+    for _, p in ipairs(pages) do if p.id == "racials" then racials = FG:OverviewText(p) end end
+    check(racials and racials:find("Gnome", 1, true) and not racials:find("Stoneform", 1, true), "overview: racials of the gnome only")
+    local tal = FG:OverviewText(pages[1], 12)
+    check(tal:find("|cff40ff40>|r |cff40ff4012–16|r", 1, true) and not tal:find("[[", 1, true) and not tal:find("**", 1, true),
+        "overview: level 12 marks the Spirit Tap row, no markdown left")
+    -- the mode in the guide window
+    SlashCmdList.STEPWISE("overview")
+    check(FG.ovMode and FG.rowsShown == 0 and FG.frame.ov:IsShown() and FG.frame.pageBtn:IsShown()
+        and FG.frame.ov.text:GetText():find("Spirit Tap", 1, true), "overview mode: steps hidden, talents page shown")
+    check(FG.frame.progress:GetText() == "1/" .. #pages, "overview mode: page 1/" .. #pages)
+    local chapter = FG.CDB.chapter
+    FG.frame.nextBtn:GetScript("OnClick")(FG.frame.nextBtn)
+    check(FG.CDB.ovPage == pages[2].id and FG.CDB.chapter == chapter, "overview mode: > turns the page, not the chapter")
+    FG.frame.prevBtn:GetScript("OnClick")(FG.frame.prevBtn)
+    FG.frame.prevBtn:GetScript("OnClick")(FG.frame.prevBtn)
+    check(FG.CDB.ovPage == pages[#pages].id, "overview mode: < from the first page goes to the last")
+    FG:ShowOverviewMenu()
+    local menuRows = 0
+    for _, r in ipairs(FG.ovMenu.rows) do if r:IsShown() then menuRows = menuRows + 1 end end
+    check(menuRows == #pages, "overview menu: one line per page")
+    FG.ovMenu.rows[3]:GetScript("OnClick")(FG.ovMenu.rows[3])
+    check(FG.CDB.ovPage == pages[3].id and FG.ovMode, "overview menu: a click opens the page")
+    FG.frame.ovBtn:GetScript("OnClick")(FG.frame.ovBtn)
+    check(not FG.ovMode and FG.rowsShown > 0 and not FG.frame.ov:IsShown() and not FG.ovMenu:IsShown(),
+        "the i button again: back to the steps")
+    SlashCmdList.STEPWISE("overview route")
+    check(FG.ovMode and FG.CDB.ovPage == "the-route", "/fg overview route opens The route")
+    FG.frame:GetScript("OnMouseWheel")(FG.frame, -1)
+    check(FG.ovMode and FG.CDB.chapter == chapter and (FG.scroll or 0) == 0, "mouse wheel in overview mode scrolls the text, not the steps")
+    FG:ToggleOverview()
+    -- talent point in chat
+    printed = {}
+    level = 13
+    fire("PLAYER_LEVEL_UP", 13)
+    check(said("level 13 talent point: |cffffd100Spirit Tap 2/5 (Shadow)|r"), "level-up 13: Spirit Tap 2/5 in chat")
+    printed = {}
+    fire("PLAYER_LEVEL_UP", 9)
+    check(#printed == 0, "level-up 9: no talent point, nothing said")
+    SlashCmdList.STEPWISE("talent off")
+    printed = {}
+    fire("PLAYER_LEVEL_UP", 14)
+    check(not said("talent point"), "/fg talent off: no message at level-up")
+    SlashCmdList.STEPWISE("talent")
+    check(said("level 13 talent point") and said("level 14: |cffffd100Spirit Tap 3/5"), "/fg talent: this level's point and the next")
+    SlashCmdList.STEPWISE("talent on")
+    check(FG.DB.ui.talentTips, "/fg talent on")
+    -- 0.9.11: whichever event comes first, each level once
+    level = 14
+    FG.CDB.lastLevel = 14
+    printed = {}
+    level = 15
+    fire("PLAYER_XP_UPDATE", "player")
+    check(said("level 15 talent point: |cffffd100Spirit Tap 4/5"), "no PLAYER_LEVEL_UP: the XP update tells level 15")
+    printed = {}
+    fire("PLAYER_LEVEL_UP", 15)
+    fire("CHARACTER_POINTS_CHANGED", 1)
+    check(#printed == 0, "level 15 again from other events: said once only")
+    level = 17
+    fire("PLAYER_LEVEL_UP", 17)
+    check(said("level 16 talent point") and said("level 17 talent point"), "two levels at once: both points told")
+    FG.CDB.lastLevel = 50
+    printed = {}
+    level = 51
+    fire("PLAYER_LEVEL_UP", 51)
+    check(#printed == 1 and said("level 51 talent point: |cffffd100Inner Focus 1/1 (Discipline)"), "level 51: Inner Focus (plan to 60)")
+    local plan, saved = ns.Data.talents.priest, {}
+    for lv = 43, 60 do saved[lv], plan[lv] = plan[lv], nil end
+    FG.CDB.lastLevel = 42
+    printed = {}
+    level = 43
+    fire("PLAYER_LEVEL_UP", 43)
+    check(#printed == 1 and said("level 43 talent point: the guide's plan stops at 42"), "past the end of a plan: told where it stops")
+    for lv = 43, 60 do plan[lv] = saved[lv] end
+    level = 12
+    FG.CDB.lastLevel = 12
+    -- points left at login
+    UnitCharacterPoints = function() return 2 end
+    printed = {}
+    FG:SayUnspentTalents(12)
+    check(said("level 11 talent point") and said("level 12 talent point"), "login: 2 points to spend, both told")
+    UnitCharacterPoints = function() return 9 end
+    printed = {}
+    FG:SayUnspentTalents(20)
+    check(said("9 talent points to spend"), "login: many points, one line pointing to the Overview")
+    UnitCharacterPoints = nil
+    -- other classes' plans
+    login("Warrior", "WARRIOR", "Dwarf", 14)
+    check(FG:TalentTip(14) == "Shield Specialization 5/5 (Protection)" and FG:OverviewPages()[1].lines[1].en:find("Spec: Protection", 1, true),
+        "warrior: Shield Specialization 5/5 at 14, the spec on top of the talents page")
+    login("Mage", "MAGE", "Gnome", 20)
+    check(FG:TalentTip(20) == "Ice Lance 1/1 (Frost)" and FG:TalentTip(21) == "Ice Shards 1/5 (Frost)"
+        and FG:TalentTip(41) == "Improved Cone of Cold 3/3 (Frost)" and FG:TalentTip(50) == "Improved Channeling 2/5 (Arcane)",
+        "mage: ranks out of the talent's maximum, across rows and trees")
+    login("Paladin", "PALADIN", "Human", 20)
+    check(FG:TalentTip(23) == "Sanctified Judgement 3/3 (Retribution)" and FG:TalentTip(29) == "Improved Judgement 2/2 (Retribution)",
+        "paladin: x3 after x2 is rank 3 of 3")
+    login("Warlock", "WARLOCK", "Gnome", 20)
+    check(FG:TalentTip(20) == "Unholy Power 2/5 (Demonology)" and FG:TalentTip(50) == "Suppression 5/5 (Affliction)",
+        "warlock: Unholy Power 2/5 at 20, Suppression 5/5 at 50")
+    login("Rogue", "ROGUE", "Human", 23)
+    check(FG:TalentTip(22) == "Riposte 1/1 (Combat)" and FG:TalentTip(23) == "Precision 3/3 (Combat)" and FG:TalentTip(57) == "Flash of Steel 2/5 (Combat)",
+        "rogue: levels 20–21, 23 and 41, 57–60 rows")
+    login("Priest", "PRIEST", "Gnome", 40)
+    check(FG:TalentTip(40):find("^Respec") and FG:TalentTip(25) == "Shadow Reach 1/2 (Shadow)"
+        and FG:TalentTip(36) == "Silence 1/1 (Shadow)" and FG:TalentTip(39) == "Darkness 3/5 (Shadow)",
+        "priest: one talent per level from 19 to 39, respec at 40")
+    local plans = 0
+    for cls, plan in pairs(ns.Data.talents) do
+        local ok = true
+        for lv = 10, 60 do if not plan[lv] or plan[lv]:find("points over", 1, true) then ok = false end end
+        if ok then plans = plans + 1 end
+    end
+    check(plans == 9, "talents: every class has a point named for each level 10-60 (" .. plans .. "/9)")
+    level = 1
+    FG.CDB.chapter = nil
+    login("Priest", "PRIEST", "Gnome")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    realprint("ALL OK 0.9.3 overview and talents")
+end
+
+-- 0.9.5: XP of the quests ready to turn in, icon buttons, no options gear in the window
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    UnitClass = function() return "Priest", "PRIEST" end
+    UnitRace = function() return "Gnome", "Gnome" end
+    level = 10
+    fire("PLAYER_LOGIN")
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    if FG.ovMode then FG:ToggleOverview() end
+    -- the game's rule for quests below you, on QuestieDB's table
+    ns.Data.questXP[999001] = { 10, 840 }
+    ns.Data.questXP[999002] = { 4, 355 }
+    check(FG:QuestXP(999001, 10) == 850 and FG:QuestXP(999001, 15) == 850 and FG:QuestXP(999001, 16) == 675
+        and FG:QuestXP(999001, 19) == 170 and FG:QuestXP(999001, 25) == 85 and FG:QuestXP(999001, 60) == 0,
+        "quest XP: full to 5 levels under, then 80/60/40/20/10%, rounded; none at 60")
+    check(FG:QuestXP(999003) == nil, "quest XP: nil for a quest the table doesn't have")
+    check(FG.FormatNumber(1234567) == "1,234,567" and FG.FormatNumber(850) == "850", "numbers with thousands commas")
+    UnitXPMax = function() return 4500 end
+    FG:RenderUI()
+    local r0 = FG:XPRecap()
+    check(#r0.ready.list == 0 and #r0.done.list == 0 and #r0.todo.list > 0 and FG.frame.ready:IsShown(),
+        "XP recap: nothing to turn in yet, the section's quests to do (" .. tostring(r0.section) .. ")")
+    local function add(id, title, complete)
+        qlog[id] = { title = title, complete = complete }
+        qorder[#qorder + 1] = id
+    end
+    add(999001, "Quest A", true)
+    add(999002, "Quest B", true)
+    add(999003, "Quest C", true)
+    add(999004, "Quest D", false)
+    local list, total, unknown = FG:ReadyQuests()
+    check(#list == 3 and total == 850 + 280 and unknown == 1 and list[1].id == 999001 and list[1].src == "data",
+        "ready quests: 3 complete, 1,130 XP, 1 unknown (no game API: QuestieDB's table)")
+    -- the game's figure first, the table when the game gives 0 for a quest the table has
+    GetQuestLogRewardXP = function(id) if id == 999001 then return 900, 840 elseif id == 999003 then return 120, 120 end return 0, 0 end
+    list, total, unknown = FG:ReadyQuests()
+    local by = {}
+    for _, q in ipairs(list) do by[q.id] = q end
+    check(by[999001].xp == 900 and by[999001].src == "game" and by[999002].xp == 280 and by[999002].src == "data"
+        and by[999003].xp == 120 and by[999003].src == "game" and total == 1300 and unknown == 0,
+        "ready quests: the game's XP (900, 120), the table where the game gives 0 (280)")
+    GetQuestLogRewardXP = nil
+    FG:RenderUI()
+    local txt = FG.frame.ready.text:GetText() or ""
+    local r1 = FG:XPRecap()
+    check(FG.frame.ready:IsShown() and txt:find("|cffffd1001,130+|r", 1, true) and txt:find("ReadyCheck-Ready", 1, true)
+        and txt:find("|cffb0b0b0" .. FG.FormatNumber(r1.todo.total), 1, true) and not txt:find("turn in", 1, true),
+        "XP line: three coloured figures, no words (" .. txt:gsub("|T.-|t", "#") .. ")")
+    -- the recap panel: groups that fold, details inside
+    FG.DB.ui.xpOpen = { ready = true }
+    FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
+    local p = FG.xpPanel
+    local function rowsText()
+        local out = {}
+        for _, row in ipairs(p.rows) do if row:IsShown() then out[#out + 1] = (row.left:GetText() or "") .. " | " .. (row.right:GetText() or "") end end
+        return table.concat(out, "\n")
+    end
+    local rt = rowsText()
+    check(p:IsShown() and rt:find("Ready to turn in", 1, true) and rt:find("Quest A | 850*", 1, true)
+        and rt:find("Completed", 1, true) and rt:find("To do", 1, true) and rt:find("25%", 1, true),
+        "XP panel: three groups, Ready open with its quests")
+    check(not rt:find("Quest of the section", 1, true) and select(2, rt:gsub("\n", "")) < 12, "XP panel: Completed and To do folded")
+    -- unfold To do with a click on its header
+    local todoHead
+    for _, row in ipairs(p.rows) do if row:IsShown() and (row.left:GetText() or ""):find("To do", 1, true) then todoHead = row end end
+    todoHead:GetScript("OnClick")(todoHead)
+    local rt2 = rowsText()
+    check(FG.DB.ui.xpOpen.todo and select(2, rt2:gsub("\n", "")) > select(2, rt:gsub("\n", "")), "XP panel: a click unfolds To do")
+    todoHead = nil
+    for _, row in ipairs(p.rows) do if row:IsShown() and (row.left:GetText() or ""):find("To do", 1, true) then todoHead = row end end
+    todoHead:GetScript("OnClick")(todoHead)
+    check(not FG.DB.ui.xpOpen.todo, "XP panel: and folds it again")
+    -- a quest of the section turned in moves to Completed with the XP the game gave
+    local secKey
+    for _, st in ipairs(FG:Chapter().steps) do
+        if st.k == "T" and st.q and st.sec == select(2, FG:CurrentSection()) and FG:IsVisible(st) then secKey = st.q[1] break end
+    end
+    local sid = FG.idByKey[secKey]
+    FG.CDB.turned[sid] = true
+    table.insert(FG.DB.log, { ev = "turnin", id = sid, xp = 777, t = 0 })
+    local r2 = FG:XPRecap()
+    local found
+    for _, q in ipairs(r2.done.list) do if q.id == sid then found = q end end
+    check(found and found.xp == 777 and found.src == "game" and #r2.todo.list == #r1.todo.list - 1,
+        "XP recap: turned in -> Completed, with the XP the game sent (777)")
+    FG.CDB.turned[sid] = nil
+    table.remove(FG.DB.log)
+    FG:HideXPPanel()
+    FG:ToggleXPPanel(true)
+    check(p:IsShown() and FG.xpPinned, "a click on the line keeps the panel open")
+    FG:ToggleXPPanel(true)
+    check(not p:IsShown(), "another click closes it")
+    FG.DB.ui.readyXP = false
+    FG:RenderUI()
+    check(not FG.frame.ready:IsShown(), "XP line: off in the options")
+    FG.DB.ui.readyXP = true
+    FG:ToggleOverview()
+    check(not FG.frame.ready:IsShown() and FG.frame.ovBtn.active and rawget(FG.frame.ovBtn, "edge") == nil, "overview: ready line hidden, book button active, no frame around it")
+    FG:ToggleOverview()
+    check(not FG.frame.ovBtn.active, "back to the steps: book button not active")
+    check(rawget(FG.frame, "optBtn") == nil and FG.frame.prepBtn.icon ~= nil and FG.frame.ovBtn.icon ~= nil, "header: icons for Overview and prep, no options gear")
+    wipe(qlog) wipe(qorder)
+    ns.Data.questXP[999001], ns.Data.questXP[999002] = nil, nil
+    UnitXPMax = nil
+    FG:RenderUI()
+    -- 0.9.8: where each ready quest is turned in, from the game's quest markers
+    questPOIs[1432] = { { questID = 999001, x = 0.351, y = 0.482 } }
+    questPOIs[1426] = { { questID = 999002, x = 0.226, y = 0.714 }, { questID = 999009, x = 0.5, y = 0.5 } }
+    nextWaypoint[999003] = { 1455, 0.181, 0.512 }
+    C_QuestLog.GetNextWaypointText = function(id) if id == 999003 then return "Take the tram to Ironforge" end end
+    local places = FG:TurnInPlaces({ [999001] = true, [999002] = true, [999003] = true, [999004] = true })
+    check(places[999001] and places[999001].zone == "Loch Modan" and places[999001].x == 35.1 and places[999001].y == 48.2
+        and not places[999001].here, "turn-in place: the quest marker on another zone's map (Loch Modan 35.1, 48.2)")
+    check(places[999002] and places[999002].zone == "Dun Morogh" and places[999002].here, "turn-in place: in your zone")
+    check(places[999003] and places[999003].via == "Take the tram to Ironforge" and places[999003].zone == "Ironforge",
+        "turn-in place: no marker, the game's next waypoint and its text")
+    check(places[999004] == nil and places[999009] == nil, "turn-in place: nothing from the game, nothing made up")
+    add(999001, "Quest A", true)
+    add(999002, "Quest B", true)
+    add(999003, "Quest C", true)
+    FG.DB.ui.xpOpen = { ready = true }
+    FG:HideXPPanel()
+    FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
+    local lines = {}
+    for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then lines[#lines + 1] = row.left:GetText() or "" end end
+    local all = table.concat(lines, "\n")
+    check(all:find("Loch Modan 35.1, 48.2", 1, true) and all:find("Take the tram to Ironforge (Ironforge 18.1, 51.2)", 1, true)
+        and not all:find("Keeneye", 1, true), "XP panel: the turn-in place under each ready quest, no NPC")
+    FG:HideXPPanel()
+    wipe(questPOIs) wipe(nextWaypoint) wipe(qlog) wipe(qorder)
+    C_QuestLog.GetNextWaypointText = nil
+    -- text size
+    FG:SetFontScale(1.2)
+    check(FG.DB.ui.fontScale == 1.15, "text size: 120% snaps to 115%")
+    SlashCmdList.STEPWISE("font 130")
+    check(FG.DB.ui.fontScale == 1.3, "/fg font 130")
+    FG:ToggleOptions()
+    local fc = FG.optionsFrame.controls.font
+    local sel
+    for _, b in ipairs(fc.buttons) do if b.selected then sel = b.value end end
+    check(sel == 1.3, "options: Text size 130% selected")
+    fc.buttons[2]:GetScript("OnClick")(fc.buttons[2])
+    check(FG.DB.ui.fontScale == 1, "options: 100% clicked")
+    FG:ToggleOptions()
+    realprint("ALL OK 0.9.5 ready XP and header icons")
+end
+
+-- 0.9.9: scroll bar, resize grip, dungeon prep XP, no flight chat lines
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route, FG.CDB.collapsed = nil, nil, nil, false
+    UnitClass = function() return "Priest", "PRIEST" end
+    UnitRace = function() return "Gnome", "Gnome" end
+    level = 1
+    fire("PLAYER_LOGIN")
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    if FG.ovMode then FG:ToggleOverview() end
+    FG:SetWindowSize("small")
+    FG:RenderUI()
+    local sb = FG.frame.sb
+    check(sb:IsShown() and FG.sbState.mode == "steps" and FG.sbState.n > FG.rowsShown and sb.frac == 0,
+        "scroll bar: shown at the top of a chapter longer than the window")
+    FG:ScrollTo(1)
+    local last = FG.sbState
+    check(FG.scroll > 0 and sb.frac == 1, "scroll bar: dragged to the bottom, the chapter's last steps")
+    FG:ScrollPage(-1)
+    check(sb.frac < 1, "scroll bar: a click above the thumb pages up")
+    FG.scroll = 0
+    FG:SetCompact(true)
+    check(not sb:IsShown(), "scroll bar: hidden in compact mode")
+    FG:SetCompact(false)
+    FG:ToggleOverview()
+    FG:OpenOverviewPage("leveling-talents")
+    check(FG.sbState.mode == "overview", "scroll bar: follows the Overview text")
+    FG:ToggleOverview()
+    -- resize by hand, back to a preset from the options
+    FG.sizing = true
+    FG.frame:GetScript("OnSizeChanged")(FG.frame, 377.4, 401)
+    FG:StopSizing()
+    local w, h = FG:WindowSize()
+    check(FG.DB.ui.w == 377 and FG.DB.ui.h == 401 and w == 377 and h == 401, "resize grip: the window keeps the size dragged (377x401)")
+    FG:ToggleOptions()
+    local sel
+    for _, bt in ipairs(FG.optionsFrame.controls.size.buttons) do if bt.selected then sel = bt.value end end
+    check(sel == nil, "options: no preset selected with a size dragged by hand")
+    FG.optionsFrame.controls.size.buttons[2]:GetScript("OnClick")(FG.optionsFrame.controls.size.buttons[2])
+    w, h = FG:WindowSize()
+    check(FG.DB.ui.w == nil and w == FG.SIZES.medium[1] and h == FG.SIZES.medium[2], "options: Medium clicked, back to 340x330")
+    FG:ToggleOptions()
+    FG:ToggleOptions()
+    local lockBox = FG.optionsFrame.controls.locked
+    lockBox:GetScript("OnClick")(lockBox)
+    check(FG.DB.ui.locked and not FG.frame.grip:IsShown(), "lock in the options: the resize grip goes at once")
+    lockBox:GetScript("OnClick")(lockBox)
+    check(not FG.DB.ui.locked and FG.frame.grip:IsShown() and #FG.frame.grip.dots == 6,
+        "unlock in the options: the grip comes back at once, drawn with its own dots")
+    FG:ToggleOptions()
+    -- dungeon prep: quest XP per dungeon
+    level = 18
+    local dm = ns.Data.chapters["deadmines"] and "deadmines"
+    for _, cid in ipairs(FG.prepOrder) do if not dm and cid:find("deadmines") then dm = cid end end
+    local xp, count = FG:PrepXP(ns.Data.chapters[dm])
+    check(xp > 0 and count > 0, "prep XP: The Deadmines gives " .. FG.FormatNumber(xp) .. " XP in " .. count .. " quests at level 18")
+    level = 40
+    local xp40 = FG:PrepXP(ns.Data.chapters[dm])
+    check(xp40 < xp, "prep XP: less at 40 (" .. FG.FormatNumber(xp40) .. ")")
+    level = 18
+    FG:ShowPrepMenu()
+    local rowXP
+    for _, r in ipairs(FG.prepMenu.rows) do if r.cid == dm then rowXP = r.xp:GetText() end end
+    check(rowXP and rowXP:find(FG.FormatNumber(xp) .. " XP", 1, true), "prep menu: the dungeon's XP on its line")
+    check(rawget(FG.prepMenu, "hint") == nil, "prep menu: no subtitle")
+    FG.prepMenu:Hide()
+    level = 1
+    FG:SetWindowSize("medium")
+    realprint("ALL OK 0.9.9 scroll bar, resize, prep XP")
+end
+
+-- 0.9.0: two styles, a guide window of fixed size, options window, minimap button
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    local D = ns.Data
+    local f = StepwiseFrame
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    if not f:IsShown() then SlashCmdList.STEPWISE("show") end
+    check(FG.DB.ui.style == "classic" and FG.DB.ui.size == "medium" and FG.DB.ui.minimap.hide == false,
+        "defaults: classic, medium, minimap button shown")
+    local W, H = FG.SIZES.medium[1], FG.SIZES.medium[2]
+    -- fixed height whatever the chapter, the prep or the content
+    local heights = {}
+    for _, cid in ipairs({ "dun-morogh", "loch-modan", "silithus" }) do
+        FG:SetChapter(cid)
+        heights[#heights + 1] = f._h
+    end
+    FG:StartPrep("dg-deadmines")
+    heights[#heights + 1] = f._h
+    FG:EndPrep("left")
+    local same = true
+    for _, h in ipairs(heights) do if h ~= H then same = false end end
+    check(same, "guide window: always " .. H .. " px high (chapters, prep)")
+    check(f.contentBottom <= H, string.format("rows end inside the window (%d of %d)", f.contentBottom, H))
+    -- long steps: fewer rows, same size
+    FG:SetChapter("loch-modan")
+    local before = FG.rowsShown
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 40 end end
+    FG:RenderUI()
+    check(f._h == H and FG.rowsShown < before and f.contentBottom <= H,
+        string.format("three-line steps: %d rows instead of %d, the window keeps its size", FG.rowsShown, before))
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 12 end end
+    FG:RenderUI()
+    -- compact: fixed too, one row
+    FG:SetCompact(true)
+    check(f._h == FG.COMPACT_HEIGHT and FG.rowsShown == 1, "compact: " .. FG.COMPACT_HEIGHT .. " px, current step only")
+    FG:SetCompact(false)
+    check(f._h == H, "back to medium")
+    -- size presets
+    SlashCmdList.STEPWISE("size large")
+    check(FG.DB.ui.size == "large" and f._h == FG.SIZES.large[2], "/fg size large")
+    SlashCmdList.STEPWISE("size medium")
+
+    -- styles
+    printed = {}
+    SlashCmdList.STEPWISE("style modern")
+    check(FG.DB.ui.style == "modern" and said("style: modern"), "/fg style modern")
+    local row = f.rows[1]
+    check(row.stripe:IsShown() and f._h == H, "modern: colour stripe on the rows, same window size")
+    local cur = FG:CurrentStep()
+    local curRow
+    for _, r in ipairs(f.rows) do if r.step == cur and r:IsShown() then curRow = r end end
+    check(curRow and curRow.tag:IsShown() and curRow.tag:GetText():find("current"), "modern: the current step has its tag")
+    SlashCmdList.STEPWISE("style")
+    check(FG.DB.ui.style == "classic" and not curRow.tag:IsShown(), "/fg style with no name switches back to classic")
+    printed = {}
+    SlashCmdList.STEPWISE("style shiny")
+    check(FG.DB.ui.style == "classic" and said("styles: classic, modern"), "unknown style: list of styles")
+
+    -- /fg opens the options
+    SlashCmdList.STEPWISE("")
+    local o = StepwiseOptions
+    check(o and o:IsShown(), "/fg opens the options")
+    check(o.controls.style.buttons[1].selected and not o.controls.style.buttons[2].selected, "options: classic selected")
+    o.controls.style.buttons[2]:GetScript("OnClick")(o.controls.style.buttons[2])
+    check(FG.DB.ui.style == "modern" and o.controls.style.buttons[2].selected, "options: click Modern")
+    o.controls.size.buttons[1]:GetScript("OnClick")(o.controls.size.buttons[1])
+    check(FG.DB.ui.size == "small" and f._h == FG.SIZES.small[2], "options: Small window")
+    o.controls.size.buttons[2]:GetScript("OnClick")(o.controls.size.buttons[2])
+    o.controls.compact:GetScript("OnClick")(o.controls.compact)
+    check(FG.CDB.collapsed and o.controls.compact.box:GetChecked(), "options: compact on")
+    o.controls.compact:GetScript("OnClick")(o.controls.compact)
+    check(not FG.CDB.collapsed, "options: compact off")
+    -- guide language: the game client's (auto), English or Italian
+    local lc = o.controls.lang
+    local function langSel() for _, bt in ipairs(lc.buttons) do if bt.selected then return bt.value end end end
+    check(lc and langSel() == "auto" and FG:Lang() == (LOCALE == "itIT" and "it" or "en"), "options: language follows the game client")
+    lc.buttons[3]:GetScript("OnClick")(lc.buttons[3])
+    local cur = FG:CurrentStep()
+    check(FG:Lang() == "it" and langSel() == "it" and FG:StepText(cur) == cur.it and cur.it ~= cur.en,
+        "options: Italiano, the steps in Italian (" .. tostring(cur.id) .. ")")
+    local ch = FG:Chapter()
+    check(FG:Sections(ch) == ch.sections.it, "Italian: chapter sections in Italian")
+    local pr = FG.classToken
+    FG.classToken = "priest"
+    check(FG:TalentTip(40):find("^Respec: Sposta") and FG:TalentTip(13) == "Spirit Tap 2/5 (Shadow)",
+        "Italian: the respec told in Italian, talent names as the game has them")
+    local pages = FG:OverviewPages()
+    check(pages[1].id == "leveling-talents" and pages[1].title == "Talenti di leveling", "Italian: Overview pages in Italian, same order")
+    FG.classToken = pr
+    SlashCmdList.STEPWISE("lang en")
+    check(FG:Lang() == "en" and FG:StepText(cur) == cur.en and langSel() == "en", "/fg lang en")
+    SlashCmdList.STEPWISE("lang auto")
+    check(FG.DB.ui.lang == nil and langSel() == "auto", "/fg lang auto: back to the game client's")
+    o.controls.shown:GetScript("OnClick")(o.controls.shown)
+    check(not f:IsShown() and not o.controls.shown.box:GetChecked(), "options: hide the guide window")
+    o.controls.shown:GetScript("OnClick")(o.controls.shown)
+    check(f:IsShown(), "options: show it again")
+
+    -- minimap button
+    local mb = StepwiseMinimapButton
+    check(mb and mb:IsShown(), "minimap button shown")
+    o.controls.minimap:GetScript("OnClick")(o.controls.minimap)
+    check(not mb:IsShown() and FG.DB.ui.minimap.hide and not o.controls.minimap.box:GetChecked(), "options: minimap button hidden")
+    SlashCmdList.STEPWISE("minimap")
+    check(mb:IsShown() and not FG.DB.ui.minimap.hide, "/fg minimap shows it again")
+    SlashCmdList.STEPWISE("")
+    check(not o:IsShown(), "/fg again closes the options")
+    mb:GetScript("OnClick")(mb, "LeftButton")
+    check(o:IsShown(), "minimap left-click: options")
+    mb:GetScript("OnClick")(mb, "RightButton")
+    check(not f:IsShown(), "minimap right-click: hides the guide")
+    mb:GetScript("OnClick")(mb, "RightButton")
+    check(f:IsShown(), "minimap right-click: shows it")
+    mb:GetScript("OnClick")(mb, "LeftButton")
+    -- popups follow the style
+    FG:ShowNote(FG.stepById["lm040"])
+    check(StepwiseNote:IsShown(), "note window in the modern style")
+    StepwiseNote:Hide()
+    SlashCmdList.STEPWISE("style classic")
+    -- every chapter of the route renders in both styles at every size
+    for _, style in ipairs(FG.STYLE_ORDER) do
+        FG:SetStyle(style)
+        for _, size in ipairs(FG.SIZE_ORDER) do
+            FG:SetWindowSize(size)
+            local ok = true
+            for _, cid in ipairs(D.route) do
+                FG:SetChapter(cid)
+                if f._h ~= FG.SIZES[size][2] or f.contentBottom > FG.SIZES[size][2] then ok = false end
+            end
+            check(ok, string.format("%s, %s: every chapter fits a %d px window", style, size, FG.SIZES[size][2]))
+        end
+    end
+    FG:SetStyle("classic")
+    FG:SetWindowSize("medium")
+    wipe(FG.CDB.done)
+    realprint("ALL OK styles and options")
+end

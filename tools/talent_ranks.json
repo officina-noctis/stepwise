@@ -1,0 +1,2412 @@
+{
+ "_source": "WoW Forever talent trees (ranks and points needed in the tree), from timesaver.gg/tools/wow-forever/talent-calculator, which reads them from the game client. Checked 2026-12-09.",
+ "classes": {
+  "priest": {
+   "Discipline": [
+    [
+     "Power in Light",
+     5,
+     0
+    ],
+    [
+     "Wand Specialization",
+     2,
+     0
+    ],
+    [
+     "Twin Disciplines",
+     5,
+     0
+    ],
+    [
+     "Silent Resolve",
+     3,
+     5
+    ],
+    [
+     "Holy Precision",
+     3,
+     5
+    ],
+    [
+     "Mental Strength",
+     5,
+     5
+    ],
+    [
+     "Martyrdom",
+     2,
+     5
+    ],
+    [
+     "Mental Agility",
+     3,
+     10
+    ],
+    [
+     "Inner Focus",
+     1,
+     10
+    ],
+    [
+     "Improved Power Word: Shield",
+     3,
+     10
+    ],
+    [
+     "Meditation",
+     3,
+     10
+    ],
+    [
+     "Improved Inner Fire",
+     3,
+     15
+    ],
+    [
+     "Improved Mana Burn",
+     2,
+     15
+    ],
+    [
+     "Soul Warding",
+     1,
+     15
+    ],
+    [
+     "Penance",
+     1,
+     20
+    ],
+    [
+     "Renewed Hope",
+     5,
+     20
+    ],
+    [
+     "Divine Aegis",
+     3,
+     25
+    ],
+    [
+     "Power Infusion",
+     1,
+     30
+    ]
+   ],
+   "Holy": [
+    [
+     "Twilight Focus",
+     3,
+     0
+    ],
+    [
+     "Improved Renew",
+     3,
+     0
+    ],
+    [
+     "Holy Specialization",
+     5,
+     0
+    ],
+    [
+     "Spell Warding",
+     5,
+     5
+    ],
+    [
+     "Divine Fury",
+     5,
+     5
+    ],
+    [
+     "Holy Nova",
+     1,
+     10
+    ],
+    [
+     "Blessed Recovery",
+     3,
+     10
+    ],
+    [
+     "Inspiration",
+     3,
+     10
+    ],
+    [
+     "Holy Reach",
+     2,
+     15
+    ],
+    [
+     "Improved Healing",
+     3,
+     15
+    ],
+    [
+     "Searing Light",
+     2,
+     15
+    ],
+    [
+     "Holy Binding",
+     1,
+     15
+    ],
+    [
+     "Litany of Light",
+     2,
+     20
+    ],
+    [
+     "Spirit of Redemption",
+     1,
+     20
+    ],
+    [
+     "Spiritual Guidance",
+     5,
+     20
+    ],
+    [
+     "Spiritual Healing",
+     3,
+     25
+    ],
+    [
+     "Prayer of Mending",
+     1,
+     30
+    ]
+   ],
+   "Shadow": [
+    [
+     "Shadow Focus",
+     5,
+     0
+    ],
+    [
+     "Blackout",
+     5,
+     0
+    ],
+    [
+     "Spirit Tap",
+     5,
+     0
+    ],
+    [
+     "Improved Mind Blast",
+     5,
+     5
+    ],
+    [
+     "Improved Shadow Word: Pain",
+     2,
+     5
+    ],
+    [
+     "Shadow Reach",
+     2,
+     5
+    ],
+    [
+     "Improved Psychic Scream",
+     2,
+     10
+    ],
+    [
+     "Mind Flay",
+     1,
+     10
+    ],
+    [
+     "Improved Mind Flay",
+     2,
+     10
+    ],
+    [
+     "Dark Inspiration",
+     5,
+     15
+    ],
+    [
+     "Vampiric Embrace",
+     1,
+     15
+    ],
+    [
+     "Shadow Weaving",
+     3,
+     15
+    ],
+    [
+     "Silence",
+     1,
+     20
+    ],
+    [
+     "Devouring Contagion",
+     2,
+     20
+    ],
+    [
+     "Early Demise",
+     2,
+     25
+    ],
+    [
+     "Darkness",
+     5,
+     25
+    ],
+    [
+     "Shadowform",
+     1,
+     30
+    ]
+   ]
+  },
+  "mage": {
+   "Arcane": [
+    [
+     "Wand Specialization",
+     2,
+     0
+    ],
+    [
+     "Improved Channeling",
+     5,
+     0
+    ],
+    [
+     "Arcane Resilience",
+     3,
+     0
+    ],
+    [
+     "Arcane Subtlety",
+     2,
+     5
+    ],
+    [
+     "Magic Absorption",
+     2,
+     5
+    ],
+    [
+     "Arcane Concentration",
+     5,
+     5
+    ],
+    [
+     "Missile Barrage",
+     2,
+     5
+    ],
+    [
+     "Arcane Geometry",
+     2,
+     10
+    ],
+    [
+     "Arcane Impact",
+     3,
+     10
+    ],
+    [
+     "Arcane Blast",
+     1,
+     10
+    ],
+    [
+     "Arcane Shielding",
+     2,
+     15
+    ],
+    [
+     "Improved Counterspell",
+     2,
+     15
+    ],
+    [
+     "Arcane Meditation",
+     3,
+     15
+    ],
+    [
+     "Arcane Wrath",
+     1,
+     15
+    ],
+    [
+     "Presence of Mind",
+     1,
+     20
+    ],
+    [
+     "Arcane Mind",
+     5,
+     20
+    ],
+    [
+     "Arcane Instability",
+     3,
+     25
+    ],
+    [
+     "Arcane Power",
+     1,
+     30
+    ]
+   ],
+   "Fire": [
+    [
+     "Incineration",
+     5,
+     0
+    ],
+    [
+     "Accelerant",
+     5,
+     0
+    ],
+    [
+     "Ignite",
+     5,
+     5
+    ],
+    [
+     "Flame Throwing",
+     2,
+     5
+    ],
+    [
+     "Impact",
+     3,
+     5
+    ],
+    [
+     "Burning Soul",
+     3,
+     10
+    ],
+    [
+     "Improved Flamestrike",
+     3,
+     10
+    ],
+    [
+     "Pyroblast",
+     1,
+     10
+    ],
+    [
+     "Improved Fire Blast",
+     2,
+     10
+    ],
+    [
+     "Improved Scorch",
+     3,
+     15
+    ],
+    [
+     "Improved Fire Ward",
+     2,
+     15
+    ],
+    [
+     "Heating Up",
+     1,
+     15
+    ],
+    [
+     "Master of Elements",
+     3,
+     15
+    ],
+    [
+     "Critical Mass",
+     3,
+     20
+    ],
+    [
+     "Blast Wave",
+     1,
+     20
+    ],
+    [
+     "Fire Power",
+     3,
+     25
+    ],
+    [
+     "Combustion",
+     1,
+     30
+    ]
+   ],
+   "Frost": [
+    [
+     "Frost Warding",
+     2,
+     0
+    ],
+    [
+     "Improved Frostbolt",
+     5,
+     0
+    ],
+    [
+     "Precision",
+     3,
+     0
+    ],
+    [
+     "Ice Shards",
+     5,
+     5
+    ],
+    [
+     "Frostbite",
+     3,
+     5
+    ],
+    [
+     "Improved Frost Nova",
+     2,
+     5
+    ],
+    [
+     "Permafrost",
+     3,
+     5
+    ],
+    [
+     "Frost Channeling",
+     3,
+     10
+    ],
+    [
+     "Improved Blizzard",
+     3,
+     10
+    ],
+    [
+     "Ice Lance",
+     1,
+     10
+    ],
+    [
+     "Arctic Reach",
+     2,
+     15
+    ],
+    [
+     "Ice Block",
+     1,
+     15
+    ],
+    [
+     "Shatter",
+     3,
+     15
+    ],
+    [
+     "Improved Cone of Cold",
+     3,
+     20
+    ],
+    [
+     "Cold Snap",
+     1,
+     20
+    ],
+    [
+     "Fingers of Frost",
+     2,
+     20
+    ],
+    [
+     "Winter's Chill",
+     5,
+     25
+    ],
+    [
+     "Ice Barrier",
+     1,
+     30
+    ]
+   ]
+  },
+  "warlock": {
+   "Affliction": [
+    [
+     "Improved Life Tap",
+     2,
+     0
+    ],
+    [
+     "Suppression",
+     5,
+     0
+    ],
+    [
+     "Improved Corruption",
+     5,
+     0
+    ],
+    [
+     "Grim Reach",
+     2,
+     5
+    ],
+    [
+     "Soul Harvest",
+     2,
+     5
+    ],
+    [
+     "Improved Drains",
+     3,
+     5
+    ],
+    [
+     "Improved Bane of Agony",
+     2,
+     10
+    ],
+    [
+     "Fel Concentration",
+     3,
+     10
+    ],
+    [
+     "Amplify Curse",
+     1,
+     10
+    ],
+    [
+     "Pandemic",
+     3,
+     10
+    ],
+    [
+     "Malevolence",
+     5,
+     15
+    ],
+    [
+     "Nightfall",
+     2,
+     15
+    ],
+    [
+     "Curse of Exhaustion",
+     1,
+     15
+    ],
+    [
+     "Siphon Life",
+     1,
+     20
+    ],
+    [
+     "Soul Siphon",
+     3,
+     20
+    ],
+    [
+     "Shadow Mastery",
+     5,
+     25
+    ],
+    [
+     "Wrack",
+     1,
+     30
+    ]
+   ],
+   "Demonology": [
+    [
+     "Improved Health Funnel",
+     2,
+     0
+    ],
+    [
+     "Improved Imp",
+     3,
+     0
+    ],
+    [
+     "Demonic Embrace",
+     5,
+     0
+    ],
+    [
+     "Unholy Power",
+     5,
+     0
+    ],
+    [
+     "Demonic Aegis",
+     2,
+     5
+    ],
+    [
+     "Improved Voidwalker",
+     3,
+     5
+    ],
+    [
+     "Fel Vitality",
+     3,
+     5
+    ],
+    [
+     "Demonic Energies",
+     2,
+     5
+    ],
+    [
+     "Improved Sayaad",
+     3,
+     10
+    ],
+    [
+     "Demonic Sacrifice",
+     1,
+     10
+    ],
+    [
+     "Master Summoner",
+     2,
+     10
+    ],
+    [
+     "Decimation",
+     2,
+     15
+    ],
+    [
+     "Fel Domination",
+     1,
+     15
+    ],
+    [
+     "Demonic Brand",
+     3,
+     15
+    ],
+    [
+     "Improved Felhunter",
+     3,
+     20
+    ],
+    [
+     "Soul Link",
+     1,
+     20
+    ],
+    [
+     "Demonic Knowledge",
+     3,
+     20
+    ],
+    [
+     "Master Demonologist",
+     5,
+     25
+    ],
+    [
+     "Demonic Pact",
+     1,
+     30
+    ]
+   ],
+   "Destruction": [
+    [
+     "Destructive Reach",
+     2,
+     0
+    ],
+    [
+     "Improved Shadow Bolt",
+     5,
+     0
+    ],
+    [
+     "Bane",
+     5,
+     0
+    ],
+    [
+     "Molten Skin",
+     5,
+     5
+    ],
+    [
+     "Cataclysm",
+     3,
+     5
+    ],
+    [
+     "Aftermath",
+     5,
+     5
+    ],
+    [
+     "Ruin",
+     5,
+     10
+    ],
+    [
+     "Shadowburn",
+     1,
+     10
+    ],
+    [
+     "Intensity",
+     3,
+     15
+    ],
+    [
+     "Agonizing Flames",
+     3,
+     15
+    ],
+    [
+     "Conflagrate",
+     1,
+     15
+    ],
+    [
+     "Pyroclasm",
+     2,
+     20
+    ],
+    [
+     "Bane of Havoc",
+     1,
+     20
+    ],
+    [
+     "Fire and Brimstone",
+     3,
+     20
+    ],
+    [
+     "Shadow and Flame",
+     5,
+     25
+    ],
+    [
+     "Incinerate",
+     1,
+     30
+    ]
+   ]
+  },
+  "paladin": {
+   "Holy": [
+    [
+     "Spiritual Focus",
+     5,
+     0
+    ],
+    [
+     "Divine Strength",
+     5,
+     0
+    ],
+    [
+     "Healing Light",
+     3,
+     5
+    ],
+    [
+     "Reverence",
+     2,
+     5
+    ],
+    [
+     "Improved Seals",
+     5,
+     5
+    ],
+    [
+     "Purifying Power",
+     2,
+     5
+    ],
+    [
+     "Divine Favor",
+     1,
+     10
+    ],
+    [
+     "Illumination",
+     5,
+     10
+    ],
+    [
+     "Holy Conduit",
+     2,
+     10
+    ],
+    [
+     "Divine Precision",
+     2,
+     15
+    ],
+    [
+     "Infusion of Light",
+     2,
+     15
+    ],
+    [
+     "Oath of Light",
+     1,
+     15
+    ],
+    [
+     "Consecrated Ground",
+     2,
+     20
+    ],
+    [
+     "Holy Shock",
+     1,
+     20
+    ],
+    [
+     "Boundless Light",
+     2,
+     20
+    ],
+    [
+     "Holy Power",
+     5,
+     25
+    ],
+    [
+     "Light's Vigil",
+     1,
+     30
+    ]
+   ],
+   "Protection": [
+    [
+     "Divine Intellect",
+     5,
+     0
+    ],
+    [
+     "Redoubt",
+     5,
+     0
+    ],
+    [
+     "Precision",
+     3,
+     5
+    ],
+    [
+     "Guardian's Favor",
+     2,
+     5
+    ],
+    [
+     "Sacred Duty",
+     2,
+     5
+    ],
+    [
+     "Templar's Bulwark",
+     1,
+     10
+    ],
+    [
+     "Improved Hammer of Justice",
+     3,
+     10
+    ],
+    [
+     "Shield Specialization",
+     2,
+     10
+    ],
+    [
+     "Toughness",
+     5,
+     10
+    ],
+    [
+     "Swift Judgement",
+     1,
+     15
+    ],
+    [
+     "Improved Righteous Fury",
+     3,
+     15
+    ],
+    [
+     "Anticipation",
+     5,
+     15
+    ],
+    [
+     "Stoicism",
+     2,
+     20
+    ],
+    [
+     "Holy Shield",
+     1,
+     20
+    ],
+    [
+     "Reckoning",
+     5,
+     20
+    ],
+    [
+     "Iron Creed",
+     3,
+     25
+    ],
+    [
+     "Shieldsworn",
+     1,
+     30
+    ]
+   ],
+   "Retribution": [
+    [
+     "Deflection",
+     5,
+     0
+    ],
+    [
+     "Benediction",
+     5,
+     0
+    ],
+    [
+     "Improved Judgement",
+     2,
+     5
+    ],
+    [
+     "Conviction",
+     3,
+     5
+    ],
+    [
+     "Sanctified Judgement",
+     3,
+     5
+    ],
+    [
+     "Vindication",
+     3,
+     10
+    ],
+    [
+     "Unyielding Faith",
+     2,
+     10
+    ],
+    [
+     "Seal of Command",
+     1,
+     10
+    ],
+    [
+     "Pursuit of Justice",
+     2,
+     10
+    ],
+    [
+     "Eye for an Eye",
+     2,
+     15
+    ],
+    [
+     "Sacred Arbiter",
+     1,
+     15
+    ],
+    [
+     "Two-Handed Weapon Specialization",
+     3,
+     15
+    ],
+    [
+     "Turn Evil",
+     2,
+     20
+    ],
+    [
+     "Repentance",
+     1,
+     20
+    ],
+    [
+     "Vengeance",
+     3,
+     20
+    ],
+    [
+     "Champion of the Light",
+     5,
+     25
+    ],
+    [
+     "Unsealed Wrath",
+     1,
+     30
+    ]
+   ]
+  },
+  "warrior": {
+   "Arms": [
+    [
+     "Improved Heroic Strike",
+     3,
+     0
+    ],
+    [
+     "Deflection",
+     5,
+     0
+    ],
+    [
+     "Improved Rend",
+     3,
+     0
+    ],
+    [
+     "Improved Charge",
+     2,
+     5
+    ],
+    [
+     "Improved Tactical Mastery",
+     3,
+     5
+    ],
+    [
+     "Improved Overpower",
+     2,
+     5
+    ],
+    [
+     "Anger Management",
+     1,
+     10
+    ],
+    [
+     "Deep Wounds",
+     3,
+     10
+    ],
+    [
+     "Spearing Strike",
+     1,
+     15
+    ],
+    [
+     "Two-Handed Weapon Specialization",
+     3,
+     15
+    ],
+    [
+     "Impale",
+     2,
+     15
+    ],
+    [
+     "Bloodthrill",
+     2,
+     20
+    ],
+    [
+     "Sweeping Strikes",
+     1,
+     20
+    ],
+    [
+     "Weaponmaster",
+     5,
+     20
+    ],
+    [
+     "Improved Slam",
+     2,
+     25
+    ],
+    [
+     "Improved Hamstring",
+     3,
+     25
+    ],
+    [
+     "Mortal Strike",
+     1,
+     30
+    ]
+   ],
+   "Fury": [
+    [
+     "Booming Voice",
+     5,
+     0
+    ],
+    [
+     "Cruelty",
+     5,
+     0
+    ],
+    [
+     "Lingering Rage",
+     5,
+     5
+    ],
+    [
+     "Unbridled Wrath",
+     5,
+     5
+    ],
+    [
+     "Furious Precision",
+     3,
+     10
+    ],
+    [
+     "Piercing Howl",
+     1,
+     10
+    ],
+    [
+     "Blood Craze",
+     3,
+     10
+    ],
+    [
+     "Enrage",
+     5,
+     10
+    ],
+    [
+     "Dual Wield Specialization",
+     5,
+     15
+    ],
+    [
+     "Reckless Swings",
+     1,
+     15
+    ],
+    [
+     "Improved Execute",
+     2,
+     15
+    ],
+    [
+     "Improved Berserker Rage",
+     2,
+     20
+    ],
+    [
+     "Death Wish",
+     1,
+     20
+    ],
+    [
+     "Gore Drinker",
+     2,
+     20
+    ],
+    [
+     "Improved Intercept",
+     2,
+     20
+    ],
+    [
+     "Improved Whirlwind",
+     2,
+     25
+    ],
+    [
+     "Flurry",
+     3,
+     25
+    ],
+    [
+     "Bloodthirst",
+     1,
+     30
+    ]
+   ],
+   "Protection": [
+    [
+     "Improved Bloodrage",
+     2,
+     0
+    ],
+    [
+     "Shield Specialization",
+     5,
+     0
+    ],
+    [
+     "Iron Will",
+     5,
+     0
+    ],
+    [
+     "Anticipation",
+     5,
+     5
+    ],
+    [
+     "Improved Revenge",
+     3,
+     5
+    ],
+    [
+     "Improved Thunder Clap",
+     3,
+     5
+    ],
+    [
+     "Last Stand",
+     1,
+     10
+    ],
+    [
+     "Master of Defense",
+     2,
+     10
+    ],
+    [
+     "Improved Disarm",
+     3,
+     10
+    ],
+    [
+     "Defiance",
+     3,
+     10
+    ],
+    [
+     "Improved Sunder Armor",
+     3,
+     15
+    ],
+    [
+     "Vanguard",
+     1,
+     15
+    ],
+    [
+     "Improved Shield Bash",
+     2,
+     15
+    ],
+    [
+     "Improved Shield Wall",
+     2,
+     20
+    ],
+    [
+     "Concussion Blow",
+     1,
+     20
+    ],
+    [
+     "Focused Rage",
+     3,
+     20
+    ],
+    [
+     "Bastion",
+     5,
+     25
+    ],
+    [
+     "Shield Slam",
+     1,
+     30
+    ]
+   ]
+  },
+  "hunter": {
+   "Beast Mastery": [
+    [
+     "Deadly Aspects",
+     5,
+     0
+    ],
+    [
+     "Endurance Training",
+     5,
+     0
+    ],
+    [
+     "Focused Fire",
+     2,
+     5
+    ],
+    [
+     "Improved Aspect of the Monkey",
+     3,
+     5
+    ],
+    [
+     "Improved Revive Pet",
+     2,
+     5
+    ],
+    [
+     "Pathfinding",
+     2,
+     10
+    ],
+    [
+     "Bestial Swiftness",
+     1,
+     10
+    ],
+    [
+     "Unleashed Fury",
+     5,
+     10
+    ],
+    [
+     "Improved Mend Pet",
+     2,
+     15
+    ],
+    [
+     "Ferocity",
+     5,
+     15
+    ],
+    [
+     "Summon Hawk",
+     1,
+     15
+    ],
+    [
+     "Spirit Bond",
+     2,
+     20
+    ],
+    [
+     "Intimidation",
+     1,
+     20
+    ],
+    [
+     "Bestial Discipline",
+     2,
+     20
+    ],
+    [
+     "Frenzy",
+     5,
+     25
+    ],
+    [
+     "Bestial Wrath",
+     1,
+     30
+    ]
+   ],
+   "Marksmanship": [
+    [
+     "Hawk Eye",
+     3,
+     0
+    ],
+    [
+     "Improved Concussive Shot",
+     5,
+     0
+    ],
+    [
+     "Lethal Attacks",
+     5,
+     0
+    ],
+    [
+     "Improved Stings",
+     3,
+     5
+    ],
+    [
+     "Efficiency",
+     5,
+     5
+    ],
+    [
+     "Careful Aim",
+     5,
+     5
+    ],
+    [
+     "Rapid Killing",
+     2,
+     10
+    ],
+    [
+     "Improved Arcane Shot",
+     5,
+     10
+    ],
+    [
+     "Lone Wolf",
+     1,
+     10
+    ],
+    [
+     "Trueshot Aura",
+     1,
+     15
+    ],
+    [
+     "Mortal Shots",
+     5,
+     15
+    ],
+    [
+     "Rapid Recuperation",
+     2,
+     20
+    ],
+    [
+     "Barrage",
+     3,
+     20
+    ],
+    [
+     "Scatter Shot",
+     1,
+     20
+    ],
+    [
+     "Ranged Weapon Specialization",
+     5,
+     25
+    ],
+    [
+     "Sniper Shot",
+     1,
+     30
+    ]
+   ],
+   "Survival": [
+    [
+     "Improved Tracking",
+     5,
+     0
+    ],
+    [
+     "Deflection",
+     5,
+     0
+    ],
+    [
+     "Entrapment",
+     5,
+     5
+    ],
+    [
+     "Savage Strikes",
+     2,
+     5
+    ],
+    [
+     "Survivalist",
+     5,
+     5
+    ],
+    [
+     "Improved Wing Clip",
+     3,
+     5
+    ],
+    [
+     "Clever Traps",
+     2,
+     10
+    ],
+    [
+     "Surefooted",
+     3,
+     10
+    ],
+    [
+     "Deterrence",
+     1,
+     10
+    ],
+    [
+     "Survival Tactics",
+     2,
+     15
+    ],
+    [
+     "Predator's Edge",
+     5,
+     15
+    ],
+    [
+     "Counterattack",
+     1,
+     15
+    ],
+    [
+     "Resourcefulness",
+     2,
+     20
+    ],
+    [
+     "Expose Prey",
+     2,
+     20
+    ],
+    [
+     "Survivalist's Discipline",
+     2,
+     20
+    ],
+    [
+     "Strider Kick",
+     1,
+     20
+    ],
+    [
+     "Lightning Reflexes",
+     5,
+     25
+    ],
+    [
+     "Lacerating Strikes",
+     1,
+     30
+    ]
+   ]
+  },
+  "rogue": {
+   "Assassination": [
+    [
+     "Improved Gouge",
+     3,
+     0
+    ],
+    [
+     "Remorseless Attacks",
+     2,
+     0
+    ],
+    [
+     "Malice",
+     5,
+     0
+    ],
+    [
+     "Ruthlessness",
+     3,
+     5
+    ],
+    [
+     "Improved Expose Armor",
+     2,
+     5
+    ],
+    [
+     "Improved Slice and Dice",
+     3,
+     5
+    ],
+    [
+     "Vigor",
+     2,
+     10
+    ],
+    [
+     "Blood Splatter",
+     1,
+     10
+    ],
+    [
+     "Lethality",
+     2,
+     10
+    ],
+    [
+     "Vile Poisons",
+     5,
+     15
+    ],
+    [
+     "Cold Blood",
+     1,
+     15
+    ],
+    [
+     "Improved Poisons",
+     5,
+     15
+    ],
+    [
+     "Relentless Strikes",
+     5,
+     20
+    ],
+    [
+     "Venom",
+     1,
+     20
+    ],
+    [
+     "Improved Kidney Shot",
+     2,
+     20
+    ],
+    [
+     "Seal Fate",
+     3,
+     25
+    ],
+    [
+     "Mutilate",
+     1,
+     30
+    ]
+   ],
+   "Combat": [
+    [
+     "Coup de Grace",
+     3,
+     0
+    ],
+    [
+     "Efficient Strikes",
+     2,
+     0
+    ],
+    [
+     "Lightning Reflexes",
+     5,
+     0
+    ],
+    [
+     "Puncturing Wounds",
+     3,
+     5
+    ],
+    [
+     "Deflection",
+     3,
+     5
+    ],
+    [
+     "Precision",
+     3,
+     5
+    ],
+    [
+     "Improved Sprint",
+     2,
+     5
+    ],
+    [
+     "Endurance",
+     2,
+     10
+    ],
+    [
+     "Riposte",
+     1,
+     10
+    ],
+    [
+     "Composure",
+     2,
+     10
+    ],
+    [
+     "Improved Kick",
+     2,
+     15
+    ],
+    [
+     "Flawless Execution",
+     1,
+     15
+    ],
+    [
+     "Weapon Expertise",
+     2,
+     15
+    ],
+    [
+     "Aggression",
+     3,
+     15
+    ],
+    [
+     "Dual Wield Specialization",
+     2,
+     20
+    ],
+    [
+     "Blade Flurry",
+     1,
+     20
+    ],
+    [
+     "Hack and Slash",
+     5,
+     20
+    ],
+    [
+     "Flash of Steel",
+     5,
+     25
+    ],
+    [
+     "Adrenaline Rush",
+     1,
+     30
+    ]
+   ],
+   "Subtlety": [
+    [
+     "Setup",
+     3,
+     0
+    ],
+    [
+     "Master of Deception",
+     3,
+     0
+    ],
+    [
+     "Opportunity",
+     5,
+     0
+    ],
+    [
+     "Dirty Deeds",
+     2,
+     5
+    ],
+    [
+     "Camouflage",
+     3,
+     5
+    ],
+    [
+     "Improved Ambush",
+     3,
+     5
+    ],
+    [
+     "Dirty Tricks",
+     2,
+     5
+    ],
+    [
+     "Initiative",
+     3,
+     10
+    ],
+    [
+     "Premeditation",
+     1,
+     10
+    ],
+    [
+     "Serrated Blades",
+     3,
+     10
+    ],
+    [
+     "Elusiveness",
+     2,
+     15
+    ],
+    [
+     "Ghostly Strike",
+     1,
+     15
+    ],
+    [
+     "Quick Getaway",
+     2,
+     15
+    ],
+    [
+     "Heightened Senses",
+     2,
+     20
+    ],
+    [
+     "Preparation",
+     1,
+     20
+    ],
+    [
+     "Hemorrhage",
+     1,
+     20
+    ],
+    [
+     "Boot Knife",
+     5,
+     25
+    ],
+    [
+     "Death Mark",
+     1,
+     30
+    ]
+   ]
+  },
+  "druid": {
+   "Balance": [
+    [
+     "Starlight Wrath",
+     5,
+     0
+    ],
+    [
+     "Genesis",
+     5,
+     0
+    ],
+    [
+     "Moonglow",
+     3,
+     5
+    ],
+    [
+     "Moon and Stars",
+     2,
+     5
+    ],
+    [
+     "Nature's Majesty",
+     2,
+     5
+    ],
+    [
+     "Nature's Reach",
+     2,
+     5
+    ],
+    [
+     "Improved Entangling Roots",
+     3,
+     10
+    ],
+    [
+     "Nature's Splendor",
+     1,
+     10
+    ],
+    [
+     "Insect Swarm",
+     1,
+     15
+    ],
+    [
+     "Vengeance",
+     5,
+     15
+    ],
+    [
+     "Improved Starfire",
+     2,
+     15
+    ],
+    [
+     "Overgrowth",
+     2,
+     20
+    ],
+    [
+     "Nature's Grace",
+     1,
+     20
+    ],
+    [
+     "Eclipse",
+     3,
+     20
+    ],
+    [
+     "Dreamstate",
+     5,
+     25
+    ],
+    [
+     "Moonkin Form",
+     1,
+     30
+    ]
+   ],
+   "Feral Combat": [
+    [
+     "Ferocity",
+     5,
+     0
+    ],
+    [
+     "Furor",
+     5,
+     0
+    ],
+    [
+     "Feral Swiftness",
+     2,
+     5
+    ],
+    [
+     "Feral Instinct",
+     3,
+     5
+    ],
+    [
+     "Brutal Impact",
+     2,
+     5
+    ],
+    [
+     "Thick Hide",
+     3,
+     5
+    ],
+    [
+     "Shredding Attacks",
+     3,
+     10
+    ],
+    [
+     "Savage Fury",
+     2,
+     10
+    ],
+    [
+     "Feral Charge",
+     1,
+     10
+    ],
+    [
+     "Sharpened Claws",
+     2,
+     10
+    ],
+    [
+     "Predatory Strikes",
+     3,
+     15
+    ],
+    [
+     "Lacerate",
+     1,
+     15
+    ],
+    [
+     "Predatory Discipline",
+     1,
+     15
+    ],
+    [
+     "Blood Frenzy",
+     2,
+     15
+    ],
+    [
+     "Leader of the Pack",
+     1,
+     20
+    ],
+    [
+     "Natural Instinct",
+     2,
+     20
+    ],
+    [
+     "Rend and Tear",
+     5,
+     25
+    ],
+    [
+     "Natural Reaction",
+     5,
+     25
+    ],
+    [
+     "Primal Bite",
+     1,
+     30
+    ],
+    [
+     "Shifting Power",
+     1,
+     30
+    ]
+   ],
+   "Restoration": [
+    [
+     "Nature's Focus",
+     5,
+     0
+    ],
+    [
+     "Heart of the Wild",
+     5,
+     0
+    ],
+    [
+     "Naturalist",
+     5,
+     5
+    ],
+    [
+     "Reflection",
+     3,
+     5
+    ],
+    [
+     "Natural Shapeshifter",
+     3,
+     5
+    ],
+    [
+     "Subtlety",
+     3,
+     10
+    ],
+    [
+     "Gift of Nature",
+     5,
+     10
+    ],
+    [
+     "Bloom",
+     1,
+     10
+    ],
+    [
+     "Tranquil Spirit",
+     5,
+     15
+    ],
+    [
+     "Improved Rejuvenation",
+     3,
+     15
+    ],
+    [
+     "Swiftmend",
+     1,
+     15
+    ],
+    [
+     "Nature's Swiftness",
+     1,
+     20
+    ],
+    [
+     "Living Spirit",
+     3,
+     20
+    ],
+    [
+     "Improved Tranquility",
+     2,
+     20
+    ],
+    [
+     "Improved Regrowth",
+     5,
+     25
+    ],
+    [
+     "Wild Growth",
+     1,
+     30
+    ]
+   ]
+  },
+  "shaman": {
+   "Elemental": [
+    [
+     "Convection",
+     5,
+     0
+    ],
+    [
+     "Concussion",
+     5,
+     0
+    ],
+    [
+     "Elemental Devastation",
+     3,
+     5
+    ],
+    [
+     "Reverberation",
+     5,
+     5
+    ],
+    [
+     "Elemental Alacrity",
+     3,
+     5
+    ],
+    [
+     "Call of Flame",
+     3,
+     5
+    ],
+    [
+     "Elemental Focus",
+     1,
+     10
+    ],
+    [
+     "Elemental Warding",
+     3,
+     10
+    ],
+    [
+     "Trial by Fire",
+     2,
+     15
+    ],
+    [
+     "Eye of the Storm",
+     3,
+     15
+    ],
+    [
+     "Earthbound",
+     1,
+     15
+    ],
+    [
+     "Elemental Reach",
+     2,
+     20
+    ],
+    [
+     "Call of Thunder",
+     1,
+     20
+    ],
+    [
+     "Lightning Overload",
+     3,
+     20
+    ],
+    [
+     "Elemental Fury",
+     5,
+     25
+    ],
+    [
+     "Lightning Mastery",
+     1,
+     30
+    ]
+   ],
+   "Enhancement": [
+    [
+     "Earth's Grasp",
+     2,
+     0
+    ],
+    [
+     "Thundering Strikes",
+     5,
+     0
+    ],
+    [
+     "Ancestral Knowledge",
+     5,
+     0
+    ],
+    [
+     "Guardian Totems",
+     2,
+     5
+    ],
+    [
+     "Mental Dexterity",
+     3,
+     5
+    ],
+    [
+     "Improved Lightning Shield",
+     3,
+     5
+    ],
+    [
+     "Elemental Weapons",
+     3,
+     10
+    ],
+    [
+     "Shamanistic Focus",
+     1,
+     10
+    ],
+    [
+     "Anticipation",
+     3,
+     10
+    ],
+    [
+     "Toughness",
+     5,
+     15
+    ],
+    [
+     "Flurry",
+     5,
+     15
+    ],
+    [
+     "Stormstrike",
+     1,
+     15
+    ],
+    [
+     "Improved Ghost Wolf",
+     2,
+     15
+    ],
+    [
+     "Spirit Weapons",
+     1,
+     20
+    ],
+    [
+     "Mental Quickness",
+     2,
+     20
+    ],
+    [
+     "Improved Stormstrike",
+     2,
+     20
+    ],
+    [
+     "Maelstrom Weapon",
+     5,
+     25
+    ],
+    [
+     "Rage of the Farseer",
+     1,
+     30
+    ]
+   ],
+   "Restoration": [
+    [
+     "Improved Healing Wave",
+     5,
+     0
+    ],
+    [
+     "Tidal Focus",
+     5,
+     0
+    ],
+    [
+     "Mindfulness",
+     3,
+     5
+    ],
+    [
+     "Natural Grace",
+     3,
+     5
+    ],
+    [
+     "Totemic Focus",
+     5,
+     5
+    ],
+    [
+     "Improved Reincarnation",
+     2,
+     5
+    ],
+    [
+     "Ancestral Healing",
+     3,
+     10
+    ],
+    [
+     "Healing Focus",
+     3,
+     10
+    ],
+    [
+     "Water Shield",
+     1,
+     10
+    ],
+    [
+     "Tidal Mastery",
+     5,
+     15
+    ],
+    [
+     "Restorative Totems",
+     5,
+     15
+    ],
+    [
+     "Mana Tide Totem",
+     1,
+     15
+    ],
+    [
+     "Healing Way",
+     3,
+     20
+    ],
+    [
+     "Nature's Swiftness",
+     1,
+     20
+    ],
+    [
+     "Purification",
+     5,
+     25
+    ],
+    [
+     "Riptide",
+     1,
+     30
+    ]
+   ]
+  }
+ }
+}

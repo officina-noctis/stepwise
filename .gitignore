@@ -1,0 +1,8 @@
+# QuestieDB checkout and its JSON export (see BUILDING.md)
+ext/
+# build output: zips, match report
+out/
+*.zip
+test*.log
+__pycache__/
+.DS_Store

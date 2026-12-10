@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Stepwise: Forever Leveling Guide
+## Notes: 1-60 leveling guide for WoW Forever: step list, waypoints and quests checked off on their own. Every Alliance race and class: Human, Dwarf, Gnome, Night Elf, High Order Skyborne.
+## Author: robgazia
+# x-release-please-start-version
+## Version: 1.0.0
+# x-release-please-end
+## SavedVariables: StepwiseDB
+## SavedVariablesPerCharacter: StepwiseCharDB
+## OptionalDeps: TomTom
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## X-License: GPL-3.0
+## X-Credits: quest data from QuestieDB (GPLv3)
+
+Data.lua
+Core.lua
+Check.lua
+Verify.lua
+UI.lua

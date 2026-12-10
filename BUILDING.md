@@ -1,0 +1,70 @@
+# Building Stepwise
+
+The addon in `Stepwise/` is plain Lua; only `Stepwise/Data.lua` is generated. It is committed,
+so the repository installs as it is.
+
+## Data.lua
+
+`Data.lua` is built from the leveling guide in `guide/` (`data/route.json`, the chapters in
+`zones/en` and `zones/it`, the Overview in `zones/*/overview.md`) and from QuestieDB's Forever
+data:
+
+```sh
+# 1. QuestieDB's Forever data (raw tables + corrections) to JSON
+git clone https://github.com/Questie/QuestieDB ext/QuestieDB
+texlua tools/questie_export.lua ext/QuestieDB ext/questie-forever.json
+
+# 2. Guide + QuestieDB to Data.lua
+mkdir -p out
+python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
+    --questie ext/questie-forever.json \
+    --zones ext/QuestieDB/support/Forever/Zones/areaIdToUiMapId.lua \
+    --overrides tools/overrides.json \
+    --report out/match-report.txt
+```
+
+- `tools/talent_ranks.json` holds the game's talent trees (ranks, and points needed in the
+  tree, per talent): the build numbers each talent point with it and checks the guide's talent
+  plans (a `WARN` line for each problem).
+- `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, and the zones of a few
+  coordinates.
+- `out/match-report.txt` lists the quests left ambiguous or not found.
+
+## Tests
+
+`tools/harness.lua` loads the addon in a mock of the WoW API and plays through it:
+
+```sh
+lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise enUS
+lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise deDE
+lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise itIT
+```
+
+Any Lua 5.1-5.4 works (QuestieDB ships one in `tools/lua-binary/`). The CI workflow runs the
+three on every push and pull request.
+
+## Release setup (once)
+
+1. **GitHub, Settings > Actions > General > Workflow permissions**: "Read and write
+   permissions" and "Allow GitHub Actions to create and approve pull requests" (release-please
+   opens the release pull request).
+2. **GitHub, Settings > Secrets and variables > Actions**:
+   - secret `CF_API_TOKEN`: a token from https://www.curseforge.com/account/api-tokens
+   - variable `CF_PROJECT_ID`: the project's numeric ID (CurseForge project page, sidebar)
+   - optional variable `CF_GAME_VERSION`: the game version to tag files with, by name
+     (default `1.60.1`). If CurseForge has that name for more than one WoW flavor, the upload
+     stops and lists them: set `CF_GAME_VERSION_TYPE` (the Forever one) or `CF_GAME_VERSION_IDS`.
+   Without the token or the project ID the release still happens, only the CurseForge upload
+   is skipped.
+3. **The current version**: 1.0.0 was released by hand. Tag the first commit so release-please
+   starts from it: `git tag v1.0.0 && git push origin v1.0.0`.
+
+To check what the upload would send, without uploading:
+
+```sh
+python3 tools/curseforge_upload.py Stepwise-1.0.0.zip --version 1.0.0 --dry-run
+```
+
+## License
+
+GPLv3, like QuestieDB's data the addon is built from. See `LICENSE`.
