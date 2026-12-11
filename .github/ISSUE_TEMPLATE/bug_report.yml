@@ -1,0 +1,77 @@
+name: Bug report
+description: Something in Stepwise doesn't work as it should
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a bug! The more precise you are, the faster it gets fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected to see instead.
+      placeholder: The arrow points to Gadgetzan, but the quest giver is in Steamwheedle Port.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: What you did right before the bug, step by step. Leave it empty if you don't know.
+      placeholder: |
+        1. Accept The Thirsty Goblin
+        2. Look at the arrow
+  - type: input
+    id: where
+    attributes:
+      label: Chapter and step
+      description: The chapter title and the step number shown at the top of the guide window.
+      placeholder: Tanaris · Un'Goro Crater, step 51/58
+    validations:
+      required: true
+  - type: input
+    id: character
+    attributes:
+      label: Character
+      description: Race, class and level.
+      placeholder: Dwarf Paladin, level 52
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Stepwise version
+      description: Shown in the options window, which opens with `/sw`.
+      placeholder: 1.1.1
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Game client language
+      options:
+        - English
+        - Italian
+        - German
+        - French
+        - Spanish
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: addons
+    attributes:
+      label: Other addons
+      description: Quest or map addons you use alongside Stepwise, like TomTom or Questie.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshots
+      description: A screenshot of the guide window, and of the XP recap or the map if the bug is there. Drag and drop the images here.
+  - type: textarea
+    id: log
+    attributes:
+      label: Stepwise log
+      description: Type `/sw log` in the game chat, copy the text from the window that opens and paste it here. It lists the quests you accepted and turned in, and helps a lot with quest bugs.
+      render: text

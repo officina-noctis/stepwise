@@ -48,6 +48,10 @@ Left-click the minimap button for the options, right-click it to show or hide th
 - Made for the **Forever** client only (interface 16001).
 - **Speaks your language.** The guide is in English and Italian: it follows your game client, or pick the language in the options. Quests are matched by their quest ID, so steps check off on a client in any language.
 
+## Found a bug?
+
+[Report it on GitHub](https://github.com/officina-noctis/stepwise/issues/new?template=bug_report.yml): a short form asks for everything needed to fix it fast.
+
 ## Credits
 
 Quest IDs, quest givers, turn-in NPCs and spawn points come from [QuestieDB](https://github.com/Questie/QuestieDB), used under the GPLv3. Stepwise is not made by or affiliated with the Questie team.
