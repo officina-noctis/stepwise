@@ -40,8 +40,17 @@ lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise deDE
 lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise itIT
 ```
 
-Any Lua 5.1-5.4 works (QuestieDB ships one in `tools/lua-binary/`). The CI workflow runs the
-three on every push and pull request.
+The tests need Lua 5.1, the version of the game. Newer versions fail where the game doesn't:
+Lua 5.3 and later refuse a decimal number in `string.format("%x")`, and Lua 5.4 changes the
+order of `pairs` at every run. LuaJIT can't load `Data.lua` (too many constants). To get Lua 5.1:
+
+- macOS (Homebrew has no Lua 5.1), with [hererocks](https://github.com/luarocks/hererocks):
+  `python3 -m venv /tmp/hr && /tmp/hr/bin/pip install hererocks && /tmp/hr/bin/hererocks ~/.local/lua51 -l 5.1`,
+  then use `~/.local/lua51/bin/lua`
+- Linux: the `lua5.1` package, or QuestieDB's `tools/lua-binary/linux-x64/lua`
+- Windows: QuestieDB's `tools/lua-binary/lua.exe`
+
+The CI workflow runs the three with Lua 5.1 on every push and pull request.
 
 ## Release setup (once)
 
