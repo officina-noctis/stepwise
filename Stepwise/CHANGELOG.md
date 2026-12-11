@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/officina-noctis/stepwise/compare/v1.1.0...v1.1.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* XP recap counts every ready quest of the chapter ([#9](https://github.com/officina-noctis/stepwise/issues/9)) ([dfff3b0](https://github.com/officina-noctis/stepwise/commit/dfff3b00c9f388e26260f31670008ff61ede3b43))
+
 ## [1.1.0](https://github.com/officina-noctis/stepwise/compare/v1.0.0...v1.1.0) (2026-12-11)
 
 
