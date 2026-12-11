@@ -1,11 +1,13 @@
 -- Stepwise: guide window, options window, minimap button, popups and export window.
 -- Two styles, picked in the options or with /sw style:
 --   classic  Blizzard frames, gold border, the game's quest icons, progress bar
---   modern   flat panel, 1 px border, a colour stripe per step kind, the current step as a card
+--   modern   flat panel, 1 px border, a colour stripe per step kind, the current step as a card,
+--            the step kind's icon on the right of the text
 -- Both use only textures and fonts of the client. Nothing runs every frame (an OnUpdate only
 -- while the minimap button is dragged); the window is drawn again only when something changes.
--- The guide window has a fixed size (small / medium / large, or compact): it never grows with
--- its content; the steps that don't fit aren't shown (mouse wheel to scroll).
+-- The guide window has a fixed size (small / medium / large): it never grows with its content;
+-- the steps that don't fit aren't shown (mouse wheel to scroll). Compact shows the current step
+-- only, and takes the height that step needs.
 
 local _, ns = ...
 local FG = ns.FG
@@ -19,7 +21,7 @@ local MAX_LINES = 3          -- a step shows at most 3 lines; the tooltip has th
 
 FG.SIZES = { small = { 300, 250 }, medium = { 340, 330 }, large = { 400, 450 } }
 FG.SIZE_ORDER = { "small", "medium", "large" }
-FG.COMPACT_HEIGHT = 120      -- compact window: header and the current step
+FG.COMPACT_HEIGHT = 120      -- compact window: header and the current step (at least; more for a long step)
 
 -- ---------------------------------------------------------------------------
 -- Step kinds
@@ -72,7 +74,7 @@ FG.THEMES = {
         bar = "Interface\\TargetingFrame\\UI-StatusBar", barColor = { 0.72, 0.53, 0.04 },
         barBg = { 0, 0, 0, 0.8 }, barEdge = { 0.35, 0.29, 0.16, 1 }, barH = 6,
         titleY = -10, subY = -31, barY = -46, top = -58,
-        icons = true, blizzardBoxes = true,
+        icons = true, blizzardBoxes = true, rowIcon = "left",
         btnBg = { 0.24, 0.17, 0.07, 1 }, btnHover = { 0.35, 0.25, 0.10, 1 }, btnSel = { 0.55, 0.40, 0.08, 1 },
         btnEdge = { 0.55, 0.43, 0.23, 1 }, btnText = { 1, 0.82, 0 }, btnSelText = { 1, 1, 1 },
         noteBg = { 1, 0.82, 0, 0.25 }, banner = { 1, 0.2, 0.1, 0.18 }, back = { 0.25, 0.55, 1, 0.18 },
@@ -89,7 +91,7 @@ FG.THEMES = {
         current = { 0.09, 0.11, 0.16, 1 }, currentEdge = { 0.18, 0.29, 0.45, 1 },
         bar = WHITE, barColor = { 0.31, 0.63, 1 }, barBg = { 0.11, 0.13, 0.16, 1 }, barH = 2,
         titleY = -9, subY = -29, barY = -44, top = -52,
-        icons = false, blizzardBoxes = false,
+        icons = false, blizzardBoxes = false, rowIcon = "right",
         boxBorder = { 0.32, 0.36, 0.44, 1 }, boxBg = { 0.08, 0.09, 0.12, 1 }, boxMark = { 0.30, 0.85, 0.40 },
         btnBg = { 0.12, 0.14, 0.18, 1 }, btnHover = { 0.17, 0.20, 0.26, 1 }, btnSel = { 0.18, 0.32, 0.55, 1 },
         btnEdge = { 0.20, 0.23, 0.29, 1 }, btnText = { 0.85, 0.87, 0.90 }, btnSelText = { 1, 1, 1 },
@@ -329,25 +331,34 @@ local function skinRow(row, width)
     setFont(row.note.label, t.textSize)
     row.check:ClearAllPoints()
     row.icon:ClearAllPoints()
+    row.note:ClearAllPoints()
+    local right = 20                      -- room on the right of the text: the "i" of the notes
     if t.icons then
+        -- the current step's gold edge (row.stripe, 3 px) is left of the check box, not under it
         row.check:Skin(18)
-        row.check:SetPoint("TOPLEFT", -1, 1)
-        row.icon:SetPoint("TOPLEFT", 19, -2)
-        row.textX = 37
+        row.check:SetPoint("TOPLEFT", 4, 1)
+        row.icon:SetSize(14, 14)
+        row.icon:SetPoint("TOPLEFT", 24, -2)
+        row.textX = 42
+        row.note:SetPoint("TOPRIGHT", 0, -1)
         row.stripe:Hide()
         color(row.note.ring, "SetColorTexture", t.noteBg)
         color(row.note.label, "SetTextColor", { 1, 0.82, 0 })
     else
         row.check:Skin(12)
         row.check:SetPoint("TOPLEFT", 9, -4)
-        row.icon:Hide()
         row.textX = 27
+        -- the step kind's icon in its own column on the right, the "i" just left of it
+        -- (row.icon is placed in RenderUI: below the tag of the current step)
+        row.icon:SetSize(13, 13)
+        row.note:SetPoint("TOPRIGHT", -17, -1)
+        right = 38
         row.stripe:Show()
         color(row.note.ring, "SetColorTexture", t.noteBg)
         color(row.note.label, "SetTextColor", t.muted)
     end
-    row.text:SetWidth(width - row.textX - 20)
-    row.tag:SetWidth(width - row.textX - 20)
+    row.text:SetWidth(width - row.textX - right)
+    row.tag:SetWidth(width - row.textX - right)
 end
 
 local function createRow(parent)
@@ -381,10 +392,9 @@ local function createRow(parent)
     row.text:SetWordWrap(true)
     if row.text.SetMaxLines then row.text:SetMaxLines(MAX_LINES) end
 
-    -- "i" marker: the step has notes; click opens the note window
+    -- "i" marker: the step has notes; click opens the note window (placed by skinRow)
     row.note = CreateFrame("Button", nil, row)
     row.note:SetSize(16, 16)
-    row.note:SetPoint("TOPRIGHT", 0, -1)
     row.note.ring = row.note:CreateTexture(nil, "BACKGROUND")
     row.note.ring:SetAllPoints()
     row.note.label = row.note:CreateFontString(nil, "OVERLAY", "GameFontNormal")
@@ -607,8 +617,8 @@ function FG:CreateUI()
     -- while a dungeon prep guide is open: the way back to the route
     f.back = lineButton(f, 0.25, 0.55, 1, function() FG:EndPrep("left") end,
         { "Leave the dungeon prep and go back to the route", "Your checks in this prep stay: open it again to carry on." })
-    -- XP recap: a line of three coloured figures (done in this section, ready to turn in, still to
-    -- do in this section); the mouse over it opens the recap panel with the details
+    -- XP recap: a line of three coloured figures for the chapter shown (turned in, ready to turn in,
+    -- still to do); the mouse over it opens the recap panel with the details
     f.ready = lineButton(f, 0.2, 0.8, 0.3, function() FG:ToggleXPPanel(true) end)
     f.ready:SetScript("OnEnter", function(s)
         s:Paint(2)
@@ -777,10 +787,10 @@ FG.XP_GROUPS = {
     { key = "todo",  label = "To do",            color = "b0b0b0", icon = "|TInterface\\GossipFrame\\AvailableQuestIcon:0|t" },
 }
 
--- The line: "<check> 4,200   <?> 1,130   <!> 6,800", figures only; nil when all three are empty.
+-- The line: "<check> 4,200   <?> 1,130   <!> 6,800", figures only; nil when all groups are empty.
 function FG:XPSummary(r)
     r = r or self:XPRecap()
-    local parts, any = {}, false
+    local parts, any = {}, #r.other.list > 0
     for _, g in ipairs(FG.XP_GROUPS) do
         local grp = r[g.key]
         if #grp.list > 0 then any = true end
@@ -895,7 +905,7 @@ function FG:RenderXPPanel()
     setFont(p.section, t.smallSize)
     p.close:Skin()
     local r = self:XPRecap()
-    p.section:SetText(r.section or "")
+    p.section:SetText(r.chapter or "")
     local open = self.DB.ui.xpOpen or {}
     self.DB.ui.xpOpen = open
     local inner = XP_WIDTH - 2 * PAD - 4
@@ -918,6 +928,34 @@ function FG:RenderXPPanel()
         y = y - XP_ROW
         return row
     end
+    -- a group's quests, with the turn-in place under each ready one
+    local function quests(list, ready, indent)
+        local places = ready and self:TurnInPlaces((function()
+            local ids = {}
+            for _, q in ipairs(list) do ids[q.id] = true end
+            return ids
+        end)()) or {}
+        for i, q in ipairs(list) do
+            if i > XP_MAX_ROWS then
+                line(format("|cff888888... and %d more|r", #list - XP_MAX_ROWS), nil, 1, 1, 1, indent)
+                break
+            end
+            local mark = q.src == "data" and "*" or ""
+            if q.src == "data" then marks.data = true end
+            if not q.xp then marks.unknown = true end
+            line(q.title, q.xp and (FG.FormatNumber(q.xp) .. mark) or "?", 0.9, 0.9, 0.9, indent)
+            if ready then
+                local pl = places[q.id]
+                if pl then
+                    local where = format("%s %.1f, %.1f", pl.zone or "?", pl.x, pl.y)
+                    if pl.via then where = pl.via .. " (" .. where .. ")" end
+                    if pl.here then line(where, nil, 0.4, 0.9, 0.4, indent + 12) else line(where, nil, 0.6, 0.6, 0.6, indent + 12) end
+                else
+                    line("turn-in place not given by the game", nil, 0.5, 0.5, 0.5, indent + 12)
+                end
+            end
+        end
+    end
     local max = UnitXPMax and UnitXPMax("player")
     for _, g in ipairs(FG.XP_GROUPS) do
         local grp = r[g.key]
@@ -936,32 +974,20 @@ function FG:RenderXPPanel()
                 FG:RenderXPPanel()
             end)
         end
-        if isOpen then
-            local places = g.key == "ready" and self:TurnInPlaces((function()
-                local ids = {}
-                for _, q in ipairs(grp.list) do ids[q.id] = true end
-                return ids
-            end)()) or {}
-            for i, q in ipairs(grp.list) do
-                if i > XP_MAX_ROWS then
-                    line(format("|cff888888... and %d more|r", #grp.list - XP_MAX_ROWS), nil, 1, 1, 1, 12)
-                    break
-                end
-                local mark = q.src == "data" and "*" or ""
-                if q.src == "data" then marks.data = true end
-                if not q.xp then marks.unknown = true end
-                line(q.title, q.xp and (FG.FormatNumber(q.xp) .. mark) or "?", 0.9, 0.9, 0.9, 12)
-                if g.key == "ready" then
-                    local pl = places[q.id]
-                    if pl then
-                        local where = format("%s %.1f, %.1f", pl.zone or "?", pl.x, pl.y)
-                        if pl.via then where = pl.via .. " (" .. where .. ")" end
-                        if pl.here then line(where, nil, 0.4, 0.9, 0.4, 24) else line(where, nil, 0.6, 0.6, 0.6, 24) end
-                    else
-                        line("turn-in place not given by the game", nil, 0.5, 0.5, 0.5, 24)
-                    end
-                end
-            end
+        if isOpen then quests(grp.list, g.key == "ready", 12) end
+        -- the quests ready to turn in that this chapter doesn't turn in: a line of their own, not
+        -- counted in the figures above, that unfolds like a group
+        local o = r.other
+        if g.key == "ready" and #o.list > 0 then
+            local oOpen = open.other
+            local oHead = line(format("%s |cff888888%d more ready outside this chapter|r", oOpen and "|cff888888-|r" or "|cff888888+|r", #o.list),
+                format("|cff%s%s%s XP|r", g.color, FG.FormatNumber(o.total), o.unknown > 0 and "+" or ""), 1, 1, 1, 12)
+            oHead.hl:Show()
+            oHead:SetScript("OnClick", function()
+                open.other = not open.other or nil
+                FG:RenderXPPanel()
+            end)
+            if oOpen then quests(o.list, true, 24) end
         end
         y = y - 3
     end
@@ -1059,10 +1085,12 @@ function FG:RenderUI()
         f.ready:Hide()
     end
 
-    local bottom = -(h - PAD)
+    -- compact: the current step is shown whole, the window grows to fit it
+    local bottom = compact and -math.huge or -(h - PAD)
     local rowsTop = y
     local scale = self.DB.ui.fontScale or 1
-    local maxText = (math.floor(t.textSize * scale + 0.5) + 3) * MAX_LINES
+    -- a step shows at most MAX_LINES lines; the one step of the compact window, all of them
+    local maxText = compact and math.huge or (math.floor(t.textSize * scale + 0.5) + 3) * MAX_LINES
     local shown = 0
     local i = 0
     while true do
@@ -1076,15 +1104,17 @@ function FG:RenderUI()
             skinRow(row, contentWidth(w))
         end
         row.step = step
+        if row.text.SetMaxLines then row.text:SetMaxLines(compact and 0 or MAX_LINES) end
         local kd = KIND[step.k]
         local isDone = step.k ~= "N" and self:IsDone(step)
         local isCur = step == cur
         row.text:SetText(self:StepText(step))
+        -- the step kind's icon: left of the text (classic), right of it (modern)
+        local tex = isFlight(step) and FLIGHT_ICON or (kd and kd.icon)
+        row.icon:SetTexture(tex)
+        if kd and kd.crop and tex ~= FLIGHT_ICON then row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) else row.icon:SetTexCoord(0, 1, 0, 1) end
+        if tex then row.icon:Show() else row.icon:Hide() end
         if t.icons then
-            local tex = isFlight(step) and FLIGHT_ICON or (kd and kd.icon)
-            row.icon:SetTexture(tex)
-            if kd and kd.crop and tex ~= FLIGHT_ICON then row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) else row.icon:SetTexCoord(0, 1, 0, 1) end
-            row.icon:Show()
             color(row.stripe, "SetColorTexture", t.currentEdge)
             if isCur then row.stripe:Show() else row.stripe:Hide() end
         else
@@ -1104,6 +1134,10 @@ function FG:RenderUI()
         end
         row.text:ClearAllPoints()
         row.text:SetPoint("TOPLEFT", row.textX, -4 - tagH)
+        if t.rowIcon == "right" then
+            row.icon:ClearAllPoints()
+            row.icon:SetPoint("TOPRIGHT", -1, -3 - tagH)
+        end
         if step.k == "N" then
             row.check:Hide()
             color(row.text, "SetTextColor", t.muted)
@@ -1140,6 +1174,11 @@ function FG:RenderUI()
         f.rows[k].step = nil
     end
     self.rowsShown = shown
+    if compact then
+        h = math.max(FG.COMPACT_HEIGHT, math.ceil(-y - 2 + PAD))   -- y is past the row's 2 px gap
+        f:SetHeight(h)
+        self.compactHeight = h
+    end
     f.contentBottom = -y
     self.sbState = { mode = "steps", base = base, n = #vis, shown = shown }
     self:PlaceScrollBar(rowsTop, -(h - PAD), first - 1, math.max(0, #vis - shown), shown, #vis)
@@ -1586,11 +1625,9 @@ function FG:CreateOptions()
     o.divider:SetPoint("TOPRIGHT", -PAD - 2, y)
     o.divider:SetHeight(1)
     y = y - 8
-    local fw = (inner - 4) / 2
+    -- the Overview and the dungeon prep guides are the guide window's two icons, the quest log
+    -- check its red line (and /sw check): not repeated here
     local footer = {
-        { "Overview", function() FG:ToggleOverview() end },
-        { "Dungeon prep", function() FG:TogglePrepMenu() end },
-        { "Quest log check", function() FG:CheckLog() FG:ShowIssues() end },
         { "Reset position", function()
             FG.CDB.pos = nil
             if FG.frame then
@@ -1599,6 +1636,8 @@ function FG:CreateOptions()
             end
         end },
     }
+    local cols = math.min(2, #footer)
+    local fw = (inner - 4 * (cols - 1)) / cols
     for i, b in ipairs(footer) do
         local btn = textButton(o, b[1], fw, b[2])
         btn:SetPoint("TOPLEFT", PAD + 2 + ((i - 1) % 2) * (fw + 4), y - math.floor((i - 1) / 2) * 24)
