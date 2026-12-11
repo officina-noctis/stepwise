@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.0](https://github.com/officina-noctis/stepwise/compare/v1.0.0...v1.1.0) (2026-12-11)
+
+
+### Features
+
+* start at the section of your level, step icons in the modern style ([#4](https://github.com/officina-noctis/stepwise/issues/4)) ([cea9223](https://github.com/officina-noctis/stepwise/commit/cea92230c87840a3bd58f9209fdb90ee820dbc3a))
+
+
+### Bug Fixes
+
+* TomTom shows the waypoint from the first start, not only after a step ([cea9223](https://github.com/officina-noctis/stepwise/commit/cea92230c87840a3bd58f9209fdb90ee820dbc3a))
+
 ## 1.0.0 (2026-12-10)
 
 First release.
