@@ -22,6 +22,11 @@ Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60.
 race steps only show for the characters they're written for. 26 dungeon prep guides can be
 opened as a detour from the route and bring you back to it when you're done.
 
+A character that already has some levels when the addon is first installed starts at the
+chapter and section of its level (a level 7 dwarf: Dun Morogh, *Brewnall Village and Frostmane
+Hold (7–9)*): the steps before it count as done. Right-click a step to change it, or
+`/sw reset confirm` to place the guide for your level again.
+
 ## Overview and talents
 
 The book button in the guide window switches it to the guide's Overview: your class's leveling
@@ -31,10 +36,12 @@ At each level-up from 10 the chat tells you where the new talent point goes.
 
 ## XP recap
 
-A line in the guide window gives three figures: the XP you already turned in in this section of
-the guide, the XP ready to turn in now, and the XP still to do in the section. Hover it for the
-recap panel, with the quests of each group (click a group to fold or unfold it) and where to
-turn in the ready ones. The skull button opens the dungeon prep guides; the options open from
+A line in the guide window gives three figures for the chapter shown: the XP you already turned
+in, the XP ready to turn in now, and the XP still to do. They count the quests the chapter's
+steps turn in, so they change with the chapter; a step checked by hand, or skipped by the start
+at your level, is not counted as to do. Hover the line for the recap panel, with the quests of
+each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
+under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options open from
 the minimap button or `/sw`.
 
 ## Install
@@ -63,7 +70,7 @@ without it the addon uses the game's own waypoint.
 | `/sw check` | Quest log against the route |
 | `/sw verify` | Check the route's quest IDs with the server |
 | `/sw ids`, `/sw log` | Copyable list of quest IDs and recent quest log |
-| `/sw reset confirm` | Clear this character's checks |
+| `/sw reset confirm` | Clear this character's checks and start again at your level's section |
 
 ## Credits and license
 
