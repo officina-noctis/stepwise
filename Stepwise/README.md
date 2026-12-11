@@ -36,10 +36,12 @@ At each level-up from 10 the chat tells you where the new talent point goes.
 
 ## XP recap
 
-A line in the guide window gives three figures: the XP you already turned in in this section of
-the guide, the XP ready to turn in now, and the XP still to do in the section. Hover it for the
-recap panel, with the quests of each group (click a group to fold or unfold it) and where to
-turn in the ready ones. The skull button opens the dungeon prep guides; the options open from
+A line in the guide window gives three figures for the chapter shown: the XP you already turned
+in, the XP ready to turn in now, and the XP still to do. They count the quests the chapter's
+steps turn in, so they change with the chapter; a step checked by hand, or skipped by the start
+at your level, is not counted as to do. Hover the line for the recap panel, with the quests of
+each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
+under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options open from
 the minimap button or `/sw`.
 
 ## Install

@@ -617,8 +617,8 @@ function FG:CreateUI()
     -- while a dungeon prep guide is open: the way back to the route
     f.back = lineButton(f, 0.25, 0.55, 1, function() FG:EndPrep("left") end,
         { "Leave the dungeon prep and go back to the route", "Your checks in this prep stay: open it again to carry on." })
-    -- XP recap: a line of three coloured figures (done in this section, ready to turn in, still to
-    -- do in this section); the mouse over it opens the recap panel with the details
+    -- XP recap: a line of three coloured figures for the chapter shown (turned in, ready to turn in,
+    -- still to do); the mouse over it opens the recap panel with the details
     f.ready = lineButton(f, 0.2, 0.8, 0.3, function() FG:ToggleXPPanel(true) end)
     f.ready:SetScript("OnEnter", function(s)
         s:Paint(2)
@@ -787,10 +787,10 @@ FG.XP_GROUPS = {
     { key = "todo",  label = "To do",            color = "b0b0b0", icon = "|TInterface\\GossipFrame\\AvailableQuestIcon:0|t" },
 }
 
--- The line: "<check> 4,200   <?> 1,130   <!> 6,800", figures only; nil when all three are empty.
+-- The line: "<check> 4,200   <?> 1,130   <!> 6,800", figures only; nil when all groups are empty.
 function FG:XPSummary(r)
     r = r or self:XPRecap()
-    local parts, any = {}, false
+    local parts, any = {}, #r.other.list > 0
     for _, g in ipairs(FG.XP_GROUPS) do
         local grp = r[g.key]
         if #grp.list > 0 then any = true end
@@ -905,7 +905,7 @@ function FG:RenderXPPanel()
     setFont(p.section, t.smallSize)
     p.close:Skin()
     local r = self:XPRecap()
-    p.section:SetText(r.section or "")
+    p.section:SetText(r.chapter or "")
     local open = self.DB.ui.xpOpen or {}
     self.DB.ui.xpOpen = open
     local inner = XP_WIDTH - 2 * PAD - 4
@@ -928,6 +928,34 @@ function FG:RenderXPPanel()
         y = y - XP_ROW
         return row
     end
+    -- a group's quests, with the turn-in place under each ready one
+    local function quests(list, ready, indent)
+        local places = ready and self:TurnInPlaces((function()
+            local ids = {}
+            for _, q in ipairs(list) do ids[q.id] = true end
+            return ids
+        end)()) or {}
+        for i, q in ipairs(list) do
+            if i > XP_MAX_ROWS then
+                line(format("|cff888888... and %d more|r", #list - XP_MAX_ROWS), nil, 1, 1, 1, indent)
+                break
+            end
+            local mark = q.src == "data" and "*" or ""
+            if q.src == "data" then marks.data = true end
+            if not q.xp then marks.unknown = true end
+            line(q.title, q.xp and (FG.FormatNumber(q.xp) .. mark) or "?", 0.9, 0.9, 0.9, indent)
+            if ready then
+                local pl = places[q.id]
+                if pl then
+                    local where = format("%s %.1f, %.1f", pl.zone or "?", pl.x, pl.y)
+                    if pl.via then where = pl.via .. " (" .. where .. ")" end
+                    if pl.here then line(where, nil, 0.4, 0.9, 0.4, indent + 12) else line(where, nil, 0.6, 0.6, 0.6, indent + 12) end
+                else
+                    line("turn-in place not given by the game", nil, 0.5, 0.5, 0.5, indent + 12)
+                end
+            end
+        end
+    end
     local max = UnitXPMax and UnitXPMax("player")
     for _, g in ipairs(FG.XP_GROUPS) do
         local grp = r[g.key]
@@ -946,32 +974,20 @@ function FG:RenderXPPanel()
                 FG:RenderXPPanel()
             end)
         end
-        if isOpen then
-            local places = g.key == "ready" and self:TurnInPlaces((function()
-                local ids = {}
-                for _, q in ipairs(grp.list) do ids[q.id] = true end
-                return ids
-            end)()) or {}
-            for i, q in ipairs(grp.list) do
-                if i > XP_MAX_ROWS then
-                    line(format("|cff888888... and %d more|r", #grp.list - XP_MAX_ROWS), nil, 1, 1, 1, 12)
-                    break
-                end
-                local mark = q.src == "data" and "*" or ""
-                if q.src == "data" then marks.data = true end
-                if not q.xp then marks.unknown = true end
-                line(q.title, q.xp and (FG.FormatNumber(q.xp) .. mark) or "?", 0.9, 0.9, 0.9, 12)
-                if g.key == "ready" then
-                    local pl = places[q.id]
-                    if pl then
-                        local where = format("%s %.1f, %.1f", pl.zone or "?", pl.x, pl.y)
-                        if pl.via then where = pl.via .. " (" .. where .. ")" end
-                        if pl.here then line(where, nil, 0.4, 0.9, 0.4, 24) else line(where, nil, 0.6, 0.6, 0.6, 24) end
-                    else
-                        line("turn-in place not given by the game", nil, 0.5, 0.5, 0.5, 24)
-                    end
-                end
-            end
+        if isOpen then quests(grp.list, g.key == "ready", 12) end
+        -- the quests ready to turn in that this chapter doesn't turn in: a line of their own, not
+        -- counted in the figures above, that unfolds like a group
+        local o = r.other
+        if g.key == "ready" and #o.list > 0 then
+            local oOpen = open.other
+            local oHead = line(format("%s |cff888888%d more ready outside this chapter|r", oOpen and "|cff888888-|r" or "|cff888888+|r", #o.list),
+                format("|cff%s%s%s XP|r", g.color, FG.FormatNumber(o.total), o.unknown > 0 and "+" or ""), 1, 1, 1, 12)
+            oHead.hl:Show()
+            oHead:SetScript("OnClick", function()
+                open.other = not open.other or nil
+                FG:RenderXPPanel()
+            end)
+            if oOpen then quests(o.list, true, 24) end
         end
         y = y - 3
     end

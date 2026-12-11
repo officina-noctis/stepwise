@@ -1152,56 +1152,50 @@ function FG:TurnedInXP(id)
     return nil
 end
 
--- The section of the guide the recap is about: the current step's, in the chapter shown.
-function FG:CurrentSection()
-    local ch = self:Chapter()
-    if not ch then return nil end
-    local cur = self:CurrentStep(ch)
-    local sec = cur and cur.sec
-    if not sec then
-        local last = ch.steps[#ch.steps]
-        sec = last and last.sec or 1
-    end
-    return ch, sec
-end
-
--- XP recap: { done = group, ready = group, todo = group, section = "2 · Kharanos (6–8)" },
--- a group being { list = { {id, title, xp, src} }, total, unknown }.
---   done:  the section's quests already turned in (its Turn in steps)
---   ready: every quest of the log with its objectives complete, wherever it's turned in
---   todo:  the section's quests still to turn in, not ready yet
+-- XP recap of the chapter shown: { done, ready, todo, other = group, chapter = "Dun Morogh" },
+-- a group being { list = { {id, title, xp, src} }, total, unknown }. The first three count only
+-- the quests turned in by the chapter's visible Turn in steps, like the step list:
+--   done:  turned in
+--   ready: in the log with its objectives complete
+--   todo:  still to turn in, on a step not shown as done (a step checked by hand or skipped by
+--          the start at your level is left out)
+--   other: the quests of the log ready to turn in that the chapter doesn't turn in
 function FG:XPRecap()
     local function group() return { list = {}, total = 0, unknown = 0 } end
-    local function add(g, id, title, xp, src)
-        g.list[#g.list + 1] = { id = id, title = title, xp = xp, src = src }
-        if xp then g.total = g.total + xp else g.unknown = g.unknown + 1 end
+    local function add(g, q)
+        g.list[#g.list + 1] = q
+        if q.xp then g.total = g.total + q.xp else g.unknown = g.unknown + 1 end
     end
-    local r = { done = group(), ready = group(), todo = group() }
-    local list, total, unknown = self:ReadyQuests()
-    r.ready = { list = list, total = total, unknown = unknown }
-    local readyIds = {}
-    for _, q in ipairs(list) do readyIds[q.id] = true end
-    local ch, sec = self:CurrentSection()
+    local r = { done = group(), ready = group(), todo = group(), other = group() }
+    local readyById = {}
+    for _, q in ipairs((self:ReadyQuests())) do readyById[q.id] = q end
+    local ch = self:Chapter()
+    local seen = {}
     if ch then
-        r.section = self:Sections(ch)[sec] or self:ChapterTitle(ch)
-        local seen = {}
+        r.chapter = self:ChapterTitle(ch)
         for _, step in ipairs(ch.steps) do
-            if step.sec == sec and step.k == "T" and step.q and self:IsVisible(step) then
+            if step.k == "T" and step.q and self:IsVisible(step) then
                 for _, key in ipairs(step.q) do
                     local id = self.idByKey[key]
                     if id and not seen[id] then
                         seen[id] = true
                         local title = self.titleByKey[key] or ("#" .. id)
-                        local state = self:QuestState(key)
-                        if state == 3 then
-                            add(r.done, id, title, self:TurnedInXP(id))
-                        elseif not readyIds[id] then
-                            add(r.todo, id, title, self:LogQuestXP(id))
+                        if self:QuestState(key) == 3 then
+                            local xp, src = self:TurnedInXP(id)
+                            add(r.done, { id = id, title = title, xp = xp, src = src })
+                        elseif readyById[id] then
+                            add(r.ready, readyById[id])
+                        elseif not self:IsDone(step) then
+                            local xp, src = self:LogQuestXP(id)
+                            add(r.todo, { id = id, title = title, xp = xp, src = src })
                         end
                     end
                 end
             end
         end
+    end
+    for id, q in pairs(readyById) do
+        if not seen[id] then add(r.other, q) end
     end
     for _, g in pairs(r) do
         if type(g) == "table" and g.list then

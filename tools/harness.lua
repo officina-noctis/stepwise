@@ -1664,7 +1664,7 @@ do
     FG:RenderUI()
     local r0 = FG:XPRecap()
     check(#r0.ready.list == 0 and #r0.done.list == 0 and #r0.todo.list > 0 and FG.frame.ready:IsShown(),
-        "XP recap: nothing to turn in yet, the section's quests to do (" .. tostring(r0.section) .. ")")
+        "XP recap: nothing to turn in yet, the chapter's quests to do (" .. tostring(r0.chapter) .. ")")
     local function add(id, title, complete)
         qlog[id] = { title = title, complete = complete }
         qorder[#qorder + 1] = id
@@ -1685,12 +1685,52 @@ do
         and by[999003].xp == 120 and by[999003].src == "game" and total == 1300 and unknown == 0,
         "ready quests: the game's XP (900, 120), the table where the game gives 0 (280)")
     GetQuestLogRewardXP = nil
+    -- the 4 quests above aren't turned in by this chapter: outside its figures, on a line of their own
+    local ro = FG:XPRecap()
+    check(#ro.ready.list == 0 and #ro.other.list == 3 and ro.other.total == 1130 and ro.other.unknown == 1
+        and ro.chapter == FG:ChapterTitle(FG:Chapter()),
+        "XP recap: ready quests of other chapters are outside the chapter's figures (" .. tostring(ro.chapter) .. ")")
+    -- a quest the chapter turns in, complete in the log: from To do to Ready
+    local chKeys = {}
+    for _, st in ipairs(FG:Chapter().steps) do
+        if st.k == "T" and st.q and FG:IsVisible(st) and FG.idByKey[st.q[1]] then chKeys[#chKeys + 1] = st.q[1] end
+    end
+    local cid = FG.idByKey[chKeys[#chKeys]]
+    add(cid, FG.titleByKey[chKeys[#chKeys]], true)
     FG:RenderUI()
     local txt = FG.frame.ready.text:GetText() or ""
     local r1 = FG:XPRecap()
-    check(FG.frame.ready:IsShown() and txt:find("|cffffd1001,130+|r", 1, true) and txt:find("ReadyCheck-Ready", 1, true)
+    check(#r1.ready.list == 1 and r1.ready.list[1].id == cid and #r1.todo.list == #ro.todo.list - 1
+        and #r1.other.list == 3, "XP recap: a chapter quest ready to turn in moves from To do to Ready")
+    check(FG.frame.ready:IsShown() and txt:find("|cffffd100" .. FG.FormatNumber(r1.ready.total), 1, true)
+        and txt:find("ReadyCheck-Ready", 1, true)
         and txt:find("|cffb0b0b0" .. FG.FormatNumber(r1.todo.total), 1, true) and not txt:find("turn in", 1, true),
         "XP line: three coloured figures, no words (" .. txt:gsub("|T.-|t", "#") .. ")")
+    -- another chapter: its own figures, the same ready quests outside it
+    local here = FG.CDB.chapter
+    FG:ShiftChapter(1)
+    local rn = FG:XPRecap()
+    check(FG.CDB.chapter ~= here and #rn.ready.list == 0 and #rn.other.list == 4 and rn.chapter ~= r1.chapter,
+        "XP recap: next chapter, Ready 0, the 4 ready quests outside it (" .. tostring(rn.chapter) .. ")")
+    FG:SetChapter(here)
+    -- a quest to do whose step is checked by hand: not To do any more
+    local tStep
+    for _, st in ipairs(FG:Chapter().steps) do
+        if st.k == "T" and st.q and #st.q == 1 and FG:IsVisible(st) and not FG:IsDone(st)
+            and FG:QuestState(st.q[1]) == 0 and FG.idByKey[st.q[1]] ~= cid then
+            tStep = st
+            break
+        end
+    end
+    local tid = tStep and FG.idByKey[tStep.q[1]]
+    local function inTodo()
+        for _, q in ipairs(FG:XPRecap().todo.list) do if q.id == tid then return true end end
+        return false
+    end
+    check(tStep and inTodo(), "XP recap: a quest still to do is in To do (" .. tostring(tStep and tStep.id) .. ")")
+    FG.CDB.done[tStep.id] = true
+    check(not inTodo() and #FG:XPRecap().todo.list == #r1.todo.list - 1, "XP recap: a step checked by hand leaves To do")
+    FG.CDB.done[tStep.id] = nil
     -- the recap panel: groups that fold, details inside
     FG.DB.ui.xpOpen = { ready = true }
     FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
@@ -1701,9 +1741,10 @@ do
         return table.concat(out, "\n")
     end
     local rt = rowsText()
-    check(p:IsShown() and rt:find("Ready to turn in", 1, true) and rt:find("Quest A | 850*", 1, true)
-        and rt:find("Completed", 1, true) and rt:find("To do", 1, true) and rt:find("25%", 1, true),
-        "XP panel: three groups, Ready open with its quests")
+    check(p:IsShown() and rt:find("Ready to turn in", 1, true) and rt:find(r1.ready.list[1].title, 1, true)
+        and rt:find("3 more ready outside this chapter|r | |cffffd1001,130+ XP|r", 1, true) and not rt:find("Quest A", 1, true)
+        and rt:find("Completed", 1, true) and rt:find("To do", 1, true),
+        "XP panel: three groups, Ready open with its quest, the other ready quests on one line")
     check(not rt:find("Quest of the section", 1, true) and select(2, rt:gsub("\n", "")) < 12, "XP panel: Completed and To do folded")
     -- unfold To do with a click on its header
     local todoHead
@@ -1715,12 +1756,8 @@ do
     for _, row in ipairs(p.rows) do if row:IsShown() and (row.left:GetText() or ""):find("To do", 1, true) then todoHead = row end end
     todoHead:GetScript("OnClick")(todoHead)
     check(not FG.DB.ui.xpOpen.todo, "XP panel: and folds it again")
-    -- a quest of the section turned in moves to Completed with the XP the game gave
-    local secKey
-    for _, st in ipairs(FG:Chapter().steps) do
-        if st.k == "T" and st.q and st.sec == select(2, FG:CurrentSection()) and FG:IsVisible(st) then secKey = st.q[1] break end
-    end
-    local sid = FG.idByKey[secKey]
+    -- a quest of the chapter to do, turned in: to Completed with the XP the game gave
+    local sid = tid
     FG.CDB.turned[sid] = true
     table.insert(FG.DB.log, { ev = "turnin", id = sid, xp = 777, t = 0 })
     local r2 = FG:XPRecap()
@@ -1730,6 +1767,8 @@ do
         "XP recap: turned in -> Completed, with the XP the game sent (777)")
     FG.CDB.turned[sid] = nil
     table.remove(FG.DB.log)
+    qlog[cid] = nil
+    table.remove(qorder)
     FG:HideXPPanel()
     FG:ToggleXPPanel(true)
     check(p:IsShown() and FG.xpPinned, "a click on the line keeps the panel open")
@@ -1763,7 +1802,7 @@ do
     add(999001, "Quest A", true)
     add(999002, "Quest B", true)
     add(999003, "Quest C", true)
-    FG.DB.ui.xpOpen = { ready = true }
+    FG.DB.ui.xpOpen = { ready = true, other = true }
     FG:HideXPPanel()
     FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
     local lines = {}
@@ -1771,6 +1810,13 @@ do
     local all = table.concat(lines, "\n")
     check(all:find("Loch Modan 35.1, 48.2", 1, true) and all:find("Take the tram to Ironforge (Ironforge 18.1, 51.2)", 1, true)
         and not all:find("Keeneye", 1, true), "XP panel: the turn-in place under each ready quest, no NPC")
+    FG.DB.ui.xpOpen = { ready = true }
+    FG:RenderXPPanel()
+    lines = {}
+    for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then lines[#lines + 1] = row.left:GetText() or "" end end
+    all = table.concat(lines, "\n")
+    check(all:find("3 more ready outside this chapter", 1, true) and not all:find("Loch Modan 35.1", 1, true),
+        "XP panel: the quests outside the chapter folded by default")
     FG:HideXPPanel()
     wipe(questPOIs) wipe(nextWaypoint) wipe(qlog) wipe(qorder)
     C_QuestLog.GetNextWaypointText = nil
@@ -2053,7 +2099,14 @@ do
     FG:ToggleStep(dm001)
     check(FG:IsDone(dm001) and FG.CDB.done["dm001"] == nil, "and checked again")
     local r = FG:XPRecap()
-    check(r.section and r.section:find("%(7–9%)"), "XP recap: the section of your level")
+    local skipped = false
+    for _, q in ipairs(r.todo.list) do
+        for _, st in ipairs(D.chapters["dun-morogh"].steps) do
+            if st.k == "T" and st.q and FG.idByKey[st.q[1]] == q.id and FG:BeforeStart(st) then skipped = true end
+        end
+    end
+    check(r.chapter == FG:ChapterTitle(D.chapters["dun-morogh"]) and #r.todo.list > 0 and not skipped,
+        "XP recap: the chapter's quests, without the ones before your level's section")
 
     firstLogin(10)
     cur = FG:CurrentStep()
