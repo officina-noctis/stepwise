@@ -18,10 +18,10 @@
 - **Steps that check themselves off.** Accepting, completing and turning in quests, learning flight paths, setting your hearthstone, reaching a zone, entering a dungeon, killing a boss: the guide notices and moves on.
 - **An arrow that knows where to go.** Waypoints on the quest giver, the turn-in NPC, or the nearest spawn of what you still need, moving on to the next spawn once you've cleared one. Works with TomTom, or with the game's own waypoint.
 - **Overview and talents.** The book button turns the guide window into the guide's Overview: your class's leveling talents with your level's row marked, training, class quests, rotation and gear, your racials, XP bonuses and more. At each level-up the chat tells you where your new talent point goes.
-- **XP recap.** Three figures at a glance: XP turned in this section, ready to turn in, and still to do. Hover for the quests behind each one and where to turn them in.
+- **XP recap.** Three figures at a glance for the chapter you're looking at: XP turned in, ready to turn in, and still to do. Hover for the quests behind each one, where to turn them in, and the XP ready for other chapters.
 - **Dungeon prep guides.** 26 short guides that get you ready for a dungeon (quests to pick up, where to find them) as a detour from the route. Finish or leave one and you're back where you were. Each dungeon in the menu shows the quest XP it still gives at your level, to decide whether it's worth the detour.
 - **Quest log check.** Tells you which quests to abandon, which turn-ins you left behind and when your quest log is nearly full.
-- **Two styles.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step. The window keeps the size you give it, whatever the steps: small, medium, large, compact, or any size you drag it to. A thin scroll bar shows where you are in the chapter.
+- **Two styles.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step and the same icons on the right. The window keeps the size you give it, whatever the steps: small, medium, large, or any size you drag it to; compact shows only the current step, whole. A thin scroll bar shows where you are in the chapter.
 - **Light.** Only the game's own textures and fonts, and nothing running every frame.
 
 ## Commands

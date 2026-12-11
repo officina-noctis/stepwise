@@ -1,0 +1,102 @@
+# dg-razorfen-downs: Razorfen Downs
+# Format: guide/README.md
+
+title: Razorfen Downs
+zone: The Barrens
+levels: 37–46
+sections:
+- title: 1 · Dalaran (34+)
+  steps:
+  - id: xrd001
+    k: A
+    loc: out
+    en: '**The Coldbringer''s Eye** from Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+    it: '**The Coldbringer''s Eye** dall''Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+  - id: xrd002
+    k: G
+    loc: out
+    en: back to Southshore and fly to Stormwind
+    it: torna a Southshore e vola a Stormwind
+- title: 2 · Stormwind (39+)
+  steps:
+  - id: xrd003
+    k: A
+    loc: out
+    en: '**Bring the Light** from Archbishop Benedictus, in the Cathedral of Light @(50.3,45.5|Stormwind City)'
+    it: '**Bring the Light** dall''Archbishop Benedictus, nella Cathedral of Light @(50.3,45.5|Stormwind City)'
+  - id: xrd004
+    k: G
+    loc: out
+    en: fly to Booty Bay and take the boat to Ratchet
+    it: vola a Booty Bay e prendi la nave per Ratchet
+  - id: xrd005
+    k: G
+    loc: out
+    en: ride south along the Southern Gold Road to the bottom of The Barrens. Razorfen Downs is on the hill just west of the Great Lift.
+    it: vai a sud lungo la Southern Gold Road fino in fondo alle Barrens. Razorfen Downs è sulla collina appena a ovest del Great Lift.
+- title: {en: 3 · Outside the dungeon, it: 3 · Fuori dal dungeon}
+  steps:
+  - id: xrd006
+    k: A
+    loc: out
+    en: '**A Host of Evil** from Myriam Moonsinger, on the hill by the entrance @(49.0,94.9|The Barrens)'
+    it: '**A Host of Evil** da Myriam Moonsinger, sulla collina vicino all''ingresso @(49.0,94.9|The Barrens)'
+  - id: xrd007
+    k: D
+    loc: out
+    en: '**A Host of Evil**: 8 Razorfen Battleguards, 8 Razorfen Thornweavers and 8 Death''s Head Cultists, all outside the dungeon around the entrance @(48.6,95.5|The Barrens)'
+    it: '**A Host of Evil**: 8 Razorfen Battleguard, 8 Razorfen Thornweaver e 8 Death''s Head Cultist, tutti fuori dal dungeon intorno all''ingresso @(48.6,95.5|The Barrens)'
+  - id: xrd008
+    k: T
+    loc: out
+    en: '**A Host of Evil** to Myriam Moonsinger'
+    it: '**A Host of Evil** a Myriam Moonsinger'
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xrd009
+    k: A
+    loc: in
+    en: '**Scourge of the Downs** from Belnistrasz, in a cell inside'
+    it: '**Scourge of the Downs** da Belnistrasz, in una cella dentro'
+  - id: xrd010
+    k: T
+    loc: in
+    en: '**Scourge of the Downs** to Belnistrasz: hand him his Oathstone. Everyone in the group should turn it in before the escort.'
+    it: '**Scourge of the Downs** a Belnistrasz: dagli il suo Oathstone. Tutto il gruppo dovrebbe consegnarla prima della scorta.'
+  - id: xrd011
+    k: A
+    loc: in
+    en: '**Extinguishing the Idol** from Belnistrasz'
+    it: '**Extinguishing the Idol** da Belnistrasz'
+  - id: xrd012
+    k: D
+    loc: in
+    en: '**Extinguishing the Idol**: escort Belnistrasz to the Quilboar Idol and hold off the waves while he casts'
+    it: '**Extinguishing the Idol**: scorta Belnistrasz fino al Quilboar Idol e respingi le ondate mentre lancia l''incantesimo'
+  - id: xrd013
+    k: T
+    loc: in
+    en: '**Extinguishing the Idol** at Belnistrasz''s Brazier'
+    it: '**Extinguishing the Idol** al Belnistrasz''s Brazier'
+  - id: xrd014
+    k: D
+    loc: in
+    en: '**Bring the Light**: kill Amnennar the Coldbringer, the last boss'
+    it: '**Bring the Light**: uccidi Amnennar the Coldbringer, l''ultimo boss'
+  - id: xrd015
+    k: D
+    loc: in
+    en: '**The Coldbringer''s Eye**: loot The Coldbringer''s Eye from Amnennar'
+    it: '**The Coldbringer''s Eye**: prendi The Coldbringer''s Eye da Amnennar'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xrd016
+    k: T
+    loc: out
+    en: '**Bring the Light** to Archbishop Benedictus, on your next visit to Stormwind @(50.3,45.5|Stormwind City)'
+    it: '**Bring the Light** all''Archbishop Benedictus, alla prossima visita a Stormwind @(50.3,45.5|Stormwind City)'
+  - id: xrd017
+    k: T
+    loc: out
+    en: '**The Coldbringer''s Eye** to Archmage Lan''dalock, on your next visit to Dalaran @(15.3,73.9|Alterac Mountains)'
+    it: '**The Coldbringer''s Eye** all''Archmage Lan''dalock, alla prossima visita a Dalaran @(15.3,73.9|Alterac Mountains)'

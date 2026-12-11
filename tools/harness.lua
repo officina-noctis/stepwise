@@ -1664,7 +1664,7 @@ do
     FG:RenderUI()
     local r0 = FG:XPRecap()
     check(#r0.ready.list == 0 and #r0.done.list == 0 and #r0.todo.list > 0 and FG.frame.ready:IsShown(),
-        "XP recap: nothing to turn in yet, the section's quests to do (" .. tostring(r0.section) .. ")")
+        "XP recap: nothing to turn in yet, the chapter's quests to do (" .. tostring(r0.chapter) .. ")")
     local function add(id, title, complete)
         qlog[id] = { title = title, complete = complete }
         qorder[#qorder + 1] = id
@@ -1685,12 +1685,52 @@ do
         and by[999003].xp == 120 and by[999003].src == "game" and total == 1300 and unknown == 0,
         "ready quests: the game's XP (900, 120), the table where the game gives 0 (280)")
     GetQuestLogRewardXP = nil
+    -- the 4 quests above aren't turned in by this chapter: outside its figures, on a line of their own
+    local ro = FG:XPRecap()
+    check(#ro.ready.list == 0 and #ro.other.list == 3 and ro.other.total == 1130 and ro.other.unknown == 1
+        and ro.chapter == FG:ChapterTitle(FG:Chapter()),
+        "XP recap: ready quests of other chapters are outside the chapter's figures (" .. tostring(ro.chapter) .. ")")
+    -- a quest the chapter turns in, complete in the log: from To do to Ready
+    local chKeys = {}
+    for _, st in ipairs(FG:Chapter().steps) do
+        if st.k == "T" and st.q and FG:IsVisible(st) and FG.idByKey[st.q[1]] then chKeys[#chKeys + 1] = st.q[1] end
+    end
+    local cid = FG.idByKey[chKeys[#chKeys]]
+    add(cid, FG.titleByKey[chKeys[#chKeys]], true)
     FG:RenderUI()
     local txt = FG.frame.ready.text:GetText() or ""
     local r1 = FG:XPRecap()
-    check(FG.frame.ready:IsShown() and txt:find("|cffffd1001,130+|r", 1, true) and txt:find("ReadyCheck-Ready", 1, true)
+    check(#r1.ready.list == 1 and r1.ready.list[1].id == cid and #r1.todo.list == #ro.todo.list - 1
+        and #r1.other.list == 3, "XP recap: a chapter quest ready to turn in moves from To do to Ready")
+    check(FG.frame.ready:IsShown() and txt:find("|cffffd100" .. FG.FormatNumber(r1.ready.total), 1, true)
+        and txt:find("ReadyCheck-Ready", 1, true)
         and txt:find("|cffb0b0b0" .. FG.FormatNumber(r1.todo.total), 1, true) and not txt:find("turn in", 1, true),
         "XP line: three coloured figures, no words (" .. txt:gsub("|T.-|t", "#") .. ")")
+    -- another chapter: its own figures, the same ready quests outside it
+    local here = FG.CDB.chapter
+    FG:ShiftChapter(1)
+    local rn = FG:XPRecap()
+    check(FG.CDB.chapter ~= here and #rn.ready.list == 0 and #rn.other.list == 4 and rn.chapter ~= r1.chapter,
+        "XP recap: next chapter, Ready 0, the 4 ready quests outside it (" .. tostring(rn.chapter) .. ")")
+    FG:SetChapter(here)
+    -- a quest to do whose step is checked by hand: not To do any more
+    local tStep
+    for _, st in ipairs(FG:Chapter().steps) do
+        if st.k == "T" and st.q and #st.q == 1 and FG:IsVisible(st) and not FG:IsDone(st)
+            and FG:QuestState(st.q[1]) == 0 and FG.idByKey[st.q[1]] ~= cid then
+            tStep = st
+            break
+        end
+    end
+    local tid = tStep and FG.idByKey[tStep.q[1]]
+    local function inTodo()
+        for _, q in ipairs(FG:XPRecap().todo.list) do if q.id == tid then return true end end
+        return false
+    end
+    check(tStep and inTodo(), "XP recap: a quest still to do is in To do (" .. tostring(tStep and tStep.id) .. ")")
+    FG.CDB.done[tStep.id] = true
+    check(not inTodo() and #FG:XPRecap().todo.list == #r1.todo.list - 1, "XP recap: a step checked by hand leaves To do")
+    FG.CDB.done[tStep.id] = nil
     -- the recap panel: groups that fold, details inside
     FG.DB.ui.xpOpen = { ready = true }
     FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
@@ -1701,9 +1741,10 @@ do
         return table.concat(out, "\n")
     end
     local rt = rowsText()
-    check(p:IsShown() and rt:find("Ready to turn in", 1, true) and rt:find("Quest A | 850*", 1, true)
-        and rt:find("Completed", 1, true) and rt:find("To do", 1, true) and rt:find("25%", 1, true),
-        "XP panel: three groups, Ready open with its quests")
+    check(p:IsShown() and rt:find("Ready to turn in", 1, true) and rt:find(r1.ready.list[1].title, 1, true)
+        and rt:find("3 more ready outside this chapter|r | |cffffd1001,130+ XP|r", 1, true) and not rt:find("Quest A", 1, true)
+        and rt:find("Completed", 1, true) and rt:find("To do", 1, true),
+        "XP panel: three groups, Ready open with its quest, the other ready quests on one line")
     check(not rt:find("Quest of the section", 1, true) and select(2, rt:gsub("\n", "")) < 12, "XP panel: Completed and To do folded")
     -- unfold To do with a click on its header
     local todoHead
@@ -1715,12 +1756,8 @@ do
     for _, row in ipairs(p.rows) do if row:IsShown() and (row.left:GetText() or ""):find("To do", 1, true) then todoHead = row end end
     todoHead:GetScript("OnClick")(todoHead)
     check(not FG.DB.ui.xpOpen.todo, "XP panel: and folds it again")
-    -- a quest of the section turned in moves to Completed with the XP the game gave
-    local secKey
-    for _, st in ipairs(FG:Chapter().steps) do
-        if st.k == "T" and st.q and st.sec == select(2, FG:CurrentSection()) and FG:IsVisible(st) then secKey = st.q[1] break end
-    end
-    local sid = FG.idByKey[secKey]
+    -- a quest of the chapter to do, turned in: to Completed with the XP the game gave
+    local sid = tid
     FG.CDB.turned[sid] = true
     table.insert(FG.DB.log, { ev = "turnin", id = sid, xp = 777, t = 0 })
     local r2 = FG:XPRecap()
@@ -1730,6 +1767,8 @@ do
         "XP recap: turned in -> Completed, with the XP the game sent (777)")
     FG.CDB.turned[sid] = nil
     table.remove(FG.DB.log)
+    qlog[cid] = nil
+    table.remove(qorder)
     FG:HideXPPanel()
     FG:ToggleXPPanel(true)
     check(p:IsShown() and FG.xpPinned, "a click on the line keeps the panel open")
@@ -1763,7 +1802,7 @@ do
     add(999001, "Quest A", true)
     add(999002, "Quest B", true)
     add(999003, "Quest C", true)
-    FG.DB.ui.xpOpen = { ready = true }
+    FG.DB.ui.xpOpen = { ready = true, other = true }
     FG:HideXPPanel()
     FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
     local lines = {}
@@ -1771,6 +1810,13 @@ do
     local all = table.concat(lines, "\n")
     check(all:find("Loch Modan 35.1, 48.2", 1, true) and all:find("Take the tram to Ironforge (Ironforge 18.1, 51.2)", 1, true)
         and not all:find("Keeneye", 1, true), "XP panel: the turn-in place under each ready quest, no NPC")
+    FG.DB.ui.xpOpen = { ready = true }
+    FG:RenderXPPanel()
+    lines = {}
+    for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then lines[#lines + 1] = row.left:GetText() or "" end end
+    all = table.concat(lines, "\n")
+    check(all:find("3 more ready outside this chapter", 1, true) and not all:find("Loch Modan 35.1", 1, true),
+        "XP panel: the quests outside the chapter folded by default")
     FG:HideXPPanel()
     wipe(questPOIs) wipe(nextWaypoint) wipe(qlog) wipe(qorder)
     C_QuestLog.GetNextWaypointText = nil
@@ -1896,9 +1942,20 @@ do
         string.format("three-line steps: %d rows instead of %d, the window keeps its size", FG.rowsShown, before))
     for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 12 end end
     FG:RenderUI()
-    -- compact: fixed too, one row
+    -- compact: one row, shown whole (the window takes the height it needs, 120 px at least)
     FG:SetCompact(true)
-    check(f._h == FG.COMPACT_HEIGHT and FG.rowsShown == 1, "compact: " .. FG.COMPACT_HEIGHT .. " px, current step only")
+    local function fits() return f.contentBottom - 2 + 8 <= f._h end
+    check(f._h >= FG.COMPACT_HEIGHT and f._h <= FG.COMPACT_HEIGHT + 10 and FG.rowsShown == 1 and fits(),
+        string.format("compact: %d px, current step only, inside the window", f._h))
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 80 end end
+    FG:RenderUI()
+    check(f._h > FG.COMPACT_HEIGHT + 40 and FG.rowsShown == 1 and fits(),
+        string.format("compact: a long current step is shown whole, the window grows to %d px", f._h))
+    FG:SetStyle("modern")
+    check(FG.rowsShown == 1 and fits(), "compact, modern: the step and its tag inside the window")
+    FG:SetStyle("classic")
+    for _, row in ipairs(f.rows) do row.text.GetStringHeight = function() return 12 end end
+    FG:RenderUI()
     FG:SetCompact(false)
     check(f._h == H, "back to medium")
     -- size presets
@@ -2000,4 +2057,146 @@ do
     FG:SetWindowSize("medium")
     wipe(FG.CDB.done)
     realprint("ALL OK styles and options")
+end
+
+-- First start mid-route: the section of your level; TomTom at login; icons and options
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.route, FG.CDB.collapsed, FG.CDB.startAt = nil, nil, false, nil
+    UnitClass = function() return "Priest", "PRIEST" end
+    UnitRace = function() return "Gnome", "Gnome" end
+    local D = ns.Data
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local function firstLogin(lvl)
+        level = lvl
+        FG.CDB.chapter, FG.CDB.startAt = nil, nil
+        wipe(FG.CDB.done)
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function secTitle(step) return FG:Sections(D.chapters[step.chapter])[step.sec] or "" end
+
+    check(select(1, FG.LevelRange("33")) == 33 and select(2, FG.LevelRange("33")) == 33
+        and select(2, FG.LevelRange("11–16")) == 16, "level ranges: \"33\" is 33-33, not 1-60")
+
+    firstLogin(1)
+    check(FG.CDB.chapter == "dun-morogh" and FG.CDB.startAt == nil and FG:CurrentStep().id == "dm001",
+        "level 1: Dun Morogh from its first step")
+    check(not said("the guide starts at"), "level 1: no message")
+
+    firstLogin(7)
+    local cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and cur and secTitle(cur):find("%(7–9%)"),
+        "level 7: Dun Morogh, section " .. secTitle(cur or {}))
+    check(FG.CDB.startAt == cur.id and said("the guide starts at"), "level 7: starts at the section's first step, told in chat")
+    local dm001 = FG.stepById["dm001"]
+    check(FG:IsDone(dm001) and FG.CDB.done["dm001"] == nil, "steps before the section count as done, not checked by hand")
+    FG:ToggleStep(dm001)
+    check(not FG:IsDone(dm001) and FG.CDB.done["dm001"] == false, "a skipped step can be unchecked by hand")
+    FG:ToggleStep(dm001)
+    check(FG:IsDone(dm001) and FG.CDB.done["dm001"] == nil, "and checked again")
+    local r = FG:XPRecap()
+    local skipped = false
+    for _, q in ipairs(r.todo.list) do
+        for _, st in ipairs(D.chapters["dun-morogh"].steps) do
+            if st.k == "T" and st.q and FG.idByKey[st.q[1]] == q.id and FG:BeforeStart(st) then skipped = true end
+        end
+    end
+    check(r.chapter == FG:ChapterTitle(D.chapters["dun-morogh"]) and #r.todo.list > 0 and not skipped,
+        "XP recap: the chapter's quests, without the ones before your level's section")
+
+    firstLogin(10)
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and secTitle(cur):find("%(10–11%)"), "level 10: Dun Morogh, " .. secTitle(cur))
+
+    firstLogin(11)
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "loch-modan" and cur.chapter == "loch-modan" and cur.index == 1,
+        "level 11: Loch Modan from its start (section 11–12)")
+    check(FG:IsDone(FG.stepById["dm001"]), "level 11: Dun Morogh counts as done")
+
+    firstLogin(33)
+    local ch = FG:Chapter()
+    check(ch.levels == "33" and ch.minLevel == 33 and ch.maxLevel == 33, "level 33: the chapter of level 33 (" .. ch.id .. ")")
+    firstLogin(34)
+    ch = FG:Chapter()
+    check(ch.levels == "33–35", "level 34: the 33–35 chapter (" .. ch.id .. ")")
+    firstLogin(40)
+    ch = FG:Chapter()
+    check(ch.minLevel <= 40 and 40 < ch.maxLevel, "level 40: " .. ch.id .. " (" .. ch.levels .. ")")
+    cur = FG:CurrentStep()
+    local secs = FG:SectionLevels(ch)
+    local want
+    for _, s in ipairs(secs) do if 40 < s.hi or (s.lo == s.hi and s.lo == 40) then want = s.sec break end end
+    check(cur.sec == (want or secs[#secs].sec), "level 40: the section of level 40, " .. secTitle(cur))
+
+    -- the saved chapter is kept on the next logins, whatever the level
+    level = 45
+    fire("PLAYER_LOGIN")
+    check(FG:Chapter() == ch, "later logins keep the chapter")
+    -- /sw reset confirm: back to the section of your level
+    level = 7
+    printed = {}
+    SlashCmdList.STEPWISE("reset confirm")
+    cur = FG:CurrentStep()
+    check(FG.CDB.chapter == "dun-morogh" and secTitle(cur):find("%(7–9%)") and said("checks cleared"),
+        "/sw reset confirm: the section of your level")
+
+    -- TomTom refuses the waypoint at login (not ready): the game's waypoint meanwhile, TomTom once it works
+    firstLogin(1)
+    local ready, live, seq = false, {}, 0
+    TomTom = {
+        AddWaypoint = function(_, m, x, y, o)
+            if not ready then error("TomTom not ready") end
+            seq = seq + 1; live[seq] = { m, x, y } return seq
+        end,
+        RemoveWaypoint = function(_, uid) live[uid] = nil end,
+        IsValidWaypoint = function(_, uid) return live[uid] ~= nil end,
+    }
+    FG:ClearWaypoint(); FG.lastCurrent = nil; FG:Refresh()
+    check(FG.nativeSet and not FG.tomtomArrow and lastWaypoint, "TomTom not ready: the game's waypoint")
+    FG:Refresh()
+    check(not FG.tomtomArrow and FG.nativeSet, "TomTom still refusing: the game's waypoint stays, no retry at every refresh")
+    ready = true
+    for _ = 1, 200 do GetTime() end            -- a few seconds later
+    FG:Refresh()
+    check(FG.tomtomArrow and next(live) ~= nil and not FG.nativeSet and lastWaypoint == nil,
+        "TomTom ready: the waypoint moves to TomTom without completing a step")
+    -- a click on the step sets it again, even on the same spot
+    local before = seq
+    FG:SetWaypoint(FG:CurrentStep(), 1, true)
+    check(seq == before + 1 and next(live) ~= nil, "click on the step: the waypoint is set again")
+    -- after a loading screen the waypoint is set again
+    before = seq
+    fire("PLAYER_ENTERING_WORLD")
+    check(seq == before + 1 and FG.tomtomArrow == seq, "loading screen: the waypoint is set again")
+    TomTom = nil
+    FG:ClearWaypoint()
+
+    -- step icons: left of the text in classic (the current step's edge doesn't run under the
+    -- check box), right of the text in modern
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    if FG.ovMode then FG:ToggleOverview() end
+    FG:SetStyle("classic")
+    local row = FG.frame.rows[1]
+    check(row.icon:IsShown() and row.textX >= 42, "classic: the icon left of the text, after the check box")
+    FG:SetStyle("modern")
+    row = FG.frame.rows[1]
+    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27, "modern: the step kind's icon too, on the right")
+    FG:SetStyle("classic")
+
+    -- options: Overview, Dungeon prep and Quest log check are not in the footer any more
+    FG:ToggleOptions()
+    local labels = {}
+    for _, b in ipairs(FG.optionsFrame.buttons) do labels[b.label:GetText()] = true end
+    check(labels["Reset position"] and not labels["Overview"] and not labels["Dungeon prep"] and not labels["Quest log check"],
+        "options: only Reset position in the footer")
+    FG:ToggleOptions()
+
+    level = 1
+    firstLogin(1)
+    realprint("ALL OK first start for your level, TomTom at login, icons, options")
 end

@@ -1,0 +1,1057 @@
+# elwynn: Elwynn Forest
+# Format: guide/README.md
+
+title: Elwynn Forest
+zone: Elwynn Forest
+levels: 1–11
+sections:
+- title: 1 · Northshire Valley (1–5)
+  steps:
+  - id: el001
+    k: A
+    en: '**A Threat Within** from Deputy Willem, at the foot of the Abbey steps @(48.2,42.9)'
+    it: '**A Threat Within** da Deputy Willem, ai piedi della scalinata dell''Abbey @(48.2,42.9)'
+  - id: el002
+    k: T
+    en: '**A Threat Within** to Marshal McBride, inside the Abbey @(48.9,41.6)'
+    it: '**A Threat Within** a Marshal McBride, dentro l''Abbey @(48.9,41.6)'
+  - id: el003
+    k: A
+    en: '**Kobold Camp Cleanup** from Marshal McBride'
+    it: '**Kobold Camp Cleanup** da Marshal McBride'
+  - id: el004
+    k: A
+    en: '**Eagan Peltskinner** from Deputy Willem'
+    it: '**Eagan Peltskinner** da Deputy Willem'
+  - id: el005
+    k: T
+    en: '**Eagan Peltskinner** to Eagan Peltskinner, outside the north-west corner of the Abbey @(48.9,40.2)'
+    it: '**Eagan Peltskinner** a Eagan Peltskinner, fuori dall''angolo nord-ovest dell''Abbey @(48.9,40.2)'
+  - id: el006
+    k: A
+    en: '**Wolves Across the Border** from Eagan Peltskinner'
+    it: '**Wolves Across the Border** da Eagan Peltskinner'
+  - id: el007
+    k: D
+    en: '**Wolves Across the Border**: 8 Tough Wolf Meat from the Young Wolves and Timber Wolves around the Abbey @(47.5,41.0)'
+    it: '**Wolves Across the Border**: 8 Tough Wolf Meat dai Young Wolf e Timber Wolf intorno all''Abbey @(47.5,41.0)'
+  - id: el008
+    k: D
+    en: '**Kobold Camp Cleanup**: 10 Kobold Vermin in the vineyards north-east of the Abbey. Now and then one drops a **Nibbled-On Book**: right-click it. @(49.3,36.2)'
+    it: '**Kobold Camp Cleanup**: 10 Kobold Vermin nelle vigne a nord-est dell''Abbey. Ogni tanto uno lascia un **Nibbled-On Book**: cliccaci con il tasto destro. @(49.3,36.2)'
+  - id: el009
+    k: T
+    en: '**Nibbled-On Book** to Brother Paxton, in the Abbey library on the right @(49.6,40.4)'
+    it: '**Nibbled-On Book** a Brother Paxton, nella biblioteca dell''Abbey sulla destra @(49.6,40.4)'
+  - id: el010
+    k: A
+    en: '**Book Inventory** from Brother Paxton'
+    it: '**Book Inventory** da Brother Paxton'
+  - id: el011
+    k: T
+    en: '**Book Inventory** to Daniel, in the same library @(49.5,40.7)'
+    it: '**Book Inventory** a Daniel, nella stessa biblioteca @(49.5,40.7)'
+  - id: el012
+    k: A
+    en: '**Rascally Rodents** from Brother Paxton: 8 Stolen Books, from any kobold in the valley'
+    it: '**Rascally Rodents** da Brother Paxton: 8 Stolen Book, da qualsiasi kobold della valle'
+  - id: el013
+    k: T
+    en: '**Kobold Camp Cleanup** to Marshal McBride'
+    it: '**Kobold Camp Cleanup** a Marshal McBride'
+  - id: el014
+    k: A
+    en: '**Investigate Echo Ridge** from Marshal McBride'
+    it: '**Investigate Echo Ridge** da Marshal McBride'
+  - id: el015
+    k: A
+    class: [warrior]
+    en: '**Simple Letter** from Marshal McBride'
+    it: '**Simple Letter** da Marshal McBride'
+  - id: el016
+    k: A
+    class: [paladin]
+    en: '**Consecrated Letter** from Marshal McBride'
+    it: '**Consecrated Letter** da Marshal McBride'
+  - id: el017
+    k: A
+    class: [hunter]
+    en: '**A Scribbled Letter** from Marshal McBride'
+    it: '**A Scribbled Letter** da Marshal McBride'
+  - id: el018
+    k: A
+    class: [rogue]
+    en: '**Encrypted Letter** from Marshal McBride'
+    it: '**Encrypted Letter** da Marshal McBride'
+  - id: el019
+    k: A
+    class: [priest]
+    en: '**Hallowed Letter** from Marshal McBride'
+    it: '**Hallowed Letter** da Marshal McBride'
+  - id: el020
+    k: A
+    class: [mage]
+    en: '**Glyphic Letter** from Marshal McBride'
+    it: '**Glyphic Letter** da Marshal McBride'
+  - id: el021
+    k: A
+    class: [warlock]
+    en: '**Tainted Letter** from Marshal McBride'
+    it: '**Tainted Letter** da Marshal McBride'
+  - id: el022
+    k: T
+    en: '**Wolves Across the Border** to Eagan Peltskinner'
+    it: '**Wolves Across the Border** a Eagan Peltskinner'
+  - id: el023
+    k: A
+    en: '**Brotherhood of Thieves** from Deputy Willem'
+    it: '**Brotherhood of Thieves** da Deputy Willem'
+  - id: el024
+    k: T
+    class: [warrior]
+    en: '**Simple Letter** to Llane Beshere, inside the Abbey @(50.2,42.3)'
+    it: '**Simple Letter** a Llane Beshere, dentro l''Abbey @(50.2,42.3)'
+  - id: el025
+    k: T
+    class: [paladin]
+    en: '**Consecrated Letter** to Brother Sammuel, inside the Abbey @(50.4,42.1)'
+    it: '**Consecrated Letter** a Brother Sammuel, dentro l''Abbey @(50.4,42.1)'
+  - id: el026
+    k: T
+    class: [hunter]
+    en: '**A Scribbled Letter** to Tordrin Sternblade, behind the Abbey, by the stables @(51.2,40.8)'
+    it: '**A Scribbled Letter** a Tordrin Sternblade, dietro l''Abbey, vicino alle stalle @(51.2,40.8)'
+  - id: el027
+    k: T
+    class: [rogue]
+    en: '**Encrypted Letter** to Jorik Kerridan, inside the Abbey @(50.3,39.9)'
+    it: '**Encrypted Letter** a Jorik Kerridan, dentro l''Abbey @(50.3,39.9)'
+  - id: el028
+    k: T
+    class: [priest]
+    en: '**Hallowed Letter** to Priestess Anetta, inside the Abbey @(49.8,39.5)'
+    it: '**Hallowed Letter** a Priestess Anetta, dentro l''Abbey @(49.8,39.5)'
+  - id: el029
+    k: T
+    class: [mage]
+    en: '**Glyphic Letter** to Khelden Bremen, upstairs in the Abbey: take the stairs inside @(49.7,39.4)'
+    it: '**Glyphic Letter** a Khelden Bremen, al piano di sopra dell''Abbey: prendi le scale all''interno @(49.7,39.4)'
+  - id: el030
+    k: T
+    class: [warlock]
+    en: '**Tainted Letter** to Drusilla La Salle, outside the Abbey, by her cart @(49.9,42.7)'
+    it: '**Tainted Letter** a Drusilla La Salle, fuori dall''Abbey, accanto al suo carro @(49.9,42.7)'
+  - id: el031
+    k: A
+    class: [warlock]
+    en: '**The Stolen Tome** from Drusilla La Salle: the Defias in the camp east of the Abbey have it'
+    it: '**The Stolen Tome** da Drusilla La Salle: ce l''hanno i Defias nel campo a est dell''Abbey'
+  - id: el032
+    k: TR
+    class: [warrior]
+    en: your first spells from Llane Beshere
+    it: i tuoi primi incantesimi da Llane Beshere
+  - id: el033
+    k: TR
+    class: [paladin]
+    en: your first spells from Brother Sammuel
+    it: i tuoi primi incantesimi da Brother Sammuel
+  - id: el034
+    k: TR
+    class: [hunter]
+    en: your first spells from Tordrin Sternblade
+    it: i tuoi primi incantesimi da Tordrin Sternblade
+  - id: el035
+    k: TR
+    class: [rogue]
+    en: your first spells from Jorik Kerridan
+    it: i tuoi primi incantesimi da Jorik Kerridan
+  - id: el036
+    k: TR
+    class: [priest]
+    en: your first spells from Priestess Anetta
+    it: i tuoi primi incantesimi da Priestess Anetta
+  - id: el037
+    k: TR
+    class: [mage]
+    en: your first spells from Khelden Bremen
+    it: i tuoi primi incantesimi da Khelden Bremen
+  - id: el038
+    k: TR
+    class: [warlock]
+    en: your first spells from Drusilla La Salle
+    it: i tuoi primi incantesimi da Drusilla La Salle
+  - id: el039
+    k: D
+    en: '**Investigate Echo Ridge**: 10 Kobold Workers outside Echo Ridge Mine, up the path north of the Abbey. Pick up Stolen Books from the kobolds as you go. @(48.5,34.4)'
+    it: '**Investigate Echo Ridge**: 10 Kobold Worker fuori dalla Echo Ridge Mine, sul sentiero a nord dell''Abbey. Raccogli gli Stolen Book dai kobold strada facendo. @(48.5,34.4)'
+  - id: el040
+    k: T
+    en: '**Investigate Echo Ridge** to Marshal McBride'
+    it: '**Investigate Echo Ridge** a Marshal McBride'
+  - id: el041
+    k: A
+    en: '**Skirmish at Echo Ridge** from Marshal McBride'
+    it: '**Skirmish at Echo Ridge** da Marshal McBride'
+  - id: el042
+    k: T
+    en: '**Rascally Rodents** to Brother Paxton, once you have the 8 Stolen Books'
+    it: '**Rascally Rodents** a Brother Paxton, quando hai gli 8 Stolen Book'
+  - id: el043
+    k: A
+    en: '**Mining Consultant** from Brother Paxton'
+    it: '**Mining Consultant** da Brother Paxton'
+  - id: el044
+    k: D
+    en: '**Brotherhood of Thieves**: 12 Red Burlap Bandanas from the Defias Thugs in the camp east of the Abbey and along the valley''s east side @(54.5,47.3)'
+    it: '**Brotherhood of Thieves**: 12 Red Burlap Bandana dai Defias Thug nel campo a est dell''Abbey e lungo il lato est della valle @(54.5,47.3)'
+  - id: el045
+    k: D
+    class: [warlock]
+    en: '**The Stolen Tome**: Powers of the Void lies in the Defias camp @(56.7,44.0)'
+    it: '**The Stolen Tome**: Powers of the Void è nel campo dei Defias @(56.7,44.0)'
+  - id: el046
+    k: T
+    en: '**Brotherhood of Thieves** to Deputy Willem'
+    it: '**Brotherhood of Thieves** a Deputy Willem'
+  - id: el047
+    k: A
+    en: '**Bounty on Garrick Padfoot** and **Milly Osworth** from Deputy Willem'
+    it: '**Bounty on Garrick Padfoot** e **Milly Osworth** da Deputy Willem'
+  - id: el048
+    k: T
+    class: [warlock]
+    en: '**The Stolen Tome** to Drusilla La Salle: you learn Summon Imp. Summon it now: it costs nothing.'
+    it: '**The Stolen Tome** a Drusilla La Salle: impari Summon Imp. Evocalo subito: non costa nulla.'
+  - id: el049
+    k: T
+    en: '**Milly Osworth** to Milly Osworth, by her cart at the vineyard east of the Abbey @(50.7,39.4)'
+    it: '**Milly Osworth** a Milly Osworth, accanto al suo carro nella vigna a est dell''Abbey @(50.7,39.4)'
+  - id: el050
+    k: A
+    en: '**Milly''s Harvest** from Milly Osworth'
+    it: '**Milly''s Harvest** da Milly Osworth'
+  - id: el051
+    k: D
+    en: '**Milly''s Harvest**: 8 crates of grapes in the vineyards behind the Defias @(53.7,49.0)'
+    it: '**Milly''s Harvest**: 8 casse d''uva nelle vigne dietro ai Defias @(53.7,49.0)'
+  - id: el052
+    k: D
+    en: '**Bounty on Garrick Padfoot**: Garrick waits by the cabin at the east end of the valley, with a Defias beside him @(57.5,48.3)'
+    it: '**Bounty on Garrick Padfoot**: Garrick aspetta vicino alla capanna all''estremità est della valle, con un Defias accanto @(57.5,48.3)'
+  - id: el053
+    k: T
+    en: '**Milly''s Harvest** to Milly Osworth'
+    it: '**Milly''s Harvest** a Milly Osworth'
+  - id: el054
+    k: A
+    en: '**Grape Manifest** from Milly Osworth'
+    it: '**Grape Manifest** da Milly Osworth'
+  - id: el055
+    k: T
+    en: '**Mining Consultant** to Kelsey Fargo, outside the Echo Ridge Mine @(47.2,32.2)'
+    it: '**Mining Consultant** a Kelsey Fargo, fuori dalla Echo Ridge Mine @(47.2,32.2)'
+  - id: el056
+    k: A
+    en: '**The Big Picture** from Kelsey Fargo, once you are 5: Shinyfinder Narf (3, elite) is then two levels under you'
+    it: '**The Big Picture** da Kelsey Fargo, quando sei al 5: Shinyfinder Narf (3, elite) è allora due livelli sotto di te'
+  - id: el057
+    k: D
+    en: '**Skirmish at Echo Ridge**: 12 Kobold Laborers inside the mine @(48.6,28.1)'
+    it: '**Skirmish at Echo Ridge**: 12 Kobold Laborer dentro la miniera @(48.6,28.1)'
+  - id: el058
+    k: D
+    en: '**The Big Picture**: Shinyfinder Narf waits down the second turn on the right inside the mine. Clear the Laborers around him first and fight him at full health: he drops the Sack of "Picture" Books. @(49.2,28.0)'
+    it: '**The Big Picture**: Shinyfinder Narf aspetta dopo la seconda svolta a destra dentro la miniera. Ripulisci prima i Laborer intorno a lui e affrontalo a vita piena: lascia il Sack of "Picture" Books. @(49.2,28.0)'
+  - id: el059
+    k: T
+    en: '**Bounty on Garrick Padfoot** to Deputy Willem'
+    it: '**Bounty on Garrick Padfoot** a Deputy Willem'
+  - id: el060
+    k: T
+    en: '**Skirmish at Echo Ridge** and **The Big Picture** to Marshal McBride'
+    it: '**Skirmish at Echo Ridge** e **The Big Picture** a Marshal McBride'
+  - id: el061
+    k: A
+    en: '**Report to Goldshire**, **The Adventurer** and **Follow That Kobold!** from Marshal McBride. The Adventurer opens at 4.'
+    it: '**Report to Goldshire**, **The Adventurer** e **Follow That Kobold!** da Marshal McBride. The Adventurer si apre al 4.'
+  - id: el062
+    k: T
+    en: '**Grape Manifest** to Brother Neals, upstairs in the Abbey @(49.5,41.6)'
+    it: '**Grape Manifest** a Brother Neals, al piano di sopra dell''Abbey @(49.5,41.6)'
+  - id: el063
+    k: A
+    class: [priest]
+    en: '**In Favor of the Light** from Priestess Anetta: Priestess Josetta in Goldshire takes it'
+    it: '**In Favor of the Light** da Priestess Anetta: la prende Priestess Josetta a Goldshire'
+  - id: el064
+    k: TR
+    class: [warrior]
+    en: Charge and Rend at level 4 from Llane Beshere
+    it: Charge and Rend al livello 4 da Llane Beshere
+  - id: el065
+    k: TR
+    class: [paladin]
+    en: Blessing of Might and Judgement at level 4 from Brother Sammuel
+    it: Blessing of Might and Judgement al livello 4 da Brother Sammuel
+  - id: el066
+    k: TR
+    class: [hunter]
+    en: Aspect of the Monkey and Serpent Sting at level 4 from Tordrin Sternblade
+    it: Aspect of the Monkey and Serpent Sting al livello 4 da Tordrin Sternblade
+  - id: el067
+    k: TR
+    class: [rogue]
+    en: Backstab and Pick Pocket at level 4 from Jorik Kerridan
+    it: Backstab and Pick Pocket al livello 4 da Jorik Kerridan
+  - id: el068
+    k: TR
+    class: [priest]
+    en: 'Shadow Word: Pain and Lesser Heal (Rank 2) at level 4 from Priestess Anetta. You need Lesser Heal Rank 2 for Garments of the Light.'
+    it: 'Shadow Word: Pain and Lesser Heal (Rank 2) al livello 4 da Priestess Anetta. Ti serve Lesser Heal Rank 2 per Garments of the Light.'
+  - id: el069
+    k: TR
+    class: [mage]
+    en: Conjure Water and Frostbolt at level 4 from Khelden Bremen
+    it: Conjure Water and Frostbolt al livello 4 da Khelden Bremen
+  - id: el070
+    k: TR
+    class: [warlock]
+    en: Corruption and Curse of Weakness at level 4 from Drusilla La Salle
+    it: Corruption and Curse of Weakness al livello 4 da Drusilla La Salle
+  - id: el071
+    k: T
+    en: '**Follow That Kobold!** to Tordrin Sternblade, behind the Abbey @(51.2,40.8)'
+    it: '**Follow That Kobold!** a Tordrin Sternblade, dietro l''Abbey @(51.2,40.8)'
+  - id: el072
+    k: A
+    en: '**Shhh! We''re Hunting Kobolds** from Tordrin Sternblade: click 6 Kobold Tracks on the road to Goldshire'
+    it: '**Shhh! We''re Hunting Kobolds** da Tordrin Sternblade: clicca 6 Kobold Tracks sulla strada per Goldshire'
+  - id: el073
+    k: A
+    en: '**Rest and Relaxation** from Falkhaan Isenstrider, by the stables south of the Abbey @(45.6,47.7)'
+    it: '**Rest and Relaxation** da Falkhaan Isenstrider, vicino alle stalle a sud dell''Abbey @(45.6,47.7)'
+- title: {en: 2 · Goldshire and Crystal Lake (5–7), it: 2 · Goldshire e Crystal Lake (5–7)}
+  steps:
+  - id: el074
+    k: D
+    en: '**Shhh! We''re Hunting Kobolds**: 6 Kobold Tracks along the road south out of the valley @(45.4,56.4)'
+    it: '**Shhh! We''re Hunting Kobolds**: 6 Kobold Tracks lungo la strada che esce dalla valle verso sud @(45.4,56.4)'
+  - id: el075
+    k: T
+    en: '**Report to Goldshire** and **Shhh! We''re Hunting Kobolds** to Marshal Dughan, outside the smithy on the west side of the road @(42.1,65.9)'
+    it: '**Report to Goldshire** e **Shhh! We''re Hunting Kobolds** a Marshal Dughan, fuori dalla forgia sul lato ovest della strada @(42.1,65.9)'
+  - id: el076
+    k: A
+    en: '**The Fargodeep Mine** from Marshal Dughan'
+    it: '**The Fargodeep Mine** da Marshal Dughan'
+  - id: el077
+    k: A
+    en: '**Gold Dust Exchange** from Remy "Two Times", by the road south of the smithy @(42.1,67.3)'
+    it: '**Gold Dust Exchange** da Remy "Two Times", lungo la strada a sud della forgia @(42.1,67.3)'
+  - id: el078
+    k: T
+    en: '**Rest and Relaxation** to Innkeeper Farley, in the Lion''s Pride Inn @(43.8,65.8)'
+    it: '**Rest and Relaxation** a Innkeeper Farley, nella Lion''s Pride Inn @(43.8,65.8)'
+  - id: el079
+    k: H
+    en: set your hearthstone with Innkeeper Farley
+    it: imposta la hearthstone da Innkeeper Farley
+  - id: el080
+    k: A
+    en: '**Kobold Candles** from William Pestle, in the inn @(43.3,65.7)'
+    it: '**Kobold Candles** da William Pestle, nella locanda @(43.3,65.7)'
+  - id: el081
+    k: T
+    class: [priest]
+    en: '**In Favor of the Light** to Priestess Josetta, upstairs in the inn @(43.3,65.7)'
+    it: '**In Favor of the Light** a Priestess Josetta, al piano di sopra della locanda @(43.3,65.7)'
+  - id: el082
+    k: A
+    class: [priest]
+    en: '**Garments of the Light** from Priestess Josetta: heal and fortify Guard Roberts at Crystal Lake'
+    it: '**Garments of the Light** da Priestess Josetta: cura e fortifica Guard Roberts a Crystal Lake'
+  - id: el083
+    k: T
+    en: '**The Adventurer** to Sam Sarsaparilla, at his camp north-east of the inn @(44.9,63.4)'
+    it: '**The Adventurer** a Sam Sarsaparilla, al suo accampamento a nord-est della locanda @(44.9,63.4)'
+  - id: el084
+    k: A
+    en: '**The Great Outdoors** from Sam Sarsaparilla'
+    it: '**The Great Outdoors** da Sam Sarsaparilla'
+  - id: el085
+    k: D
+    en: '**The Great Outdoors**: sit (/sit) by his campfire until you have Boosted Rest'
+    it: '**The Great Outdoors**: siediti (/sit) accanto al suo fuoco finché non hai Boosted Rest'
+  - id: el086
+    k: T
+    en: '**The Great Outdoors** to Sam Sarsaparilla'
+    it: '**The Great Outdoors** a Sam Sarsaparilla'
+  - id: el087
+    k: A
+    en: '**Camping 101: Cooking** from Sam Sarsaparilla: Tomas, in the inn''s kitchen, takes it'
+    it: '**Camping 101: Cooking** da Sam Sarsaparilla: la prende Tomas, nella cucina della locanda'
+  - id: el088
+    k: TR
+    class: [warrior]
+    en: Thunder Clap at level 6 from Lyria Du Lac, by the smithy, west of the road @(41.1,65.8)
+    it: Thunder Clap al livello 6 da Lyria Du Lac, vicino alla forgia, a ovest della strada @(41.1,65.8)
+  - id: el089
+    k: TR
+    class: [paladin]
+    en: Divine Protection, Holy Strike and Seal of the Crusader at level 6 from Brother Wilhelm, by the smithy, west of the road @(41.1,66.0)
+    it: Divine Protection, Holy Strike and Seal of the Crusader al livello 6 da Brother Wilhelm, vicino alla forgia, a ovest della strada @(41.1,66.0)
+  - id: el090
+    k: TR
+    class: [hunter]
+    en: Arcane Shot and Hunter's Mark at level 6 from Josephine Carson, by the smithy, west of the road @(41.2,66.2)
+    it: Arcane Shot and Hunter's Mark al livello 6 da Josephine Carson, vicino alla forgia, a ovest della strada @(41.2,66.2)
+  - id: el091
+    k: TR
+    class: [rogue]
+    en: Gouge and Sinister Strike (Rank 2) at level 6 from Keryn Sylvius, upstairs in the inn @(43.9,65.9)
+    it: Gouge and Sinister Strike (Rank 2) al livello 6 da Keryn Sylvius, al piano di sopra della locanda @(43.9,65.9)
+  - id: el092
+    k: TR
+    class: [priest]
+    en: 'Power Word: Shield at level 6 from Priestess Josetta, upstairs in the inn @(43.3,65.7)'
+    it: 'Power Word: Shield al livello 6 da Priestess Josetta, al piano di sopra della locanda @(43.3,65.7)'
+  - id: el093
+    k: TR
+    class: [mage]
+    en: Conjure Food and Fire Blast at level 6 from Zaldimar Wefhellt, upstairs in the inn @(43.2,66.2)
+    it: Conjure Food and Fire Blast al livello 6 da Zaldimar Wefhellt, al piano di sopra della locanda @(43.2,66.2)
+  - id: el094
+    k: TR
+    class: [warlock]
+    en: Life Tap at level 6 from Maximillian Crowe, in the farmhouse cellar east of the inn @(44.4,66.3)
+    it: Life Tap al livello 6 da Maximillian Crowe, nella cantina della fattoria a est della locanda @(44.4,66.3)
+  - id: el095
+    k: A
+    en: '**A Net Disaster** and **Bottles and Baubles** from Jason Mathers and Lee Brown, side by side on the shore of Crystal Lake east of town @(47.5,62.2)'
+    it: '**A Net Disaster** e **Bottles and Baubles** da Jason Mathers e Lee Brown, uno accanto all''altro sulla riva di Crystal Lake a est del paese @(47.5,62.2)'
+  - id: el096
+    k: D
+    en: '**A Net Disaster**: 7 Half-Eaten Fish from the Fishing Traps along the west shore @(48.4,64.7)'
+    it: '**A Net Disaster**: 7 Half-Eaten Fish dalle Fishing Trap lungo la riva ovest @(48.4,64.7)'
+  - id: el097
+    k: D
+    class: [priest]
+    en: '**Garments of the Light**: Guard Roberts kneels by a tree among the traps. Cast Lesser Heal (Rank 2) on him, then Power Word: Fortitude. @(48.2,68.0)'
+    it: '**Garments of the Light**: Guard Roberts è inginocchiato vicino a un albero tra le trappole. Lancia su di lui Lesser Heal (Rank 2), poi Power Word: Fortitude. @(48.2,68.0)'
+  - id: el098
+    k: T
+    en: '**A Net Disaster** to Jason Mathers'
+    it: '**A Net Disaster** a Jason Mathers'
+  - id: el099
+    k: A
+    en: '**Slimy Menace** from Jason Mathers'
+    it: '**Slimy Menace** da Jason Mathers'
+  - id: el100
+    k: D
+    en: '**Slimy Menace** and **Bottles and Baubles**: the Murlocs and Murloc Streamrunners on the east shore, and 6 Shiny Junk from the Junk Piles in their camp. They stand close together: pull them one at a time from the edge. @(54.6,66.8)'
+    it: '**Slimy Menace** e **Bottles and Baubles**: i Murloc e i Murloc Streamrunner sulla riva est, e 6 Shiny Junk dai Junk Pile nel loro accampamento. Stanno vicini: tirali uno alla volta dal bordo. @(54.6,66.8)'
+  - id: el101
+    k: T
+    en: '**Bottles and Baubles** and **Slimy Menace** to Lee Brown and Jason Mathers'
+    it: '**Bottles and Baubles** e **Slimy Menace** a Lee Brown e Jason Mathers'
+  - id: el102
+    k: A
+    en: '**A Man About a Murloc** from Jason Mathers'
+    it: '**A Man About a Murloc** da Jason Mathers'
+  - id: el103
+    k: T
+    en: '**A Man About a Murloc** to Remy "Two Times" in Goldshire'
+    it: '**A Man About a Murloc** a Remy "Two Times" a Goldshire'
+  - id: el104
+    k: A
+    en: '**An Enticing Offer** from Remy "Two Times"'
+    it: '**An Enticing Offer** da Remy "Two Times"'
+  - id: el105
+    k: T
+    class: [priest]
+    en: '**Garments of the Light** to Priestess Josetta: take the Friar''s Robes of the Light'
+    it: '**Garments of the Light** a Priestess Josetta: prendi le Friar''s Robes of the Light'
+- title: {en: 3 · The farms and the Fargodeep Mine (7–9), it: 3 · Le fattorie e la Fargodeep Mine (7–9)}
+  steps:
+  - id: el106
+    k: A
+    en: '**Young Lovers** from Maybell Maclure, inside the house at the Maclure Vineyards, down the road south of Goldshire @(43.1,89.6)'
+    it: '**Young Lovers** da Maybell Maclure, dentro la casa dei Maclure Vineyards, lungo la strada a sud di Goldshire @(43.1,89.6)'
+  - id: el107
+    k: T
+    en: '**Young Lovers** to Tommy Joe Stonefield, by the river west of the Stonefield farm @(29.8,86.0)'
+    it: '**Young Lovers** a Tommy Joe Stonefield, vicino al fiume a ovest della fattoria Stonefield @(29.8,86.0)'
+  - id: el108
+    k: A
+    en: '**Speak with Gramma** from Tommy Joe Stonefield'
+    it: '**Speak with Gramma** da Tommy Joe Stonefield'
+  - id: el109
+    k: A
+    en: '**Lost Necklace** and **Princess Must Die!** from "Auntie" Bernice and Ma Stonefield, side by side at the Stonefield farmhouse @(34.5,84.2)'
+    it: '**Lost Necklace** e **Princess Must Die!** da "Auntie" Bernice e Ma Stonefield, una accanto all''altra alla casa degli Stonefield @(34.5,84.2)'
+  - id: el110
+    k: T
+    en: '**Speak with Gramma** to Gramma Stonefield, inside the farmhouse @(34.9,83.9)'
+    it: '**Speak with Gramma** a Gramma Stonefield, dentro la casa @(34.9,83.9)'
+  - id: el111
+    k: A
+    en: '**Note to William** from Gramma Stonefield'
+    it: '**Note to William** da Gramma Stonefield'
+  - id: el112
+    k: T
+    en: '**Lost Necklace** to Billy Maclure, in the Maclure Vineyards @(43.1,85.7)'
+    it: '**Lost Necklace** a Billy Maclure, nei Maclure Vineyards @(43.1,85.7)'
+  - id: el113
+    k: A
+    en: '**Pie for Billy** from Billy Maclure'
+    it: '**Pie for Billy** da Billy Maclure'
+  - id: el114
+    k: D
+    en: '**Pie for Billy** and **An Enticing Offer**: the Stonetusk Boars between the vineyards and the farm give 4 Chunks of Boar Meat and the Vial of Animal Blood (6); the Duskweed Petal (18) comes from the Overgrown Duskweed in the fields around them @(40.7,86.1)'
+    it: '**Pie for Billy** e **An Enticing Offer**: gli Stonetusk Boar tra le vigne e la fattoria danno 4 Chunk of Boar Meat e il Vial of Animal Blood (6); il Duskweed Petal (18) viene dagli Overgrown Duskweed nei campi intorno @(40.7,86.1)'
+  - id: el115
+    k: T
+    en: '**Pie for Billy** to "Auntie" Bernice Stonefield'
+    it: '**Pie for Billy** a "Auntie" Bernice Stonefield'
+  - id: el116
+    k: A
+    en: '**Back to Billy** from "Auntie" Bernice Stonefield'
+    it: '**Back to Billy** da "Auntie" Bernice Stonefield'
+  - id: el117
+    k: T
+    en: '**Back to Billy** to Billy Maclure'
+    it: '**Back to Billy** a Billy Maclure'
+  - id: el118
+    k: A
+    en: '**Goldtooth** from Billy Maclure'
+    it: '**Goldtooth** da Billy Maclure'
+  - id: el119
+    k: D
+    en: '**The Fargodeep Mine**, **Kobold Candles** and **Gold Dust Exchange**: walk into the mine, west of the vineyards, and take 8 Large Candles and 10 Gold Dust from the Kobold Miners and Tunnelers @(39.5,82.4)'
+    it: '**The Fargodeep Mine**, **Kobold Candles** e **Gold Dust Exchange**: entra nella miniera, a ovest delle vigne, e prendi 8 Large Candle e 10 Gold Dust dai Kobold Miner e Tunneler @(39.5,82.4)'
+  - id: el120
+    k: D
+    en: '**Goldtooth**: he is inside the mine: keep left to the back of the mine floor, don''t take the stairs up. Nimsy (6, elite) and Narg the Taskmaster (10, rare) walk the tunnels: pull the kobolds one at a time. @(41.7,78.0)'
+    it: '**Goldtooth**: è dentro la miniera: tieni la sinistra fino in fondo al piano della miniera, non prendere le scale verso l''alto. Nimsy (6, elite) e Narg the Taskmaster (10, raro) girano nei tunnel: tira i kobold uno alla volta. @(41.7,78.0)'
+  - id: el121
+    k: T
+    en: '**Gold Dust Exchange** and **An Enticing Offer** to Remy "Two Times" in Goldshire'
+    it: '**Gold Dust Exchange** e **An Enticing Offer** a Remy "Two Times" a Goldshire'
+  - id: el122
+    k: A
+    en: '**Baited for Success** and **A Fishy Peril** from Remy "Two Times"'
+    it: '**Baited for Success** e **A Fishy Peril** da Remy "Two Times"'
+  - id: el123
+    k: T
+    en: '**A Fishy Peril** and **The Fargodeep Mine** to Marshal Dughan'
+    it: '**A Fishy Peril** e **The Fargodeep Mine** a Marshal Dughan'
+  - id: el124
+    k: A
+    en: '**Further Concerns** and **The Jasperlode Mine** from Marshal Dughan'
+    it: '**Further Concerns** e **The Jasperlode Mine** da Marshal Dughan'
+  - id: el125
+    k: T
+    en: '**Kobold Candles** and **Note to William** to William Pestle, in the inn'
+    it: '**Kobold Candles** e **Note to William** a William Pestle, nella locanda'
+  - id: el126
+    k: A
+    en: '**Shipment to Stormwind** and **Collecting Kelp** from William Pestle. Keep Shipment to Stormwind: Morgan Pestle takes it in Stormwind, at the end of the chapter.'
+    it: '**Shipment to Stormwind** e **Collecting Kelp** da William Pestle. Tieni Shipment to Stormwind: la prende Morgan Pestle a Stormwind, alla fine del capitolo.'
+  - id: el127
+    k: TR
+    class: [warrior]
+    en: Hamstring and Heroic Strike (Rank 2) at level 8 from Lyria Du Lac, by the smithy, west of the road @(41.1,65.8)
+    it: Hamstring and Heroic Strike (Rank 2) al livello 8 da Lyria Du Lac, vicino alla forgia, a ovest della strada @(41.1,65.8)
+  - id: el128
+    k: TR
+    class: [paladin]
+    en: Purify and Hammer of Justice at level 8 from Brother Wilhelm, by the smithy, west of the road @(41.1,66.0)
+    it: Purify and Hammer of Justice al livello 8 da Brother Wilhelm, vicino alla forgia, a ovest della strada @(41.1,66.0)
+  - id: el129
+    k: TR
+    class: [hunter]
+    en: Concussive Shot, Parry and Raptor Strike (Rank 2) at level 8 from Josephine Carson, by the smithy, west of the road @(41.2,66.2)
+    it: Concussive Shot, Parry and Raptor Strike (Rank 2) al livello 8 da Josephine Carson, vicino alla forgia, a ovest della strada @(41.2,66.2)
+  - id: el130
+    k: TR
+    class: [rogue]
+    en: Evasion and Eviscerate (Rank 2) at level 8 from Keryn Sylvius, upstairs in the inn @(43.9,65.9)
+    it: Evasion and Eviscerate (Rank 2) al livello 8 da Keryn Sylvius, al piano di sopra della locanda @(43.9,65.9)
+  - id: el131
+    k: TR
+    class: [priest]
+    en: Fade and Renew at level 8 from Priestess Josetta, upstairs in the inn @(43.3,65.7)
+    it: Fade and Renew al livello 8 da Priestess Josetta, al piano di sopra della locanda @(43.3,65.7)
+  - id: el132
+    k: TR
+    class: [mage]
+    en: Arcane Missiles and Polymorph at level 8 from Zaldimar Wefhellt, upstairs in the inn @(43.2,66.2)
+    it: Arcane Missiles and Polymorph al livello 8 da Zaldimar Wefhellt, al piano di sopra della locanda @(43.2,66.2)
+  - id: el133
+    k: TR
+    class: [warlock]
+    en: Bane of Agony and Fear at level 8 from Maximillian Crowe, in the farmhouse cellar east of the inn @(44.4,66.3)
+    it: Bane of Agony and Fear al livello 8 da Maximillian Crowe, nella cantina della fattoria a est della locanda @(44.4,66.3)
+- title: {en: 4 · Eastern Elwynn (9–10), it: 4 · Elwynn orientale (9–10)}
+  steps:
+  - id: el134
+    k: T
+    en: '**Baited for Success** to Jason Mathers, on the lake shore east of town'
+    it: '**Baited for Success** a Jason Mathers, sulla riva del lago a est del paese'
+  - id: el135
+    k: D
+    en: '**Collecting Kelp**: 4 Crystal Kelp Fronds from the murlocs on the east shore of Crystal Lake. Elder Finseer, a level 11 rare murloc, walks the river by the bridge further east: leave him be. @(54.6,66.8)'
+    it: '**Collecting Kelp**: 4 Crystal Kelp Frond dai murloc sulla riva est di Crystal Lake. Elder Finseer, un murloc raro di livello 11, gira lungo il fiume vicino al ponte più a est: lascialo stare. @(54.6,66.8)'
+  - id: el136
+    k: A
+    en: '**Stolen Enchanting Supplies** from Blixie Fitzwink, at the foot of the Tower of Azora @(63.2,72.6)'
+    it: '**Stolen Enchanting Supplies** da Blixie Fitzwink, ai piedi della Tower of Azora @(63.2,72.6)'
+  - id: el137
+    k: A
+    en: '**Delicate Instruments** from Hamish Bergwort, on the other side of the tower @(65.1,69.8)'
+    it: '**Delicate Instruments** da Hamish Bergwort, dall''altro lato della torre @(65.1,69.8)'
+  - id: el138
+    k: T
+    en: '**Further Concerns** to Guard Thomas, on the bridge on the road east @(74.0,72.2)'
+    it: '**Further Concerns** a Guard Thomas, sul ponte lungo la strada verso est @(74.0,72.2)'
+  - id: el139
+    k: A
+    en: '**Find the Lost Guards** and **Protect the Frontier** from Guard Thomas'
+    it: '**Find the Lost Guards** e **Protect the Frontier** da Guard Thomas'
+  - id: el140
+    k: A
+    en: '**Downstream** from Ormin Pelford, just across the bridge @(76.5,71.9)'
+    it: '**Downstream** da Ormin Pelford, appena oltre il ponte @(76.5,71.9)'
+  - id: el141
+    k: D
+    en: '**Downstream**: the Waterlogged Saw, the Waterlogged Axe and the Waterlogged Toolbox lie in the river south of the bridge, in that order going south @(74.4,76.3)'
+    it: '**Downstream**: Waterlogged Saw, Waterlogged Axe e Waterlogged Toolbox sono nel fiume a sud del ponte, in quest''ordine andando verso sud @(74.4,76.3)'
+  - id: el142
+    k: D
+    en: '**Princess Must Die!**: Princess roots in the Brackwell Pumpkin Patch west of the river with her Porcine Entourage. Pull the piglets away first, then take her Brass Collar. Kill Young Forest Bears on the way for Protect the Frontier. @(69.7,79.3)'
+    it: '**Princess Must Die!**: Princess grufola nel Brackwell Pumpkin Patch a ovest del fiume con il suo Porcine Entourage. Allontana prima i maialini, poi prendi il suo Brass Collar. Uccidi gli Young Forest Bear lungo la strada per Protect the Frontier. @(69.7,79.3)'
+  - id: el143
+    k: T
+    en: '**Downstream** to Ormin Pelford'
+    it: '**Downstream** a Ormin Pelford'
+  - id: el144
+    k: A
+    en: '**Red Linen Goods** from Sara Timberlain, inside the house at the Eastvale Logging Camp @(79.5,68.8)'
+    it: '**Red Linen Goods** da Sara Timberlain, dentro la casa dell''Eastvale Logging Camp @(79.5,68.8)'
+  - id: el145
+    k: A
+    en: '**A Bundle of Trouble** from Supervisor Raelen @(81.4,66.1)'
+    it: '**A Bundle of Trouble** da Supervisor Raelen @(81.4,66.1)'
+  - id: el146
+    k: A
+    en: '**Good Steel** from Hagar Lowe @(82.5,63.8)'
+    it: '**Good Steel** da Hagar Lowe @(82.5,63.8)'
+  - id: el147
+    k: D
+    en: '**A Bundle of Trouble**: 8 Bundles of Wood around the camp and in the woods north of it. Elmpaw, a level 12 elite gnoll, walks from here north to Stone Cairn Lake: keep clear of him. @(80.2,60.5)'
+    it: '**A Bundle of Trouble**: 8 Bundle of Wood intorno al campo e nel bosco a nord. Elmpaw, uno gnoll elite di livello 12, gira da qui verso nord fino a Stone Cairn Lake: stagli lontano. @(80.2,60.5)'
+  - id: el148
+    k: T
+    en: '**A Bundle of Trouble** to Supervisor Raelen'
+    it: '**A Bundle of Trouble** a Supervisor Raelen'
+  - id: el149
+    k: T
+    en: '**Find the Lost Guards** at a half-eaten body, by the river north-west of the logging camp @(72.7,60.3)'
+    it: '**Find the Lost Guards** a un corpo mezzo divorato, vicino al fiume a nord-ovest del campo @(72.7,60.3)'
+  - id: el150
+    k: A
+    en: '**Discover Rolf''s Fate** from the half-eaten body'
+    it: '**Discover Rolf''s Fate** dal corpo mezzo divorato'
+  - id: el151
+    k: D
+    en: '**Red Linen Goods**: 6 Red Linen Bandanas from the Defias Rogue Wizards on the shores of Stone Cairn Lake. They cast from range and a Defias Bodyguard (10) walks with them: pull them one at a time. @(73.4,52.5)'
+    it: '**Red Linen Goods**: 6 Red Linen Bandana dai Defias Rogue Wizard sulle rive di Stone Cairn Lake. Lanciano dalla distanza e un Defias Bodyguard (10) gira con loro: tirali uno alla volta. @(73.4,52.5)'
+  - id: el152
+    k: T
+    en: '**Discover Rolf''s Fate** at Rolf''s corpse, in the murloc village on the north-east shore @(79.8,55.5)'
+    it: '**Discover Rolf''s Fate** al corpo di Rolf, nel villaggio dei murloc sulla riva nord-est @(79.8,55.5)'
+  - id: el153
+    k: A
+    en: '**Report to Thomas** from Rolf''s corpse'
+    it: '**Report to Thomas** dal corpo di Rolf'
+  - id: el154
+    k: D
+    en: '**Stolen Enchanting Supplies**: 5 of them in the Riverpaw gnoll camps in the hills west of Stone Cairn Lake @(68.0,49.5)'
+    it: '**Stolen Enchanting Supplies**: 5 nei campi degli gnoll Riverpaw sulle colline a ovest di Stone Cairn Lake @(68.0,49.5)'
+  - id: el155
+    k: D
+    en: '**The Jasperlode Mine** and **Good Steel**: walk into the mine, south-west of the gnoll camps, and pick up 4 Mining Tools near the entrance @(61.6,54.1)'
+    it: '**The Jasperlode Mine** e **Good Steel**: entra nella miniera, a sud-ovest dei campi degli gnoll, e raccogli 4 Mining Tools vicino all''ingresso @(61.6,54.1)'
+  - id: el156
+    k: D
+    en: '**Delicate Instruments**: 8 Kobold Geomancers in the tunnels. Mother Fang, the Mine Spiders and Geosculptor Yip deeper in are elites: stay near the entrance and back out if one comes. @(62.2,56.5)'
+    it: '**Delicate Instruments**: 8 Kobold Geomancer nei tunnel. Mother Fang, i Mine Spider e Geosculptor Yip più in fondo sono elite: resta vicino all''ingresso e torna indietro se ne arriva uno. @(62.2,56.5)'
+  - id: el157
+    k: T
+    en: '**Delicate Instruments** to Hamish Bergwort, at the Tower of Azora'
+    it: '**Delicate Instruments** a Hamish Bergwort, alla Tower of Azora'
+  - id: el158
+    k: A
+    en: the next **Delicate Instruments** from Hamish Bergwort
+    it: il secondo **Delicate Instruments** da Hamish Bergwort
+  - id: el159
+    k: T
+    en: '**Stolen Enchanting Supplies** to Blixie Fitzwink'
+    it: '**Stolen Enchanting Supplies** a Blixie Fitzwink'
+  - id: el160
+    k: T
+    en: '**Report to Thomas** to Guard Thomas, on the bridge'
+    it: '**Report to Thomas** a Guard Thomas, sul ponte'
+  - id: el161
+    k: A
+    en: '**Deliver Thomas'' Report** from Guard Thomas'
+    it: '**Deliver Thomas'' Report** da Guard Thomas'
+  - id: el162
+    k: D
+    en: '**Protect the Frontier**: finish the 8 Prowlers and 5 Young Forest Bears around the river south of the bridge @(75.5,76.5)'
+    it: '**Protect the Frontier**: completa gli 8 Prowler e i 5 Young Forest Bear intorno al fiume a sud del ponte @(75.5,76.5)'
+  - id: el163
+    k: T
+    en: '**Protect the Frontier** to Guard Thomas'
+    it: '**Protect the Frontier** a Guard Thomas'
+  - id: el164
+    k: T
+    en: '**Red Linen Goods** to Sara Timberlain, inside the house at the logging camp'
+    it: '**Red Linen Goods** a Sara Timberlain, dentro la casa del campo dei boscaioli'
+  - id: el165
+    k: T
+    en: '**Good Steel** to Hagar Lowe'
+    it: '**Good Steel** a Hagar Lowe'
+  - id: el166
+    k: D
+    en: '**Delicate Instruments**: 8 Defias Rogue Wizards at Stone Cairn Lake, north-east of the logging camp @(73.4,52.5)'
+    it: '**Delicate Instruments**: 8 Defias Rogue Wizard a Stone Cairn Lake, a nord-est del campo @(73.4,52.5)'
+  - id: el167
+    k: T
+    en: '**Delicate Instruments** to Hamish Bergwort, at the Tower of Azora on the road west'
+    it: '**Delicate Instruments** a Hamish Bergwort, alla Tower of Azora sulla strada verso ovest'
+- title:
+    en: 5 · Goldshire, class quests and Westbrook (10–11)
+    it: 5 · Goldshire, class quest e Westbrook (10–11)
+    _flow: false
+  steps:
+  - id: el168
+    k: T
+    en: '**Collecting Kelp** to William Pestle, in the inn'
+    it: '**Collecting Kelp** a William Pestle, nella locanda'
+  - id: el169
+    k: T
+    en: '**Deliver Thomas'' Report** and **The Jasperlode Mine** to Marshal Dughan, while William brews'
+    it: '**Deliver Thomas'' Report** e **The Jasperlode Mine** a Marshal Dughan, mentre William prepara la pozione'
+  - id: el170
+    k: A
+    en: '**Westbrook Garrison Needs Help!** from Marshal Dughan'
+    it: '**Westbrook Garrison Needs Help!** da Marshal Dughan'
+  - id: el171
+    k: A
+    en: '**The Escape** from William Pestle, back in the inn'
+    it: '**The Escape** da William Pestle, di nuovo nella locanda'
+  - id: el172
+    k: TR
+    class: [warrior]
+    en: 'Bloodrage and Rend (Rank 2) at level 10 from Lyria Du Lac, by the smithy, west of the road @(41.1,65.8). First talent point: Shield Specialization.'
+    it: 'Bloodrage and Rend (Rank 2) al livello 10 da Lyria Du Lac, vicino alla forgia, a ovest della strada @(41.1,65.8). Primo punto talento: Shield Specialization.'
+  - id: el173
+    k: TR
+    class: [paladin]
+    en: Lay on Hands, Blessing of Protection, Righteous Fury and Seal of Fury at level 10 from Brother Wilhelm, by the smithy, west of the road @(41.1,66.0)
+    it: Lay on Hands, Blessing of Protection, Righteous Fury and Seal of Fury al livello 10 da Brother Wilhelm, vicino alla forgia, a ovest della strada @(41.1,66.0)
+  - id: el174
+    k: TR
+    class: [hunter]
+    en: Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) at level 10 from Josephine Carson, by the smithy, west of the road @(41.2,66.2)
+    it: Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) al livello 10 da Josephine Carson, vicino alla forgia, a ovest della strada @(41.2,66.2)
+  - id: el175
+    k: TR
+    class: [rogue]
+    en: 'Slice and Dice, Sprint, Sap and Dual Wield at level 10 from Keryn Sylvius, upstairs in the inn @(43.9,65.9). First talent point: Remorseless Attacks.'
+    it: 'Slice and Dice, Sprint, Sap and Dual Wield al livello 10 da Keryn Sylvius, al piano di sopra della locanda @(43.9,65.9). Primo punto talento: Remorseless Attacks.'
+  - id: el176
+    k: TR
+    class: [priest]
+    en: 'Mind Blast and Resurrection at level 10 from Priestess Josetta, upstairs in the inn @(43.3,65.7). First talent point: Wand Specialization.'
+    it: 'Mind Blast and Resurrection al livello 10 da Priestess Josetta, al piano di sopra della locanda @(43.3,65.7). Primo punto talento: Wand Specialization.'
+  - id: el177
+    k: TR
+    class: [mage]
+    en: Frost Nova at level 10 from Zaldimar Wefhellt, upstairs in the inn @(43.2,66.2)
+    it: Frost Nova al livello 10 da Zaldimar Wefhellt, al piano di sopra della locanda @(43.2,66.2)
+  - id: el178
+    k: TR
+    class: [warlock]
+    en: 'Drain Soul and Create Healthstone at level 10 from Maximillian Crowe, in the farmhouse cellar east of the inn @(44.4,66.3). First talent point: Improved Corruption.'
+    it: 'Drain Soul and Create Healthstone al livello 10 da Maximillian Crowe, nella cantina della fattoria a est della locanda @(44.4,66.3). Primo punto talento: Improved Corruption.'
+  - id: el179
+    k: A
+    class: [warrior]
+    en: '**A Warrior''s Training** from Lyria Du Lac: Harry Burlguard in Stormwind takes it'
+    it: '**A Warrior''s Training** da Lyria Du Lac: la prende Harry Burlguard a Stormwind'
+  - id: el180
+    k: A
+    class: [priest]
+    en: '**Divine Grace** from Priestess Josetta: High Priestess Laurena in Stormwind takes it'
+    it: '**Divine Grace** da Priestess Josetta: la prende High Priestess Laurena a Stormwind'
+  - id: el181
+    k: A
+    class: [mage]
+    en: '**Speak with Jennea** from Zaldimar Wefhellt: Jennea Cannon in Stormwind takes it'
+    it: '**Speak with Jennea** da Zaldimar Wefhellt: la prende Jennea Cannon a Stormwind'
+  - id: el182
+    k: A
+    class: [warlock]
+    en: '**Gakin''s Summons** from Remen Marcot, beside the warlock trainer: Gakin the Darkbinder in Stormwind takes it @(44.5,66.3)'
+    it: '**Gakin''s Summons** da Remen Marcot, accanto al trainer dei warlock: la prende Gakin the Darkbinder a Stormwind @(44.5,66.3)'
+  - id: el183
+    k: A
+    class: [hunter]
+    en: '**Taming the Beast** from Josephine Carson: she gives you a Taming Rod'
+    it: '**Taming the Beast** da Josephine Carson: ti dà una Taming Rod'
+  - id: el184
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: use the Taming Rod on a Rockhide Boar, in the hills south-east of Goldshire @(57.2,79.7)'
+    it: '**Taming the Beast**: usa la Taming Rod su un Rockhide Boar, sulle colline a sud-est di Goldshire @(57.2,79.7)'
+  - id: el185
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Josephine Carson'
+    it: '**Taming the Beast** a Josephine Carson'
+  - id: el186
+    k: A
+    class: [hunter]
+    en: the second **Taming the Beast** from Josephine Carson
+    it: il secondo **Taming the Beast** da Josephine Carson
+  - id: el187
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Gray Forest Wolf, in the woods east of Crystal Lake @(65.7,64.0)'
+    it: '**Taming the Beast**: addomestica un Gray Forest Wolf, nel bosco a est di Crystal Lake @(65.7,64.0)'
+  - id: el188
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Josephine Carson'
+    it: '**Taming the Beast** a Josephine Carson'
+  - id: el189
+    k: A
+    class: [hunter]
+    en: the third **Taming the Beast** from Josephine Carson
+    it: il terzo **Taming the Beast** da Josephine Carson
+  - id: el190
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Young Forest Bear, further east in the same hills @(62.4,77.3)'
+    it: '**Taming the Beast**: addomestica uno Young Forest Bear, più a est sulle stesse colline @(62.4,77.3)'
+  - id: el191
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Josephine Carson: you learn Tame Beast, Call Pet, Feed Pet and Revive Pet'
+    it: '**Taming the Beast** a Josephine Carson: impari Tame Beast, Call Pet, Feed Pet e Revive Pet'
+  - id: el192
+    k: A
+    class: [hunter]
+    en: '**Training the Beast** from Josephine Carson'
+    it: '**Training the Beast** da Josephine Carson'
+  - id: el193
+    k: T
+    class: [hunter]
+    en: '**Training the Beast** to Isaac Chan, beside her: you learn Beast Training @(41.8,66.4)'
+    it: '**Training the Beast** a Isaac Chan, accanto a lei: impari Beast Training @(41.8,66.4)'
+  - k: N
+    class: [hunter]
+    en: 'Tame your own pet now: a Young Forest Bear tanks well, a Gray Forest Wolf or a Prowler hits harder.'
+    it: 'Addomestica ora il tuo pet: uno Young Forest Bear tanka bene, un Gray Forest Wolf o un Prowler colpiscono più forte.'
+  - id: el194
+    k: T
+    en: '**The Escape** to Maybell Maclure, at the Maclure Vineyards'
+    it: '**The Escape** a Maybell Maclure, ai Maclure Vineyards'
+  - id: el195
+    k: T
+    en: '**Princess Must Die!** and **Goldtooth** to Ma and "Auntie" Bernice Stonefield, at the Stonefield farm'
+    it: '**Princess Must Die!** e **Goldtooth** a Ma e "Auntie" Bernice Stonefield, alla fattoria Stonefield'
+  - id: el196
+    k: D
+    en: buy 4 Shiny Red Apples from Homer Stonefield, beside the farmhouse @(33.7,82.9)
+    it: compra 4 Shiny Red Apple da Homer Stonefield, accanto alla casa @(33.7,82.9)
+  - id: el197
+    k: D
+    en: 'click the Applejack Still, north of the Westbrook Garrison, with the four apples in your bags: it gives you a Thunder Applejack. Don''t drink it. @(24.5,58.0)'
+    it: 'clicca l''Applejack Still, a nord della Westbrook Garrison, con le quattro mele nella borsa: ti dà un Thunder Applejack. Non berlo. @(24.5,58.0)'
+  - id: el198
+    k: T
+    en: '**Westbrook Garrison Needs Help!** to Deputy Rainer, outside the barracks @(24.2,74.5)'
+    it: '**Westbrook Garrison Needs Help!** a Deputy Rainer, fuori dalla caserma @(24.2,74.5)'
+  - id: el199
+    k: A
+    en: '**Riverpaw Gnoll Bounty** from Deputy Rainer'
+    it: '**Riverpaw Gnoll Bounty** da Deputy Rainer'
+  - id: el200
+    k: A
+    en: '**An Apple Treat** from Sergeant De Vries, inside the barracks: he offers it only while you carry the Thunder Applejack @(24.1,73.2)'
+    it: '**An Apple Treat** da Sergeant De Vries, dentro la caserma: la offre solo mentre hai il Thunder Applejack @(24.1,73.2)'
+  - id: el201
+    k: T
+    en: '**An Apple Treat** to Sergeant De Vries'
+    it: '**An Apple Treat** a Sergeant De Vries'
+  - id: el202
+    k: D
+    en: '**Riverpaw Gnoll Bounty**: 8 Painted Gnoll Armbands from the Riverpaw Runts and Outrunners in the hills south-east of the garrison @(28.0,82.0)'
+    it: '**Riverpaw Gnoll Bounty**: 8 Painted Gnoll Armband dai Riverpaw Runt e Outrunner sulle colline a sud-est della guarnigione @(28.0,82.0)'
+  - id: el203
+    k: T
+    en: '**Riverpaw Gnoll Bounty** to Deputy Rainer'
+    it: '**Riverpaw Gnoll Bounty** a Deputy Rainer'
+- title:
+    en: 6 · Stormwind, Ironforge and the road to Loch Modan (11)
+    it: 6 · Stormwind, Ironforge e la strada per Loch Modan (11)
+    _flow: false
+  steps:
+  - id: el204
+    k: G
+    en: follow the road north from Westbrook to Stormwind's main gate
+    it: segui la strada verso nord da Westbrook fino alla porta principale di Stormwind
+  - id: el205
+    k: D
+    en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City)
+    it: impara il flight path di Stormwind da Dungar Longdrink, al Gryphon Roost accanto al Trade District @(71.0,72.5|Stormwind City)
+  - id: el206
+    k: T
+    en: '**Shipment to Stormwind** to Morgan Pestle, in the Trade District @(63.2,74.4|Stormwind City)'
+    it: '**Shipment to Stormwind** a Morgan Pestle, nel Trade District @(63.2,74.4|Stormwind City)'
+  - id: el207
+    k: T
+    class: [priest]
+    en: '**Divine Grace** to High Priestess Laurena, at the altar of the Cathedral of Light: you learn Divine Grace @(49.5,44.6|Stormwind City)'
+    it: '**Divine Grace** a High Priestess Laurena, all''altare della Cathedral of Light: impari Divine Grace @(49.5,44.6|Stormwind City)'
+  - id: el208
+    k: T
+    class: [warrior]
+    en: '**A Warrior''s Training** to Harry Burlguard, in the Pig and Whistle tavern in Old Town @(77.1,53.3|Stormwind City)'
+    it: '**A Warrior''s Training** a Harry Burlguard, nella taverna Pig and Whistle a Old Town @(77.1,53.3|Stormwind City)'
+  - id: el209
+    k: A
+    class: [warrior]
+    en: '**Bartleby the Drunk** from Harry Burlguard'
+    it: '**Bartleby the Drunk** da Harry Burlguard'
+  - id: el210
+    k: T
+    class: [warrior]
+    en: '**Bartleby the Drunk** to Bartleby, at the far end of the bar @(76.8,52.5|Stormwind City)'
+    it: '**Bartleby the Drunk** a Bartleby, in fondo al bancone @(76.8,52.5|Stormwind City)'
+  - id: el211
+    k: A
+    class: [warrior]
+    en: '**Beat Bartleby** from Bartleby'
+    it: '**Beat Bartleby** da Bartleby'
+  - id: el212
+    k: D
+    class: [warrior]
+    en: '**Beat Bartleby**: he hits harder than his level 10, so start at full health; he gives up at low health'
+    it: '**Beat Bartleby**: colpisce più forte del suo livello 10, quindi inizia a vita piena; si arrende quando ha poca vita'
+  - id: el213
+    k: T
+    class: [warrior]
+    en: '**Beat Bartleby** to Bartleby'
+    it: '**Beat Bartleby** a Bartleby'
+  - id: el214
+    k: A
+    class: [warrior]
+    en: '**Bartleby''s Mug** from Bartleby'
+    it: '**Bartleby''s Mug** da Bartleby'
+  - id: el215
+    k: T
+    class: [warrior]
+    en: '**Bartleby''s Mug** to Harry Burlguard: you learn Defensive Stance. Don''t take his next quest, Marshal Haggard: your weapon comes from Tormus Deepforge in Ironforge, in *Loch Modan I*.'
+    it: '**Bartleby''s Mug** a Harry Burlguard: impari Defensive Stance. Non prendere la sua quest successiva, Marshal Haggard: la tua arma arriva da Tormus Deepforge a Ironforge, in *Loch Modan I*.'
+  - id: el216
+    k: T
+    class: [mage]
+    en: '**Speak with Jennea** to Jennea Cannon, at the top of the Wizard''s Sanctum: climb the spiral ramp and step into the portal near the top @(49.5,85.8|Stormwind City)'
+    it: '**Speak with Jennea** a Jennea Cannon, in cima al Wizard''s Sanctum: sali la rampa a spirale ed entra nel portale vicino alla cima @(49.5,85.8|Stormwind City)'
+  - id: el217
+    k: A
+    class: [mage]
+    en: '**Mirror Lake** from Jennea Cannon: she gives you Jennea''s Flask'
+    it: '**Mirror Lake** da Jennea Cannon: ti dà Jennea''s Flask'
+  - id: el218
+    k: D
+    class: [mage]
+    en: '**Mirror Lake**: leave by the main gate and go south-west to the waterfall that feeds Mirror Lake. Wade under the falling water to the rock behind it and use Jennea''s Flask there for the Mirror Lake Water Sample. @(28.6,61.4)'
+    it: '**Mirror Lake**: esci dalla porta principale e vai a sud-ovest fino alla cascata che alimenta Mirror Lake. Passa sotto l''acqua fino alla roccia dietro e usa lì Jennea''s Flask per il Mirror Lake Water Sample. @(28.6,61.4)'
+  - id: el219
+    k: T
+    class: [mage]
+    en: '**Mirror Lake** to Jennea Cannon: take the Ley Staff, or the Ley Orb if you carry a one-hander'
+    it: '**Mirror Lake** a Jennea Cannon: prendi il Ley Staff, o il Ley Orb se usi un''arma a una mano'
+  - id: el220
+    k: T
+    class: [warlock]
+    en: '**Gakin''s Summons** to Gakin the Darkbinder, in the cellar of the Slaughtered Lamb in the Mage Quarter @(39.2,85.2|Stormwind City)'
+    it: '**Gakin''s Summons** a Gakin the Darkbinder, nella cantina dello Slaughtered Lamb nel Mage Quarter @(39.2,85.2|Stormwind City)'
+  - id: el221
+    k: A
+    class: [warlock]
+    en: '**Surena Caledon** from Gakin the Darkbinder'
+    it: '**Surena Caledon** da Gakin the Darkbinder'
+  - id: el222
+    k: G
+    class: [warlock]
+    en: out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch
+    it: fuori da Stormwind e verso est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch
+  - id: el223
+    k: D
+    class: [warlock]
+    en: '**Surena Caledon**: she is inside the farmhouse with Morgan the Collector (10) and a warrior, who join the fight. Fear one, kill Surena and take Surena''s Choker. @(71.0,80.8)'
+    it: '**Surena Caledon**: è dentro la casa con Morgan the Collector (10) e un guerriero, che si uniscono al combattimento. Fai Fear su uno, uccidi Surena e prendi Surena''s Choker. @(71.0,80.8)'
+  - id: el224
+    k: H
+    class: [warlock]
+    en: hearth to Goldshire, then follow the road north to Stormwind and down to Gakin
+    it: hearth a Goldshire, poi segui la strada verso nord fino a Stormwind e scendi da Gakin
+  - id: el225
+    k: T
+    class: [warlock]
+    en: '**Surena Caledon** to Gakin the Darkbinder'
+    it: '**Surena Caledon** a Gakin the Darkbinder'
+  - id: el226
+    k: A
+    class: [warlock]
+    en: '**The Binding** from Gakin: he gives you the Bloodstone Choker'
+    it: '**The Binding** da Gakin: ti dà il Bloodstone Choker'
+  - id: el227
+    k: D
+    class: [warlock]
+    en: '**The Binding**: take the stairs behind Gakin down to the crypt; along the lowest corridor a side stair on the left leads to a room with a purple circle. Use the Bloodstone Choker on it and kill the Summoned Voidwalker. @(39.1,84.4|Stormwind City)'
+    it: '**The Binding**: prendi le scale dietro Gakin fino alla cripta; lungo il corridoio più basso una scala laterale a sinistra porta a una stanza con un cerchio viola. Usa lì il Bloodstone Choker e uccidi il Summoned Voidwalker. @(39.1,84.4|Stormwind City)'
+  - id: el228
+    k: T
+    class: [warlock]
+    en: '**The Binding** to Gakin the Darkbinder: you learn Summon Voidwalker, your leveling pet from now on'
+    it: '**The Binding** a Gakin the Darkbinder: impari Summon Voidwalker, il tuo pet per livellare da qui in poi'
+  - id: el229
+    k: D
+    class: [warlock]
+    en: 'learn Staves from Woo Ping in the Trade District, 10 silver: a staff carries more spell stats than a one-hander while you level @(63.9,69.1|Stormwind City)'
+    it: 'impara Staves da Woo Ping nel Trade District, 10 silver: un bastone dà più statistiche da incantatore di un''arma a una mano mentre livelli @(63.9,69.1|Stormwind City)'
+  - id: el230
+    k: D
+    class: [rogue]
+    en: 'learn Swords from Woo Ping in the Trade District, 10 silver: a slow sword in the main hand is the leveling weapon of a Combat Rogue @(63.9,69.1|Stormwind City)'
+    it: 'impara Swords da Woo Ping nel Trade District, 10 silver: una spada lenta nella mano principale è l''arma per livellare di un Rogue Combat @(63.9,69.1|Stormwind City)'
+  - id: el231
+    k: G
+    en: take the Deeprun Tram from the Dwarven District to Ironforge
+    it: prendi il Deeprun Tram dal Dwarven District per Ironforge
+  - id: el232
+    k: D
+    en: learn the Ironforge flight path from Gryth Thurden, in the Great Forge @(55.5,47.7|Ironforge)
+    it: impara il flight path di Ironforge da Gryth Thurden, nella Great Forge @(55.5,47.7|Ironforge)
+  - id: el233
+    k: G
+    en: leave Ironforge by the front gate and follow the road east through Dun Morogh, past Kharanos and through the South Gate Pass, into Loch Modan
+    it: esci da Ironforge dalla porta principale e segui la strada verso est attraverso Dun Morogh, oltre Kharanos e per il South Gate Pass, fino a Loch Modan

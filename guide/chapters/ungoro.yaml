@@ -1,0 +1,288 @@
+# ungoro: Tanaris · Un'Goro Crater
+# Format: guide/README.md
+
+title: Tanaris · Un'Goro Crater
+zone: Un'Goro Crater
+levels: 49–50
+sections:
+- title: {en: 1 · Theramore and Ratchet (49), it: 1 · Theramore e Ratchet (49)}
+  steps:
+  - id: ug001
+    k: G
+    en: fly from Ironforge to Menethil Harbor, then take the boat to Theramore @(5.1,63.6|Wetlands)
+    it: vola da Ironforge a Menethil Harbor, poi prendi la nave per Theramore @(5.1,63.6|Wetlands)
+  - id: ug002
+    k: T
+    en: '**Akiris by the Bundle** to Privateer Groy, on the docks where the boat lands @(68.8,53.2|Dustwallow Marsh)'
+    it: '**Akiris by the Bundle** a Privateer Groy, sul molo dove arriva la nave @(68.8,53.2|Dustwallow Marsh)'
+  - id: ug003
+    k: G
+    en: fly from Theramore to Ratchet
+    it: vola da Theramore a Ratchet
+  - id: ug059
+    k: T
+    class: [warlock]
+    en: '**Summon Felsteed** to Strahad Farsan, in his tower on the hill above Ratchet @(62.6,35.3|The Barrens)'
+    it: '**Summon Felsteed** a Strahad Farsan, nella sua torre sulla collina sopra Ratchet @(62.6,35.3|The Barrens)'
+  - id: ug060
+    k: A
+    class: [warlock]
+    en: 'the next **Summon Felsteed** from Strahad Farsan and turn it in at once: you learn Summon Felsteed'
+    it: 'la **Summon Felsteed** successiva da Strahad Farsan e consegnala subito: impari Summon Felsteed'
+  - id: ug004
+    k: D
+    en: '**The Stone Circle**: the Stone Circle on the hill just south-west of the Ratchet flight master @(62.5,38.5|The Barrens)'
+    it: '**The Stone Circle**: lo Stone Circle sulla collina appena a sud-ovest del flight master di Ratchet @(62.5,38.5|The Barrens)'
+  - id: ug005
+    k: G
+    en: fly from Ratchet to Gadgetzan
+    it: vola da Ratchet a Gadgetzan
+- title: 2 · Gadgetzan (49)
+  steps:
+  - id: ug006
+    k: T
+    en: '**The Borrower** to Curgle Cranklehop @(52.4,26.9)'
+    it: '**The Borrower** a Curgle Cranklehop @(52.4,26.9)'
+  - k: N
+    en: 'Curgle then offers The Super Snapper FX: skip it.'
+    it: 'Curgle poi offre The Super Snapper FX: saltala.'
+  - id: ug007
+    k: A
+    en: '**The Thirsty Goblin** from Marin Noggenfogger @(51.8,28.7)'
+    it: '**The Thirsty Goblin** da Marin Noggenfogger @(51.8,28.7)'
+  - id: ug008
+    k: A
+    en: '**The Dunemaul Compound** from Andi Lynn, on the east side of town @(52.8,27.4)'
+    it: '**The Dunemaul Compound** da Andi Lynn, sul lato est della città @(52.8,27.4)'
+  - id: ug009
+    k: A
+    en: '**Thistleshrub Valley** from Tran''rek @(51.6,26.8)'
+    it: '**Thistleshrub Valley** da Tran''rek @(51.6,26.8)'
+  - id: ug010
+    k: A
+    en: '**Noxious Lair Investigation** from Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**Noxious Lair Investigation** da Senior Surveyor Fizzledowser @(50.2,27.5)'
+- title:
+    en: 3 · The Noxious Lair, the ogres and the thistleshrubs (49)
+    it: 3 · La Noxious Lair, gli ogre e i thistleshrub (49)
+    _flow: false
+  steps:
+  - id: ug011
+    k: D
+    en: '**Noxious Lair Investigation**: 5 Centipaar Insect Parts from any Centipaar at the hive in the dunes to the west @(35.1,44.2). Centipaar Swarmers (47–50) cast Silithid Swarm, which brings small adds.'
+    it: '**Noxious Lair Investigation**: 5 Centipaar Insect Parts da qualsiasi Centipaar all''alveare nelle dune a ovest @(35.1,44.2). I Centipaar Swarmer (47–50) lanciano Silithid Swarm, che porta piccoli insetti.'
+  - id: ug012
+    k: D
+    en: '**The Dunemaul Compound**: 10 Dunemaul Brutes and 10 Dunemaul Enforcers in the ogre compound to the south @(40.2,55.1), and Gor''marok the Ravager (49), in the middle with guards around him @(41.5,57.8). Clear his guards first.'
+    it: '**The Dunemaul Compound**: 10 Dunemaul Brute e 10 Dunemaul Enforcer nel complesso degli ogre a sud @(40.2,55.1), e Gor''marok the Ravager (49), al centro con le sue guardie @(41.5,57.8). Prima abbatti le guardie.'
+  - id: ug013
+    k: D
+    en: '**The Thirsty Goblin**: a Laden Dew Gland from the Thistleshrub Dew Collectors in Thistleshrub Valley, to the west @(29.3,66.9). Only some glands are full: keep the Laden one.'
+    it: '**The Thirsty Goblin**: una Laden Dew Gland dai Thistleshrub Dew Collector nella Thistleshrub Valley, a ovest @(29.3,66.9). Solo alcune ghiandole sono piene: tieni quella Laden.'
+  - id: ug014
+    k: D
+    en: '**Thistleshrub Valley**: 8 Gnarled Thistleshrubs and 8 Thistleshrub Rootshapers in the same valley @(29.2,65.7). They wander a lot: watch for extra pulls.'
+    it: '**Thistleshrub Valley**: 8 Gnarled Thistleshrub e 8 Thistleshrub Rootshaper nella stessa valle @(29.2,65.7). Si muovono molto: attento ai pull in più.'
+  - id: ug015
+    k: G
+    en: ride back north-east to Gadgetzan
+    it: torna a nord-est a Gadgetzan
+  - id: ug016
+    k: T
+    en: '**The Dunemaul Compound** to Andi Lynn @(52.8,27.4)'
+    it: '**The Dunemaul Compound** ad Andi Lynn @(52.8,27.4)'
+  - id: ug017
+    k: T
+    en: '**The Thirsty Goblin** to Marin Noggenfogger @(51.8,28.7)'
+    it: '**The Thirsty Goblin** a Marin Noggenfogger @(51.8,28.7)'
+  - id: ug018
+    k: A
+    en: '**In Good Taste** from Marin Noggenfogger'
+    it: '**In Good Taste** da Marin Noggenfogger'
+  - id: ug019
+    k: T
+    en: '**In Good Taste** to Sprinkle @(51.1,26.9)'
+    it: '**In Good Taste** a Sprinkle @(51.1,26.9)'
+  - id: ug020
+    k: T
+    en: '**Thistleshrub Valley** to Tran''rek @(51.6,26.8)'
+    it: '**Thistleshrub Valley** a Tran''rek @(51.6,26.8)'
+  - id: ug021
+    k: T
+    en: '**Noxious Lair Investigation** to Alchemist Pestlezugg, inside @(50.9,27.0)'
+    it: '**Noxious Lair Investigation** ad Alchemist Pestlezugg, all''interno @(50.9,27.0)'
+  - id: ug022
+    k: A
+    en: '**The Scrimshank Redemption** from Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**The Scrimshank Redemption** da Senior Surveyor Fizzledowser @(50.2,27.5)'
+- title:
+    en: 4 · The Broken Pillar and the Gaping Chasm (49)
+    it: 4 · Il Broken Pillar e il Gaping Chasm (49)
+    _flow: false
+  steps:
+  - id: ug023
+    k: T
+    en: '**The Stone Circle** to Marvon Rivetseeker, at the dig camp by the Broken Pillar @(52.7,45.9)'
+    it: '**The Stone Circle** a Marvon Rivetseeker, al campo dello scavo vicino al Broken Pillar @(52.7,45.9)'
+  - k: N
+    en: 'Marvon then offers Into the Depths, inside the Sunken Temple: skip it.'
+    it: 'Marvon poi offre Into the Depths, dentro il Sunken Temple: saltala.'
+  - id: ug024
+    k: D
+    en: '**The Scrimshank Redemption**: Scrimshank''s Surveying Gear, deep in the Gaping Chasm, the Hazzali tunnels south of the Broken Pillar @(56.0,71.2). One bug guards the gear; many patrol the tunnels, some at 50, so fights pull extra adds.'
+    it: '**The Scrimshank Redemption**: lo Scrimshank''s Surveying Gear, in fondo al Gaping Chasm, i tunnel Hazzali a sud del Broken Pillar @(56.0,71.2). Un insetto fa la guardia all''attrezzatura; molti altri girano nei tunnel, alcuni di livello 50, quindi i combattimenti tirano altri mob.'
+  - id: ug025
+    k: G
+    en: ride back to Gadgetzan
+    it: torna a Gadgetzan
+  - id: ug026
+    k: T
+    en: '**The Scrimshank Redemption** to Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**The Scrimshank Redemption** a Senior Surveyor Fizzledowser @(50.2,27.5)'
+  - id: ug027
+    k: A
+    en: '**Insect Part Analysis** from Senior Surveyor Fizzledowser'
+    it: '**Insect Part Analysis** da Senior Surveyor Fizzledowser'
+  - id: ug028
+    k: T
+    en: '**Insect Part Analysis** to Alchemist Pestlezugg, inside @(50.9,27.0)'
+    it: '**Insect Part Analysis** ad Alchemist Pestlezugg, all''interno @(50.9,27.0)'
+  - id: ug029
+    k: A
+    en: the next **Insect Part Analysis** from Alchemist Pestlezugg
+    it: la successiva **Insect Part Analysis** da Alchemist Pestlezugg
+  - id: ug030
+    k: T
+    en: '**Insect Part Analysis** to Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**Insect Part Analysis** a Senior Surveyor Fizzledowser @(50.2,27.5)'
+  - id: ug031
+    k: A
+    en: '**Rise of the Silithid** from Senior Surveyor Fizzledowser. It goes to Gracina Spiritmight in Darnassus: keep it.'
+    it: '**Rise of the Silithid** da Senior Surveyor Fizzledowser. Va a Gracina Spiritmight a Darnassus: tienila.'
+- title: {en: 5 · Torwa and the raft (49–50), it: 5 · Torwa e la zattera (49–50)}
+  steps:
+  - id: ug032
+    k: G
+    en: ride west out of Gadgetzan to the long ramp down into Un'Goro Crater. Torwa Pathfinder camps at its foot, in the south-east corner of the crater @(71.6,76.0|Un'Goro Crater)
+    it: esci da Gadgetzan verso ovest fino alla lunga rampa che scende in Un'Goro Crater. Torwa Pathfinder è accampato ai suoi piedi, nell'angolo sud-est del cratere @(71.6,76.0|Un'Goro Crater)
+  - id: ug033
+    k: A
+    en: '**The Fare of Lar''korwi** from Torwa Pathfinder @(71.6,76.0|Un''Goro Crater)'
+    it: '**The Fare of Lar''korwi** da Torwa Pathfinder @(71.6,76.0|Un''Goro Crater)'
+  - id: ug034
+    k: D
+    en: '**The Fare of Lar''korwi**: a Piece of Threshadon Carcass from the dead Threshadon by the water north of Torwa @(68.6,57.2|Un''Goro Crater). Venomhide Ravasaurs (50–51) hunt along the water: pull them one at a time before you loot.'
+    it: '**The Fare of Lar''korwi**: un Piece of Threshadon Carcass dal Threshadon morto vicino all''acqua a nord di Torwa @(68.6,57.2|Un''Goro Crater). Lungo l''acqua cacciano i Venomhide Ravasaur (50–51): tirali uno alla volta prima di raccogliere.'
+  - k: N
+    en: 'Any ravasaur may drop a Crystal Infused Scale: right-click it for Microcrystal Contamination, which Torwa takes (5,650 XP).'
+    it: 'Qualsiasi ravasaur può lasciare una Crystal Infused Scale: cliccala con il tasto destro per Microcrystal Contamination, che Torwa prende (5.650 XP).'
+  - id: ug035
+    k: T
+    en: '**The Fare of Lar''korwi** to Torwa Pathfinder'
+    it: '**The Fare of Lar''korwi** a Torwa Pathfinder'
+  - id: ug036
+    k: A
+    en: '**The Scent of Lar''korwi** from Torwa Pathfinder'
+    it: '**The Scent of Lar''korwi** da Torwa Pathfinder'
+  - id: ug037
+    k: D
+    en: '**The Scent of Lar''korwi**: 2 Ravasaur Pheromone Glands from the Lar''korwi Mates in the jungle west of Torwa @(66.6,70.5|Un''Goro Crater) and @(63.2,77.4|Un''Goro Crater)'
+    it: '**The Scent of Lar''korwi**: 2 Ravasaur Pheromone Gland dalle Lar''korwi Mate nella giungla a ovest di Torwa @(66.6,70.5|Un''Goro Crater) e @(63.2,77.4|Un''Goro Crater)'
+  - id: ug038
+    k: A
+    en: '**It''s a Secret to Everybody** from A Wrecked Raft, on the shore of the lake there @(63.0,68.6|Un''Goro Crater)'
+    it: '**It''s a Secret to Everybody** da A Wrecked Raft, sulla riva del lago lì @(63.0,68.6|Un''Goro Crater)'
+  - id: ug039
+    k: T
+    en: '**It''s a Secret to Everybody** at A Small Pack, in the water beside the raft @(63.1,69.1|Un''Goro Crater)'
+    it: '**It''s a Secret to Everybody** ad A Small Pack, nell''acqua accanto alla zattera @(63.1,69.1|Un''Goro Crater)'
+  - id: ug040
+    k: A
+    en: the next **It's a Secret to Everybody** from A Small Pack
+    it: la successiva **It's a Secret to Everybody** da A Small Pack
+  - id: ug041
+    k: D
+    en: '**It''s a Secret to Everybody**: open the pack and keep the Large Compass, the Curled Map Parchment and the Lion-headed Key for Linken @(63.1,69.1|Un''Goro Crater)'
+    it: '**It''s a Secret to Everybody**: apri lo zaino e tieni Large Compass, Curled Map Parchment e Lion-headed Key per Linken @(63.1,69.1|Un''Goro Crater)'
+  - k: N
+    en: 'Any beast in the crater may drop A Mangled Journal: right-click it for Williden''s Journal, which Williden Marshal takes at Marshal''s Refuge (3,550 XP).'
+    it: 'Qualsiasi bestia del cratere può lasciare A Mangled Journal: cliccalo con il tasto destro per Williden''s Journal, che Williden Marshal prende a Marshal''s Refuge (3.550 XP).'
+  - id: ug042
+    k: T
+    en: '**The Scent of Lar''korwi** to Torwa Pathfinder @(71.6,76.0|Un''Goro Crater)'
+    it: '**The Scent of Lar''korwi** a Torwa Pathfinder @(71.6,76.0|Un''Goro Crater)'
+- title:
+    en: 6 · Marshal's Refuge and the eastern jungle (50)
+    it: 6 · Marshal's Refuge e la giungla est (50)
+    _flow: false
+  steps:
+  - id: ug043
+    k: G
+    en: ride north-west to Marshal's Refuge, under the cliffs at the north of the crater @(43.6,8.5|Un'Goro Crater). Give the elite devilsaurs and stegodons a wide berth on the way.
+    it: vai a nord-ovest fino a Marshal's Refuge, sotto le scogliere a nord del cratere @(43.6,8.5|Un'Goro Crater). Lungo la strada stai lontano dai devilsaur e dagli stegodon elite.
+  - id: ug044
+    k: D
+    en: learn the Marshal's Refuge flight path from Gryfe @(45.2,5.8|Un'Goro Crater)
+    it: impara il flight path di Marshal's Refuge da Gryfe @(45.2,5.8|Un'Goro Crater)
+  - id: ug045
+    k: A
+    en: '**Muigin and Larion** from Muigin @(42.9,9.6|Un''Goro Crater)'
+    it: '**Muigin and Larion** da Muigin @(42.9,9.6|Un''Goro Crater)'
+  - id: ug046
+    k: A
+    en: '**Shizzle''s Flyer** from Shizzle @(44.2,11.6|Un''Goro Crater)'
+    it: '**Shizzle''s Flyer** da Shizzle @(44.2,11.6|Un''Goro Crater)'
+  - id: ug047
+    k: T
+    en: '**It''s a Secret to Everybody** to Linken, at the back of the refuge @(44.7,8.1|Un''Goro Crater)'
+    it: '**It''s a Secret to Everybody** a Linken, in fondo al rifugio @(44.7,8.1|Un''Goro Crater)'
+  - id: ug048
+    k: A
+    en: 'the last **It''s a Secret to Everybody** from Linken. It ends with Donova Snowden in Winterspring: keep it.'
+    it: 'l''ultima **It''s a Secret to Everybody** da Linken. Finisce con Donova Snowden a Winterspring: tienila.'
+  - id: ug049
+    k: A
+    en: '**Crystals of Power** from J.D. Collie, at the back of the cave @(41.9,2.7|Un''Goro Crater)'
+    it: '**Crystals of Power** da J.D. Collie, in fondo alla grotta @(41.9,2.7|Un''Goro Crater)'
+  - k: N
+    en: 'Spark Nilminer, Hol''anyee Marshal, Williden Marshal and Karna Remtravel have quests among mobs of 51–55: leave them for the later visit.'
+    it: 'Spark Nilminer, Hol''anyee Marshal, Williden Marshal e Karna Remtravel hanno quest tra mob di 51–55: lasciale per la visita successiva.'
+  - id: ug050
+    k: D
+    en: '**Muigin and Larion**: 15 Bloodpetals from the Bloodpetal Lashers (48–49) and Threshers (49–50) of the eastern jungle @(57.4,35.1|Un''Goro Crater) and @(67.7,34.2|Un''Goro Crater). The Bloodpetal Flayers and Trappers of the jungle''s south are 51–53: keep to the north.'
+    it: '**Muigin and Larion**: 15 Bloodpetal dai Bloodpetal Lasher (48–49) e Thresher (49–50) della giungla est @(57.4,35.1|Un''Goro Crater) e @(67.7,34.2|Un''Goro Crater). I Bloodpetal Flayer e Trapper del sud della giungla sono 51–53: resta a nord.'
+  - id: ug051
+    k: D
+    en: '**Shizzle''s Flyer**: 8 Webbed Pterrordax Scales from the Fledgling Pterrordax (48–50) over the north-east of the jungle @(64.5,35.0|Un''Goro Crater), and 8 Webbed Diemetradon Scales from the Young Diemetradons nearby @(60.9,35.1|Un''Goro Crater)'
+    it: '**Shizzle''s Flyer**: 8 Webbed Pterrordax Scale dai Fledgling Pterrordax (48–50) sopra il nord-est della giungla @(64.5,35.0|Un''Goro Crater), e 8 Webbed Diemetradon Scale dagli Young Diemetradon lì vicino @(60.9,35.1|Un''Goro Crater)'
+  - id: ug052
+    k: D
+    en: '**Crystals of Power**: 7 each of the Red, Yellow, Green and Blue Power Crystals, from the crystal clusters on the jungle''s north-eastern edge @(68.3,25.5|Un''Goro Crater) and around the foot of Fire Plume Ridge @(53.8,38.7|Un''Goro Crater). The Living Blazes (54–55) on top of the ridge are over you: take the clusters at its foot.'
+    it: '**Crystals of Power**: 7 per ciascun colore di Power Crystal (Red, Yellow, Green e Blue), dai gruppi di cristalli sul margine nord-est della giungla @(68.3,25.5|Un''Goro Crater) e ai piedi di Fire Plume Ridge @(53.8,38.7|Un''Goro Crater). I Living Blaze (54–55) in cima alla cresta sono sopra di te: prendi i cristalli ai piedi.'
+  - id: ug053
+    k: D
+    en: '**Un''Goro Soil**: 20 Un''Goro Soil from the Bloodpetal Threshers and the Un''Goro Dirt Piles of the jungle @(57.4,35.1|Un''Goro Crater). Jenal in Darnassus takes it later: keep it.'
+    it: '**Un''Goro Soil**: 20 Un''Goro Soil dai Bloodpetal Thresher e dagli Un''Goro Dirt Pile della giungla @(57.4,35.1|Un''Goro Crater). Più avanti la prende Jenal a Darnassus: tienila.'
+  - id: ug054
+    k: G
+    en: ride back to Marshal's Refuge
+    it: torna a Marshal's Refuge
+  - id: ug055
+    k: T
+    en: '**Crystals of Power** to J.D. Collie @(41.9,2.7|Un''Goro Crater)'
+    it: '**Crystals of Power** a J.D. Collie @(41.9,2.7|Un''Goro Crater)'
+  - id: ug056
+    k: T
+    en: '**Muigin and Larion** to Muigin @(42.9,9.6|Un''Goro Crater)'
+    it: '**Muigin and Larion** a Muigin @(42.9,9.6|Un''Goro Crater)'
+  - id: ug057
+    k: A
+    en: '**A Visit to Gregan** from Muigin. Gregan Brewspewer is in Feralas: keep it.'
+    it: '**A Visit to Gregan** da Muigin. Gregan Brewspewer è a Feralas: tienila.'
+  - id: ug058
+    k: T
+    en: '**Shizzle''s Flyer** to Shizzle @(44.2,11.6|Un''Goro Crater)'
+    it: '**Shizzle''s Flyer** a Shizzle @(44.2,11.6|Un''Goro Crater)'
+  - k: N
+    en: 'Short of 50? Top up on the Bloodpetal Lashers and Threshers of the eastern jungle before you leave the crater. Next: the Burning Steppes and the Blasted Lands, starting with the hearth to Ironforge (chapter *Burning Steppes · Blasted Lands*).'
+    it: 'Non sei ancora al 50? Completa sui Bloodpetal Lasher e Thresher della giungla est prima di lasciare il cratere. Prossima tappa: Burning Steppes e Blasted Lands, che cominciano con la hearthstone per Ironforge (capitolo *Burning Steppes · Blasted Lands*).'

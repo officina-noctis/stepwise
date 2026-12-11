@@ -1,0 +1,391 @@
+# dg-sunken-temple: Sunken Temple
+# Format: guide/README.md
+
+title: Sunken Temple
+zone: Swamp of Sorrows
+levels: 50–60
+sections:
+- title: {en: 1 · Stormwind and the Swamp of Sorrows (46+), it: 1 · Stormwind e la Swamp of Sorrows (46+)}
+  steps:
+  - id: xtt001
+    k: A
+    loc: out
+    en: '**In Search of The Temple** from Brohann Caskbelly, in the Dwarven District @(69.5,40.4|Stormwind City)'
+    it: '**In Search of The Temple** da Brohann Caskbelly, nel Dwarven District @(69.5,40.4|Stormwind City)'
+  - k: N
+    class: [priest]
+    en: Blood of Morphaz comes from Ogtinc in Azshara once The Ichor of Undeath is handed in (the main route does that chain in *Azshara*). Take it before you set out.
+    it: Blood of Morphaz viene da Ogtinc ad Azshara dopo la consegna di The Ichor of Undeath (il percorso principale fa quella catena in *Azshara*). Prendila prima di partire.
+  - id: xtt003
+    k: A
+    class: [warrior]
+    loc: out
+    en: '**A Troubled Spirit** from Wu Shen @(80.5,59.9|Stormwind City)'
+    it: '**A Troubled Spirit** da Wu Shen @(80.5,59.9|Stormwind City)'
+  - id: xtt004
+    k: G
+    loc: out
+    en: fly to Darkshire and ride east through Deadwind Pass into the Swamp of Sorrows
+    it: vola a Darkshire e vai a est attraverso il Deadwind Pass fino alla Swamp of Sorrows
+  - id: xtt005
+    k: D
+    loc: out
+    en: '**In Search of The Temple**: find the Temple of Atal''Hakkar, the sunken ruins in the lake in the east of the swamp. @(76.7,51.3|Swamp of Sorrows)'
+    it: '**In Search of The Temple**: trova il Temple of Atal''Hakkar, le rovine sommerse nel lago a est della palude. @(76.7,51.3|Swamp of Sorrows)'
+  - id: xtt006
+    k: T
+    class: [warrior]
+    loc: out
+    en: '**A Troubled Spirit** to the Fallen Hero of the Horde, at the southern edge of the swamp @(52.8,2.9|Blasted Lands)'
+    it: '**A Troubled Spirit** al Fallen Hero of the Horde, al bordo sud della palude @(52.8,2.9|Blasted Lands)'
+  - id: xtt007
+    k: A
+    class: [warrior]
+    loc: out
+    en: '**Warrior Kinship** from the Fallen Hero of the Horde'
+    it: '**Warrior Kinship** dal Fallen Hero of the Horde'
+  - id: xtt067
+    k: D
+    class: [warrior]
+    loc: out
+    en: '**Warrior Kinship**: 7 Helboars in the Blasted Lands, south of the pass @(51.2,57.6|Blasted Lands)'
+    it: '**Warrior Kinship**: 7 Helboar nelle Blasted Lands, a sud del passo @(51.2,57.6|Blasted Lands)'
+  - id: xtt068
+    k: T
+    class: [warrior]
+    loc: out
+    en: '**Warrior Kinship** to the Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
+    it: '**Warrior Kinship** al Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
+  - id: xtt069
+    k: A
+    class: [warrior]
+    loc: out
+    en: '**War on the Shadowsworn** from the Fallen Hero of the Horde'
+    it: '**War on the Shadowsworn** dal Fallen Hero of the Horde'
+  - id: xtt070
+    k: D
+    class: [warrior]
+    loc: out
+    en: '**War on the Shadowsworn**: 20 Shadowsworn Adepts, 10 Shadowsworn Cultists and 20 Shadowsworn Thugs at their camp in the east of the Blasted Lands @(64.1,47.3|Blasted Lands)'
+    it: '**War on the Shadowsworn**: 20 Shadowsworn Adept, 10 Shadowsworn Cultist e 20 Shadowsworn Thug nel loro campo a est delle Blasted Lands @(64.1,47.3|Blasted Lands)'
+  - id: xtt071
+    k: T
+    class: [warrior]
+    loc: out
+    en: '**War on the Shadowsworn** to the Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
+    it: '**War on the Shadowsworn** al Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
+  - id: xtt072
+    k: A
+    class: [warrior]
+    loc: out
+    en: '**Voodoo Feathers** from the Fallen Hero of the Horde'
+    it: '**Voodoo Feathers** dal Fallen Hero of the Horde'
+  - id: xtt008
+    k: G
+    loc: out
+    en: back to Darkshire and fly to Stormwind
+    it: torna a Darkshire e vola a Stormwind
+  - id: xtt009
+    k: T
+    loc: out
+    en: '**In Search of The Temple** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+    it: '**In Search of The Temple** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+  - id: xtt010
+    k: A
+    loc: out
+    en: '**To The Hinterlands** from Brohann Caskbelly'
+    it: '**To The Hinterlands** da Brohann Caskbelly'
+- title: {en: 2 · The Hinterlands, it: 2 · Le Hinterlands}
+  steps:
+  - id: xtt011
+    k: G
+    loc: out
+    en: fly from Stormwind to Aerie Peak
+    it: vola da Stormwind ad Aerie Peak
+  - id: xtt012
+    k: T
+    loc: out
+    en: '**To The Hinterlands** to Falstad Wildhammer, in the keep @(11.8,46.8|The Hinterlands)'
+    it: '**To The Hinterlands** a Falstad Wildhammer, nella fortezza @(11.8,46.8|The Hinterlands)'
+  - id: xtt013
+    k: A
+    loc: out
+    en: '**Gryphon Master Talonaxe** from Falstad Wildhammer'
+    it: '**Gryphon Master Talonaxe** da Falstad Wildhammer'
+  - id: xtt014
+    k: T
+    loc: out
+    en: '**Gryphon Master Talonaxe** to Gryphon Master Talonaxe, by the aviary @(9.8,44.5|The Hinterlands)'
+    it: '**Gryphon Master Talonaxe** al Gryphon Master Talonaxe, vicino all''aviario @(9.8,44.5|The Hinterlands)'
+  - id: xtt015
+    k: A
+    loc: out
+    en: '**Rhapsody Shindigger** from Gryphon Master Talonaxe'
+    it: '**Rhapsody Shindigger** dal Gryphon Master Talonaxe'
+  - id: xtt016
+    k: T
+    loc: out
+    en: '**Rhapsody Shindigger** to Rhapsody Shindigger, at his camp east of Aerie Peak @(26.9,48.6|The Hinterlands)'
+    it: '**Rhapsody Shindigger** a Rhapsody Shindigger, al suo campo a est di Aerie Peak @(26.9,48.6|The Hinterlands)'
+  - id: xtt017
+    k: A
+    loc: out
+    en: '**Rhapsody''s Kalimdor Kocktail** from Rhapsody Shindigger'
+    it: '**Rhapsody''s Kalimdor Kocktail** da Rhapsody Shindigger'
+  - id: xtt018
+    k: A
+    loc: out
+    en: '**Jammal''an the Prophet** from the Atal''ai Exile, on a small platform beside the steps of a pyramid in Shadra''Alor @(33.8,75.2|The Hinterlands)'
+    it: '**Jammal''an the Prophet** dall''Atal''ai Exile, su una piccola piattaforma accanto ai gradini di una piramide a Shadra''Alor @(33.8,75.2|The Hinterlands)'
+  - id: xtt019
+    k: G
+    loc: out
+    en: fly from Aerie Peak to Menethil Harbor and take the boat to Theramore
+    it: vola da Aerie Peak a Menethil Harbor e prendi la nave per Theramore
+- title: 3 · Kalimdor
+  steps:
+  - id: xtt020
+    k: G
+    loc: out
+    en: fly from Theramore to Gadgetzan and ride south-west into Un'Goro Crater, to Marshal's Refuge
+    it: vola da Theramore a Gadgetzan e vai a sud-ovest fino a Un'Goro Crater, al Marshal's Refuge
+  - id: xtt021
+    k: A
+    loc: out
+    en: '**Muigin and Larion** from Muigin @(42.9,9.6|Un''Goro Crater)'
+    it: '**Muigin and Larion** da Muigin @(42.9,9.6|Un''Goro Crater)'
+  - id: xtt022
+    k: D
+    loc: out
+    en: '**Muigin and Larion**: 15 Bloodpetals from the Bloodpetal plants of the crater @(73.5,69.8|Un''Goro Crater)'
+    it: '**Muigin and Larion**: 15 Bloodpetal dalle piante Bloodpetal del cratere @(73.5,69.8|Un''Goro Crater)'
+  - id: xtt023
+    k: T
+    loc: out
+    en: '**Muigin and Larion** to Muigin @(42.9,9.6|Un''Goro Crater)'
+    it: '**Muigin and Larion** a Muigin @(42.9,9.6|Un''Goro Crater)'
+  - id: xtt024
+    k: A
+    loc: out
+    en: '**A Visit to Gregan** from Muigin'
+    it: '**A Visit to Gregan** da Muigin'
+  - id: xtt025
+    k: G
+    loc: out
+    en: fly from Marshal's Refuge to Feathermoon Stronghold
+    it: vola dal Marshal's Refuge a Feathermoon Stronghold
+  - id: xtt026
+    k: A
+    loc: out
+    en: '**The Sunken Temple** from Angelas Moonbreeze @(31.8,45.6|Feralas)'
+    it: '**The Sunken Temple** da Angelas Moonbreeze @(31.8,45.6|Feralas)'
+  - id: xtt027
+    k: G
+    loc: out
+    en: take the boat to the mainland and ride north to the Twin Colossals
+    it: prendi la barca per la terraferma e vai a nord fino ai Twin Colossals
+  - id: xtt028
+    k: T
+    loc: out
+    en: '**A Visit to Gregan** to Gregan Brewspewer @(45.1,25.6|Feralas)'
+    it: '**A Visit to Gregan** a Gregan Brewspewer @(45.1,25.6|Feralas)'
+  - id: xtt029
+    k: A
+    loc: out
+    en: '**Haze of Evil** from Gregan Brewspewer'
+    it: '**Haze of Evil** da Gregan Brewspewer'
+  - id: xtt030
+    k: D
+    loc: out
+    en: '**Rhapsody''s Kalimdor Kocktail**: 3 Ironfur Livers from the Ironfur Patriarchs and 3 Groddoc Livers from the Groddoc Thunderers, in the hills just east of Gregan @(49.6,33.5|Feralas)'
+    it: '**Rhapsody''s Kalimdor Kocktail**: 3 Ironfur Liver dagli Ironfur Patriarch e 3 Groddoc Liver dai Groddoc Thunderer, sulle colline appena a est di Gregan @(49.6,33.5|Feralas)'
+  - id: xtt031
+    k: G
+    loc: out
+    en: fly from Feathermoon to Gadgetzan
+    it: vola da Feathermoon a Gadgetzan
+  - id: xtt032
+    k: D
+    loc: out
+    en: '**Rhapsody''s Kalimdor Kocktail**: 3 Roc Gizzards from the Rocs, in the hills south-west of Gadgetzan @(49.2,37.1|Tanaris)'
+    it: '**Rhapsody''s Kalimdor Kocktail**: 3 Roc Gizzard dai Roc, sulle colline a sud-ovest di Gadgetzan @(49.2,37.1|Tanaris)'
+  - id: xtt033
+    k: T
+    loc: out
+    en: '**The Sunken Temple** to Marvon Rivetseeker, at the Broken Pillar @(52.7,45.9|Tanaris)'
+    it: '**The Sunken Temple** a Marvon Rivetseeker, al Broken Pillar @(52.7,45.9|Tanaris)'
+  - id: xtt034
+    k: A
+    loc: out
+    en: '**The Stone Circle** from Marvon Rivetseeker'
+    it: '**The Stone Circle** da Marvon Rivetseeker'
+  - id: xtt073
+    k: A
+    loc: out
+    en: '**The God Hakkar** from Yeh''kinya in Steamwheedle Port, only if you''ve already handed in The Ancient Egg (Zul''Farrak''s chain) @(67.0,22.4|Tanaris)'
+    it: '**The God Hakkar** da Yeh''kinya a Steamwheedle Port, solo se hai già consegnato The Ancient Egg (catena di Zul''Farrak) @(67.0,22.4|Tanaris)'
+  - id: xtt035
+    k: G
+    loc: out
+    en: fly from Gadgetzan to Ratchet
+    it: vola da Gadgetzan a Ratchet
+  - id: xtt036
+    k: D
+    loc: out
+    en: '**The Stone Circle**: take the Stone Circle from Marvon''s Chest, the gold box outside a goblin house in Ratchet @(62.5,38.5|The Barrens)'
+    it: '**The Stone Circle**: prendi la Stone Circle dal Marvon''s Chest, la cassa dorata fuori da una casa goblin a Ratchet @(62.5,38.5|The Barrens)'
+  - id: xtt037
+    k: G
+    loc: out
+    en: fly from Ratchet to Gadgetzan
+    it: vola da Ratchet a Gadgetzan
+  - id: xtt038
+    k: T
+    loc: out
+    en: '**The Stone Circle** to Marvon Rivetseeker @(52.7,45.9|Tanaris)'
+    it: '**The Stone Circle** a Marvon Rivetseeker @(52.7,45.9|Tanaris)'
+  - id: xtt039
+    k: A
+    loc: out
+    en: '**Into the Depths** and **Secret of the Circle** from Marvon Rivetseeker'
+    it: '**Into the Depths** e **Secret of the Circle** da Marvon Rivetseeker'
+  - id: xtt040
+    k: G
+    loc: out
+    en: fly from Gadgetzan to Theramore and take the boat to Menethil Harbor
+    it: vola da Gadgetzan a Theramore e prendi la nave per Menethil Harbor
+- title: {en: 4 · Back through the Hinterlands and Stormwind, it: 4 · Di nuovo per le Hinterlands e Stormwind}
+  steps:
+  - id: xtt041
+    k: G
+    loc: out
+    en: fly from Menethil Harbor to Aerie Peak
+    it: vola da Menethil Harbor ad Aerie Peak
+  - id: xtt042
+    k: T
+    loc: out
+    en: '**Rhapsody''s Kalimdor Kocktail** to Rhapsody Shindigger @(26.9,48.6|The Hinterlands)'
+    it: '**Rhapsody''s Kalimdor Kocktail** a Rhapsody Shindigger @(26.9,48.6|The Hinterlands)'
+  - id: xtt043
+    k: A
+    loc: out
+    en: '**Rhapsody''s Tale** from Rhapsody Shindigger'
+    it: '**Rhapsody''s Tale** da Rhapsody Shindigger'
+  - id: xtt045
+    k: G
+    loc: out
+    en: fly from Aerie Peak to Stormwind
+    it: vola da Aerie Peak a Stormwind
+  - id: xtt046
+    k: T
+    loc: out
+    en: '**Rhapsody''s Tale** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+    it: '**Rhapsody''s Tale** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+  - id: xtt047
+    k: A
+    loc: out
+    en: '**Into The Temple of Atal''Hakkar** from Brohann Caskbelly'
+    it: '**Into The Temple of Atal''Hakkar** da Brohann Caskbelly'
+  - id: xtt048
+    k: G
+    loc: out
+    en: fly to Darkshire and ride east into the Swamp of Sorrows. The entrance is down in the sunken temple, in the lake in the east of the swamp.
+    it: vola a Darkshire e vai a est fino alla Swamp of Sorrows. L'ingresso è giù nel tempio sommerso, nel lago a est della palude.
+  - id: xtt049
+    k: D
+    loc: out
+    en: '**Into The Temple of Atal''Hakkar**: the Atal''ai Tablets around the sunken ruins outside, before you go in @(76.7,51.3|Swamp of Sorrows)'
+    it: '**Into The Temple of Atal''Hakkar**: le Atal''ai Tablet intorno alle rovine sommerse fuori, prima di entrare @(76.7,51.3|Swamp of Sorrows)'
+- title: {en: 5 · Inside, it: 5 · Dentro}
+  steps:
+  - id: xtt050
+    k: D
+    loc: in
+    en: '**Into The Temple of Atal''Hakkar**: the rest of the 10 Atal''ai Tablets. Three are in the Broken Hall, which has no mobs; one of them is underwater.'
+    it: '**Into The Temple of Atal''Hakkar**: il resto delle 10 Atal''ai Tablet. Tre sono nella Broken Hall, che non ha mob; una è sott''acqua.'
+  - id: xtt051
+    k: D
+    loc: in
+    en: '**Haze of Evil**: 5 Atal''ai Haze from the Deep Lurkers, Murk Worms and Saturated Oozes'
+    it: '**Haze of Evil**: 5 Atal''ai Haze dai Deep Lurker, Murk Worm e Saturated Ooze'
+  - id: xtt052
+    k: D
+    loc: in
+    en: '**Secret of the Circle**: activate the six Atal''ai Statues on the lower balconies over the Pit of Refuse in this order: south, north, south-west, south-east, north-west, north-east. Kill Atal''alarion and click the Idol of Hakkar behind him.'
+    it: '**Secret of the Circle**: attiva le sei Atal''ai Statue sui balconi inferiori sopra il Pit of Refuse in quest''ordine: sud, nord, sud-ovest, sud-est, nord-ovest, nord-est. Uccidi Atal''alarion e clicca l''Idol of Hakkar dietro di lui.'
+  - id: xtt053
+    k: T
+    loc: in
+    en: '**Secret of the Circle** at the Idol of Hakkar'
+    it: '**Secret of the Circle** all''Idol of Hakkar'
+  - id: xtt054
+    k: T
+    loc: in
+    en: '**Into the Depths** at the Altar of Hakkar, at the top of the steps into the central pit'
+    it: '**Into the Depths** all''Altar of Hakkar, in cima ai gradini verso la fossa centrale'
+  - id: xtt055
+    k: D
+    loc: in
+    en: '**Jammal''an the Prophet**: kill the six troll minibosses on the upper balconies over the Pit of Sacrifice, then Jammal''an the Prophet for his head'
+    it: '**Jammal''an the Prophet**: uccidi i sei miniboss troll sui balconi superiori sopra il Pit of Sacrifice, poi Jammal''an the Prophet per la sua testa'
+  - id: xtt056
+    k: D
+    loc: in
+    en: '**The God Hakkar**: only if you have it, summon and kill the Avatar of Hakkar and fill the egg'
+    it: '**The God Hakkar**: solo se ce l''hai, evoca e uccidi l''Avatar of Hakkar e riempi l''uovo'
+  - id: xtt057
+    k: D
+    class: [priest]
+    loc: in
+    en: '**Blood of Morphaz**: the Blood of Morphaz, from Morphaz'
+    it: '**Blood of Morphaz**: il Blood of Morphaz, da Morphaz'
+  - id: xtt058
+    k: D
+    class: [warrior]
+    loc: in
+    en: '**Voodoo Feathers**: the Amber, Blue and Green Voodoo Feathers from the troll minibosses'
+    it: '**Voodoo Feathers**: le Amber, Blue e Green Voodoo Feather dai miniboss troll'
+  - id: xtt059
+    k: A
+    loc: in
+    en: '**The Essence of Eranikus**: right-click the Essence of Eranikus that the Shade of Eranikus drops'
+    it: '**The Essence of Eranikus**: clic destro sull''Essence of Eranikus che lascia lo Shade of Eranikus'
+  - id: xtt060
+    k: T
+    loc: in
+    en: '**The Essence of Eranikus** at the Essence Font, in a back corner of his room'
+    it: '**The Essence of Eranikus** all''Essence Font, in un angolo in fondo alla sua stanza'
+- title: {en: 6 · After the run, it: 6 · Dopo la run}
+  steps:
+  - id: xtt061
+    k: T
+    loc: out
+    en: '**Into The Temple of Atal''Hakkar** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+    it: '**Into The Temple of Atal''Hakkar** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
+  - id: xtt062
+    k: T
+    class: [warrior]
+    loc: out
+    en: '**Voodoo Feathers** to the Fallen Hero of the Horde, on your way out of the swamp @(52.8,2.9|Blasted Lands)'
+    it: '**Voodoo Feathers** al Fallen Hero of the Horde, uscendo dalla palude @(52.8,2.9|Blasted Lands)'
+  - id: xtt063
+    k: T
+    loc: out
+    en: '**Jammal''an the Prophet** to the Atal''ai Exile @(33.8,75.2|The Hinterlands)'
+    it: '**Jammal''an the Prophet** all''Atal''ai Exile @(33.8,75.2|The Hinterlands)'
+  - id: xtt064
+    k: T
+    loc: out
+    en: '**Haze of Evil** to Muigin, on your next visit to Un''Goro @(42.9,9.6|Un''Goro Crater)'
+    it: '**Haze of Evil** a Muigin, alla prossima visita a Un''Goro @(42.9,9.6|Un''Goro Crater)'
+  - id: xtt065
+    k: T
+    loc: out
+    en: '**The God Hakkar** to Yeh''kinya @(67.0,22.4|Tanaris)'
+    it: '**The God Hakkar** a Yeh''kinya @(67.0,22.4|Tanaris)'
+  - id: xtt066
+    k: T
+    class: [priest]
+    loc: out
+    en: '**Blood of Morphaz** to Greta Mosshoof at the Emerald Sanctuary @(51.2,82.1|Felwood)'
+    it: '**Blood of Morphaz** a Greta Mosshoof all''Emerald Sanctuary @(51.2,82.1|Felwood)'

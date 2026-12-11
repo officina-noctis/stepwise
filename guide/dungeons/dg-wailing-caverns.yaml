@@ -1,0 +1,116 @@
+# dg-wailing-caverns: Wailing Caverns
+# Format: guide/README.md
+
+title: Wailing Caverns
+zone: The Barrens
+levels: 15–24
+sections:
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+)}
+  steps:
+  - id: xwc001
+    k: D
+    loc: out
+    en: learn the Ratchet flight path from Bragok @(63.1,37.2|The Barrens)
+    it: impara il flight path di Ratchet da Bragok @(63.1,37.2|The Barrens)
+  - id: xwc002
+    k: A
+    loc: out
+    en: '**Raptor Horns** from Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Raptor Horns** da Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+  - id: xwc003
+    k: A
+    loc: out
+    en: '**Trouble at the Docks** from Crane Operator Bigglefuzz, by the crane on the docks @(63.1,37.6|The Barrens)'
+    it: '**Trouble at the Docks** dal Crane Operator Bigglefuzz, vicino alla gru sul molo @(63.1,37.6|The Barrens)'
+  - id: xwc004
+    k: D
+    loc: out
+    en: '**Raptor Horns**: 5 Intact Raptor Horns from the Sunscale Scytheclaws in the hills north-west of Ratchet @(61.2,34.0|The Barrens) and @(60.0,32.0|The Barrens)'
+    it: '**Raptor Horns**: 5 Intact Raptor Horn dai Sunscale Scytheclaw sulle colline a nord-ovest di Ratchet @(61.2,34.0|The Barrens) e @(60.0,32.0|The Barrens)'
+  - id: xwc005
+    k: T
+    loc: out
+    en: '**Raptor Horns** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Raptor Horns** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+  - id: xwc006
+    k: A
+    loc: out
+    en: '**Smart Drinks** from Mebok Mizzyrix'
+    it: '**Smart Drinks** da Mebok Mizzyrix'
+  - id: xwc007
+    k: G
+    loc: out
+    en: west along the road to the Wailing Caverns, in the hills south-west of the Crossroads
+    it: a ovest lungo la strada fino alle Wailing Caverns, sulle colline a sud-ovest del Crossroads
+  - id: xwc008
+    k: A
+    loc: out
+    en: '**Deviate Hides** and **Deviate Eradication**, from Nalpak and Ebru, in a hidden alcove above the cave mouth: climb the hill by the Meeting Stone, cross the top of the cavern and drop onto the ledge @(46.0,35.7|The Barrens)'
+    it: '**Deviate Hides** e **Deviate Eradication**, da Nalpak ed Ebru, in una nicchia nascosta sopra l''imbocco della grotta: sali sulla collina vicino alla Meeting Stone, attraversa la cima della caverna e salta sulla sporgenza @(46.0,35.7|The Barrens)'
+  - id: xwc009
+    k: D
+    loc: out
+    en: '**Trouble at the Docks**: kill Mad Magglish, a stealthed goblin in the cave in front of the dungeon portal, for the 99-Year-Old Port @(46.5,35.5|The Barrens)'
+    it: '**Trouble at the Docks**: uccidi Mad Magglish, un goblin in stealth nella grotta davanti al portale, per il 99-Year-Old Port @(46.5,35.5|The Barrens)'
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: xwc010
+    k: D
+    loc: in
+    en: '**Deviate Eradication**: 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers and 7 Deviate Dreadfangs'
+    it: '**Deviate Eradication**: 7 Deviate Ravager, 7 Deviate Viper, 7 Deviate Shambler e 7 Deviate Dreadfang'
+  - id: xwc011
+    k: D
+    loc: both
+    en: '**Deviate Hides**: 20 Deviate Hides from the elite beasts, inside and in the outer cave. Twenty is a lot for one run: finish in the outer cave if you''re short.'
+    it: '**Deviate Hides**: 20 Deviate Hide dalle bestie elite, dentro e nella grotta esterna. Venti sono tante per una run: finisci nella grotta esterna se ne mancano.'
+  - id: xwc012
+    k: D
+    loc: both
+    en: '**Smart Drinks**: 6 Wailing Essences from the Evolving Ectoplasms, inside or in the outer cave'
+    it: '**Smart Drinks**: 6 Wailing Essence dagli Evolving Ectoplasm, dentro o nella grotta esterna'
+  - id: xwc013
+    k: A
+    loc: in
+    en: '**The Glowing Shard**: right-click the Glowing Shard that Mutanus the Devourer, the last boss, drops'
+    it: '**The Glowing Shard**: clic destro sul Glowing Shard che lascia Mutanus the Devourer, l''ultimo boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: xwc014
+    k: T
+    loc: out
+    en: '**Deviate Hides** and **Deviate Eradication**, to Nalpak and Ebru, in the alcove @(46.0,35.7|The Barrens)'
+    it: '**Deviate Hides** e **Deviate Eradication**, a Nalpak ed Ebru, nella nicchia @(46.0,35.7|The Barrens)'
+  - id: xwc015
+    k: G
+    loc: out
+    en: back east to Ratchet
+    it: torna a est verso Ratchet
+  - id: xwc016
+    k: T
+    loc: out
+    en: '**Smart Drinks** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Smart Drinks** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+  - id: xwc017
+    k: T
+    loc: out
+    en: '**Trouble at the Docks** to Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
+    it: '**Trouble at the Docks** al Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
+  - id: xwc018
+    k: D
+    loc: out
+    en: '**The Glowing Shard**: ask Sputtervalve about the shard @(63.0,37.2|The Barrens)'
+    it: '**The Glowing Shard**: chiedi a Sputtervalve del frammento @(63.0,37.2|The Barrens)'
+  - id: xwc019
+    k: T
+    loc: out
+    en: '**The Glowing Shard** to Falla Sagewind, in a hut on the hill above the Wailing Caverns @(48.2,32.8|The Barrens)'
+    it: '**The Glowing Shard** a Falla Sagewind, in una capanna sulla collina sopra le Wailing Caverns @(48.2,32.8|The Barrens)'
+  - id: xwc020
+    k: A
+    loc: out
+    en: '**In Nightmares** from Falla Sagewind. It goes to Mathrengyl Bearwalker in Darnassus @(35.4,8.4|Darnassus): keep it for your next visit.'
+    it: '**In Nightmares** da Falla Sagewind. Va a Mathrengyl Bearwalker a Darnassus @(35.4,8.4|Darnassus): tienila per la prossima visita.'
+  - k: N
+    en: 'The Glowing Shard and In Nightmares are 7,150 XP for one more ride to the caverns: worth it if you''re going north or west anyway, otherwise leave the shard.'
+    it: 'The Glowing Shard e In Nightmares valgono 7.150 XP per un''altra cavalcata fino alle caverne: conviene se vai comunque a nord o a ovest, altrimenti lascia il frammento.'

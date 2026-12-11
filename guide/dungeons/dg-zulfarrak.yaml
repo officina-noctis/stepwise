@@ -1,0 +1,285 @@
+# dg-zulfarrak: Zul'Farrak
+# Format: guide/README.md
+
+title: Zul'Farrak
+zone: Tanaris
+levels: 44–54
+sections:
+- title: 1 · Eastern Kingdoms (40+)
+  steps:
+  - id: xzf001
+    k: A
+    loc: out
+    en: '**The Brassbolts Brothers** from Klockmort Spannerspan, in Tinker Town @(67.9,46.1|Ironforge)'
+    it: '**The Brassbolts Brothers** da Klockmort Spannerspan, a Tinker Town @(67.9,46.1|Ironforge)'
+  - id: xzf002
+    k: A
+    loc: out
+    en: '**Tabetha''s Task** from Bink, the mage trainer in the Mystic Ward @(27.2,8.3|Ironforge)'
+    it: '**Tabetha''s Task** da Bink, l''istruttrice dei Mage nel Mystic Ward @(27.2,8.3|Ironforge)'
+  - id: xzf003
+    k: G
+    loc: out
+    en: fly to Southshore and ride north-west to Dalaran
+    it: vola a Southshore e vai a nord-ovest fino a Dalaran
+  - id: xzf004
+    k: A
+    loc: out
+    en: '**The Witch Doctor''s Head** from Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+    it: '**The Witch Doctor''s Head** dall''Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+  - id: xzf005
+    k: G
+    loc: out
+    en: back to Southshore and fly to Aerie Peak
+    it: torna a Southshore e vola ad Aerie Peak
+  - id: xzf006
+    k: A
+    loc: out
+    en: '**Witherbark Cages** from Gryphon Master Talonaxe, by the aviary @(9.8,44.5|The Hinterlands)'
+    it: '**Witherbark Cages** dal Gryphon Master Talonaxe, vicino all''aviario @(9.8,44.5|The Hinterlands)'
+  - id: xzf007
+    k: D
+    loc: out
+    en: '**Witherbark Cages**: the first two cages in the Witherbark village south-east of Aerie Peak @(23.3,58.7|The Hinterlands), the third in the next village east @(32.0,57.4|The Hinterlands)'
+    it: '**Witherbark Cages**: le prime due gabbie nel villaggio Witherbark a sud-est di Aerie Peak @(23.3,58.7|The Hinterlands), la terza nel villaggio successivo a est @(32.0,57.4|The Hinterlands)'
+  - id: xzf008
+    k: T
+    loc: out
+    en: '**Witherbark Cages** to Gryphon Master Talonaxe @(9.8,44.5|The Hinterlands)'
+    it: '**Witherbark Cages** al Gryphon Master Talonaxe @(9.8,44.5|The Hinterlands)'
+  - id: xzf009
+    k: A
+    loc: out
+    en: '**The Altar of Zul** from Gryphon Master Talonaxe'
+    it: '**The Altar of Zul** dal Gryphon Master Talonaxe'
+  - id: xzf010
+    k: D
+    loc: out
+    en: '**The Altar of Zul**: climb to the top of the stepped temple and come straight down. Qiaga and Morta''gya (elites, 50) stand up there: don''t fight them alone. With a group, the next step kills them for the mallet. @(48.9,68.4|The Hinterlands)'
+    it: '**The Altar of Zul**: sali in cima al tempio a gradoni e scendi subito. Lassù ci sono Qiaga e Morta''gya (elite, 50): non combatterle da solo. Con un gruppo, lo step successivo le uccide per il mallet. @(48.9,68.4|The Hinterlands)'
+  - id: xzf050
+    k: D
+    loc: out
+    en: 'the Sacred Mallet, for Gahz''rilla: with a group, kill Qiaga the Keeper (elite 50) at the top of the Altar of Zul and loot it. Morta''gya the Keeper (elite 50) stands beside her: pull them together and kill Qiaga first. Skip this and the next two steps if someone in your Zul''Farrak group already has the Mallet of Zul''Farrak. @(48.6,68.2|The Hinterlands)'
+    it: 'il Sacred Mallet, per Gahz''rilla: con un gruppo, uccidi Qiaga the Keeper (elite 50) in cima all''Altar of Zul e prendilo dal suo corpo. Accanto a lei c''è Morta''gya the Keeper (elite 50): tirale insieme e uccidi prima Qiaga. Salta questo step e i due successivi se qualcuno nel tuo gruppo per Zul''Farrak ha già il Mallet of Zul''Farrak. @(48.6,68.2|The Hinterlands)'
+  - id: xzf051
+    k: G
+    loc: out
+    en: 'with the same group, east to Jintha''Alor and up its terraces to the altar at the top, in front of the cave. From the middle terraces up the Vilebranch trolls are elites (47–51) in groups of two or three, with wolves: clear the ramps as you climb. @(59.6,77.8|The Hinterlands)'
+    it: 'con lo stesso gruppo, a est fino a Jintha''Alor e su per le sue terrazze fino all''altare in cima, davanti alla grotta. Dalle terrazze di mezzo in su i troll Vilebranch sono elite (47–51) in gruppi di due o tre, con dei lupi: ripulisci le rampe mentre sali. @(59.6,77.8|The Hinterlands)'
+  - id: xzf052
+    k: D
+    loc: out
+    en: 'kill Vile Priestess Hexx (elite 51) and the Aman''zasi Guards at the altar, then use the Sacred Mallet beside it: after a short channel it becomes the Mallet of Zul''Farrak. @(59.6,77.8|The Hinterlands)'
+    it: 'uccidi Vile Priestess Hexx (elite 51) e gli Aman''zasi Guard all''altare, poi usa il Sacred Mallet accanto all''altare: dopo una breve canalizzazione diventa il Mallet of Zul''Farrak. @(59.6,77.8|The Hinterlands)'
+  - id: xzf053
+    k: G
+    loc: out
+    en: back down Jintha'Alor and west to Aerie Peak
+    it: scendi da Jintha'Alor e torna a ovest fino ad Aerie Peak
+  - id: xzf011
+    k: T
+    loc: out
+    en: '**The Altar of Zul** to Gryphon Master Talonaxe @(9.8,44.5|The Hinterlands)'
+    it: '**The Altar of Zul** al Gryphon Master Talonaxe @(9.8,44.5|The Hinterlands)'
+  - id: xzf012
+    k: A
+    loc: out
+    en: '**Thadius Grimshade** from Gryphon Master Talonaxe'
+    it: '**Thadius Grimshade** dal Gryphon Master Talonaxe'
+  - id: xzf013
+    k: G
+    loc: out
+    en: fly from Aerie Peak to Nethergarde Keep
+    it: vola da Aerie Peak a Nethergarde Keep
+  - id: xzf014
+    k: T
+    loc: out
+    en: '**Thadius Grimshade** to Thadius Grimshade, in Nethergarde Keep @(66.9,19.5|Blasted Lands)'
+    it: '**Thadius Grimshade** a Thadius Grimshade, a Nethergarde Keep @(66.9,19.5|Blasted Lands)'
+  - id: xzf015
+    k: A
+    loc: out
+    en: '**Nekrum''s Medallion** from Thadius Grimshade'
+    it: '**Nekrum''s Medallion** da Thadius Grimshade'
+  - id: xzf016
+    k: G
+    loc: out
+    en: fly to Menethil Harbor and take the boat to Theramore
+    it: vola a Menethil Harbor e prendi la nave per Theramore
+- title: {en: 2 · Dustwallow Marsh and Tanaris, it: 2 · Dustwallow Marsh e Tanaris}
+  steps:
+  - id: xzf017
+    k: T
+    loc: out
+    en: '**Tabetha''s Task** to Tabetha, in her hut in the Quagmire, west of Theramore @(46.1,57.1|Dustwallow Marsh)'
+    it: '**Tabetha''s Task** a Tabetha, nella sua capanna nel Quagmire, a ovest di Theramore @(46.1,57.1|Dustwallow Marsh)'
+  - id: xzf018
+    k: A
+    loc: out
+    en: '**Tiara of the Deep** from Tabetha'
+    it: '**Tiara of the Deep** da Tabetha'
+  - id: xzf019
+    k: G
+    loc: out
+    en: fly from Theramore to Gadgetzan
+    it: vola da Theramore a Gadgetzan
+  - id: xzf020
+    k: A
+    loc: out
+    en: '**Divino-matic Rod** from Chief Engineer Bilgewhizzle, by the water tower @(52.5,28.5|Tanaris)'
+    it: '**Divino-matic Rod** dal Chief Engineer Bilgewhizzle, vicino alla torre dell''acqua @(52.5,28.5|Tanaris)'
+  - id: xzf021
+    k: A
+    loc: out
+    en: '**Troll Temper** from Trenton Lighthammer @(51.4,28.7|Tanaris)'
+    it: '**Troll Temper** da Trenton Lighthammer @(51.4,28.7|Tanaris)'
+  - id: xzf022
+    k: A
+    loc: out
+    en: '**Scarab Shells** from Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Scarab Shells** da Tran''rek @(51.6,26.8|Tanaris)'
+  - id: xzf023
+    k: G
+    loc: out
+    en: ride east to Steamwheedle Port
+    it: vai a est fino a Steamwheedle Port
+  - id: xzf024
+    k: A
+    loc: out
+    en: '**Screecher Spirits** from Yeh''kinya @(67.0,22.4|Tanaris)'
+    it: '**Screecher Spirits** da Yeh''kinya @(67.0,22.4|Tanaris)'
+- title: {en: 3 · Feralas and back, it: 3 · Feralas e ritorno}
+  steps:
+  - id: xzf025
+    k: G
+    loc: out
+    en: fly from Gadgetzan to Thalanaar and ride west into central Feralas
+    it: vola da Gadgetzan a Thalanaar e vai a ovest nel centro di Feralas
+  - id: xzf026
+    k: D
+    loc: out
+    en: '**Screecher Spirits**: kill a Vale Screecher or Rogue Vale Screecher, use Yeh''kinya''s Bramble on the corpse and talk to the spirit. Three times. @(57.6,59.4|Feralas) and @(47.9,55.7|Feralas)'
+    it: '**Screecher Spirits**: uccidi un Vale Screecher o un Rogue Vale Screecher, usa lo Yeh''kinya''s Bramble sul corpo e parla con lo spirito. Tre volte. @(57.6,59.4|Feralas) e @(47.9,55.7|Feralas)'
+  - id: xzf027
+    k: G
+    loc: out
+    en: fly from Thalanaar to Gadgetzan and ride to Steamwheedle Port
+    it: vola da Thalanaar a Gadgetzan e vai a Steamwheedle Port
+  - id: xzf028
+    k: T
+    loc: out
+    en: '**Screecher Spirits** to Yeh''kinya @(67.0,22.4|Tanaris)'
+    it: '**Screecher Spirits** a Yeh''kinya @(67.0,22.4|Tanaris)'
+  - id: xzf029
+    k: A
+    loc: out
+    en: '**The Prophecy of Mosh''aru** from Yeh''kinya'
+    it: '**The Prophecy of Mosh''aru** da Yeh''kinya'
+  - id: xzf030
+    k: G
+    loc: out
+    en: north from Gadgetzan into Thousand Needles, to the Shimmering Flats
+    it: a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats
+  - id: xzf031
+    k: T
+    loc: out
+    en: '**The Brassbolts Brothers** to Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+    it: '**The Brassbolts Brothers** a Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+  - id: xzf032
+    k: A
+    loc: out
+    en: '**Gahz''rilla** from Wizzle Brassbolts, if you or someone in your group has the Mallet of Zul''Farrak'
+    it: '**Gahz''rilla** da Wizzle Brassbolts, se tu o qualcuno del tuo gruppo avete il Mallet of Zul''Farrak'
+  - id: xzf033
+    k: G
+    loc: out
+    en: back to Tanaris and north-west to the Zul'Farrak gate, north of the Sandsorrow Watch pool @(38.7,20.1|Tanaris)
+    it: torna a Tanaris e vai a nord-ovest fino al cancello di Zul'Farrak, a nord della pozza di Sandsorrow Watch @(38.7,20.1|Tanaris)
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xzf034
+    k: D
+    loc: in
+    en: '**Scarab Shells**: 5 Uncracked Scarab Shells from the scarabs all through the city'
+    it: '**Scarab Shells**: 5 Uncracked Scarab Shell dagli scarabei in tutta la città'
+  - id: xzf035
+    k: D
+    loc: in
+    en: '**Troll Temper**: 20 Troll Temper from the elite trolls'
+    it: '**Troll Temper**: 20 Troll Temper dai troll elite'
+  - id: xzf036
+    k: D
+    loc: in
+    en: '**The Prophecy of Mosh''aru**: the First Mosh''aru Tablet from Theka the Martyr'
+    it: '**The Prophecy of Mosh''aru**: la First Mosh''aru Tablet da Theka the Martyr'
+  - id: xzf037
+    k: D
+    loc: in
+    en: '**Tiara of the Deep** and **The Prophecy of Mosh''aru**: the Tiara and the Second Mosh''aru Tablet from Hydromancer Velratha, at the sacred pool'
+    it: '**Tiara of the Deep** e **The Prophecy of Mosh''aru**: la Tiara e la Second Mosh''aru Tablet dall''Hydromancer Velratha, alla pozza sacra'
+  - id: xzf038
+    k: D
+    loc: in
+    en: '**Gahz''rilla**: clear the trolls around the sacred pool, then whoever carries the Mallet of Zul''Farrak clicks the gong beside the pool to summon him. Take Gahz''rilla''s Electrified Scale: it drops for everyone on the quest.'
+    it: '**Gahz''rilla**: ripulisci i troll intorno alla pozza sacra, poi chi ha il Mallet of Zul''Farrak clicca il gong accanto alla pozza per evocarlo. Prendi la Gahz''rilla''s Electrified Scale: cade per tutti quelli che hanno la quest.'
+  - id: xzf039
+    k: D
+    loc: in
+    en: '**The Witch Doctor''s Head**: Zum''rah''s Head from Witch Doctor Zum''rah, in the graveyard'
+    it: '**The Witch Doctor''s Head**: la Zum''rah''s Head dal Witch Doctor Zum''rah, nel cimitero'
+  - id: xzf040
+    k: D
+    loc: in
+    en: '**Divino-matic Rod**: free Sergeant Bly and his crew, survive the stairs event, then take the Rod from Bly'
+    it: '**Divino-matic Rod**: libera il Sergeant Bly e la sua squadra, sopravvivi all''evento delle scale, poi prendi la Rod da Bly'
+  - id: xzf041
+    k: D
+    loc: in
+    en: '**Nekrum''s Medallion**: Nekrum Gutchewer joins the stairs event at the base of the pyramid: loot his medallion'
+    it: '**Nekrum''s Medallion**: Nekrum Gutchewer entra nell''evento delle scale alla base della piramide: prendi il suo medaglione'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xzf042
+    k: T
+    loc: out
+    en: '**Divino-matic Rod** to Chief Engineer Bilgewhizzle @(52.5,28.5|Tanaris)'
+    it: '**Divino-matic Rod** al Chief Engineer Bilgewhizzle @(52.5,28.5|Tanaris)'
+  - id: xzf043
+    k: T
+    loc: out
+    en: '**Troll Temper** to Trenton Lighthammer @(51.4,28.7|Tanaris)'
+    it: '**Troll Temper** a Trenton Lighthammer @(51.4,28.7|Tanaris)'
+  - id: xzf044
+    k: T
+    loc: out
+    en: '**Scarab Shells** to Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Scarab Shells** a Tran''rek @(51.6,26.8|Tanaris)'
+  - id: xzf045
+    k: T
+    loc: out
+    en: '**The Prophecy of Mosh''aru** to Yeh''kinya, in Steamwheedle Port @(67.0,22.4|Tanaris)'
+    it: '**The Prophecy of Mosh''aru** a Yeh''kinya, a Steamwheedle Port @(67.0,22.4|Tanaris)'
+  - k: N
+    en: 'Yeh''kinya then offers The Ancient Egg, which leads to the Sunken Temple: take it if you plan that dungeon.'
+    it: 'Yeh''kinya poi offre The Ancient Egg, che porta al Sunken Temple: prendila se pensi di fare quel dungeon.'
+  - id: xzf046
+    k: T
+    loc: out
+    en: '**Gahz''rilla** to Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+    it: '**Gahz''rilla** a Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+  - id: xzf047
+    k: T
+    loc: out
+    en: '**Tiara of the Deep** to Tabetha, on your way back through Theramore @(46.1,57.1|Dustwallow Marsh)'
+    it: '**Tiara of the Deep** a Tabetha, ripassando da Theramore @(46.1,57.1|Dustwallow Marsh)'
+  - id: xzf048
+    k: T
+    loc: out
+    en: '**Nekrum''s Medallion** to Thadius Grimshade, on your next visit to Nethergarde @(66.9,19.5|Blasted Lands)'
+    it: '**Nekrum''s Medallion** a Thadius Grimshade, alla prossima visita a Nethergarde @(66.9,19.5|Blasted Lands)'
+  - id: xzf049
+    k: T
+    loc: out
+    en: '**The Witch Doctor''s Head** to Archmage Lan''dalock, on your next visit to Dalaran @(15.3,73.9|Alterac Mountains)'
+    it: '**The Witch Doctor''s Head** all''Archmage Lan''dalock, alla prossima visita a Dalaran @(15.3,73.9|Alterac Mountains)'

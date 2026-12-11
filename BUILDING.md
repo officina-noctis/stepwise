@@ -5,9 +5,10 @@ so the repository installs as it is.
 
 ## Data.lua
 
-`Data.lua` is built from the leveling guide in `guide/` (`data/route.json`, the chapters in
-`zones/en` and `zones/it`, the Overview in `zones/*/overview.md`) and from QuestieDB's Forever
-data:
+`Data.lua` is built from the leveling guide in `guide/` (YAML: `route.yaml`, the chapters in
+`chapters/`, the dungeon prep guides in `dungeons/`, the Overview in `overview.yaml`; the
+format is in [`guide/README.md`](guide/README.md)) and from QuestieDB's Forever data. The build
+needs Python 3 with PyYAML (`pip install pyyaml`, or the `python3-yaml` package):
 
 ```sh
 # 1. QuestieDB's Forever data (raw tables + corrections) to JSON

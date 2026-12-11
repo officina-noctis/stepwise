@@ -1,0 +1,500 @@
+# westfall: Westfall I
+# Format: guide/README.md
+
+title: Westfall I
+zone: Westfall
+levels: 17–19
+sections:
+- title:
+    en: 1 · Ironforge, Stormwind and the road to Westfall (17)
+    it: 1 · Ironforge, Stormwind e la strada per Westfall (17)
+    _flow: false
+  steps:
+  - id: wf001
+    k: TR
+    class: [priest]
+    en: Dispel Magic, only if you are already 18, in Ironforge's Hall of Mysteries before you take the tram @(24.8,10.0|Ironforge). Otherwise you learn it at the end of the chapter.
+    it: Dispel Magic, solo se sei già al 18, nella Hall of Mysteries di Ironforge prima di prendere il tram @(24.8,10.0|Ironforge). Altrimenti la impari alla fine del capitolo.
+  - id: wf078
+    k: TR
+    class: [warrior]
+    en: Disarm and Thunder Clap (Rank 2), only if you are already 18, from Kelv Sternhammer in the Hall of Arms before you take the tram @(70.3,90.6|Ironforge). Otherwise you train at the end of the chapter.
+    it: Disarm e Thunder Clap (Rank 2), solo se sei già al 18, da Kelv Sternhammer nella Hall of Arms prima di prendere il tram @(70.3,90.6|Ironforge). Altrimenti li impari alla fine del capitolo.
+  - id: wf087
+    k: TR
+    class: [shaman]
+    en: Tremor Totem, only if you are already 18, from Eldrun Stormbreaker in the Forlorn Cavern before you take the tram @(47.1,13.8|Ironforge). Otherwise you train at the end of the chapter.
+    it: Tremor Totem, solo se sei già al 18, da Eldrun Stormbreaker nella Forlorn Cavern prima di prendere il tram @(47.1,13.8|Ironforge). Altrimenti ti alleni alla fine del capitolo.
+  - id: wf080
+    k: TR
+    class: [hunter]
+    en: Multi-Shot, Track Undead and the new ranks of Aspect of the Hawk, Serpent Sting and Concussive Shot, only if you are already 18, from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge). Otherwise you train at the end of the chapter.
+    it: Multi-Shot, Track Undead e i nuovi rank di Aspect of the Hawk, Serpent Sting e Concussive Shot, solo se sei già al 18, da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge). Altrimenti ti alleni alla fine del capitolo.
+  - id: wf094
+    k: TR
+    class: [paladin]
+    en: Blessing of Freedom at 18; plus your other 18 ranks, only if you are already 18, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Blessing of Freedom al 18; più gli altri rank del 18, solo se sei già al 18, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: wf092
+    k: TR
+    class: [warlock]
+    en: Create Soulstone and Searing Pain at 18; plus your other 18 ranks, only if you are already 18, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Create Soulstone e Searing Pain al 18; più gli altri rank del 18, solo se sei già al 18, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: wf090
+    k: TR
+    class: [mage]
+    en: Amplify Magic and Remove Lesser Curse at 18; plus your other 18 ranks, only if you are already 18, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Amplify Magic e Remove Lesser Curse al 18; più gli altri rank del 18, solo se sei già al 18, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: wf064
+    k: A
+    en: '**Speak with Shoni** from Gnoarn in Tinker Town, next to the tram @(69.5,50.7|Ironforge). It opens Underground Assault, a Deadmines quest.'
+    it: '**Speak with Shoni** da Gnoarn a Tinker Town, accanto al tram @(69.5,50.7|Ironforge). Apre Underground Assault, una quest dei Deadmines.'
+  - id: wf002
+    k: G
+    en: take the Deeprun Tram to Stormwind
+    it: prendi il Deeprun Tram per Stormwind
+  - id: wf003
+    k: T
+    en: '**Stormpike''s Order** to Furen Longbeard in the Dwarven District of Stormwind'
+    it: '**Stormpike''s Order** a Furen Longbeard nel Dwarven District di Stormwind'
+  - id: wf065
+    k: T
+    en: '**Speak with Shoni** to Shoni the Shilent, in the same district @(62.7,34.3|Stormwind City)'
+    it: '**Speak with Shoni** a Shoni the Shilent, nello stesso distretto @(62.7,34.3|Stormwind City)'
+  - id: wf081
+    k: T
+    class: [rogue]
+    en: '**Kingly Shakedown** to Renzik "The Shiv", in the SI:7 building in Old Town, a short walk east @(78.3,71.2|Stormwind City)'
+    it: '**Kingly Shakedown** a Renzik "The Shiv", nell''edificio dello SI:7 a Old Town, poco più a est @(78.3,71.2|Stormwind City)'
+  - id: wf082
+    k: A
+    class: [rogue]
+    en: '**Redridge Rendezvous** from Renzik "The Shiv". Keep it: Lucius waits in Lakeshire, in *Redridge Mountains I*.'
+    it: '**Redridge Rendezvous** da Renzik "The Shiv". Tienila: Lucius aspetta a Lakeshire, in *Redridge Mountains I*.'
+  - id: wf083
+    k: TR
+    class: [rogue]
+    en: Ambush, Poised and Gouge (Rank 2) from Osborne the Night Man in Old Town, only if you are already 18 @(77.4,65.3|Stormwind City). Otherwise you train at the end of the chapter.
+    it: Ambush, Poised e Gouge (Rank 2) da Osborne the Night Man a Old Town, solo se sei già al 18 @(77.4,65.3|Stormwind City). Altrimenti ti alleni alla fine del capitolo.
+  - id: wf088
+    k: TR
+    class: [druid]
+    en: Bash (14) and Swipe (16), and Faerie Fire and Hibernate if you are already 18, from Sheldras Moontree in Stormwind @(35.9,67.4|Stormwind City). Otherwise the 18 spells wait for Stormwind at 20.
+    it: Bash (14) e Swipe (16), e Faerie Fire e Hibernate se sei già al 18, da Sheldras Moontree a Stormwind @(35.9,67.4|Stormwind City). Altrimenti le spell del 18 aspettano Stormwind al 20.
+  - id: wf066
+    k: A
+    en: '**Underground Assault** from Shoni the Shilent. Keep it for *Westfall II · The Deadmines*.'
+    it: '**Underground Assault** da Shoni the Shilent. Tienila per *Westfall II · The Deadmines*.'
+  - id: wf096
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**Tome of Divinity** to Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City): he hands you the Tome of Divinity'
+    it: '**Tome of Divinity** a Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City): ti dà il Tome of Divinity'
+  - id: wf097
+    k: A
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity**: right-click the book in your bags. If it says the quest is already done, destroy it and ask Duthorian for a new copy.'
+    it: '**The Tome of Divinity**: clic destro sul libro nella borsa. Se dice che la quest è già fatta, distruggilo e chiedi a Duthorian una nuova copia.'
+  - id: wf098
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Duthorian Rall'
+    it: '**The Tome of Divinity** a Duthorian Rall'
+  - id: wf099
+    k: A
+    class: [paladin]
+    race: [human]
+    en: 'the next **The Tome of Divinity** from Duthorian Rall: Stephanie Turner'
+    it: 'la **The Tome of Divinity** successiva da Duthorian Rall: Stephanie Turner'
+  - id: wf100
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Stephanie Turner, at a corner in the middle of the Trade District, outside a general goods store @(63.9,72.2|Stormwind City)'
+    it: '**The Tome of Divinity** a Stephanie Turner, a un angolo in mezzo al Trade District, fuori da un emporio @(63.9,72.2|Stormwind City)'
+  - id: wf101
+    k: A
+    class: [paladin]
+    race: [human]
+    en: 'the next **The Tome of Divinity** from Stephanie Turner: 10 Linen Cloth. Humanoids drop it; if you''re short, buy the rest at the Auction House in the Trade District and hand it in now'
+    it: 'la **The Tome of Divinity** successiva da Stephanie Turner: 10 Linen Cloth. La lasciano gli umanoidi; se te ne manca, compra il resto all''Auction House nel Trade District e consegnala subito'
+  - id: wf102
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Stephanie Turner'
+    it: '**The Tome of Divinity** a Stephanie Turner'
+  - id: wf103
+    k: A
+    class: [paladin]
+    race: [human]
+    en: the next **The Tome of Divinity** from Stephanie Turner, back to Duthorian
+    it: la **The Tome of Divinity** successiva da Stephanie Turner, di nuovo per Duthorian
+  - id: wf104
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Duthorian Rall: he gives you the Symbol of Life'
+    it: '**The Tome of Divinity** a Duthorian Rall: ti dà il Symbol of Life'
+  - id: wf105
+    k: A
+    class: [paladin]
+    race: [human]
+    en: the next **The Tome of Divinity** from Duthorian, for Gazin Tenorm, who lies wounded by the altar of the same hall
+    it: la **The Tome of Divinity** successiva da Duthorian, per Gazin Tenorm, che giace ferito accanto all'altare della stessa sala
+  - id: wf106
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Gazin Tenorm @(49.5,45.0|Stormwind City)'
+    it: '**The Tome of Divinity** a Gazin Tenorm @(49.5,45.0|Stormwind City)'
+  - id: wf107
+    k: A
+    class: [paladin]
+    race: [human]
+    en: 'the next **The Tome of Divinity** from Gazin: Henze Faulk lies in eastern Elwynn, on the road to Redridge at the end of *Loch Modan II*. Keep the Symbol of Life.'
+    it: 'la **The Tome of Divinity** successiva da Gazin: Henze Faulk giace nell''Elwynn orientale, sulla strada per Redridge alla fine di *Loch Modan II*. Tieni il Symbol of Life.'
+  - id: wf061
+    k: D
+    en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City). Without it Sentinel Hill and Lakeshire have no flight to Stormwind or Ironforge.
+    it: impara il flight path di Stormwind da Dungar Longdrink, al Gryphon Roost accanto al Trade District @(71.0,72.5|Stormwind City). Senza questo Sentinel Hill e Lakeshire non hanno voli per Stormwind né per Ironforge.
+  - id: wf004
+    k: G
+    en: leave Stormwind by the main gate and follow the road south through Goldshire, then west into Westfall. You arrive at the Jansen Stead in the northeast.
+    it: esci da Stormwind dal cancello principale e segui la strada verso sud fino a Goldshire, poi a ovest in Westfall. Arrivi alla Jansen Stead, a nord-est.
+- title: {en: 2 · Furlbrow's and Saldean's farms (17), it: 2 · Le fattorie di Furlbrow e Saldean (17)}
+  steps:
+  - id: wf005
+    k: A
+    en: '**The Forgotten Heirloom** and **Report to Gryan Stoutmantle** from Farmer Furlbrow @(60.0,19.4)'
+    it: '**The Forgotten Heirloom** e **Report to Gryan Stoutmantle** da Farmer Furlbrow @(60.0,19.4)'
+  - id: wf006
+    k: A
+    en: '**Westfall Stew** and **Poor Old Blanchy** from Verna Furlbrow @(59.9,19.4)'
+    it: '**Westfall Stew** e **Poor Old Blanchy** da Verna Furlbrow @(59.9,19.4)'
+  - id: wf007
+    k: A
+    en: '**The Killing Fields** from Farmer Saldean @(56.0,31.2)'
+    it: '**The Killing Fields** da Farmer Saldean @(56.0,31.2)'
+  - id: wf008
+    k: T
+    en: '**Westfall Stew** to Salma Saldean, inside the farmhouse @(56.4,30.5)'
+    it: '**Westfall Stew** a Salma Saldean, dentro la fattoria @(56.4,30.5)'
+  - id: wf009
+    k: A
+    en: '**Goretusk Liver Pie** and the second **Westfall Stew** from Salma Saldean'
+    it: '**Goretusk Liver Pie** e la seconda **Westfall Stew** da Salma Saldean'
+  - id: wf010
+    k: A
+    en: '**Harvesting the Harvesters** from Ozwin Ironsprocket, west of the farm @(51.5,32.3). It is new in Forever.'
+    it: '**Harvesting the Harvesters** da Ozwin Ironsprocket, a ovest della fattoria @(51.5,32.3). È nuova di Forever.'
+  - k: N
+    en: 'For Salma, keep every Stringy Vulture Meat, Goretusk Snout, Goretusk Liver and Murloc Eye you loot: don''t vendor them.'
+    it: 'Per Salma tieni ogni Stringy Vulture Meat, Goretusk Snout, Goretusk Liver e Murloc Eye che raccogli: non venderli.'
+- title: 3 · Sentinel Hill (17)
+  steps:
+  - id: wf011
+    k: D
+    en: learn the Sentinel Hill flight path from Thor @(56.6,52.7)
+    it: impara il flight path di Sentinel Hill da Thor @(56.6,52.7)
+  - id: wf012
+    k: H
+    en: set your hearthstone with Innkeeper Heather @(52.9,53.7)
+    it: imposta l'hearthstone da Innkeeper Heather @(52.9,53.7)
+  - id: wf063
+    k: T
+    en: '**Report to Gryan Stoutmantle** to Gryan Stoutmantle, on the top floor of the tower @(56.3,47.5)'
+    it: '**Report to Gryan Stoutmantle** a Gryan Stoutmantle, all''ultimo piano della torre @(56.3,47.5)'
+  - id: wf084
+    k: T
+    race: [skyborne]
+    en: '**Journey to Sentinel Hill** to Gryan Stoutmantle, the quest Bolvar gave you in Stormwind'
+    it: '**Journey to Sentinel Hill** a Gryan Stoutmantle: è la quest che ti ha dato Bolvar a Stormwind'
+  - id: wf013
+    k: A
+    en: '**The People''s Militia** and **The Defias Brotherhood** from Gryan Stoutmantle, on the top floor of the tower @(56.3,47.5)'
+    it: '**The People''s Militia** e **The Defias Brotherhood** da Gryan Stoutmantle, all''ultimo piano della torre @(56.3,47.5)'
+  - id: wf014
+    k: A
+    en: '**Patrolling Westfall** from Captain Danuvin @(56.4,47.6)'
+    it: '**Patrolling Westfall** da Captain Danuvin @(56.4,47.6)'
+  - id: wf015
+    k: A
+    en: '**Red Leather Bandanas** from Scout Galiaan @(54.0,53.0)'
+    it: '**Red Leather Bandanas** da Scout Galiaan @(54.0,53.0)'
+  - id: wf016
+    k: A
+    en: '**Testing the Wells** and **Murloc Gills** from Alba Fairmoon @(52.5,53.0). They start her new Forever chain.'
+    it: '**Testing the Wells** e **Murloc Gills** da Alba Fairmoon @(52.5,53.0). Aprono la sua nuova chain di Forever.'
+- title: {en: 4 · North loop (17–18), it: 4 · Giro a nord (17–18)}
+  steps:
+  - id: wf017
+    k: D
+    en: '**The Killing Fields**: 20 Harvest Watchers in the fields around Saldean''s farm @(53.5,31.7)'
+    it: '**The Killing Fields**: 20 Harvest Watcher nei campi intorno alla fattoria Saldean @(53.5,31.7)'
+  - id: wf018
+    k: D
+    en: '**Harvesting the Harvesters**: 14 Golem Isosprings and 5 Harvester Gyrostabilizers from Harvest Watchers and Harvest Golems'
+    it: '**Harvesting the Harvesters**: 14 Golem Isospring e 5 Harvester Gyrostabilizer da Harvest Watcher e Harvest Golem'
+  - k: N
+    en: Both parts drop rarely. Loot every watcher, and if you are still short at the end of the chapter, check the Auction House or abandon the quest.
+    it: Entrambi droppano raramente. Loota ogni watcher, e se alla fine del capitolo ti mancano ancora pezzi, guarda all'Auction House o abbandona la quest.
+  - id: wf019
+    k: D
+    en: '**Testing the Wells**: take a sample from the well at the Molsen Farm with the kit @(46.1,38.2)'
+    it: '**Testing the Wells**: preleva un campione dal pozzo della Molsen Farm con il kit @(46.1,38.2)'
+  - id: wf020
+    k: D
+    en: '**The People''s Militia**: 15 Defias Trappers and 15 Defias Smugglers around the pumpkin farm and Jangolode Mine @(48.7,20.8)'
+    it: '**The People''s Militia**: 15 Defias Trapper e 15 Defias Smuggler intorno alla fattoria delle zucche e alla Jangolode Mine @(48.7,20.8)'
+  - id: wf021
+    k: D
+    en: '**Red Leather Bandanas**: 15 Red Leather Bandanas from the same Defias'
+    it: '**Red Leather Bandanas**: 15 Red Leather Bandana dagli stessi Defias'
+  - id: wf022
+    k: D
+    en: '**The Forgotten Heirloom**: Furlbrow''s Pocket Watch, in the wardrobe inside the pumpkin farmhouse @(49.3,19.3)'
+    it: '**The Forgotten Heirloom**: il Furlbrow''s Pocket Watch, nell''armadio dentro la casa della fattoria delle zucche @(49.3,19.3)'
+  - k: N
+    en: Benny Blaanco (15) stands in the farmhouse and hits hard. At 17 he is easy, but pull him alone.
+    it: Benny Blaanco (15) è nella casa e picchia forte. Al 17 è facile, ma tiralo da solo.
+  - id: wf023
+    k: D
+    en: '**Poor Old Blanchy**: 8 Handfuls of Oats from the sacks along the farm fences @(56.6,19.2). Each sack takes 5 seconds to open, so clear the mobs next to it first.'
+    it: '**Poor Old Blanchy**: 8 Handful of Oats dai sacchi lungo le recinzioni @(56.6,19.2). Ogni sacco richiede 5 secondi per aprirlo, quindi prima pulisci i mob vicini.'
+  - id: wf024
+    k: D
+    en: '**Testing the Wells**: take a sample from the well at the Jansen Stead @(56.6,18.6)'
+    it: '**Testing the Wells**: preleva un campione dal pozzo della Jansen Stead @(56.6,18.6)'
+  - id: wf025
+    k: D
+    en: '**Patrolling Westfall**: 8 Gnoll Paws from Riverpaw Gnolls and Scouts @(56.9,12.8)'
+    it: '**Patrolling Westfall**: 8 Gnoll Paw dai Riverpaw Gnoll e Scout @(56.9,12.8)'
+  - id: wf026
+    k: D
+    en: '**Murloc Gills**: 7 Longshore Murloc Gills on the north coast @(56.4,9.4)'
+    it: '**Murloc Gills**: 7 Longshore Murloc Gill sulla costa nord @(56.4,9.4)'
+  - id: wf027
+    k: D
+    en: '**Westfall Stew**: 3 Murloc Eyes from the same murlocs. The vulture meat, goretusk snouts and okra drop as you go.'
+    it: '**Westfall Stew**: 3 Murloc Eye dagli stessi murloc. Vulture meat, goretusk snout e okra droppano lungo la strada.'
+  - id: wf069
+    k: A
+    en: '**Captain Sander''s Hidden Treasure**: right-click Captain Sander''s Treasure Map, if one drops from these murlocs. Its four stops sit on the west loop, about 2,900 XP in all.'
+    it: '**Captain Sander''s Hidden Treasure**: clic destro sulla Captain Sander''s Treasure Map, se cade da questi murloc. Le sue quattro tappe sono sul giro a ovest, circa 2.900 XP in tutto.'
+  - id: wf028
+    k: D
+    en: '**Goretusk Liver Pie**: 8 Goretusk Livers from the goretusks along the way'
+    it: '**Goretusk Liver Pie**: 8 Goretusk Liver dai goretusk lungo il percorso'
+  - id: wf029
+    k: T
+    en: '**Poor Old Blanchy** to Verna Furlbrow'
+    it: '**Poor Old Blanchy** a Verna Furlbrow'
+  - id: wf030
+    k: T
+    en: '**The Forgotten Heirloom** to Farmer Furlbrow'
+    it: '**The Forgotten Heirloom** a Farmer Furlbrow'
+  - id: wf031
+    k: T
+    en: '**Goretusk Liver Pie** and **Westfall Stew** to Salma Saldean'
+    it: '**Goretusk Liver Pie** e **Westfall Stew** a Salma Saldean'
+  - id: wf032
+    k: T
+    en: '**The Killing Fields** to Farmer Saldean'
+    it: '**The Killing Fields** a Farmer Saldean'
+  - id: wf033
+    k: T
+    en: '**Harvesting the Harvesters** to Ozwin Ironsprocket, if it is complete'
+    it: '**Harvesting the Harvesters** a Ozwin Ironsprocket, se è completa'
+  - id: wf034
+    k: T
+    en: '**Patrolling Westfall** to Captain Danuvin'
+    it: '**Patrolling Westfall** a Captain Danuvin'
+  - id: wf035
+    k: T
+    en: '**The People''s Militia** to Gryan Stoutmantle'
+    it: '**The People''s Militia** a Gryan Stoutmantle'
+  - id: wf036
+    k: A
+    en: the second **The People's Militia** from Gryan Stoutmantle
+    it: la seconda **The People's Militia** da Gryan Stoutmantle
+  - id: wf037
+    k: T
+    en: '**Red Leather Bandanas** to Scout Galiaan'
+    it: '**Red Leather Bandanas** a Scout Galiaan'
+  - id: wf038
+    k: T
+    en: '**Testing the Wells** and **Murloc Gills** to Alba Fairmoon'
+    it: '**Testing the Wells** e **Murloc Gills** ad Alba Fairmoon'
+  - id: wf039
+    k: A
+    en: '**The State of the Mines** from Alba Fairmoon'
+    it: '**The State of the Mines** da Alba Fairmoon'
+- title: {en: 5 · West loop (18), it: 5 · Giro a ovest (18)}
+  steps:
+  - id: wf042
+    k: D
+    en: '**The People''s Militia**: 15 Defias Pillagers and 15 Defias Looters at the Alexston Farmstead @(36.4,54.4)'
+    it: '**The People''s Militia**: 15 Defias Pillager e 15 Defias Looter all''Alexston Farmstead @(36.4,54.4)'
+  - id: wf043
+    k: A
+    en: '**…and that note you found**, on the Burned-Out Remains at the Alexston Farmstead @(37.4,50.7). It starts the Cozy Sleeping Bag chain (+3% XP). Keep it in your log: the rest of the chain runs through The Barrens and Stonetalon Mountains and is in *The Barrens · Thousand Needles · Stonetalon* at 33.'
+    it: '**…and that note you found**, sui Burned-Out Remains all''Alexston Farmstead @(37.4,50.7). Avvia la chain del Cozy Sleeping Bag (+3% XP). Tienila nel log: il resto della chain passa da The Barrens e Stonetalon Mountains e è in *The Barrens · Thousand Needles · Stonetalon* al 33.'
+  - id: wf041
+    k: D
+    en: '**The State of the Mines**: 6 Riverpaw Miners at the Gold Coast Quarry, on the west coast @(29.8,48.1)'
+    it: '**The State of the Mines**: 6 Riverpaw Miner alla Gold Coast Quarry, sulla costa ovest @(29.8,48.1)'
+  - k: N
+    en: The Captain Sander steps need the treasure map. Without it, go straight from the quarry to Jangolode Mine.
+    it: Gli step di Captain Sander richiedono la mappa del tesoro. Se non ce l'hai, vai direttamente dalla cava alla Jangolode Mine.
+  - id: wf070
+    k: T
+    en: '**Captain Sander''s Hidden Treasure** to the Captain''s Footlocker, on the shore west of the quarry @(26.0,47.6)'
+    it: '**Captain Sander''s Hidden Treasure** al Captain''s Footlocker, sulla riva a ovest della cava @(26.0,47.6)'
+  - id: wf071
+    k: A
+    en: the second **Captain Sander's Hidden Treasure** from the Captain's Footlocker
+    it: la seconda **Captain Sander's Hidden Treasure** dal Captain's Footlocker
+  - id: wf072
+    k: T
+    en: '**Captain Sander''s Hidden Treasure** to the Broken Barrel, on your way back east @(40.6,47.9)'
+    it: '**Captain Sander''s Hidden Treasure** al Broken Barrel, tornando verso est @(40.6,47.9)'
+  - id: wf073
+    k: A
+    en: the third **Captain Sander's Hidden Treasure** from the Broken Barrel
+    it: la terza **Captain Sander's Hidden Treasure** dal Broken Barrel
+  - id: wf040
+    k: D
+    en: '**The State of the Mines**: 4 Kobold Diggers in Jangolode Mine @(45.3,20.0)'
+    it: '**The State of the Mines**: 4 Kobold Digger nella Jangolode Mine @(45.3,20.0)'
+  - id: wf074
+    k: T
+    en: '**Captain Sander''s Hidden Treasure** to the Old Jug, just west of the mine @(40.7,17.1)'
+    it: '**Captain Sander''s Hidden Treasure** all''Old Jug, appena a ovest della miniera @(40.7,17.1)'
+  - id: wf075
+    k: A
+    en: the last **Captain Sander's Hidden Treasure** from the Old Jug
+    it: l'ultima **Captain Sander's Hidden Treasure** dall'Old Jug
+  - id: wf076
+    k: T
+    en: '**Captain Sander''s Hidden Treasure** to the Locked Chest, on the northwest coast @(26.0,17.0)'
+    it: '**Captain Sander''s Hidden Treasure** al Locked Chest, sulla costa nord-ovest @(26.0,17.0)'
+  - id: wf077
+    k: H
+    en: hearth to Sentinel Hill if your hearthstone is ready, otherwise walk back
+    it: hearth a Sentinel Hill se la hearthstone è pronta, altrimenti torna a piedi
+  - id: wf044
+    k: T
+    en: '**The People''s Militia** to Gryan Stoutmantle'
+    it: '**The People''s Militia** a Gryan Stoutmantle'
+  - id: wf045
+    k: A
+    en: the third **The People's Militia** from Gryan Stoutmantle
+    it: la terza **The People's Militia** da Gryan Stoutmantle
+  - id: wf046
+    k: T
+    en: '**The State of the Mines** to Alba Fairmoon'
+    it: '**The State of the Mines** ad Alba Fairmoon'
+  - id: wf047
+    k: A
+    en: '**Moonbrook Espionage** from Alba Fairmoon'
+    it: '**Moonbrook Espionage** da Alba Fairmoon'
+- title: {en: 6 · South loop (18–19), it: 6 · Giro a sud (18–19)}
+  steps:
+  - id: wf048
+    k: D
+    en: '**The People''s Militia**: 15 Defias Highwaymen, 5 Defias Pathstalkers and 5 Defias Knuckledusters in the Dagger Hills @(51.6,74.9)'
+    it: '**The People''s Militia**: 15 Defias Highwayman, 5 Defias Pathstalker e 5 Defias Knuckleduster nelle Dagger Hills @(51.6,74.9)'
+  - id: wf049
+    k: D
+    en: '**Moonbrook Espionage**: 8 Suspicious Industrial Supplies from the Suspicious Crates in Moonbrook''s buildings and in the cave toward the Deadmines @(42.8,68.2)'
+    it: '**Moonbrook Espionage**: 8 Suspicious Industrial Supplies dalle Suspicious Crate negli edifici di Moonbrook e nella grotta verso i Deadmines @(42.8,68.2)'
+  - k: N
+    en: Moonbrook is full of Defias Pillagers and Looters (13–15). Clear around each crate before you open it.
+    it: Moonbrook è piena di Defias Pillager e Looter (13–15). Pulisci intorno a ogni cassa prima di aprirla.
+  - id: wf050
+    k: A
+    en: '**Keeper of the Flame** and **The Coast Isn''t Clear** from Captain Grayson at the Westfall Lighthouse @(30.0,86.0)'
+    it: '**Keeper of the Flame** e **The Coast Isn''t Clear** da Captain Grayson al Westfall Lighthouse @(30.0,86.0)'
+  - id: wf051
+    k: D
+    en: '**The Coast Isn''t Clear**: 7 Tidehunters, 7 Warriors, 7 Oracles and 7 Coastrunners at the murloc camps near the lighthouse @(34.4,83.9)'
+    it: '**The Coast Isn''t Clear**: 7 Tidehunter, 7 Warrior, 7 Oracle e 7 Coastrunner nei campi murloc vicino al faro @(34.4,83.9)'
+  - id: wf062
+    k: T
+    en: '**The Coast Isn''t Clear** to Captain Grayson'
+    it: '**The Coast Isn''t Clear** a Captain Grayson'
+  - k: N
+    en: Old Murk-Eye (20) walks among the Tidehunters. You come back for him in *Westfall II*, so leave him for now.
+    it: Old Murk-Eye (20) cammina tra i Tidehunter. Torni per lui in *Westfall II*, quindi per ora lascialo stare.
+  - id: wf052
+    k: D
+    en: '**Keeper of the Flame**: 5 Flasks of Oil from the Harvest Watchers and Harvest Golems in the fields east of Moonbrook, on your way back @(46.9,67.2)'
+    it: '**Keeper of the Flame**: 5 Flask of Oil dagli Harvest Watcher e Harvest Golem nei campi a est di Moonbrook, sulla strada del ritorno @(46.9,67.2)'
+  - k: N
+    en: Foe Reaper 4000, a level 20 rare, roams these fields. Avoid him unless you are 20 with full mana.
+    it: Foe Reaper 4000, un rare di livello 20, gira in questi campi. Evitalo a meno che tu non sia al 20 con il mana pieno.
+  - id: wf053
+    k: T
+    en: '**Moonbrook Espionage** to Alba Fairmoon'
+    it: '**Moonbrook Espionage** ad Alba Fairmoon'
+  - id: wf054
+    k: A
+    en: '**Explosive Consultation** from Alba Fairmoon. It sends you to Sprite Jumpsprocket in Stormwind: keep it for *Westfall II*.'
+    it: '**Explosive Consultation** da Alba Fairmoon. Ti manda da Sprite Jumpsprocket a Stormwind: tienila per *Westfall II*.'
+  - id: wf055
+    k: T
+    en: '**The People''s Militia** to Gryan Stoutmantle'
+    it: '**The People''s Militia** a Gryan Stoutmantle'
+- title: {en: 7 · Back to Ironforge (19), it: 7 · Ritorno a Ironforge (19)}
+  steps:
+  - id: wf067
+    k: G
+    en: fly from Sentinel Hill to Ironforge
+    it: vola da Sentinel Hill a Ironforge
+  - id: wf068
+    k: TR
+    class: [priest]
+    en: Dispel Magic, if you didn't learn it at the start of the chapter, in the Hall of Mysteries @(24.8,10.0|Ironforge)
+    it: Dispel Magic, se non l'hai imparata all'inizio del capitolo, nella Hall of Mysteries @(24.8,10.0|Ironforge)
+  - k: N
+    en: 'Leave your hearthstone at Sentinel Hill: after *Loch Modan II* and Redridge you come back here for *Westfall II*.'
+    it: 'Lascia la hearthstone a Sentinel Hill: dopo *Loch Modan II* e Redridge torni qui per *Westfall II*.'
+  - id: wf079
+    k: TR
+    class: [warrior]
+    en: Disarm and Thunder Clap (Rank 2), if you didn't train them at the start of the chapter, from Kelv Sternhammer in the Hall of Arms @(70.3,90.6|Ironforge)
+    it: Disarm e Thunder Clap (Rank 2), se non li hai imparati all'inizio del capitolo, da Kelv Sternhammer nella Hall of Arms @(70.3,90.6|Ironforge)
+  - id: wf089
+    k: TR
+    class: [shaman]
+    en: Tremor Totem, if you didn't train it at the start of the chapter, from Eldrun Stormbreaker in the Forlorn Cavern @(47.1,13.8|Ironforge)
+    it: Tremor Totem, se non l'hai preso all'inizio del capitolo, da Eldrun Stormbreaker nella Forlorn Cavern @(47.1,13.8|Ironforge)
+  - id: wf085
+    k: TR
+    class: [hunter]
+    en: the level 18 spells, if you didn't train them at the start of the chapter, from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge)
+    it: le spell del livello 18, se non le hai prese all'inizio del capitolo, da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge)
+  - id: wf086
+    k: TR
+    class: [rogue]
+    en: Ambush, Poised and Gouge (Rank 2), if you didn't train them in Stormwind, from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge)
+    it: Ambush, Poised e Gouge (Rank 2), se non le hai prese a Stormwind, da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge)
+  - id: wf095
+    k: TR
+    class: [paladin]
+    en: Blessing of Freedom at 18; plus your other 18 ranks, if you didn't train them at the start of the chapter, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Blessing of Freedom al 18; più gli altri rank del 18, se non le hai prese all'inizio del capitolo, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: wf093
+    k: TR
+    class: [warlock]
+    en: Create Soulstone and Searing Pain at 18; plus your other 18 ranks, if you didn't train them at the start of the chapter, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Create Soulstone e Searing Pain al 18; più gli altri rank del 18, se non le hai prese all'inizio del capitolo, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: wf091
+    k: TR
+    class: [mage]
+    en: Amplify Magic and Remove Lesser Curse at 18; plus your other 18 ranks, if you didn't train them at the start of the chapter, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Amplify Magic e Remove Lesser Curse al 18; più gli altri rank del 18, se non le hai prese all'inizio del capitolo, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)

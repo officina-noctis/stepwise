@@ -1,0 +1,247 @@
+# winterspring-2: Felwood · Winterspring
+# Format: guide/README.md
+
+title: Felwood · Winterspring
+zone: Felwood
+levels: 54–55
+sections:
+- title: {en: 1 · The Emerald Sanctuary (54), it: 1 · L'Emerald Sanctuary (54)}
+  steps:
+  - id: wn001
+    k: G
+    en: fly from Ratchet to Astranaar, then ride north into Felwood to the Emerald Sanctuary @(51.1,81.8)
+    it: vola da Ratchet ad Astranaar, poi vai a nord fino a Felwood e all'Emerald Sanctuary @(51.1,81.8)
+  - id: wn002
+    k: T
+    en: '**Felbound Ancients** to Eridan Bluewind, inside @(51.4,81.5)'
+    it: '**Felbound Ancients** a Eridan Bluewind, all''interno @(51.4,81.5)'
+  - id: wn003
+    k: A
+    en: '**Purified!** from Eridan Bluewind'
+    it: '**Purified!** da Eridan Bluewind'
+  - id: wn004
+    k: T
+    en: '**Purified!** to Eridan Bluewind, after a moment'
+    it: '**Purified!** a Eridan Bluewind, dopo un momento'
+  - id: wn005
+    k: T
+    en: '**Linken''s Memory** to Eridan Bluewind'
+    it: '**Linken''s Memory** a Eridan Bluewind'
+  - k: N
+    en: 'Eridan then offers Silver Heart and Ancient Spirit: skip them.'
+    it: 'Eridan poi offre Silver Heart e Ancient Spirit: saltale.'
+  - id: wn006
+    k: T
+    en: '**Cleansed Water Returns to Felwood** to Greta Mosshoof @(51.2,82.1)'
+    it: '**Cleansed Water Returns to Felwood** a Greta Mosshoof @(51.2,82.1)'
+  - id: wn007
+    k: A
+    en: '**Dousing the Flames of Protection** from Greta Mosshoof'
+    it: '**Dousing the Flames of Protection** da Greta Mosshoof'
+  - id: wn008
+    k: A
+    en: '**To Winterspring!** from Ivy Leafrunner @(51.0,81.6). It goes to Wynd Nightchaser in Starfall Village: keep it.'
+    it: '**To Winterspring!** da Ivy Leafrunner @(51.0,81.6). Va a Wynd Nightchaser a Starfall Village: tienila.'
+- title: 2 · Shadow Hold (54–55)
+  steps:
+  - id: wn009
+    k: D
+    en: '**Dousing the Flames of Protection**: put out the four braziers inside Shadow Hold with Greta''s water: the Brazier of Malice @(37.6,52.7), the Brazier of Suffering @(36.8,53.3), the Brazier of Hatred @(36.5,55.3) and the Brazier of Pain @(36.3,56.2)'
+    it: '**Dousing the Flames of Protection**: spegni con l''acqua di Greta i quattro bracieri dentro Shadow Hold: il Brazier of Malice @(37.6,52.7), il Brazier of Suffering @(36.8,53.3), il Brazier of Hatred @(36.5,55.3) e il Brazier of Pain @(36.3,56.2)'
+  - id: wn010
+    k: A
+    en: '**A Strange Red Key** from the Blood Red Key, if a Darkweaver, Warlock or Enforcer drops it (about one kill in thirty)'
+    it: '**A Strange Red Key** dalla Blood Red Key, se te la lascia un Darkweaver, Warlock o Enforcer (circa una uccisione su trenta)'
+  - id: wn011
+    k: T
+    en: '**A Strange Red Key** to Captured Arko''narin, in her cell @(36.2,55.5)'
+    it: '**A Strange Red Key** a Captured Arko''narin, nella sua cella @(36.2,55.5)'
+  - id: wn012
+    k: A
+    en: '**Rescue From Jaedenar** from Captured Arko''narin'
+    it: '**Rescue From Jaedenar** da Captured Arko''narin'
+  - id: wn013
+    k: D
+    en: '**Rescue From Jaedenar**: lead her out of Shadow Hold and keep her alive until she is outside. Clear the way back first.'
+    it: '**Rescue From Jaedenar**: accompagnala fuori da Shadow Hold e tienila in vita finché non è fuori. Prima ripulisci la strada del ritorno.'
+  - id: wn014
+    k: G
+    en: ride back south-east to the Emerald Sanctuary
+    it: torna a sud-est all'Emerald Sanctuary
+  - id: wn015
+    k: T
+    en: '**Dousing the Flames of Protection** to Greta Mosshoof @(51.2,82.1)'
+    it: '**Dousing the Flames of Protection** a Greta Mosshoof @(51.2,82.1)'
+  - k: N
+    en: 'Greta then offers A Final Blow: three bosses together, with a group only.'
+    it: 'Greta poi offre A Final Blow: tre boss insieme, solo in gruppo.'
+  - id: wn016
+    k: T
+    en: '**Rescue From Jaedenar** to Jessir Moonbow @(51.4,82.0)'
+    it: '**Rescue From Jaedenar** a Jessir Moonbow @(51.4,82.0)'
+  - id: wn017
+    k: A
+    en: '**Retribution of the Light** from Jessir Moonbow'
+    it: '**Retribution of the Light** da Jessir Moonbow'
+  - id: wn018
+    k: D
+    en: '**Retribution of the Light**: back into Shadow Hold: the succubus Rakaiah (56) waits on the way to its deepest chamber @(38.3,50.5). Clear the cultists around her first and fight her at full health.'
+    it: '**Retribution of the Light**: di nuovo in Shadow Hold: la succube Rakaiah (56) aspetta sulla strada verso la camera più profonda @(38.3,50.5). Abbatti prima i cultisti intorno a lei e combattila con la vita piena.'
+  - id: wn019
+    k: T
+    en: '**Retribution of the Light** at the Remains of Trey Lightforge, beside her @(38.5,50.4)'
+    it: '**Retribution of the Light** ai Remains of Trey Lightforge, accanto a lei @(38.5,50.4)'
+  - id: wn020
+    k: A
+    en: '**The Remains of Trey Lightforge** from the Remains of Trey Lightforge'
+    it: '**The Remains of Trey Lightforge** dai Remains of Trey Lightforge'
+  - id: wn021
+    k: G
+    en: ride back south-east to the Emerald Sanctuary
+    it: torna a sud-est all'Emerald Sanctuary
+  - id: wn022
+    k: T
+    en: '**The Remains of Trey Lightforge** to Jessir Moonbow @(51.4,82.0)'
+    it: '**The Remains of Trey Lightforge** a Jessir Moonbow @(51.4,82.0)'
+  - k: N
+    en: If you kept six Corrupted Soul Shards from the Shadow Hold cultists, Arathandris Silversky, just down the road, takes them for Salve via Hunting (4,200 XP).
+    it: Se hai tenuto sei Corrupted Soul Shard dai cultisti di Shadow Hold, Arathandris Silversky, poco più giù lungo la strada, li prende per Salve via Hunting (4.200 XP).
+- title: {en: 3 · Donova's last errands (55), it: 3 · Le ultime commissioni di Donova (55)}
+  steps:
+  - id: wn023
+    k: G
+    en: ride north up the road to Timbermaw Hold and through its tunnel to Winterspring
+    it: sali la strada verso nord fino a Timbermaw Hold e attraversa il tunnel fino a Winterspring
+  - id: wn024
+    k: T
+    en: '**The New Springs** and **Mystery Goo** to Donova Snowden @(31.3,45.2|Winterspring)'
+    it: '**The New Springs** e **Mystery Goo** a Donova Snowden @(31.3,45.2|Winterspring)'
+  - id: wn025
+    k: A
+    en: '**Toxic Horrors** from Donova Snowden'
+    it: '**Toxic Horrors** da Donova Snowden'
+  - id: wn026
+    k: G
+    en: back through the tunnel to Felwood and south past Talonbranch Glade
+    it: torna attraverso il tunnel a Felwood e a sud oltre Talonbranch Glade
+  - id: wn027
+    k: D
+    en: '**Toxic Horrors**: 3 Toxic Horror Droplets from the Toxic Horrors (53) at the north-eastern tip of Irontree Woods @(50.6,22.4). Ancient Irontree Walkers (elite, 59) stand among them: look for one before each pull.'
+    it: '**Toxic Horrors**: 3 Toxic Horror Droplet dai Toxic Horror (53) all''estremità nord-est degli Irontree Woods @(50.6,22.4). Tra loro ci sono degli Ancient Irontree Walker (elite, 59): controlla prima di ogni pull.'
+  - id: wn028
+    k: G
+    en: back north through the tunnel to Donova
+    it: torna a nord attraverso il tunnel fino a Donova
+  - id: wn029
+    k: T
+    en: '**Toxic Horrors** to Donova Snowden @(31.3,45.2|Winterspring)'
+    it: '**Toxic Horrors** a Donova Snowden @(31.3,45.2|Winterspring)'
+  - id: wn030
+    k: A
+    en: '**Winterfall Runners** from Donova Snowden'
+    it: '**Winterfall Runners** da Donova Snowden'
+  - id: wn031
+    k: D
+    en: '**Winterfall Runners**: the crate a Winterfall Runner (57) carries along the road between Frostfire Hot Springs and the tunnel @(28.1,35.4|Winterspring). Pull one at a time, away from the camp.'
+    it: '**Winterfall Runners**: la cassa che porta un Winterfall Runner (57) sulla strada tra le Frostfire Hot Springs e il tunnel @(28.1,35.4|Winterspring). Uno alla volta, lontano dal campo.'
+  - id: wn032
+    k: T
+    en: '**Winterfall Runners** to Donova Snowden'
+    it: '**Winterfall Runners** a Donova Snowden'
+  - k: N
+    en: 'The hand-in spawns three or four Winterfall ambushers (56–57): ride off mounted and they give up.'
+    it: 'La consegna fa comparire tre o quattro imboscatori Winterfall (56–57): allontanati in sella e lasciano perdere.'
+- title: {en: 4 · Everlook and Starfall Village (55), it: 4 · Everlook e Starfall Village (55)}
+  steps:
+  - id: wn033
+    k: G
+    en: ride east along the road to Everlook @(61.4,38.8|Winterspring)
+    it: vai a est lungo la strada fino a Everlook @(61.4,38.8|Winterspring)
+  - id: wn034
+    k: T
+    en: '**Chillwind Horns** to Felnok Steelspring @(61.6,38.6|Winterspring)'
+    it: '**Chillwind Horns** a Felnok Steelspring @(61.6,38.6|Winterspring)'
+  - id: wn035
+    k: T
+    en: '**Are We There, Yeti?** to Umi Rumplesnicker @(60.9,37.6|Winterspring)'
+    it: '**Are We There, Yeti?** a Umi Rumplesnicker @(60.9,37.6|Winterspring)'
+  - id: wn036
+    k: A
+    en: the next **Are We There, Yeti?** from Umi Rumplesnicker
+    it: la successiva **Are We There, Yeti?** da Umi Rumplesnicker
+  - id: wn037
+    k: A
+    en: '**Enraged Wildkin** from Harlo Wigglesworth @(61.1,38.4|Winterspring)'
+    it: '**Enraged Wildkin** da Harlo Wigglesworth @(61.1,38.4|Winterspring)'
+  - id: wn038
+    k: A
+    en: '**The Everlook Report** and **Duke Nicholas Zverenhoff** from Gregor Greystone, inside @(61.3,39.0|Winterspring). They go to the Eastern Plaguelands: keep them.'
+    it: '**The Everlook Report** e **Duke Nicholas Zverenhoff** da Gregor Greystone, all''interno @(61.3,39.0|Winterspring). Vanno nelle Eastern Plaguelands: tienile.'
+  - id: wn039
+    k: G
+    en: ride back north-west to Starfall Village on its hill @(52.0,30.4|Winterspring)
+    it: torna a nord-ovest fino a Starfall Village sulla sua collina @(52.0,30.4|Winterspring)
+  - id: wn040
+    k: T
+    en: '**To Winterspring!** to Wynd Nightchaser @(52.0,30.4|Winterspring)'
+    it: '**To Winterspring!** a Wynd Nightchaser @(52.0,30.4|Winterspring)'
+  - id: wn041
+    k: A
+    en: '**The Ruins of Kel''Theril** from Wynd Nightchaser'
+    it: '**The Ruins of Kel''Theril** da Wynd Nightchaser'
+  - id: wn042
+    k: T
+    en: '**The Ruins of Kel''Theril** to Jaron Stoneshaper, beside her @(52.1,30.4|Winterspring)'
+    it: '**The Ruins of Kel''Theril** a Jaron Stoneshaper, accanto a lei @(52.1,30.4|Winterspring)'
+  - id: wn043
+    k: A
+    en: '**Troubled Spirits of Kel''Theril** from Jaron Stoneshaper'
+    it: '**Troubled Spirits of Kel''Theril** da Jaron Stoneshaper'
+  - id: wn044
+    k: T
+    en: '**Enraged Wildkin** to Jaron Stoneshaper'
+    it: '**Enraged Wildkin** a Jaron Stoneshaper'
+  - id: wn045
+    k: A
+    en: the next **Enraged Wildkin** from Jaron Stoneshaper
+    it: la successiva **Enraged Wildkin** da Jaron Stoneshaper
+  - id: wn046
+    k: D
+    en: '**Troubled Spirits of Kel''Theril**: the four relic fragments in the Ruins of Kel''Theril, just south of Starfall @(50.9,41.6|Winterspring), @(52.5,41.5|Winterspring), @(53.3,43.4|Winterspring) and @(55.1,42.9|Winterspring). Aurora Skycaller in the Eastern Plaguelands takes them: keep them.'
+    it: '**Troubled Spirits of Kel''Theril**: i quattro frammenti di reliquia nelle Ruins of Kel''Theril, appena a sud di Starfall @(50.9,41.6|Winterspring), @(52.5,41.5|Winterspring), @(53.3,43.4|Winterspring) e @(55.1,42.9|Winterspring). Li prende Aurora Skycaller nelle Eastern Plaguelands: tienili.'
+  - id: wn047
+    k: D
+    en: '**Are We There, Yeti?**: 2 Pristine Yeti Horns from the Ice Thistle Matriarchs (56) on the western slope of the yetis'' hills east of Everlook @(71.2,39.3|Winterspring). Leave the Patriarchs (57) and the cave alone; if you don''t get both horns on one pass, abandon it.'
+    it: '**Are We There, Yeti?**: 2 Pristine Yeti Horn dalle Ice Thistle Matriarch (56) sul pendio ovest delle colline degli yeti a est di Everlook @(71.2,39.3|Winterspring). Lascia stare i Patriarch (57) e la grotta; se in un passaggio non trovi entrambe le corna, abbandonala.'
+  - id: wn048
+    k: T
+    en: '**Are We There, Yeti?** to Umi Rumplesnicker @(60.9,37.6|Winterspring)'
+    it: '**Are We There, Yeti?** a Umi Rumplesnicker @(60.9,37.6|Winterspring)'
+  - k: N
+    en: 'Umi''s next task scares goblins in Everlook, Gadgetzan and Un''Goro: skip it.'
+    it: 'Il compito successivo di Umi spaventa dei goblin a Everlook, Gadgetzan e Un''Goro: saltalo.'
+- title: 5 · Mazthoril (55)
+  steps:
+  - id: wn049
+    k: G
+    en: ride south-east from Everlook down the valley to Mazthoril
+    it: da Everlook scendi la valle verso sud-est fino a Mazthoril
+  - id: wn050
+    k: T
+    en: '**Enraged Wildkin** at the Damaged Crate in the snow @(59.0,59.8|Winterspring)'
+    it: '**Enraged Wildkin** alla Damaged Crate nella neve @(59.0,59.8|Winterspring)'
+  - id: wn051
+    k: A
+    en: the last **Enraged Wildkin** from the Damaged Crate
+    it: l'ultima **Enraged Wildkin** dalla Damaged Crate
+  - id: wn052
+    k: T
+    en: '**Enraged Wildkin** at Jaron''s Wagon, just east of it @(61.4,60.7|Winterspring)'
+    it: '**Enraged Wildkin** al Jaron''s Wagon, appena a est @(61.4,60.7|Winterspring)'
+  - id: wn053
+    k: G
+    en: ride back up the valley to Everlook
+    it: risali la valle fino a Everlook
+  - k: N
+    en: 'Next: the Western and Eastern Plaguelands, from Everlook (chapter *Western & Eastern Plaguelands*).'
+    it: 'Prossima tappa: le Western ed Eastern Plaguelands, da Everlook (capitolo *Western & Eastern Plaguelands*).'

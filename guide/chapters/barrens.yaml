@@ -1,0 +1,164 @@
+# barrens: The Barrens · Thousand Needles · Stonetalon
+# Format: guide/README.md
+
+title: The Barrens · Thousand Needles · Stonetalon
+zone: The Barrens
+levels: '33'
+sections:
+- title: {en: 1 · Ratchet and Fray Island (33), it: 1 · Ratchet e Fray Island (33)}
+  steps:
+  - id: bn001
+    k: D
+    en: learn the Ratchet flight path from Bragok, at the top of the docks @(63.1,37.2|The Barrens)
+    it: impara il flight path di Ratchet da Bragok, in cima ai moli @(63.1,37.2|The Barrens)
+  - id: bn002
+    k: G
+    class: [warrior]
+    en: go south along the coast to the sand bar shallows of the Merchant Coast and cross them to Fray Island @(68.6,49.0|The Barrens)
+    it: vai a sud lungo la costa fino alle secche di sabbia della Merchant Coast e attraversale fino a Fray Island @(68.6,49.0|The Barrens)
+  - id: bn003
+    k: T
+    class: [warrior]
+    en: '**The Islander** to Klannoc Macleod on Fray Island'
+    it: '**The Islander** a Klannoc Macleod su Fray Island'
+  - id: bn004
+    k: A
+    class: [warrior]
+    en: '**The Affray** from Klannoc Macleod'
+    it: '**The Affray** da Klannoc Macleod'
+  - id: bn005
+    k: D
+    class: [warrior]
+    en: '**The Affray**: step onto the grate in the middle of the island. Four challengers come one at a time, then Big Will: kill him.'
+    it: '**The Affray**: sali sulla grata al centro dell''isola. Arrivano quattro sfidanti uno alla volta, poi Big Will: uccidilo.'
+  - id: bn006
+    k: T
+    class: [warrior]
+    en: '**The Affray** to Klannoc Macleod: you learn Berserker Stance and Intercept'
+    it: '**The Affray** a Klannoc Macleod: impari Berserker Stance e Intercept'
+  - k: N
+    class: [warrior]
+    en: 'Klannoc then offers The Windwatcher, the start of the Whirlwind Axe chain. Skip it: the axe is a two-hander, and the chain ends with a level 40 elite.'
+    it: 'Klannoc poi offre The Windwatcher, l''inizio della catena della Whirlwind Axe. Saltala: l''ascia è a due mani, e la catena finisce con un elite di livello 40.'
+- title: {en: 2 · The burned tower (33), it: 2 · La torre bruciata (33)}
+  steps:
+  - id: bn007
+    k: G
+    en: take the road southwest from Ratchet toward Camp Taurajo, and leave it before the Horde camp
+    it: prendi la strada a sud-ovest da Ratchet verso Camp Taurajo, e lasciala prima del campo Horde
+  - id: bn008
+    k: T
+    en: '**…and that note you found** at the Burned-out Corpse in the burned tower, south of Camp Taurajo @(46.1,74.3|The Barrens)'
+    it: '**…and that note you found** al Burned-out Corpse nella torre bruciata, a sud di Camp Taurajo @(46.1,74.3|The Barrens)'
+  - id: bn009
+    k: A
+    en: '**Stepping Stones** from the Burned-out Corpse. It goes on in Stonetalon Mountains, at the end of this chapter.'
+    it: '**Stepping Stones** dal Burned-out Corpse. Prosegue nelle Stonetalon Mountains, alla fine di questo capitolo.'
+  - id: bn010
+    k: G
+    en: go south to the Great Lift at the end of the Barrens road and ride it down into Thousand Needles
+    it: vai a sud fino al Great Lift in fondo alla strada delle Barrens e scendi con esso nelle Thousand Needles
+  - k: N
+    en: 'If Horde players wait at the lift, jump off before the bottom: the lift platform is a common ambush spot.'
+    it: 'Se ci sono giocatori Horde ad aspettare all''ascensore, salta giù prima del fondo: la piattaforma è un posto classico per le imboscate.'
+- title: {en: 3 · The Shimmering Flats (33), it: 3 · Le Shimmering Flats (33)}
+  steps:
+  - id: bn011
+    k: G
+    en: cross Thousand Needles east to the Shimmering Flats, the salt flats where the gnomes and goblins race @(78.0,77.0|Thousand Needles)
+    it: attraversa le Thousand Needles verso est fino alle Shimmering Flats, le distese di sale dove gnomi e goblin fanno le corse @(78.0,77.0|Thousand Needles)
+  - id: bn012
+    k: A
+    en: '**Hardened Shells** and **Salt Flat Venom** at the gnome camp, from Wizzle and Fizzle Brassbolts'
+    it: '**Hardened Shells** e **Salt Flat Venom** al campo degli gnomi, da Wizzle e Fizzle Brassbolts'
+  - id: bn013
+    k: A
+    en: '**Rocket Car Parts** from Kravel Koalbeard, at the same camp'
+    it: '**Rocket Car Parts** da Kravel Koalbeard, nello stesso campo'
+  - id: bn014
+    k: A
+    en: '**Load Lightening** from Pozzik, at the goblin camp @(80.0,75.0|Thousand Needles)'
+    it: '**Load Lightening** da Pozzik, al campo dei goblin @(80.0,75.0|Thousand Needles)'
+  - id: bn015
+    k: A
+    en: '**A Bump in the Road** from Trackmaster Zherin @(81.0,77.0|Thousand Needles)'
+    it: '**A Bump in the Road** da Trackmaster Zherin @(81.0,77.0|Thousand Needles)'
+  - id: bn016
+    k: D
+    en: '**A Bump in the Road**: Salt Flats gazers and crystalhide basilisks, starting south of the camps @(76.0,87.0|Thousand Needles), and more basilisks to the north @(73.0,59.0|Thousand Needles)'
+    it: '**A Bump in the Road**: Salt Flats gazer e basilischi crystalhide, a partire da sud dei campi @(76.0,87.0|Thousand Needles), e altri basilischi a nord @(73.0,59.0|Thousand Needles)'
+  - id: bn017
+    k: D
+    en: '**Salt Flat Venom**: scorpids around and north of @(71.0,74.0|Thousand Needles)'
+    it: '**Salt Flat Venom**: scorpidi intorno e a nord di @(71.0,74.0|Thousand Needles)'
+  - id: bn018
+    k: D
+    en: '**Hardened Shells**: Salt Flat turtles in the east @(82.0,54.0|Thousand Needles)'
+    it: '**Hardened Shells**: tartarughe delle Salt Flats a est @(82.0,54.0|Thousand Needles)'
+  - id: bn019
+    k: D
+    en: '**Load Lightening**: Salt Flats vultures, wherever you see them, and at @(86.0,66.0|Thousand Needles)'
+    it: '**Load Lightening**: avvoltoi delle Salt Flats, ovunque li vedi, e a @(86.0,66.0|Thousand Needles)'
+  - id: bn020
+    k: D
+    en: '**Rocket Car Parts**: pick up the parts lying on the salt as you go'
+    it: '**Rocket Car Parts**: raccogli i pezzi sparsi sul sale mentre giri'
+  - id: bn021
+    k: T
+    en: '**Rocket Car Parts** to Kravel Koalbeard'
+    it: '**Rocket Car Parts** a Kravel Koalbeard'
+  - id: bn022
+    k: T
+    en: '**Salt Flat Venom** and **Hardened Shells**, to Fizzle and Wizzle Brassbolts'
+    it: '**Salt Flat Venom** e **Hardened Shells**, a Fizzle e Wizzle Brassbolts'
+  - k: N
+    en: 'The Brassbolts then offer Martek the Exiled, for the Badlands: skip it for now.'
+    it: 'I Brassbolts poi offrono Martek the Exiled, per le Badlands: per ora saltala.'
+  - id: bn023
+    k: T
+    en: '**Load Lightening** to Pozzik'
+    it: '**Load Lightening** a Pozzik'
+  - id: bn024
+    k: A
+    en: '**Goblin Sponsorship** from Pozzik: it goes to Ratchet, and you pass through there at 38'
+    it: '**Goblin Sponsorship** da Pozzik: va a Ratchet, e ci passi al 38'
+  - id: bn025
+    k: T
+    en: '**A Bump in the Road** to Trackmaster Zherin'
+    it: '**A Bump in the Road** a Trackmaster Zherin'
+- title:
+    en: 4 · Stonetalon Mountains and on to Desolace (33)
+    it: 4 · Stonetalon Mountains e poi Desolace (33)
+    _flow: false
+  steps:
+  - id: bn026
+    k: G
+    en: go back west and up the Great Lift, then north along the west side of The Barrens into Stonetalon Mountains. Just before Sun Rock Retreat (Horde, keep away from its guards), find the hidden path that climbs the mountain to the northeast of the town @(50.9,52.3|Stonetalon Mountains), and follow it west to an abandoned camp
+    it: torna a ovest e su con il Great Lift, poi a nord lungo il lato ovest delle Barrens fino alle Stonetalon Mountains. Poco prima di Sun Rock Retreat (Horde, stai lontano dalle guardie) trova il sentiero nascosto che sale sulla montagna a nord-est del villaggio @(50.9,52.3|Stonetalon Mountains) e seguilo verso ovest fino a un campo abbandonato
+  - id: bn027
+    k: T
+    en: '**Stepping Stones** at the Pocket Litter, on top of a box in the abandoned camp @(40.6,52.4|Stonetalon Mountains)'
+    it: '**Stepping Stones** alla Pocket Litter, sopra una cassa nel campo abbandonato @(40.6,52.4|Stonetalon Mountains)'
+  - id: bn032
+    k: A
+    en: '**Scramble** from the same Pocket Litter'
+    it: '**Scramble** dalla stessa Pocket Litter'
+  - k: N
+    en: 'The campfire in the middle of the camp is Rekindle (Simple Wood and Flint and Tinder). It''s optional and not needed for the Sleeping Bag, and players report that the fire can''t be clicked: it''s a known bug. Skip it.'
+    it: 'Il fuoco al centro del campo è Rekindle (Simple Wood e Flint and Tinder). È facoltativa e non serve per la Sleeping Bag, e i giocatori segnalano che il fuoco non si può cliccare: è un bug noto. Saltala.'
+  - id: bn028
+    k: T
+    en: '**Scramble** at the Mound of Dirt on the hillside: from the camp go north up the hill, and the mound is below you on the slope. Jump down onto it without falling too far. @(39.6,49.9|Stonetalon Mountains)'
+    it: '**Scramble** al Mound of Dirt sul pendio: dal campo sali la collina verso nord, e il cumulo è sotto di te sul fianco. Salta giù sul cumulo senza cadere troppo. @(39.6,49.9|Stonetalon Mountains)'
+  - id: bn029
+    k: A
+    en: '**Wet Job** from the Mound of Dirt. The next step is on the Loch Modan dam: you''ll do it at 36, on your way back to Hillsbrad.'
+    it: '**Wet Job** dal Mound of Dirt. Il passo successivo è sulla diga di Loch Modan: lo fai al 36, tornando verso Hillsbrad.'
+  - id: bn030
+    k: G
+    en: go south through the Charred Vale and into Desolace, then northeast to Nijel's Point @(66.3,6.6|Desolace)
+    it: vai a sud attraverso la Charred Vale fino a Desolace, poi a nord-est fino a Nijel's Point @(66.3,6.6|Desolace)
+  - id: bn031
+    k: D
+    en: learn the Nijel's Point flight path @(64.7,10.5|Desolace)
+    it: impara il flight path di Nijel's Point @(64.7,10.5|Desolace)

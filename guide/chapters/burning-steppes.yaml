@@ -1,0 +1,321 @@
+# burning-steppes: Burning Steppes · Blasted Lands
+# Format: guide/README.md
+
+title: Burning Steppes · Blasted Lands
+zone: Burning Steppes
+levels: 50–51
+sections:
+- title: 1 · Ironforge (50)
+  steps:
+  - id: bs001
+    k: H
+    en: hearth to Ironforge
+    it: hearthstone per Ironforge
+  - id: bs002
+    k: TR
+    class: [priest]
+    en: train your 50 ranks with High Priestess Mims @(24.8,10.0|Ironforge)
+    it: i rank del 50 da High Priestess Mims @(24.8,10.0|Ironforge)
+  - id: bs003
+    k: TR
+    class: [warrior]
+    en: train your 50 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: i rank del 50 da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: bs004
+    k: A
+    class: [priest]
+    en: '**Cenarion Aid** from High Priest Rohan, in the Mystic Ward @(24.7,8.2|Ironforge). It goes to Ogtinc in Azshara, in the next chapter: keep it.'
+    it: '**Cenarion Aid** da High Priest Rohan, nel Mystic Ward @(24.7,8.2|Ironforge). Va a Ogtinc ad Azshara, nel prossimo capitolo: tienila.'
+  - id: bs055
+    k: TR
+    class: [hunter]
+    en: Track Dragonkin, Serpent Sting (Rank 7), Volley (Rank 2) and Distracting Shot (Rank 4) at 50 from Olmin Burningbeard @(70.9,83.6|Ironforge)
+    it: Track Dragonkin, Serpent Sting (Rank 7), Volley (Rank 2) e Distracting Shot (Rank 4) al 50 da Olmin Burningbeard @(70.9,83.6|Ironforge)
+  - id: bs056
+    k: A
+    class: [hunter]
+    en: '**The Hunter''s Charm** from Olmin Burningbeard. It goes to Ogtinc in Azshara, in the next chapter: keep it.'
+    it: '**The Hunter''s Charm** da Olmin Burningbeard. Va a Ogtinc ad Azshara, nel prossimo capitolo: tienila.'
+  - id: bs057
+    k: TR
+    class: [rogue]
+    en: Crippling Poison II, Kidney Shot (Rank 2) and Ambush (Rank 5) at 50 from Fenthwick @(51.5,15.3|Ironforge)
+    it: Crippling Poison II, Kidney Shot (Rank 2) e Ambush (Rank 5) al 50 da Fenthwick @(51.5,15.3|Ironforge)
+  - id: bs058
+    k: A
+    class: [rogue]
+    en: '**A Simple Request** from Hulfdan Blackbeard, in the house beside Fenthwick @(52.0,14.8|Ironforge). It goes to Lord Jorach Ravenholdt, on this chapter''s way through Alterac.'
+    it: '**A Simple Request** da Hulfdan Blackbeard, nella casa accanto a Fenthwick @(52.0,14.8|Ironforge). Va a Lord Jorach Ravenholdt, lungo il passaggio di questo capitolo in Alterac.'
+  - id: bs063
+    k: TR
+    class: [shaman]
+    en: 'your 50 ranks from Eldrun Stormbreaker @(47.1,13.8|Ironforge). Alliance shamans have no class quest at 50: Spirit Totem is Horde-only in Forever''s quest data.'
+    it: 'i rank del 50 da Eldrun Stormbreaker @(47.1,13.8|Ironforge). Gli Shaman dell''Alliance non hanno class quest al 50: Spirit Totem è solo dell''Horde nei dati delle quest di Forever.'
+  - id: bs066
+    k: TR
+    class: [paladin]
+    en: Holy Wrath at 50; plus your other 50 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Holy Wrath al 50; più gli altri rank del 50, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: bs065
+    k: TR
+    class: [warlock]
+    en: your 50 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: i rank del 50, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: bs064
+    k: TR
+    class: [mage]
+    en: your 50 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: i rank del 50, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - k: N
+    class: [druid]
+    en: 'Ironforge has no druid trainer: your 50 ranks wait for Darnassus in *Felwood*, where your level 50 class quest starts too.'
+    it: 'Ironforge non ha un trainer da Druid: i rank del 50 aspettano Darnassus in *Felwood*, dove parte anche la tua class quest del 50.'
+  - id: bs005
+    k: A
+    en: '**A Call to Arms: The Plaguelands!** from Courier Hammerfall, who rides around the city''s ring on his ram: catch him as he passes @(55.9,81.4|Ironforge)'
+    it: '**A Call to Arms: The Plaguelands!** da Courier Hammerfall, che gira per l''anello della città sul suo ariete: fermalo quando passa @(55.9,81.4|Ironforge)'
+  - id: bs006
+    k: G
+    en: fly from Ironforge to Southshore
+    it: vola da Ironforge a Southshore
+  - id: bs059
+    k: G
+    class: [rogue]
+    en: first ride east from Southshore to Durnholde Keep and up the trail behind it to Ravenholdt Manor
+    it: prima cavalca a est da Southshore fino a Durnholde Keep e su per il sentiero alle sue spalle fino a Ravenholdt Manor
+  - id: bs060
+    k: T
+    class: [rogue]
+    en: '**A Simple Request** to Lord Jorach Ravenholdt, inside the manor @(86.0,78.9|Alterac Mountains)'
+    it: '**A Simple Request** a Lord Jorach Ravenholdt, dentro la villa @(86.0,78.9|Alterac Mountains)'
+  - id: bs061
+    k: A
+    class: [rogue]
+    en: '**Sealed Azure Bag** from Lord Jorach Ravenholdt. The bag is in Azshara, in the next chapter: keep it.'
+    it: '**Sealed Azure Bag** da Lord Jorach Ravenholdt. La borsa è ad Azshara, nel prossimo capitolo: tienila.'
+  - id: bs062
+    k: G
+    class: [rogue]
+    en: back down the trail and west to the road north into Alterac
+    it: torna giù per il sentiero e a ovest fino alla strada che sale verso nord in Alterac
+- title: {en: 2 · Dalaran and Chillwind Camp (50), it: 2 · Dalaran e Chillwind Camp (50)}
+  steps:
+  - id: bs007
+    k: G
+    en: ride north from Southshore into the Alterac Mountains, then west to the walls of Dalaran
+    it: da Southshore vai a nord nelle Alterac Mountains, poi a ovest fino alle mura di Dalaran
+  - id: bs008
+    k: A
+    en: '**The Orphan** from Orphan Matron Aria, outside the walls of Dalaran @(21.6,73.2|Alterac Mountains). It goes to Lieutenant Connar in Nethergarde Keep, at the end of this chapter.'
+    it: '**The Orphan** da Orphan Matron Aria, fuori dalle mura di Dalaran @(21.6,73.2|Alterac Mountains). Va al Lieutenant Connar a Nethergarde Keep, alla fine di questo capitolo.'
+  - id: bs009
+    k: G
+    en: ride back to the road and north through Alterac to Chillwind Camp, in the south of the Western Plaguelands @(42.7,84.0|Western Plaguelands)
+    it: torna sulla strada e prosegui a nord attraverso Alterac fino a Chillwind Camp, nel sud delle Western Plaguelands @(42.7,84.0|Western Plaguelands)
+  - id: bs010
+    k: D
+    en: learn the Chillwind Camp flight path from Bibilfaz Featherwhistle @(42.9,85.1|Western Plaguelands)
+    it: impara il flight path di Chillwind Camp da Bibilfaz Featherwhistle @(42.9,85.1|Western Plaguelands)
+  - id: bs011
+    k: T
+    en: '**A Call to Arms: The Plaguelands!** to Commander Ashlam Valorfist, in the middle of the camp @(42.7,84.0|Western Plaguelands)'
+    it: '**A Call to Arms: The Plaguelands!** al Commander Ashlam Valorfist, al centro del campo @(42.7,84.0|Western Plaguelands)'
+  - id: bs012
+    k: A
+    en: '**Clear the Way** from Commander Ashlam Valorfist'
+    it: '**Clear the Way** dal Commander Ashlam Valorfist'
+  - id: bs013
+    k: D
+    en: '**Clear the Way**: 10 Skeletal Flayers and 10 Slavering Ghouls in the fields of Sorrow Hill, north-east of the camp @(49.1,80.4|Western Plaguelands). They notice you from far away and other undead join: pull from the edge. The Eye of Naxxramas turns invisible and calls Rockwing Gargoyles once a fight starts.'
+    it: '**Clear the Way**: 10 Skeletal Flayer e 10 Slavering Ghoul nei campi di Sorrow Hill, a nord-est del campo @(49.1,80.4|Western Plaguelands). Ti vedono da lontano e altri non morti si uniscono: tira dal margine. L''Eye of Naxxramas diventa invisibile e chiama i Rockwing Gargoyle quando inizia il combattimento.'
+  - id: bs014
+    k: T
+    en: '**Clear the Way** to Commander Ashlam Valorfist'
+    it: '**Clear the Way** al Commander Ashlam Valorfist'
+  - id: bs015
+    k: A
+    en: '**The Scourge Cauldrons** from Commander Ashlam Valorfist'
+    it: '**The Scourge Cauldrons** dal Commander Ashlam Valorfist'
+  - id: bs016
+    k: T
+    en: '**The Scourge Cauldrons** to High Priestess MacDonnell, beside him @(43.0,84.5|Western Plaguelands)'
+    it: '**The Scourge Cauldrons** alla High Priestess MacDonnell, accanto a lui @(43.0,84.5|Western Plaguelands)'
+  - id: bs017
+    k: A
+    en: '**Target: Felstone Field** from High Priestess MacDonnell. The Jabbering Ghouls around the Felstone cauldron are 54: keep it for the Western Plaguelands, later.'
+    it: '**Target: Felstone Field** dalla High Priestess MacDonnell. I Jabbering Ghoul intorno al calderone di Felstone sono 54: tienila per le Western Plaguelands, più avanti.'
+- title: {en: 3 · The Burning Steppes (50–51), it: 3 · Le Burning Steppes (50–51)}
+  steps:
+  - id: bs018
+    k: G
+    en: fly from Chillwind Camp to Lakeshire, then ride east out of Lakeshire and up the pass into the Burning Steppes. Morgan's Vigil stands at the top @(84.6,68.7)
+    it: vola da Chillwind Camp a Lakeshire, poi esci da Lakeshire verso est e sali il passo nelle Burning Steppes. Morgan's Vigil è in cima @(84.6,68.7)
+  - id: bs019
+    k: D
+    en: learn the Morgan's Vigil flight path from Borgus Stoutarm @(84.3,68.3)
+    it: impara il flight path di Morgan's Vigil da Borgus Stoutarm @(84.3,68.3)
+  - id: bs020
+    k: A
+    en: '**Extinguish the Firegut** from Oralius @(84.6,68.7)'
+    it: '**Extinguish the Firegut** da Oralius @(84.6,68.7)'
+  - id: bs021
+    k: D
+    en: '**Extinguish the Firegut**: 15 Firegut Ogre Mages, 7 Firegut Ogres and 7 Firegut Brutes on Dreadmaul Rock, north of the Vigil @(81.7,42.3). The ogres are 50 and the mages 51; the Brutes (52) are on the rock''s east side @(83.5,41.9), with the chiefs Hahk''Zor and Gorgon''och (54): pull the Brutes one at a time and leave the chiefs be.'
+    it: '**Extinguish the Firegut**: 15 Firegut Ogre Mage, 7 Firegut Ogre e 7 Firegut Brute su Dreadmaul Rock, a nord del Vigil @(81.7,42.3). Gli ogre sono 50 e i mage 51; i Brute (52) sono sul lato est della roccia @(83.5,41.9), con i capi Hahk''Zor e Gorgon''och (54): tira i Brute uno alla volta e lascia stare i capi.'
+  - k: N
+    en: 'Escaped Core Hounds (60) roam the slopes west and south of Dreadmaul Rock: look around before each pull.'
+    it: 'Gli Escaped Core Hound (60) girano sui pendii a ovest e a sud di Dreadmaul Rock: guarda intorno prima di ogni pull.'
+  - id: bs022
+    k: T
+    en: '**Extinguish the Firegut** to Oralius @(84.6,68.7)'
+    it: '**Extinguish the Firegut** a Oralius @(84.6,68.7)'
+  - k: N
+    en: 'Oralius then sends you among the Blackrock orcs of 55–58: skip it.'
+    it: 'Oralius poi ti manda tra gli orchi Blackrock di 55–58: saltala.'
+  - id: bs023
+    k: G
+    en: follow the road west, then climb north to the goblin camp on Flame Crest @(65.2,24.0)
+    it: segui la strada verso ovest, poi sali a nord fino al campo dei goblin su Flame Crest @(65.2,24.0)
+  - id: bs024
+    k: A
+    en: '**Broodling Essence** from Tinkee Steamboil @(65.2,24.0)'
+    it: '**Broodling Essence** da Tinkee Steamboil @(65.2,24.0)'
+  - id: bs025
+    k: D
+    en: '**Broodling Essence**: use the Draco-Incarcinatrix 900 on a Black Broodling just before it dies, then loot the essence it leaves; 8 of them, on the slopes east of Flame Crest @(80.2,29.0) and further east @(89.2,32.3). Black Dragonspawn and Wyrmkin there are elite, and Volchan (60) roams the hills: take broodlings at the edge.'
+    it: '**Broodling Essence**: usa il Draco-Incarcinatrix 900 su un Black Broodling poco prima che muoia, poi raccogli l''essenza che lascia; 8 in tutto, sui pendii a est di Flame Crest @(80.2,29.0) e più a est @(89.2,32.3). I Black Dragonspawn e Wyrmkin lì sono elite, e Volchan (60) gira per le colline: prendi i broodling ai margini.'
+  - id: bs026
+    k: T
+    en: '**Broodling Essence** to Tinkee Steamboil @(65.2,24.0)'
+    it: '**Broodling Essence** a Tinkee Steamboil @(65.2,24.0)'
+  - id: bs027
+    k: A
+    en: '**Felnok Steelspring** from Tinkee Steamboil. Felnok is in Everlook, in Winterspring: keep it.'
+    it: '**Felnok Steelspring** da Tinkee Steamboil. Felnok è a Everlook, a Winterspring: tienila.'
+- title: {en: 4 · To Nethergarde Keep (51), it: 4 · Verso Nethergarde Keep (51)}
+  steps:
+  - id: bs028
+    k: G
+    en: ride back east to Morgan's Vigil and fly to Darkshire
+    it: torna a est a Morgan's Vigil e vola a Darkshire
+  - id: bs029
+    k: G
+    en: ride east out of Darkshire through Deadwind Pass into the Swamp of Sorrows, then south on the road into the Blasted Lands. Keep clear of Stonard, the Horde town in the east of the swamp. Nethergarde Keep is at the end of the road @(66.1,19.4|Blasted Lands)
+    it: esci da Darkshire verso est attraverso Deadwind Pass fino alla Swamp of Sorrows, poi a sud sulla strada che entra nelle Blasted Lands. Stai lontano da Stonard, la città della Horde nell'est della palude. Nethergarde Keep è alla fine della strada @(66.1,19.4|Blasted Lands)
+  - id: bs030
+    k: D
+    en: learn the Nethergarde Keep flight path from Alexandra Constantine @(65.5,24.4|Blasted Lands)
+    it: impara il flight path di Nethergarde Keep da Alexandra Constantine @(65.5,24.4|Blasted Lands)
+  - id: bs031
+    k: T
+    en: '**The Orphan** to Lieutenant Connar @(66.1,19.4|Blasted Lands)'
+    it: '**The Orphan** al Lieutenant Connar @(66.1,19.4|Blasted Lands)'
+  - id: bs032
+    k: A
+    en: '**Into the Darkness** from Lieutenant Connar'
+    it: '**Into the Darkness** dal Lieutenant Connar'
+  - id: bs033
+    k: A
+    en: '**Petty Squabbles** from Ambassador Ardalan, at the top of the keep @(67.6,19.3|Blasted Lands)'
+    it: '**Petty Squabbles** dall''Ambassador Ardalan, in cima alla fortezza @(67.6,19.3|Blasted Lands)'
+  - id: bs034
+    k: A
+    en: '**Deflective Surface** from Bernie Heisten @(63.5,17.0|Blasted Lands)'
+    it: '**Deflective Surface** da Bernie Heisten @(63.5,17.0|Blasted Lands)'
+- title: {en: 5 · The Blasted Lands (51), it: 5 · Le Blasted Lands (51)}
+  steps:
+  - id: bs035
+    k: A
+    en: '**Snickerfang Jowls**, **A Boar''s Vitality** and **The Decisive Striker** from Bloodmage Drazial, at the bloodmages'' camp beside the road west of the keep @(50.5,14.2|Blasted Lands)'
+    it: '**Snickerfang Jowls**, **A Boar''s Vitality** e **The Decisive Striker** da Bloodmage Drazial, al campo dei bloodmage accanto alla strada a ovest della fortezza @(50.5,14.2|Blasted Lands)'
+  - id: bs036
+    k: A
+    en: '**The Basilisk''s Bite** and **Vulture''s Vigor** from Bloodmage Lynnore, beside him @(50.6,14.3|Blasted Lands)'
+    it: '**The Basilisk''s Bite** e **Vulture''s Vigor** da Bloodmage Lynnore, accanto a lui @(50.6,14.3|Blasted Lands)'
+  - id: bs037
+    k: T
+    en: '**Petty Squabbles** to the Fallen Hero of the Horde, by the road just north, on the Swamp of Sorrows border @(52.8,2.9|Blasted Lands)'
+    it: '**Petty Squabbles** al Fallen Hero of the Horde, sulla strada appena a nord, al confine con la Swamp of Sorrows @(52.8,2.9|Blasted Lands)'
+  - id: bs038
+    k: A
+    en: '**A Tale of Sorrow** from the Fallen Hero of the Horde'
+    it: '**A Tale of Sorrow** dal Fallen Hero of the Horde'
+  - id: bs039
+    k: D
+    en: '**A Tale of Sorrow**: listen to his tale'
+    it: '**A Tale of Sorrow**: ascolta la sua storia'
+  - id: bs040
+    k: T
+    en: '**A Tale of Sorrow** to the Fallen Hero of the Horde'
+    it: '**A Tale of Sorrow** al Fallen Hero of the Horde'
+  - id: bs041
+    k: D
+    en: '**Snickerfang Jowls**, **A Boar''s Vitality**, **The Decisive Striker**, **The Basilisk''s Bite** and **Vulture''s Vigor**: the bloodmages'' parts, from the beasts south of their camp. Snickerfang Jowls from the Starving Snickerfangs in the dry hills @(46.4,21.7|Blasted Lands); Blasted Boar Lungs from the Ashmane Boars and Basilisk Brains from the Redstone Basilisks on the slopes south-west of the keep @(56.7,31.5|Blasted Lands); Scorpok Pincers from the Scorpok Stingers across the north; Vulture Gizzards from the Black Slayers that circle over all of it @(49.4,18.1|Blasted Lands).'
+    it: '**Snickerfang Jowls**, **A Boar''s Vitality**, **The Decisive Striker**, **The Basilisk''s Bite** e **Vulture''s Vigor**: le parti per i bloodmage, dalle bestie a sud del loro campo. Snickerfang Jowl dagli Starving Snickerfang sulle colline aride @(46.4,21.7|Blasted Lands); Blasted Boar Lung dagli Ashmane Boar e Basilisk Brain dai Redstone Basilisk sui pendii a sud-ovest della fortezza @(56.7,31.5|Blasted Lands); Scorpok Pincer dagli Scorpok Stinger in tutto il nord; Vulture Gizzard dai Black Slayer che volano su tutta la zona @(49.4,18.1|Blasted Lands).'
+  - k: N
+    en: 'In all: 5 Snickerfang Jowls, 6 Blasted Boar Lungs, 6 Scorpok Pincers, 11 Basilisk Brains and 14 Vulture Gizzards.'
+    it: 'In tutto: 5 Snickerfang Jowl, 6 Blasted Boar Lung, 6 Scorpok Pincer, 11 Basilisk Brain e 14 Vulture Gizzard.'
+  - id: bs042
+    k: D
+    en: '**Deflective Surface**: 10 Redstone Basilisk Scales from the Redstone Basilisks @(55.8,29.8|Blasted Lands) and @(61.1,27.2|Blasted Lands)'
+    it: '**Deflective Surface**: 10 Redstone Basilisk Scale dai Redstone Basilisk @(55.8,29.8|Blasted Lands) e @(61.1,27.2|Blasted Lands)'
+  - k: N
+    en: Calefactus the Unleashed (elite, 50) roams the middle of the zone around 44,34 and Vek'zol (elite, 55) the ridges around 39,32 and 50,35; Snickerfang Matriarchs (60) roam east of Kum'isha's hill. When you see one, hunt somewhere else.
+    it: Calefactus the Unleashed (elite, 50) gira al centro della zona intorno a 44,34 e Vek'zol (elite, 55) sulle creste intorno a 39,32 e 50,35; gli Snickerfang Matriarch (60) girano a est della collina di Kum'isha. Se ne vedi uno, caccia altrove.
+  - k: N
+    en: 'Any mob here can drop an Imperfect Draenethyst Fragment or, rarely, a Flawless Draenethyst Sphere: Kum''isha the Collector, at the Rise of the Defiler @(52.0,35.7|Blasted Lands), pays for them with Everything Counts In Large Amounts (5,650 XP) and To Serve Kum''isha (8,450 XP). Come at her hill straight from the keep along the road: Vek''zol stands nearby.'
+    it: 'Qualsiasi mob qui può lasciare un Imperfect Draenethyst Fragment o, raramente, una Flawless Draenethyst Sphere: Kum''isha the Collector, sulla Rise of the Defiler @(52.0,35.7|Blasted Lands), li paga con Everything Counts In Large Amounts (5.650 XP) e To Serve Kum''isha (8.450 XP). Arriva alla sua collina direttamente dalla fortezza lungo la strada: Vek''zol è lì vicino.'
+  - id: bs043
+    k: D
+    en: '**Into the Darkness**: Sergeant Danneth hides just inside the mouth of the Serpent''s Coil caverns, due south of Nethergarde Keep @(66.7,31.7|Blasted Lands). Shadowsworn Cultists, Thugs and Adepts (51–52) guard the caves; the deeper chambers hold elites: stay near the mouth.'
+    it: '**Into the Darkness**: il Sergeant Danneth si nasconde appena dentro l''ingresso delle grotte del Serpent''s Coil, a sud di Nethergarde Keep @(66.7,31.7|Blasted Lands). Shadowsworn Cultist, Thug e Adept (51–52) sorvegliano le grotte; le sale più profonde hanno elite: resta vicino all''ingresso.'
+  - id: bs044
+    k: T
+    en: '**Into the Darkness** to Sergeant Danneth'
+    it: '**Into the Darkness** al Sergeant Danneth'
+  - id: bs045
+    k: A
+    en: '**Escaping the Shadows** from Sergeant Danneth'
+    it: '**Escaping the Shadows** dal Sergeant Danneth'
+  - id: bs046
+    k: D
+    en: '**Escaping the Shadows**: walk Danneth out of the caves and north to Nethergarde Keep'
+    it: '**Escaping the Shadows**: accompagna Danneth fuori dalle grotte e a nord fino a Nethergarde Keep'
+  - id: bs047
+    k: T
+    en: '**Escaping the Shadows** to Lieutenant Connar @(66.1,19.4|Blasted Lands)'
+    it: '**Escaping the Shadows** al Lieutenant Connar @(66.1,19.4|Blasted Lands)'
+  - id: bs048
+    k: A
+    en: '**A Heavy Responsibility** from Lieutenant Connar'
+    it: '**A Heavy Responsibility** dal Lieutenant Connar'
+  - id: bs049
+    k: T
+    en: '**A Heavy Responsibility** to Sergeant Danneth, in the keep @(65.2,15.3|Blasted Lands)'
+    it: '**A Heavy Responsibility** al Sergeant Danneth, nella fortezza @(65.2,15.3|Blasted Lands)'
+  - id: bs050
+    k: A
+    en: '**Thicker Than Water** from Sergeant Danneth. It goes back to Orphan Matron Aria outside Dalaran: keep it for the Western Plaguelands.'
+    it: '**Thicker Than Water** dal Sergeant Danneth. Torna a Orphan Matron Aria fuori da Dalaran: tienila per le Western Plaguelands.'
+  - id: bs051
+    k: T
+    en: '**Deflective Surface** to Bernie Heisten @(63.5,17.0|Blasted Lands)'
+    it: '**Deflective Surface** a Bernie Heisten @(63.5,17.0|Blasted Lands)'
+  - id: bs052
+    k: T
+    en: '**The Basilisk''s Bite** and **Vulture''s Vigor** to Bloodmage Lynnore @(50.6,14.3|Blasted Lands)'
+    it: '**The Basilisk''s Bite** e **Vulture''s Vigor** a Bloodmage Lynnore @(50.6,14.3|Blasted Lands)'
+  - id: bs053
+    k: T
+    en: '**Snickerfang Jowls**, **A Boar''s Vitality** and **The Decisive Striker** to Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
+    it: '**Snickerfang Jowls**, **A Boar''s Vitality** e **The Decisive Striker** a Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
+  - k: N
+    en: 'The bloodmages'' second tier pays for the same parts with a buff item and no XP: skip it.'
+    it: 'Il secondo giro dei bloodmage paga le stesse parti con un oggetto buff e niente XP: saltalo.'
+  - id: bs054
+    k: H
+    en: hearth to Ironforge
+    it: hearthstone per Ironforge
+  - k: N
+    en: 'Next: Azshara, from Ironforge (chapter *Azshara*).'
+    it: 'Prossima tappa: Azshara, da Ironforge (capitolo *Azshara*).'

@@ -1,0 +1,399 @@
+# wetlands: Wetlands I
+# Format: guide/README.md
+
+title: Wetlands I
+zone: Wetlands
+levels: 23–25
+sections:
+- title: {en: 1 · Ironforge and Loch Modan (23), it: 1 · Ironforge e Loch Modan (23)}
+  steps:
+  - id: wl001
+    k: T
+    class: [priest]
+    race: [gnome]
+    en: '**Contingency Plan** to High Priestess Mims in the Mystic Ward @(24.8,10.0|Ironforge). You learn Contingency Plan.'
+    it: '**Contingency Plan** a High Priestess Mims nel Mystic Ward @(24.8,10.0|Ironforge). Impari Contingency Plan.'
+  - id: wl080
+    k: T
+    class: [priest]
+    race: [dwarf]
+    en: '**A Lack of Fear** to High Priest Rohan in the Mystic Ward @(24.7,8.2|Ironforge). You learn Chastise.'
+    it: '**A Lack of Fear** a High Priest Rohan nel Mystic Ward @(24.7,8.2|Ironforge). Impari Chastise.'
+  - id: wl002
+    k: TR
+    class: [priest]
+    en: 'train your new damage and healing ranks with Mims. Skip Mind Vision and Mana Burn: you don''t need them for leveling and the gold goes to the mount at 40'
+    it: 'allena da Mims i nuovi rank di danno e cura. Salta Mind Vision e Mana Burn: per livellare non servono e il gold va alla mount del 40'
+  - id: wl063
+    k: TR
+    class: [warrior]
+    en: Intimidating Shout, Battle Shout (Rank 3) and Sunder Armor (Rank 2) at level 22 from Kelv Sternhammer in the Hall of Arms @(70.3,90.6|Ironforge)
+    it: Intimidating Shout, Battle Shout (Rank 3) e Sunder Armor (Rank 2) al livello 22 da Kelv Sternhammer nella Hall of Arms @(70.3,90.6|Ironforge)
+  - id: wl067
+    k: TR
+    class: [hunter]
+    en: Scorpid Sting and Hunter's Mark (Rank 2) at 22, if you didn't train them in Stormwind, from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge)
+    it: Scorpid Sting e Hunter's Mark (Rank 2) al 22, se non li hai presi a Stormwind, da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge)
+  - id: wl068
+    k: TR
+    class: [rogue]
+    en: Vanish, Distract and Sinister Strike (Rank 4) at 22, if you didn't train them in Stormwind, from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge)
+    it: Vanish, Distract e Sinister Strike (Rank 4) al 22, se non li hai presi a Stormwind, da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge)
+  - id: wl069
+    k: TR
+    class: [shaman]
+    en: Totemic Call, Water Breathing, Cure Disease and Poison Cleansing Totem at 22 from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Totemic Call, Water Breathing, Cure Disease e Poison Cleansing Totem al 22 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: wl085
+    k: TR
+    class: [paladin]
+    en: Concentration Aura and Seal of Justice at 22; plus your other 22 ranks, if you didn't train them in Stormwind, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Concentration Aura e Seal of Justice al 22; più gli altri rank del 22, se non le hai prese a Stormwind, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: wl083
+    k: TR
+    class: [warlock]
+    en: Eye of Kilrogg at 22; plus your other 22 ranks, if you didn't train them in Stormwind, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Eye of Kilrogg al 22; più gli altri rank del 22, se non le hai prese a Stormwind, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: wl081
+    k: TR
+    class: [mage]
+    en: Scorch and Frost Ward at 22; plus your other 22 ranks, if you didn't train them in Stormwind, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Scorch e Frost Ward al 22; più gli altri rank del 22, se non le hai prese a Stormwind, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: wl003
+    k: G
+    en: fly from Ironforge to Thelsamar
+    it: vola da Ironforge a Thelsamar
+  - id: wl004
+    k: A
+    en: '**Report to Mountaineer Rockgar** from Mountaineer Kadrell, who patrols the road through Thelsamar @(36.8,46.2|Loch Modan)'
+    it: '**Report to Mountaineer Rockgar** da Mountaineer Kadrell, che fa la ronda sulla strada di Thelsamar @(36.8,46.2|Loch Modan)'
+  - id: wl005
+    k: S
+    en: '**A Dark Threat Looms**: abandon it. Ashlan Stonesmirk is in Dun Modr, at the far north of the Wetlands, surrounded by Dark Iron elites (27–31), and the rest of the chain needs an elite drop and gives melee weapons. The detour costs more than the XP is worth.'
+    it: '**A Dark Threat Looms**: abbandonala. Ashlan Stonesmirk è a Dun Modr, all''estremo nord delle Wetlands, circondato da elite Dark Iron (27–31), e il resto della chain richiede un drop da elite e dà armi da mischia. La deviazione costa più dell''XP che rende.'
+  - id: wl070
+    k: T
+    class: [shaman]
+    en: '**Call of Water** to Norric Lochthane, at his burrow hut on the north-western shore of the loch, below Stonewrought Dam: a short ride east off the road @(41.8,19.1|Loch Modan)'
+    it: '**Call of Water** a Norric Lochthane, alla sua tana sulla riva nord-ovest del lago, sotto la Stonewrought Dam: una breve deviazione a est della strada @(41.8,19.1|Loch Modan)'
+  - id: wl071
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Water** from Norric: Hervdana Saegrund takes it, at the Wetlands end of Dun Algaz'
+    it: 'la **Call of Water** successiva da Norric: la prende Hervdana Saegrund, all''uscita di Dun Algaz nelle Wetlands'
+  - id: wl006
+    k: G
+    en: follow the road north out of Thelsamar to the Dun Algaz gate
+    it: segui la strada a nord di Thelsamar fino al cancello di Dun Algaz
+  - id: wl007
+    k: T
+    en: '**Report to Mountaineer Rockgar** to Mountaineer Rockgar at the Loch Modan end of Dun Algaz'
+    it: '**Report to Mountaineer Rockgar** a Mountaineer Rockgar, all''imbocco di Dun Algaz dal lato di Loch Modan'
+  - id: wl008
+    k: A
+    en: '**The Algaz Gauntlet** from Mountaineer Rockgar'
+    it: '**The Algaz Gauntlet** da Mountaineer Rockgar'
+  - id: wl009
+    k: D
+    en: '**The Algaz Gauntlet**: 8 Dragonmaw Scouts and 6 Dragonmaw Grunts along the Dun Algaz pass'
+    it: '**The Algaz Gauntlet**: 8 Dragonmaw Scout e 6 Dragonmaw Grunt lungo il passo di Dun Algaz'
+  - id: wl072
+    k: G
+    class: [shaman]
+    en: at the Wetlands end of the pass, leave the road east to the cave beneath the southern falls
+    it: all'uscita del passo nelle Wetlands, lascia la strada verso est fino alla grotta sotto le cascate meridionali
+  - id: wl073
+    k: T
+    class: [shaman]
+    en: '**Call of Water** to Hervdana Saegrund, in the cave @(65.8,76.5)'
+    it: '**Call of Water** a Hervdana Saegrund, nella grotta @(65.8,76.5)'
+  - id: wl074
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Water** from Hervdana: the brown waterskin'
+    it: 'la **Call of Water** successiva da Hervdana: l''otre marrone'
+  - id: wl075
+    k: D
+    class: [shaman]
+    en: '**Call of Water**: fill the Unfilled Brown Waterskin at the foot of the falls below the cave, where the fresh water meets the brackish. Dark Iron dwarves roam nearby. @(65.8,76.5)'
+    it: '**Call of Water**: riempi l''Unfilled Brown Waterskin ai piedi delle cascate sotto la grotta, dove l''acqua dolce incontra quella salmastra. Lì vicino girano dei Dark Iron. @(65.8,76.5)'
+  - id: wl076
+    k: T
+    class: [shaman]
+    en: '**Call of Water** to Hervdana Saegrund'
+    it: '**Call of Water** a Hervdana Saegrund'
+  - id: wl077
+    k: A
+    class: [shaman]
+    en: 'the next **Call of Water** from Hervdana: the red waterskin, for Redridge. Keep it for *Redridge Mountains II*.'
+    it: 'la **Call of Water** successiva da Hervdana: l''otre rosso, per Redridge. Tienila per *Redridge Mountains II*.'
+  - id: wl078
+    k: G
+    class: [shaman]
+    en: back to the road and on with the chapter
+    it: torna sulla strada e prosegui con il capitolo
+  - id: wl010
+    k: G
+    en: follow the road through Dun Algaz to the crossroads in the middle of the Wetlands
+    it: segui la strada attraverso Dun Algaz fino all'incrocio al centro delle Wetlands
+  - k: N
+    en: Stay on the road. Angerfang Encampment (Dragonmaw 28–29) and the Highland Spiders (28) are close to it, and the Rotheaps are elite.
+    it: Resta sulla strada. L'Angerfang Encampment (Dragonmaw 28–29) e gli Highland Spider (28) sono lì vicino, e i Rotheap sono elite.
+  - id: wl058
+    k: A
+    en: '**Daily Delivery** from Einar Stonegrip at the crossroads @(49.9,39.4)'
+    it: '**Daily Delivery** da Einar Stonegrip all''incrocio @(49.9,39.4)'
+  - k: N
+    en: 'Take it now, before Young Crocolisk Skins. A bug reported on 9 November, not fixed yet, breaks Daily Delivery once you have turned in Young Crocolisk Skins: Einar no longer offers it, or it can''t be completed. If that happens to you, the route passes Einar again in section 4: try once more there, and once the bug is fixed it will work again.'
+    it: 'Prendila adesso, prima di Young Crocolisk Skins. Un bug segnalato il 9 novembre, non ancora corretto, rompe Daily Delivery dopo che hai consegnato Young Crocolisk Skins: Einar non la offre più, oppure non si riesce a completare. Se ti succede, il percorso ripassa da Einar nella sezione 4: riprova lì, e quando il bug sarà corretto tornerà a funzionare.'
+  - id: wl059
+    k: G
+    en: follow the road west to Menethil Harbor
+    it: segui la strada verso ovest fino a Menethil Harbor
+- title: 2 · Menethil Harbor (23)
+  steps:
+  - id: wl011
+    k: D
+    en: learn the Menethil Harbor flight path from Shellei Brondir @(9.5,59.7). You need it to fly out at the end of the chapter.
+    it: impara il flight path di Menethil Harbor da Shellei Brondir @(9.5,59.7). Ti serve per ripartire in volo alla fine del capitolo.
+  - id: wl012
+    k: H
+    en: set your hearthstone with Innkeeper Helbrek @(10.7,61.0)
+    it: imposta l'hearthstone da Innkeeper Helbrek @(10.7,61.0)
+  - id: wl013
+    k: T
+    en: '**The Algaz Gauntlet** to Valstag Ironjaw @(10.1,56.9)'
+    it: '**The Algaz Gauntlet** a Valstag Ironjaw @(10.1,56.9)'
+  - id: wl014
+    k: A
+    en: '**Spoils of War** from Valstag Ironjaw. It is new in Forever.'
+    it: '**Spoils of War** da Valstag Ironjaw. È nuova di Forever.'
+  - id: wl060
+    k: T
+    en: '**Daily Delivery** to James Halloran @(8.6,55.7)'
+    it: '**Daily Delivery** a James Halloran @(8.6,55.7)'
+  - id: wl015
+    k: A
+    en: '**Young Crocolisk Skins** from James Halloran'
+    it: '**Young Crocolisk Skins** da James Halloran'
+  - id: wl016
+    k: A
+    en: '**Claws from the Deep** from Karl Boran @(8.3,58.6)'
+    it: '**Claws from the Deep** da Karl Boran @(8.3,58.6)'
+  - id: wl017
+    k: A
+    en: '**The Greenwarden** and **The Third Fleet** from First Mate Fitzsimmons @(10.9,59.6)'
+    it: '**The Greenwarden** e **The Third Fleet** da First Mate Fitzsimmons @(10.9,59.6)'
+  - id: wl018
+    k: D
+    en: '**The Third Fleet**: buy a Flagon of Dwarven Honeymead from Innkeeper Helbrek'
+    it: '**The Third Fleet**: compra un Flagon of Dwarven Honeymead da Innkeeper Helbrek'
+  - id: wl019
+    k: T
+    en: '**The Third Fleet** to First Mate Fitzsimmons'
+    it: '**The Third Fleet** a First Mate Fitzsimmons'
+  - id: wl020
+    k: A
+    en: '**Alchemical Hazards** from Caitlin Grassman @(11.9,58.8). It is new in Forever.'
+    it: '**Alchemical Hazards** da Caitlin Grassman @(11.9,58.8). È nuova di Forever.'
+  - id: wl021
+    k: A
+    en: '**In Search of the Excavation Team** from Tarrel Rockweaver @(11.5,52.1)'
+    it: '**In Search of the Excavation Team** da Tarrel Rockweaver @(11.5,52.1)'
+- title: {en: 3 · West coast (23–24), it: 3 · Costa ovest (23–24)}
+  steps:
+  - id: wl022
+    k: D
+    en: '**Spoils of War**: 6 Khaz Modan Timber and 30 Khaz Modan Iron from the harbor floor in the western bay @(12.1,52.5)'
+    it: '**Spoils of War**: 6 Khaz Modan Timber e 30 Khaz Modan Iron dal fondale del porto, nella baia ovest @(12.1,52.5)'
+  - k: N
+    en: 'Stay in the western bay: young crocolisks fill the eastern channel, and Bluegill Raiders (28–29) hold the south shore.'
+    it: 'Resta nella baia ovest: il canale est è pieno di crocolisk giovani, e i Bluegill Raider (28–29) occupano la sponda sud.'
+  - id: wl023
+    k: D
+    en: '**Claws from the Deep**: 12 Bluegill Murlocs along the coast north of Menethil, and Gobbler''s Head from Gobbler, who wanders around his camp @(19.6,40.1)'
+    it: '**Claws from the Deep**: 12 Bluegill Murloc lungo la costa a nord di Menethil, e la Gobbler''s Head da Gobbler, che gira intorno al suo campo @(19.6,40.1)'
+  - id: wl024
+    k: D
+    en: '**Young Crocolisk Skins**: 6 Young Crocolisk Skins from Young Wetlands Crocolisks (21–22) @(20.5,45.7)'
+    it: '**Young Crocolisk Skins**: 6 Young Crocolisk Skin dagli Young Wetlands Crocolisk (21–22) @(20.5,45.7)'
+  - id: wl025
+    k: T
+    en: '**Spoils of War** to Valstag Ironjaw'
+    it: '**Spoils of War** a Valstag Ironjaw'
+  - id: wl026
+    k: T
+    en: '**Young Crocolisk Skins** to James Halloran'
+    it: '**Young Crocolisk Skins** a James Halloran'
+  - id: wl027
+    k: T
+    en: '**Claws from the Deep** to Karl Boran'
+    it: '**Claws from the Deep** a Karl Boran'
+  - id: wl028
+    k: A
+    en: '**Reclaiming Goods** from Karl Boran'
+    it: '**Reclaiming Goods** da Karl Boran'
+  - id: wl029
+    k: T
+    en: '**Reclaiming Goods** at the Damaged Crate in the murloc camp north of Menethil @(13.5,41.4)'
+    it: '**Reclaiming Goods** alla Damaged Crate nel campo murloc a nord di Menethil @(13.5,41.4)'
+  - id: wl030
+    k: A
+    en: '**The Search Continues** from the same crate'
+    it: '**The Search Continues** dalla stessa cassa'
+  - id: wl031
+    k: T
+    en: '**The Search Continues** at the Sealed Barrel @(13.6,38.2). It takes 5 seconds to open: clear the murlocs around it first.'
+    it: '**The Search Continues** al Sealed Barrel @(13.6,38.2). Ci vogliono 5 secondi per aprirlo: prima pulisci i murloc intorno.'
+  - id: wl032
+    k: A
+    en: '**Search More Hovels** from the Sealed Barrel'
+    it: '**Search More Hovels** dal Sealed Barrel'
+  - id: wl033
+    k: T
+    en: '**Search More Hovels** at the Half-buried Barrel @(13.9,34.8)'
+    it: '**Search More Hovels** all''Half-buried Barrel @(13.9,34.8)'
+  - id: wl034
+    k: A
+    en: '**Return the Statuette** from the Half-buried Barrel'
+    it: '**Return the Statuette** dall''Half-buried Barrel'
+  - id: wl035
+    k: T
+    en: '**Return the Statuette** to Karl Boran'
+    it: '**Return the Statuette** a Karl Boran'
+  - id: wl036
+    k: A
+    en: the next **Return the Statuette** from Karl Boran
+    it: la **Return the Statuette** successiva da Karl Boran
+  - id: wl037
+    k: T
+    en: '**Return the Statuette** to Captain Stoutfist, on the top floor of Menethil Keep @(9.9,57.5)'
+    it: '**Return the Statuette** a Captain Stoutfist, all''ultimo piano di Menethil Keep @(9.9,57.5)'
+  - id: wl038
+    k: A
+    en: '**A Friend of the Family** from Captain Stoutfist. It is new in Forever and goes to Highlord Bolvar Fordragon in Stormwind: keep it for the Duskwood leg.'
+    it: '**A Friend of the Family** da Captain Stoutfist. È nuova di Forever e va consegnata a Highlord Bolvar Fordragon a Stormwind: tienila per la tappa di Duskwood.'
+- title:
+    en: '4 · East: the excavation team, Thelgen Rock and the gnolls (24–25)'
+    it: '4 · Est: la squadra dello scavo, Thelgen Rock e i gnoll (24–25)'
+    _flow: false
+  steps:
+  - id: wl039
+    k: T
+    en: '**In Search of the Excavation Team** to Merrin Rockweaver, in the small cave at the dig site @(38.8,52.4)'
+    it: '**In Search of the Excavation Team** a Merrin Rockweaver, nella piccola grotta dello scavo @(38.8,52.4)'
+  - id: wl040
+    k: A
+    en: the next **In Search of the Excavation Team** from Merrin Rockweaver
+    it: la **In Search of the Excavation Team** successiva da Merrin Rockweaver
+  - id: wl041
+    k: A
+    en: '**Ormer''s Revenge** from Ormer Ironbraid @(38.2,50.9)'
+    it: '**Ormer''s Revenge** da Ormer Ironbraid @(38.2,50.9)'
+  - id: wl042
+    k: D
+    en: '**Ormer''s Revenge**: 10 Mottled Raptors (22–23) and 10 Mottled Screechers (24–25), west of the dig site @(27.8,44.6)'
+    it: '**Ormer''s Revenge**: 10 Mottled Raptor (22–23) e 10 Mottled Screecher (24–25), a ovest dello scavo @(27.8,44.6)'
+  - id: wl043
+    k: T
+    en: '**Ormer''s Revenge** to Ormer Ironbraid'
+    it: '**Ormer''s Revenge** a Ormer Ironbraid'
+  - id: wl061
+    k: A
+    en: '**Daily Delivery** from Einar Stonegrip at the crossroads, if you couldn''t take it on the way in @(49.9,39.4)'
+    it: '**Daily Delivery** da Einar Stonegrip all''incrocio, se non sei riuscito a prenderla all''arrivo @(49.9,39.4)'
+  - id: wl045
+    k: T
+    en: '**The Greenwarden** to Rethiel the Greenwarden @(56.3,40.4)'
+    it: '**The Greenwarden** a Rethiel the Greenwarden @(56.3,40.4)'
+  - id: wl046
+    k: A
+    en: '**Tramping Paws** from Rethiel the Greenwarden @(56.3,40.4)'
+    it: '**Tramping Paws** da Rethiel the Greenwarden @(56.3,40.4)'
+  - id: wl047
+    k: D
+    en: '**Alchemical Hazards**: an Unruptured Stalker Gland from the Cave Stalkers and Leech Stalkers (21–22) in the western tunnels of Thelgen Rock @(48.7,62.4)'
+    it: '**Alchemical Hazards**: una Unruptured Stalker Gland dai Cave Stalker e Leech Stalker (21–22) nei tunnel ovest di Thelgen Rock @(48.7,62.4)'
+  - k: N
+    en: About 35 stalkers fill the tunnels, and the rare Leech Widow (24) roams them. Enter from the cave mouth @(52.5,62.8).
+    it: Circa 35 stalker riempiono i tunnel, e ci gira il rare Leech Widow (24). Entra dall'imbocco della grotta @(52.5,62.8).
+  - id: wl048
+    k: D
+    en: '**Tramping Paws**: 15 Mosshide Gnolls and 10 Mosshide Mongrels, southeast of Thelgen Rock @(62.3,69.3)'
+    it: '**Tramping Paws**: 15 Mosshide Gnoll e 10 Mosshide Mongrel, a sud-est di Thelgen Rock @(62.3,69.3)'
+  - id: wl049
+    k: T
+    en: '**Tramping Paws** to Rethiel the Greenwarden @(56.3,40.4)'
+    it: '**Tramping Paws** a Rethiel the Greenwarden @(56.3,40.4)'
+  - id: wl050
+    k: A
+    en: '**Fire Taboo** from Rethiel the Greenwarden @(56.3,40.4). Keep it for *Wetlands II*: the flints drop from the 24–27 gnolls further north.'
+    it: '**Fire Taboo** da Rethiel the Greenwarden @(56.3,40.4). Tienila per *Wetlands II*: le flint droppano dai gnoll di livello 24–27 più a nord.'
+  - id: wl051
+    k: H
+    en: hearth to Menethil Harbor
+    it: hearth a Menethil Harbor
+  - id: wl052
+    k: T
+    en: '**Alchemical Hazards** to Caitlin Grassman'
+    it: '**Alchemical Hazards** a Caitlin Grassman'
+  - id: wl062
+    k: T
+    en: '**Daily Delivery** to James Halloran, if you took it from Einar in section 4'
+    it: '**Daily Delivery** a James Halloran, se l''hai presa da Einar nella sezione 4'
+  - id: wl054
+    k: A
+    en: '**Apprentice''s Duties** from James Halloran. Keep it for *Wetlands II*.'
+    it: '**Apprentice''s Duties** da James Halloran. Tienila per *Wetlands II*.'
+  - id: wl055
+    k: T
+    en: '**In Search of the Excavation Team** to Tarrel Rockweaver'
+    it: '**In Search of the Excavation Team** a Tarrel Rockweaver'
+  - id: wl056
+    k: G
+    class: [priest, hunter, rogue, druid]
+    en: fly from Menethil Harbor to Lakeshire for *Redridge Mountains II*
+    it: vola da Menethil Harbor a Lakeshire per *Redridge Mountains II*
+  - k: N
+    class: [hunter]
+    en: 'No stop in Ironforge at 24: Beast Lore and Track Hidden can wait for Stormwind, at the end of *Duskwood*.'
+    it: 'Niente sosta a Ironforge al 24: Beast Lore e Track Hidden possono aspettare Stormwind, alla fine di *Duskwood*.'
+  - k: N
+    class: [rogue]
+    en: 'No stop in Ironforge at 24: Detect Traps, Shank and Mind-numbing Poison can wait for Stormwind, at the end of *Duskwood*, where Mathias Shaw also has your Ravenholdt letter.'
+    it: 'Niente sosta a Ironforge al 24: Detect Traps, Shank e Mind-numbing Poison possono aspettare Stormwind, alla fine di *Duskwood*, dove Mathias Shaw ha anche la tua lettera di Ravenholdt.'
+  - id: wl064
+    k: G
+    class: [warrior, shaman, mage, warlock, paladin]
+    en: fly from Menethil Harbor to Ironforge
+    it: vola da Menethil Harbor a Ironforge
+  - id: wl065
+    k: TR
+    class: [warrior]
+    en: 'Execute, Heroic Strike (Rank 4), Demoralizing Shout (Rank 2) and Revenge (Rank 2) at level 24 from Kelv Sternhammer @(70.3,90.6|Ironforge). Execute is worth the stop: the next trainer on the route is in Stormwind at the end of *Duskwood*.'
+    it: 'Execute, Heroic Strike (Rank 4), Demoralizing Shout (Rank 2) e Revenge (Rank 2) al livello 24 da Kelv Sternhammer @(70.3,90.6|Ironforge). Execute vale la sosta: il trainer successivo sul percorso è a Stormwind alla fine di *Duskwood*.'
+  - id: wl079
+    k: TR
+    class: [shaman]
+    en: Frost Resistance Totem at 24 from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Frost Resistance Totem al 24 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: wl086
+    k: TR
+    class: [paladin]
+    en: Turn Undead at 24; plus your other 24 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Turn Undead al 24; più gli altri rank del 24, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: wl084
+    k: TR
+    class: [warlock]
+    en: Drain Mana and Sense Demons at 24; plus your other 24 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Drain Mana e Sense Demons al 24; più gli altri rank del 24, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: wl082
+    k: TR
+    class: [mage]
+    en: Counterspell at 24; plus your other 24 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Counterspell al 24; più gli altri rank del 24, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: wl066
+    k: G
+    class: [warrior, shaman, mage, warlock, paladin]
+    en: fly from Ironforge to Lakeshire for *Redridge Mountains II*
+    it: vola da Ironforge a Lakeshire per *Redridge Mountains II*

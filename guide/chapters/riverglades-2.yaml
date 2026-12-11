@@ -1,0 +1,573 @@
+# riverglades-2: The Riverglades II · Powderfuse Port and Krol'dok Stronghold
+# Format: guide/README.md
+
+title: The Riverglades II · Powderfuse Port and Krol'dok Stronghold
+zone: The Riverglades
+levels: 43–45
+sections:
+- title: 1 · Powderfuse Port (43)
+  steps:
+  - id: rv001
+    k: G
+    en: ride east down the road from Sleebo's workshop to Powderfuse Port, the goblins' harbour
+    it: dal laboratorio di Sleebo prendi la strada verso est fino a Powderfuse Port, il porto dei goblin
+  - id: rv002
+    k: T
+    en: '**A Few Furs for Friz** to Friz Frazzlespark, at the west end of the docks @(77.1,52.9)'
+    it: '**A Few Furs for Friz** a Friz Frazzlespark, all''estremità ovest dei moli @(77.1,52.9)'
+  - id: rv003
+    k: A
+    en: '**Smuggler''s Paradise** and **Frazzlespark''s Crate** from Friz Frazzlespark. Keep the crate for Demar Brant in Farholde Keep.'
+    it: '**Smuggler''s Paradise** e **Frazzlespark''s Crate** da Friz Frazzlespark. Tieni la cassa per Demar Brant a Farholde Keep.'
+  - id: rv004
+    k: T
+    en: '**Stepped Out** to Gray Dawnbright, at the inn @(78.9,54.2)'
+    it: '**Stepped Out** a Gray Dawnbright, alla inn @(78.9,54.2)'
+  - id: rv005
+    k: A
+    en: '**Goes Down Smooth** from Innkeeper Zizplink @(78.8,54.0)'
+    it: '**Goes Down Smooth** da Innkeeper Zizplink @(78.8,54.0)'
+  - id: rv006
+    k: D
+    en: buy 1 Fresh Chum from Gritta Chumwater @(78.4,55.0), 1 Goblin Degreaser from Kor'gar @(77.6,50.9) and 1 Expired Poison from Krikshank @(76.8,51.1), for Goes Down Smooth
+    it: compra 1 Fresh Chum da Gritta Chumwater @(78.4,55.0), 1 Goblin Degreaser da Kor'gar @(77.6,50.9) e 1 Expired Poison da Krikshank @(76.8,51.1), per Goes Down Smooth
+  - id: rv007
+    k: A
+    en: '**A Taste of the Sea** from Fimbo Greasemitz, at the inn @(79.0,54.2)'
+    it: '**A Taste of the Sea** da Fimbo Greasemitz, alla inn @(79.0,54.2)'
+  - id: rv008
+    k: A
+    en: '**WANTED: Trapclaw** from the poster by the inn @(78.5,53.9)'
+    it: '**WANTED: Trapclaw** dal manifesto vicino alla inn @(78.5,53.9)'
+  - id: rv009
+    k: A
+    en: '**Saltwater Savages** and **Unfriendly Competition** from Wharfmaster Whizzbuzz, on the north pier @(79.5,52.7)'
+    it: '**Saltwater Savages** e **Unfriendly Competition** da Wharfmaster Whizzbuzz, sul molo nord @(79.5,52.7)'
+  - id: rv010
+    k: A
+    en: '**WANTED: Old Rot-Chum** from the poster by the inn, with your group: he''s an elite (42) on the south shore'
+    it: '**WANTED: Old Rot-Chum** dal manifesto vicino alla inn, con il gruppo: è un elite (42) sulla riva sud'
+- title: {en: 2 · The south shore (43), it: 2 · La riva sud (43)}
+  steps:
+  - id: rv011
+    k: A
+    en: '**Terrors From the Deep** from the Painted Hide, stretched beside the path south-west of the port @(72.3,61.9)'
+    it: '**Terrors From the Deep** dalla Painted Hide, tesa accanto al sentiero a sud-ovest del porto @(72.3,61.9)'
+  - id: rv012
+    k: D
+    en: '**Saltwater Savages**: 8 Murloc Warriors and 8 Murloc Oracles in the murloc camps on the beaches south-west of the port @(72.4,65.1)'
+    it: '**Saltwater Savages**: 8 Murloc Warrior e 8 Murloc Oracle nei campi dei murloc sulle spiagge a sud-ovest del porto @(72.4,65.1)'
+  - id: rv013
+    k: D
+    en: '**A Taste of the Sea**: 12 Saltwater Murloc Eyes from the same murlocs'
+    it: '**A Taste of the Sea**: 12 Saltwater Murloc Eye dagli stessi murloc'
+  - id: rv014
+    k: D
+    en: '**WANTED: Old Rot-Chum**: the Rot-Covered Harpoon from Old Rot-Chum, with your group, further down the shore @(77.4,72.6)'
+    it: '**WANTED: Old Rot-Chum**: il Rot-Covered Harpoon da Old Rot-Chum, con il gruppo, più avanti lungo la riva @(77.4,72.6)'
+  - id: rv015
+    k: T
+    en: '**Saltwater Savages** to Wharfmaster Whizzbuzz, back at the port'
+    it: '**Saltwater Savages** a Wharfmaster Whizzbuzz, di nuovo al porto'
+  - id: rv016
+    k: T
+    en: '**Terrors From the Deep** to Argo Brinewhistle, on the docks @(79.9,52.5)'
+    it: '**Terrors From the Deep** ad Argo Brinewhistle, sui moli @(79.9,52.5)'
+  - id: rv017
+    k: A
+    en: '**It Takes Guts** from Argo Brinewhistle: 15 Beast Entrails from most beasts in the zone, and 8 Rotflesh Mushrooms later'
+    it: '**It Takes Guts** da Argo Brinewhistle: 15 Beast Entrails dalla maggior parte delle bestie della zona, e più avanti 8 Rotflesh Mushroom'
+- title:
+    en: 3 · The north beach and the Eastsea pirates (43–44)
+    it: 3 · La spiaggia nord e i pirati Eastsea (43–44)
+    _flow: false
+  steps:
+  - id: rv018
+    k: D
+    en: '**A Taste of the Sea** and **Goes Down Smooth**: 6 Sand Crawler Meat and 3 Crawler Spittle from the crawlers on the beach north of the docks @(83.9,46.5). Their entrails count for It Takes Guts.'
+    it: '**A Taste of the Sea** e **Goes Down Smooth**: 6 Sand Crawler Meat e 3 Crawler Spittle dai granchi sulla spiaggia a nord dei moli @(83.9,46.5). Le loro interiora contano per It Takes Guts.'
+  - id: rv019
+    k: D
+    en: '**WANTED: Trapclaw**: Trapclaw''s Pincer from Trapclaw, the big crab on the rocks east of the docks @(82.6,51.7)'
+    it: '**WANTED: Trapclaw**: Trapclaw''s Pincer da Trapclaw, il grosso granchio sugli scogli a est dei moli @(82.6,51.7)'
+  - id: rv020
+    k: D
+    en: '**Unfriendly Competition**: 10 Eastsea Buccaneers and 10 Eastsea Musketeers at the pirates'' camp on the cliffs north-east of the port @(86.4,38.5)'
+    it: '**Unfriendly Competition**: 10 Eastsea Buccaneer e 10 Eastsea Musketeer al campo dei pirati sulle scogliere a nord-est del porto @(86.4,38.5)'
+  - id: rv021
+    k: D
+    en: '**Smuggler''s Paradise**: 8 Smuggled Goods, which the buccaneers and musketeers carry'
+    it: '**Smuggler''s Paradise**: 8 Smuggled Goods, che hanno con sé buccaneer e musketeer'
+  - k: N
+    en: 'Gul''gash, a rare elite (49), walks this coast and the pirates'' camp: keep an eye out for him.'
+    it: 'Gul''gash, un rare elite (49), gira per questa costa e per il campo dei pirati: tienilo d''occhio.'
+  - id: rv022
+    k: T
+    en: '**Unfriendly Competition** to Wharfmaster Whizzbuzz'
+    it: '**Unfriendly Competition** a Wharfmaster Whizzbuzz'
+  - id: rv023
+    k: A
+    en: '**Unchecked Expansion** and **A Blast Ye Scurvy Dogs!** from Wharfmaster Whizzbuzz'
+    it: '**Unchecked Expansion** e **A Blast Ye Scurvy Dogs!** da Wharfmaster Whizzbuzz'
+  - id: rv024
+    k: T
+    en: '**WANTED: Trapclaw** and **A Taste of the Sea**, to Fimbo Greasemitz'
+    it: '**WANTED: Trapclaw** e **A Taste of the Sea**, a Fimbo Greasemitz'
+  - id: rv025
+    k: T
+    en: '**Goes Down Smooth** to Innkeeper Zizplink'
+    it: '**Goes Down Smooth** a Innkeeper Zizplink'
+  - id: rv026
+    k: A
+    en: '**Drink Up!** from Innkeeper Zizplink'
+    it: '**Drink Up!** da Innkeeper Zizplink'
+  - id: rv027
+    k: T
+    en: '**Drink Up!** to Gray Dawnbright'
+    it: '**Drink Up!** a Gray Dawnbright'
+  - id: rv028
+    k: A
+    en: '**Her World** from Gray Dawnbright. The wildflowers are west of the port, later.'
+    it: '**Her World** da Gray Dawnbright. I fiori selvatici sono a ovest del porto, più avanti.'
+  - id: rv029
+    k: T
+    en: '**Smuggler''s Paradise** to Friz Frazzlespark'
+    it: '**Smuggler''s Paradise** a Friz Frazzlespark'
+  - id: rv030
+    k: A
+    en: '**Smuggler''s Special** from Friz Frazzlespark, for Captain Bentcoin at the pirates'' camp'
+    it: '**Smuggler''s Special** da Friz Frazzlespark, per Captain Bentcoin al campo dei pirati'
+  - id: rv031
+    k: T
+    en: '**WANTED: Old Rot-Chum** to Wharfmaster Whizzbuzz, if you got the harpoon'
+    it: '**WANTED: Old Rot-Chum** a Wharfmaster Whizzbuzz, se hai l''arpione'
+  - k: N
+    en: The second wave of pirates is 43–45 and Admiral Lamora 45. Below 44, kill buccaneers and musketeers at the south-west end of the first camp @(82.5,42.5) until you are 44.
+    it: La seconda ondata di pirati è 43–45 e Admiral Lamora 45. Sotto il 44, uccidi buccaneer e musketeer all'estremità sud-ovest del primo campo @(82.5,42.5) finché arrivi al 44.
+- title:
+    en: 4 · The pirates' second wave and the ships (44)
+    it: 4 · La seconda ondata di pirati e le navi (44)
+    _flow: false
+  steps:
+  - id: rv032
+    k: D
+    en: '**Unchecked Expansion**: 8 Eastsea Raiders and 8 Eastsea Bombardiers dug in on the slopes west of the buccaneers'' camp @(78.8,33.6). Pull them one at a time.'
+    it: '**Unchecked Expansion**: 8 Eastsea Raider e 8 Eastsea Bombardier trincerati sui pendii a ovest del campo dei buccaneer @(78.8,33.6). Tirali uno alla volta.'
+  - id: rv033
+    k: D
+    en: '**A Blast Ye Scurvy Dogs!**: 5 Eastsea Powder Kegs among them @(78.6,33.0)'
+    it: '**A Blast Ye Scurvy Dogs!**: 5 Eastsea Powder Keg in mezzo a loro @(78.6,33.0)'
+  - id: rv034
+    k: T
+    en: '**Smuggler''s Special** to Captain Bentcoin, by the water at the far east end of the camp @(91.3,39.7)'
+    it: '**Smuggler''s Special** a Captain Bentcoin, vicino all''acqua all''estremità est del campo @(91.3,39.7)'
+  - id: rv035
+    k: A
+    en: '**Smuggler''s Bargain** from Captain Haynes, beside him @(91.2,39.8)'
+    it: '**Smuggler''s Bargain** da Captain Haynes, accanto a lui @(91.2,39.8)'
+  - id: rv036
+    k: T
+    en: '**Unchecked Expansion** and **A Blast Ye Scurvy Dogs!**, to Wharfmaster Whizzbuzz back at the port'
+    it: '**Unchecked Expansion** e **A Blast Ye Scurvy Dogs!**, a Wharfmaster Whizzbuzz al porto'
+  - id: rv037
+    k: A
+    en: '**See Ya, Scallywags!** and **Admiral Lamora** from Wharfmaster Whizzbuzz'
+    it: '**See Ya, Scallywags!** e **Admiral Lamora** da Wharfmaster Whizzbuzz'
+  - id: rv038
+    k: T
+    en: '**Smuggler''s Bargain** to Friz Frazzlespark'
+    it: '**Smuggler''s Bargain** a Friz Frazzlespark'
+  - id: rv039
+    k: D
+    en: '**See Ya, Scallywags!**: plant a Remote Explosive Charge on board the southern ship @(90.9,39.5)'
+    it: '**See Ya, Scallywags!**: piazza una Remote Explosive Charge a bordo della nave sud @(90.9,39.5)'
+  - id: rv040
+    k: D
+    en: '**Admiral Lamora**: kill Admiral Lamora (45) on the middle ship''s top deck, and take Lamora''s Loot from the chest below deck @(90.5,29.2)'
+    it: '**Admiral Lamora**: uccidi Admiral Lamora (45) sul ponte superiore della nave centrale, e prendi Lamora''s Loot dal forziere sottocoperta @(90.5,29.2)'
+  - id: rv041
+    k: D
+    en: '**See Ya, Scallywags!**: the charges on the middle ship @(90.6,29.5) and the northern ship @(88.4,25.8)'
+    it: '**See Ya, Scallywags!**: le cariche sulla nave centrale @(90.6,29.5) e sulla nave nord @(88.4,25.8)'
+  - id: rv042
+    k: D
+    en: '**It Takes Guts**: 8 Rotflesh Mushrooms among the rocks on the ridge west of the northern ship @(74.8,25.9), close to the Twilight ogres'' camp. The Mature Paletusks there give entrails too.'
+    it: '**It Takes Guts**: 8 Rotflesh Mushroom tra le rocce sulla cresta a ovest della nave nord @(74.8,25.9), vicino al campo degli ogre Twilight. Anche i Mature Paletusk lì danno interiora.'
+- title: 5 · Bolder'ok (44)
+  steps:
+  - k: N
+    en: Bolder'ok's ogres side with the Horde and attack on sight, and Clugfist, on his hill in the middle, is an elite (50). Keep to the town's north-eastern edge.
+    it: Gli ogre di Bolder'ok stanno con l'Orda e attaccano a vista, e Clugfist, sulla sua collina al centro, è un elite (50). Resta sul margine nord-est del villaggio.
+  - id: rv043
+    k: T
+    en: '**In Need of Relief** to Dunston Willis, hiding at the north-eastern edge of Bolder''ok @(68.6,12.7)'
+    it: '**In Need of Relief** a Dunston Willis, nascosto al margine nord-est di Bolder''ok @(68.6,12.7)'
+  - id: rv044
+    k: A
+    en: '**An Ogre''s Captive** from Dunston Willis'
+    it: '**An Ogre''s Captive** da Dunston Willis'
+  - id: rv045
+    k: D
+    en: '**An Ogre''s Captive**: Gronok''s Key from Gronok the Butcher (44), who paces the lanes south of Dunston''s hut @(67.6,19.2). The fighters of the Bloodmaster''s Ring just west (elites, 41–45) only fight in a bout: leave them alone.'
+    it: '**An Ogre''s Captive**: Gronok''s Key da Gronok the Butcher (44), che cammina per i vicoli a sud della capanna di Dunston @(67.6,19.2). I lottatori del Bloodmaster''s Ring appena a ovest (elite, 41–45) combattono solo negli incontri: lasciali stare.'
+  - id: rv046
+    k: T
+    en: '**An Ogre''s Captive** to Dunston Willis'
+    it: '**An Ogre''s Captive** a Dunston Willis'
+  - id: rv047
+    k: A
+    en: '**Dunston Checks Out** from Dunston Willis'
+    it: '**Dunston Checks Out** da Dunston Willis'
+  - id: rv048
+    k: D
+    en: '**Dunston Checks Out**: Dunston fights his way out of Bolder''ok; keep the ogres off him. If he falls, take the quest again.'
+    it: '**Dunston Checks Out**: Dunston si apre la strada fuori da Bolder''ok; tienigli lontani gli ogre. Se cade, riprendi la quest.'
+  - id: rv049
+    k: D
+    en: '**It Takes Guts**: finish the 15 Beast Entrails on the crawlers of the beach north of the docks @(78.7,49.8), on your way back'
+    it: '**It Takes Guts**: completa le 15 Beast Entrails sui granchi della spiaggia a nord dei moli @(78.7,49.8), tornando'
+  - id: rv050
+    k: T
+    en: '**See Ya, Scallywags!** and **Admiral Lamora**, to Wharfmaster Whizzbuzz'
+    it: '**See Ya, Scallywags!** e **Admiral Lamora**, a Wharfmaster Whizzbuzz'
+  - id: rv051
+    k: T
+    en: '**It Takes Guts** to Argo Brinewhistle'
+    it: '**It Takes Guts** ad Argo Brinewhistle'
+  - id: rv052
+    k: A
+    en: '**The Monster Surfaces** from Argo Brinewhistle'
+    it: '**The Monster Surfaces** da Argo Brinewhistle'
+  - id: rv053
+    k: D
+    en: '**The Monster Surfaces**: use the bait in the shallows south-west of the port to call the Monstrous Threshadon, and take the Sea Monster''s Head @(74.3,72.4). Old Rot-Chum (elite) walks the shore close by.'
+    it: '**The Monster Surfaces**: usa l''esca nell''acqua bassa a sud-ovest del porto per far uscire il Monstrous Threshadon, e prendi la Sea Monster''s Head @(74.3,72.4). Old Rot-Chum (elite) cammina sulla riva lì vicino.'
+  - id: rv054
+    k: T
+    en: '**The Monster Surfaces** to Argo Brinewhistle'
+    it: '**The Monster Surfaces** ad Argo Brinewhistle'
+  - id: rv055
+    k: D
+    en: '**Her World**: 20 Wildflowers in the meadows west of the port, below Sleebo''s workshop @(70.1,51.1)'
+    it: '**Her World**: 20 Wildflower nei prati a ovest del porto, sotto il laboratorio di Sleebo @(70.1,51.1)'
+- title: {en: 6 · Farholde Keep and the north (44), it: 6 · Farholde Keep e il nord (44)}
+  steps:
+  - id: rv056
+    k: T
+    en: '**Frazzlespark''s Crate** to Demar Brant in Farholde Keep @(66.7,81.0)'
+    it: '**Frazzlespark''s Crate** a Demar Brant a Farholde Keep @(66.7,81.0)'
+  - id: rv057
+    k: T
+    en: '**Wound Dressings** to Brother Lowley, by the barracks @(65.6,79.0): 20 Mageweave Cloth from the cultists and the pirates'
+    it: '**Wound Dressings** a Brother Lowley, vicino alle caserme @(65.6,79.0): 20 Mageweave Cloth da cultisti e pirati'
+  - id: rv058
+    k: A
+    en: '**Doctor''s Orderly** from Brother Lowley'
+    it: '**Doctor''s Orderly** da Brother Lowley'
+  - id: rv059
+    k: D
+    en: '**Doctor''s Orderly**: use the Makeshift Bandages on 3 Wounded Soldiers beside him @(65.5,79.2)'
+    it: '**Doctor''s Orderly**: usa i Makeshift Bandages su 3 Wounded Soldier accanto a lui @(65.5,79.2)'
+  - id: rv060
+    k: T
+    en: '**Doctor''s Orderly** to Brother Lowley'
+    it: '**Doctor''s Orderly** a Brother Lowley'
+  - id: rv061
+    k: A
+    en: '**Clerical Quarantine** from Brother Lowley'
+    it: '**Clerical Quarantine** da Brother Lowley'
+  - id: rv062
+    k: T
+    en: '**Her World** to Tessa Dawnbright, by the orchard @(63.9,82.2)'
+    it: '**Her World** a Tessa Dawnbright, vicino al frutteto @(63.9,82.2)'
+  - id: rv063
+    k: T
+    en: '**Clerical Quarantine** to Sister Rowland, in the cathedral @(61.8,83.1)'
+    it: '**Clerical Quarantine** a Sister Rowland, nella cattedrale @(61.8,83.1)'
+  - id: rv064
+    k: A
+    en: '**Something''s in the Water** from Sister Rowland'
+    it: '**Something''s in the Water** da Sister Rowland'
+  - id: rv065
+    k: D
+    en: '**Something''s in the Water**: fill the Empty Phial in the marsh water north-east of Terral''s Watch @(62.0,56.2)'
+    it: '**Something''s in the Water**: riempi l''Empty Phial nell''acqua della palude a nord-est di Terral''s Watch @(62.0,56.2)'
+  - id: rv066
+    k: T
+    en: '**Dunston Checks Out** and **Out in the Field**, to Watcher Cornelius at Terral''s Watch @(59.5,64.0)'
+    it: '**Dunston Checks Out** e **Out in the Field**, a Watcher Cornelius a Terral''s Watch @(59.5,64.0)'
+  - id: rv067
+    k: T
+    en: '**King of the Wild Plains** to Watcher Cornelius, if you got Ombassa''s Hide'
+    it: '**King of the Wild Plains** a Watcher Cornelius, se hai Ombassa''s Hide'
+  - id: rv068
+    k: T
+    en: '**Love Thy Neighbor** to Halligan Turner, west across the river at Turner''s Logging Camp @(41.2,62.9)'
+    it: '**Love Thy Neighbor** a Halligan Turner, a ovest oltre il fiume a Turner''s Logging Camp @(41.2,62.9)'
+  - id: rv069
+    k: D
+    en: '**High Stakes**: 10 Wood Bundles from the Peasant Woodpiles around the camp @(38.3,63.1). Ghostmaw (elite 42) prowls the river close by.'
+    it: '**High Stakes**: 10 Wood Bundle dai Peasant Woodpile intorno al campo @(38.3,63.1). Ghostmaw (elite 42) gira lungo il fiume lì vicino.'
+- title: {en: 7 · The Western Front (44–45), it: 7 · Il Western Front (44–45)}
+  steps:
+  - k: N
+    en: 'The Western Front is for 44 and up: its Twilight Champions are 43–44, Twilight Enforcers (elites, 45) patrol through the camps, and Overlord Kilgar (46) is an elite for a group. Below 44, go back to the Eastsea buccaneers first.'
+    it: 'Il Western Front è per il 44 in su: i Twilight Champion sono 43–44, i Twilight Enforcer (elite, 45) pattugliano i campi, e Overlord Kilgar (46) è un elite da gruppo. Sotto il 44, torna prima dai buccaneer Eastsea.'
+  - id: rv070
+    k: T
+    en: '**The Western Front** to Sergeant Riftan, at his small camp up the long valley below Twilight''s Shroud @(30.7,49.1)'
+    it: '**The Western Front** a Sergeant Riftan, al suo piccolo campo in fondo alla lunga valle sotto Twilight''s Shroud @(30.7,49.1)'
+  - id: rv071
+    k: A
+    en: '**No Soldier Left Behind**, **Carving a Path** and **A Miner Problem** from Sergeant Riftan'
+    it: '**No Soldier Left Behind**, **Carving a Path** e **A Miner Problem** da Sergeant Riftan'
+  - id: rv072
+    k: D
+    en: '**Carving a Path**: 8 Twilight Fanatics, 8 Twilight Corrupters and 8 Twilight Champions in the cult''s camps north and west of Riftan @(28.5,43.5)'
+    it: '**Carving a Path**: 8 Twilight Fanatic, 8 Twilight Corrupter e 8 Twilight Champion nei campi del culto a nord e a ovest di Riftan @(28.5,43.5)'
+  - id: rv073
+    k: D
+    en: '**No Soldier Left Behind**: free 5 captive Farholde Scouts as you find them in the camps @(29.0,41.8)'
+    it: '**No Soldier Left Behind**: libera 5 Farholde Scout prigionieri man mano che li trovi nei campi @(29.0,41.8)'
+  - id: rv074
+    k: D
+    en: '**A Small Favor**: at the conduit, summon a Twilight Thrall, weaken it and capture it with Amberhall''s Soulstone @(26.6,47.7)'
+    it: '**A Small Favor**: al condotto evoca un Twilight Thrall, indeboliscilo e catturalo con l''Amberhall''s Soulstone @(26.6,47.7)'
+  - id: rv075
+    k: D
+    en: '**Saving Marshal Ryan**: find Marshal Ryan, wounded among the camps at the valley''s western edge, and talk to him @(26.2,40.8). Come at him from the south: Overlord Kilgar and Executioner Morg (elites, 46) hold the fortress north of him.'
+    it: '**Saving Marshal Ryan**: trova Marshal Ryan, ferito tra i campi al margine ovest della valle, e parlagli @(26.2,40.8). Arriva da sud: Overlord Kilgar ed Executioner Morg (elite, 46) tengono la fortezza a nord di lui.'
+  - id: rv076
+    k: T
+    en: '**Saving Marshal Ryan** to Marshal Ryan'
+    it: '**Saving Marshal Ryan** a Marshal Ryan'
+  - id: rv077
+    k: A
+    en: '**Dying Wish** from Marshal Ryan, for Demar Brant'
+    it: '**Dying Wish** da Marshal Ryan, per Demar Brant'
+  - id: rv078
+    k: D
+    en: '**A Miner Problem**: 5 Ogre Miners and 5 Twilight Subjugators in the mine north of the camps @(26.9,35.5). Wait for an Enforcer to pass before you go in, and pull them back out to you.'
+    it: '**A Miner Problem**: 5 Ogre Miner e 5 Twilight Subjugator nella miniera a nord dei campi @(26.9,35.5). Aspetta che passi un Enforcer prima di entrare, e tirali fuori verso di te.'
+  - id: rv079
+    k: T
+    en: '**No Soldier Left Behind**, **Carving a Path** and **A Miner Problem**, to Sergeant Riftan'
+    it: '**No Soldier Left Behind**, **Carving a Path** e **A Miner Problem**, a Sergeant Riftan'
+  - id: rv080
+    k: A
+    en: '**Bring Me His Head** from Sergeant Riftan, with your group: Overlord Kilgar is an elite (46) in the fortress at the head of the valley, with the Enforcers around him'
+    it: '**Bring Me His Head** da Sergeant Riftan, con il gruppo: Overlord Kilgar è un elite (46) nella fortezza in cima alla valle, con gli Enforcer intorno'
+  - id: rv081
+    k: D
+    en: '**Bring Me His Head**: Kilgar''s Head, with your group @(26.5,44.4). If you can, use the group you found for Krol''dok: Eye of Mugg and Twilight Mementos need this quest handed in first.'
+    it: '**Bring Me His Head**: Kilgar''s Head, con il gruppo @(26.5,44.4). Se puoi, usa il gruppo che hai trovato per Krol''dok: Eye of Mugg e Twilight Mementos richiedono prima questa quest consegnata.'
+  - id: rv082
+    k: T
+    en: '**Bring Me His Head** to Sergeant Riftan'
+    it: '**Bring Me His Head** a Sergeant Riftan'
+  - id: rv083
+    k: A
+    en: '**News to Farholde** and **Twilight Mementos** from Sergeant Riftan. Twilight Mementos is a Krol''dok quest (10,200 XP).'
+    it: '**News to Farholde** e **Twilight Mementos** da Sergeant Riftan. Twilight Mementos è una quest di Krol''dok (10.200 XP).'
+  - id: rv084
+    k: H
+    en: hearth to Farholde Keep
+    it: hearthstone per Farholde Keep
+  - id: rv085
+    k: T
+    en: '**High Stakes** to Bertrand Ironbrow @(63.4,80.6)'
+    it: '**High Stakes** a Bertrand Ironbrow @(63.4,80.6)'
+  - id: rv086
+    k: T
+    en: '**A Small Favor** and **News to Farholde**, to Ashe Amberhall @(66.7,81.1)'
+    it: '**A Small Favor** e **News to Farholde**, ad Ashe Amberhall @(66.7,81.1)'
+  - id: rv087
+    k: A
+    en: '**Tome of Twilight** from Ashe Amberhall, for Krol''dok (11,050 XP)'
+    it: '**Tome of Twilight** da Ashe Amberhall, per Krol''dok (11.050 XP)'
+  - id: rv088
+    k: T
+    en: '**Dying Wish** to Demar Brant @(66.7,81.0)'
+    it: '**Dying Wish** a Demar Brant @(66.7,81.0)'
+  - id: rv089
+    k: A
+    en: '**Delivering Closure** and **The Twilight Threat** from Demar Brant. The Twilight Threat comes only once An Unsettling Discovery, News to Farholde and A Small Favor are handed in. Both go to Stormwind.'
+    it: '**Delivering Closure** e **The Twilight Threat** da Demar Brant. The Twilight Threat arriva solo dopo aver consegnato An Unsettling Discovery, News to Farholde e A Small Favor. Vanno tutte e due a Stormwind.'
+  - id: rv090
+    k: A
+    en: '**Eye of Mugg** from Demar Brant, for Krol''dok (11,500 XP), if you handed in Bring Me His Head'
+    it: '**Eye of Mugg** da Demar Brant, per Krol''dok (11.500 XP), se hai consegnato Bring Me His Head'
+  - id: rv091
+    k: T
+    en: '**Something''s in the Water** to Sister Rowland, in the cathedral'
+    it: '**Something''s in the Water** a Sister Rowland, nella cattedrale'
+- title: 8 · Krol'dok Stronghold (44–45)
+  steps:
+  - id: rv092
+    k: G
+    en: ride north to the dungeon portal, in a small cave west of the fortress gates @(37.5,37.2). The meeting stone is on the hillside halfway between the gates and the cave @(39.0,39.0); the gates themselves stay closed.
+    it: cavalca a nord fino al portale del dungeon, in una piccola grotta a ovest delle porte della fortezza @(37.5,37.2). La meeting stone è sul pendio a metà strada tra le porte e la grotta @(39.0,39.0); le porte restano chiuse.
+  - id: rv093
+    k: D
+    en: '**Tome of Twilight**: kill Nar''gurk and take the Tome of Twilight'
+    it: '**Tome of Twilight**: uccidi Nar''gurk e prendi il Tome of Twilight'
+  - id: rv094
+    k: D
+    en: '**Eye of Mugg**: kill Overlord Mugg, the last boss, and take the Eye of Mugg'
+    it: '**Eye of Mugg**: uccidi Overlord Mugg, l''ultimo boss, e prendi l''Eye of Mugg'
+  - id: rv095
+    k: D
+    en: '**Vengeance of the Highborne**: kill Zalfan Moonshadow, who patrols near Nar''gurk, if you took the quest in Dalaran'
+    it: '**Vengeance of the Highborne**: uccidi Zalfan Moonshadow, che pattuglia vicino a Nar''gurk, se hai preso la quest a Dalaran'
+  - id: rv096
+    k: D
+    en: '**Twilight Mementos**: 8 Twilight Bangles from the Twilight''s Hammer cultists inside the stronghold'
+    it: '**Twilight Mementos**: 8 Twilight Bangle dai cultisti del Twilight''s Hammer dentro la fortezza'
+  - id: rv097
+    k: A
+    en: '**Krol''dok No More!** from Marcus Tilwell, a prisoner inside the stronghold'
+    it: '**Krol''dok No More!** da Marcus Tilwell, un prigioniero dentro la fortezza'
+  - id: rv098
+    k: D
+    en: '**Krol''dok No More!**: escort Marcus Tilwell out of the stronghold'
+    it: '**Krol''dok No More!**: scorta Marcus Tilwell fuori dalla fortezza'
+  - id: rv099
+    k: A
+    en: '**Krol''dok Moulding** from the Krol''dok Mould, which Tunk, the ogre blacksmith next to War Handler Ashka, drops about half the time. It''s group loot: one per run.'
+    it: '**Krol''dok Moulding** dalla Krol''dok Mould, che lascia Tunk, il fabbro ogre accanto a War Handler Ashka, circa una volta su due. È loot di gruppo: una per run.'
+  - k: N
+    en: 'The bosses, in order: Slavecrusher Grox, Twilight Commander Zarmok, War Handler Ashka (with Tunk), Nar''gurk, Bossman Toof, Overlord Mugg. Every boss drops a blue item.'
+    it: 'I boss, in ordine: Slavecrusher Grox, Twilight Commander Zarmok, War Handler Ashka (con Tunk), Nar''gurk, Bossman Toof, Overlord Mugg. Ogni boss lascia un oggetto blu.'
+  - id: rv100
+    k: T
+    en: '**Twilight Mementos** to Sergeant Riftan, south-west of the dungeon @(30.7,49.1)'
+    it: '**Twilight Mementos** a Sergeant Riftan, a sud-ovest del dungeon @(30.7,49.1)'
+  - id: rv101
+    k: A
+    en: '**Lingering Essence** from Sergeant Riftan, for Ashe Amberhall'
+    it: '**Lingering Essence** da Sergeant Riftan, per Ashe Amberhall'
+  - k: N
+    en: 'Krol''dok No More! ends with the escort. No source has recorded where it''s handed in yet: if it doesn''t complete on its own, look in your quest log for the NPC.'
+    it: 'Krol''dok No More! finisce con la scorta. Nessuna fonte ha ancora registrato dove si consegna: se non si completa da sola, guarda nel quest log a chi portarla.'
+  - id: rv103
+    k: G
+    en: ride back south-east to Farholde Keep
+    it: cavalca di nuovo verso sud-est fino a Farholde Keep
+  - id: rv104
+    k: T
+    en: '**Eye of Mugg** to Demar Brant'
+    it: '**Eye of Mugg** a Demar Brant'
+  - id: rv105
+    k: T
+    en: '**Tome of Twilight** and **Lingering Essence**, to Ashe Amberhall'
+    it: '**Tome of Twilight** e **Lingering Essence**, ad Ashe Amberhall'
+  - id: rv106
+    k: A
+    en: '**Curios of Curiosity** from Ashe Amberhall'
+    it: '**Curios of Curiosity** da Ashe Amberhall'
+  - id: rv107
+    k: T
+    en: '**Curios of Curiosity** to Melanie Sable, the enchanter @(66.2,83.4): pick the Curio-Adorned Necklace'
+    it: '**Curios of Curiosity** a Melanie Sable, l''incantatrice @(66.2,83.4): scegli il Curio-Adorned Necklace'
+  - id: rv108
+    k: T
+    en: '**Krol''dok Moulding** to Alphonse Dumas @(64.5,82.0), if the mould dropped'
+    it: '**Krol''dok Moulding** ad Alphonse Dumas @(64.5,82.0), se la forma è caduta'
+  - id: rv109
+    k: A
+    en: '**Key Ingredients** from Alphonse Dumas'
+    it: '**Key Ingredients** da Alphonse Dumas'
+  - id: rv110
+    k: T
+    en: '**Key Ingredients** to Alphonse Dumas: 4 Thick Leather and 12 Iron Bar, bought at the Auction House in Ironforge before you came (see the first chapter). You get the Krol''dok Compound Key: on later runs it opens a shortcut past several bosses to Overlord Mugg. You don''t need it for this run.'
+    it: '**Key Ingredients** ad Alphonse Dumas: 4 Thick Leather e 12 Iron Bar, comprati alla Auction House di Ironforge prima di venire (vedi il primo capitolo). Ricevi la Krol''dok Compound Key: nelle run successive apre una scorciatoia che salta diversi boss fino a Overlord Mugg. Per questa run non serve.'
+- title: 9 · Stormwind (45)
+  steps:
+  - id: rv111
+    k: G
+    en: fly from Farholde Keep to Stormwind
+    it: vola da Farholde Keep a Stormwind
+  - id: rv112
+    k: T
+    en: '**Delivering Closure** to Abigail Lawson, in Cathedral Square @(50.1,51.6|Stormwind City)'
+    it: '**Delivering Closure** ad Abigail Lawson, in Cathedral Square @(50.1,51.6|Stormwind City)'
+  - id: rv113
+    k: T
+    en: '**The Twilight Threat** to Highlord Bolvar Fordragon, in Stormwind Keep @(80.2,38.3|Stormwind City)'
+    it: '**The Twilight Threat** a Highlord Bolvar Fordragon, nella Stormwind Keep @(80.2,38.3|Stormwind City)'
+  - id: rv114
+    k: TR
+    class: [priest]
+    en: train your 42 and 44 ranks with the priest trainers in the Cathedral of Light
+    it: i rank del 42 e del 44 dai priest trainer nella Cathedral of Light
+  - id: rv115
+    k: TR
+    class: [warrior]
+    en: train your 42 and 44 ranks with Wu Shen @(80.5,59.9|Stormwind City)
+    it: i rank del 42 e del 44 da Wu Shen @(80.5,59.9|Stormwind City)
+  - id: rv116
+    k: TR
+    class: [hunter]
+    en: Serpent Sting (Rank 6), Multi-Shot (Rank 3) and Scorpid Sting (Rank 3) at 42, and Arcane Shot (Rank 6), Mongoose Bite (Rank 3), Explosive Trap (Rank 2) and Mend Pet (Rank 5) at 44, from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City)
+    it: Serpent Sting (Rank 6), Multi-Shot (Rank 3) e Scorpid Sting (Rank 3) al 42, e Arcane Shot (Rank 6), Mongoose Bite (Rank 3), Explosive Trap (Rank 2) e Mend Pet (Rank 5) al 44, da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City)
+  - id: rv117
+    k: TR
+    class: [rogue]
+    en: Slice and Dice (Rank 2), Vanish (Rank 2), Kick (Rank 3) and Ambush (Rank 4) at 42, and Instant Poison IV, Backstab (Rank 6) and Rupture (Rank 4) at 44, from Osborne the Night Man in Old Town @(77.4,65.3|Stormwind City)
+    it: Slice and Dice (Rank 2), Vanish (Rank 2), Kick (Rank 3) e Ambush (Rank 4) al 42, e Instant Poison IV, Backstab (Rank 6) e Rupture (Rank 4) al 44, da Osborne the Night Man a Old Town @(77.4,65.3|Stormwind City)
+  - id: rv118
+    k: TR
+    class: [druid]
+    en: Barkskin at 44 and your 42 and 44 ranks from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: Barkskin al 44 e i rank del 42 e del 44 da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - id: rv125
+    k: TR
+    class: [paladin]
+    en: Cleanse at 42; Hammer of Wrath at 44; plus your other 42 and 44 ranks, from Lord Grayson Shadowbreaker in the Cathedral of Light @(48.4,50.2|Stormwind City)
+    it: Cleanse al 42; Hammer of Wrath al 44; più gli altri rank del 42 e 44, da Lord Grayson Shadowbreaker nella Cathedral of Light @(48.4,50.2|Stormwind City)
+  - id: rv126
+    k: T
+    class: [paladin]
+    en: '**The Tome of Nobility** to Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City)'
+    it: '**The Tome of Nobility** a Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City)'
+  - id: rv127
+    k: A
+    class: [paladin]
+    en: 'the next **The Tome of Nobility** from Duthorian and hand it straight back: you learn Summon Warhorse'
+    it: 'la **The Tome of Nobility** successiva da Duthorian e riconsegnala subito: impari Summon Warhorse'
+  - id: rv124
+    k: TR
+    class: [warlock]
+    en: Death Coil at 42; plus your other 42 and 44 ranks, from Ursula Deline, in the cellar of the Slaughtered Lamb @(39.9,84.2|Stormwind City)
+    it: Death Coil al 42; più gli altri rank del 42 e 44, da Ursula Deline, nella cantina dello Slaughtered Lamb @(39.9,84.2|Stormwind City)
+  - id: rv122
+    k: TR
+    class: [mage]
+    en: your 42 and 44 ranks, from Jennea Cannon, at the top of the Wizard's Sanctum @(49.5,85.8|Stormwind City)
+    it: i rank del 42 e 44, da Jennea Cannon, in cima al Wizard's Sanctum @(49.5,85.8|Stormwind City)
+  - id: rv123
+    k: TR
+    class: [mage]
+    en: 'Portal: Stormwind from Larimaine Purdue @(50.4,86.0|Stormwind City)'
+    it: 'Portal: Stormwind da Larimaine Purdue @(50.4,86.0|Stormwind City)'
+  - id: rv119
+    k: G
+    class: [shaman]
+    en: 'Stormwind has no shaman trainer: take the Deeprun Tram to Ironforge'
+    it: 'Stormwind non ha un trainer da Shaman: prendi il Deeprun Tram per Ironforge'
+  - id: rv120
+    k: TR
+    class: [shaman]
+    en: Grace of Air Totem at 42 and your 44 ranks from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Grace of Air Totem al 42 e i rank del 44 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: rv121
+    k: G
+    class: [shaman]
+    en: take the Deeprun Tram back to Stormwind
+    it: riprendi il Deeprun Tram per tornare a Stormwind
+  - k: N
+    en: 'Keep Vengeance of the Highborne for Ranath Nightstride in Dalaran if you killed Zalfan Moonshadow: you pass Hillsbrad again later.'
+    it: 'Se hai ucciso Zalfan Moonshadow, tieni Vengeance of the Highborne per Ranath Nightstride a Dalaran: più avanti ripassi da Hillsbrad.'
+  - k: N
+    en: 'Level 45: next is Shen''dralas, south of Desolace (chapter *Shen''dralas*).'
+    it: 'Livello 45: la prossima tappa è Shen''dralas, a sud di Desolace (capitolo *Shen''dralas*).'

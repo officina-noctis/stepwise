@@ -1,0 +1,228 @@
+# dg-kroldok-stronghold: Krol'dok Stronghold
+# Format: guide/README.md
+
+title: Krol'dok Stronghold
+zone: The Riverglades
+levels: 40–47
+sections:
+- title: {en: 1 · Dalaran and Ironforge (37+), it: 1 · Dalaran e Ironforge (37+)}
+  steps:
+  - id: xks001
+    k: A
+    loc: out
+    en: '**Vengeance of the Highborne** from Ranath Nightstride, in the Dalaran inn @(17.8,66.0|Alterac Mountains)'
+    it: '**Vengeance of the Highborne** da Ranath Nightstride, nella locanda di Dalaran @(17.8,66.0|Alterac Mountains)'
+  - id: xks002
+    k: D
+    loc: out
+    en: buy 4 Thick Leather and 12 Iron Bar at the Ironforge Auction House. They're for Key Ingredients, after the run; no vendor in the Riverglades sells them.
+    it: compra 4 Thick Leather e 12 Iron Bar all'Auction House di Ironforge. Servono per Key Ingredients, dopo la run; nessun vendor delle Riverglades li vende.
+  - id: xks003
+    k: G
+    loc: out
+    en: fly to Farholde Keep in the Riverglades, or ride there from Lakeshire through Blackrock Pass
+    it: vola a Farholde Keep nelle Riverglades, o vai da Lakeshire attraverso il Blackrock Pass
+- title: {en: 2 · Farholde Keep and Sunnyglade (40+), it: 2 · Farholde Keep e Sunnyglade (40+)}
+  steps:
+  - id: xks004
+    k: A
+    loc: out
+    en: '**Curious Trinkets** and **Scraps of Knowledge** from Ashe Amberhall, in the keep at the east end @(66.7,81.1|The Riverglades)'
+    it: '**Curious Trinkets** e **Scraps of Knowledge** da Ashe Amberhall, nella fortezza all''estremità est @(66.7,81.1|The Riverglades)'
+  - id: xks005
+    k: D
+    loc: out
+    en: '**Curious Trinkets** and **Scraps of Knowledge**: 25 Twilight Charms and 5 Twilight Pages from the Twilight cultists in Sunnyglade, the farm town north of Terral''s Watch @(48.0,48.5|The Riverglades)'
+    it: '**Curious Trinkets** e **Scraps of Knowledge**: 25 Twilight Charm e 5 Twilight Page dai cultisti Twilight di Sunnyglade, il paese agricolo a nord di Terral''s Watch @(48.0,48.5|The Riverglades)'
+  - k: N
+    en: Chogg'Zac, an elite (41), walks Sunnyglade's western streets; Rog'mar, the Horde fort to the east, has level 55 guards.
+    it: Chogg'Zac, un elite (41), gira nelle strade ovest di Sunnyglade; Rog'mar, il forte Horde a est, ha guardie di livello 55.
+  - id: xks006
+    k: T
+    loc: out
+    en: '**Curious Trinkets** and **Scraps of Knowledge** to Ashe Amberhall @(66.7,81.1|The Riverglades)'
+    it: '**Curious Trinkets** e **Scraps of Knowledge** ad Ashe Amberhall @(66.7,81.1|The Riverglades)'
+  - id: xks007
+    k: A
+    loc: out
+    en: '**A Small Favor** from Ashe Amberhall'
+    it: '**A Small Favor** da Ashe Amberhall'
+  - id: xks008
+    k: A
+    loc: out
+    en: '**The Western Front** from Demar Brant, beside her @(66.7,81.0|The Riverglades)'
+    it: '**The Western Front** da Demar Brant, accanto a lei @(66.7,81.0|The Riverglades)'
+- title: {en: 3 · The Western Front (44+), it: 3 · Il Western Front (44+)}
+  steps:
+  - id: xks009
+    k: T
+    loc: out
+    en: '**The Western Front** to Sergeant Riftan, at his small camp up the long valley below Twilight''s Shroud @(30.7,49.1|The Riverglades)'
+    it: '**The Western Front** al Sergeant Riftan, nel suo piccolo campo su per la lunga valle sotto Twilight''s Shroud @(30.7,49.1|The Riverglades)'
+  - id: xks010
+    k: A
+    loc: out
+    en: '**No Soldier Left Behind** and **Carving a Path** from Sergeant Riftan'
+    it: '**No Soldier Left Behind** e **Carving a Path** dal Sergeant Riftan'
+  - id: xks011
+    k: D
+    loc: out
+    en: '**Carving a Path**: 8 Twilight Fanatics, 8 Twilight Corrupters and 8 Twilight Champions in the camps north and west of Riftan @(28.5,43.5|The Riverglades)'
+    it: '**Carving a Path**: 8 Twilight Fanatic, 8 Twilight Corrupter e 8 Twilight Champion nei campi a nord e a ovest di Riftan @(28.5,43.5|The Riverglades)'
+  - id: xks012
+    k: D
+    loc: out
+    en: '**No Soldier Left Behind**: free 5 captive Farholde Scouts in the same camps @(29.0,41.8|The Riverglades)'
+    it: '**No Soldier Left Behind**: libera 5 Farholde Scout prigionieri negli stessi campi @(29.0,41.8|The Riverglades)'
+  - id: xks013
+    k: D
+    loc: out
+    en: '**A Small Favor**: at the conduit, summon a Twilight Thrall, weaken it and capture it with Amberhall''s Soulstone @(26.6,47.7|The Riverglades)'
+    it: '**A Small Favor**: al condotto evoca un Twilight Thrall, indeboliscilo e catturalo con l''Amberhall''s Soulstone @(26.6,47.7|The Riverglades)'
+  - id: xks014
+    k: T
+    loc: out
+    en: '**No Soldier Left Behind** and **Carving a Path** to Sergeant Riftan @(30.7,49.1|The Riverglades)'
+    it: '**No Soldier Left Behind** e **Carving a Path** al Sergeant Riftan @(30.7,49.1|The Riverglades)'
+  - id: xks015
+    k: A
+    loc: out
+    en: '**Bring Me His Head** from Sergeant Riftan'
+    it: '**Bring Me His Head** dal Sergeant Riftan'
+  - id: xks016
+    k: D
+    loc: out
+    en: '**Bring Me His Head**: Kilgar''s Head, with your group: Overlord Kilgar holds the fortress at the head of the valley, with Enforcers around him @(26.5,44.4|The Riverglades)'
+    it: '**Bring Me His Head**: la Kilgar''s Head, con il gruppo: Overlord Kilgar tiene la fortezza in cima alla valle, con gli Enforcer intorno @(26.5,44.4|The Riverglades)'
+  - id: xks017
+    k: T
+    loc: out
+    en: '**Bring Me His Head** to Sergeant Riftan'
+    it: '**Bring Me His Head** al Sergeant Riftan'
+  - id: xks018
+    k: A
+    loc: out
+    en: '**Twilight Mementos** and **News to Farholde** from Sergeant Riftan'
+    it: '**Twilight Mementos** e **News to Farholde** dal Sergeant Riftan'
+  - id: xks019
+    k: G
+    loc: out
+    en: back east to Farholde Keep
+    it: torna a est a Farholde Keep
+  - id: xks020
+    k: T
+    loc: out
+    en: '**A Small Favor** and **News to Farholde** to Ashe Amberhall @(66.7,81.1|The Riverglades)'
+    it: '**A Small Favor** e **News to Farholde** ad Ashe Amberhall @(66.7,81.1|The Riverglades)'
+  - id: xks021
+    k: A
+    loc: out
+    en: '**Tome of Twilight** from Ashe Amberhall'
+    it: '**Tome of Twilight** da Ashe Amberhall'
+  - id: xks022
+    k: A
+    loc: out
+    en: '**Eye of Mugg** from Demar Brant @(66.7,81.0|The Riverglades)'
+    it: '**Eye of Mugg** da Demar Brant @(66.7,81.0|The Riverglades)'
+  - id: xks023
+    k: G
+    loc: out
+    en: north to the dungeon portal, in a small cave west of the fortress gates. The meeting stone is on the hillside between the gates and the cave. @(37.5,37.2|The Riverglades)
+    it: a nord fino al portale, in una piccola grotta a ovest dei cancelli della fortezza. La meeting stone è sul pendio tra i cancelli e la grotta. @(37.5,37.2|The Riverglades)
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xks024
+    k: D
+    loc: in
+    en: '**Tome of Twilight**: kill Nar''gurk and take the Tome of Twilight'
+    it: '**Tome of Twilight**: uccidi Nar''gurk e prendi il Tome of Twilight'
+  - id: xks025
+    k: D
+    loc: in
+    en: '**Vengeance of the Highborne**: kill Zalfan Moonshadow, who patrols near Nar''gurk'
+    it: '**Vengeance of the Highborne**: uccidi Zalfan Moonshadow, che gira vicino a Nar''gurk'
+  - id: xks026
+    k: D
+    loc: in
+    en: '**Twilight Mementos**: 8 Twilight Bangles from the Twilight''s Hammer cultists inside'
+    it: '**Twilight Mementos**: 8 Twilight Bangle dai cultisti del Twilight''s Hammer dentro'
+  - id: xks027
+    k: A
+    loc: in
+    en: '**Krol''dok No More!** from Marcus Tilwell, a prisoner inside the stronghold'
+    it: '**Krol''dok No More!** da Marcus Tilwell, un prigioniero dentro la fortezza'
+  - id: xks028
+    k: D
+    loc: in
+    en: '**Krol''dok No More!**: escort Marcus Tilwell out'
+    it: '**Krol''dok No More!**: scorta Marcus Tilwell fuori'
+  - id: xks029
+    k: A
+    loc: in
+    en: '**Krol''dok Moulding** from the Krol''dok Mould that Tunk, the ogre blacksmith next to War Handler Ashka, drops about half the time. One per run.'
+    it: '**Krol''dok Moulding** dal Krol''dok Mould che lascia circa la metà delle volte Tunk, il fabbro ogre accanto al War Handler Ashka. Uno per run.'
+  - id: xks030
+    k: D
+    loc: in
+    en: '**Eye of Mugg**: kill Overlord Mugg, the last boss, for the Eye of Mugg'
+    it: '**Eye of Mugg**: uccidi Overlord Mugg, l''ultimo boss, per l''Eye of Mugg'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xks031
+    k: T
+    loc: out
+    en: '**Twilight Mementos** to Sergeant Riftan, south-west of the dungeon @(30.7,49.1|The Riverglades)'
+    it: '**Twilight Mementos** al Sergeant Riftan, a sud-ovest del dungeon @(30.7,49.1|The Riverglades)'
+  - id: xks032
+    k: A
+    loc: out
+    en: '**Lingering Essence** from Sergeant Riftan'
+    it: '**Lingering Essence** dal Sergeant Riftan'
+  - id: xks033
+    k: G
+    loc: out
+    en: east to Farholde Keep
+    it: a est fino a Farholde Keep
+  - id: xks034
+    k: T
+    loc: out
+    en: '**Eye of Mugg** to Demar Brant @(66.7,81.0|The Riverglades)'
+    it: '**Eye of Mugg** a Demar Brant @(66.7,81.0|The Riverglades)'
+  - id: xks035
+    k: T
+    loc: out
+    en: '**Tome of Twilight** and **Lingering Essence** to Ashe Amberhall @(66.7,81.1|The Riverglades)'
+    it: '**Tome of Twilight** e **Lingering Essence** ad Ashe Amberhall @(66.7,81.1|The Riverglades)'
+  - id: xks036
+    k: A
+    loc: out
+    en: '**Curios of Curiosity** from Ashe Amberhall'
+    it: '**Curios of Curiosity** da Ashe Amberhall'
+  - id: xks037
+    k: T
+    loc: out
+    en: '**Curios of Curiosity** to Melanie Sable, the enchanter @(66.2,83.4|The Riverglades)'
+    it: '**Curios of Curiosity** a Melanie Sable, l''incantatrice @(66.2,83.4|The Riverglades)'
+  - id: xks038
+    k: T
+    loc: out
+    en: '**Krol''dok Moulding** to Alphonse Dumas, if the mould dropped @(64.5,82.0|The Riverglades)'
+    it: '**Krol''dok Moulding** ad Alphonse Dumas, se lo stampo è caduto @(64.5,82.0|The Riverglades)'
+  - id: xks039
+    k: A
+    loc: out
+    en: '**Key Ingredients** from Alphonse Dumas'
+    it: '**Key Ingredients** da Alphonse Dumas'
+  - id: xks040
+    k: T
+    loc: out
+    en: '**Key Ingredients** to Alphonse Dumas, with the 4 Thick Leather and 12 Iron Bar. You get the Krol''dok Compound Key, a shortcut for later runs.'
+    it: '**Key Ingredients** ad Alphonse Dumas, con i 4 Thick Leather e i 12 Iron Bar. Ricevi la Krol''dok Compound Key, una scorciatoia per le run successive.'
+  - k: N
+    en: Krol'dok No More! ends with the escort; no source has recorded its turn-in yet. If it doesn't complete on its own, check your quest log for the NPC.
+    it: Krol'dok No More! finisce con la scorta; nessuna fonte ha ancora registrato la consegna. Se non si completa da sola, guarda l'NPC nel quest log.
+  - id: xks041
+    k: T
+    loc: out
+    en: '**Vengeance of the Highborne** to Ranath Nightstride, on your next visit to Dalaran @(17.8,66.0|Alterac Mountains)'
+    it: '**Vengeance of the Highborne** a Ranath Nightstride, alla prossima visita a Dalaran @(17.8,66.0|Alterac Mountains)'

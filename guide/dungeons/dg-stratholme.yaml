@@ -1,0 +1,242 @@
+# dg-stratholme: Stratholme
+# Format: guide/README.md
+
+title: Stratholme
+zone: Eastern Plaguelands
+levels: 58–60
+sections:
+- title: 1 · Light's Hope Chapel (55+)
+  steps:
+  - id: xsr001
+    k: A
+    loc: out
+    en: '**The Archivist** from Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+    it: '**The Archivist** dal Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+  - id: xsr002
+    k: A
+    loc: out
+    en: '**The Flesh Does Not Lie** from Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+    it: '**The Flesh Does Not Lie** da Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+  - id: xsr003
+    k: A
+    loc: out
+    en: '**Houses of the Holy** from Leonid Barthalomew the Revered @(71.9,48.3|Eastern Plaguelands)'
+    it: '**Houses of the Holy** da Leonid Barthalomew the Revered @(71.9,48.3|Eastern Plaguelands)'
+  - id: xsr004
+    k: A
+    loc: out
+    en: '**The Great Ezra Grimm** from Smokey LaRue @(70.9,48.4|Eastern Plaguelands)'
+    it: '**The Great Ezra Grimm** da Smokey LaRue @(70.9,48.4|Eastern Plaguelands)'
+  - id: xsr005
+    k: A
+    loc: out
+    en: '**The Restless Souls** from Caretaker Alen, by the graves south of the chapel, if you don''t have it from the main route @(69.9,53.7|Eastern Plaguelands)'
+    it: '**The Restless Souls** dal Caretaker Alen, vicino alle tombe a sud della cappella, se non ce l''hai dal percorso principale @(69.9,53.7|Eastern Plaguelands)'
+  - id: xsr006
+    k: G
+    loc: out
+    en: ride west along the northern road to Terrordale
+    it: a ovest lungo la strada del nord fino a Terrordale
+  - id: xsr007
+    k: T
+    loc: out
+    en: '**The Restless Souls** to Egan, by Augustus'' hut @(11.4,26.6|Eastern Plaguelands)'
+    it: '**The Restless Souls** a Egan, vicino alla capanna di Augustus @(11.4,26.6|Eastern Plaguelands)'
+  - id: xsr008
+    k: A
+    loc: out
+    en: the next **The Restless Souls** from Egan
+    it: la **The Restless Souls** successiva da Egan
+- title:
+    en: 2 · Tirion's chain (only with a group, or on the Scholomance trip)
+    it: 2 · La catena di Tirion (solo con un gruppo, o nel viaggio per Scholomance)
+    _flow: false
+  steps:
+  - id: xsr009
+    k: A
+    loc: out
+    en: '**Of Forgotten Memories** from Tirion Fordring, in his hut by the river @(5.2,35.6|Eastern Plaguelands)'
+    it: '**Of Forgotten Memories** da Tirion Fordring, nella sua capanna sul fiume @(5.2,35.6|Eastern Plaguelands)'
+  - id: xsr010
+    k: D
+    loc: out
+    en: '**Of Forgotten Memories**: at Tirion''s grave in the Undercroft, Mercutio Filthgorger (elite) and three Crypt Robbers come out: kill them for Taelan''s Hammer @(23.9,74.2|Eastern Plaguelands)'
+    it: '**Of Forgotten Memories**: alla tomba di Tirion nell''Undercroft escono Mercutio Filthgorger (elite) e tre Crypt Robber: uccidili per il Taelan''s Hammer @(23.9,74.2|Eastern Plaguelands)'
+  - id: xsr011
+    k: T
+    loc: out
+    en: '**Of Forgotten Memories** to Tirion Fordring'
+    it: '**Of Forgotten Memories** a Tirion Fordring'
+  - id: xsr012
+    k: A
+    loc: out
+    en: '**Of Lost Honor** from Tirion Fordring'
+    it: '**Of Lost Honor** da Tirion Fordring'
+  - id: xsr013
+    k: D
+    loc: out
+    en: '**Of Lost Honor**: the Symbol of Lost Honor, in the pond at Northdale @(62.5,26.8|Eastern Plaguelands)'
+    it: '**Of Lost Honor**: il Symbol of Lost Honor, nello stagno di Northdale @(62.5,26.8|Eastern Plaguelands)'
+  - id: xsr014
+    k: T
+    loc: out
+    en: '**Of Lost Honor** to Tirion Fordring'
+    it: '**Of Lost Honor** a Tirion Fordring'
+  - id: xsr015
+    k: A
+    loc: out
+    en: '**Of Love and Family** from Tirion Fordring'
+    it: '**Of Love and Family** da Tirion Fordring'
+  - id: xsr016
+    k: T
+    loc: out
+    en: '**Of Love and Family** to Artist Renfray, at Caer Darrow next to Scholomance @(65.8,75.4|Western Plaguelands)'
+    it: '**Of Love and Family** all''Artist Renfray, a Caer Darrow accanto a Scholomance @(65.8,75.4|Western Plaguelands)'
+  - id: xsr017
+    k: A
+    loc: out
+    en: the next **Of Love and Family** from Artist Renfray
+    it: la **Of Love and Family** successiva dall'Artist Renfray
+  - id: xsr018
+    k: G
+    loc: out
+    en: 'north to Stratholme, at the north edge of the Eastern Plaguelands: the main gate for the living side, the service gate around the back for the undead side'
+    it: 'a nord fino a Stratholme, al bordo nord delle Eastern Plaguelands: il cancello principale per il lato vivo, quello di servizio sul retro per il lato non morto'
+- title: {en: 3 · Main gate (living side), it: 3 · Cancello principale (lato vivo)}
+  steps:
+  - id: xsr019
+    k: D
+    loc: in
+    en: '**The Great Ezra Grimm**: Grimm''s Premium Tobacco from Ezra Grimm, in front of the shop at the dead end past the entrance'
+    it: '**The Great Ezra Grimm**: il Grimm''s Premium Tobacco da Ezra Grimm, davanti al negozio nel vicolo cieco oltre l''ingresso'
+  - id: xsr020
+    k: D
+    loc: in
+    en: '**The Restless Souls**: use Egan''s Blaster on 15 Ghostly or Spectral Citizens; don''t kill them, the blaster frees them'
+    it: '**The Restless Souls**: usa l''Egan''s Blaster su 15 Ghostly o Spectral Citizen; non ucciderli, il blaster li libera'
+  - id: xsr021
+    k: D
+    loc: in
+    en: '**The Flesh Does Not Lie**: 10 Plagued Flesh Samples from the undead (not skeletons)'
+    it: '**The Flesh Does Not Lie**: 10 Plagued Flesh Sample dai non morti (non dagli scheletri)'
+  - id: xsr022
+    k: D
+    loc: in
+    en: '**Houses of the Holy**: 5 Stratholme Holy Water from the Supply Crates along the streets. Some are trapped and release Plagued Insects.'
+    it: '**Houses of the Holy**: 5 Stratholme Holy Water dalle Supply Crate lungo le strade. Alcune sono trappole e liberano Plagued Insect.'
+  - id: xsr023
+    k: A
+    loc: in
+    en: '**The Medallion of Faith** from Malor''s Strongbox, in Malor the Zealous''s room in the Scarlet Bastion'
+    it: '**The Medallion of Faith** dal Malor''s Strongbox, nella stanza di Malor the Zealous nello Scarlet Bastion'
+  - id: xsr024
+    k: D
+    loc: in
+    en: '**The Archivist**: kill Archivist Galford and burn the Scarlet Archive'
+    it: '**The Archivist**: uccidi l''Archivist Galford e brucia lo Scarlet Archive'
+  - id: xsr025
+    k: D
+    loc: in
+    en: '**Of Love and Family**: the painting, from the Unfinished Painting in Galford''s room'
+    it: '**Of Love and Family**: il quadro, dall''Unfinished Painting nella stanza di Galford'
+  - k: N
+    en: Leave Grand Crusader Dathrophan alive on this run. His Balnazzar head only starts The Truth Comes Crashing Down once The Archivist is handed in, so kill him on a later living-side run.
+    it: In questa run lascia vivo il Grand Crusader Dathrophan. La testa di Balnazzar avvia The Truth Comes Crashing Down solo dopo la consegna di The Archivist, quindi uccidilo in una run successiva del lato vivo.
+- title: {en: 4 · Between the two runs, it: 4 · Tra le due run}
+  steps:
+  - id: xsr033
+    k: T
+    loc: out
+    en: '**The Archivist** to Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+    it: '**The Archivist** al Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+  - id: xsr035
+    k: T
+    loc: out
+    en: '**The Flesh Does Not Lie** to Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+    it: '**The Flesh Does Not Lie** a Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+  - id: xsr036
+    k: A
+    loc: out
+    en: '**The Active Agent** from Betina Bigglezink'
+    it: '**The Active Agent** da Betina Bigglezink'
+  - id: xsr037
+    k: T
+    loc: out
+    en: '**Houses of the Holy** to Leonid Barthalomew the Revered @(71.9,48.3|Eastern Plaguelands)'
+    it: '**Houses of the Holy** a Leonid Barthalomew the Revered @(71.9,48.3|Eastern Plaguelands)'
+  - id: xsr038
+    k: T
+    loc: out
+    en: '**The Great Ezra Grimm** to Smokey LaRue @(70.9,48.4|Eastern Plaguelands)'
+    it: '**The Great Ezra Grimm** a Smokey LaRue @(70.9,48.4|Eastern Plaguelands)'
+  - id: xsr040
+    k: G
+    loc: out
+    en: back north to Stratholme, round the back to the service gate
+    it: di nuovo a nord a Stratholme, sul retro fino al cancello di servizio
+- title: {en: 5 · Service gate (undead side), it: 5 · Cancello di servizio (lato non morto)}
+  steps:
+  - id: xsr027
+    k: T
+    loc: in
+    en: '**The Medallion of Faith** to Aurius, in the chapel just inside the undead side'
+    it: '**The Medallion of Faith** ad Aurius, nella cappella appena dentro il lato non morto'
+  - id: xsr028
+    k: A
+    loc: in
+    en: '**Aurius'' Reckoning** from Aurius: he joins the fight against Baron Rivendare'
+    it: '**Aurius'' Reckoning** da Aurius: si unisce allo scontro con il Baron Rivendare'
+  - id: xsr029
+    k: D
+    loc: in
+    en: '**The Active Agent**: the Scourge Data box, in one of the three ziggurats'
+    it: '**The Active Agent**: la cassetta Scourge Data, in uno dei tre ziggurat'
+  - id: xsr039
+    k: T
+    loc: in
+    en: '**Aurius'' Reckoning** to Aurius, after Rivendare'
+    it: '**Aurius'' Reckoning** ad Aurius, dopo Rivendare'
+- title: {en: 6 · After the runs, it: 6 · Dopo le run}
+  steps:
+  - id: xsr042
+    k: T
+    loc: out
+    en: '**The Active Agent** to Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+    it: '**The Active Agent** a Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
+  - id: xsr031
+    k: T
+    loc: out
+    en: '**The Restless Souls** to Egan @(11.4,26.6|Eastern Plaguelands)'
+    it: '**The Restless Souls** a Egan @(11.4,26.6|Eastern Plaguelands)'
+  - id: xsr032
+    k: T
+    loc: out
+    en: '**Of Love and Family** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+    it: '**Of Love and Family** a Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+- title: {en: '7 · Later runs: the Duke''s chain', it: '7 · Run successive: la catena del Duke'}
+  steps:
+  - id: xsr026
+    k: A
+    loc: in
+    en: '**The Truth Comes Crashing Down**: on a living-side run, fight Grand Crusader Dathrophan until he turns into Balnazzar, kill him and right-click the Head of Balnazzar'
+    it: '**The Truth Comes Crashing Down**: in una run del lato vivo, combatti il Grand Crusader Dathrophan finché non diventa Balnazzar, uccidilo e clic destro sulla Head of Balnazzar'
+  - id: xsr043
+    k: T
+    loc: out
+    en: '**The Truth Comes Crashing Down** to Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+    it: '**The Truth Comes Crashing Down** al Duke Nicholas Zverenhoff @(71.6,50.1|Eastern Plaguelands)'
+  - id: xsr034
+    k: A
+    loc: out
+    en: '**Above and Beyond** from Duke Nicholas Zverenhoff'
+    it: '**Above and Beyond** dal Duke Nicholas Zverenhoff'
+  - id: xsr030
+    k: D
+    loc: in
+    en: '**Above and Beyond**: the Head of Baron Rivendare, on an undead-side run'
+    it: '**Above and Beyond**: la Head of Baron Rivendare, in una run del lato non morto'
+  - id: xsr041
+    k: T
+    loc: out
+    en: '**Above and Beyond** to Duke Nicholas Zverenhoff'
+    it: '**Above and Beyond** al Duke Nicholas Zverenhoff'

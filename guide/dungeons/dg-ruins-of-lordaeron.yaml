@@ -1,0 +1,96 @@
+# dg-ruins-of-lordaeron: Ruins of Lordaeron
+# Format: guide/README.md
+
+title: Ruins of Lordaeron
+zone: Tirisfal Glades
+levels: 15–22
+sections:
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+)}
+  steps:
+  - id: xrl001
+    k: G
+    loc: out
+    en: take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop
+    it: prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata
+  - id: xrl002
+    k: G
+    loc: out
+    en: from Southshore, follow the road west into Silverpine Forest, then north into Tirisfal Glades, to the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.
+    it: da Southshore segui la strada verso ovest fino a Silverpine Forest, poi a nord fino a Tirisfal Glades, alla città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.
+  - k: N
+    en: 'Hearth to Stormwind or Ironforge before you leave, if you can: the turn-ins are all there and in Darkshire.'
+    it: 'Se puoi, imposta la hearthstone a Stormwind o Ironforge prima di partire: le consegne sono tutte lì e a Darkshire.'
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: xrl003
+    k: A
+    loc: in
+    en: '**Abominable Creatures** from Captain Truman: turn left as you enter'
+    it: '**Abominable Creatures** da Captain Truman: gira a sinistra appena entri'
+  - id: xrl005
+    k: A
+    loc: in
+    en: '**Bloodied Insignia**: right-click the first Bloodied Insignia the undead drop'
+    it: '**Bloodied Insignia**: clic destro sulla prima Bloodied Insignia che lasciano i non morti'
+  - id: xrl004
+    k: D
+    loc: in
+    en: '**Bloodied Insignia**: 10 Bloodied Insignias from the undead, all through the dungeon'
+    it: '**Bloodied Insignia**: 10 Bloodied Insignia dai non morti, in tutto il dungeon'
+  - id: xrl006
+    k: D
+    loc: in
+    en: '**Abominable Creatures**: loot the **Head of the Baron** from The Baron, the second boss'
+    it: '**Abominable Creatures**: prendi la **Head of the Baron** da The Baron, il secondo boss'
+  - id: xrl007
+    k: A
+    loc: in
+    en: '**Remember That I Love You** from the Crumpled Paper beside Edward Heartweaver''s body, in the graveyard area'
+    it: '**Remember That I Love You** dal Crumpled Paper accanto al corpo di Edward Heartweaver, nella zona del cimitero'
+  - id: xrl008
+    k: A
+    loc: in
+    en: '**Crest of Lordaeron**: look for the Crest on the walls. It spawns at one of five spots: in the crypt to the right of the fountain (opening the door wakes a Banshee), in the tower to the right of Bjork''s patrol, on the wall behind Bjork, at the top of the tower left of the spiders, or at the top of the tower after The Abandoned.'
+    it: '**Crest of Lordaeron**: cerca il Crest sui muri. Compare in uno di cinque punti: nella cripta a destra della fontana (aprendo la porta si sveglia una Banshee), nella torre a destra del giro di Bjork, sul muro dietro Bjork, in cima alla torre a sinistra dei ragni, o in cima alla torre dopo The Abandoned.'
+  - id: xrl009
+    k: T
+    loc: in
+    en: '**Abominable Creatures** to Captain Truman, on your way out'
+    it: '**Abominable Creatures** a Captain Truman, uscendo'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: xrl010
+    k: H
+    loc: out
+    en: hearth to Stormwind or Ironforge, and take the tram to Stormwind if needed
+    it: hearthstone per Stormwind o Ironforge, e il tram per Stormwind se serve
+  - id: xrl011
+    k: T
+    loc: out
+    en: '**Remember That I Love You** to Orphan Matron Nightingale, in Cathedral Square @(56.3,54.0|Stormwind City)'
+    it: '**Remember That I Love You** a Orphan Matron Nightingale, in Cathedral Square @(56.3,54.0|Stormwind City)'
+  - id: xrl012
+    k: A
+    loc: out
+    en: the next **Remember That I Love You** from Orphan Matron Nightingale
+    it: la **Remember That I Love You** successiva da Orphan Matron Nightingale
+  - id: xrl013
+    k: T
+    loc: out
+    en: '**Bloodied Insignia** to General Marcus Jonathan @(69.2,82.7|Stormwind City)'
+    it: '**Bloodied Insignia** al General Marcus Jonathan @(69.2,82.7|Stormwind City)'
+  - id: xrl014
+    k: T
+    loc: out
+    en: '**Crest of Lordaeron** to Lady Dena Kennedy, in the library wing of Stormwind Keep @(68.0,28.9|Stormwind City)'
+    it: '**Crest of Lordaeron** a Lady Dena Kennedy, nell''ala della biblioteca di Stormwind Keep @(68.0,28.9|Stormwind City)'
+  - id: xrl015
+    k: G
+    loc: out
+    en: fly from Stormwind to Darkshire
+    it: vola da Stormwind a Darkshire
+  - id: xrl016
+    k: T
+    loc: out
+    en: the next **Remember That I Love You** to Avette Fellwood, the bowyer @(73.0,44.4|Duskwood)
+    it: la **Remember That I Love You** successiva ad Avette Fellwood, la costruttrice di archi @(73.0,44.4|Duskwood)

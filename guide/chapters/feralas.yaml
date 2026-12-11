@@ -1,0 +1,281 @@
+# feralas: Feralas · Feathermoon Stronghold
+# Format: guide/README.md
+
+title: Feralas · Feathermoon Stronghold
+zone: Feralas
+levels: 45–46
+sections:
+- title: 1 · Feathermoon Stronghold (45)
+  steps:
+  - id: fe001
+    k: G
+    en: ride back north through the Valley of Bones, west along Desolace's southern edge and south on the road into Feralas, to the dock on the Forgotten Coast @(43.3,42.7). Take the boat across to Sardor Isle.
+    it: torna a nord per la Valley of Bones, a ovest lungo il margine sud di Desolace e poi a sud sulla strada per Feralas, fino al molo sulla Forgotten Coast @(43.3,42.7). Prendi la barca per Sardor Isle.
+  - id: fe002
+    k: D
+    en: learn the Feathermoon Stronghold flight path from Fyldren Moonfeather @(30.2,43.2)
+    it: impara il flight path di Feathermoon Stronghold da Fyldren Moonfeather @(30.2,43.2)
+  - id: fe003
+    k: A
+    en: '**The Mark of Quality** from Pratt McGrubben, beside the flight master @(30.6,42.7)'
+    it: '**The Mark of Quality** da Pratt McGrubben, accanto al flight master @(30.6,42.7)'
+  - id: fe004
+    k: H
+    en: set your hearthstone with Innkeeper Shyria, at the inn @(31.0,43.5)
+    it: imposta la hearthstone da Innkeeper Shyria, alla inn @(31.0,43.5)
+  - id: fe005
+    k: A
+    en: '**The Ruins of Solarsal** from Shandris Feathermoon @(30.3,46.2)'
+    it: '**The Ruins of Solarsal** da Shandris Feathermoon @(30.3,46.2)'
+  - id: fe006
+    k: A
+    en: '**The Missing Courier** from Latronicus Moonspear, beside her @(30.4,46.2)'
+    it: '**The Missing Courier** da Latronicus Moonspear, accanto a lei @(30.4,46.2)'
+  - id: fe007
+    k: T
+    en: '**The Missing Courier** to Ginro Hearthkindle, upstairs in his building @(31.9,45.1)'
+    it: '**The Missing Courier** a Ginro Hearthkindle, al piano di sopra del suo edificio @(31.9,45.1)'
+  - id: fe008
+    k: A
+    en: the next **The Missing Courier** from Ginro Hearthkindle
+    it: la successiva **The Missing Courier** da Ginro Hearthkindle
+  - id: fe009
+    k: A
+    en: '**The High Wilderness** from Angelas Moonbreeze, beside Ginro''s building @(31.8,45.6)'
+    it: '**The High Wilderness** da Angelas Moonbreeze, accanto all''edificio di Ginro @(31.8,45.6)'
+  - id: fe010
+    k: A
+    en: '**In Search of Knowledge** from Troyas Moonbreeze, next to her @(31.8,45.5). It goes to Rut''theran Village: take it only if you''ll do the Darnassus trip at the end of *Tanaris*.'
+    it: '**In Search of Knowledge** da Troyas Moonbreeze, vicino a lei @(31.8,45.5). Va a Rut''theran Village: prendila solo se farai il viaggio a Darnassus alla fine di *Tanaris*.'
+- title: {en: 2 · The Ruins of Solarsal (45), it: 2 · Le Ruins of Solarsal (45)}
+  steps:
+  - id: fe011
+    k: T
+    en: '**The Ruins of Solarsal** at the Solarsal Gazebo, among the naga ruins at the south of the island @(26.3,52.3)'
+    it: '**The Ruins of Solarsal** al Solarsal Gazebo, tra le rovine dei naga a sud dell''isola @(26.3,52.3)'
+  - id: fe012
+    k: A
+    en: '**Return to Feathermoon Stronghold** from the gazebo'
+    it: '**Return to Feathermoon Stronghold** dal gazebo'
+  - id: fe013
+    k: T
+    en: '**Return to Feathermoon Stronghold** to Shandris Feathermoon'
+    it: '**Return to Feathermoon Stronghold** a Shandris Feathermoon'
+  - id: fe014
+    k: A
+    en: '**Against the Hatecrest** from Shandris Feathermoon'
+    it: '**Against the Hatecrest** da Shandris Feathermoon'
+  - id: fe015
+    k: T
+    en: '**Against the Hatecrest** to Latronicus Moonspear'
+    it: '**Against the Hatecrest** a Latronicus Moonspear'
+  - id: fe016
+    k: A
+    en: the next **Against the Hatecrest** from Latronicus Moonspear
+    it: la successiva **Against the Hatecrest** da Latronicus Moonspear
+  - id: fe017
+    k: D
+    en: '**Against the Hatecrest**: 10 Hatecrest Naga Scales from the naga in the Ruins of Solarsal @(28.0,53.3)'
+    it: '**Against the Hatecrest**: 10 Hatecrest Naga Scale dai naga delle Ruins of Solarsal @(28.0,53.3)'
+  - id: fe018
+    k: T
+    en: '**Against the Hatecrest** to Latronicus Moonspear'
+    it: '**Against the Hatecrest** a Latronicus Moonspear'
+  - id: fe019
+    k: A
+    en: '**Against Lord Shalzaru** from Latronicus Moonspear. Lord Shalzaru waits on the Isle of Dread: do it at the end of the mainland loop.'
+    it: '**Against Lord Shalzaru** da Latronicus Moonspear. Lord Shalzaru è sull''Isle of Dread: fallo alla fine del giro sulla terraferma.'
+- title:
+    en: '3 · The mainland: the courier, the ogres and the yetis (45–46)'
+    it: '3 · La terraferma: il corriere, gli ogre e gli yeti (45–46)'
+    _flow: false
+  steps:
+  - id: fe020
+    k: G
+    en: take the boat back to the Forgotten Coast, from the island's dock @(31.0,39.8)
+    it: prendi la barca per tornare sulla Forgotten Coast, dal molo dell'isola @(31.0,39.8)
+  - id: fe021
+    k: T
+    en: '**The Missing Courier** at the Wrecked Row Boat, on the beach south along the shore @(45.4,65.0)'
+    it: '**The Missing Courier** al Wrecked Row Boat, sulla spiaggia più a sud lungo la costa @(45.4,65.0)'
+  - id: fe022
+    k: A
+    en: '**Boat Wreckage** from the Wrecked Row Boat'
+    it: '**Boat Wreckage** dal Wrecked Row Boat'
+  - id: fe023
+    k: D
+    en: '**The High Wilderness**: 8 Gordunni Shaman, 8 Gordunni Brutes and 8 Gordunni Warlocks at the ogre camp in the hills south-east of the yeti valley @(61.0,56.0), and on the slopes south of it @(60.0,67.8). Take the Brutes on the slopes first.'
+    it: '**The High Wilderness**: 8 Gordunni Shaman, 8 Gordunni Brute e 8 Gordunni Warlock al campo degli ogre sulle colline a sud-est della valle degli yeti @(61.0,56.0), e sui pendii a sud @(60.0,67.8). Prendi prima i Brute sui pendii.'
+  - id: fe024
+    k: D
+    en: '**The Mark of Quality**: 10 Thick Yeti Hides from the Feral Scar yetis in the valley to the north-west @(52.4,58.1). Bloodroar the Stalker (48) prowls the middle of the valley.'
+    it: '**The Mark of Quality**: 10 Thick Yeti Hide dagli yeti Feral Scar nella valle a nord-ovest @(52.4,58.1). Bloodroar the Stalker (48) gira al centro della valle.'
+  - k: N
+    en: 'The Rage Scar yetis and Ironfur Patriarchs in the hills to the north are 46–49: stay in Feral Scar Vale.'
+    it: 'Gli yeti Rage Scar e gli Ironfur Patriarch sulle colline a nord sono 46–49: resta a Feral Scar Vale.'
+  - id: fe025
+    k: D
+    en: '**Against Lord Shalzaru**: the Mysterious Relic from Lord Shalzaru (47), in the cave at the south end of the Isle of Dread, the island just south of Sardor Isle @(28.4,70.5). Swim over from the coast and pull his Hatecrest guards first.'
+    it: '**Against Lord Shalzaru**: il Mysterious Relic da Lord Shalzaru (47), nella grotta all''estremità sud dell''Isle of Dread, l''isola appena a sud di Sardor Isle @(28.4,70.5). Arriva a nuoto dalla costa e tira prima le sue guardie Hatecrest.'
+  - id: fe026
+    k: H
+    en: hearth to Feathermoon Stronghold
+    it: hearthstone per Feathermoon Stronghold
+- title: {en: 4 · Feathermoon turn-ins (46), it: 4 · Consegne a Feathermoon (46)}
+  steps:
+  - id: fe027
+    k: T
+    en: '**Against Lord Shalzaru** to Latronicus Moonspear'
+    it: '**Against Lord Shalzaru** a Latronicus Moonspear'
+  - id: fe028
+    k: A
+    en: '**Delivering the Relic** from Latronicus Moonspear'
+    it: '**Delivering the Relic** da Latronicus Moonspear'
+  - id: fe029
+    k: T
+    en: '**Delivering the Relic** to Vestia Moonspear, nearby @(30.1,45.1)'
+    it: '**Delivering the Relic** a Vestia Moonspear, lì vicino @(30.1,45.1)'
+  - id: fe030
+    k: T
+    en: '**The High Wilderness** to Angelas Moonbreeze @(31.8,45.6)'
+    it: '**The High Wilderness** ad Angelas Moonbreeze @(31.8,45.6)'
+  - id: fe031
+    k: T
+    en: '**Boat Wreckage** to Ginro Hearthkindle, upstairs @(31.9,45.1)'
+    it: '**Boat Wreckage** a Ginro Hearthkindle, al piano di sopra @(31.9,45.1)'
+  - id: fe032
+    k: A
+    en: '**The Knife Revealed** from Ginro Hearthkindle'
+    it: '**The Knife Revealed** da Ginro Hearthkindle'
+  - id: fe033
+    k: T
+    en: '**The Knife Revealed** to Quintis Jonespyre, upstairs in the same building @(32.4,43.8)'
+    it: '**The Knife Revealed** a Quintis Jonespyre, al piano di sopra dello stesso edificio @(32.4,43.8)'
+  - id: fe034
+    k: A
+    en: '**Psychometric Reading** from Quintis Jonespyre'
+    it: '**Psychometric Reading** da Quintis Jonespyre'
+  - id: fe035
+    k: T
+    en: '**Psychometric Reading** to Ginro Hearthkindle'
+    it: '**Psychometric Reading** a Ginro Hearthkindle'
+  - id: fe036
+    k: A
+    en: '**The Woodpaw Gnolls** from Ginro Hearthkindle'
+    it: '**The Woodpaw Gnolls** da Ginro Hearthkindle'
+  - id: fe037
+    k: T
+    en: '**The Mark of Quality** to Pratt McGrubben, by the flight master @(30.6,42.7)'
+    it: '**The Mark of Quality** a Pratt McGrubben, vicino al flight master @(30.6,42.7)'
+  - k: N
+    en: 'Pratt''s next order, Improved Quality, wants Rage Scar hides from yetis of 46–49: skip it.'
+    it: 'Il seguito di Pratt, Improved Quality, vuole pelli Rage Scar da yeti di 46–49: saltala.'
+- title:
+    en: 5 · The Grimtotem camp and the Zukk'ash hive (46)
+    it: 5 · Il campo Grimtotem e l'alveare Zukk'ash (46)
+    _flow: false
+  steps:
+  - id: fe038
+    k: G
+    en: take the boat back to the coast and ride east along the road, past Feral Scar Vale
+    it: prendi la barca per tornare sulla costa e vai a est lungo la strada, oltre Feral Scar Vale
+  - id: fe039
+    k: A
+    en: '**Freedom for All Creatures** from Kindal Moonweaver, outside the Grimtotem camp north of the road @(65.9,45.7)'
+    it: '**Freedom for All Creatures** da Kindal Moonweaver, fuori dal campo Grimtotem a nord della strada @(65.9,45.7)'
+  - id: fe040
+    k: D
+    en: '**Freedom for All Creatures**: open the pen in the middle of the camp and keep Kindal and at least six Sprite Darters alive on the way out'
+    it: '**Freedom for All Creatures**: apri il recinto al centro del campo e tieni in vita Kindal e almeno sei Sprite Darter mentre escono'
+  - id: fe041
+    k: T
+    en: '**Freedom for All Creatures** to Kindal Moonweaver'
+    it: '**Freedom for All Creatures** a Kindal Moonweaver'
+  - id: fe042
+    k: A
+    en: '**Doling Justice** from Jer''kai Moonweaver, beside her @(66.0,45.6)'
+    it: '**Doling Justice** da Jer''kai Moonweaver, accanto a lei @(66.0,45.6)'
+  - id: fe043
+    k: D
+    en: '**Doling Justice**: 12 Grimtotem Naturalists, 10 Grimtotem Raiders and 6 Grimtotem Shamans in the camp @(66.8,46.8). Namida Grimtotem, an elite (43), stands at the camp''s north-east edge, around 67,39: pull the tauren away from her.'
+    it: '**Doling Justice**: 12 Grimtotem Naturalist, 10 Grimtotem Raider e 6 Grimtotem Shaman nel campo @(66.8,46.8). Namida Grimtotem, un elite (43), sta al margine nord-est del campo, intorno a 67,39: tira i tauren lontano da lei.'
+  - id: fe044
+    k: T
+    en: '**Doling Justice** to Jer''kai Moonweaver'
+    it: '**Doling Justice** a Jer''kai Moonweaver'
+  - id: fe045
+    k: A
+    en: 'the next **Doling Justice** from Jer''kai Moonweaver. It goes to Tyrande in Darnassus: keep it for the end of *Tanaris*.'
+    it: 'la successiva **Doling Justice** da Jer''kai Moonweaver. Va a Tyrande a Darnassus: tienila per la fine di *Tanaris*.'
+  - id: fe046
+    k: T
+    en: '**The Woodpaw Gnolls** at the Large Leather Backpacks, in the Woodpaw gnolls'' southern camp to the south-east @(73.3,56.3)'
+    it: '**The Woodpaw Gnolls** ai Large Leather Backpacks, nel campo sud degli gnoll Woodpaw, a sud-est @(73.3,56.3)'
+  - id: fe047
+    k: A
+    en: '**The Writhing Deep** from the backpacks'
+    it: '**The Writhing Deep** dagli zaini'
+  - id: fe048
+    k: A
+    en: '**Thalanaar Delivery** from the Undelivered Parcel you find in the backpacks'
+    it: '**Thalanaar Delivery** dall''Undelivered Parcel che trovi negli zaini'
+  - id: fe049
+    k: T
+    en: '**The Writhing Deep** at the Zukk''ash Pod, deep in the silithid hive just south @(72.1,63.7)'
+    it: '**The Writhing Deep** allo Zukk''ash Pod, in fondo all''alveare dei silithid appena a sud @(72.1,63.7)'
+  - id: fe050
+    k: A
+    en: '**Freed from the Hive** from the pod'
+    it: '**Freed from the Hive** dal bozzolo'
+  - id: fe051
+    k: D
+    en: '**Freed from the Hive**: free Raschal from the pod and keep him alive on the way out of the hive'
+    it: '**Freed from the Hive**: libera Raschal dal bozzolo e tienilo in vita fino all''uscita dall''alveare'
+  - k: N
+    en: 'If a Feralas mob dropped an OOX-22/FE Distress Beacon, the robot sits in a small cave on the north side of Feral Scar Vale @(53.3,55.7): Find OOX-22/FE! and its escort to the coast''s dock are worth 8,750 XP, with three ambushes on the way.'
+    it: 'Se un mob di Feralas ti ha lasciato un OOX-22/FE Distress Beacon, il robot è in una piccola grotta sul lato nord di Feral Scar Vale @(53.3,55.7): Find OOX-22/FE! e la scorta fino al molo della costa valgono 8.750 XP, con tre imboscate lungo la strada.'
+- title: {en: 6 · Thalanaar and back to Feathermoon (46), it: 6 · Thalanaar e ritorno a Feathermoon (46)}
+  steps:
+  - id: fe052
+    k: G
+    en: ride north-east along the road to Thalanaar, the night elf outpost on the Thousand Needles border @(89.5,45.9)
+    it: vai a nord-est lungo la strada fino a Thalanaar, l'avamposto elfico al confine con Thousand Needles @(89.5,45.9)
+  - id: fe053
+    k: T
+    en: '**Thalanaar Delivery** to Falfindel Waywarder, who walks around the outpost @(89.6,46.6)'
+    it: '**Thalanaar Delivery** a Falfindel Waywarder, che cammina per l''avamposto @(89.6,46.6)'
+  - id: fe054
+    k: D
+    en: learn the Thalanaar flight path from its hippogryph master @(89.5,45.9)
+    it: impara il flight path di Thalanaar dal suo hippogryph master @(89.5,45.9)
+  - id: fe055
+    k: H
+    en: hearth to Feathermoon Stronghold
+    it: hearthstone per Feathermoon Stronghold
+  - id: fe056
+    k: T
+    en: '**Freed from the Hive** to Ginro Hearthkindle, upstairs'
+    it: '**Freed from the Hive** a Ginro Hearthkindle, al piano di sopra'
+  - id: fe057
+    k: A
+    en: '**A Hero''s Welcome** from Ginro Hearthkindle'
+    it: '**A Hero''s Welcome** da Ginro Hearthkindle'
+  - id: fe058
+    k: T
+    en: '**A Hero''s Welcome** to Shandris Feathermoon'
+    it: '**A Hero''s Welcome** a Shandris Feathermoon'
+  - id: fe059
+    k: A
+    en: '**Rise of the Silithid** from Shandris Feathermoon. It goes to Gracina Spiritmight in Darnassus: keep it for the end of *Tanaris*.'
+    it: '**Rise of the Silithid** da Shandris Feathermoon. Va a Gracina Spiritmight a Darnassus: tienila per la fine di *Tanaris*.'
+  - id: fe060
+    k: A
+    en: '**The Sunken Temple** from Angelas Moonbreeze, if you''re 46. It goes to Marvon Rivetseeker in Tanaris: keep it.'
+    it: '**The Sunken Temple** da Angelas Moonbreeze, se sei al 46. Va a Marvon Rivetseeker a Tanaris: tienila.'
+  - id: fe061
+    k: G
+    en: fly from Feathermoon Stronghold to Thalanaar
+    it: vola da Feathermoon Stronghold a Thalanaar
+  - k: N
+    en: 'Next: east into Thousand Needles and south to Tanaris (chapter *Tanaris*).'
+    it: 'Prossima tappa: a est in Thousand Needles e poi a sud verso Tanaris (capitolo *Tanaris*).'

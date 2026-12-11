@@ -1,0 +1,132 @@
+# dg-scarlet-monastery: Scarlet Monastery
+# Format: guide/README.md
+
+title: Scarlet Monastery
+zone: Tirisfal Glades
+levels: 30–46
+sections:
+- title: {en: 1 · Ironforge and Stormwind (34+), it: 1 · Ironforge e Stormwind (34+)}
+  steps:
+  - id: xsm001
+    k: A
+    loc: out
+    en: '**Mythology of the Titans** from Librarian Mae Paledust, in the Hall of Explorers @(75.0,12.5|Ironforge)'
+    it: '**Mythology of the Titans** dalla Librarian Mae Paledust, nella Hall of Explorers @(75.0,12.5|Ironforge)'
+  - id: xsm002
+    k: G
+    loc: out
+    en: take the Deeprun Tram to Stormwind
+    it: prendi il Deeprun Tram per Stormwind
+  - id: xsm003
+    k: A
+    loc: out
+    en: '**Brother Anton** from Brother Crowley, in the Cathedral of Light @(52.6,43.2|Stormwind City)'
+    it: '**Brother Anton** dal Brother Crowley, nella Cathedral of Light @(52.6,43.2|Stormwind City)'
+  - id: xsm004
+    k: G
+    loc: out
+    en: take the boat from Stormwind Harbor to Auberdine and fly to Nijel's Point
+    it: prendi la nave da Stormwind Harbor per Auberdine e vola a Nijel's Point
+- title: 2 · Desolace
+  steps:
+  - id: xsm005
+    k: T
+    loc: out
+    en: '**Brother Anton** to Brother Anton, just north of Nijel''s Point @(66.5,7.9|Desolace)'
+    it: '**Brother Anton** al Brother Anton, appena a nord di Nijel''s Point @(66.5,7.9|Desolace)'
+  - id: xsm006
+    k: A
+    loc: out
+    en: '**Down the Scarlet Path** from Brother Anton'
+    it: '**Down the Scarlet Path** dal Brother Anton'
+  - id: xsm007
+    k: D
+    loc: out
+    en: '**Down the Scarlet Path**: 30 Undead Ravagers at the far south of Desolace, around the edge of the Valley of Bones @(65.0,90.0|Desolace)'
+    it: '**Down the Scarlet Path**: 30 Undead Ravager all''estremo sud di Desolace, al bordo della Valley of Bones @(65.0,90.0|Desolace)'
+  - id: xsm008
+    k: T
+    loc: out
+    en: '**Down the Scarlet Path** to Brother Anton @(66.5,7.9|Desolace)'
+    it: '**Down the Scarlet Path** al Brother Anton @(66.5,7.9|Desolace)'
+  - id: xsm009
+    k: A
+    loc: out
+    en: the next **Down the Scarlet Path** from Brother Anton
+    it: la **Down the Scarlet Path** successiva dal Brother Anton
+  - id: xsm010
+    k: G
+    loc: out
+    en: fly from Nijel's Point to Auberdine, take the boat to Menethil Harbor, then the boat to Southshore, its first stop
+    it: vola da Nijel's Point ad Auberdine, prendi la nave per Menethil Harbor, poi quella per Southshore, la prima fermata
+- title: {en: 3 · Southshore and Dalaran, it: 3 · Southshore e Dalaran}
+  steps:
+  - id: xsm011
+    k: T
+    loc: out
+    en: '**Down the Scarlet Path** to Raleigh the Devout, in the Southshore inn @(51.5,58.4|Hillsbrad Foothills)'
+    it: '**Down the Scarlet Path** a Raleigh the Devout, nella locanda di Southshore @(51.5,58.4|Hillsbrad Foothills)'
+  - id: xsm012
+    k: A
+    loc: out
+    en: '**In the Name of the Light** from Raleigh the Devout'
+    it: '**In the Name of the Light** da Raleigh the Devout'
+  - id: xsm013
+    k: G
+    loc: out
+    en: ride north-west to Dalaran, on the shore of Lordamere Lake
+    it: vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake
+  - id: xsm014
+    k: A
+    loc: out
+    en: '**Past Due** from Magus Olvek @(69.8,47.5|Silverpine Forest)'
+    it: '**Past Due** dal Magus Olvek @(69.8,47.5|Silverpine Forest)'
+  - id: xsm015
+    k: G
+    loc: out
+    en: north through Silverpine Forest into Tirisfal Glades, then east along the road to the Scarlet Monastery, in the north-east corner of Tirisfal
+    it: a nord attraverso Silverpine Forest fino a Tirisfal Glades, poi a est lungo la strada fino allo Scarlet Monastery, nell'angolo nord-est di Tirisfal
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xsm016
+    k: D
+    loc: in
+    en: '**Mythology of the Titans**: the book Mythology of the Titans, on the floor of a Library hallway under a window'
+    it: '**Mythology of the Titans**: il libro Mythology of the Titans, sul pavimento di un corridoio della Library sotto una finestra'
+  - id: xsm017
+    k: D
+    loc: in
+    en: '**In the Name of the Light**: Houndmaster Loksey, the first boss of the Library'
+    it: '**In the Name of the Light**: Houndmaster Loksey, il primo boss della Library'
+  - id: xsm018
+    k: D
+    loc: in
+    en: '**Past Due**: The Lost Magic of the Runemasters, from Arcanist Doan at the end of the Library'
+    it: '**Past Due**: The Lost Magic of the Runemasters, da Arcanist Doan in fondo alla Library'
+  - id: xsm019
+    k: D
+    loc: in
+    en: '**In the Name of the Light**: Herod, at the end of the Armory'
+    it: '**In the Name of the Light**: Herod, in fondo all''Armory'
+  - id: xsm020
+    k: D
+    loc: in
+    en: '**In the Name of the Light**: Scarlet Commander Mograine and High Inquisitor Whitemane, at the end of the Cathedral'
+    it: '**In the Name of the Light**: Scarlet Commander Mograine e High Inquisitor Whitemane, in fondo alla Cathedral'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xsm021
+    k: T
+    loc: out
+    en: '**Past Due** to Magus Olvek, on your way back past Dalaran @(69.8,47.5|Silverpine Forest)'
+    it: '**Past Due** al Magus Olvek, ripassando da Dalaran @(69.8,47.5|Silverpine Forest)'
+  - id: xsm022
+    k: T
+    loc: out
+    en: '**In the Name of the Light** to Raleigh the Devout @(51.5,58.4|Hillsbrad Foothills)'
+    it: '**In the Name of the Light** a Raleigh the Devout @(51.5,58.4|Hillsbrad Foothills)'
+  - id: xsm023
+    k: T
+    loc: out
+    en: '**Mythology of the Titans** to Librarian Mae Paledust, on your next visit to Ironforge @(75.0,12.5|Ironforge)'
+    it: '**Mythology of the Titans** alla Librarian Mae Paledust, alla prossima visita a Ironforge @(75.0,12.5|Ironforge)'

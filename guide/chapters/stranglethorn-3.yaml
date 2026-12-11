@@ -1,0 +1,331 @@
+# stranglethorn-3: Stranglethorn Vale III · The Drowned City
+# Format: guide/README.md
+
+title: Stranglethorn Vale III · The Drowned City
+zone: Stranglethorn Vale
+levels: 38–40
+sections:
+- title: 1 · Booty Bay (38)
+  steps:
+  - id: s3001
+    k: H
+    en: set your hearthstone at the Booty Bay inn
+    it: imposta la hearthstone nella inn di Booty Bay
+  - id: s3002
+    k: A
+    en: '**The Bloodsail Buccaneers** from First Mate Crazz, on the docks on your way to the inn @(28.1,76.2)'
+    it: '**The Bloodsail Buccaneers** da First Mate Crazz, sui moli andando verso la inn @(28.1,76.2)'
+  - id: s3003
+    k: A
+    en: '**Scaring Shaky** from "Sea Wolf" MacKinley @(27.8,77.1)'
+    it: '**Scaring Shaky** da "Sea Wolf" MacKinley @(27.8,77.1)'
+  - id: s3004
+    k: A
+    en: '**Venture Company Mining** from Crank Fizzlebub, in the inn'
+    it: '**Venture Company Mining** da Crank Fizzlebub, nella inn'
+  - id: s3005
+    k: A
+    en: '**Skullsplitter Tusks** from Kebok, in the inn'
+    it: '**Skullsplitter Tusks** da Kebok, nella inn'
+  - id: s3006
+    k: A
+    en: '**Shady Saltseers** and **The Saltseer Captain** from Krazek, on the top floor of the inn @(27.0,77.2). They''re new in Forever, for The Drowned City, and worth 10,450 XP each.'
+    it: '**Shady Saltseers** e **The Saltseer Captain** da Krazek, all''ultimo piano della inn @(27.0,77.2). Sono nuove di Forever, per The Drowned City, e valgono 10.450 XP l''una.'
+- title: {en: 2 · The jungle (38–39), it: 2 · La giungla (38–39)}
+  steps:
+  - id: s3007
+    k: D
+    en: '**Raptor Mastery**: 10 Jungle Stalkers around @(33.0,39.0)'
+    it: '**Raptor Mastery**: 10 Jungle Stalker intorno a @(33.0,39.0)'
+  - id: s3008
+    k: D
+    en: '**Some Assembly Required**: Snapjaw Crocolisk Skins along the stream from @(38.0,30.0) to the lake @(41.0,19.0)'
+    it: '**Some Assembly Required**: Snapjaw Crocolisk Skin lungo il torrente da @(38.0,30.0) fino al lago @(41.0,19.0)'
+  - id: s3009
+    k: D
+    en: '**Water Elementals**: 6 Water Elemental Bracers from the Water Elementals on the island off the west coast @(20.0,23.0)'
+    it: '**Water Elementals**: 6 Water Elemental Bracers dai Water Elemental sull''isola al largo della costa ovest @(20.0,23.0)'
+  - id: s3010
+    k: D
+    en: '**Venture Company Mining**: the Venture Co. goblins at the mine @(41.0,41.0)'
+    it: '**Venture Company Mining**: i goblin della Venture Co. alla miniera @(41.0,41.0)'
+  - id: s3011
+    k: D
+    en: '**Skullsplitter Tusks**: the Skullsplitter trolls in the camps around @(42.0,37.0)'
+    it: '**Skullsplitter Tusks**: i troll Skullsplitter nei campi intorno a @(42.0,37.0)'
+  - id: s3045
+    k: D
+    en: '**Troll Witchery**: 4 Skullsplitter Fetishes from the Skullsplitter Mystics (39–40) and Witch Doctors (41–42), in the camps just southeast @(46.5,41.5)'
+    it: '**Troll Witchery**: 4 Skullsplitter Fetish dagli Skullsplitter Mystic (39–40) e Witch Doctor (41–42), nei campi subito a sud-est @(46.5,41.5)'
+  - id: s3012
+    k: T
+    en: '**Raptor Mastery** at Nesingwary''s Expedition @(35.6,10.6)'
+    it: '**Raptor Mastery** a Nesingwary''s Expedition @(35.6,10.6)'
+  - k: N
+    en: 'Nesingwary then offers the last Raptor Mastery (Tethis, 43): skip it.'
+    it: 'Nesingwary poi offre l''ultima Raptor Mastery (Tethis, 43): saltala.'
+  - id: s3013
+    k: A
+    en: '**The Green Hills of Stranglethorn** at Nesingwary''s Expedition, only if you have all the pages for at least one chapter. Each chapter is worth 775 XP and the whole book 4,700.'
+    it: '**The Green Hills of Stranglethorn** a Nesingwary''s Expedition, solo se hai tutte le pagine di almeno un capitolo. Ogni capitolo vale 775 XP e il libro intero 4.700.'
+  - id: s3014
+    k: T
+    en: '**The Green Hills of Stranglethorn** and its chapters at Nesingwary''s Expedition'
+    it: '**The Green Hills of Stranglethorn** e i suoi capitoli a Nesingwary''s Expedition'
+  - id: s3046
+    k: G
+    en: walk north to the Rebel Camp @(38.0,3.3)
+    it: vai a nord fino al Rebel Camp @(38.0,3.3)
+  - id: s3047
+    k: T
+    en: '**Troll Witchery** to Brother Nimetz @(37.8,3.4)'
+    it: '**Troll Witchery** a Brother Nimetz @(37.8,3.4)'
+  - id: s3048
+    k: A
+    en: '**An Acquaintance in Southshore** from Brother Nimetz. It''s new in Forever and worth 3,150 XP.'
+    it: '**An Acquaintance in Southshore** da Brother Nimetz. È nuova di Forever e vale 3.150 XP.'
+- title: '3 · Southshore: Loremaster Dibbs (39)'
+  steps:
+  - id: s3049
+    k: G
+    en: take the road north into Duskwood and east to Darkshire, then fly from Darkshire to Southshore
+    it: prendi la strada a nord verso Duskwood e poi a est fino a Darkshire, poi vola da Darkshire a Southshore
+  - id: s3050
+    k: T
+    en: '**An Acquaintance in Southshore** to Loremaster Dibbs, in the house north of the inn @(50.6,57.0|Hillsbrad Foothills)'
+    it: '**An Acquaintance in Southshore** a Loremaster Dibbs, nella casa a nord della inn @(50.6,57.0|Hillsbrad Foothills)'
+  - id: s3051
+    k: A
+    en: '**Take Two With Water** and **Magics of the Drowned City** from Loremaster Dibbs. They''re new in Forever and worth 8,450 XP each.'
+    it: '**Take Two With Water** e **Magics of the Drowned City** da Loremaster Dibbs. Sono nuove di Forever e valgono 8.450 XP l''una.'
+  - id: s3052
+    k: H
+    en: hearth to Booty Bay
+    it: hearthstone per Booty Bay
+- title: {en: 4 · Booty Bay turn-ins (39), it: 4 · Consegne a Booty Bay (39)}
+  steps:
+  - id: s3022
+    k: T
+    en: '**Venture Company Mining** and **Skullsplitter Tusks**, to Crank Fizzlebub and Kebok'
+    it: '**Venture Company Mining** e **Skullsplitter Tusks**, a Crank Fizzlebub e a Kebok'
+  - id: s3024
+    k: T
+    en: '**Water Elementals** to Baron Revilgaz @(27.2,76.9)'
+    it: '**Water Elementals** a Baron Revilgaz @(27.2,76.9)'
+  - k: N
+    en: 'The next step, Magical Analysis, goes to Stormwind: skip it.'
+    it: 'Il passo successivo, Magical Analysis, va a Stormwind: saltalo.'
+  - id: s3025
+    k: T
+    en: '**Some Assembly Required** to Drizzlik'
+    it: '**Some Assembly Required** a Drizzlik'
+  - k: N
+    en: 'Drizzlik then offers Excelsior: skip it, the crocolisk is elite.'
+    it: 'Drizzlik poi offre Excelsior: saltala, il crocolisk è elite.'
+  - id: s3026
+    k: D
+    en: '**The Bloodsail Buccaneers**: the Bloodsail Correspondence on the barrel at the pirate camp just north of Booty Bay @(27.3,69.5)'
+    it: '**The Bloodsail Buccaneers**: la Bloodsail Correspondence sul barile al campo dei pirati subito a nord di Booty Bay @(27.3,69.5)'
+  - id: s3027
+    k: T
+    en: '**The Bloodsail Buccaneers** at the letter'
+    it: '**The Bloodsail Buccaneers** alla lettera'
+  - id: s3028
+    k: A
+    en: 'the next **The Bloodsail Buccaneers** from the letter: back to Booty Bay'
+    it: 'la successiva **The Bloodsail Buccaneers** dalla lettera: torna a Booty Bay'
+  - id: s3029
+    k: D
+    en: '**Scaring Shaky**: the gorillas northeast of Booty Bay @(32.0,65.0)'
+    it: '**Scaring Shaky**: i gorilla a nord-est di Booty Bay @(32.0,65.0)'
+  - id: s3030
+    k: T
+    en: '**Scaring Shaky** in Booty Bay, right after the tunnel'
+    it: '**Scaring Shaky** a Booty Bay, subito dopo il tunnel'
+  - id: s3031
+    k: A
+    en: '**Return to MacKinley** and turn it in to "Sea Wolf" MacKinley, in the house across from the half ship'
+    it: '**Return to MacKinley** e consegnala a "Sea Wolf" MacKinley, nella casa di fronte alla mezza barca'
+  - id: s3032
+    k: T
+    en: '**Return to MacKinley** to "Sea Wolf" MacKinley'
+    it: '**Return to MacKinley** a "Sea Wolf" MacKinley'
+  - k: N
+    en: 'MacKinley then offers Voodoo Dues: skip it.'
+    it: 'MacKinley poi offre Voodoo Dues: saltala.'
+  - id: s3033
+    k: T
+    en: '**The Bloodsail Buccaneers** to First Mate Crazz @(28.1,76.2)'
+    it: '**The Bloodsail Buccaneers** a First Mate Crazz @(28.1,76.2)'
+  - k: N
+    en: 'The rest of the Bloodsail chain is 41+: skip it.'
+    it: 'Il resto della catena dei Bloodsail è 41+: saltalo.'
+- title: 5 · The Drowned City (39–40)
+  steps:
+  - id: s3015
+    k: G
+    en: 'with your group, swim down into the Sunken Hollow cave west of the Vile Reef. Bring water breathing if you can: the breath bar runs during the dive. @(21.4,27.8)'
+    it: 'con il tuo gruppo, scendi nuotando nella grotta Sunken Hollow a ovest del Vile Reef. Se puoi, porta qualcosa per respirare sott''acqua: durante l''immersione la barra del respiro scende. @(21.4,27.8)'
+  - k: N
+    en: 'Brinescale Skirmishers patrol the entrance. In the central pool, stay away from Zin''aka the shark: it kills most players in one hit.'
+    it: 'All''ingresso pattugliano i Brinescale Skirmisher. Nella vasca centrale stai lontano da Zin''aka, lo squalo: uccide quasi tutti in un colpo.'
+  - id: s3016
+    k: D
+    en: '**Take Two With Water**: the rubbings of the four I''lalai tablets'
+    it: '**Take Two With Water**: i calchi delle quattro tavole I''lalai'
+  - id: s3017
+    k: D
+    en: '**Magics of the Drowned City**: 5 I''lalai Fetishes from the trolls'
+    it: '**Magics of the Drowned City**: 5 I''lalai Fetish dai troll'
+  - id: s3018
+    k: D
+    en: '**Ancient Gurubashi Secrets**: the Ancient Gurubashi Idol from the Primeval Elemental'
+    it: '**Ancient Gurubashi Secrets**: l''Ancient Gurubashi Idol dal Primeval Elemental'
+  - id: s3019
+    k: D
+    en: '**Shady Saltseers**: 10 Voodoo-Infused Artifacts from the Saltseer pirates'
+    it: '**Shady Saltseers**: 10 Voodoo-Infused Artifact dai pirati Saltseer'
+  - id: s3020
+    k: D
+    en: '**The Saltseer Captain**: kill Captain Dreadrise and 3 Saltseer Coroners'
+    it: '**The Saltseer Captain**: uccidi Captain Dreadrise e 3 Saltseer Coroner'
+- title: {en: 6 · Back to Booty Bay (40), it: 6 · Ritorno a Booty Bay (40)}
+  steps:
+  - id: s3053
+    k: G
+    en: 'go back to Booty Bay: hearth if it''s ready, otherwise swim east to the shore and follow the coast south'
+    it: 'torna a Booty Bay: con la hearthstone se è pronta, altrimenti nuota a est fino alla riva e segui la costa verso sud'
+  - id: s3023
+    k: T
+    en: '**Shady Saltseers** and **The Saltseer Captain** to Krazek, if you ran the dungeon'
+    it: '**Shady Saltseers** e **The Saltseer Captain** a Krazek, se hai fatto il dungeon'
+- title: {en: '7 · Southshore, Dalaran and Ironforge (40)', it: '7 · Southshore, Dalaran e Ironforge (40)'}
+  steps:
+  - id: s3034
+    k: G
+    en: fly from Booty Bay to Southshore
+    it: vola da Booty Bay a Southshore
+  - id: s3035
+    k: T
+    en: '**Take Two With Water** and **Magics of the Drowned City** to Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), if you ran the dungeon'
+    it: '**Take Two With Water** e **Magics of the Drowned City** a Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), se hai fatto il dungeon'
+  - id: s3036
+    k: A
+    en: '**Findings for the Explorer''s League** and **The Web of Magic** from Loremaster Dibbs'
+    it: '**Findings for the Explorer''s League** e **The Web of Magic** da Loremaster Dibbs'
+  - id: s3037
+    k: G
+    en: go north into Alterac Mountains and to Dalaran
+    it: vai a nord nelle Alterac Mountains fino a Dalaran
+  - id: s3055
+    k: D
+    class: [rogue]
+    en: '**Covert Extraction**: on the way, the Royal Aegis of Perenolde in the northern tower of the Ruins of Alterac @(41.4,40.2|Alterac Mountains) and the Blade of House Perenolde in the southern one @(38.5,58.0|Alterac Mountains). Ogres hold the ruins and elite ones ring the southern tower: stay in Stealth, nothing guards the heirlooms inside.'
+    it: '**Covert Extraction**: lungo la strada, il Royal Aegis of Perenolde nella torre nord delle Ruins of Alterac @(41.4,40.2|Alterac Mountains) e la Blade of House Perenolde in quella sud @(38.5,58.0|Alterac Mountains). Le rovine sono degli ogre e intorno alla torre sud ci sono degli elite: resta in Stealth, dentro nessuno fa la guardia ai cimeli.'
+  - id: s3038
+    k: T
+    en: '**Ancient Gurubashi Secrets** to Archmage Timear, outside the Violet Hold'
+    it: '**Ancient Gurubashi Secrets** ad Archmage Timear, fuori dalla Violet Hold'
+  - id: s3039
+    k: T
+    en: '**The Web of Magic** to Abra Cadabra in Dalaran: choose the blue reward'
+    it: '**The Web of Magic** ad Abra Cadabra a Dalaran: scegli la reward blu'
+  - id: s3054
+    k: A
+    en: '**Vengeance of the Highborne** from Ranath Nightstride, in the Dalaran inn @(17.8,66.0|Alterac Mountains). It''s a Krol''dok Stronghold quest (11,500 XP) for the Riverglades at 44: keep it.'
+    it: '**Vengeance of the Highborne** da Ranath Nightstride, nella inn di Dalaran @(17.8,66.0|Alterac Mountains). È una quest di Krol''dok Stronghold (11.500 XP) per le Riverglades al 44: tienila.'
+  - id: s3056
+    k: G
+    class: [rogue]
+    en: ride back east through Alterac and up the trail behind Durnholde Keep to Ravenholdt Manor
+    it: torna a est attraverso Alterac e su per il sentiero dietro Durnholde Keep fino a Ravenholdt Manor
+  - id: s3057
+    k: T
+    class: [rogue]
+    en: '**Covert Extraction** to Myrokos Silentform @(84.9,80.4|Alterac Mountains)'
+    it: '**Covert Extraction** a Myrokos Silentform @(84.9,80.4|Alterac Mountains)'
+  - id: s3058
+    k: G
+    class: [rogue]
+    en: back to Southshore
+    it: torna a Southshore
+  - id: s3040
+    k: G
+    en: fly from Southshore to Ironforge
+    it: vola da Southshore a Ironforge
+  - id: s3041
+    k: T
+    en: '**Findings for the Explorer''s League** to Historian Karnik in the Hall of Explorers: choose the blue reward'
+    it: '**Findings for the Explorer''s League** a Historian Karnik nella Hall of Explorers: scegli la reward blu'
+  - id: s3042
+    k: TR
+    class: [priest]
+    en: train your 40 ranks with High Priestess Mims @(24.8,10.0|Ironforge), and respec for Shadowform (see *Leveling talents* in the overview)
+    it: i rank del 40 da High Priestess Mims @(24.8,10.0|Ironforge), e respec per Shadowform (vedi *Leveling talents* nella panoramica)
+  - id: s3043
+    k: TR
+    class: [warrior]
+    en: train your 40 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: i rank del 40 da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: s3059
+    k: TR
+    class: [hunter]
+    en: Volley, Aspect of the Pack, Track Giants and Mail, plus Freezing Trap (Rank 2), Hunter's Mark (Rank 3), Raptor Strike (Rank 6) and Distracting Shot (Rank 3), at 40 from Olmin Burningbeard @(70.9,83.6|Ironforge). From now on you can wear mail.
+    it: Volley, Aspect of the Pack, Track Giants e Mail, più Freezing Trap (Rank 2), Hunter's Mark (Rank 3), Raptor Strike (Rank 6) e Distracting Shot (Rank 3), al 40 da Olmin Burningbeard @(70.9,83.6|Ironforge). Da ora puoi indossare il mail.
+  - id: s3060
+    k: TR
+    class: [rogue]
+    en: Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) and Feint (Rank 3) at 40 from Fenthwick @(51.5,15.3|Ironforge)
+    it: Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) e Feint (Rank 3) al 40 da Fenthwick @(51.5,15.3|Ironforge)
+  - id: s3061
+    k: TR
+    class: [shaman]
+    en: Chain Heal, Call of the Spirits and Mail at 40 from Eldrun Stormbreaker @(47.1,13.8|Ironforge). From now on you can wear mail.
+    it: Chain Heal, Call of the Spirits e Mail al 40 da Eldrun Stormbreaker @(47.1,13.8|Ironforge). Da ora puoi indossare il mail.
+  - id: s3068
+    k: TR
+    class: [paladin]
+    en: Hammer of the Righteous at 40; plus your other 40 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Hammer of the Righteous al 40; più gli altri rank del 40, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: s3069
+    k: A
+    class: [paladin]
+    en: '**The Tome of Nobility** from Brandur Ironhammer, at 40: Duthorian Rall in Stormwind takes it, on your Stormwind stop in *Riverglades II*'
+    it: '**The Tome of Nobility** da Brandur Ironhammer, al 40: la prende Duthorian Rall a Stormwind, alla tappa di Stormwind in *Riverglades II*'
+  - id: s3066
+    k: TR
+    class: [warlock]
+    en: Howl of Terror at 40; plus your other 40 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Howl of Terror al 40; più gli altri rank del 40, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: s3067
+    k: A
+    class: [warlock]
+    en: '**Summon Felsteed** from Briarthorn, at 40. Strahad Farsan in Ratchet takes it: the route passes Ratchet at 49, in *Un''Goro Crater*. Your first mount from Apprentice Riding carries you until then'
+    it: '**Summon Felsteed** da Briarthorn, al 40. La prende Strahad Farsan a Ratchet: il percorso passa da Ratchet al 49, in *Un''Goro Crater*. Fino ad allora ti porta la prima cavalcatura di Apprentice Riding'
+  - id: s3064
+    k: TR
+    class: [mage]
+    en: Frostfire Bolt at 40; plus your other 40 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Frostfire Bolt al 40; più gli altri rank del 40, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: s3065
+    k: TR
+    class: [mage]
+    en: 'Portal: Ironforge at 40 from Milstaff Stormeye @(25.5,7.1|Ironforge)'
+    it: 'Portal: Ironforge al 40 da Milstaff Stormeye @(25.5,7.1|Ironforge)'
+  - id: s3044
+    k: D
+    en: 'learn Apprentice Riding and buy your first mount in Dun Morogh: 100 gold. Then set up your dual spec.'
+    it: 'impara Apprentice Riding e compra la prima cavalcatura a Dun Morogh: 100 gold. Poi imposta la dual spec.'
+  - id: s3062
+    k: G
+    class: [druid]
+    en: take the Deeprun Tram to Stormwind
+    it: prendi il Deeprun Tram per Stormwind
+  - id: s3063
+    k: TR
+    class: [druid]
+    en: Dire Bear Form, Hurricane, Feline Grace and Innervate at 40, plus the 38 ranks, from Sheldras Moontree @(35.9,67.4|Stormwind City). For the Riverglades, fly from Stormwind to Lakeshire instead of from Ironforge.
+    it: Dire Bear Form, Hurricane, Feline Grace e Innervate al 40, più i rank del 38, da Sheldras Moontree @(35.9,67.4|Stormwind City). Per le Riverglades vola da Stormwind a Lakeshire invece che da Ironforge.
+  - k: N
+    en: 'Level 40: the route goes on to the Riverglades (chapter *The Riverglades I*).'
+    it: 'Livello 40: il percorso continua nelle Riverglades (capitolo *The Riverglades I*).'

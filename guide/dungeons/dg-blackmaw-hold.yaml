@@ -1,0 +1,244 @@
+# dg-blackmaw-hold: Blackmaw Hold
+# Format: guide/README.md
+
+title: Blackmaw Hold
+zone: Azshara
+levels: 55–60
+sections:
+- title: 1 · Dalaran (52+)
+  steps:
+  - id: xbh001
+    k: A
+    loc: out
+    en: '**Blackmaw Magic** from Archmage Timear, outside the Violet Hold @(15.4,74.1|Alterac Mountains)'
+    it: '**Blackmaw Magic** dall''Archmage Timear, fuori dalla Violet Hold @(15.4,74.1|Alterac Mountains)'
+- title: 2 · Azshara (53+)
+  steps:
+  - id: xbh002
+    k: G
+    loc: out
+    en: fly to Talrendis Point, in the south-west corner of Azshara
+    it: vola a Talrendis Point, nell'angolo sud-ovest di Azshara
+  - id: xbh003
+    k: A
+    loc: out
+    en: '**Beneath Nordrassil** from Commander Truesong, if you don''t have it @(11.8,78.4|Azshara)'
+    it: '**Beneath Nordrassil** dal Commander Truesong, se non ce l''hai @(11.8,78.4|Azshara)'
+  - id: xbh004
+    k: G
+    loc: out
+    en: east along the road
+    it: a est lungo la strada
+  - id: xbh005
+    k: A
+    loc: out
+    en: '**Claws That Rend, Tusks That Gore** from Ogtinc, at the Bear''s Head in the hills above the road @(42.4,42.6|Azshara)'
+    it: '**Claws That Rend, Tusks That Gore** da Ogtinc, al Bear''s Head sulle colline sopra la strada @(42.4,42.6|Azshara)'
+  - id: xbh006
+    k: A
+    loc: out
+    en: '**The Legashi Threat** and **Blackmaw Pouches** from Ekkal, by the road north @(42.0,38.9|Azshara)'
+    it: '**The Legashi Threat** e **Blackmaw Pouches** da Ekkal, lungo la strada verso nord @(42.0,38.9|Azshara)'
+  - id: xbh007
+    k: D
+    loc: out
+    en: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues and 5 Legashi Hellcallers around the Legashi Encampment @(57.7,21.6|Azshara)'
+    it: '**The Legashi Threat**: 5 Legashi Satyr, 5 Legashi Rogue e 5 Legashi Hellcaller intorno al Legashi Encampment @(57.7,21.6|Azshara)'
+  - id: xbh008
+    k: T
+    loc: out
+    en: '**The Legashi Threat** to Ekkal @(42.0,38.9|Azshara)'
+    it: '**The Legashi Threat** a Ekkal @(42.0,38.9|Azshara)'
+  - id: xbh009
+    k: A
+    loc: out
+    en: '**Report to Rageroar** from Ekkal'
+    it: '**Report to Rageroar** da Ekkal'
+  - id: xbh010
+    k: T
+    loc: out
+    en: '**Report to Rageroar** to Gatekeeper Rageroar, at the refugee camp of Ursolan @(42.4,20.2|Azshara)'
+    it: '**Report to Rageroar** al Gatekeeper Rageroar, al campo profughi di Ursolan @(42.4,20.2|Azshara)'
+  - id: xbh011
+    k: A
+    loc: out
+    en: '**Missing Blackmaw Scouts** from Gatekeeper Rageroar'
+    it: '**Missing Blackmaw Scouts** dal Gatekeeper Rageroar'
+  - id: xbh012
+    k: A
+    loc: out
+    en: '**The Twin Bears** from Lorekeeper Nok, beside him @(41.4,20.0|Azshara)'
+    it: '**The Twin Bears** dal Lorekeeper Nok, accanto a lui @(41.4,20.0|Azshara)'
+  - id: xbh013
+    k: T
+    loc: out
+    en: '**Missing Blackmaw Scouts** to Korsa, near the Legashi camps east of Ursolan @(62.7,23.0|Azshara)'
+    it: '**Missing Blackmaw Scouts** a Korsa, vicino ai campi Legashi a est di Ursolan @(62.7,23.0|Azshara)'
+  - id: xbh014
+    k: A
+    loc: out
+    en: '**Thinning Their Forces**, **Master Feardred** and **Later, Satyr** from Korsa'
+    it: '**Thinning Their Forces**, **Master Feardred** e **Later, Satyr** da Korsa'
+  - id: xbh015
+    k: D
+    loc: out
+    en: '**Thinning Their Forces**: 6 Legashi Hellraisers, 4 Legashi Soulstealers and 2 Legashi Blackguards in the camps @(66.7,23.3|Azshara)'
+    it: '**Thinning Their Forces**: 6 Legashi Hellraiser, 4 Legashi Soulstealer e 2 Legashi Blackguard nei campi @(66.7,23.3|Azshara)'
+  - id: xbh016
+    k: D
+    loc: out
+    en: '**Master Feardred**: kill Master Feardred, in the Legashi camps @(61.3,24.9|Azshara)'
+    it: '**Master Feardred**: uccidi Master Feardred, nei campi Legashi @(61.3,24.9|Azshara)'
+  - id: xbh017
+    k: D
+    loc: out
+    en: '**Later, Satyr**: escort Graal out of the Legashi Stronghold'
+    it: '**Later, Satyr**: scorta Graal fuori dalla Legashi Stronghold'
+  - id: xbh018
+    k: T
+    loc: out
+    en: '**Thinning Their Forces**, **Master Feardred** and **Later, Satyr** to Korsa'
+    it: '**Thinning Their Forces**, **Master Feardred** e **Later, Satyr** a Korsa'
+  - id: xbh019
+    k: A
+    loc: out
+    en: '**Return to Rageroar** from Korsa'
+    it: '**Return to Rageroar** da Korsa'
+  - id: xbh020
+    k: T
+    loc: out
+    en: '**Return to Rageroar** to Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+    it: '**Return to Rageroar** al Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+  - id: xbh021
+    k: A
+    loc: out
+    en: '**Timbermaw Reinforcements** from Gatekeeper Rageroar'
+    it: '**Timbermaw Reinforcements** dal Gatekeeper Rageroar'
+- title: {en: 3 · Felwood and Darnassus, it: 3 · Felwood e Darnassus}
+  steps:
+  - id: xbh022
+    k: G
+    loc: out
+    en: fly to Talonbranch Glade and ride north to Timbermaw Hold
+    it: vola a Talonbranch Glade e vai a nord fino a Timbermaw Hold
+  - id: xbh023
+    k: T
+    loc: out
+    en: '**Timbermaw Reinforcements** to Gorn One Eye, inside Timbermaw Hold'
+    it: '**Timbermaw Reinforcements** a Gorn One Eye, dentro Timbermaw Hold'
+  - id: xbh024
+    k: A
+    loc: out
+    en: '**Blackmaw Counter-Offensive** from Gorn One Eye'
+    it: '**Blackmaw Counter-Offensive** da Gorn One Eye'
+  - id: xbh025
+    k: G
+    loc: out
+    en: back to Talonbranch Glade and fly to Rut'theran Village, then the portal up to Darnassus
+    it: torna a Talonbranch Glade e vola a Rut'theran Village, poi il portale per Darnassus
+  - id: xbh026
+    k: T
+    loc: out
+    en: '**Beneath Nordrassil** to Mathrengyl Bearwalker, in the Cenarion Enclave @(35.4,8.4|Darnassus)'
+    it: '**Beneath Nordrassil** a Mathrengyl Bearwalker, nel Cenarion Enclave @(35.4,8.4|Darnassus)'
+  - id: xbh027
+    k: A
+    loc: out
+    en: '**Get to the Roots of It** from Mathrengyl Bearwalker'
+    it: '**Get to the Roots of It** da Mathrengyl Bearwalker'
+  - id: xbh028
+    k: G
+    loc: out
+    en: back to Rut'theran and fly to Talrendis Point
+    it: torna a Rut'theran e vola a Talrendis Point
+- title: {en: 4 · Back in Azshara, it: 4 · Di nuovo ad Azshara}
+  steps:
+  - id: xbh029
+    k: D
+    loc: out
+    en: '**Blackmaw Counter-Offensive**: plant the Timbermaw War Banner in the Legashi Stronghold and kill Prince Halanox'
+    it: '**Blackmaw Counter-Offensive**: pianta il Timbermaw War Banner nella Legashi Stronghold e uccidi Prince Halanox'
+  - id: xbh030
+    k: T
+    loc: out
+    en: '**Blackmaw Counter-Offensive** to Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+    it: '**Blackmaw Counter-Offensive** al Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+  - id: xbh031
+    k: A
+    loc: out
+    en: '**Blackmaw Reclamation** from Gatekeeper Rageroar'
+    it: '**Blackmaw Reclamation** dal Gatekeeper Rageroar'
+  - id: xbh032
+    k: G
+    loc: out
+    en: the Furbolg Gate in northern Azshara, which leads into Blackmaw Hold
+    it: il Furbolg Gate nel nord di Azshara, che porta a Blackmaw Hold
+- title: {en: 5 · Inside, it: 5 · Dentro}
+  steps:
+  - id: xbh033
+    k: D
+    loc: in
+    en: '**Get to the Roots of It**: 10 Nordrassil Root Caps'
+    it: '**Get to the Roots of It**: 10 Nordrassil Root Cap'
+  - id: xbh034
+    k: D
+    loc: both
+    en: '**Blackmaw Pouches**: 5 Blackmaw Pouches from the mobs, inside or just outside'
+    it: '**Blackmaw Pouches**: 5 Blackmaw Pouch dai mob, dentro o appena fuori'
+  - id: xbh035
+    k: D
+    loc: in
+    en: '**The Twin Bears**: find the Totem of Ursoc and the Totem of Ursol'
+    it: '**The Twin Bears**: trova il Totem of Ursoc e il Totem of Ursol'
+  - id: xbh036
+    k: D
+    loc: in
+    en: '**Claws That Rend, Tusks That Gore**: the Claws of the Great Bear from Withermaw and the Tusks of the Unbroken from Bonesnout the Unbroken'
+    it: '**Claws That Rend, Tusks That Gore**: i Claws of the Great Bear da Withermaw e le Tusks of the Unbroken da Bonesnout the Unbroken'
+  - id: xbh037
+    k: D
+    loc: in
+    en: '**Blackmaw Magic**: the Blackmaw Ritual Totem, from Elder Shaman Bloodmane'
+    it: '**Blackmaw Magic**: il Blackmaw Ritual Totem, dall''Elder Shaman Bloodmane'
+  - id: xbh038
+    k: A
+    loc: in
+    en: '**A Lost Memento**: right-click the Feathered Charm Necklace that the satyrs and imps sometimes drop'
+    it: '**A Lost Memento**: clic destro sul Feathered Charm Necklace che a volte lasciano satiri e imp'
+  - id: xbh039
+    k: D
+    loc: in
+    en: '**Blackmaw Reclamation**: kill Varrox Bleakhoof, the last boss, for his head'
+    it: '**Blackmaw Reclamation**: uccidi Varrox Bleakhoof, l''ultimo boss, per la sua testa'
+- title: {en: 6 · After the run, it: 6 · Dopo la run}
+  steps:
+  - id: xbh040
+    k: T
+    loc: out
+    en: '**Blackmaw Reclamation** and **The Twin Bears** to Gatekeeper Rageroar and Lorekeeper Nok, at Ursolan @(42.4,20.2|Azshara)'
+    it: '**Blackmaw Reclamation** e **The Twin Bears** al Gatekeeper Rageroar e al Lorekeeper Nok, a Ursolan @(42.4,20.2|Azshara)'
+  - id: xbh041
+    k: T
+    loc: out
+    en: '**A Lost Memento** to Un''ell, in Azshara'
+    it: '**A Lost Memento** a Un''ell, ad Azshara'
+  - id: xbh042
+    k: T
+    loc: out
+    en: '**Blackmaw Pouches** to Ekkal @(42.0,38.9|Azshara)'
+    it: '**Blackmaw Pouches** a Ekkal @(42.0,38.9|Azshara)'
+  - id: xbh043
+    k: T
+    loc: out
+    en: '**Claws That Rend, Tusks That Gore** to Ogtinc @(42.4,42.6|Azshara)'
+    it: '**Claws That Rend, Tusks That Gore** a Ogtinc @(42.4,42.6|Azshara)'
+  - id: xbh044
+    k: T
+    loc: out
+    en: '**Get to the Roots of It** to Mathrengyl Bearwalker, on your next visit to Darnassus @(35.4,8.4|Darnassus)'
+    it: '**Get to the Roots of It** a Mathrengyl Bearwalker, alla prossima visita a Darnassus @(35.4,8.4|Darnassus)'
+  - id: xbh045
+    k: T
+    loc: out
+    en: '**Blackmaw Magic** to Archmage Timear, on your next visit to Dalaran @(15.4,74.1|Alterac Mountains)'
+    it: '**Blackmaw Magic** all''Archmage Timear, alla prossima visita a Dalaran @(15.4,74.1|Alterac Mountains)'

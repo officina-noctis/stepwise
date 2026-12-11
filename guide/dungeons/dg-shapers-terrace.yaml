@@ -1,0 +1,63 @@
+# dg-shapers-terrace: The Shaper's Terrace
+# Format: guide/README.md
+
+title: The Shaper's Terrace
+zone: Un'Goro Crater
+levels: 58–60
+sections:
+- title: 1 · Ironforge (55+)
+  steps:
+  - id: xsh001
+    k: A
+    loc: out
+    en: '**Panic at the Digsite** and **Mapping the Way Forward** from Curator Thorius, in the Hall of Explorers @(71.5,15.8|Ironforge)'
+    it: '**Panic at the Digsite** e **Mapping the Way Forward** dal Curator Thorius, nella Hall of Explorers @(71.5,15.8|Ironforge)'
+  - id: xsh002
+    k: G
+    loc: out
+    en: fly to Gadgetzan, ride into Un'Goro Crater and fly or ride to Marshal's Refuge
+    it: vola a Gadgetzan, entra a Un'Goro Crater e vola o cavalca fino al Marshal's Refuge
+- title: 2 · Un'Goro Crater
+  steps:
+  - id: xsh003
+    k: D
+    loc: out
+    en: 'gather your share of the 60 Power Crystals from the crystal clusters of the crater: red, blue, green and yellow'
+    it: 'raccogli la tua parte dei 60 Power Crystal dai gruppi di cristalli del cratere: rossi, blu, verdi e gialli'
+  - id: xsh004
+    k: G
+    loc: out
+    en: the portal is on the hill above Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
+    it: il portale è sulla collina sopra il Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xsh005
+    k: A
+    loc: in
+    en: '**Digestible Research** from the Partially Digested Journal, at the abandoned camp in the pond where you drop in'
+    it: '**Digestible Research** dal Partially Digested Journal, all''accampamento abbandonato nello stagno dove cadi entrando'
+  - id: xsh006
+    k: D
+    loc: in
+    en: '**Digestible Research**: 15 Partially Digested Journal Pages'
+    it: '**Digestible Research**: 15 Partially Digested Journal Page'
+  - id: xsh007
+    k: D
+    loc: in
+    en: '**Mapping the Way Forward**: fill in the explorer''s map at five landmarks: the Pillar of Assimilation, the Achromatic Crystal, the Western Gates, the Regrowth Vestibule and the Unearthed Stone Watcher'
+    it: '**Mapping the Way Forward**: completa la mappa dell''esploratore in cinque punti: il Pillar of Assimilation, l''Achromatic Crystal, i Western Gates, il Regrowth Vestibule e l''Unearthed Stone Watcher'
+  - id: xsh008
+    k: D
+    loc: in
+    en: '**Panic at the Digsite**: 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge, the raptor south of the Achromatic Crystal'
+    it: '**Panic at the Digsite**: 6 Ravasaur Matriarch, 9 Ironhide Ravasaur e Venomridge, il raptor a sud dell''Achromatic Crystal'
+  - k: N
+    en: 'To leave you don''t have to walk back: jump off the edge of the terrace and the game moves you outside.'
+    it: 'Per uscire non serve tornare a piedi: salta giù dal bordo della terrazza e il gioco ti porta fuori.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xsh009
+    k: T
+    loc: out
+    en: '**Panic at the Digsite**, **Mapping the Way Forward** and **Digestible Research** to Curator Thorius @(71.5,15.8|Ironforge)'
+    it: '**Panic at the Digsite**, **Mapping the Way Forward** e **Digestible Research** al Curator Thorius @(71.5,15.8|Ironforge)'

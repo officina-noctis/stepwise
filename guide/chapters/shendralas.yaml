@@ -1,0 +1,183 @@
+# shendralas: Shen'dralas · The broken pylons
+# Format: guide/README.md
+
+title: Shen'dralas · The broken pylons
+zone: Shen'dralas
+levels: '45'
+sections:
+- title: {en: 1 · Into Shen'dralas (45), it: 1 · Ingresso a Shen'dralas (45)}
+  steps:
+  - id: sd001
+    k: G
+    en: take the boat to Auberdine from Stormwind Harbor @(22.7,56.7|Stormwind City)
+    it: prendi la nave per Auberdine da Stormwind Harbor @(22.7,56.7|Stormwind City)
+  - id: sd038
+    k: D
+    en: learn the Auberdine flight path from Caylais Moonfeather, on the hill south of the inn @(36.3,45.6|Darkshore). You'll fly from here again in *Tanaris* and later.
+    it: impara il flight path di Auberdine da Caylais Moonfeather, sulla collina a sud della inn @(36.3,45.6|Darkshore). Lo userai di nuovo in *Tanaris* e più avanti.
+  - id: sd039
+    k: G
+    en: fly from Auberdine to Nijel's Point
+    it: vola da Auberdine a Nijel's Point
+  - id: sd002
+    k: G
+    en: ride south from Nijel's Point down the road through eastern Desolace to Magram Village; just past its western edge the path climbs into the Valley of Bones and Shen'dralas @(33.0,5.8)
+    it: da Nijel's Point prendi la strada verso sud attraverso Desolace est fino a Magram Village; appena oltre il suo margine ovest il sentiero sale nella Valley of Bones e a Shen'dralas @(33.0,5.8)
+  - id: sd003
+    k: A
+    en: '**Tattered Journal** from the journal that the Outcast Necromancers drop, in the valley @(27.0,25.5). Players got it within a few kills. Leave the Magram Necromancers alone.'
+    it: '**Tattered Journal** dal diario che lasciano gli Outcast Necromancer, nella valle @(27.0,25.5). Ai giocatori è caduto in poche uccisioni. Lascia stare i Magram Necromancer.'
+  - id: sd004
+    k: A
+    en: '**Strange Pylons** from the crystal on its pedestal, east along the valley @(43.7,34.4). Click it from the road on its west side and move on: the Decrepit Pylon Protectors (42–43) stand east and north-east of it, with a Corpsefeeder and the Magram Necrokhans (elites, 45).'
+    it: '**Strange Pylons** dal cristallo sul piedistallo, più a est lungo la valle @(43.7,34.4). Cliccalo dalla strada sul suo lato ovest e vai avanti: i Decrepit Pylon Protector (42–43) stanno a est e a nord-est, con un Corpsefeeder e i Magram Necrokhan (elite, 45).'
+  - id: sd005
+    k: D
+    en: '**Strange Pylons**: the eastern pylon, at the far end of the quilboar camp of Bristleback Retreat, along the valley road @(72.9,23.1). Let the Corpsefeeder (elite) on the road pass; Kog''thug the Brave (elite 43) and his bodyguards hold the south side of the camp.'
+    it: '**Strange Pylons**: il pilastro est, in fondo al campo dei quilboar di Bristleback Retreat, lungo la strada della valle @(72.9,23.1). Lascia passare il Corpsefeeder (elite) sulla strada; Kog''thug the Brave (elite 43) e le sue guardie tengono il lato sud del campo.'
+  - id: sd006
+    k: D
+    en: '**Strange Pylons**: the third pylon, inside the Shen''dralar temple at the heart of the zone, to the south @(47.5,76.7). The temple''s guards are neutral.'
+    it: '**Strange Pylons**: il terzo pilastro, dentro il tempio Shen''dralar al centro della zona, a sud @(47.5,76.7). Le guardie del tempio sono neutrali.'
+  - id: sd007
+    k: T
+    en: '**Tattered Journal** and **Strange Pylons**, to Mordent Evenshade at his camp on the overlook north-west of the temple, beside the spirit healer @(35.2,46.6)'
+    it: '**Tattered Journal** e **Strange Pylons**, a Mordent Evenshade al suo campo sul belvedere a nord-ovest del tempio, accanto allo spirit healer @(35.2,46.6)'
+  - id: sd008
+    k: A
+    en: '**Fragments of the Pylons** from Mordent Evenshade'
+    it: '**Fragments of the Pylons** da Mordent Evenshade'
+- title:
+    en: 2 · The two centaur villages in Desolace (45)
+    it: 2 · I due villaggi dei centauri in Desolace (45)
+    _flow: false
+  steps:
+  - id: sd009
+    k: G
+    en: ride north out of the valley into Desolace
+    it: esci dalla valle verso nord, in Desolace
+  - id: sd010
+    k: D
+    en: '**Fragments of the Pylons**: the Pylon Fragment at the western edge of Magram Village @(68.1,79.0|Desolace). The Magram Guardians (39–41) leave you alone if you haven''t fought the Magram: pick it up without a fight.'
+    it: '**Fragments of the Pylons**: il Pylon Fragment al margine ovest di Magram Village @(68.1,79.0|Desolace). I Magram Guardian (39–41) ti lasciano stare se non hai combattuto i Magram: raccoglilo senza combattere.'
+  - id: sd011
+    k: D
+    en: '**Fragments of the Pylons**: the Pylon Shard at the southern end of Gelkis Village, west along Desolace''s southern edge @(36.1,85.6|Desolace)'
+    it: '**Fragments of the Pylons**: il Pylon Shard all''estremità sud di Gelkis Village, a ovest lungo il margine sud di Desolace @(36.1,85.6|Desolace)'
+  - id: sd012
+    k: G
+    en: ride east again along Desolace's southern edge and back into the Valley of Bones @(21.2,22.4)
+    it: torna a est lungo il margine sud di Desolace e rientra nella Valley of Bones @(21.2,22.4)
+  - id: sd013
+    k: T
+    en: '**Fragments of the Pylons** to Mordent Evenshade'
+    it: '**Fragments of the Pylons** a Mordent Evenshade'
+  - id: sd014
+    k: A
+    en: '**Powering the Pylons** from Mordent Evenshade. He gives you a Pile of Pylon Parts.'
+    it: '**Powering the Pylons** da Mordent Evenshade. Ti dà un Pile of Pylon Parts.'
+- title: {en: 3 · Powering the pylons (45), it: 3 · Riattivare i pilastri (45)}
+  steps:
+  - id: sd015
+    k: D
+    en: '**Powering the Pylons**: the Mana Sieve, inside the temple beside Historian Biraxas @(46.0,78.2)'
+    it: '**Powering the Pylons**: il Mana Sieve, dentro il tempio accanto a Historian Biraxas @(46.0,78.2)'
+  - id: sd016
+    k: D
+    en: '**Powering the Pylons**: 4 Coalesced Mana Crystals from the Unstable Mana Rifts, the floating sparks along the road north of the temple @(46.3,42.9). You need the Mana Sieve in your bags to gather them.'
+    it: '**Powering the Pylons**: 4 Coalesced Mana Crystal dagli Unstable Mana Rift, le scintille fluttuanti lungo la strada a nord del tempio @(46.3,42.9). Per raccoglierli devi avere il Mana Sieve nelle borse.'
+  - id: sd017
+    k: D
+    en: '**Powering the Pylons**: repair the western pylon with the Pile of Pylon Parts. Go to the road just south of it @(43.9,37.0), pull one Protector at a time to you, and use the parts on the pylon''s west side. Most deaths at this pylon happen on its east side.'
+    it: '**Powering the Pylons**: ripara il pilastro ovest con il Pile of Pylon Parts. Vai sulla strada appena a sud @(43.9,37.0), tira un Protector alla volta verso di te e usa i pezzi sul lato ovest del pilastro. Quasi tutte le morti a questo pilastro avvengono sul suo lato est.'
+  - id: sd018
+    k: D
+    en: '**Powering the Pylons**: 4 more Coalesced Mana Crystals from the rifts, then repair the eastern pylon at Bristleback Retreat the same way, coming in from the west @(73.4,23.9)'
+    it: '**Powering the Pylons**: altri 4 Coalesced Mana Crystal dai rift, poi ripara allo stesso modo il pilastro est a Bristleback Retreat, arrivando da ovest @(73.4,23.9)'
+  - id: sd019
+    k: T
+    en: '**Powering the Pylons** to Mordent Evenshade, back west at the overlook'
+    it: '**Powering the Pylons** a Mordent Evenshade, di nuovo a ovest sul belvedere'
+  - id: sd020
+    k: A
+    en: '**A Brief History Lesson** from Mordent Evenshade'
+    it: '**A Brief History Lesson** da Mordent Evenshade'
+  - id: sd021
+    k: D
+    en: '**A Brief History Lesson**: talk to Mordent once more and hear him out'
+    it: '**A Brief History Lesson**: parla ancora con Mordent e ascolta la sua storia'
+  - id: sd022
+    k: T
+    en: '**A Brief History Lesson** to Mordent Evenshade'
+    it: '**A Brief History Lesson** a Mordent Evenshade'
+  - id: sd023
+    k: A
+    en: '**Meeting the Magister** from Mordent Evenshade'
+    it: '**Meeting the Magister** da Mordent Evenshade'
+  - k: N
+    en: 'If a Prowler dropped a Partially Digested Collar, accept Partially Digested Collar from it and hand it to Liranne, north of the temple @(47.5,65.6): 3,900 XP.'
+    it: 'Se un Prowler ti ha lasciato un Partially Digested Collar, prendi da lì Partially Digested Collar e consegnala a Liranne, a nord del tempio @(47.5,65.6): 3.900 XP.'
+- title: {en: 4 · The temple and the Forlorn Gardens (45), it: 4 · Il tempio e i Forlorn Gardens (45)}
+  steps:
+  - id: sd024
+    k: T
+    en: '**Meeting the Magister** to Magister Kirandis, inside the temple @(47.4,76.5)'
+    it: '**Meeting the Magister** a Magister Kirandis, dentro il tempio @(47.4,76.5)'
+  - id: sd025
+    k: A
+    en: '**A Heart of Crystal** from Historian Biraxas, beside him @(46.0,78.2)'
+    it: '**A Heart of Crystal** da Historian Biraxas, accanto a lui @(46.0,78.2)'
+  - id: sd026
+    k: A
+    en: '**Forlorn Gardens** from Mithera, on the temple''s eastern side @(53.3,76.0)'
+    it: '**Forlorn Gardens** da Mithera, sul lato est del tempio @(53.3,76.0)'
+  - id: sd027
+    k: D
+    en: '**Forlorn Gardens**: examine the pedestal at the southern end of the Forlorn Gardens, east of the temple @(70.4,79.8). The plants attack on sight; the Shen''dralar who wander here are neutral.'
+    it: '**Forlorn Gardens**: esamina il piedistallo all''estremità sud dei Forlorn Gardens, a est del tempio @(70.4,79.8). Le piante attaccano a vista; gli Shen''dralar che girano qui sono neutrali.'
+  - id: sd028
+    k: T
+    en: '**Forlorn Gardens** to Mithera'
+    it: '**Forlorn Gardens** a Mithera'
+  - id: sd029
+    k: A
+    en: '**What They''ve Done to My Peonies** and **Word of the Woods** from Mithera'
+    it: '**What They''ve Done to My Peonies** e **Word of the Woods** da Mithera'
+  - id: sd030
+    k: D
+    en: '**What They''ve Done to My Peonies**: 4 Rowdy Roses @(64.7,74.5), 4 Terrible Tulips @(67.7,73.2) and 20 Malevolent Marigolds, which keep to the northern part of the gardens @(66.5,68.2). Nascent Pylon Protectors (elites, 43) wander through: keep clear.'
+    it: '**What They''ve Done to My Peonies**: 4 Rowdy Rose @(64.7,74.5), 4 Terrible Tulip @(67.7,73.2) e 20 Malevolent Marigold, che stanno nella parte nord dei giardini @(66.5,68.2). Ci passano i Nascent Pylon Protector (elite, 43): stai lontano.'
+  - id: sd031
+    k: T
+    en: '**Word of the Woods** to Woodwyrd, the treant in the middle of the gardens @(69.7,71.8)'
+    it: '**Word of the Woods** a Woodwyrd, il treant al centro dei giardini @(69.7,71.8)'
+  - k: N
+    en: 'Woodwyrd then asks for water from Maraudon, a dungeon: skip it.'
+    it: 'Woodwyrd poi chiede acqua da Maraudon, un dungeon: saltala.'
+  - id: sd032
+    k: T
+    en: '**What They''ve Done to My Peonies** to Mithera'
+    it: '**What They''ve Done to My Peonies** a Mithera'
+  - id: sd033
+    k: D
+    en: '**A Heart of Crystal**: the Depleted Crystal Heart from a Decrepit Pylon Protector (42–43, not elite), back at the western pylon @(44.4,34.9). Pull one from its west side.'
+    it: '**A Heart of Crystal**: il Depleted Crystal Heart da un Decrepit Pylon Protector (42–43, non elite), di nuovo al pilastro ovest @(44.4,34.9). Tirane uno dal lato ovest.'
+  - id: sd034
+    k: T
+    en: '**A Heart of Crystal** to Historian Biraxas'
+    it: '**A Heart of Crystal** a Historian Biraxas'
+  - id: sd035
+    k: A
+    en: '**Mana Mania** from Historian Biraxas'
+    it: '**Mana Mania** da Historian Biraxas'
+  - id: sd036
+    k: D
+    en: '**Mana Mania**: put the heart into an Unstable Mana Rift on the road north of the temple @(46.3,42.9) and kill the Nascent Pylon Protector that comes out. It''s an elite (43) but comes alone: most players killed it without a group. Skip it if you''re low on health or mana.'
+    it: '**Mana Mania**: metti il cuore in un Unstable Mana Rift sulla strada a nord del tempio @(46.3,42.9) e uccidi il Nascent Pylon Protector che ne esce. È un elite (43) ma arriva da solo: quasi tutti i giocatori l''hanno ucciso senza gruppo. Saltala se sei a corto di vita o mana.'
+  - id: sd037
+    k: T
+    en: '**Mana Mania** to Historian Biraxas'
+    it: '**Mana Mania** a Historian Biraxas'
+  - k: N
+    en: 'Shen''dralas has no flight path and no inn. Next: ride back north through the Valley of Bones, west along Desolace''s southern edge and south into Feralas (chapter *Feralas*).'
+    it: 'Shen''dralas non ha flight path né inn. Prossima tappa: torna a nord per la Valley of Bones, a ovest lungo il margine sud di Desolace e poi a sud verso Feralas (capitolo *Feralas*).'
