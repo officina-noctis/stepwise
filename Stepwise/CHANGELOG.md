@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/officina-noctis/stepwise/compare/v1.1.1...v1.1.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* waypoints of the Tanaris and Un'Goro steps on the right map ([#13](https://github.com/officina-noctis/stepwise/issues/13)) ([3703718](https://github.com/officina-noctis/stepwise/commit/370371846e98625c887c00ff20a58b9bc05672e2))
+
 ## [1.1.1](https://github.com/officina-noctis/stepwise/compare/v1.1.0...v1.1.1) (2026-12-11)
 
 
