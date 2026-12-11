@@ -1137,6 +1137,7 @@ do
     check(#wrong == 0, "step coordinates on their quest's map (" .. table.concat(wrong, ", ", 1, math.min(#wrong, 5)) .. ")")
     check(FG.stepById["ug007"].c[1][3] == "Tanaris" and FG.stepById["ws050"].c[1][3] == "Un'Goro Crater",
         "Gadgetzan in the Un'Goro chapter is in Tanaris, Torwa in the Winterspring chapter in Un'Goro")
+    check(FG.stepById["ar024"].c[1][3] == "Hillsbrad Foothills", "the way to Thoradin's Wall in the Arathi chapter is in Hillsbrad")
     realprint("ALL OK coordinate zones")
 end
 
