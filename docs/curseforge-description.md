@@ -1,11 +1,11 @@
 # Stepwise: Forever Leveling Guide
 
-**A 1-60 leveling guide for WoW: Forever, inside the game.** Follow the route step by step, let the arrow show you where to go, and watch the steps check themselves off as you play.
+**Stop alt-tabbing. Start leveling.** Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Read the step, follow the arrow, do the thing, and watch it tick itself off. Repeat until 60.
 
-## What it does
+## Why you'll like it
 
-- **The whole route, 1 to 60.** From your starting zone to Silithus, through Loch Modan, Westfall, Wetlands, Stranglethorn Vale, The Riverglades, Mount Hyjal and the rest, with the dungeons along the way.
-- **Every Alliance race and class.** All 28 race/class pairs. The addon reads your race and class at login and picks the route: Humans start in Elwynn Forest, Dwarves and Gnomes in Dun Morogh, Night Elves in Teldrassil, the High Order Skyborne on Zephras Isle. Class quests, trainer visits and race-only steps show only for the characters they're for.
+- **1 to 60, start to finish.** From your starting zone all the way to Silithus, through Loch Modan, Westfall, Wetlands, Stranglethorn Vale, The Riverglades, Mount Hyjal and everything in between, dungeons included. "Where do I go now?" is no longer a question.
+- **Every Alliance race and class.** All 28 race/class pairs. Stepwise reads your race and class at login and picks your route: Humans start in Elwynn Forest, Dwarves and Gnomes in Dun Morogh, Night Elves in Teldrassil, the High Order Skyborne on Zephras Isle. Class quests, trainer visits and race-only steps show up only for the characters that need them.
 
 | Race | Classes |
 | --- | --- |
@@ -15,14 +15,16 @@
 | Night Elf | Warrior, Hunter, Rogue, Priest, Druid |
 | High Order Skyborne | Warrior, Hunter, Rogue, Mage, Druid |
 
-- **Steps that check themselves off.** Accepting, completing and turning in quests, learning flight paths, setting your hearthstone, reaching a zone, entering a dungeon, killing a boss: the guide notices and moves on.
-- **An arrow that knows where to go.** Waypoints on the quest giver, the turn-in NPC, or the nearest spawn of what you still need, moving on to the next spawn once you've cleared one. Works with TomTom, or with the game's own waypoint.
-- **Overview and talents.** The book button turns the guide window into the guide's Overview: your class's leveling talents with your level's row marked, training, class quests, rotation and gear, your racials, XP bonuses and more. At each level-up the chat tells you where your new talent point goes.
-- **XP recap.** Three figures at a glance for the chapter you're looking at: XP turned in, ready to turn in, and still to do. Hover for the quests behind each one, where to turn them in, and the XP ready for other chapters.
-- **Dungeon prep guides.** 26 short guides that get you ready for a dungeon (quests to pick up, where to find them) as a detour from the route. Finish or leave one and you're back where you were. Each dungeon in the menu shows the quest XP it still gives at your level, to decide whether it's worth the detour.
-- **Quest log check.** Tells you which quests to abandon, which turn-ins you left behind and when your quest log is nearly full.
-- **Two styles.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step and the same icons on the right. The window keeps the size you give it, whatever the steps: small, medium, large, or any size you drag it to; compact shows only the current step, whole. A thin scroll bar shows where you are in the chapter.
-- **Light.** Only the game's own textures and fonts, and nothing running every frame.
+- **It checks itself off.** Accept a quest, finish it, turn it in, grab a flight path, set your hearthstone, walk into a zone or a dungeon, drop a boss: Stepwise notices and moves on. You play, it keeps score.
+- **An arrow with a sense of direction.** It points at the quest giver, the turn-in NPC, or the closest spawn of whatever you still need, and jumps to the next one once you've cleared it. Works with TomTom or with the game's own waypoint.
+- **Your class, sorted.** The book button opens the Overview: leveling talents with your current row marked, training, class quests, rotation, gear, racials, XP bonuses and more. Every time you ding, the chat tells you where the new talent point goes. No more staring at the talent tree wondering.
+- **XP recap.** Three numbers for the chapter you're on: XP turned in, ready to turn in, and still to do. Hover for the quests behind each number, where to turn them in, and the XP already waiting for you in other chapters. Few things feel better than a fat stack of turn-ins.
+- **Dungeon prep guides.** 26 short side trips that load you up with the right quests before you walk in. Finish one or bail out, and you're right back where you left the route. The dungeon menu shows how much quest XP each one still gives at your level, so you know if the detour is worth it.
+- **Quest log check.** Tells you what to abandon, which turn-ins you forgot, and when your log is about to burst.
+- **Pick your look.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step and the same icons on the right. Small, medium, large, or any size you drag it to, and it stays that way. Compact shows only the current step, whole. A thin scroll bar shows where you are in the chapter.
+- **Light as a feather.** Only the game's own textures and fonts, and nothing running every frame. Your FPS won't even notice it's there.
+
+> ⚠️ **For the Alliance! Only the Alliance, for now.** Horde routes are planned for a future version. On a Horde character the addon loads, but the steps won't match your quests.
 
 ## Commands
 
@@ -44,7 +46,7 @@ Left-click the minimap button for the options, right-click it to show or hide th
 ## Good to know
 
 - Made for the **Forever** client only (interface 16001).
-- The guide is in **English and Italian**: it follows your game client, or pick the language in the options. Quests are matched by their quest ID, so steps check off on a client in any language.
+- **Speaks your language.** The guide is in English and Italian: it follows your game client, or pick the language in the options. Quests are matched by their quest ID, so steps check off on a client in any language.
 
 ## Credits
 
