@@ -1706,6 +1706,13 @@ do
         and txt:find("ReadyCheck-Ready", 1, true)
         and txt:find("|cffb0b0b0" .. FG.FormatNumber(r1.todo.total), 1, true) and not txt:find("turn in", 1, true),
         "XP line: three coloured figures, no words (" .. txt:gsub("|T.-|t", "#") .. ")")
+    -- a collapsed header hides its quests from the log's rows, not from the guide
+    local logRows = C_QuestLog.GetNumQuestLogEntries
+    C_QuestLog.GetNumQuestLogEntries = function() return 0, #qorder end
+    local rc = FG:XPRecap()
+    check(#rc.ready.list == 1 and rc.ready.list[1].id == cid and #rc.todo.list == #r1.todo.list,
+        "XP recap: a chapter quest under a collapsed header of the log is still Ready")
+    C_QuestLog.GetNumQuestLogEntries = logRows
     -- another chapter: its own figures, the same ready quests outside it
     local here = FG.CDB.chapter
     FG:ShiftChapter(1)
@@ -1787,6 +1794,32 @@ do
     ns.Data.questXP[999001], ns.Data.questXP[999002] = nil, nil
     UnitXPMax = nil
     FG:RenderUI()
+    -- Tanaris · Un'Goro Crater with every turn-in ready and the log's headers collapsed: all Ready
+    do
+        local here = FG.CDB.chapter
+        FG:SetChapter("ungoro")
+        local ids = {}
+        for _, st in ipairs(FG:Chapter().steps) do
+            if st.k == "T" and st.q and FG:IsVisible(st) then
+                for _, key in ipairs(st.q) do
+                    local id = FG.idByKey[key]
+                    if id and not qlog[id] then
+                        ids[#ids + 1] = id
+                        qlog[id] = { title = FG.titleByKey[key], complete = true }
+                        qorder[#qorder + 1] = id
+                    end
+                end
+            end
+        end
+        local logRows = C_QuestLog.GetNumQuestLogEntries
+        C_QuestLog.GetNumQuestLogEntries = function() return 0, #qorder end
+        local r = FG:XPRecap()
+        C_QuestLog.GetNumQuestLogEntries = logRows
+        check(#ids > 10 and #r.ready.list == #ids and #r.todo.list == 0 and #r.other.list == 0,
+            "XP recap: " .. tostring(r.chapter) .. ", " .. #ids .. " quests ready, " .. #r.ready.list .. " Ready")
+        wipe(qlog) wipe(qorder)
+        FG:SetChapter(here)
+    end
     -- 0.9.8: where each ready quest is turned in, from the game's quest markers
     questPOIs[1432] = { { questID = 999001, x = 0.351, y = 0.482 } }
     questPOIs[1426] = { { questID = 999002, x = 0.226, y = 0.714 }, { questID = 999009, x = 0.5, y = 0.5 } }

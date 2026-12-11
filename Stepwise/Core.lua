@@ -1052,16 +1052,27 @@ end
 -- Quests in the log with their objectives done: { {id, title, xp, src}, ... }, total XP, and
 -- how many have no XP from the game or the table.
 function FG:ReadyQuests()
-    local list, total, unknown = {}, 0, 0
+    local list, total, unknown, seen = {}, 0, 0, {}
+    local function add(id, title)
+        if seen[id] then return end
+        seen[id] = true
+        local xp, src = self:LogQuestXP(id)
+        list[#list + 1] = { id = id, title = title or self.titleCache[id] or ("#" .. id), xp = xp, src = src }
+        if xp then total = total + xp else unknown = unknown + 1 end
+    end
+    -- the guide's quests by ID, like the steps: the log's rows skip quests under a collapsed header
+    for id, key in pairs(self.keyById) do
+        if C_QuestLog.GetLogIndexForQuestID(id) and self:QuestState(key) == 2 then
+            add(id, self.titleCache[id] or C_QuestLog.GetTitleForQuestID(id) or self.titleByKey[key])
+        end
+    end
     local n = C_QuestLog.GetNumQuestLogEntries() or 0
     for i = 1, n do
         local info = C_QuestLog.GetInfo(i)
         local id = info and not info.isHeader and info.questID
         if id and id > 0 and ((C_QuestLog.ReadyForTurnIn and C_QuestLog.ReadyForTurnIn(id))
             or (C_QuestLog.IsComplete and C_QuestLog.IsComplete(id))) then
-            local xp, src = self:LogQuestXP(id)
-            list[#list + 1] = { id = id, title = info.title or self.titleCache[id] or ("#" .. id), xp = xp, src = src }
-            if xp then total = total + xp else unknown = unknown + 1 end
+            add(id, info.title)
         end
     end
     table.sort(list, function(a, b) return (a.xp or -1) > (b.xp or -1) end)
@@ -1180,11 +1191,17 @@ function FG:XPRecap()
                     if id and not seen[id] then
                         seen[id] = true
                         local title = self.titleByKey[key] or ("#" .. id)
-                        if self:QuestState(key) == 3 then
+                        local state = self:QuestState(key)
+                        if state == 3 then
                             local xp, src = self:TurnedInXP(id)
                             add(r.done, { id = id, title = title, xp = xp, src = src })
-                        elseif readyById[id] then
-                            add(r.ready, readyById[id])
+                        elseif state == 2 then
+                            local q = readyById[id]
+                            if not q then
+                                local xp, src = self:LogQuestXP(id)
+                                q = { id = id, title = title, xp = xp, src = src }
+                            end
+                            add(r.ready, q)
                         elseif not self:IsDone(step) then
                             local xp, src = self:LogQuestXP(id)
                             add(r.todo, { id = id, title = title, xp = xp, src = src })
