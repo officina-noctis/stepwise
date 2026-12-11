@@ -1,0 +1,28 @@
+name: Feature request
+description: An idea to make Stepwise better
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea! Stepwise aims to stay simple, so tell us the problem first, then the solution you have in mind.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem
+      description: What bothers you, or what you miss while leveling with the guide.
+      placeholder: When I come back after a break, I don't remember which quests I still have to turn in.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you would like Stepwise to help. A sketch or a screenshot from another addon is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today
+      description: How you work around it now, with other addons or by hand. Leave it empty if you don't.
