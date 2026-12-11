@@ -1,0 +1,694 @@
+# plaguelands: Western & Eastern Plaguelands
+# Format: guide/README.md
+
+title: Western & Eastern Plaguelands
+zone: Western Plaguelands
+levels: 55–56
+sections:
+- title: {en: 1 · Rut'theran and Ironforge (55), it: 1 · Rut'theran e Ironforge (55)}
+  steps:
+  - id: pl001
+    k: G
+    en: fly from Everlook to Rut'theran Village. The flight changes at Talonbranch Glade and Auberdine.
+    it: vola da Everlook a Rut'theran Village. Il volo fa scalo a Talonbranch Glade e ad Auberdine.
+  - id: pl002
+    k: T
+    en: '**Moontouched Wildkin** to Erelas Ambersky @(55.5,92.0|Teldrassil)'
+    it: '**Moontouched Wildkin** a Erelas Ambersky @(55.5,92.0|Teldrassil)'
+  - k: N
+    en: 'Erelas then sends you back to Ranshalla in Winterspring: skip it.'
+    it: 'Erelas poi ti rimanda da Ranshalla a Winterspring: saltala.'
+  - id: pl142
+    k: G
+    en: take the portal to Darnassus @(55.9,89.3|Teldrassil)
+    it: prendi il portale per Darnassus @(55.9,89.3|Teldrassil)
+  - id: pl143
+    k: A
+    en: '**The New Frontier** from Herald Moonstalker, by the Temple of the Moon @(47.8,81.9|Darnassus)'
+    it: '**The New Frontier** dall''Herald Moonstalker, vicino al Temple of the Moon @(47.8,81.9|Darnassus)'
+  - id: pl144
+    k: T
+    en: '**The New Frontier** to Arch Druid Fandral Staghelm, at the top of the druids'' building @(34.8,9.3|Darnassus). Go in by its south door @(35.8,11.6|Darnassus).'
+    it: '**The New Frontier** all''Arch Druid Fandral Staghelm, in cima all''edificio dei druidi @(34.8,9.3|Darnassus). Entra dalla porta sud @(35.8,11.6|Darnassus).'
+  - id: pl145
+    k: A
+    en: the next **The New Frontier** from Arch Druid Fandral Staghelm
+    it: la successiva **The New Frontier** dall'Arch Druid Fandral Staghelm
+  - id: pl146
+    k: T
+    en: '**The New Frontier** to Mathrengyl Bearwalker, lower down in the same building @(35.4,8.4|Darnassus)'
+    it: '**The New Frontier** a Mathrengyl Bearwalker, più in basso nello stesso edificio @(35.4,8.4|Darnassus)'
+  - id: pl147
+    k: A
+    en: '**Rabine Saturna** from Mathrengyl Bearwalker. Rabine is in Moonglade, where *Mount Hyjal* takes you: keep it. Her next quest opens Layo Starstrike''s chain in Silithus.'
+    it: '**Rabine Saturna** da Mathrengyl Bearwalker. Rabine è a Moonglade, dove ti porta *Mount Hyjal*: tienila. La sua quest successiva apre la catena di Layo Starstrike a Silithus.'
+  - id: pl148
+    k: G
+    en: take the portal back to Rut'theran Village
+    it: prendi il portale per tornare a Rut'theran Village
+  - id: pl003
+    k: G
+    en: fly from Rut'theran Village to Auberdine, take the boat to Menethil Harbor (its first stop) and fly to Ironforge
+    it: vola da Rut'theran Village ad Auberdine, prendi la nave per Menethil Harbor (la sua prima fermata) e vola a Ironforge
+  - id: pl004
+    k: T
+    en: '**A Little Slime Goes a Long Way** to Laris Geardawdle, in the Hall of Explorers @(75.8,23.4|Ironforge)'
+    it: '**A Little Slime Goes a Long Way** a Laris Geardawdle, nella Hall of Explorers @(75.8,23.4|Ironforge)'
+  - id: pl005
+    k: A
+    en: '**The Sovereign Imperative** from Lieutenant Rotimer @(32.2,63.3|Ironforge). It goes to Lieutenant Haggerdin, on the road to Chillwind Camp.'
+    it: '**The Sovereign Imperative** dal Lieutenant Rotimer @(32.2,63.3|Ironforge). Va al Lieutenant Haggerdin, sulla strada per Chillwind Camp.'
+  - id: pl006
+    k: A
+    en: '**Taking Back Silithus** from Cenarion Emissary Jademoon, by the flight master @(58.5,47.3|Ironforge). It goes to Silithus, the last chapter: keep it.'
+    it: '**Taking Back Silithus** dalla Cenarion Emissary Jademoon, vicino al flight master @(58.5,47.3|Ironforge). Va a Silithus, l''ultimo capitolo: tienila.'
+  - id: pl007
+    k: TR
+    class: [priest]
+    en: train your 54 and 56 ranks with High Priestess Mims @(24.8,10.0|Ironforge)
+    it: i rank del 54 e del 56 da High Priestess Mims @(24.8,10.0|Ironforge)
+  - id: pl008
+    k: TR
+    class: [warrior]
+    en: train your 54 and 56 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: i rank del 54 e del 56 da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: pl149
+    k: TR
+    class: [hunter]
+    en: Multi-Shot (Rank 4) and Explosive Trap (Rank 3) at 54, and Raptor Strike (Rank 8), Immolation Trap (Rank 5), Aspect of the Wild (Rank 2) and Viper Sting (Rank 3) at 56, from Olmin Burningbeard @(70.9,83.6|Ironforge)
+    it: Multi-Shot (Rank 4) ed Explosive Trap (Rank 3) al 54, e Raptor Strike (Rank 8), Immolation Trap (Rank 5), Aspect of the Wild (Rank 2) e Viper Sting (Rank 3) al 56, da Olmin Burningbeard @(70.9,83.6|Ironforge)
+  - id: pl150
+    k: TR
+    class: [rogue]
+    en: Deadly Poison IV, Sinister Strike (Rank 8) and Garrote (Rank 6) at 54, and Wound Poison IV, Eviscerate (Rank 8) and Expose Armor (Rank 5) at 56, from Fenthwick @(51.5,15.3|Ironforge)
+    it: Deadly Poison IV, Sinister Strike (Rank 8) e Garrote (Rank 6) al 54, e Wound Poison IV, Eviscerate (Rank 8) ed Expose Armor (Rank 5) al 56, da Fenthwick @(51.5,15.3|Ironforge)
+  - id: pl153
+    k: TR
+    class: [shaman]
+    en: your 52, 54 and 56 ranks from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: i rank del 52, 54 e 56 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: pl157
+    k: TR
+    class: [paladin]
+    en: Greater Blessing of Might at 52; Greater Blessing of Wisdom at 54; plus your other 52, 54 and 56 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Greater Blessing of Might al 52; Greater Blessing of Wisdom al 54; più gli altri rank del 52, 54 e 56, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: pl156
+    k: TR
+    class: [warlock]
+    en: your 52, 54 and 56 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: i rank del 52, 54 e 56, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: pl155
+    k: TR
+    class: [mage]
+    en: Arcane Brilliance at 56; plus your other 52, 54 and 56 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Arcane Brilliance al 56; più gli altri rank del 52, 54 e 56, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: pl009
+    k: G
+    en: fly from Ironforge to Southshore
+    it: vola da Ironforge a Southshore
+- title: {en: 2 · Alterac and Chillwind Camp (55), it: 2 · Alterac e Chillwind Camp (55)}
+  steps:
+  - id: pl010
+    k: G
+    en: ride north into the Alterac Mountains and west to the walls of Dalaran
+    it: vai a nord nelle Alterac Mountains e a ovest fino alle mura di Dalaran
+  - id: pl011
+    k: T
+    en: '**Thicker Than Water** to Orphan Matron Aria @(21.6,73.2|Alterac Mountains)'
+    it: '**Thicker Than Water** a Orphan Matron Aria @(21.6,73.2|Alterac Mountains)'
+  - id: pl012
+    k: T
+    en: '**The Sovereign Imperative** to Lieutenant Haggerdin, who camps beside the road north to Chillwind Camp @(39.5,81.2|Alterac Mountains)'
+    it: '**The Sovereign Imperative** al Lieutenant Haggerdin, accampato accanto alla strada verso nord per Chillwind Camp @(39.5,81.2|Alterac Mountains)'
+  - id: pl013
+    k: G
+    en: ride north to Chillwind Camp @(42.7,84.0)
+    it: vai a nord fino a Chillwind Camp @(42.7,84.0)
+  - id: pl014
+    k: T
+    en: '**The Everlook Report** to Argent Officer Pureheart @(43.0,83.6)'
+    it: '**The Everlook Report** all''Argent Officer Pureheart @(43.0,83.6)'
+  - id: pl015
+    k: A
+    en: '**Argent Dawn Commission** from Argent Officer Pureheart'
+    it: '**Argent Dawn Commission** dall''Argent Officer Pureheart'
+  - id: pl016
+    k: T
+    en: '**Argent Dawn Commission** to Argent Officer Pureheart. Wear the commission as a trinket: the Scourge drop Scourgestones for small Argent Dawn quests.'
+    it: '**Argent Dawn Commission** all''Argent Officer Pureheart. Indossa la commissione come trinket: lo Scourge lascia Scourgestone per piccole quest dell''Argent Dawn.'
+  - id: pl017
+    k: A
+    en: '**A Plague Upon Thee** from Nathaniel Dumah @(43.4,84.8). The termites are in the Plaguewood, at the end of the chapter: keep it.'
+    it: '**A Plague Upon Thee** da Nathaniel Dumah @(43.4,84.8). Le termiti sono nella Plaguewood, alla fine del capitolo: tienila.'
+  - id: pl018
+    k: A
+    en: '**All Along the Watchtowers** from Commander Ashlam Valorfist @(42.7,84.0)'
+    it: '**All Along the Watchtowers** dal Commander Ashlam Valorfist @(42.7,84.0)'
+- title: {en: 3 · Andorhal and Felstone Field (55), it: 3 · Andorhal e Felstone Field (55)}
+  steps:
+  - id: pl019
+    k: D
+    en: '**All Along the Watchtowers**: use the Beacon Torch at the foot of each of the four watchtowers around the edge of Andorhal, north of the camp @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) and @(46.6,71.1). Skeletal Warlords and Flesh Golems (elite, 57) walk the streets, and the Fallen Hero of the Horde (elite, 59) wanders between Andorhal and Northridge: keep to the towers at the edge.'
+    it: '**All Along the Watchtowers**: usa la Beacon Torch ai piedi di ognuna delle quattro torri di guardia ai margini di Andorhal, a nord del campo @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) e @(46.6,71.1). Per le strade girano Skeletal Warlord e Flesh Golem (elite, 57), e il Fallen Hero of the Horde (elite, 59) vaga tra Andorhal e Northridge: resta alle torri sul margine.'
+  - id: pl020
+    k: D
+    en: '**Target: Felstone Field**: the Felstone Field Cauldron Key from Cauldron Lord Bilemaw (53), among the Jabbering Ghouls (54) at the cauldron west of Andorhal @(37.0,57.3)'
+    it: '**Target: Felstone Field**: la Felstone Field Cauldron Key dal Cauldron Lord Bilemaw (53), tra i Jabbering Ghoul (54) al calderone a ovest di Andorhal @(37.0,57.3)'
+  - id: pl021
+    k: T
+    en: '**Target: Felstone Field** at the Scourge Cauldron @(37.2,56.8)'
+    it: '**Target: Felstone Field** allo Scourge Cauldron @(37.2,56.8)'
+  - id: pl022
+    k: A
+    en: '**Return to Chillwind Camp** from the Scourge Cauldron'
+    it: '**Return to Chillwind Camp** dallo Scourge Cauldron'
+  - id: pl023
+    k: A
+    en: '**Better Late Than Never** from Janice Felstone''s ghost, upstairs in the farmhouse at the field''s edge @(38.4,54.1)'
+    it: '**Better Late Than Never** dal fantasma di Janice Felstone, al piano di sopra della fattoria sul margine del campo @(38.4,54.1)'
+  - id: pl024
+    k: T
+    en: '**Better Late Than Never** at Janice''s Parcel, inside the house @(38.7,55.2)'
+    it: '**Better Late Than Never** al Janice''s Parcel, dentro la casa @(38.7,55.2)'
+  - id: pl025
+    k: A
+    en: 'the next **Better Late Than Never** from Janice''s Parcel. It goes to Stormwind: keep it.'
+    it: 'la successiva **Better Late Than Never** dal Janice''s Parcel. Va a Stormwind: tienila.'
+  - id: pl026
+    k: G
+    en: ride back south to Chillwind Camp
+    it: torna a sud a Chillwind Camp
+  - id: pl027
+    k: T
+    en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
+    it: '**Return to Chillwind Camp** alla High Priestess MacDonnell @(43.0,84.5)'
+  - id: pl028
+    k: A
+    en: '**Target: Dalson''s Tears** from High Priestess MacDonnell'
+    it: '**Target: Dalson''s Tears** dalla High Priestess MacDonnell'
+  - id: pl029
+    k: T
+    en: '**All Along the Watchtowers** to Commander Ashlam Valorfist @(42.7,84.0)'
+    it: '**All Along the Watchtowers** al Commander Ashlam Valorfist @(42.7,84.0)'
+  - id: pl030
+    k: A
+    en: '**Scholomance** from Commander Ashlam Valorfist, at 55'
+    it: '**Scholomance** dal Commander Ashlam Valorfist, al 55'
+  - id: pl031
+    k: T
+    en: '**Scholomance** to Alchemist Arbington, beside him @(42.7,83.8)'
+    it: '**Scholomance** all''Alchemist Arbington, accanto a lui @(42.7,83.8)'
+  - id: pl032
+    k: A
+    en: '**Skeletal Fragments** from Alchemist Arbington'
+    it: '**Skeletal Fragments** dall''Alchemist Arbington'
+- title:
+    en: 4 · Darrowshire, the Writhing Haunt and Dalson's Tears (55–56)
+    it: 4 · Darrowshire, il Writhing Haunt e Dalson's Tears (55–56)
+    _flow: false
+  steps:
+  - id: pl033
+    k: A
+    en: '**Little Pamela** from Marlene Redpath, in her farmhouse on Sorrow Hill, east of the camp @(49.2,78.6)'
+    it: '**Little Pamela** da Marlene Redpath, nella sua fattoria su Sorrow Hill, a est del campo @(49.2,78.6)'
+  - id: pl034
+    k: G
+    en: follow the southern road east into the Eastern Plaguelands. The ruins of Darrowshire lie south of the road.
+    it: segui la strada sud verso est fino alle Eastern Plaguelands. Le rovine di Darrowshire sono a sud della strada.
+  - id: pl035
+    k: T
+    en: '**Little Pamela** to Pamela Redpath''s ghost, by the ruined house at the south end @(31.2,78.0|Eastern Plaguelands)'
+    it: '**Little Pamela** al fantasma di Pamela Redpath, vicino alla casa in rovina all''estremità sud @(31.2,78.0|Eastern Plaguelands)'
+  - id: pl036
+    k: A
+    en: '**Pamela''s Doll** from Pamela Redpath'
+    it: '**Pamela''s Doll** da Pamela Redpath'
+  - id: pl037
+    k: D
+    en: '**Pamela''s Doll**: the doll''s head, left side and right side in the ruined houses of Darrowshire @(33.1,78.2|Eastern Plaguelands); put them together. Picking one up can call out ghosts.'
+    it: '**Pamela''s Doll**: la testa, il lato sinistro e il lato destro della bambola nelle case in rovina di Darrowshire @(33.1,78.2|Eastern Plaguelands); poi rimettila insieme. Raccogliere un pezzo può far comparire dei fantasmi.'
+  - id: pl038
+    k: T
+    en: '**Pamela''s Doll** to Pamela Redpath'
+    it: '**Pamela''s Doll** a Pamela Redpath'
+  - id: pl039
+    k: A
+    en: '**Auntie Marlene** and **Uncle Carlin** from Pamela Redpath. Carlin is at Light''s Hope Chapel, later: keep it.'
+    it: '**Auntie Marlene** e **Uncle Carlin** da Pamela Redpath. Carlin è a Light''s Hope Chapel, più avanti: tienila.'
+  - id: pl040
+    k: G
+    en: ride back west along the road to Marlene's farmhouse
+    it: torna a ovest lungo la strada fino alla fattoria di Marlene
+  - id: pl041
+    k: T
+    en: '**Auntie Marlene** to Marlene Redpath, upstairs @(49.2,78.6)'
+    it: '**Auntie Marlene** a Marlene Redpath, al piano di sopra @(49.2,78.6)'
+  - id: pl042
+    k: A
+    en: '**A Strange Historian** from Marlene Redpath'
+    it: '**A Strange Historian** da Marlene Redpath'
+  - id: pl043
+    k: D
+    en: '**A Strange Historian**: Joseph''s Wedding Ring, at Joseph Redpath''s Monument just north of the farmhouse @(49.7,76.8)'
+    it: '**A Strange Historian**: il Joseph''s Wedding Ring, al Joseph Redpath''s Monument appena a nord della fattoria @(49.7,76.8)'
+  - id: pl044
+    k: A
+    en: '**The Wildlife Suffers Too** from Mulgris Deepriver, by the farm at the Writhing Haunt, north of Marlene @(53.7,64.7)'
+    it: '**The Wildlife Suffers Too** da Mulgris Deepriver, alla fattoria del Writhing Haunt, a nord di Marlene @(53.7,64.7)'
+  - id: pl045
+    k: D
+    en: '**The Wildlife Suffers Too**: 8 Diseased Wolves around the Writhing Haunt @(50.9,62.5)'
+    it: '**The Wildlife Suffers Too**: 8 Diseased Wolf intorno al Writhing Haunt @(50.9,62.5)'
+  - id: pl046
+    k: T
+    en: '**The Wildlife Suffers Too** to Mulgris Deepriver'
+    it: '**The Wildlife Suffers Too** a Mulgris Deepriver'
+  - id: pl047
+    k: A
+    en: the next **The Wildlife Suffers Too** from Mulgris Deepriver
+    it: la successiva **The Wildlife Suffers Too** da Mulgris Deepriver
+  - id: pl048
+    k: D
+    en: '**The Wildlife Suffers Too**: 8 Diseased Grizzlies (55–56) in the woods east and north of Mulgris @(54.6,51.8) and @(58.3,58.7)'
+    it: '**The Wildlife Suffers Too**: 8 Diseased Grizzly (55–56) nei boschi a est e a nord di Mulgris @(54.6,51.8) e @(58.3,58.7)'
+  - id: pl049
+    k: T
+    en: '**The Wildlife Suffers Too** to Mulgris Deepriver @(53.7,64.7)'
+    it: '**The Wildlife Suffers Too** a Mulgris Deepriver @(53.7,64.7)'
+  - k: N
+    en: 'Mulgris then sends you to Darnassus: skip it.'
+    it: 'Mulgris poi ti manda a Darnassus: saltala.'
+  - id: pl050
+    k: A
+    en: '**Mrs. Dalson''s Diary** from the diary in the barn at Dalson''s Tears, north-west of Mulgris @(47.8,50.7)'
+    it: '**Mrs. Dalson''s Diary** dal diario nel fienile di Dalson''s Tears, a nord-ovest di Mulgris @(47.8,50.7)'
+  - id: pl051
+    k: T
+    en: '**Mrs. Dalson''s Diary** at the diary'
+    it: '**Mrs. Dalson''s Diary** al diario'
+  - id: pl052
+    k: D
+    en: the Dalson Outhouse Key, from the skeleton that wanders around the farm @(47.7,49.9)
+    it: la Dalson Outhouse Key, dallo scheletro che gira intorno alla fattoria @(47.7,49.9)
+  - id: pl053
+    k: A
+    en: '**Locked Away** from the Outhouse @(48.1,49.6)'
+    it: '**Locked Away** dall''Outhouse @(48.1,49.6)'
+  - id: pl054
+    k: T
+    en: '**Locked Away** at the Outhouse. Farmer Dalson comes out: kill him for the Dalson Cabinet Key.'
+    it: '**Locked Away** all''Outhouse. Esce il Farmer Dalson: uccidilo per la Dalson Cabinet Key.'
+  - id: pl055
+    k: A
+    en: the next **Locked Away** from the Locked Cabinet, in the farmhouse @(47.4,49.6)
+    it: la successiva **Locked Away** dal Locked Cabinet, nella fattoria @(47.4,49.6)
+  - id: pl056
+    k: T
+    en: '**Locked Away** at the Locked Cabinet'
+    it: '**Locked Away** al Locked Cabinet'
+  - id: pl057
+    k: D
+    en: '**Target: Dalson''s Tears**: the Dalson''s Tears Cauldron Key from the Cauldron Lord south-west of the farmhouse @(46.1,52.5)'
+    it: '**Target: Dalson''s Tears**: la Dalson''s Tears Cauldron Key dal Cauldron Lord a sud-ovest della fattoria @(46.1,52.5)'
+  - id: pl058
+    k: T
+    en: '**Target: Dalson''s Tears** at the Scourge Cauldron @(46.2,51.9)'
+    it: '**Target: Dalson''s Tears** allo Scourge Cauldron @(46.2,51.9)'
+  - id: pl059
+    k: A
+    en: '**Return to Chillwind Camp** from the Scourge Cauldron'
+    it: '**Return to Chillwind Camp** dallo Scourge Cauldron'
+  - id: pl060
+    k: G
+    en: ride back south to Chillwind Camp
+    it: torna a sud a Chillwind Camp
+  - id: pl061
+    k: T
+    en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
+    it: '**Return to Chillwind Camp** alla High Priestess MacDonnell @(43.0,84.5)'
+  - id: pl062
+    k: A
+    en: '**Target: Writhing Haunt** from High Priestess MacDonnell'
+    it: '**Target: Writhing Haunt** dalla High Priestess MacDonnell'
+  - k: N
+    en: If you collected 20 Minion's Scourgestones or 10 Invader's Scourgestones, Argent Officer Pureheart takes them now (550 XP each).
+    it: Se hai raccolto 20 Minion's Scourgestone o 10 Invader's Scourgestone, l'Argent Officer Pureheart li prende adesso (550 XP ciascuna).
+- title: {en: 5 · Chromie and Andorhal (56), it: 5 · Chromie e Andorhal (56)}
+  steps:
+  - id: pl063
+    k: T
+    en: '**A Strange Historian** to Chromie, upstairs in the ruined inn on the west side of Andorhal @(39.5,66.8)'
+    it: '**A Strange Historian** a Chromie, al piano di sopra della locanda in rovina sul lato ovest di Andorhal @(39.5,66.8)'
+  - id: pl064
+    k: A
+    en: '**The Annals of Darrowshire** and **A Matter of Time** from Chromie'
+    it: '**The Annals of Darrowshire** e **A Matter of Time** da Chromie'
+  - id: pl065
+    k: D
+    en: '**The Annals of Darrowshire**: the right one of the musty tomes in Andorhal''s town hall @(43.5,69.8). Skeletal Warlords and Flesh Golems (elite, 57) walk the streets: let them pass.'
+    it: '**The Annals of Darrowshire**: il tomo giusto tra quelli ammuffiti nel municipio di Andorhal @(43.5,69.8). Per le strade girano Skeletal Warlord e Flesh Golem (elite, 57): lasciali passare.'
+  - id: pl066
+    k: D
+    en: '**Skeletal Fragments**: 15 Skeletal Fragments from any skeleton in Andorhal @(40.0,67.7)'
+    it: '**Skeletal Fragments**: 15 Skeletal Fragment da qualsiasi scheletro di Andorhal @(40.0,67.7)'
+  - id: pl067
+    k: D
+    en: '**A Matter of Time**: use the Temporal Displacer by each grain silo on the north side of town and kill 15 Temporal Parasites (55–57) @(46.8,62.6). One silo at a time, away from the elites.'
+    it: '**A Matter of Time**: usa il Temporal Displacer vicino a ogni silo del grano sul lato nord della città e uccidi 15 Temporal Parasite (55–57) @(46.8,62.6). Un silo alla volta, lontano dagli elite.'
+  - id: pl068
+    k: T
+    en: '**A Matter of Time** to Chromie @(39.5,66.8)'
+    it: '**A Matter of Time** a Chromie @(39.5,66.8)'
+  - id: pl069
+    k: A
+    en: '**Counting Out Time** from Chromie'
+    it: '**Counting Out Time** da Chromie'
+  - id: pl070
+    k: D
+    en: '**Counting Out Time**: 5 watches from the small lockboxes in the rubble all over Andorhal @(40.4,67.6). Ghouls and skeletons stand next to most of them.'
+    it: '**Counting Out Time**: 5 orologi dai piccoli forzieri tra le macerie di Andorhal @(40.4,67.6). Accanto a quasi tutti ci sono ghoul e scheletri.'
+  - id: pl071
+    k: T
+    en: '**Counting Out Time** and **The Annals of Darrowshire** to Chromie'
+    it: '**Counting Out Time** e **The Annals of Darrowshire** a Chromie'
+  - id: pl072
+    k: A
+    en: '**Brother Carlin** from Chromie. Carlin is at Light''s Hope Chapel: keep it.'
+    it: '**Brother Carlin** da Chromie. Carlin è a Light''s Hope Chapel: tienila.'
+  - id: pl073
+    k: D
+    en: '**Target: Writhing Haunt**: the Writhing Haunt Cauldron Key from the Cauldron Lord at the Writhing Haunt, by Mulgris'' farm @(52.7,66.0)'
+    it: '**Target: Writhing Haunt**: la Writhing Haunt Cauldron Key dal Cauldron Lord del Writhing Haunt, vicino alla fattoria di Mulgris @(52.7,66.0)'
+  - id: pl074
+    k: T
+    en: '**Target: Writhing Haunt** at the Scourge Cauldron @(53.0,65.6)'
+    it: '**Target: Writhing Haunt** allo Scourge Cauldron @(53.0,65.6)'
+  - id: pl075
+    k: A
+    en: '**Return to Chillwind Camp** from the Scourge Cauldron'
+    it: '**Return to Chillwind Camp** dallo Scourge Cauldron'
+  - id: pl076
+    k: G
+    en: ride back south to Chillwind Camp
+    it: torna a sud a Chillwind Camp
+  - id: pl077
+    k: T
+    en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
+    it: '**Return to Chillwind Camp** alla High Priestess MacDonnell @(43.0,84.5)'
+  - id: pl078
+    k: A
+    en: '**Target: Gahrron''s Withering** from High Priestess MacDonnell'
+    it: '**Target: Gahrron''s Withering** dalla High Priestess MacDonnell'
+  - id: pl079
+    k: T
+    en: '**Skeletal Fragments** to Alchemist Arbington @(42.7,83.8)'
+    it: '**Skeletal Fragments** all''Alchemist Arbington @(42.7,83.8)'
+  - k: N
+    en: 'Arbington''s next task goes to Gadgetzan: skip it. If you''re 56 now, take section 6; otherwise go on to section 7.'
+    it: 'Il compito successivo di Arbington va a Gadgetzan: saltalo. Se adesso sei al 56, fai la sezione 6; altrimenti passa alla sezione 7.'
+- title: {en: '6 · Stormwind, if you''re 56 (56)', it: '6 · Stormwind, se sei al 56 (56)'}
+  steps:
+  - id: pl080
+    k: G
+    en: fly from Chillwind Camp to Stormwind
+    it: vola da Chillwind Camp a Stormwind
+  - id: pl081
+    k: A
+    en: '**The First and the Last** from Highlord Bolvar Fordragon, in Stormwind Keep @(80.2,38.3|Stormwind City)'
+    it: '**The First and the Last** da Highlord Bolvar Fordragon, nello Stormwind Keep @(80.2,38.3|Stormwind City)'
+  - id: pl082
+    k: T
+    en: '**The First and the Last** to Master Mathias Shaw, in SI:7 @(78.3,70.7|Stormwind City)'
+    it: '**The First and the Last** a Master Mathias Shaw, all''SI:7 @(78.3,70.7|Stormwind City)'
+  - id: pl083
+    k: A
+    en: '**Honor the Dead** from Master Mathias Shaw'
+    it: '**Honor the Dead** da Master Mathias Shaw'
+  - id: pl084
+    k: T
+    en: '**Honor the Dead** to Master Mathias Shaw'
+    it: '**Honor the Dead** a Master Mathias Shaw'
+  - id: pl085
+    k: A
+    en: '**Flint Shadowmore** from Master Mathias Shaw'
+    it: '**Flint Shadowmore** da Master Mathias Shaw'
+  - id: pl086
+    k: T
+    en: '**Better Late Than Never** to Royal Factor Bathrilor, in the Trade District @(57.2,48.1|Stormwind City)'
+    it: '**Better Late Than Never** al Royal Factor Bathrilor, nel Trade District @(57.2,48.1|Stormwind City)'
+  - id: pl087
+    k: A
+    en: '**Good Natured Emma** from Royal Factor Bathrilor'
+    it: '**Good Natured Emma** dal Royal Factor Bathrilor'
+  - id: pl088
+    k: T
+    en: '**Good Natured Emma** to Ol'' Emma, who walks the canals @(60.2,57.0|Stormwind City)'
+    it: '**Good Natured Emma** a Ol'' Emma, che gira lungo i canali @(60.2,57.0|Stormwind City)'
+  - k: N
+    en: 'Emma''s charm goes back to Janice in the Western Plaguelands: skip it.'
+    it: 'Il portafortuna di Emma torna a Janice nelle Western Plaguelands: saltalo.'
+  - id: pl089
+    k: G
+    en: fly from Stormwind to Chillwind Camp
+    it: vola da Stormwind a Chillwind Camp
+  - id: pl090
+    k: T
+    en: '**Flint Shadowmore** to Flint Shadowmore @(43.6,84.5)'
+    it: '**Flint Shadowmore** a Flint Shadowmore @(43.6,84.5)'
+  - id: pl091
+    k: A
+    en: '**The Eastern Plagues** from Flint Shadowmore. The agents'' remains are at the Marris Stead, on the ride east.'
+    it: '**The Eastern Plagues** da Flint Shadowmore. I resti degli agenti sono al Marris Stead, lungo la strada verso est.'
+- title: {en: 7 · Northridge and Gahrron's Withering (56), it: 7 · Northridge e Gahrron's Withering (56)}
+  steps:
+  - id: pl092
+    k: G
+    en: ride north up the road to the Northridge lumber mill @(51.9,28.1)
+    it: sali la strada verso nord fino alla segheria di Northridge @(51.9,28.1)
+  - id: pl093
+    k: A
+    en: '**Unfinished Business** from Kirsta Deepshadow, who hides at the camp''s edge @(51.9,28.1)'
+    it: '**Unfinished Business** da Kirsta Deepshadow, nascosta al margine del campo @(51.9,28.1)'
+  - id: pl094
+    k: D
+    en: '**Unfinished Business**: 2 each of the Scarlet Medics, Hunters, Knights and Mages around the lumber camp and the road toward Hearthglen @(51.4,43.5)'
+    it: '**Unfinished Business**: 2 ciascuno di Scarlet Medic, Hunter, Knight e Mage intorno al campo della segheria e sulla strada verso Hearthglen @(51.4,43.5)'
+  - id: pl095
+    k: T
+    en: '**Unfinished Business** to Kirsta Deepshadow'
+    it: '**Unfinished Business** a Kirsta Deepshadow'
+  - id: pl096
+    k: A
+    en: the next **Unfinished Business** from Kirsta Deepshadow
+    it: la successiva **Unfinished Business** da Kirsta Deepshadow
+  - id: pl097
+    k: D
+    en: '**Unfinished Business**: Huntsman Radley (56), who walks the Northridge camp east of Kirsta @(57.8,36.1), and Cavalier Durgen (57), at the tower on Hearthglen''s southern approach @(55.2,23.6). Clear the guards at the tower''s base and the one that circles it first.'
+    it: '**Unfinished Business**: Huntsman Radley (56), che gira per il campo di Northridge a est di Kirsta @(57.8,36.1), e Cavalier Durgen (57), alla torre sull''accesso sud di Hearthglen @(55.2,23.6). Prima abbatti le guardie ai piedi della torre e quella che le gira intorno.'
+  - id: pl098
+    k: T
+    en: '**Unfinished Business** to Kirsta Deepshadow @(51.9,28.1)'
+    it: '**Unfinished Business** a Kirsta Deepshadow @(51.9,28.1)'
+  - id: pl099
+    k: A
+    en: the last **Unfinished Business** from Kirsta Deepshadow
+    it: l'ultima **Unfinished Business** da Kirsta Deepshadow
+  - id: pl100
+    k: D
+    en: '**Unfinished Business**: climb the hill west of Hearthglen and look down on the town @(45.8,18.3). Sentinels at the gate see stealth, and an elite patrols nearby.'
+    it: '**Unfinished Business**: sali sulla collina a ovest di Hearthglen e guarda giù sulla città @(45.8,18.3). Le sentinelle alla porta vedono lo stealth, e un elite fa la ronda lì vicino.'
+  - id: pl101
+    k: T
+    en: '**Unfinished Business** to Kirsta Deepshadow'
+    it: '**Unfinished Business** a Kirsta Deepshadow'
+  - id: pl102
+    k: G
+    en: 'ride east to the border river: Tirion Fordring lives in a small hut on the bank @(5.2,35.6|Eastern Plaguelands)'
+    it: 'vai a est fino al fiume di confine: Tirion Fordring vive in una piccola capanna sulla riva @(5.2,35.6|Eastern Plaguelands)'
+  - id: pl103
+    k: A
+    en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** from Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+    it: '**Demon Dogs**, **Blood Tinged Skies** e **Carrion Grubbage** da Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+  - id: pl104
+    k: D
+    en: '**Target: Gahrron''s Withering**: ride south from Tirion''s hut to Gahrron''s Withering. Cauldron Lord Soulwrath (58) guards the cauldron and carries the key @(62.2,59.1): clear the ghouls first and pull him alone.'
+    it: '**Target: Gahrron''s Withering**: dalla capanna di Tirion vai a sud fino a Gahrron''s Withering. Il Cauldron Lord Soulwrath (58) sorveglia il calderone e ha la chiave @(62.2,59.1): abbatti prima i ghoul e tiralo da solo.'
+  - id: pl105
+    k: T
+    en: '**Target: Gahrron''s Withering** at the Scourge Cauldron @(62.5,58.5)'
+    it: '**Target: Gahrron''s Withering** allo Scourge Cauldron @(62.5,58.5)'
+  - id: pl106
+    k: A
+    en: '**Return to Chillwind Camp** from the Scourge Cauldron. Keep it for the end of the chapter.'
+    it: '**Return to Chillwind Camp** dallo Scourge Cauldron. Tienila per la fine del capitolo.'
+- title: {en: 8 · The Eastern Plaguelands (56), it: 8 · Le Eastern Plaguelands (56)}
+  steps:
+  - id: pl107
+    k: D
+    en: '**The Eastern Plagues**: the three agents'' remains, bone outlines at the Marris Stead, the farm north of the southern road @(22.9,63.8|Eastern Plaguelands), @(24.3,63.6|Eastern Plaguelands) and @(24.2,68.2|Eastern Plaguelands); then get close enough to see Nathanos Blightcaller in front of the house @(23.2,63.7|Eastern Plaguelands). He is an elite (62) with elite hounds: don''t pull him. Only if you took it in section 6.'
+    it: '**The Eastern Plagues**: i resti dei tre agenti, sagome di ossa al Marris Stead, la fattoria a nord della strada sud @(22.9,63.8|Eastern Plaguelands), @(24.3,63.6|Eastern Plaguelands) e @(24.2,68.2|Eastern Plaguelands); poi avvicinati abbastanza da vedere Nathanos Blightcaller davanti alla casa @(23.2,63.7|Eastern Plaguelands). È un elite (62) con segugi elite: non tirarlo. Solo se l''hai presa nella sezione 6.'
+  - id: pl108
+    k: D
+    en: '**Blood Tinged Skies**: 30 Plaguebats along the southern road as you ride east @(14.9,55.9|Eastern Plaguelands). Gargantuan Plaguebats (60) fly among them near the western border.'
+    it: '**Blood Tinged Skies**: 30 Plaguebat lungo la strada sud mentre vai verso est @(14.9,55.9|Eastern Plaguelands). Vicino al confine ovest tra loro volano i Gargantuan Plaguebat (60).'
+  - id: pl109
+    k: D
+    en: '**Demon Dogs**: 20 Plaguehound Runts by the same road @(28.6,63.6|Eastern Plaguelands); the Plaguehounds and Frenzied Plaguehounds come later'
+    it: '**Demon Dogs**: 20 Plaguehound Runt lungo la stessa strada @(28.6,63.6|Eastern Plaguelands); Plaguehound e Frenzied Plaguehound vengono dopo'
+  - id: pl110
+    k: G
+    en: ride east along the southern road to Light's Hope Chapel @(71.7,50.0|Eastern Plaguelands)
+    it: vai a est lungo la strada sud fino a Light's Hope Chapel @(71.7,50.0|Eastern Plaguelands)
+  - id: pl111
+    k: D
+    en: learn the Light's Hope Chapel flight path from Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)
+    it: impara il flight path di Light's Hope Chapel da Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)
+  - id: pl112
+    k: T
+    en: '**Uncle Carlin** and **Brother Carlin** to Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
+    it: '**Uncle Carlin** e **Brother Carlin** a Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
+  - id: pl113
+    k: A
+    en: '**Villains of Darrowshire** from Carlin Redpath'
+    it: '**Villains of Darrowshire** da Carlin Redpath'
+  - k: N
+    en: 'Carlin''s next task, at Corin''s Crossing, is among Scourge of 57–60: skip it.'
+    it: 'Il compito successivo di Carlin, a Corin''s Crossing, è tra Scourge di 57–60: saltalo.'
+  - id: pl114
+    k: T
+    en: '**Duke Nicholas Zverenhoff** to Duke Nicholas Zverenhoff, beside him @(71.6,50.1|Eastern Plaguelands)'
+    it: '**Duke Nicholas Zverenhoff** al Duke Nicholas Zverenhoff, accanto a lui @(71.6,50.1|Eastern Plaguelands)'
+  - id: pl115
+    k: A
+    en: '**The Restless Souls** from Caretaker Alen, by the graves south of the chapel @(69.9,53.7|Eastern Plaguelands). Egan is in Terrordale, at the end of this ride: keep it.'
+    it: '**The Restless Souls** dal Caretaker Alen, vicino alle tombe a sud della cappella @(69.9,53.7|Eastern Plaguelands). Egan è a Terrordale, alla fine di questo giro: tienila.'
+  - id: pl116
+    k: D
+    en: '**Villains of Darrowshire**: the Shattered Sword of Marduk in the Infectis Scar @(46.8,55.5|Eastern Plaguelands) and the Skull of Horgus, underwater in Blackwood Lake to the north @(44.3,41.2|Eastern Plaguelands)'
+    it: '**Villains of Darrowshire**: la Shattered Sword of Marduk nell''Infectis Scar @(46.8,55.5|Eastern Plaguelands) e lo Skull of Horgus, sott''acqua nel Blackwood Lake più a nord @(44.3,41.2|Eastern Plaguelands)'
+  - id: pl117
+    k: D
+    en: '**Demon Dogs**: 5 Plaguehounds on the plains between the scar and the lake @(46.2,48.2|Eastern Plaguelands)'
+    it: '**Demon Dogs**: 5 Plaguehound nelle pianure tra la cicatrice e il lago @(46.2,48.2|Eastern Plaguelands)'
+  - id: pl118
+    k: D
+    en: '**Carrion Grubbage**: 15 Slabs of Carrion Worm Meat from the carrion worms of the plains @(48.3,47.4|Eastern Plaguelands)'
+    it: '**Carrion Grubbage**: 15 Slab of Carrion Worm Meat dai carrion worm delle pianure @(48.3,47.4|Eastern Plaguelands)'
+  - id: pl119
+    k: T
+    en: '**Villains of Darrowshire** to Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
+    it: '**Villains of Darrowshire** a Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
+  - id: pl120
+    k: T
+    en: '**Troubled Spirits of Kel''Theril** to Aurora Skycaller, at Quel''Lithien Lodge on the edge of the Plaguewood @(46.5,16.0|Eastern Plaguelands)'
+    it: '**Troubled Spirits of Kel''Theril** ad Aurora Skycaller, alla Quel''Lithien Lodge sul margine della Plaguewood @(46.5,16.0|Eastern Plaguelands)'
+  - id: pl121
+    k: D
+    en: '**A Plague Upon Thee**: 100 Plagueland Termites, collected with Dumah''s jar at the termite mounds of the Plaguewood @(40.4,21.5|Eastern Plaguelands)'
+    it: '**A Plague Upon Thee**: 100 Plagueland Termite, raccolte con il vaso di Dumah ai termitai della Plaguewood @(40.4,21.5|Eastern Plaguelands)'
+  - id: pl122
+    k: D
+    en: '**Demon Dogs**: 5 Frenzied Plaguehounds (57–58) in the Plaguewood @(42.6,29.6|Eastern Plaguelands). Pull one at a time.'
+    it: '**Demon Dogs**: 5 Frenzied Plaguehound (57–58) nella Plaguewood @(42.6,29.6|Eastern Plaguelands). Uno alla volta.'
+  - id: pl123
+    k: A
+    en: '**Augustus'' Receipt Book** from Augustus the Touched, in his ruined hut in Terrordale @(11.4,26.4|Eastern Plaguelands). A Nerubian Overseer (elite, 60) walks Terrordale: wait for him to pass.'
+    it: '**Augustus'' Receipt Book** da Augustus the Touched, nella sua capanna in rovina a Terrordale @(11.4,26.4|Eastern Plaguelands). Un Nerubian Overseer (elite, 60) gira per Terrordale: aspetta che passi.'
+  - id: pl124
+    k: T
+    en: '**The Restless Souls** to Egan, by Augustus'' hut @(11.4,26.6|Eastern Plaguelands)'
+    it: '**The Restless Souls** a Egan, vicino alla capanna di Augustus @(11.4,26.6|Eastern Plaguelands)'
+  - id: pl125
+    k: D
+    en: '**Augustus'' Receipt Book**: the book upstairs in the ruined inn nearby @(14.1,24.3|Eastern Plaguelands)'
+    it: '**Augustus'' Receipt Book**: il libro al piano di sopra della locanda in rovina lì vicino @(14.1,24.3|Eastern Plaguelands)'
+  - id: pl126
+    k: T
+    en: '**Augustus'' Receipt Book** to Augustus the Touched'
+    it: '**Augustus'' Receipt Book** ad Augustus the Touched'
+  - id: pl127
+    k: G
+    en: 'cross the river west to Tirion''s hut. The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
+    it: 'attraversa il fiume verso ovest fino alla capanna di Tirion. La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
+  - id: pl128
+    k: T
+    en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+    it: '**Demon Dogs**, **Blood Tinged Skies** e **Carrion Grubbage** a Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+  - id: pl129
+    k: A
+    en: '**Redemption** from Tirion Fordring'
+    it: '**Redemption** da Tirion Fordring'
+  - id: pl130
+    k: D
+    en: '**Redemption**: listen to his story'
+    it: '**Redemption**: ascolta la sua storia'
+  - id: pl131
+    k: T
+    en: '**Redemption** to Tirion Fordring'
+    it: '**Redemption** a Tirion Fordring'
+  - k: N
+    en: 'Tirion then offers Of Forgotten Memories: an elite in the Undercroft, with a group only.'
+    it: 'Tirion poi offre Of Forgotten Memories: un elite nell''Undercroft, solo in gruppo.'
+- title: {en: 9 · Chillwind Camp and Stormwind (56), it: 9 · Chillwind Camp e Stormwind (56)}
+  steps:
+  - id: pl132
+    k: G
+    en: ride south-west through the Western Plaguelands to Chillwind Camp
+    it: vai a sud-ovest attraverso le Western Plaguelands fino a Chillwind Camp
+  - id: pl133
+    k: T
+    en: '**A Plague Upon Thee** to Nathaniel Dumah @(43.4,84.8)'
+    it: '**A Plague Upon Thee** a Nathaniel Dumah @(43.4,84.8)'
+  - id: pl134
+    k: T
+    en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
+    it: '**Return to Chillwind Camp** alla High Priestess MacDonnell @(43.0,84.5)'
+  - id: pl135
+    k: A
+    en: '**Mission Accomplished!** from Commander Ashlam Valorfist @(42.7,84.0)'
+    it: '**Mission Accomplished!** dal Commander Ashlam Valorfist @(42.7,84.0)'
+  - id: pl136
+    k: T
+    en: '**Mission Accomplished!** to Commander Ashlam Valorfist'
+    it: '**Mission Accomplished!** al Commander Ashlam Valorfist'
+  - id: pl137
+    k: T
+    en: '**The Eastern Plagues** to Flint Shadowmore @(43.6,84.5), if you took it'
+    it: '**The Eastern Plagues** a Flint Shadowmore @(43.6,84.5), se l''hai presa'
+  - id: pl138
+    k: A
+    en: '**The Blightcaller Cometh** from Flint Shadowmore'
+    it: '**The Blightcaller Cometh** da Flint Shadowmore'
+  - id: pl139
+    k: G
+    en: fly from Chillwind Camp to Stormwind
+    it: vola da Chillwind Camp a Stormwind
+  - id: pl140
+    k: T
+    en: '**The Blightcaller Cometh** to Highlord Bolvar Fordragon @(80.2,38.3|Stormwind City)'
+    it: '**The Blightcaller Cometh** a Highlord Bolvar Fordragon @(80.2,38.3|Stormwind City)'
+  - id: pl151
+    k: TR
+    class: [hunter]
+    en: your 56 ranks, if you weren't 56 yet in Ironforge, from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City)
+    it: i rank del 56, se a Ironforge non eri ancora al 56, da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City)
+  - id: pl152
+    k: TR
+    class: [rogue]
+    en: your 56 ranks, if you weren't 56 yet in Ironforge, from Osborne the Night Man in Old Town @(77.4,65.3|Stormwind City)
+    it: i rank del 56, se a Ironforge non eri ancora al 56, da Osborne the Night Man a Old Town @(77.4,65.3|Stormwind City)
+  - id: pl154
+    k: TR
+    class: [druid]
+    en: your 54 and 56 ranks from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: i rank del 54 e del 56 da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - k: N
+    en: 'If you didn''t come to Stormwind in section 6: hand in Better Late Than Never to Royal Factor Bathrilor @(57.2,48.1|Stormwind City) and Good Natured Emma to Ol'' Emma @(60.2,57.0|Stormwind City) now.'
+    it: 'Se nella sezione 6 non sei venuto a Stormwind: consegna adesso Better Late Than Never al Royal Factor Bathrilor @(57.2,48.1|Stormwind City) e Good Natured Emma a Ol'' Emma @(60.2,57.0|Stormwind City).'
+  - id: pl141
+    k: H
+    en: hearth to Everlook
+    it: hearthstone per Everlook
+  - k: N
+    en: 'Next: Mount Hyjal, from Everlook (chapter *Mount Hyjal I · Tainted Foothills*).'
+    it: 'Prossima tappa: Mount Hyjal, da Everlook (capitolo *Mount Hyjal I · Tainted Foothills*).'

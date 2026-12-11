@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Convert the leveling-guide chapters (zones/en/*.md + data/route.json)
-into Stepwise/Data.lua for the in-game addon.
+"""Build Stepwise/Data.lua, the addon's data, from the leveling guide in guide/ (YAML, see
+guide/README.md) and QuestieDB's Forever data.
 
-Usage: build_addon_data.py <site_dir> <out_lua> [--ids quest_ids.json] [--questie questie.json]
-                             [--zones areaIdToUiMapId.lua] [--report report.txt]
+Usage: build_addon_data.py <guide_dir> <out_lua> [--ids quest_ids.json] [--questie questie.json]
+                             [--zones areaIdToUiMapId.lua] [--overrides overrides.json]
+                             [--report report.txt]
 
 --questie: JSON made by questie_export.lua from QuestieDB (Forever). Gives quest IDs, quest
 givers, turn-in NPCs and objective spawns, baked into Data.lua.
@@ -12,11 +13,10 @@ quest_ids.json (optional) maps quest keys to quest IDs:
   {"dm004:coldridge-valley-mail-delivery": 12345, ...}
 A quest key is "<step id of the first step naming the quest instance>:<slug of the English title>".
 
-Step location (dungeon prep guides): a step carries [[loc:in]] (inside the instance),
-[[loc:out]] (outside) or [[loc:both]] (either: mobs inside and around the entrance).
-It is not a filter: Data.lua gets it as step.loc = "in" / "out" / "both".
+Step location (dungeon prep guides): a step's loc is in (inside the instance), out (outside) or
+both (either: mobs inside and around the entrance). Data.lua gets it as step.loc.
 
-Routes: route.json has one route per starting zone (ironforge, teldrassil, zephras...) and says
+Routes: route.yaml has one route per starting zone (ironforge, teldrassil, zephras...) and says
 which route each race follows. Every chapter is built once; Data.routes lists each route's
 chapters and Data.raceRoute the route of each race. Chapters only some routes have (the
 starting zones) are built side by side: a quest instance opened in one of them doesn't leak
@@ -28,13 +28,13 @@ import math
 import re
 from pathlib import Path
 
-# Do steps are written "D:" in the guide (older chapters used "C:"); Data.lua keeps the kind "C".
-STEP_RE = re.compile(r"^\s*[-*]\s+(TR|A|T|D|C|G|H|S|N):\s+(.*)$")
+import yaml
+
+# Do steps are written "D" in the guide; Data.lua keeps the kind "C".
 KIND_ALIAS = {"D": "C"}
-ID_RE = re.compile(r"\s\^([\w-]+)\s*$")
-FILTER_RE = re.compile(r"\[\[([^\]]+)\]\]")
+STEP_KINDS = {"A", "T", "D", "G", "H", "TR", "S", "N"}
+STEP_KEYS = {"id", "k", "class", "race", "loc", "en", "it"}
 COORD_RE = re.compile(r"@\((\d{1,2}(?:\.\d+)?),\s*(\d{1,2}(?:\.\d+)?)(?:\|([^)]+))?\)")
-QTAG_RE = re.compile(r"\{q:([\d,\s]+)\}")
 BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]+\)")
 ITALIC_RE = re.compile(r"(?<![*\w])\*([^*]+)\*(?![*\w])")
@@ -48,21 +48,6 @@ LOC_VALUES = {"in", "out", "both"}
 def slug(s):
     s = s.lower().replace("'", "")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-
-
-def parse_filters(spec, into):
-    for part in spec.split(","):
-        part = part.strip()
-        if ":" in part:
-            k, v = part.split(":", 1)
-            into[k.strip().lower()] = v.strip().lower()
-        elif part and into.get("_last"):
-            # "class:priest,hunter,rogue": the values after the first comma belong to the same key
-            k = into["_last"]
-            into[k] = into[k] + "," + part.lower()
-        if ":" in part:
-            into["_last"] = part.split(":", 1)[0].strip().lower()
-    into.pop("_last", None)
 
 
 ORDINAL_RE = re.compile(r"\b(next|second|third|last|final)\s*$", re.I)
@@ -169,77 +154,88 @@ def display(text, ref_titles):
     return re.sub(r"\s{2,}", " ", t).strip()
 
 
-def parse_chapter(path):
-    """Return (sections, steps) where steps keep raw text for later passes."""
-    sections, steps = [], []
-    block_filters = []
-    last_id = None
-    note_n = 0
-    for line in path.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^:::\s*(.*)$", line)
-        if m:
-            spec = m.group(1).strip()
-            if spec:
-                f = {}
-                parse_filters(spec, f)
-                block_filters.append(f)
-            elif block_filters:
-                block_filters.pop()
-            continue
-        if line.startswith("## "):
-            sections.append(line[3:].strip())
-            continue
-        m = STEP_RE.match(line)
-        if not m:
-            continue
-        kind, text = m.group(1), m.group(2)
-        kind = KIND_ALIAS.get(kind, kind)
-        sid = None
-        mid = ID_RE.search(text)
-        if mid:
-            sid = mid.group(1)
-            text = text[:mid.start()]
-        filters = {}
-        for f in block_filters:
-            filters.update(f)
-        for fm in FILTER_RE.finditer(text):
-            parse_filters(fm.group(1), filters)
-        # [[loc:in|out|both]] says where the step happens; it is not a filter
-        loc = filters.pop("loc", None)
-        if loc not in LOC_VALUES:
-            loc = None
-        text = FILTER_RE.sub("", text).strip()
-        qtags = []
-        for qm in QTAG_RE.finditer(text):
-            qtags += [int(x) for x in qm.group(1).replace(" ", "").split(",") if x]
-        text = QTAG_RE.sub("", text).strip()
-        if kind == "N" or not sid:
-            note_n += 1
-            sid = "%s.n%d" % (last_id or path.stem, note_n)
-        else:
-            last_id = sid
-            note_n = 0
-        coords = [(float(a), float(b), z) for a, b, z in COORD_RE.findall(text)]
-        steps.append({
-            "id": sid, "k": kind, "text": text, "filters": filters, "loc": loc,
-            "coords": coords, "qtags": qtags, "sec": max(len(sections), 1),
-        })
-    return sections, steps
+def lang_text(v, lang):
+    """A text of the guide: one string for both languages, or {en: ..., it: ...}."""
+    if isinstance(v, dict):
+        return v.get(lang) or v.get("en") or ""
+    return v if v is not None else ""
+
+
+def load_yaml(path):
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def filter_value(v):
+    """class: [priest, rogue] (or "priest,rogue") -> "priest,rogue", as the step filters keep it."""
+    if v is None:
+        return None
+    vals = v if isinstance(v, list) else str(v).split(",")
+    vals = [str(x).strip().lower() for x in vals if str(x).strip()]
+    return ",".join(vals) or None
+
+
+def load_chapter(path, problems):
+    """guide/chapters/<id>.yaml or guide/dungeons/<id>.yaml -> (doc, {en, it} section titles,
+    English steps, Italian steps). A step: {id, k, text, filters, loc, coords, sec}; a note (N)
+    takes the id "<id of the step before>.n<count>"."""
+    doc = load_yaml(path) or {}
+    name = path.stem
+    sections = {"en": [], "it": []}
+    steps = {"en": [], "it": []}
+    last_id, note_n, seen = None, 0, set()
+    for n, sec in enumerate(doc.get("sections") or [], 1):
+        sections["en"].append(lang_text(sec.get("title"), "en"))
+        sections["it"].append(lang_text(sec.get("title"), "it"))
+        for st in sec.get("steps") or []:
+            where = "%s: %s" % (name, st.get("id") or "a note after %s" % (last_id or "the start"))
+            extra = set(st) - STEP_KEYS
+            if extra:
+                problems.append("%s: unknown keys %s" % (where, ", ".join(sorted(extra))))
+            kind = st.get("k")
+            if kind not in STEP_KINDS:
+                problems.append("%s: unknown kind %r" % (where, kind))
+                continue
+            kind = KIND_ALIAS.get(kind, kind)
+            filters = {f: filter_value(st.get(f)) for f in ("class", "race") if filter_value(st.get(f))}
+            loc = st.get("loc")
+            if loc is not None and loc not in LOC_VALUES:
+                problems.append("%s: loc %r isn't in, out or both" % (where, loc))
+                loc = None
+            sid = st.get("id")
+            if kind == "N" or not sid:
+                note_n += 1
+                sid = "%s.n%d" % (last_id or name, note_n)
+            else:
+                if sid in seen:
+                    problems.append("%s: the id is used twice" % where)
+                seen.add(sid)
+                last_id = sid
+                note_n = 0
+            texts = {lang: (st.get(lang) or "").strip() for lang in ("en", "it")}
+            if not texts["en"]:
+                problems.append("%s: no English text" % where)
+                continue
+            coords = {lang: [(float(a), float(b), z) for a, b, z in COORD_RE.findall(t)] for lang, t in texts.items()}
+            if texts["it"] and [c[:2] for c in coords["it"]] != [c[:2] for c in coords["en"]]:
+                problems.append("%s: the Italian text has other coordinates than the English one" % where)
+            for lang, t in texts.items():
+                if t:
+                    steps[lang].append({"id": sid, "k": kind, "text": t, "filters": filters, "loc": loc,
+                                        "coords": coords[lang], "sec": n})
+    return doc, sections, steps["en"], steps["it"]
 
 
 # ---------------------------------------------------------------------------
 # Overview: the guide's reading page, for the addon's Overview mode
 # ---------------------------------------------------------------------------
 
-OV_SKIP = {"how-to-use-this-guide", "sources", "come-usare-la-guida", "fonti"}   # about the website, or links
 LEVELS_RE = re.compile(r"^\s*(\d+)(?:\s*[–-]\s*(\d+))?\s*$")
 RANK_RE = re.compile(r"\s*(?:(\d+)/(\d+)|×\s*(\d+))")
 
 
 def ov_inline(text, plain=False):
-    """Markdown of the overview to WoW text: bold in gold, no links, italics, code or filters."""
-    t = FILTER_RE.sub("", text)
-    t = LINK_RE.sub(r"\1", t)
+    """A text of the overview to WoW text: bold in gold, no links, italics or code."""
+    t = LINK_RE.sub(r"\1", text)
     t = t.replace("|", "/").replace("→", "->").replace("↔", "<->").replace("`", "")
     t = BOLD_RE.sub(r"\1" if plain else r"|cffffd100\1|r", t)
     t = ITALIC_RE.sub(r"\1", t)
@@ -249,7 +245,7 @@ def ov_inline(text, plain=False):
 def ov_levels(cell):
     """'20–21, 23' -> [20, 21, 23]; None when the cell isn't a level list."""
     out = []
-    for part in FILTER_RE.sub("", cell).split(","):
+    for part in cell.split(","):
         m = LEVELS_RE.match(part)
         if not m:
             return None
@@ -257,14 +253,6 @@ def ov_levels(cell):
         b = int(m.group(2) or a)
         out.extend(range(a, b + 1))
     return out or None
-
-
-def ov_filters(text, base):
-    f = dict(base)
-    for spec in FILTER_RE.findall(text):
-        parse_filters(spec, f)
-    f.pop("loc", None)
-    return f
 
 
 def load_quest_xp(forever_dir):
@@ -408,144 +396,95 @@ def talent_plan(rows, problems, cls):
     return plan
 
 
-def parse_overview(path, problems, rename=None):
-    """overview.md -> pages for the addon and each class's talent plan.
-    General sections (## ...) are one page each; a class's notes (::: class:x) are split at
-    ### into pages of their own (Training, Leveling talents...). Lines keep their filters:
-    ::: blocks and [[class:x]] / [[race:y]] in the line or in a table row."""
-    pages, talents = [], {}
-    stack = []                      # filters of the open ::: blocks
-    page = None
-    table, table_head, in_talents = [], None, False
-    cls_notes = None                # class whose "## X notes" we're in
+def load_overview(path, problems):
+    """guide/overview.yaml -> ({en, it} pages for the addon, {en, it} talent plans by class).
+    General pages first, then each class's pages; the addon shows the character's class pages
+    first (talents on top), then the racials, then the rest. Lines keep their filters (a page's,
+    a block's, a list item's or a table row's class and race), and a table row starting with
+    levels carries them (lv)."""
+    doc = load_yaml(path) or {}
+    out = {"en": [], "it": []}
+    talents = {"en": {}, "it": {}}
 
-    def cur_f():
-        f = {}
-        for b in stack:
-            f.update(b)
+    def page_filters(o, base=None):
+        f = dict(base or {})
+        for k in ("class", "race"):
+            v = filter_value(o.get(k))
+            if v:
+                f[k] = v
         return f
 
-    def add(en, f=None, lv=None):
-        if page is None:
-            return
-        line = {"en": en}
-        f = {k: v for k, v in (f or {}).items() if k in ("class", "race")}
-        pf = page.get("f") or {}
-        f = {k: v for k, v in f.items() if pf.get(k) != v}
-        if f:
-            line["f"] = f
-        if lv:
-            line["lv"] = [min(lv), max(lv)]
-        page["lines"].append(line)
+    def render(page, cls, lang):
+        title_en = ov_inline(lang_text(page.get("title"), "en"), plain=True)
+        pf = page_filters(page, {"class": cls} if cls else None)
+        p = {"id": slug(title_en), "title": ov_inline(lang_text(page.get("title"), lang), plain=True), "lines": []}
+        if pf:
+            p["f"] = pf
+        lines = p["lines"]
 
-    def flush_table():
-        nonlocal table, table_head, in_talents
-        if table_head and table:
-            if in_talents and cls_notes and any(w in h.lower() for h in table_head for w in ("point", "punt")):
-                talents[cls_notes] = talent_plan([c for c, _ in table], problems, cls_notes)
-            add("|cff999999%s|r" % " · ".join(ov_inline(h, plain=True) for h in table_head))
-            for cells, f in table:
-                lv = ov_levels(cells[0])
-                rest = [ov_inline(c) for c in cells[1:]]
-                rest = [c for c in rest if c and c not in ("—", "-")]
-                add("|cffffd100%s|r  %s" % (ov_inline(cells[0], plain=True), " · ".join(rest)), f, lv)
-            add("")
-        table, table_head = [], None
+        def add(text, f=None, lv=None):
+            line = {"en": text}
+            f = {k: v for k, v in (f or {}).items() if pf.get(k) != v}
+            if f:
+                line["f"] = f
+            if lv:
+                line["lv"] = [min(lv), max(lv)]
+            lines.append(line)
 
-    def new_page(title, f=None):
-        nonlocal page
-        page = {"id": slug(title), "title": title, "lines": []}
-        if f:
-            page["f"] = f
-        pages.append(page)
-
-    for raw in path.read_text(encoding="utf-8").splitlines():
-        line = raw.rstrip()
-        if line.startswith("|"):
-            cells = [c.strip() for c in line.strip().strip("|").split("|")]
-            if all(re.match(r"^:?-+:?$", c) for c in cells if c):
-                continue
-            if table_head is None:
-                table_head = cells
-            else:
-                table.append((cells, ov_filters(line, cur_f())))
-            continue
-        flush_table()
-        m = re.match(r"^:::\s*(.*)$", line)
-        if m:
-            spec = m.group(1).strip()
-            if spec:
-                f = {}
-                parse_filters(spec, f)
-                stack.append(f)
-            elif stack:
-                if "class" in stack[-1]:
-                    cls_notes = None
-                stack.pop()
-            continue
-        m = re.match(r"^(#{2,3})\s+(.*)$", line)
-        if m:
-            level, title = len(m.group(1)), ov_inline(m.group(2), plain=True)
-            f = {k: v for k, v in cur_f().items() if k in ("class", "race")}
-            low = title.lower()
-            in_talents = "talent" in low and "leveling" in low      # "Leveling talents", "Talenti di leveling"
-            if level == 2 and "class" in f:
-                cls_notes = f["class"]
-                new_page(title, f)          # replaced by its ### pages if it has any
-                page["notes"] = True
-            elif level == 2:
-                if slug(title) in OV_SKIP:
-                    page = None
+        for blk in page.get("blocks") or []:
+            if lines and lines[-1]["en"]:
+                add("")                         # a blank line between blocks
+            bf = page_filters(blk, pf)
+            if "text" in blk:
+                add(ov_inline(lang_text(blk["text"], lang)), bf)
+            elif "quote" in blk:
+                add("|cff999999%s|r" % ov_inline(lang_text(blk["quote"], lang), plain=True), bf)
+            elif "heading" in blk:
+                add("|cffffd100%s|r" % ov_inline(lang_text(blk["heading"], lang), plain=True), bf)
+            elif "list" in blk:
+                for item in blk["list"] or []:
+                    t = item.get("text") if "text" in item else item
+                    add("• " + ov_inline(lang_text(t, lang)), page_filters(item, bf))
+            elif "table" in blk:
+                tbl = blk["table"] or {}
+                head = [lang_text(h, lang) for h in tbl.get("head") or []]
+                rows = [(r, {}) if isinstance(r, list) else (r.get("cells") or [], r) for r in tbl.get("rows") or []]
+                rows = [([str(lang_text(c, lang)) for c in cells], page_filters(r, bf)) for cells, r in rows]
+                if tbl.get("talents"):
+                    if not cls:
+                        problems.append("overview %s: a talents table outside a class" % title_en)
+                    else:
+                        talents[lang][cls] = talent_plan([c for c, _ in rows], problems if lang == "en" else [], cls)
+                if not head or not rows:
                     continue
-                new_page(title, f or None)
-            elif cls_notes:
-                if page and page.get("notes") and not [l for l in page["lines"] if l["en"]]:
-                    pages.remove(page)
-                new_page(title, f)
-                page["group"] = cls_notes
-            else:
-                add("|cffffd100%s|r" % title, f)
-            continue
-        if not line.strip():
-            if page and page["lines"] and page["lines"][-1]["en"]:
+                add("|cff999999%s|r" % " · ".join(ov_inline(h, plain=True) for h in head))
+                for cells, f in rows:
+                    rest = [ov_inline(c) for c in cells[1:]]
+                    rest = [c for c in rest if c and c not in ("—", "-")]
+                    add("|cffffd100%s|r  %s" % (ov_inline(cells[0], plain=True), " · ".join(rest)), f, ov_levels(cells[0]))
                 add("")
-            continue
-        f = ov_filters(line, cur_f())
-        if line.startswith(">"):
-            add("|cff999999%s|r" % ov_inline(line.lstrip("> "), plain=True), f)
-        elif re.match(r"^\s*[-*]\s+", line):
-            indent = "   " if line.startswith((" ", "\t")) else ""
-            add(indent + "• " + ov_inline(re.sub(r"^\s*[-*]\s+", "", line)), f)
-        else:
-            add(ov_inline(line), f)
-    flush_table()
-    pages = [p for p in pages if p["lines"] or p.get("notes")]
-    raw_ids = [p["id"] for p in pages]
-    # the Italian page takes the id of the English one in the same place (same sections, same order)
-    if rename is not None:
-        if len(rename) == len(pages):
-            for p, pid in zip(pages, rename):
-                p["id"] = pid
-        else:
-            problems.append("overview: %d Italian pages for %d English ones" % (len(pages), len(rename)))
-    # a class's "Spec: ..." goes on top of its talents page
-    for p in list(pages):
-        if p.get("group") and p["id"].startswith("spec"):
-            tal = next((q for q in pages if q.get("group") == p["group"] and q["id"] == "leveling-talents"), None)
-            if tal:
-                head = [{"en": "|cffffd100%s|r" % p["title"]}] + p["lines"] + [{"en": ""}]
-                tal["lines"][:0] = head
-                pages.remove(p)
-    # the character's own pages first: talents, then the rest of the class notes, racials, the guide
-    rank = {id(p): (0 if p.get("group") else 1 if p["id"] == "racials" else 2,
-                    0 if p["id"] == "leveling-talents" else 1, i) for i, p in enumerate(pages)}
-    pages.sort(key=lambda p: rank[id(p)])
-    for p in pages:
-        p.pop("notes", None)
-        p.pop("group", None)
-        while p["lines"] and not p["lines"][-1]["en"]:
-            p["lines"].pop()
-    return [p for p in pages if p["lines"]], talents, raw_ids
+            else:
+                problems.append("overview %s: a block that is no text, quote, heading, list or table" % title_en)
+        while lines and not lines[-1]["en"]:
+            lines.pop()
+        return p
+
+    for lang in ("en", "it"):
+        pages = [(render(pg, None, lang), None) for pg in doc.get("pages") or []]
+        for cls, cpages in (doc.get("classes") or {}).items():
+            pages += [(render(pg, cls, lang), cls) for pg in cpages or []]
+        # a class's "Spec: ..." goes on top of its talents page
+        for p, cls in list(pages):
+            if cls and p["id"].startswith("spec"):
+                tal = next((q for q, c in pages if c == cls and q["id"] == "leveling-talents"), None)
+                if tal:
+                    tal["lines"][:0] = [{"en": "|cffffd100%s|r" % p["title"]}] + p["lines"] + [{"en": ""}]
+                    pages.remove((p, cls))
+        # the character's own pages first: talents, then the rest of the class notes, racials, the guide
+        order = {id(p): (0 if cls else 1 if p["id"] == "racials" else 2, 0 if p["id"] == "leveling-talents" else 1, i)
+                 for i, (p, cls) in enumerate(pages)}
+        out[lang] = sorted((p for p, _ in pages if p["lines"]), key=lambda p: order[id(p)])
+    return out, talents
 
 
 def lua_str(s):
@@ -586,11 +525,11 @@ def lua_val(v):
 # requiredRaces bits; Forever's Alliance Skyborne (race 95) is bit 32
 RACE_BITS = {"human": 1, "orc": 2, "dwarf": 4, "nightelf": 8, "scourge": 16, "undead": 16,
              "tauren": 32, "gnome": 64, "troll": 128, "skyborne": 4294967296}
-# requiredClasses bits (classic): the guide's classes, from route.json
+# requiredClasses bits (classic): the guide's classes, from route.yaml
 CLASS_BITS = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64,
               "mage": 128, "warlock": 256, "druid": 1024}
-GUIDE_CLASSES = ["priest"]   # replaced by the classes route.json lists for the races
-CLASS_RACES = {"priest": ["gnome"]}  # class -> races the guide is written for (route.json races)
+GUIDE_CLASSES = ["priest"]   # replaced by the classes route.yaml lists for the races
+CLASS_RACES = {"priest": ["gnome"]}  # class -> races the guide is written for (route.yaml races)
 MAX_OBJECTIVE_POINTS = None  # keep every spawn: the addon picks the nearest ones in game
 MAX_NPC_POINTS = 3
 
@@ -922,20 +861,21 @@ def key_coords(steps):
 
 def chapter_order(routes_all, main_route):
     """Every route's chapters once: the main route in its order, and a chapter only other routes
-    have (a starting zone) right after the chapter that comes before it in its own route."""
+    have (a starting zone) right after the chapter that comes before it in its own route, or
+    first when it opens the route."""
     order = []
     for name in [main_route] + [n for n in routes_all if n != main_route]:
         prev = None
         for cid in routes_all[name]:
             if cid not in order:
-                order.insert(order.index(prev) + 1 if prev in order else len(order), cid)
+                order.insert(order.index(prev) + 1 if prev is not None else 0, cid)
             prev = cid
     return order
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("site")
+    ap.add_argument("guide")
     ap.add_argument("out")
     ap.add_argument("--ids")
     ap.add_argument("--questie")
@@ -943,7 +883,7 @@ def main():
     ap.add_argument("--report")
     ap.add_argument("--overrides", help="JSON {step id: [quest IDs]} for steps the guide simplifies")
     args = ap.parse_args()
-    site = Path(args.site)
+    guide = Path(args.guide)
     out = Path(args.out)
     known_ids = {}
     if args.ids and Path(args.ids).exists():
@@ -962,7 +902,7 @@ def main():
     key_steps = {}
     raw_text = {}
 
-    route = json.loads((site / "data/route.json").read_text(encoding="utf-8"))
+    route = load_yaml(guide / "route.yaml")
     global GUIDE_CLASSES, CLASS_RACES
     CLASS_RACES = {}
     race_route = {}
@@ -972,13 +912,13 @@ def main():
             CLASS_RACES.setdefault(c, []).append(race)
     if CLASS_RACES:
         GUIDE_CLASSES = list(CLASS_RACES)
-    routes_all = {name: [c["id"] for c in lst] for name, lst in route["routes"].items()}
+    routes_all = {name: list(lst) for name, lst in route["routes"].items()}
     main_route = "ironforge" if "ironforge" in routes_all else next(iter(routes_all))
     order = chapter_order(routes_all, main_route)
     all_routes = frozenset(routes_all)
     routes_of = {cid: frozenset(n for n, lst in routes_all.items() if cid in lst) for cid in order}
     # dungeon prep guides: chapters outside the route, opened as a detour in game
-    prep_order = [d["id"] for d in route.get("dungeons", [])]
+    prep_order = list(route.get("dungeons") or [])
 
     quests = {}          # key -> {title, id}
     open_instance = {}   # (slug, class filter, race filter) -> key of the latest instance
@@ -996,12 +936,9 @@ def main():
     zones_path = Path(args.zones) if args.zones else None
     # QuestieDB's support/Forever folder, next to the zone table
     quest_xp = load_quest_xp(zones_path.parents[1]) if zones_path else {}
-    ov_path = site / "zones/en/overview.md"
-    ov_pages, ov_talents, ov_ids = parse_overview(ov_path, problems) if ov_path.exists() else ([], {}, [])
-    ov_it_path = site / "zones/it/overview.md"
-    ov_pages_it, ov_talents_it = [], {}
-    if ov_it_path.exists():
-        ov_pages_it, ov_talents_it, _ = parse_overview(ov_it_path, problems, ov_ids)
+    ov_path = guide / "overview.yaml"
+    ov_pages, ov_plans = load_overview(ov_path, problems) if ov_path.exists() else ({"en": [], "it": []}, {"en": {}, "it": {}})
+    ov_talents, ov_talents_it = ov_plans["en"], ov_plans["it"]
     # Italian talent points: only where the text differs (a respec, a row told as a whole)
     talents_it = {}
     for cls, plan in ov_talents_it.items():
@@ -1041,20 +978,11 @@ def main():
                     turned_in |= t
                 branch = None
         group = cid if is_prep else "main"
-        meta = route["chapters"].get(cid)
-        if not meta:
+        ch_path = guide / ("dungeons" if is_prep else "chapters") / ("%s.yaml" % cid)
+        if not ch_path.exists():
+            problems.append("%s: no %s" % (cid, ch_path.relative_to(guide)))
             continue
-        if not meta.get("zone"):
-            continue  # overview / recommended addons: reading pages, not route chapters
-        en_path = site / "zones/en" / meta.get("file", "")
-        if not meta.get("file") or not en_path.exists():
-            continue
-        sections_en, steps_en = parse_chapter(en_path)
-        if not any(s["k"] != "N" for s in steps_en):
-            continue  # overview / addons: no steps
-        # the Italian chapter: same step IDs, the addon shows it when the language is Italian
-        it_path = site / "zones/it" / meta["file"]
-        sections_it, steps_it = parse_chapter(it_path) if it_path.exists() else ([], [])
+        meta, sections, steps_en, steps_it = load_chapter(ch_path, problems)
         it_by_id = {s["id"]: s for s in steps_it}
         zone = meta.get("zone") or ""
 
@@ -1098,8 +1026,6 @@ def main():
                             turned_in.update(sib)
                 if s["k"] == "T":
                     turned_in.add(key)
-                if i < len(s["qtags"]):
-                    quests[key]["id"] = s["qtags"][i]
                 refs.append(key)
                 key_steps.setdefault(key, []).append((s["k"], s["text"], zone))
                 if cls is None:
@@ -1198,7 +1124,7 @@ def main():
             "zone": zone,
             "levels": meta.get("levels", ""),
             "provisional": bool(meta.get("provisional")) or None,
-            "sections": {"en": sections_en, "it": sections_it if len(sections_it) == len(sections_en) else sections_en},
+            "sections": sections,
             "steps": steps_out,
             "prep": True if is_prep else None,
         }
@@ -1376,7 +1302,7 @@ def main():
         q.pop("_opts", None)
 
     lines = [
-        "-- Generated by build_addon_data.py from the leveling-guide site. Do not edit by hand.",
+        "-- Generated by tools/build_addon_data.py from guide/. Do not edit by hand.",
         "local _, ns = ...",
         "ns.Data = {",
         "  version = %s," % lua_str(route.get("version", "")),
@@ -1386,7 +1312,7 @@ def main():
         "  mainRoute = %s," % lua_str(main_route),
         "  raceRoute = %s," % lua_val(race_route),
         "  prep = %s," % lua_val(prep_out),
-        "  overview = %s," % lua_val({"en": ov_pages, "it": ov_pages_it or None}),
+        "  overview = %s," % lua_val({"en": ov_pages["en"], "it": ov_pages["it"] or None}),
         "  talents = %s," % lua_val(ov_talents),
         "  talentsIt = %s," % lua_val(talents_it),
         "  questXP = %s," % lua_val(dict(sorted(quest_xp.items()))),

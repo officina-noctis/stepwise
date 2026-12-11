@@ -1,0 +1,184 @@
+# searing-gorge: Searing Gorge · Thorium Point
+# Format: guide/README.md
+
+title: Searing Gorge · Thorium Point
+zone: Searing Gorge
+levels: '49'
+sections:
+- title: {en: 1 · Into Searing Gorge (49), it: 1 · Ingresso a Searing Gorge (49)}
+  steps:
+  - id: sg001
+    k: H
+    en: hearth to Ironforge
+    it: hearthstone per Ironforge
+  - id: sg002
+    k: D
+    en: 'buy 15 Silk Cloth at the Auction House, unless you''ve kept that many: the prisoner in the Grimesilt outhouse wants it'
+    it: 'compra 15 Silk Cloth all''Auction House, se non ne hai già tenute abbastanza: le vuole il prigioniero nell''outhouse di Grimesilt'
+  - id: sg003
+    k: G
+    en: fly from Ironforge to Thelsamar
+    it: vola da Ironforge a Thelsamar
+  - id: sg004
+    k: G
+    en: ride south into the Badlands, then west past the Horde town of Kargath (give it room) and up the trail into Searing Gorge. The Grimesilt Dig Site is just inside, in the south-east @(65.6,62.2)
+    it: vai a sud nelle Badlands, poi a ovest oltre Kargath, la città della Horde (stanne lontano), e su per il sentiero che entra a Searing Gorge. Il Grimesilt Dig Site è appena dentro, a sud-est @(65.6,62.2)
+  - id: sg005
+    k: A
+    en: '**Caught!** from the Wooden Outhouse at the dig site @(65.6,62.2)'
+    it: '**Caught!** dal Wooden Outhouse del sito di scavo @(65.6,62.2)'
+  - id: sg006
+    k: D
+    en: '**Caught!**: 8 Dark Iron Geologists around the dig site @(62.9,60.8)'
+    it: '**Caught!**: 8 Dark Iron Geologist intorno al sito di scavo @(62.9,60.8)'
+  - id: sg007
+    k: T
+    en: '**Caught!** at the Wooden Outhouse'
+    it: '**Caught!** al Wooden Outhouse'
+  - k: N
+    en: 'The prisoner then offers Ledger from Tanaris: skip it.'
+    it: 'Il prigioniero poi offre Ledger from Tanaris: saltala.'
+  - id: sg008
+    k: A
+    en: '**Suntara Stones** from Dorius Stonetender, by the road beside the dig site @(63.9,61.0)'
+    it: '**Suntara Stones** da Dorius Stonetender, sulla strada accanto al sito di scavo @(63.9,61.0)'
+  - id: sg009
+    k: D
+    en: '**Suntara Stones**: escort Dorius north-east to Dustfire Valley'
+    it: '**Suntara Stones**: scorta Dorius a nord-est fino a Dustfire Valley'
+  - id: sg010
+    k: T
+    en: '**Suntara Stones** at the Singed Letter he leaves on the road @(74.4,19.3)'
+    it: '**Suntara Stones** alla Singed Letter che lascia sulla strada @(74.4,19.3)'
+  - id: sg011
+    k: A
+    en: the next **Suntara Stones** from the Singed Letter. It goes to Curator Thorius in Ironforge, at the end of the chapter.
+    it: la successiva **Suntara Stones** dalla Singed Letter. Va a Curator Thorius a Ironforge, alla fine del capitolo.
+- title: 2 · Thorium Point (49)
+  steps:
+  - id: sg012
+    k: G
+    en: ride west along the north of the Gorge to Thorium Point, the scaffolded camp on the north-west rim @(38.6,28.4)
+    it: vai a ovest lungo il nord della Gorge fino a Thorium Point, il campo con le impalcature sul bordo nord-ovest @(38.6,28.4)
+  - id: sg013
+    k: D
+    en: learn the Thorium Point flight path from Lanie Reed @(37.9,30.9)
+    it: impara il flight path di Thorium Point da Lanie Reed @(37.9,30.9)
+  - id: sg014
+    k: A
+    en: '**What the Flux?** from Master Smith Burninate @(38.8,28.5)'
+    it: '**What the Flux?** da Master Smith Burninate @(38.8,28.5)'
+  - id: sg015
+    k: A
+    en: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** and **Curse These Fat Fingers** from Hansel Heavyhands @(38.6,27.8)'
+    it: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** e **Curse These Fat Fingers** da Hansel Heavyhands @(38.6,27.8)'
+  - id: sg016
+    k: A
+    en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** from the Wanted/Missing/Lost & Found board @(37.7,26.5)'
+    it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** dalla bacheca Wanted/Missing/Lost & Found @(37.7,26.5)'
+  - k: N
+    en: 'The board also offers Culling the Competition: take it only with a group.'
+    it: 'La bacheca offre anche Culling the Competition: prendila solo in gruppo.'
+- title: {en: 3 · Velarok and the Cauldron (49), it: 3 · Velarok e il Cauldron (49)}
+  steps:
+  - id: sg017
+    k: D
+    en: '**Fiery Menace!**: 20 Searing Lava Spiders on the plateaus south of Thorium Point @(37.1,34.8) and on the western plateaus @(28.7,53.3). Keep south of the Twilight camp at Firewatch Ridge, west of Thorium Point: its cultists are elites.'
+    it: '**Fiery Menace!**: 20 Searing Lava Spider sugli altopiani a sud di Thorium Point @(37.1,34.8) e su quelli a ovest @(28.7,53.3). Resta a sud del campo Twilight di Firewatch Ridge, a ovest di Thorium Point: i suoi cultisti sono elite.'
+  - id: sg018
+    k: A
+    en: '**Divine Retribution** from Velarok Windblade, on the rim of the Cauldron south of Thorium Point @(39.1,39.0)'
+    it: '**Divine Retribution** da Velarok Windblade, sul bordo del Cauldron a sud di Thorium Point @(39.1,39.0)'
+  - id: sg019
+    k: D
+    en: '**Divine Retribution**: listen to Velarok''s story'
+    it: '**Divine Retribution**: ascolta la storia di Velarok'
+  - id: sg020
+    k: T
+    en: '**Divine Retribution** to Velarok Windblade'
+    it: '**Divine Retribution** a Velarok Windblade'
+  - id: sg021
+    k: A
+    en: '**The Flawless Flame** from Velarok Windblade'
+    it: '**The Flawless Flame** da Velarok Windblade'
+  - id: sg022
+    k: D
+    en: '**The Flawless Flame**: 4 Hearts of Flame from the Magma Elementals and 4 Golem Oil from the Heavy War Golems and elementals on the floor of the Cauldron below Velarok @(42.4,39.1)'
+    it: '**The Flawless Flame**: 4 Heart of Flame dai Magma Elemental e 4 Golem Oil dagli Heavy War Golem e dagli elementali sul fondo del Cauldron sotto Velarok @(42.4,39.1)'
+  - id: sg023
+    k: D
+    en: '**Curse These Fat Fingers**: 20 Heavy War Golems on the same floor @(40.0,42.7)'
+    it: '**Curse These Fat Fingers**: 20 Heavy War Golem sullo stesso fondo @(40.0,42.7)'
+  - id: sg024
+    k: T
+    en: '**The Flawless Flame** to Velarok Windblade'
+    it: '**The Flawless Flame** a Velarok Windblade'
+  - id: sg025
+    k: A
+    en: '**Forging the Shaft** from Velarok Windblade'
+    it: '**Forging the Shaft** da Velarok Windblade'
+  - id: sg026
+    k: D
+    en: '**Forging the Shaft**: 8 Thorium Plated Daggers from the Dark Iron Steamsmiths at the surface furnaces in the Cauldron @(41.4,41.2) and further south @(41.7,53.4). Pull them from the outside of the camp.'
+    it: '**Forging the Shaft**: 8 Thorium Plated Dagger dai Dark Iron Steamsmith alle fornaci in superficie nel Cauldron @(41.4,41.2) e più a sud @(41.7,53.4). Tirali dall''esterno del campo.'
+  - id: sg027
+    k: D
+    en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass**: the Smithing Tuyere from a Steamsmith at the furnaces @(39.9,50.0); the Lookout''s Spyglass from a Dark Iron Lookout on the southern ridges @(37.0,61.0)'
+    it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass**: lo Smithing Tuyere da uno Steamsmith alle fornaci @(39.9,50.0); il Lookout''s Spyglass da un Dark Iron Lookout sulle creste a sud @(37.0,61.0)'
+  - k: N
+    en: 'If a dwarf drops the Grimesilt Outhouse Key, accept The Key to Freedom from it and take it to the outhouse at the dig site (5,250 XP): worth it only if you pass that way.'
+    it: 'Se un nano ti lascia la Grimesilt Outhouse Key, prendi da lì The Key to Freedom e portala all''outhouse del sito di scavo (5.250 XP): conviene solo se passi da quella parte.'
+  - id: sg028
+    k: T
+    en: '**Forging the Shaft** to Velarok Windblade @(39.1,39.0)'
+    it: '**Forging the Shaft** a Velarok Windblade @(39.1,39.0)'
+  - k: N
+    en: 'Velarok then offers The Flame''s Casing: skip it.'
+    it: 'Velarok poi offre The Flame''s Casing: saltala.'
+- title: {en: 4 · The Slag Pit (49), it: 4 · Lo Slag Pit (49)}
+  steps:
+  - id: sg029
+    k: G
+    en: ride back up to Thorium Point
+    it: torna su a Thorium Point
+  - id: sg030
+    k: T
+    en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** to Taskmaster Scrange @(39.0,27.5)'
+    it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** a Taskmaster Scrange @(39.0,27.5)'
+  - id: sg031
+    k: T
+    en: '**Fiery Menace!** and **Curse These Fat Fingers** to Hansel Heavyhands @(38.6,27.8)'
+    it: '**Fiery Menace!** e **Curse These Fat Fingers** a Hansel Heavyhands @(38.6,27.8)'
+  - id: sg032
+    k: D
+    en: '**What the Flux?**: the Secret Plans: Fiery Flux on the upper ledge of the Slag Pit, which opens in the north of the Cauldron @(40.6,35.7). Overseer Maltorius (elite, 50) and his elite guards hold the depths: don''t follow the tunnels in.'
+    it: '**What the Flux?**: i Secret Plans: Fiery Flux sulla cengia alta dello Slag Pit, che si apre nel nord del Cauldron @(40.6,35.7). Overseer Maltorius (elite, 50) e le sue guardie elite stanno in fondo: non seguire i tunnel.'
+  - id: sg033
+    k: D
+    en: '**Incendosaurs? Whateverosaur is More Like It**: 20 Incendosaurs in the lava pools of the Slag Pit @(49.0,26.1). Pull them to the edge.'
+    it: '**Incendosaurs? Whateverosaur is More Like It**: 20 Incendosaur nelle pozze di lava dello Slag Pit @(49.0,26.1). Tirali verso il bordo.'
+  - id: sg034
+    k: T
+    en: '**Incendosaurs? Whateverosaur is More Like It** to Hansel Heavyhands, at Thorium Point'
+    it: '**Incendosaurs? Whateverosaur is More Like It** a Hansel Heavyhands, a Thorium Point'
+  - id: sg035
+    k: T
+    en: '**What the Flux?** to Master Smith Burninate @(38.8,28.5)'
+    it: '**What the Flux?** a Master Smith Burninate @(38.8,28.5)'
+- title: 5 · Ironforge (49)
+  steps:
+  - id: sg036
+    k: G
+    en: fly from Thorium Point to Ironforge
+    it: vola da Thorium Point a Ironforge
+  - id: sg037
+    k: T
+    en: '**Suntara Stones** to Curator Thorius, in the Hall of Explorers @(71.5,15.8|Ironforge)'
+    it: '**Suntara Stones** a Curator Thorius, nella Hall of Explorers @(71.5,15.8|Ironforge)'
+  - id: sg038
+    k: A
+    en: '**A Little Slime Goes a Long Way** from Laris Geardawdle, in the Hall of Explorers @(75.8,23.4|Ironforge). The oozes are in Felwood: keep it.'
+    it: '**A Little Slime Goes a Long Way** da Laris Geardawdle, nella Hall of Explorers @(75.8,23.4|Ironforge). Le melme sono a Felwood: tienila.'
+  - k: N
+    en: 'Next: Theramore, Tanaris and Un''Goro Crater, from Ironforge (chapter *Tanaris · Un''Goro Crater*).'
+    it: 'Prossima tappa: Theramore, Tanaris e Un''Goro Crater, da Ironforge (capitolo *Tanaris · Un''Goro Crater*).'

@@ -1,0 +1,170 @@
+# dg-alcaz-island-prison: Alcaz Island Prison
+# Format: guide/README.md
+
+title: Alcaz Island Prison
+zone: Dustwallow Marsh
+levels: 48–55
+sections:
+- title: {en: 1 · Stormwind and Dalaran (48+), it: 1 · Stormwind e Dalaran (48+)}
+  steps:
+  - id: xap001
+    k: A
+    loc: out
+    en: '**Our Man in Theramore** from Master Mathias Shaw, in SI:7 in Old Town @(78.3,70.7|Stormwind City)'
+    it: '**Our Man in Theramore** da Master Mathias Shaw, nello SI:7 a Old Town @(78.3,70.7|Stormwind City)'
+  - id: xap002
+    k: A
+    loc: out
+    en: '**State Secrets** from Renzik "The Shiv", beside him @(78.3,71.2|Stormwind City)'
+    it: '**State Secrets** da Renzik "The Shiv", accanto a lui @(78.3,71.2|Stormwind City)'
+  - id: xap003
+    k: G
+    loc: out
+    en: fly from Stormwind to Southshore and ride north-west to Dalaran
+    it: vola da Stormwind a Southshore e vai a nord-ovest fino a Dalaran
+  - id: xap004
+    k: A
+    loc: out
+    en: '**The Dragon''s Journal** from Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+    it: '**The Dragon''s Journal** dall''Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+  - id: xap005
+    k: G
+    loc: out
+    en: back to Southshore, fly to Menethil Harbor and take the boat to Theramore
+    it: torna a Southshore, vola a Menethil Harbor e prendi la nave per Theramore
+- title: 2 · Theramore
+  steps:
+  - id: xap006
+    k: T
+    loc: out
+    en: '**Our Man in Theramore** to Sully McCleary @(66.2,45.1|Dustwallow Marsh)'
+    it: '**Our Man in Theramore** a Sully McCleary @(66.2,45.1|Dustwallow Marsh)'
+  - id: xap007
+    k: A
+    loc: out
+    en: '**Watch Yer Back** from Sully McCleary'
+    it: '**Watch Yer Back** da Sully McCleary'
+  - id: xap008
+    k: T
+    loc: out
+    en: '**Watch Yer Back** to Sully McCleary, at his new spot @(63.4,42.3|Dustwallow Marsh)'
+    it: '**Watch Yer Back** a Sully McCleary, nel suo nuovo posto @(63.4,42.3|Dustwallow Marsh)'
+  - id: xap009
+    k: A
+    loc: out
+    en: '**The Return of the King?** from Sully McCleary'
+    it: '**The Return of the King?** da Sully McCleary'
+  - id: xap010
+    k: T
+    loc: out
+    en: '**The Return of the King?** to Sully McCleary'
+    it: '**The Return of the King?** a Sully McCleary'
+  - id: xap011
+    k: A
+    loc: out
+    en: '**A Bit of Wet Work** and **The Secret Prison** from Sully McCleary'
+    it: '**A Bit of Wet Work** e **The Secret Prison** da Sully McCleary'
+  - id: xap012
+    k: G
+    loc: out
+    en: north along the coast to the north-east tip of Dustwallow and swim across to Alcaz Island
+    it: a nord lungo la costa fino alla punta nord-est di Dustwallow e nuota fino ad Alcaz Island
+- title: {en: 3 · Alcaz Island and inside, it: 3 · Alcaz Island e dentro}
+  steps:
+  - id: xap013
+    k: D
+    loc: out
+    en: '**A Bit of Wet Work**: 15 Strashaz Soldiers and 8 Strashaz Enchantresses, the naga of Alcaz Island and its shore'
+    it: '**A Bit of Wet Work**: 15 Strashaz Soldier e 8 Strashaz Enchantress, i naga di Alcaz Island e della sua riva'
+  - id: xap014
+    k: G
+    loc: out
+    en: 'follow the road from the docks to the north of the island and enter the keep: the portal is at the end of the basement corridor @(75.3,14.1|Dustwallow Marsh)'
+    it: 'segui la strada dal molo fino al nord dell''isola ed entra nella fortezza: il portale è in fondo al corridoio del sotterraneo @(75.3,14.1|Dustwallow Marsh)'
+  - id: xap015
+    k: D
+    loc: in
+    en: '**A Bit of Wet Work**: Ca''zass''s Head, from Tidemistress Ca''zass'
+    it: '**A Bit of Wet Work**: la Ca''zass''s Head, dalla Tidemistress Ca''zass'
+  - id: xap016
+    k: D
+    loc: in
+    en: '**State Secrets**: the Document Box Renzik is after'
+    it: '**State Secrets**: la Document Box che cerca Renzik'
+  - id: xap017
+    k: A
+    loc: in
+    en: '**The Man in the Iron Chains** from Mason Connery, a prisoner inside'
+    it: '**The Man in the Iron Chains** da Mason Connery, un prigioniero dentro'
+  - id: xap018
+    k: D
+    loc: in
+    en: '**The Man in the Iron Chains**: the Ornate Shackle Key'
+    it: '**The Man in the Iron Chains**: la Ornate Shackle Key'
+  - id: xap019
+    k: T
+    loc: in
+    en: '**The Man in the Iron Chains** to Mason Connery'
+    it: '**The Man in the Iron Chains** a Mason Connery'
+  - id: xap020
+    k: D
+    loc: in
+    en: '**The Secret Prison**: kill Blazeroar, the last boss'
+    it: '**The Secret Prison**: uccidi Blazeroar, l''ultimo boss'
+  - id: xap021
+    k: D
+    loc: in
+    en: '**The Dragon''s Journal**: Zarla''s Journal, from Zarla Ober'
+    it: '**The Dragon''s Journal**: lo Zarla''s Journal, da Zarla Ober'
+  - id: xap022
+    k: A
+    loc: in
+    en: '**Somber News** from the Perfumed Note, after the last boss'
+    it: '**Somber News** dalla Perfumed Note, dopo l''ultimo boss'
+  - id: xap023
+    k: A
+    loc: in
+    en: '**More Valuable Than Gold** from Mason Connery'
+    it: '**More Valuable Than Gold** da Mason Connery'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xap024
+    k: T
+    loc: out
+    en: '**A Bit of Wet Work** and **Somber News** to Sully McCleary @(63.4,42.3|Dustwallow Marsh)'
+    it: '**A Bit of Wet Work** e **Somber News** a Sully McCleary @(63.4,42.3|Dustwallow Marsh)'
+  - id: xap025
+    k: A
+    loc: out
+    en: '**Shaw Needs To Know** from Sully McCleary'
+    it: '**Shaw Needs To Know** da Sully McCleary'
+  - id: xap026
+    k: G
+    loc: out
+    en: boat from Theramore to Menethil Harbor and fly to Stormwind
+    it: nave da Theramore a Menethil Harbor e volo per Stormwind
+  - id: xap027
+    k: T
+    loc: out
+    en: '**Shaw Needs To Know** to Master Mathias Shaw @(78.3,70.7|Stormwind City)'
+    it: '**Shaw Needs To Know** a Master Mathias Shaw @(78.3,70.7|Stormwind City)'
+  - id: xap028
+    k: T
+    loc: out
+    en: '**State Secrets** to Renzik "The Shiv" @(78.3,71.2|Stormwind City)'
+    it: '**State Secrets** a Renzik "The Shiv" @(78.3,71.2|Stormwind City)'
+  - id: xap029
+    k: G
+    loc: out
+    en: fly to Sentinel Hill and ride to Moonbrook
+    it: vola a Sentinel Hill e vai a Moonbrook
+  - id: xap030
+    k: T
+    loc: out
+    en: '**More Valuable Than Gold** at Connery''s Trunk, in Moonbrook @(43.4,67.9|Westfall)'
+    it: '**More Valuable Than Gold** al Connery''s Trunk, a Moonbrook @(43.4,67.9|Westfall)'
+  - id: xap031
+    k: T
+    loc: out
+    en: '**The Dragon''s Journal** to Archmage Lan''dalock, on your next visit to Dalaran @(15.3,73.9|Alterac Mountains)'
+    it: '**The Dragon''s Journal** all''Archmage Lan''dalock, alla prossima visita a Dalaran @(15.3,73.9|Alterac Mountains)'

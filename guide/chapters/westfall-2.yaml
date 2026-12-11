@@ -1,0 +1,408 @@
+# westfall-2: Westfall II · The Deadmines
+# Format: guide/README.md
+
+title: Westfall II · The Deadmines
+zone: Westfall
+levels: 21–23
+sections:
+- title: 1 · Sentinel Hill (21)
+  steps:
+  - id: w2001
+    k: G
+    class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
+    en: fly from Lakeshire to Sentinel Hill
+    it: vola da Lakeshire a Sentinel Hill
+  - id: w2002
+    k: T
+    en: '**The Defias Brotherhood** (Wiley''s note) to Gryan Stoutmantle @(56.3,47.5)'
+    it: '**The Defias Brotherhood** (il biglietto di Wiley) a Gryan Stoutmantle @(56.3,47.5)'
+  - id: w2003
+    k: A
+    en: 'the next **The Defias Brotherhood** from Gryan Stoutmantle: take the note to Master Mathias Shaw in Stormwind'
+    it: 'la **The Defias Brotherhood** successiva da Gryan Stoutmantle: porta il biglietto a Master Mathias Shaw a Stormwind'
+  - id: w2004
+    k: A
+    en: '**Red Silk Bandanas** from Scout Riell, at the top of the tower @(56.7,47.4)'
+    it: '**Red Silk Bandanas** da Scout Riell, in cima alla torre @(56.7,47.4)'
+  - id: w2005
+    k: G
+    en: fly to Stormwind
+    it: vola a Stormwind
+- title: {en: 2 · One round of Stormwind (21), it: 2 · Un giro di Stormwind (21)}
+  steps:
+  - id: w2006
+    k: D
+    en: buy 10 Rough Dynamite at the Auction House in the Trade District, if you plan to run The Deadmines and don't have them yet
+    it: compra 10 Rough Dynamite all'Auction House nel Trade District, se pensi di fare i Deadmines e non le hai già
+  - id: w2007
+    k: T
+    en: '**Explosive Consultation** to Sprite Jumpsprocket in the Dwarven District'
+    it: '**Explosive Consultation** a Sprite Jumpsprocket nel Dwarven District'
+  - id: w2008
+    k: A
+    en: '**A Dynamite Plan** from Sprite Jumpsprocket'
+    it: '**A Dynamite Plan** da Sprite Jumpsprocket'
+  - id: w2009
+    k: T
+    en: '**A Dynamite Plan** to Sprite Jumpsprocket, giving her the 10 Rough Dynamite'
+    it: '**A Dynamite Plan** a Sprite Jumpsprocket, consegnandole le 10 Rough Dynamite'
+  - id: w2010
+    k: A
+    en: '**Detonation at a Distance** from Sprite Jumpsprocket'
+    it: '**Detonation at a Distance** da Sprite Jumpsprocket'
+  - id: w2011
+    k: A
+    en: '**Collecting Memories** and **Oh Brother...** from Wilder Thistlenettle in the Dwarven District @(70.3,40.9|Stormwind City)'
+    it: '**Collecting Memories** e **Oh Brother...** da Wilder Thistlenettle nel Dwarven District @(70.3,40.9|Stormwind City)'
+  - id: w2012
+    k: A
+    en: '**Underground Assault** from Shoni the Shilent in the Dwarven District, if you didn''t take it in *Westfall I* @(62.7,34.3|Stormwind City)'
+    it: '**Underground Assault** da Shoni the Shilent nel Dwarven District, se non l''hai presa in *Westfall I* @(62.7,34.3|Stormwind City)'
+  - id: w2077
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Gazin Tenorm, by the altar of the Cathedral of Light in Cathedral Square @(49.5,45.0|Stormwind City)'
+    it: '**The Tome of Divinity** a Gazin Tenorm, accanto all''altare della Cathedral of Light in Cathedral Square @(49.5,45.0|Stormwind City)'
+  - id: w2078
+    k: A
+    class: [paladin]
+    race: [human]
+    en: the last **The Tome of Divinity** from Gazin, back to Duthorian
+    it: l'ultima **The Tome of Divinity** da Gazin, di nuovo per Duthorian
+  - id: w2079
+    k: T
+    class: [paladin]
+    race: [human]
+    en: '**The Tome of Divinity** to Duthorian Rall @(50.5,47.5|Stormwind City): you learn Redemption'
+    it: '**The Tome of Divinity** a Duthorian Rall @(50.5,47.5|Stormwind City): impari Redemption'
+  - id: w2054
+    k: T
+    class: [warrior]
+    en: '**The Shieldsmith** to Furen Longbeard in the Dwarven District: you get **Furen''s Favor**, a shield with 411 armor, 7 block and 3 Strength @(64.6,37.2|Stormwind City)'
+    it: '**The Shieldsmith** a Furen Longbeard nel Dwarven District: ricevi **Furen''s Favor**, uno scudo con 411 di armatura, 7 di block e 3 di Strength @(64.6,37.2|Stormwind City)'
+  - k: N
+    class: [warrior]
+    en: 'Furen then offers Fire Hardened Mail: skip it for now. It is elite and its materials come from Razorfen Kraul and Kalimdor; the chain will be looked at in the review after 30.'
+    it: 'Furen poi offre Fire Hardened Mail: per ora saltala. È elite e i materiali vengono da Razorfen Kraul e dal Kalimdor; la chain la valutiamo nella revisione dopo il 30.'
+  - id: w2013
+    k: G
+    en: Old Town, east of the Dwarven District, to the SI:7 building
+    it: Old Town, a est del Dwarven District, fino all'edificio dello SI:7
+  - id: w2014
+    k: T
+    en: '**The Defias Brotherhood** to Master Mathias Shaw in SI:7'
+    it: '**The Defias Brotherhood** a Master Mathias Shaw nello SI:7'
+  - id: w2055
+    k: A
+    class: [rogue]
+    en: '**Mathias and the Defias** from Master Mathias Shaw: your poisons quest. Agent Kearnen waits at the Duskwood border, on the way back from the Deadmines.'
+    it: '**Mathias and the Defias** da Master Mathias Shaw: è la quest dei poison. Agent Kearnen aspetta al confine con Duskwood, sulla strada di ritorno dai Deadmines.'
+  - id: w2015
+    k: A
+    en: 'the next **The Defias Brotherhood** from Master Mathias Shaw: bring his report back to Gryan'
+    it: 'la **The Defias Brotherhood** successiva da Master Mathias Shaw: riporta il suo rapporto a Gryan'
+  - id: w2016
+    k: T
+    en: '**Detonation at a Distance** to Jasper Fel in SI:7'
+    it: '**Detonation at a Distance** a Jasper Fel nello SI:7'
+  - id: w2017
+    k: A
+    en: '**Detonation at a Distance** (part 2) from Jasper Fel: you receive the Remote Detonator Kit'
+    it: '**Detonation at a Distance** (seconda parte) da Jasper Fel: ricevi il Remote Detonator Kit'
+  - id: w2018
+    k: T
+    en: '**Detonation at a Distance** to Sprite Jumpsprocket in the Dwarven District'
+    it: '**Detonation at a Distance** a Sprite Jumpsprocket nel Dwarven District'
+  - id: w2019
+    k: A
+    en: '**Explosive Consultation** (part 2) from Sprite Jumpsprocket: you receive the Extra-Destructive Explosives'
+    it: '**Explosive Consultation** (seconda parte) da Sprite Jumpsprocket: ricevi gli Extra-Destructive Explosives'
+  - id: w2020
+    k: G
+    en: fly back to Sentinel Hill
+    it: torna in volo a Sentinel Hill
+- title: 3 · The Defias Brotherhood (21–22)
+  steps:
+  - id: w2021
+    k: T
+    en: '**Explosive Consultation** to Alba Fairmoon @(52.5,53.0)'
+    it: '**Explosive Consultation** ad Alba Fairmoon @(52.5,53.0)'
+  - id: w2022
+    k: A
+    en: '**Destruction in Deadmines** from Alba Fairmoon'
+    it: '**Destruction in Deadmines** da Alba Fairmoon'
+  - id: w2023
+    k: T
+    en: '**The Defias Brotherhood** (Shaw''s report) to Gryan Stoutmantle'
+    it: '**The Defias Brotherhood** (il rapporto di Shaw) a Gryan Stoutmantle'
+  - id: w2024
+    k: A
+    en: 'the next **The Defias Brotherhood** from Gryan Stoutmantle: find the Defias Messenger'
+    it: 'la **The Defias Brotherhood** successiva da Gryan Stoutmantle: trova il Defias Messenger'
+  - id: w2025
+    k: D
+    en: '**The Defias Brotherhood**: kill the Defias Messenger and take A Mysterious Message. He walks the road between Moonbrook and Jangolode Mine and respawns 4–5 minutes after a kill: wait for him at the Moonbrook end @(44.5,69.6)'
+    it: '**The Defias Brotherhood**: uccidi il Defias Messenger e prendi A Mysterious Message. Percorre la strada tra Moonbrook e la Jangolode Mine e respawna 4–5 minuti dopo l''uccisione: aspettalo dal lato di Moonbrook @(44.5,69.6)'
+  - id: w2026
+    k: T
+    en: '**The Defias Brotherhood** to Gryan Stoutmantle'
+    it: '**The Defias Brotherhood** a Gryan Stoutmantle'
+  - id: w2027
+    k: A
+    en: '**The Defias Brotherhood** from the Defias Traitor, next to the tower. If he isn''t there, wait for his respawn. @(55.7,47.5)'
+    it: '**The Defias Brotherhood** dal Defias Traitor, accanto alla torre. Se non c''è, aspetta il suo respawn. @(55.7,47.5)'
+  - id: w2028
+    k: D
+    en: '**The Defias Brotherhood**: escort the Defias Traitor to the Defias hideout in Moonbrook @(42.6,71.7)'
+    it: '**The Defias Brotherhood**: scorta il Defias Traitor fino al nascondiglio dei Defias a Moonbrook @(42.6,71.7)'
+  - id: w2076
+    k: T
+    class: [paladin]
+    en: '**The Tome of Valor** to Daphne Stilwell, at her farmhouse on the south-west coast: take the path south beside the Deadmines'' back exit @(41.7,89.3)'
+    it: '**The Tome of Valor** a Daphne Stilwell, nella sua fattoria sulla costa sud-ovest: prendi il sentiero a sud accanto all''uscita posteriore delle Deadmines @(41.7,89.3)'
+  - k: N
+    class: [paladin]
+    en: 'Her next quest is the defense of the farm against three waves of Defias, rated 25: take it with a friend, or come back nearer 25. It ends with Duthorian''s shield, the Bastion of Stormwind, and Sense Undead.'
+    it: 'La sua quest successiva è la difesa della fattoria contro tre ondate di Defias, di livello 25: falla con un amico, o torna più vicino al 25. Finisce con lo scudo di Duthorian, il Bastion of Stormwind, e Sense Undead.'
+  - k: N
+    class: [priest]
+    en: 'The Defias in Moonbrook rush the Traitor as soon as he arrives. Stay next to him and keep him alive with Renew and Power Word: Shield.'
+    it: 'I Defias di Moonbrook attaccano il Traitor appena arriva. Restagli accanto e tienilo in vita con Renew e Power Word: Shield.'
+  - k: N
+    class: [warrior]
+    en: The Defias in Moonbrook rush the Traitor as soon as he arrives. Stay next to him, Thunder Clap them and Taunt the ones that hit him.
+    it: I Defias di Moonbrook attaccano il Traitor appena arriva. Restagli accanto, usa Thunder Clap su di loro e Taunt su chi lo colpisce.
+  - k: N
+    class: [hunter]
+    en: The Defias in Moonbrook rush the Traitor as soon as he arrives. Send the pet on the first one that hits him and use Multi-Shot on the group.
+    it: I Defias di Moonbrook assaltano il Traditore appena arriva. Manda il pet sul primo che lo colpisce e usa Multi-Shot sul gruppo.
+  - k: N
+    class: [rogue]
+    en: The Defias in Moonbrook rush the Traitor as soon as he arrives. Kick the casters and Gouge the ones that hit him.
+    it: I Defias di Moonbrook assaltano il Traditore appena arriva. Kick sui caster e Gouge su quelli che lo colpiscono.
+  - id: w2029
+    k: T
+    en: '**The Defias Brotherhood** to Gryan Stoutmantle'
+    it: '**The Defias Brotherhood** a Gryan Stoutmantle'
+  - id: w2030
+    k: A
+    en: 'the last **The Defias Brotherhood** from Gryan Stoutmantle: kill Edwin VanCleef in the Deadmines'
+    it: 'l''ultima **The Defias Brotherhood** da Gryan Stoutmantle: uccidi Edwin VanCleef nei Deadmines'
+- title: {en: 4 · The lighthouse (22), it: 4 · Il faro (22)}
+  steps:
+  - id: w2031
+    k: T
+    en: '**Keeper of the Flame** and **The Coast Isn''t Clear** to Captain Grayson at the Westfall Lighthouse, if you still have the second one @(30.0,86.0)'
+    it: '**Keeper of the Flame** e **The Coast Isn''t Clear** a Captain Grayson al Westfall Lighthouse, se hai ancora la seconda @(30.0,86.0)'
+  - id: w2032
+    k: A
+    en: '**The Coastal Menace** from Captain Grayson'
+    it: '**The Coastal Menace** da Captain Grayson'
+  - id: w2033
+    k: D
+    en: '**The Coastal Menace**: kill Old Murk-Eye (20) and take his scale. He walks among the Tidehunters (18–19), so pull him alone. If he isn''t there, he respawns at the southernmost murloc camp. @(34.4,83.9)'
+    it: '**The Coastal Menace**: uccidi Old Murk-Eye (20) e prendi la sua scaglia. Cammina tra i Tidehunter (18–19), quindi tiralo da solo. Se non c''è, respawna nel campo murloc più a sud. @(34.4,83.9)'
+  - id: w2034
+    k: T
+    en: '**The Coastal Menace** to Captain Grayson'
+    it: '**The Coastal Menace** a Captain Grayson'
+  - id: w2063
+    k: D
+    class: [druid]
+    en: '**Trial of the Sea Lion**: ride north along the coast for the Half Pendant of Aquatic Endurance, from a Strange Lockbox far out on the sea floor off the west coast, beside a bubbling fissure (air) west of a sunken anchor. Sharks roam there: come up for air at the fissure, not at the surface. Then back south to Moonbrook. @(17.9,33.2)'
+    it: '**Trial of the Sea Lion**: cavalca a nord lungo la costa per la Half Pendant of Aquatic Endurance, da una Strange Lockbox lontano sul fondale al largo della costa ovest, accanto a una fessura che fa bolle (aria) a ovest di un''ancora affondata. Lì girano gli squali: respira alla fessura, non in superficie. Poi torna a sud fino a Moonbrook. @(17.9,33.2)'
+- title: 5 · The Deadmines (22)
+  steps:
+  - id: w2035
+    k: G
+    en: the Deadmines entrance, inside the large building in Moonbrook. Gather your group here. @(42.6,71.7)
+    it: l'ingresso dei Deadmines, dentro il grande edificio di Moonbrook. Raduna qui il gruppo. @(42.6,71.7)
+  - id: w2036
+    k: D
+    en: '**Collecting Memories**: 4 Miners'' Union Cards from the Skeletal Miners, Undead Dynamiters and Undead Excavators in the haunted tunnels of the outer mine, before the instance portal'
+    it: '**Collecting Memories**: 4 Miners'' Union Card dagli Skeletal Miner, Undead Dynamiter e Undead Excavator nei tunnel infestati della miniera esterna, prima del portale dell''istanza'
+  - id: w2037
+    k: D
+    en: '**Oh Brother...**: kill Foreman Thistlenettle in the same tunnels and take his badge'
+    it: '**Oh Brother...**: uccidi Foreman Thistlenettle negli stessi tunnel e prendi il suo distintivo'
+  - id: w2038
+    k: D
+    en: '**Red Silk Bandanas**: 10 Red Silk Bandanas from the Defias inside the dungeon. The Diggers and Workers in the mine also drop them.'
+    it: '**Red Silk Bandanas**: 10 Red Silk Bandana dai Defias dentro il dungeon. Li droppano anche i Digger e i Worker della miniera.'
+  - id: w2039
+    k: D
+    en: '**Underground Assault**: kill Sneed''s Shredder in the lumber camp and loot the Gnoam Sprecklesprocket'
+    it: '**Underground Assault**: uccidi Sneed''s Shredder nel campo dei taglialegna e loota il Gnoam Sprecklesprocket'
+  - id: w2040
+    k: D
+    en: '**Destruction in Deadmines**: in the goblin foundry, where Gilnid stands, plant the Extra-Destructive Explosives next to the forge'
+    it: '**Destruction in Deadmines**: nella fonderia goblin, dove si trova Gilnid, piazza gli Extra-Destructive Explosives accanto alla forgia'
+  - id: w2041
+    k: D
+    en: '**The Defias Brotherhood**: kill Edwin VanCleef on the ship and take his head'
+    it: '**The Defias Brotherhood**: uccidi Edwin VanCleef sulla nave e prendi la sua testa'
+  - k: N
+    en: 'Loot the Unsent Letter from VanCleef: it starts *The Unsent Letter*, which goes to Baros Alexston in Stormwind. Do it the next time you pass through Stormwind.'
+    it: 'Loota la Unsent Letter da VanCleef: avvia *The Unsent Letter*, che va consegnata a Baros Alexston a Stormwind. Falla la prossima volta che passi da Stormwind.'
+  - id: w2042
+    k: T
+    en: '**Destruction in Deadmines** to Alba Fairmoon, who waits in the hills behind Moonbrook at the Deadmines exit @(38.7,83.7)'
+    it: '**Destruction in Deadmines** ad Alba Fairmoon, che aspetta sulle colline dietro Moonbrook all''uscita dei Deadmines @(38.7,83.7)'
+  - id: w2043
+    k: A
+    en: 'the second **Destruction in Deadmines** from Alba Fairmoon, and follow its text: it ends with the detonation'
+    it: 'la seconda **Destruction in Deadmines** da Alba Fairmoon, e segui il suo testo: finisce con la detonazione'
+  - id: w2044
+    k: D
+    en: '**Destruction in Deadmines**: use the detonator and complete the step as the quest describes'
+    it: '**Destruction in Deadmines**: usa il detonatore e completa il passo come descritto dalla quest'
+  - id: w2045
+    k: T
+    en: '**Destruction in Deadmines** to Alba Fairmoon'
+    it: '**Destruction in Deadmines** ad Alba Fairmoon'
+  - id: w2056
+    k: G
+    class: [rogue]
+    en: east across the south of Westfall to Agent Kearnen, in the hills by the Duskwood border @(68.5,70.1)
+    it: a est attraverso il sud di Westfall fino ad Agent Kearnen, sulle colline al confine con Duskwood @(68.5,70.1)
+  - id: w2057
+    k: T
+    class: [rogue]
+    en: '**Mathias and the Defias** to Agent Kearnen'
+    it: '**Mathias and the Defias** ad Agent Kearnen'
+  - id: w2058
+    k: A
+    class: [rogue]
+    en: '**Klaven''s Tower** from Agent Kearnen'
+    it: '**Klaven''s Tower** da Agent Kearnen'
+  - id: w2059
+    k: D
+    class: [rogue]
+    en: '**Klaven''s Tower**: the Defias Tower Key from the Malformed Defias Drone (23) that guards the tower, then Klaven Mortwake''s Journal from the chest inside. Stealth past the guards and open the chest without a fight if you can. @(70.4,73.9)'
+    it: '**Klaven''s Tower**: la Defias Tower Key dal Malformed Defias Drone (23) che fa la guardia alla torre, poi il Klaven Mortwake''s Journal dalla cassa dentro. Se riesci, passa le guardie in Stealth e apri la cassa senza combattere. @(70.4,73.9)'
+- title: {en: 6 · Wrapping up (22–23), it: 6 · Chiusura (22–23)}
+  steps:
+  - id: w2046
+    k: H
+    en: hearth to Sentinel Hill
+    it: hearth a Sentinel Hill
+  - id: w2047
+    k: T
+    en: '**The Defias Brotherhood** to Gryan Stoutmantle. Take the **Staff of Westfall**, the caster choice.'
+    it: '**The Defias Brotherhood** a Gryan Stoutmantle. Prendi lo **Staff of Westfall**, la scelta da caster.'
+  - id: w2048
+    k: T
+    en: '**Red Silk Bandanas** to Scout Riell'
+    it: '**Red Silk Bandanas** a Scout Riell'
+  - id: w2049
+    k: G
+    en: fly to Stormwind
+    it: vola a Stormwind
+  - id: w2050
+    k: T
+    en: '**Collecting Memories** and **Oh Brother...** to Wilder Thistlenettle @(70.3,40.9|Stormwind City). From Collecting Memories, the Worn Miner''s Waistcord is the cloth choice.'
+    it: '**Collecting Memories** e **Oh Brother...** a Wilder Thistlenettle @(70.3,40.9|Stormwind City). Da Collecting Memories, il Worn Miner''s Waistcord è la scelta in cloth.'
+  - id: w2062
+    k: TR
+    class: [hunter]
+    en: Scorpid Sting and Hunter's Mark (Rank 2) at 22, if you are 22, from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City)
+    it: Scorpid Sting e Hunter's Mark (Rank 2) al 22, se sei al 22, da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City)
+  - id: w2060
+    k: T
+    class: [rogue]
+    en: '**Klaven''s Tower** to Master Mathias Shaw in SI:7: 1,950 XP, and you can now learn poisons @(78.3,70.7|Stormwind City)'
+    it: '**Klaven''s Tower** a Master Mathias Shaw nello SI:7: 1.950 XP, e ora puoi imparare i poison @(78.3,70.7|Stormwind City)'
+  - id: w2061
+    k: TR
+    class: [rogue]
+    en: Poisons, Instant Poison and Crippling Poison, and at 22 Vanish, Distract and Sinister Strike (Rank 4), from Osborne the Night Man @(77.4,65.3|Stormwind City). Buy the vials and reagents from the poison vendor and coat your main hand with Instant Poison.
+    it: Poisons, Instant Poison e Crippling Poison, e al 22 Vanish, Distract e Sinister Strike (Rank 4), da Osborne the Night Man @(77.4,65.3|Stormwind City). Compra fiale e reagenti dal venditore di poison e metti Instant Poison sulla main hand.
+  - id: w2075
+    k: TR
+    class: [paladin]
+    en: Concentration Aura and Seal of Justice at 22; plus your other 22 ranks, if you are 22, from Lord Grayson Shadowbreaker in the Cathedral of Light @(48.4,50.2|Stormwind City)
+    it: Concentration Aura e Seal of Justice al 22; più gli altri rank del 22, se sei al 22, da Lord Grayson Shadowbreaker nella Cathedral of Light @(48.4,50.2|Stormwind City)
+  - id: w2074
+    k: TR
+    class: [warlock]
+    en: Eye of Kilrogg at 22; plus your other 22 ranks, if you are 22, from Ursula Deline, in the cellar of the Slaughtered Lamb @(39.9,84.2|Stormwind City)
+    it: Eye of Kilrogg al 22; più gli altri rank del 22, se sei al 22, da Ursula Deline, nella cantina dello Slaughtered Lamb @(39.9,84.2|Stormwind City)
+  - id: w2072
+    k: TR
+    class: [mage]
+    en: Scorch and Frost Ward at 22; plus your other 22 ranks, if you are 22, from Jennea Cannon, at the top of the Wizard's Sanctum @(49.5,85.8|Stormwind City)
+    it: Scorch e Frost Ward al 22; più gli altri rank del 22, se sei al 22, da Jennea Cannon, in cima al Wizard's Sanctum @(49.5,85.8|Stormwind City)
+  - id: w2073
+    k: TR
+    class: [mage]
+    en: 'Teleport: Stormwind from Larimaine Purdue, the portal trainer at the very top of the Wizard''s Sanctum @(50.4,86.0|Stormwind City)'
+    it: 'Teleport: Stormwind da Larimaine Purdue, il portal trainer in cima al Wizard''s Sanctum @(50.4,86.0|Stormwind City)'
+  - k: N
+    class: [rogue]
+    en: 'Mathias then offers **The Touch of Zanzil** (about 1,300 XP over three short steps in Stormwind): it asks for Simple Wildflowers, a Leaded Vial, a Bronze Tube and a Spool of Light Chartreuse Silk Thread, all from vendors or the Auction House. Do it only if you have them.'
+    it: 'Poi Mathias offre **The Touch of Zanzil** (circa 1.300 XP in tre passaggi brevi a Stormwind): chiede Simple Wildflowers, un Leaded Vial, un Bronze Tube e uno Spool of Light Chartreuse Silk Thread, tutti da vendor o dall''Auction House. Falla solo se li hai.'
+  - id: w2051
+    k: T
+    en: '**Underground Assault** to Shoni the Shilent'
+    it: '**Underground Assault** a Shoni the Shilent'
+  - k: N
+    class: [priest]
+    en: Compare the Sable Wand with your Deepblaze, otherwise take the reward with the best Intellect and Spirit.
+    it: Confronta la Sable Wand con la tua Deepblaze, altrimenti prendi la reward con più Intellect e Spirit.
+  - k: N
+    class: [warrior]
+    en: Take the reward with the most Strength and Stamina.
+    it: Prendi la reward con più Strength e Stamina.
+  - id: w2052
+    k: T
+    en: '**The Unsent Letter** to Baros Alexston in Stormwind, if you have it'
+    it: '**The Unsent Letter** a Baros Alexston a Stormwind, se ce l''hai'
+  - k: N
+    class: [druid]
+    en: 'Your second short trip, for Aquatic Form: from here you come back by boat to Stormwind and take the tram as everyone else.'
+    it: 'Il tuo secondo viaggio breve, per la Aquatic Form: da qui torni in nave a Stormwind e prendi il tram come tutti.'
+  - id: w2064
+    k: G
+    class: [druid]
+    en: 'cast Teleport: Moonglade'
+    it: 'lancia Teleport: Moonglade'
+  - id: w2065
+    k: D
+    class: [druid]
+    en: '**Trial of the Sea Lion**: join the two halves at the Shrine of Remulos for the Pendant of the Sea Lion @(36.0,41.4|Moonglade)'
+    it: '**Trial of the Sea Lion**: unisci le due metà allo Shrine of Remulos per il Pendant of the Sea Lion @(36.0,41.4|Moonglade)'
+  - id: w2066
+    k: T
+    class: [druid]
+    en: '**Trial of the Sea Lion** to Dendrite Starblaze @(56.2,30.6|Moonglade)'
+    it: '**Trial of the Sea Lion** a Dendrite Starblaze @(56.2,30.6|Moonglade)'
+  - id: w2067
+    k: A
+    class: [druid]
+    en: '**Aquatic Form** from Dendrite Starblaze'
+    it: '**Aquatic Form** da Dendrite Starblaze'
+  - id: w2068
+    k: G
+    class: [druid]
+    en: Silva Fil'naveth's flight to Rut'theran Village and the portal up to Darnassus @(44.2,45.2|Moonglade)
+    it: il volo di Silva Fil'naveth per Rut'theran Village e il portale per Darnassus @(44.2,45.2|Moonglade)
+  - id: w2069
+    k: T
+    class: [druid]
+    en: '**Aquatic Form** to Mathrengyl Bearwalker: Aquatic Form, plus a belt and an idol @(35.4,8.4|Darnassus)'
+    it: '**Aquatic Form** a Mathrengyl Bearwalker: Aquatic Form, più una cintura e un idolo @(35.4,8.4|Darnassus)'
+  - id: w2070
+    k: TR
+    class: [druid]
+    en: Soothe Animal at 22 from Denatharion, beside him @(34.8,7.3|Darnassus)
+    it: Soothe Animal al 22 da Denatharion, accanto a lui @(34.8,7.3|Darnassus)
+  - id: w2071
+    k: G
+    class: [druid]
+    en: portal down to Rut'theran Village, fly to Auberdine and take the boat to Stormwind Harbor @(30.8,40.9|Darkshore)
+    it: scendi con il portale a Rut'theran Village, vola ad Auberdine e prendi la nave per Stormwind Harbor @(30.8,40.9|Darkshore)
+  - id: w2053
+    k: G
+    en: take the Deeprun Tram to Ironforge to start *Wetlands I*
+    it: prendi il Deeprun Tram per Ironforge per iniziare *Wetlands I*

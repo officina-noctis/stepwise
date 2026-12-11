@@ -1,0 +1,250 @@
+# azshara: Azshara
+# Format: guide/README.md
+
+title: Azshara
+zone: Azshara
+levels: 51–52
+sections:
+- title: {en: 1 · To Azshara (51), it: 1 · Verso Azshara (51)}
+  steps:
+  - id: az001
+    k: G
+    en: take the Deeprun Tram to Stormwind, then the boat to Auberdine from Stormwind Harbor @(22.7,56.7|Stormwind City)
+    it: prendi il Deeprun Tram per Stormwind, poi la nave per Auberdine da Stormwind Harbor @(22.7,56.7|Stormwind City)
+  - id: az002
+    k: G
+    en: ride south from Auberdine along the Darkshore road into Ashenvale, then east to Astranaar @(34.4,48.0|Ashenvale)
+    it: da Auberdine vai a sud lungo la strada di Darkshore fino ad Ashenvale, poi a est fino ad Astranaar @(34.4,48.0|Ashenvale)
+  - id: az003
+    k: D
+    en: learn the Astranaar flight path from Daelyshia @(34.4,48.0|Ashenvale)
+    it: impara il flight path di Astranaar da Daelyshia @(34.4,48.0|Ashenvale)
+  - id: az004
+    k: G
+    en: ride east along the road past Forest Song into Azshara. Shadowsong Shrine and Talrendis Point lie just over the border, in Azshara's south-west corner @(11.8,78.4)
+    it: vai a est lungo la strada oltre Forest Song fino ad Azshara. Shadowsong Shrine e Talrendis Point sono appena oltre il confine, nell'angolo sud-ovest di Azshara @(11.8,78.4)
+  - id: az005
+    k: D
+    en: learn the Talrendis Point flight path from Jarrodenus @(11.9,77.6)
+    it: impara il flight path di Talrendis Point da Jarrodenus @(11.9,77.6)
+- title:
+    en: 2 · Talrendis Point and Shadowsong Shrine (51)
+    it: 2 · Talrendis Point e Shadowsong Shrine (51)
+    _flow: false
+  steps:
+  - id: az006
+    k: A
+    en: '**Spiritual Unrest** and **A Land Filled with Hatred** from Loh''atu, at Shadowsong Shrine @(11.4,78.2)'
+    it: '**Spiritual Unrest** e **A Land Filled with Hatred** da Loh''atu, a Shadowsong Shrine @(11.4,78.2)'
+  - id: az007
+    k: A
+    en: '**Slay the Spitelash** from Commander Truesong @(11.8,78.4)'
+    it: '**Slay the Spitelash** dal Commander Truesong @(11.8,78.4)'
+  - id: az008
+    k: A
+    en: '**Home on the Range** from Berdun Cliffbrew @(12.6,77.4)'
+    it: '**Home on the Range** da Berdun Cliffbrew @(12.6,77.4)'
+  - id: az009
+    k: D
+    en: '**Spiritual Unrest**: 6 Highborne Apparitions and 6 Highborne Lichlings in the ruins around the shrine @(16.6,70.9)'
+    it: '**Spiritual Unrest**: 6 Highborne Apparition e 6 Highborne Lichling tra le rovine intorno al santuario @(16.6,70.9)'
+  - id: az010
+    k: D
+    en: '**Home on the Range**: 5 Mosshoof Hides from the Mosshoof Runners (45–47) in the hills north of Talrendis Point @(20.5,65.3)'
+    it: '**Home on the Range**: 5 Mosshoof Hide dai Mosshoof Runner (45–47) sulle colline a nord di Talrendis Point @(20.5,65.3)'
+  - id: az011
+    k: D
+    en: '**A Land Filled with Hatred**: 6 Haldarr Satyrs, 2 Haldarr Tricksters and 2 Haldarr Felsworn at the satyrs'' camp just north @(20.0,61.7)'
+    it: '**A Land Filled with Hatred**: 6 Haldarr Satyr, 2 Haldarr Trickster e 2 Haldarr Felsworn al campo dei satiri appena a nord @(20.0,61.7)'
+  - id: az012
+    k: A
+    en: '**Saving a Sentinel** from Sentinel Keldara Sunblade, held in the satyrs'' camp @(20.6,61.9)'
+    it: '**Saving a Sentinel** dalla Sentinel Keldara Sunblade, prigioniera nel campo dei satiri @(20.6,61.9)'
+  - id: az013
+    k: D
+    en: '**Saving a Sentinel**: free her and walk her out of the camp'
+    it: '**Saving a Sentinel**: liberala e accompagnala fuori dal campo'
+  - id: az014
+    k: D
+    en: '**Slay the Spitelash**: 8 Spitelash Warriors (46–47) and 8 Spitelash Screamers (47–48) on the western shore, north-east of the satyrs @(26.7,56.1) and @(30.7,53.4)'
+    it: '**Slay the Spitelash**: 8 Spitelash Warrior (46–47) e 8 Spitelash Screamer (47–48) sulla costa ovest, a nord-est dei satiri @(26.7,56.1) e @(30.7,53.4)'
+  - id: az015
+    k: T
+    en: '**Slay the Spitelash** and **Saving a Sentinel** to Commander Truesong @(11.8,78.4)'
+    it: '**Slay the Spitelash** e **Saving a Sentinel** al Commander Truesong @(11.8,78.4)'
+  - id: az016
+    k: A
+    en: '**Preserving Eldarath** from Commander Truesong'
+    it: '**Preserving Eldarath** dal Commander Truesong'
+  - id: az017
+    k: A
+    en: '**Beneath Nordrassil** from Commander Truesong. It goes to Mathrengyl Bearwalker in Darnassus, in the next chapter: keep it.'
+    it: '**Beneath Nordrassil** dal Commander Truesong. Va a Mathrengyl Bearwalker a Darnassus, nel prossimo capitolo: tienila.'
+  - id: az018
+    k: T
+    en: '**Home on the Range** to Berdun Cliffbrew @(12.6,77.4)'
+    it: '**Home on the Range** a Berdun Cliffbrew @(12.6,77.4)'
+  - id: az019
+    k: T
+    en: '**Spiritual Unrest** and **A Land Filled with Hatred** to Loh''atu @(11.4,78.2)'
+    it: '**Spiritual Unrest** e **A Land Filled with Hatred** a Loh''atu @(11.4,78.2)'
+- title: {en: 3 · Eldarath and the Bear's Head (51–52), it: 3 · Eldarath e il Bear's Head (51–52)}
+  steps:
+  - id: az020
+    k: T
+    class: [priest]
+    en: '**Cenarion Aid** to Ogtinc, who camps at the Bear''s Head in the hills above the road @(42.4,42.6)'
+    it: '**Cenarion Aid** a Ogtinc, accampato al Bear''s Head sulle colline sopra la strada @(42.4,42.6)'
+  - id: az021
+    k: A
+    class: [priest]
+    en: '**Of Coursers We Know** from Ogtinc'
+    it: '**Of Coursers We Know** da Ogtinc'
+  - id: az039
+    k: T
+    class: [hunter]
+    en: '**The Hunter''s Charm** to Ogtinc, who camps at the Bear''s Head in the hills above the road @(42.4,42.6)'
+    it: '**The Hunter''s Charm** a Ogtinc, accampato al Bear''s Head sulle colline sopra la strada @(42.4,42.6)'
+  - id: az040
+    k: A
+    class: [hunter]
+    en: '**Courser Antlers** from Ogtinc'
+    it: '**Courser Antlers** da Ogtinc'
+  - id: az022
+    k: D
+    en: '**Preserving Eldarath**: 12 Eldarath Relics from the Spitelash naga in the Ruins of Eldarath @(37.8,50.7), and the head of Lord Sarthiss (52), who stands in the ruins south-west of the Myrmidons @(38.3,56.0). Pull him alone.'
+    it: '**Preserving Eldarath**: 12 Eldarath Relic dai naga Spitelash nelle Ruins of Eldarath @(37.8,50.7), e la testa di Lord Sarthiss (52), che sta tra le rovine a sud-ovest dei Myrmidon @(38.3,56.0). Tiralo da solo.'
+  - id: az023
+    k: A
+    en: '**The Legashi Threat** from Ekkal, who camps by the road north toward Kim''jael @(42.0,38.9)'
+    it: '**The Legashi Threat** da Ekkal, accampato sulla strada verso nord, verso Kim''jael @(42.0,38.9)'
+  - id: az024
+    k: D
+    class: [priest]
+    en: '**Of Coursers We Know**: 4 Healthy Courser Glands from the Mosshoof Coursers (52–53) in the hills north-east of the Bear''s Head @(51.8,36.7). Pull them one at a time from the herd''s edge.'
+    it: '**Of Coursers We Know**: 4 Healthy Courser Gland dai Mosshoof Courser (52–53) sulle colline a nord-est del Bear''s Head @(51.8,36.7). Tirali uno alla volta dal margine del branco.'
+  - id: az041
+    k: D
+    class: [hunter]
+    en: '**Courser Antlers**: 2 Perfect Courser Antlers from the Mosshoof Coursers (52–53) in the hills north-east of the Bear''s Head, about one kill in twelve @(51.8,36.7). They enrage at 30% health. If none are up, kill the Thunderhead hippogryphs on the same spots: coursers spawn in their place.'
+    it: '**Courser Antlers**: 2 Perfect Courser Antler dai Mosshoof Courser (52–53) sulle colline a nord-est del Bear''s Head, circa una ogni dodici uccisioni @(51.8,36.7). Al 30% della vita vanno in enrage. Se non ce ne sono, uccidi gli ippogrifi Thunderhead negli stessi punti: al loro posto compaiono i courser.'
+  - id: az025
+    k: T
+    class: [priest]
+    en: '**Of Coursers We Know** to Ogtinc @(42.4,42.6)'
+    it: '**Of Coursers We Know** a Ogtinc @(42.4,42.6)'
+  - id: az026
+    k: A
+    class: [priest]
+    en: '**The Ichor of Undeath** from Ogtinc'
+    it: '**The Ichor of Undeath** da Ogtinc'
+  - id: az042
+    k: T
+    class: [hunter]
+    en: '**Courser Antlers** to Ogtinc @(42.4,42.6)'
+    it: '**Courser Antlers** a Ogtinc @(42.4,42.6)'
+  - id: az043
+    k: A
+    class: [hunter]
+    en: '**Wavethrashing** from Ogtinc'
+    it: '**Wavethrashing** da Ogtinc'
+- title: {en: 4 · Kim'jael and the Legashi (52), it: 4 · Kim'jael e i Legashi (52)}
+  steps:
+  - id: az027
+    k: A
+    en: '**Kim''jael Indeed!** from Kim''jael, at the Legashi Encampment in the north @(53.5,21.8)'
+    it: '**Kim''jael Indeed!** da Kim''jael, al Legashi Encampment nel nord @(53.5,21.8)'
+  - id: az028
+    k: D
+    en: '**Kim''jael Indeed!**: his Compass, Scope, Stuffed Chicken and Wizzlegoober, lying around the Thalassian Base Camp just south-east of him @(57.9,29.0). The Blood Elf Surveyors (51–52) and Reclaimers (52–53) and Magister Hawkhelm (53) guard it: work from the camp''s edge.'
+    it: '**Kim''jael Indeed!**: la sua Compass, Scope, Stuffed Chicken e Wizzlegoober, sparsi per il Thalassian Base Camp appena a sud-est di lui @(57.9,29.0). Lo sorvegliano i Blood Elf Surveyor (51–52) e Reclaimer (52–53) e il Magister Hawkhelm (53): lavora dal margine del campo.'
+  - id: az029
+    k: T
+    en: '**Kim''jael Indeed!** to Kim''jael @(53.5,21.8)'
+    it: '**Kim''jael Indeed!** a Kim''jael @(53.5,21.8)'
+  - id: az030
+    k: A
+    en: '**Kim''jael''s "Missing" Equipment** from Kim''jael'
+    it: '**Kim''jael''s "Missing" Equipment** da Kim''jael'
+  - id: az031
+    k: D
+    en: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues and 5 Legashi Hellcallers (51–53) around Kim''jael''s camp @(57.7,21.6). Stay west of the Soulstealers, Hellraisers and Blackguards further east.'
+    it: '**The Legashi Threat**: 5 Legashi Satyr, 5 Legashi Rogue e 5 Legashi Hellcaller (51–53) intorno al campo di Kim''jael @(57.7,21.6). Resta a ovest dei Soulstealer, Hellraiser e Blackguard più a est.'
+  - id: az046
+    k: D
+    class: [rogue]
+    en: '**Sealed Azure Bag**: the Timbermaw Shamans (50–51) in the furbolg hills west of Kim''jael carry it, about one kill in thirty @(44.0,21.5). Pick Pocket can find it too, and costs you no Timbermaw reputation: you''ll want that reputation in Felwood, next. They cast Lightning Bolt, heal each other and run at low health.'
+    it: '**Sealed Azure Bag**: la portano i Timbermaw Shaman (50–51) sulle colline dei furbolg a ovest di Kim''jael, circa una ogni trenta uccisioni @(44.0,21.5). Si trova anche con Pick Pocket, che non ti costa reputazione con i Timbermaw: quella reputazione ti serve a Felwood, nel prossimo capitolo. Lanciano Lightning Bolt, si curano a vicenda e scappano con poca vita.'
+  - id: az032
+    k: D
+    en: '**Kim''jael''s "Missing" Equipment**: the rune on the Shattered Strand, south-west of the blood elves @(47.2,42.9)'
+    it: '**Kim''jael''s "Missing" Equipment**: la runa sullo Shattered Strand, a sud-ovest dei blood elf @(47.2,42.9)'
+  - id: az033
+    k: T
+    en: '**Kim''jael''s "Missing" Equipment** to Kim''jael @(53.5,21.8)'
+    it: '**Kim''jael''s "Missing" Equipment** a Kim''jael @(53.5,21.8)'
+  - id: az044
+    k: D
+    class: [hunter]
+    en: '**Wavethrashing**: 6 Wavethrasher Scales from the Young Wavethrashers (51–52) on the north-east shore, about one kill in three @(86.0,13.0). They''re mostly underwater: pull them to the beach and fight where you can breathe. Elite sharks swim the deeper water.'
+    it: '**Wavethrashing**: 6 Wavethrasher Scales dagli Young Wavethrasher (51–52) sulla costa nord-est, circa una ogni tre uccisioni @(86.0,13.0). Stanno quasi sempre sott''acqua: tirali verso la spiaggia e combatti dove puoi respirare. Nell''acqua profonda nuotano squali elite.'
+  - id: az034
+    k: T
+    en: '**The Legashi Threat** to Ekkal, on the road back south @(42.0,38.9)'
+    it: '**The Legashi Threat** a Ekkal, sulla strada del ritorno verso sud @(42.0,38.9)'
+  - id: az045
+    k: T
+    class: [hunter]
+    en: '**Wavethrashing** to Ogtinc @(42.4,42.6). His next task, The Green Drake, is Morphaz in the Sunken Temple: skip it unless you run the temple with a group.'
+    it: '**Wavethrashing** a Ogtinc @(42.4,42.6). Il suo incarico successivo, The Green Drake, è Morphaz nel Sunken Temple: saltalo, a meno che tu non faccia il tempio con un gruppo.'
+  - id: az035
+    k: D
+    class: [priest]
+    en: '**The Ichor of Undeath**: the Ichor of Undeath from the Lingering Highborne in the ruins south of the Bear''s Head, about one kill in ten @(42.4,64.2)'
+    it: '**The Ichor of Undeath**: l''Ichor of Undeath dai Lingering Highborne tra le rovine a sud del Bear''s Head, circa una uccisione su dieci @(42.4,64.2)'
+  - id: az036
+    k: T
+    class: [priest]
+    en: '**The Ichor of Undeath** to Ogtinc @(42.4,42.6)'
+    it: '**The Ichor of Undeath** a Ogtinc @(42.4,42.6)'
+  - id: az047
+    k: G
+    class: [rogue]
+    en: 'ride west to Sanath Lim-yo, below the cliffs just east of Valormok. Dismount: he teleports you up, and a trail leads to Archmage Xylem''s tower. @(28.1,50.1)'
+    it: 'cavalca a ovest fino a Sanath Lim-yo, sotto le scogliere appena a est di Valormok. Scendi da cavallo: ti teletrasporta in cima, e un sentiero porta alla torre di Archmage Xylem. @(28.1,50.1)'
+  - id: az048
+    k: T
+    class: [rogue]
+    en: '**Sealed Azure Bag** to Archmage Xylem @(29.3,40.2)'
+    it: '**Sealed Azure Bag** ad Archmage Xylem @(29.3,40.2)'
+  - id: az049
+    k: A
+    class: [rogue]
+    en: '**Encoded Fragments** from Archmage Xylem'
+    it: '**Encoded Fragments** da Archmage Xylem'
+  - id: az050
+    k: D
+    class: [rogue]
+    en: '**Encoded Fragments**: 10 from the Forest Oozes (52–53) in the hills south-east of Valormok, four times in five @(40.5,70.0). A bigger group lives in the Bitter Reaches in the north-east @(72.0,27.0). Pick their pockets before the kill for an extra fragment or two.'
+    it: '**Encoded Fragments**: 10 dai Forest Ooze (52–53) sulle colline a sud-est di Valormok, quattro volte su cinque @(40.5,70.0). Un gruppo più grande è nelle Bitter Reaches a nord-est @(72.0,27.0). Usa Pick Pocket prima di ucciderli per un frammento o due in più.'
+  - id: az051
+    k: G
+    class: [rogue]
+    en: back to Sanath Lim-yo and up to the tower @(28.1,50.1)
+    it: torna da Sanath Lim-yo e sali alla torre @(28.1,50.1)
+  - id: az052
+    k: T
+    class: [rogue]
+    en: '**Encoded Fragments** to Archmage Xylem. His next task, The Azure Key, is Morphaz in the Sunken Temple: skip it unless you run the temple with a group. @(29.3,40.2)'
+    it: '**Encoded Fragments** ad Archmage Xylem. Il suo incarico successivo, The Azure Key, è Morphaz nel Sunken Temple: saltalo, a meno che tu non faccia il tempio con un gruppo. @(29.3,40.2)'
+  - id: az037
+    k: G
+    en: ride back south-west to Talrendis Point
+    it: torna a sud-ovest a Talrendis Point
+  - id: az038
+    k: T
+    en: '**Preserving Eldarath** to Commander Truesong @(11.8,78.4)'
+    it: '**Preserving Eldarath** al Commander Truesong @(11.8,78.4)'
+  - k: N
+    en: 'Next: Felwood, a short ride west (chapter *Felwood · Darnassus · Feralas*).'
+    it: 'Prossima tappa: Felwood, poco più a ovest (capitolo *Felwood · Darnassus · Feralas*).'

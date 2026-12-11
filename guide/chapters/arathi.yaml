@@ -1,0 +1,476 @@
+# arathi: Alterac · Arathi Highlands
+# Format: guide/README.md
+
+title: Alterac · Arathi Highlands
+zone: Arathi Highlands
+levels: 37–38
+sections:
+- title: {en: 1 · Ironforge and the dam (36–37), it: 1 · Ironforge e la diga (36–37)}
+  steps:
+  - id: ar001
+    k: TR
+    class: [priest]
+    en: train your 34 and 36 ranks with High Priestess Mims @(24.8,10.0|Ironforge)
+    it: i rank del 34 e del 36 da High Priestess Mims @(24.8,10.0|Ironforge)
+  - id: ar002
+    k: TR
+    class: [warrior]
+    en: train your 34 and 36 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
+    it: i rank del 34 e del 36 da Kelv Sternhammer @(70.3,90.6|Ironforge)
+  - id: ar069
+    k: TR
+    class: [hunter]
+    en: Explosive Trap, Disengage (Rank 2) and Serpent Sting (Rank 5) at 34, and Viper Sting, Arcane Shot (Rank 5), Immolation Trap (Rank 3) and Mend Pet (Rank 4) at 36, from Olmin Burningbeard @(70.9,83.6|Ironforge)
+    it: Explosive Trap, Disengage (Rank 2) e Serpent Sting (Rank 5) al 34, e Viper Sting, Arcane Shot (Rank 5), Immolation Trap (Rank 3) e Mend Pet (Rank 4) al 36, da Olmin Burningbeard @(70.9,83.6|Ironforge)
+  - id: ar070
+    k: TR
+    class: [rogue]
+    en: 'Blind, Blinding Powder, Sap (Rank 2), Sprint (Rank 2) and Ambush (Rank 3) at 34, and Instant Poison III, Backstab (Rank 5), Rupture (Rank 3) and Expose Armor (Rank 3) at 36, from Fenthwick @(51.5,15.3|Ironforge). Blind uses Blinding Powder, which you make from Fadeleaf: buy a few at the Auction House.'
+    it: 'Blind, Blinding Powder, Sap (Rank 2), Sprint (Rank 2) e Ambush (Rank 3) al 34, e Instant Poison III, Backstab (Rank 5), Rupture (Rank 3) ed Expose Armor (Rank 3) al 36, da Fenthwick @(51.5,15.3|Ironforge). Blind usa la Blinding Powder, che fai con la Fadeleaf: comprane un po'' all''Auction House.'
+  - id: ar092
+    k: TR
+    class: [shaman]
+    en: Sentry Totem at 34 and Windwall Totem at 36 from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Sentry Totem al 34 e Windwall Totem al 36 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: ar099
+    k: TR
+    class: [paladin]
+    en: Divine Shield at 34; Fire Resistance Aura at 36; plus your other 34 and 36 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Divine Shield al 34; Fire Resistance Aura al 36; più gli altri rank del 34 e 36, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: ar097
+    k: TR
+    class: [warlock]
+    en: Create Spellstone at 36; plus your other 34 and 36 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: Create Spellstone al 36; più gli altri rank del 34 e 36, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: ar095
+    k: TR
+    class: [mage]
+    en: Mage Armor at 34; plus your other 34 and 36 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Mage Armor al 34; più gli altri rank del 34 e 36, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: ar068
+    k: D
+    en: 'while you''re in Ironforge, buy 1 Bolt of Woolen Cloth, 1 Fine Thread and 1 Hillman''s Cloak at the Auction House: you need them for Bartolo''s Yeti Fur Cloak in Southshore'
+    it: 'già che sei a Ironforge, compra 1 Bolt of Woolen Cloth, 1 Fine Thread e 1 Hillman''s Cloak alla Auction House: servono per Bartolo''s Yeti Fur Cloak a Southshore'
+  - id: ar003
+    k: G
+    en: fly from Ironforge to Thelsamar and ride to the northern end of Stonewrought Dam
+    it: vola da Ironforge a Thelsamar e vai all'estremità nord della Stonewrought Dam
+  - id: ar004
+    k: T
+    en: '**Wet Job** at the Carved Figurine, a small eagle on one of the three carved dwarven heads on the north side of the dam, facing the Wetlands: drop down onto the heads from the top of the dam. Players say it''s on the easternmost head and that map markers are a little off. @(49.4,12.9|Loch Modan)'
+    it: '**Wet Job** alla Carved Figurine, una piccola aquila su una delle tre teste di nano scolpite sul lato nord della diga, verso le Wetlands: lasciati cadere sulle teste dalla cima della diga. Secondo i giocatori è sulla testa più a est, e i segnalini sulla mappa sono un po'' spostati. @(49.4,12.9|Loch Modan)'
+  - id: ar005
+    k: A
+    en: '**Eagle''s Fist** from the same spot. It ends on Thoradin''s Wall, in section 4.'
+    it: '**Eagle''s Fist** dallo stesso punto. Finisce su Thoradin''s Wall, nella sezione 4.'
+  - id: ar006
+    k: G
+    en: fly from Thelsamar to Southshore
+    it: vola da Thelsamar a Southshore
+- title: 2 · Southshore (37)
+  steps:
+  - id: ar007
+    k: H
+    en: set your hearthstone at Innkeeper Anderson in the Southshore inn @(51.2,58.9)
+    it: imposta la hearthstone da Innkeeper Anderson nella inn di Southshore @(51.2,58.9)
+  - id: ar008
+    k: T
+    en: '**Further Mysteries** to Magistrate Henry Maleb, in the town hall'
+    it: '**Further Mysteries** a Magistrate Henry Maleb, nel municipio'
+  - id: ar009
+    k: A
+    en: '**Dark Council** and **Noble Deaths** from Magistrate Henry Maleb'
+    it: '**Dark Council** e **Noble Deaths** da Magistrate Henry Maleb'
+  - id: ar010
+    k: A
+    en: '**Crushridge Bounty** from Marshal Redpath'
+    it: '**Crushridge Bounty** da Marshal Redpath'
+  - id: ar011
+    k: A
+    en: '**Hints of a New Plague?** from Phin Odelic, in front of the inn'
+    it: '**Hints of a New Plague?** da Phin Odelic, davanti alla inn'
+  - id: ar012
+    k: A
+    en: '**Bartolo''s Yeti Fur Cloak** from Bartolo Ginsetti'
+    it: '**Bartolo''s Yeti Fur Cloak** da Bartolo Ginsetti'
+  - k: N
+    en: 'Loremaster Dibbs, in the house north of the inn, gives the Drowned City quests only after An Acquaintance in Southshore, which comes at the end of Troll Witchery: you come back to him from Stranglethorn at 39.'
+    it: 'Loremaster Dibbs, nella casa a nord della inn, dà le quest della Drowned City solo dopo An Acquaintance in Southshore, che arriva alla fine di Troll Witchery: torni da lui da Stranglethorn al 39.'
+- title: 3 · Alterac Mountains (37)
+  steps:
+  - id: ar071
+    k: G
+    class: [rogue]
+    en: ride east from Southshore to Durnholde Keep. The trail to Ravenholdt Manor starts behind the plateau north of the keep, climbs into the hills and bends twice to a small tunnel.
+    it: cavalca a est da Southshore fino a Durnholde Keep. Il sentiero per Ravenholdt Manor parte dietro l'altopiano a nord della fortezza, sale sulle colline e fa due curve fino a un piccolo tunnel.
+  - id: ar072
+    k: D
+    class: [rogue]
+    en: '**The Manor, Ravenholdt**: in the tunnel, cast Detect Traps beside the chest and walk up to it: that is the Rite of Cunning. Don''t open the chest: it calls Milton, an elite rogue.'
+    it: '**The Manor, Ravenholdt**: nel tunnel, lancia Detect Traps accanto alla cassa e avvicinati: è il Rite of Cunning. Non aprire la cassa: chiama Milton, un rogue elite.'
+  - id: ar073
+    k: T
+    class: [rogue]
+    en: '**The Manor, Ravenholdt** to Fahrad, upstairs in the manor @(84.5,80.3|Alterac Mountains)'
+    it: '**The Manor, Ravenholdt** a Fahrad, al piano di sopra della villa @(84.5,80.3|Alterac Mountains)'
+  - id: ar074
+    k: A
+    class: [rogue]
+    en: '**What''s the Big Idea?** and **A Way In** from Myrokos Silentform, beside him @(84.9,80.4|Alterac Mountains). Myrokos also offers Syndicate Sabotage (level 24): skip it, it''s grey by now.'
+    it: '**What''s the Big Idea?** e **A Way In** da Myrokos Silentform, accanto a lui @(84.9,80.4|Alterac Mountains). Myrokos offre anche Syndicate Sabotage (livello 24): saltala, ormai è grigia.'
+  - k: N
+    class: [rogue]
+    en: 'Don''t attack anyone at the manor: it costs Ravenholdt reputation.'
+    it: 'Non attaccare nessuno nella villa: costa reputazione con Ravenholdt.'
+  - id: ar075
+    k: G
+    class: [rogue]
+    en: back down the trail and west to the yeti cave north of Southshore
+    it: torna giù per il sentiero e vai a ovest fino alla grotta degli yeti a nord di Southshore
+  - id: ar015
+    k: D
+    en: '**Bartolo''s Yeti Fur Cloak**: 10 Yeti Fur from the Cave Yetis and Ferocious Yetis (30–32) in the yeti cave just north of Southshore, on your way into Alterac @(44.5,32.5|Hillsbrad Foothills). Don''t go to the big yetis in Alterac: they''re farther away.'
+    it: '**Bartolo''s Yeti Fur Cloak**: 10 Yeti Fur dai Cave Yeti e Ferocious Yeti (30–32) nella grotta degli yeti appena a nord di Southshore, sulla strada per Alterac @(44.5,32.5|Hillsbrad Foothills). Non andare dagli yeti grandi di Alterac: sono più lontani.'
+  - id: ar016
+    k: D
+    en: '**Crushridge Bounty**: Crushridge ogres at Gallows'' Corner @(47.0,55.0|Alterac Mountains)'
+    it: '**Crushridge Bounty**: ogre Crushridge a Gallows'' Corner @(47.0,55.0|Alterac Mountains)'
+  - id: ar017
+    k: D
+    en: '**Noble Deaths**: the Syndicate in Strahnbrad drop the rings @(60.0,43.0|Alterac Mountains)'
+    it: '**Noble Deaths**: gli anelli li droppano i Syndicate di Strahnbrad @(60.0,43.0|Alterac Mountains)'
+  - id: ar076
+    k: D
+    class: [rogue]
+    en: '**What''s the Big Idea?**: pick Barton''s pocket for Barton''s Scouting Report. He is inside one of the Strahnbrad houses, with stealthed Syndicate around him @(62.6,46.9|Alterac Mountains). Don''t kill him: he doesn''t drop it. Pick Pocket can miss several times in a row: Distract him and try again.'
+    it: '**What''s the Big Idea?**: con Pick Pocket prendi a Barton il Barton''s Scouting Report. È dentro una delle case di Strahnbrad, con dei Syndicate in stealth intorno @(62.6,46.9|Alterac Mountains). Non ucciderlo: non lo droppa. Pick Pocket può fallire più volte di fila: usa Distract e riprova.'
+  - id: ar018
+    k: D
+    en: '**Dark Council**: the Syndicate Shadow Mages in Strahnbrad, then Nagaz in the house to the northwest @(39.0,16.0|Alterac Mountains)'
+    it: '**Dark Council**: i Syndicate Shadow Mage di Strahnbrad, poi Nagaz nella casa a nord-ovest @(39.0,16.0|Alterac Mountains)'
+  - id: ar019
+    k: A
+    en: '**Ancient Gurubashi Secrets** from Archmage Timear, outside the Violet Hold in Dalaran, if you did the City of Dalaran at 31. It''s new in Forever, for The Drowned City, and worth 10,450 XP.'
+    it: '**Ancient Gurubashi Secrets** da Archmage Timear, fuori dalla Violet Hold a Dalaran, se hai fatto la City of Dalaran al 31. È nuova di Forever, per The Drowned City, e vale 10.450 XP.'
+  - id: ar020
+    k: H
+    en: hearth to Southshore
+    it: hearthstone per Southshore
+  - id: ar021
+    k: T
+    en: '**Crushridge Bounty** to Marshal Redpath'
+    it: '**Crushridge Bounty** a Marshal Redpath'
+  - id: ar022
+    k: T
+    en: '**Dark Council** and **Noble Deaths** to Magistrate Henry Maleb'
+    it: '**Dark Council** e **Noble Deaths** a Magistrate Henry Maleb'
+  - id: ar023
+    k: T
+    en: '**Bartolo''s Yeti Fur Cloak** to Bartolo Ginsetti @(49.4,55.5|Hillsbrad Foothills). If you didn''t find the Fine Thread at the Auction House, the trade goods vendor here sells it.'
+    it: '**Bartolo''s Yeti Fur Cloak** a Bartolo Ginsetti @(49.4,55.5|Hillsbrad Foothills). Se il Fine Thread non l''hai trovato alla Auction House, qui lo vende il venditore di trade goods.'
+- title:
+    en: '4 · Thoradin''s Wall: the Cozy Sleeping Bag (37)'
+    it: '4 · Thoradin''s Wall: la Cozy Sleeping Bag (37)'
+    _flow: false
+  steps:
+  - id: ar024
+    k: G
+    en: ride east to where Hillsbrad meets Arathi, turn right and follow Thoradin's Wall to a broken cart beside a damaged section. Use the cart to jump onto the wall. @(87.4,49.6)
+    it: vai a est fin dove Hillsbrad incontra Arathi, gira a destra e segui Thoradin's Wall fino a un carro rotto accanto a un tratto danneggiato. Usa il carro per saltare sul muro. @(87.4,49.6)
+  - id: ar025
+    k: T
+    en: '**Eagle''s Fist** at the Messenger Bag: from the cart, climb into the wall, walk through the small room and look outside on the right, where the bag hangs'
+    it: '**Eagle''s Fist** alla Messenger Bag: dal carro sali dentro il muro, attraversa la stanzetta e guarda fuori sulla destra, dove è appesa la borsa'
+  - id: ar026
+    k: A
+    en: '**This Must Be the Place** from the Messenger Bag'
+    it: '**This Must Be the Place** dalla Messenger Bag'
+  - id: ar027
+    k: T
+    en: '**This Must Be the Place** at the Hastily Rolled-Up Satchel, just below the Messenger Bag: you get the **Cozy Sleeping Bag**'
+    it: '**This Must Be the Place** all''Hastily Rolled-Up Satchel, subito sotto la Messenger Bag: ricevi la **Cozy Sleeping Bag**'
+  - k: N
+    en: 'From now on, lie in the bag for 3 minutes during the breaks you take anyway, and at the end of every session: up to +3% XP for an hour, and it counts as a rested area (since November 17 a Resting aura shows when you''re inside it). You can''t use it while mounted.'
+    it: 'Da ora in poi sdraiati nel sacco per 3 minuti durante le pause che fai comunque, e alla fine di ogni sessione: fino a +3% di XP per un''ora, e conta come zona di riposo (dal 17 novembre un''aura Resting ti dice quando sei dentro). Non funziona se sei in sella.'
+  - id: ar028
+    k: G
+    en: go east into Arathi Highlands and on to Refuge Pointe @(45.0,47.0|Arathi Highlands)
+    it: vai a est nelle Arathi Highlands fino a Refuge Pointe @(45.0,47.0|Arathi Highlands)
+  - id: ar029
+    k: D
+    en: learn the Refuge Pointe flight path
+    it: impara il flight path di Refuge Pointe
+- title: 5 · Arathi Highlands (37–38)
+  steps:
+  - id: ar030
+    k: A
+    en: '**Worth Its Weight in Gold** from Apprentice Kryten in Refuge Pointe, if he offers it'
+    it: '**Worth Its Weight in Gold** da Apprentice Kryten a Refuge Pointe, se te la offre'
+  - id: ar031
+    k: A
+    en: '**The Princess Trapped** from the Shards of Myzrael, the crystal on the hill @(62.0,33.0|Arathi Highlands)'
+    it: '**The Princess Trapped** dagli Shards of Myzrael, il cristallo sulla collina @(62.0,33.0|Arathi Highlands)'
+  - id: ar093
+    k: T
+    class: [shaman]
+    en: '**Call of Air** to Veyric Thunderhame, who camps on the hill just north-west of the crystal: your Air Totem. Hammerfall''s Horde guards are not far east. @(59.8,27.6|Arathi Highlands)'
+    it: '**Call of Air** a Veyric Thunderhame, accampato sulla collina appena a nord-ovest del cristallo: il tuo Air Totem. Le guardie dell''Horde di Hammerfall non sono lontane a est. @(59.8,27.6|Arathi Highlands)'
+  - k: N
+    class: [shaman]
+    en: 'Veyric then offers Elemental Aid: Charlga Razorflank in Razorfen Kraul, a dungeon off this route. The rest of the chain, up to a weapon at 40, goes through the Badlands, Swamp of Sorrows and northern Dustwallow too: skip it unless you run Razorfen Kraul.'
+    it: 'Veyric poi offre Elemental Aid: Charlga Razorflank a Razorfen Kraul, un dungeon fuori da questo percorso. Il resto della catena, fino a un''arma al 40, passa anche per Badlands, Swamp of Sorrows e il nord di Dustwallow: saltala, a meno che tu non faccia Razorfen Kraul.'
+  - id: ar032
+    k: D
+    en: '**The Princess Trapped**: the kobolds in the cave behind the tree just east of Hammerfall (Horde) @(80.0,40.0|Arathi Highlands). Go to the end of the cave.'
+    it: '**The Princess Trapped**: i kobold nella grotta dietro l''albero subito a est di Hammerfall (Horde) @(80.0,40.0|Arathi Highlands). Arriva in fondo alla grotta.'
+  - id: ar033
+    k: T
+    en: '**The Princess Trapped** at the Iridescent Shards at the end of the cave'
+    it: '**The Princess Trapped** agli Iridescent Shards in fondo alla grotta'
+  - id: ar034
+    k: A
+    en: '**Stones of Binding** from the Iridescent Shards'
+    it: '**Stones of Binding** dagli Iridescent Shards'
+  - id: ar035
+    k: D
+    en: '**Stones of Binding**: the Cresting Key at the Circle of East Binding @(80.0,36.0|Arathi Highlands)'
+    it: '**Stones of Binding**: la Cresting Key al Circle of East Binding @(80.0,36.0|Arathi Highlands)'
+  - id: ar036
+    k: T
+    en: '**Hints of a New Plague?** to Quae @(60.0,53.0|Arathi Highlands)'
+    it: '**Hints of a New Plague?** a Quae @(60.0,53.0|Arathi Highlands)'
+  - id: ar037
+    k: A
+    en: 'the next **Hints of a New Plague?** from Quae: kill the Forsaken Courier, who walks between Refuge Pointe and Tarren Mill. Kill him whenever you see him on the road.'
+    it: 'la successiva **Hints of a New Plague?** da Quae: uccidi il Forsaken Courier, che fa avanti e indietro tra Refuge Pointe e Tarren Mill. Uccidilo quando lo vedi sulla strada.'
+  - id: ar038
+    k: D
+    en: '**Worth Its Weight in Gold**: tusks and medicine bags from the Witherbark trolls around the lake @(67.0,69.0|Arathi Highlands), and the dagger from the Shadow Hunters in the cave @(68.0,74.0|Arathi Highlands)'
+    it: '**Worth Its Weight in Gold**: zanne e sacchetti di medicine dai troll Witherbark intorno al lago @(67.0,69.0|Arathi Highlands), e il pugnale dagli Shadow Hunter nella grotta @(68.0,74.0|Arathi Highlands)'
+  - id: ar039
+    k: D
+    en: '**Stones of Binding**: the Thundering Key at the Circle of Outer Binding @(52.0,50.0|Arathi Highlands)'
+    it: '**Stones of Binding**: la Thundering Key al Circle of Outer Binding @(52.0,50.0|Arathi Highlands)'
+  - id: ar040
+    k: T
+    en: '**Worth Its Weight in Gold** in Refuge Pointe'
+    it: '**Worth Its Weight in Gold** a Refuge Pointe'
+  - id: ar041
+    k: A
+    en: '**Wand over Fist** from Skuerto in Refuge Pointe'
+    it: '**Wand over Fist** da Skuerto a Refuge Pointe'
+  - id: ar042
+    k: D
+    en: '**Wand over Fist**: kill Coldrage in the cave, down the left-hand path @(53.0,77.0|Arathi Highlands)'
+    it: '**Wand over Fist**: uccidi Coldrage nella grotta, per il sentiero di sinistra @(53.0,77.0|Arathi Highlands)'
+  - id: ar043
+    k: T
+    en: '**Wand over Fist** to Skuerto'
+    it: '**Wand over Fist** a Skuerto'
+  - k: N
+    en: 'Skuerto then offers Trelane''s Defenses: skip it, it''s elite.'
+    it: 'Skuerto poi offre Trelane''s Defenses: saltala, è elite.'
+  - id: ar044
+    k: D
+    en: '**Stones of Binding**: the Burning Key at the Circle of West Binding @(25.0,30.0|Arathi Highlands)'
+    it: '**Stones of Binding**: la Burning Key al Circle of West Binding @(25.0,30.0|Arathi Highlands)'
+  - id: ar077
+    k: T
+    class: [rogue]
+    en: '**A Way In** at the Syndicate Footlocker in Northfold Manor, north-east of the circle. The Syndicate there are 30–32. @(32.3,26.6|Arathi Highlands)'
+    it: '**A Way In** al Syndicate Footlocker di Northfold Manor, a nord-est del cerchio. I Syndicate lì sono di livello 30–32. @(32.3,26.6|Arathi Highlands)'
+  - id: ar078
+    k: A
+    class: [rogue]
+    en: '**Master of Disguise** from the same footlocker, if it offers it: it gives you the Syndicate Uniform'
+    it: '**Master of Disguise** dallo stesso footlocker, se te la offre: ti dà la Syndicate Uniform'
+  - id: ar045
+    k: T
+    en: '**Stones of Binding** at the Stone of Inner Binding @(36.0,57.0|Arathi Highlands)'
+    it: '**Stones of Binding** alla Stone of Inner Binding @(36.0,57.0|Arathi Highlands)'
+  - k: N
+    en: 'The next step, Breaking the Keystone, is level 42: skip it.'
+    it: 'Il passo successivo, Breaking the Keystone, è di livello 42: saltalo.'
+- title:
+    en: 6 · Faldir's Cove and the plague courier (38)
+    it: 6 · Faldir's Cove e il corriere della peste (38)
+    _flow: false
+  steps:
+  - id: ar079
+    k: G
+    class: [rogue]
+    en: 'first to Stromgarde Keep, west of the Stone of Inner Binding. Put on the Syndicate Uniform: the Prowlers and Conjurors there are elite (35–36), and the uniform lets you pass as one of them. Stealth or a suspicious act can break it.'
+    it: 'prima a Stromgarde Keep, a ovest della Stone of Inner Binding. Indossa la Syndicate Uniform: i Prowler e i Conjuror lì sono elite (35–36), e l''uniforme ti fa passare per uno di loro. Lo Stealth o un gesto sospetto possono romperla.'
+  - id: ar080
+    k: T
+    class: [rogue]
+    en: '**Master of Disguise** to Anastasia Miller, if you have it. She stands on a ledge outside the castle wall: jump to it from the roof of the house beside it. @(26.8,64.4|Arathi Highlands)'
+    it: '**Master of Disguise** ad Anastasia Miller, se ce l''hai. Sta su una sporgenza fuori dalle mura del castello: saltaci dal tetto della casa accanto. @(26.8,64.4|Arathi Highlands)'
+  - id: ar081
+    k: A
+    class: [rogue]
+    en: '**Ain''t No Telling** from Anastasia Miller. If the footlocker gave you no uniform, she gives you one.'
+    it: '**Ain''t No Telling** da Anastasia Miller. Se il footlocker non ti ha dato l''uniforme, te la dà lei.'
+  - id: ar082
+    k: D
+    class: [rogue]
+    en: '**Ain''t No Telling**: the Stolen Funds from her stash, upstairs in a house close to the keep. If it''s open, wait for it to come back. @(29.5,65.1|Arathi Highlands)'
+    it: '**Ain''t No Telling**: gli Stolen Funds dal suo nascondiglio, al piano di sopra di una casa vicino alla fortezza. Se è già aperto, aspetta che ricompaia. @(29.5,65.1|Arathi Highlands)'
+  - id: ar083
+    k: T
+    class: [rogue]
+    en: '**Ain''t No Telling** to Anastasia Miller'
+    it: '**Ain''t No Telling** ad Anastasia Miller'
+  - id: ar084
+    k: A
+    class: [rogue]
+    en: '**The Syndicate Sting** from Anastasia Miller'
+    it: '**The Syndicate Sting** da Anastasia Miller'
+  - id: ar085
+    k: D
+    class: [rogue]
+    en: '**The Syndicate Sting**: at the southern end of Thoradin''s Wall, kill the two guards by the box and take the Intercepted Shipment. Keep the uniform: Myrokos wants it back. @(15.5,43.0|Arathi Highlands)'
+    it: '**The Syndicate Sting**: all''estremità sud del Thoradin''s Wall, uccidi le due guardie vicino alla cassa e prendi l''Intercepted Shipment. Tieni l''uniforme: Myrokos la rivuole. @(15.5,43.0|Arathi Highlands)'
+  - id: ar046
+    k: G
+    en: go southwest behind Stromgarde and follow the path to the cave, then swim to the ship in Faldir's Cove @(21.0,75.0|Arathi Highlands)
+    it: vai a sud-ovest dietro Stromgarde e segui il sentiero fino alla grotta, poi nuota fino alla nave a Faldir's Cove @(21.0,75.0|Arathi Highlands)
+  - id: ar047
+    k: A
+    en: '**Land Ho!** from Lolo the Lookout, and turn it in right away'
+    it: '**Land Ho!** da Lolo the Lookout, e consegnala subito'
+  - id: ar048
+    k: T
+    en: '**Land Ho!** on the ship'
+    it: '**Land Ho!** sulla nave'
+  - id: ar049
+    k: A
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
+  - id: ar050
+    k: D
+    en: '**Sunken Treasure**: escort the gnome through the cave, right behind you'
+    it: '**Sunken Treasure**: scorta lo gnomo attraverso la grotta, subito dietro di te'
+  - id: ar051
+    k: T
+    en: '**Sunken Treasure** at the end of the escort'
+    it: '**Sunken Treasure** alla fine della scorta'
+  - id: ar052
+    k: A
+    en: 'the next **Sunken Treasure**: the goggles show the sunken ships'' loot'
+    it: 'la successiva **Sunken Treasure**: gli occhiali mostrano il carico delle navi affondate'
+  - id: ar053
+    k: D
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure**: the sunken ships to the south (two items per ship) and the Daggerspine naga @(24.0,84.0|Arathi Highlands)'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure**: le navi affondate a sud (due oggetti per nave) e le naga Daggerspine @(24.0,84.0|Arathi Highlands)'
+  - id: ar054
+    k: T
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
+  - k: N
+    en: 'The rest of the Sunken Treasure chain goes to Booty Bay and Stormwind: skip it.'
+    it: 'Il resto della catena Sunken Treasure va a Booty Bay e Stormwind: saltalo.'
+  - id: ar055
+    k: T
+    en: '**Hints of a New Plague?** to Quae, once you''ve killed the courier'
+    it: '**Hints of a New Plague?** a Quae, quando hai ucciso il corriere'
+  - id: ar056
+    k: A
+    en: the next **Hints of a New Plague?** from Quae, and turn it in to Kinelory next to her
+    it: la successiva **Hints of a New Plague?** da Quae, e consegnala a Kinelory lì accanto
+  - id: ar057
+    k: T
+    en: '**Hints of a New Plague?** to Kinelory'
+    it: '**Hints of a New Plague?** a Kinelory'
+  - id: ar058
+    k: A
+    en: 'the next **Hints of a New Plague?** from Kinelory: escort her'
+    it: 'la successiva **Hints of a New Plague?** da Kinelory: scortala'
+  - id: ar059
+    k: D
+    en: '**Hints of a New Plague?**: escort Kinelory'
+    it: '**Hints of a New Plague?**: scorta Kinelory'
+  - id: ar060
+    k: T
+    en: '**Hints of a New Plague?** to Quae'
+    it: '**Hints of a New Plague?** a Quae'
+  - id: ar061
+    k: A
+    en: the last **Hints of a New Plague?** from Quae, for Southshore
+    it: l'ultima **Hints of a New Plague?** da Quae, per Southshore
+  - id: ar062
+    k: H
+    en: hearth to Southshore
+    it: hearthstone per Southshore
+  - id: ar063
+    k: T
+    en: '**Hints of a New Plague?** to Phin Odelic'
+    it: '**Hints of a New Plague?** a Phin Odelic'
+  - id: ar086
+    k: G
+    class: [rogue]
+    en: ride back to Ravenholdt Manor, by the trail behind Durnholde Keep
+    it: torna a cavallo a Ravenholdt Manor, per il sentiero dietro Durnholde Keep
+  - id: ar087
+    k: T
+    class: [rogue]
+    en: '**What''s the Big Idea?** and **The Syndicate Sting** to Myrokos Silentform: 70 silver and Ravenholdt reputation @(84.9,80.4|Alterac Mountains)'
+    it: '**What''s the Big Idea?** e **The Syndicate Sting** a Myrokos Silentform: 70 silver e reputazione con Ravenholdt @(84.9,80.4|Alterac Mountains)'
+  - id: ar088
+    k: A
+    class: [rogue]
+    en: '**Covert Extraction** from Myrokos Silentform. The Perenolde heirlooms are in the Ruins of Alterac, on your way to Dalaran in *Stranglethorn Vale III*: keep it.'
+    it: '**Covert Extraction** da Myrokos Silentform. I cimeli dei Perenolde sono nelle Ruins of Alterac, sulla strada per Dalaran in *Stranglethorn Vale III*: tienila.'
+  - id: ar089
+    k: G
+    class: [rogue]
+    en: back to Southshore
+    it: torna a Southshore
+  - id: ar064
+    k: G
+    en: fly from Southshore to Ironforge
+    it: vola da Southshore a Ironforge
+  - id: ar065
+    k: TR
+    class: [priest]
+    en: train your 38 ranks
+    it: i rank del 38
+  - id: ar066
+    k: TR
+    class: [warrior]
+    en: train your 38 ranks
+    it: i rank del 38
+  - id: ar090
+    k: TR
+    class: [hunter]
+    en: Aspect of the Hawk (Rank 4) and Wing Clip (Rank 2) at 38
+    it: Aspect of the Hawk (Rank 4) e Wing Clip (Rank 2) al 38
+  - id: ar091
+    k: TR
+    class: [rogue]
+    en: Deadly Poison II, Mind-numbing Poison II, Sinister Strike (Rank 6) and Garrote (Rank 4) at 38
+    it: Deadly Poison II, Mind-numbing Poison II, Sinister Strike (Rank 6) e Garrote (Rank 4) al 38
+  - id: ar094
+    k: TR
+    class: [shaman]
+    en: Disease Cleansing Totem at 38 from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+    it: Disease Cleansing Totem al 38 da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
+  - id: ar100
+    k: TR
+    class: [paladin]
+    en: Seal of Wisdom at 38; plus your other 38 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
+    it: Seal of Wisdom al 38; più gli altri rank del 38, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+  - id: ar098
+    k: TR
+    class: [warlock]
+    en: your 38 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
+    it: i rank del 38, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+  - id: ar096
+    k: TR
+    class: [mage]
+    en: Conjure Mana Jade at 38; plus your other 38 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
+    it: Conjure Mana Jade al 38; più gli altri rank del 38, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+  - id: ar067
+    k: G
+    en: fly from Ironforge to Menethil Harbor and take the boat to Theramore
+    it: vola da Ironforge a Menethil Harbor e prendi la nave per Theramore

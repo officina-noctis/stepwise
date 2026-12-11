@@ -1,0 +1,231 @@
+# silithus: Silithus
+# Format: guide/README.md
+
+title: Silithus
+zone: Silithus
+levels: 59–60
+sections:
+- title: 1 · Everlook (59)
+  steps:
+  - id: si001
+    k: A
+    en: '**Unfrozen Deliveries** from Innkeeper Vizzie @(61.4,38.8|Winterspring)'
+    it: '**Unfrozen Deliveries** dall''Innkeeper Vizzie @(61.4,38.8|Winterspring)'
+  - id: si002
+    k: D
+    en: '**Unfrozen Deliveries**: 4 Missing Mail from the Ice Thistle yetis (53–57) at the edge of the hills east of Everlook @(64.7,41.9|Winterspring)'
+    it: '**Unfrozen Deliveries**: 4 Missing Mail dagli yeti Ice Thistle (53–57) ai margini delle colline a est di Everlook @(64.7,41.9|Winterspring)'
+  - id: si003
+    k: T
+    en: '**Unfrozen Deliveries** to Innkeeper Vizzie'
+    it: '**Unfrozen Deliveries** all''Innkeeper Vizzie'
+- title: {en: 2 · Into Silithus (59), it: 2 · Verso Silithus (59)}
+  steps:
+  - id: si004
+    k: G
+    en: fly from Everlook to Marshal's Refuge, in Un'Goro Crater
+    it: vola da Everlook a Marshal's Refuge, a Un'Goro Crater
+  - k: N
+    en: 'The Shaper''s Terrace''s entrance is on the hill above Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): if a group forms in ten minutes, it''s a bonus run at 58–60.'
+    it: 'L''ingresso di The Shaper''s Terrace è sulla collina sopra Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): se si forma un gruppo in dieci minuti, è una run extra al 58–60.'
+  - id: si005
+    k: G
+    en: ride west from Marshal's Refuge through the crater's north-western pass into Silithus. Layo Starstrike stands at Valor's Rest, where the pass comes out @(81.9,18.9)
+    it: da Marshal's Refuge vai a ovest attraverso il passo nord-ovest del cratere fino a Silithus. Layo Starstrike è a Valor's Rest, dove sbuca il passo @(81.9,18.9)
+  - id: si006
+    k: T
+    en: '**Wasteland** to Layo Starstrike @(81.9,18.9)'
+    it: '**Wasteland** a Layo Starstrike @(81.9,18.9)'
+  - id: si007
+    k: A
+    en: '**The Spirits of Southwind** from Layo Starstrike'
+    it: '**The Spirits of Southwind** da Layo Starstrike'
+- title: {en: '3 · Cenarion Hold, first round (59)', it: '3 · Cenarion Hold, primo giro (59)'}
+  steps:
+  - id: si008
+    k: G
+    en: ride west to Cenarion Hold @(51.1,38.3)
+    it: vai a ovest fino a Cenarion Hold @(51.1,38.3)
+  - id: si009
+    k: D
+    en: learn the Cenarion Hold flight path from Cloud Skydancer @(50.6,34.4)
+    it: impara il flight path di Cenarion Hold da Cloud Skydancer @(50.6,34.4)
+  - id: si010
+    k: A
+    en: '**Deadly Desert Venom** from Beetix Ficklespragg, upstairs in his building @(51.6,38.6)'
+    it: '**Deadly Desert Venom** da Beetix Ficklespragg, al piano di sopra del suo edificio @(51.6,38.6)'
+  - id: si011
+    k: T
+    en: '**Taking Back Silithus** to Windcaller Proudhorn @(51.1,38.3)'
+    it: '**Taking Back Silithus** al Windcaller Proudhorn @(51.1,38.3)'
+  - id: si012
+    k: A
+    en: '**Securing the Supply Lines** from Windcaller Proudhorn'
+    it: '**Securing the Supply Lines** dal Windcaller Proudhorn'
+  - id: si013
+    k: A
+    en: '**The Twilight Mystery** from Geologist Larksbane @(49.7,37.5)'
+    it: '**The Twilight Mystery** dal Geologist Larksbane @(49.7,37.5)'
+  - id: si014
+    k: A
+    en: '**Secret Communication** from Bor Wildmane @(48.6,37.8)'
+    it: '**Secret Communication** da Bor Wildmane @(48.6,37.8)'
+  - id: si015
+    k: D
+    en: '**Securing the Supply Lines**: 15 Dredge Strikers in the dunes north of the hold @(56.4,28.2) and @(53.3,24.8)'
+    it: '**Securing the Supply Lines**: 15 Dredge Striker nelle dune a nord della roccaforte @(56.4,28.2) e @(53.3,24.8)'
+  - id: si016
+    k: D
+    en: '**Deadly Desert Venom**: 8 Sand Skitterer Fangs from the Sand Skitterers north of the hold @(52.8,26.6), and 8 Stonelash Scorpid Stingers from the Stonelash Scorpids east of it @(60.2,38.8)'
+    it: '**Deadly Desert Venom**: 8 Sand Skitterer Fang dai Sand Skitterer a nord della roccaforte @(52.8,26.6), e 8 Stonelash Scorpid Stinger dagli Stonelash Scorpid a est @(60.2,38.8)'
+  - k: N
+    en: 'The Brood of Nozdormu (elite, 62) guard the Caverns of Time''s mouth in the south-west, around 21,82: stay out of there.'
+    it: 'La Brood of Nozdormu (elite, 62) sorveglia l''ingresso delle Caverns of Time a sud-ovest, intorno a 21,82: stanne fuori.'
+  - id: si017
+    k: T
+    en: '**Deadly Desert Venom** to Beetix Ficklespragg, upstairs @(51.6,38.6)'
+    it: '**Deadly Desert Venom** a Beetix Ficklespragg, al piano di sopra @(51.6,38.6)'
+  - id: si018
+    k: A
+    en: '**Noggle''s Last Hope** from Beetix Ficklespragg'
+    it: '**Noggle''s Last Hope** da Beetix Ficklespragg'
+  - id: si019
+    k: T
+    en: '**Securing the Supply Lines** to Windcaller Proudhorn @(51.1,38.3)'
+    it: '**Securing the Supply Lines** al Windcaller Proudhorn @(51.1,38.3)'
+  - id: si020
+    k: A
+    en: '**Stepping Up Security** from Windcaller Proudhorn'
+    it: '**Stepping Up Security** dal Windcaller Proudhorn'
+- title: {en: '4 · Cenarion Hold, second round (59)', it: '4 · Cenarion Hold, secondo giro (59)'}
+  steps:
+  - id: si021
+    k: D
+    en: '**Stepping Up Security**: 20 Dredge Crushers in the sands south of the hold @(36.7,64.1) and @(63.6,63.0)'
+    it: '**Stepping Up Security**: 20 Dredge Crusher nelle sabbie a sud della roccaforte @(36.7,64.1) e @(63.6,63.0)'
+  - id: si022
+    k: D
+    en: '**Noggle''s Last Hope**: 3 Stonelash Pincer Stingers @(42.5,61.8), 3 Stonelash Flayer Stingers @(36.7,69.5) and 3 Rock Stalker Fangs @(41.9,67.9), from the scorpids and spiders of the same sands'
+    it: '**Noggle''s Last Hope**: 3 Stonelash Pincer Stinger @(42.5,61.8), 3 Stonelash Flayer Stinger @(36.7,69.5) e 3 Rock Stalker Fang @(41.9,67.9), dagli scorpidi e dai ragni delle stesse sabbie'
+  - id: si023
+    k: T
+    en: '**Stepping Up Security** to Windcaller Proudhorn @(51.1,38.3)'
+    it: '**Stepping Up Security** al Windcaller Proudhorn @(51.1,38.3)'
+  - id: si024
+    k: T
+    en: '**Noggle''s Last Hope** to Beetix Ficklespragg, upstairs @(51.6,38.6)'
+    it: '**Noggle''s Last Hope** a Beetix Ficklespragg, al piano di sopra @(51.6,38.6)'
+  - id: si025
+    k: A
+    en: '**Noggle''s Lost Satchel** from Noggle Ficklespragg, beside him @(51.6,38.5)'
+    it: '**Noggle''s Lost Satchel** da Noggle Ficklespragg, accanto a lui @(51.6,38.5)'
+  - id: si026
+    k: A
+    en: '**Dearest Natalia** from Commander Mar''alith @(49.2,34.2), at 58'
+    it: '**Dearest Natalia** dal Commander Mar''alith @(49.2,34.2), al 58'
+- title: {en: 5 · The Twilight's Hammer dig (59–60), it: 5 · Lo scavo del Twilight's Hammer (59–60)}
+  steps:
+  - id: si027
+    k: D
+    en: '**The Twilight Mystery**: 8 Twilight Tablet Fragments on the ground at the Twilight''s Hammer dig in the north-west corner, and from the Dust Stormers and Desert Rumblers there @(21.6,13.2)'
+    it: '**The Twilight Mystery**: 8 Twilight Tablet Fragment a terra nello scavo del Twilight''s Hammer nell''angolo nord-ovest, e dai Dust Stormer e Desert Rumbler lì @(21.6,13.2)'
+  - id: si028
+    k: D
+    en: '**Secret Communication**: 10 Encrypted Twilight Texts from the cultists of the dig @(20.2,16.8). Keep ten more for True Believers. Take them from the Twilight Avengers and Geolords; leave the Twilight Flamereavers (60) and stay out of the hive''s mouth, where the Hive''Ashi elites wait.'
+    it: '**Secret Communication**: 10 Encrypted Twilight Text dai cultisti dello scavo @(20.2,16.8). Tienine altri dieci per True Believers. Prendili dai Twilight Avenger e dai Geolord; lascia stare i Twilight Flamereaver (60) e resta fuori dall''ingresso dell''alveare, dove aspettano gli elite Hive''Ashi.'
+  - k: N
+    en: 'The Hive''Ashi silithids sometimes drop Brann Bronzebeard''s Lost Letter: keep it for Rutgar Glyphshaper at Bronzebeard''s Encampment (8,300 XP).'
+    it: 'I silitidi Hive''Ashi a volte lasciano la Brann Bronzebeard''s Lost Letter: tienila per Rutgar Glyphshaper al Bronzebeard''s Encampment (8.300 XP).'
+  - id: si029
+    k: T
+    en: '**Secret Communication** to Bor Wildmane, at Cenarion Hold @(48.6,37.8)'
+    it: '**Secret Communication** a Bor Wildmane, a Cenarion Hold @(48.6,37.8)'
+  - id: si030
+    k: T
+    en: '**The Twilight Mystery** to Geologist Larksbane @(49.7,37.5)'
+    it: '**The Twilight Mystery** al Geologist Larksbane @(49.7,37.5)'
+  - id: si031
+    k: A
+    en: '**The Deserter** from Geologist Larksbane'
+    it: '**The Deserter** dal Geologist Larksbane'
+- title: {en: 6 · Southwind Village and Layo (60), it: 6 · Southwind Village e Layo (60)}
+  steps:
+  - id: si032
+    k: D
+    en: '**The Spirits of Southwind**: 8 Tortured Druids and 8 Tortured Sentinels in the ruined village east of the hold @(61.7,49.6)'
+    it: '**The Spirits of Southwind**: 8 Tortured Druid e 8 Tortured Sentinel nel villaggio in rovina a est della roccaforte @(61.7,49.6)'
+  - id: si033
+    k: T
+    en: '**The Spirits of Southwind** to Layo Starstrike, north-east at Valor''s Rest @(81.9,18.9)'
+    it: '**The Spirits of Southwind** a Layo Starstrike, a nord-est a Valor''s Rest @(81.9,18.9)'
+  - id: si034
+    k: A
+    en: '**Hive in the Tower** from Layo Starstrike'
+    it: '**Hive in the Tower** da Layo Starstrike'
+  - id: si035
+    k: D
+    en: '**Hive in the Tower**: climb the Hive''Ashi tower in Southwind Village and kill the ambushers that rise for the Encrusted Silithid Object @(60.3,53.0)'
+    it: '**Hive in the Tower**: sali sulla torre Hive''Ashi di Southwind Village e uccidi gli assalitori che spuntano per l''Encrusted Silithid Object @(60.3,53.0)'
+  - id: si036
+    k: T
+    en: '**Hive in the Tower** to Layo Starstrike @(81.9,18.9)'
+    it: '**Hive in the Tower** a Layo Starstrike @(81.9,18.9)'
+  - k: N
+    en: 'Layo''s next task goes to Moonglade: skip it.'
+    it: 'Il compito successivo di Layo va a Moonglade: saltalo.'
+- title:
+    en: 7 · Hermit Ortell and the Twilight Keepers (60)
+    it: 7 · L'Hermit Ortell e i Twilight Keeper (60)
+    _flow: false
+  steps:
+  - id: si037
+    k: T
+    en: '**The Deserter** to Hermit Ortell, among the rocks south-east of Southwind Village @(67.2,69.8)'
+    it: '**The Deserter** all''Hermit Ortell, tra le rocce a sud-est di Southwind Village @(67.2,69.8)'
+  - id: si038
+    k: A
+    en: '**The Twilight Lexicon** from Hermit Ortell'
+    it: '**The Twilight Lexicon** dall''Hermit Ortell'
+  - id: si039
+    k: D
+    en: '**Noggle''s Lost Satchel**: the satchel in the sand south-east of Bronzebeard''s Encampment, near the southern mountains @(44.5,91.2). Deathclasp, an elite scorpid, patrols there: grab it while he''s away.'
+    it: '**Noggle''s Lost Satchel**: la borsa nella sabbia a sud-est del Bronzebeard''s Encampment, vicino alle montagne a sud @(44.5,91.2). Lì pattuglia Deathclasp, uno scorpide elite: prendila mentre è lontano.'
+  - id: si040
+    k: D
+    en: '**Dearest Natalia**: question Frankal Stonebridge @(40.8,88.9) and Rutgar Glyphshaper @(41.3,88.5) at Bronzebeard''s Encampment'
+    it: '**Dearest Natalia**: interroga Frankal Stonebridge @(40.8,88.9) e Rutgar Glyphshaper @(41.3,88.5) al Bronzebeard''s Encampment'
+  - id: si041
+    k: D
+    en: '**The Twilight Lexicon**: Twilight Keeper Exeter (60) holds the cultists'' camp in the far south-west @(16.1,86.4); clear the camp and fight him at full health'
+    it: '**The Twilight Lexicon**: il Twilight Keeper Exeter (60) tiene il campo dei cultisti all''estremo sud-ovest @(16.1,86.4); ripulisci il campo e combattilo con la vita piena'
+  - id: si042
+    k: D
+    en: '**The Twilight Lexicon**: Twilight Keeper Mayna (60) at her small camp, north along the west side @(26.4,36.6)'
+    it: '**The Twilight Lexicon**: la Twilight Keeper Mayna (60) nel suo piccolo campo, a nord lungo il lato ovest @(26.4,36.6)'
+  - id: si043
+    k: D
+    en: '**The Twilight Lexicon**: Twilight Keeper Havunth (60), whose camp sits just west of Cenarion Hold @(40.9,42.2)'
+    it: '**The Twilight Lexicon**: il Twilight Keeper Havunth (60), con il campo appena a ovest di Cenarion Hold @(40.9,42.2)'
+  - id: si044
+    k: T
+    en: '**The Twilight Lexicon** to Hermit Ortell @(67.2,69.8)'
+    it: '**The Twilight Lexicon** all''Hermit Ortell @(67.2,69.8)'
+  - id: si045
+    k: A
+    en: '**A Terrible Purpose** and **True Believers** from Hermit Ortell'
+    it: '**A Terrible Purpose** e **True Believers** dall''Hermit Ortell'
+  - id: si046
+    k: T
+    en: '**True Believers** to Hermit Ortell, with the ten texts you kept'
+    it: '**True Believers** all''Hermit Ortell, con i dieci testi che hai tenuto'
+  - id: si047
+    k: T
+    en: '**Noggle''s Lost Satchel** to Noggle Ficklespragg, upstairs at Cenarion Hold @(51.6,38.5)'
+    it: '**Noggle''s Lost Satchel** a Noggle Ficklespragg, al piano di sopra a Cenarion Hold @(51.6,38.5)'
+  - id: si048
+    k: T
+    en: '**Dearest Natalia** and **A Terrible Purpose** to Commander Mar''alith @(49.2,34.2)'
+    it: '**Dearest Natalia** e **A Terrible Purpose** al Commander Mar''alith @(49.2,34.2)'
+  - k: N
+    en: 'Still short of 60? Alone: the Twilight Avengers (57–59) and Geolords (58–60) of the north-west dig, and the Stonelash Flayers and Rock Stalkers (57–59) around Cenarion Hold, are at your level. With a group: Scholomance or Stratholme. Congratulations on 60!'
+    it: 'Non sei ancora al 60? Da solo: i Twilight Avenger (57–59) e Geolord (58–60) dello scavo nord-ovest, e gli Stonelash Flayer e Rock Stalker (57–59) intorno a Cenarion Hold, sono al tuo livello. In gruppo: Scholomance o Stratholme. Complimenti per il 60!'

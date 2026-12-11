@@ -1,0 +1,190 @@
+# dustwallow: Dustwallow Marsh
+# Format: guide/README.md
+
+title: Dustwallow Marsh
+zone: Dustwallow Marsh
+levels: 38–39
+sections:
+- title: 1 · Theramore (38)
+  steps:
+  - id: dx001
+    k: D
+    en: learn the Theramore flight path, by the docks
+    it: impara il flight path di Theramore, vicino ai moli
+  - id: dx002
+    k: A
+    en: '**They Call Him Smiling Jim** near the inn'
+    it: '**They Call Him Smiling Jim** vicino alla inn'
+  - id: dx003
+    k: A
+    en: '**Mudrock Soup and Bugs** from Morgan Stern, in the inn'
+    it: '**Mudrock Soup and Bugs** da Morgan Stern, nella inn'
+  - id: dx042
+    k: H
+    en: set your hearthstone at the Theramore inn
+    it: imposta la hearthstone nella inn di Theramore
+  - id: dx004
+    k: T
+    en: '**They Call Him Smiling Jim** to Captain Garran Vimes, on the second floor of the keep behind the inn'
+    it: '**They Call Him Smiling Jim** a Captain Garran Vimes, al secondo piano della fortezza dietro la inn'
+  - k: N
+    en: Buy 3 Soothing Spices from the trade goods vendor in the house to the left of the inn @(66.0,51.0) for Jarl.
+    it: Compra 3 Soothing Spices dal venditore di trade goods nella casa a sinistra della inn @(66.0,51.0) per Jarl.
+- title: {en: '2 · North: Jarl and Darkmist Cavern (38)', it: '2 · Nord: Jarl e la Darkmist Cavern (38)'}
+  steps:
+  - id: dx005
+    k: D
+    en: '**Mudrock Soup and Bugs**: Mudrock turtles on the shore, as you leave Theramore to the right'
+    it: '**Mudrock Soup and Bugs**: tartarughe Mudrock sulla riva, uscendo da Theramore a destra'
+  - id: dx006
+    k: A
+    en: '**Soothing Spices** from "Swamp Eye" Jarl at his house @(55.0,26.0), and turn it in right away'
+    it: '**Soothing Spices** da "Swamp Eye" Jarl a casa sua @(55.0,26.0), e consegnala subito'
+  - id: dx007
+    k: T
+    en: '**Soothing Spices** to "Swamp Eye" Jarl'
+    it: '**Soothing Spices** a "Swamp Eye" Jarl'
+  - id: dx008
+    k: A
+    en: '**Jarl Needs Eyes** from "Swamp Eye" Jarl'
+    it: '**Jarl Needs Eyes** da "Swamp Eye" Jarl'
+  - id: dx009
+    k: A
+    en: '**The Orc Report** from the mound of dirt beside the house'
+    it: '**The Orc Report** dal cumulo di terra accanto alla casa'
+  - id: dx010
+    k: D
+    en: '**Jarl Needs Eyes**: Darkmist spiders inside and outside Darkmist Cavern @(32.0,23.0)'
+    it: '**Jarl Needs Eyes**: ragni Darkmist dentro e fuori la Darkmist Cavern @(32.0,23.0)'
+  - id: dx011
+    k: A
+    en: '**Hungry!** from Mudcrush Durtfeet @(35.0,38.0)'
+    it: '**Hungry!** da Mudcrush Durtfeet @(35.0,38.0)'
+- title: {en: 3 · The Shady Rest Inn (38), it: 3 · La Shady Rest Inn (38)}
+  steps:
+  - id: dx012
+    k: A
+    en: '**Suspicious Hoofprints** from the hoofprints outside the burned inn @(29.0,47.0)'
+    it: '**Suspicious Hoofprints** dalle impronte fuori dalla locanda bruciata @(29.0,47.0)'
+  - id: dx013
+    k: A
+    en: '**Lieutenant Paval Reethe** from the small badge on the floorboards inside'
+    it: '**Lieutenant Paval Reethe** dal piccolo distintivo sulle assi del pavimento all''interno'
+  - id: dx014
+    k: A
+    en: '**The Black Shield** from the shield over the fireplace'
+    it: '**The Black Shield** dallo scudo sopra il camino'
+  - id: dx015
+    k: H
+    en: hearth to Theramore
+    it: hearthstone per Theramore
+  - id: dx016
+    k: T
+    en: '**Mudrock Soup and Bugs** to Morgan Stern'
+    it: '**Mudrock Soup and Bugs** a Morgan Stern'
+  - k: N
+    en: 'Morgan then offers "...and Bugs": skip it.'
+    it: 'Morgan poi offre "...and Bugs": saltala.'
+  - id: dx017
+    k: T
+    en: '**The Orc Report** to Captain Garran Vimes'
+    it: '**The Orc Report** a Captain Garran Vimes'
+  - id: dx018
+    k: T
+    en: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** and **The Black Shield** in the keep'
+    it: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** e **The Black Shield** nella fortezza'
+  - id: dx019
+    k: A
+    en: the next **Lieutenant Paval Reethe** and the next **The Black Shield**
+    it: la successiva **Lieutenant Paval Reethe** e la successiva **The Black Shield**
+  - id: dx020
+    k: T
+    en: '**The Black Shield** to the blacksmith'
+    it: '**The Black Shield** al fabbro'
+  - id: dx021
+    k: A
+    en: the last **The Black Shield** from the blacksmith, and bring it back to the keep
+    it: l'ultima **The Black Shield** dal fabbro, e riportala alla fortezza
+  - id: dx022
+    k: T
+    en: '**The Black Shield** in the keep'
+    it: '**The Black Shield** nella fortezza'
+  - id: dx023
+    k: T
+    en: '**Lieutenant Paval Reethe** in the keep'
+    it: '**Lieutenant Paval Reethe** nella fortezza'
+  - id: dx024
+    k: A
+    en: '**Daelin''s Men** and turn it in right away'
+    it: '**Daelin''s Men** e consegnala subito'
+  - id: dx025
+    k: T
+    en: '**Daelin''s Men** in the keep'
+    it: '**Daelin''s Men** nella fortezza'
+  - id: dx026
+    k: A
+    en: '**The Deserters** in the keep'
+    it: '**The Deserters** nella fortezza'
+- title: {en: 4 · The swamp loop (38–39), it: 4 · Il giro della palude (38–39)}
+  steps:
+  - id: dx027
+    k: T
+    en: '**Jarl Needs Eyes** to "Swamp Eye" Jarl @(55.0,26.0)'
+    it: '**Jarl Needs Eyes** a "Swamp Eye" Jarl @(55.0,26.0)'
+  - id: dx028
+    k: D
+    en: '**Hungry!**: the murlocs just northeast of Jarl''s house'
+    it: '**Hungry!**: i murloc subito a nord-est della casa di Jarl'
+  - id: dx029
+    k: A
+    en: '**Stinky''s Escape** from "Stinky" Ignatz @(46.0,17.0). Clear the raptors around him first.'
+    it: '**Stinky''s Escape** da "Stinky" Ignatz @(46.0,17.0). Prima ripulisci i raptor intorno a lui.'
+  - id: dx030
+    k: D
+    en: '**Stinky''s Escape**: follow him and kill what attacks him'
+    it: '**Stinky''s Escape**: seguilo e uccidi chi lo attacca'
+  - id: dx031
+    k: T
+    en: '**Hungry!** to Mudcrush Durtfeet @(35.0,38.0)'
+    it: '**Hungry!** a Mudcrush Durtfeet @(35.0,38.0)'
+  - id: dx032
+    k: D
+    en: '**The Deserters**: at the tower to the south, attack Balos Jacken. At a quarter of his health he gives up. @(35.0,53.0)'
+    it: '**The Deserters**: alla torre a sud, attacca Balos Jacken. Quando ha un quarto della vita si arrende. @(35.0,53.0)'
+  - id: dx033
+    k: T
+    en: '**The Deserters** to Balos Jacken'
+    it: '**The Deserters** a Balos Jacken'
+  - id: dx034
+    k: A
+    en: the next **The Deserters** from Balos Jacken
+    it: la successiva **The Deserters** da Balos Jacken
+  - id: dx035
+    k: G
+    en: walk back to Theramore
+    it: torna a piedi a Theramore
+  - id: dx036
+    k: T
+    en: '**Stinky''s Escape** in the inn'
+    it: '**Stinky''s Escape** nella inn'
+  - id: dx037
+    k: T
+    en: '**The Deserters** in the keep'
+    it: '**The Deserters** nella fortezza'
+- title: {en: 5 · On to Stranglethorn (39), it: 5 · Verso Stranglethorn (39)}
+  steps:
+  - id: dx038
+    k: G
+    en: fly from Theramore to Ratchet
+    it: vola da Theramore a Ratchet
+  - id: dx039
+    k: T
+    en: '**Goblin Sponsorship** at the engineers'' hut in Ratchet @(62.0,36.0|The Barrens), if you took it in the Shimmering Flats'
+    it: '**Goblin Sponsorship** alla capanna degli ingegneri a Ratchet @(62.0,36.0|The Barrens), se l''hai presa nelle Shimmering Flats'
+  - k: N
+    en: 'The rest of the Goblin Sponsorship chain goes back and forth between Booty Bay and the Shimmering Flats: skip it.'
+    it: 'Il resto della catena Goblin Sponsorship va avanti e indietro tra Booty Bay e le Shimmering Flats: saltalo.'
+  - id: dx041
+    k: G
+    en: take the boat from Ratchet to Booty Bay
+    it: prendi la nave da Ratchet a Booty Bay

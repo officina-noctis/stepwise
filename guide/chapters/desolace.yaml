@@ -1,0 +1,198 @@
+# desolace: Desolace
+# Format: guide/README.md
+
+title: Desolace
+zone: Desolace
+levels: 33–35
+sections:
+- title: 1 · Nijel's Point (33)
+  steps:
+  - k: N
+    en: 'Don''t move your hearthstone here: it stays in Booty Bay, and you use it to leave at the end of the chapter.'
+    it: 'Non spostare qui la hearthstone: resta a Booty Bay, e la usi per andartene alla fine del capitolo.'
+  - id: ds002
+    k: T
+    en: '**Reclaimers'' Business in Desolace** to Kreldig Ungor, south of the inn'
+    it: '**Reclaimers'' Business in Desolace** a Kreldig Ungor, a sud della inn'
+  - id: ds003
+    k: A
+    en: '**Reagents for Reclaimers Inc.** and **The Karnitol Shipwreck** from Kreldig Ungor'
+    it: '**Reagents for Reclaimers Inc.** e **The Karnitol Shipwreck** da Kreldig Ungor'
+  - id: ds004
+    k: A
+    en: '**Centaur Bounty** from Corporal Melkins'
+    it: '**Centaur Bounty** da Corporal Melkins'
+  - id: ds005
+    k: A
+    en: '**Vahlarriel''s Search** from Vahlarriel Demonslayer, a little farther south'
+    it: '**Vahlarriel''s Search** da Vahlarriel Demonslayer, un po'' più a sud'
+- title:
+    en: '2 · North and east: the Malem wagon and Sargeron (33)'
+    it: '2 · Nord ed est: il carro dei Malem e Sargeron (33)'
+    _flow: false
+  steps:
+  - id: ds006
+    k: T
+    en: '**Vahlarriel''s Search** at the wrecked wagon @(56.0,17.0)'
+    it: '**Vahlarriel''s Search** al carro distrutto @(56.0,17.0)'
+  - id: ds007
+    k: A
+    en: the next **Vahlarriel's Search** from the wagon
+    it: la successiva **Vahlarriel's Search** dal carro
+  - id: ds008
+    k: D
+    en: '**Reagents for Reclaimers Inc.**: Satyr Horns from the satyrs and demons at Sargeron, in the east @(75.0,20.0)'
+    it: '**Reagents for Reclaimers Inc.**: Satyr Horn dai satiri e dai demoni a Sargeron, a est @(75.0,20.0)'
+  - id: ds009
+    k: T
+    en: '**Vahlarriel''s Search** to Vahlarriel Demonslayer at Nijel''s Point'
+    it: '**Vahlarriel''s Search** a Vahlarriel Demonslayer a Nijel''s Point'
+  - id: ds010
+    k: A
+    en: the last **Vahlarriel's Search** from Vahlarriel Demonslayer
+    it: l'ultima **Vahlarriel's Search** da Vahlarriel Demonslayer
+  - id: ds011
+    k: T
+    en: '**Reagents for Reclaimers Inc.** to Kreldig Ungor'
+    it: '**Reagents for Reclaimers Inc.** a Kreldig Ungor'
+  - id: ds012
+    k: A
+    en: 'the next **Reagents for Reclaimers Inc.** from Kreldig Ungor: scorpid, kodo and centaur parts, which you collect on the way'
+    it: 'la successiva **Reagents for Reclaimers Inc.** da Kreldig Ungor: parti di scorpidi, kodo e centauri, che raccogli strada facendo'
+- title: {en: 3 · The kodo graveyard and the Kolkar (34), it: 3 · Il cimitero dei kodo e i Kolkar (34)}
+  steps:
+  - id: ds013
+    k: A
+    en: '**Bone Collector** from Bibbly F''utzbuckle, on the road south @(62.0,38.0)'
+    it: '**Bone Collector** da Bibbly F''utzbuckle, sulla strada verso sud @(62.0,38.0)'
+  - id: ds014
+    k: D
+    en: '**Centaur Bounty**: Kolkar centaurs at Kolkar Village, in the east @(72.0,45.0)'
+    it: '**Centaur Bounty**: centauri Kolkar al Kolkar Village, a est @(72.0,45.0)'
+  - id: ds015
+    k: A
+    en: '**Kodo Roundup** from Smeed Scrabblescrew @(60.0,61.0)'
+    it: '**Kodo Roundup** da Smeed Scrabblescrew @(60.0,61.0)'
+  - id: ds016
+    k: D
+    en: '**Kodo Roundup**: use the Kodo Kombobulator on the kodos in the graveyard and walk each one back to Smeed, five in all'
+    it: '**Kodo Roundup**: usa il Kodo Kombobulator sui kodo del cimitero e riporta ognuno da Smeed, cinque in tutto'
+  - id: ds017
+    k: D
+    en: '**Bone Collector**: Kodo Bones in the Kodo Graveyard, while you round up the kodos @(51.0,58.0)'
+    it: '**Bone Collector**: Kodo Bone nel Kodo Graveyard, mentre raduni i kodo @(51.0,58.0)'
+  - id: ds018
+    k: D
+    en: '**Reagents for Reclaimers Inc.**: three Aged Kodos (they roam in a pack, or inside the graveyard) and the scorpids northwest of it'
+    it: '**Reagents for Reclaimers Inc.**: tre Aged Kodo (girano in branco, oppure dentro il cimitero) e gli scorpidi a nord-ovest'
+  - id: ds019
+    k: T
+    en: '**Kodo Roundup** to Smeed Scrabblescrew'
+    it: '**Kodo Roundup** a Smeed Scrabblescrew'
+- title: {en: 4 · The coast and Thunder Axe Fortress (34–35), it: 4 · La costa e Thunder Axe Fortress (34–35)}
+  steps:
+  - id: ds020
+    k: A
+    en: '**Sceptre of Light** from Azore Aldamort, at the tall tower near the coast @(38.0,27.0)'
+    it: '**Sceptre of Light** da Azore Aldamort, alla torre alta vicino alla costa @(38.0,27.0)'
+  - id: ds021
+    k: T
+    en: '**The Karnitol Shipwreck** at the wreck on the beach @(36.0,30.0)'
+    it: '**The Karnitol Shipwreck** al relitto sulla spiaggia @(36.0,30.0)'
+  - id: ds022
+    k: A
+    en: the next **The Karnitol Shipwreck** from the wreck
+    it: la successiva **The Karnitol Shipwreck** dal relitto
+  - id: ds023
+    k: A
+    en: '**Claim Rackmore''s Treasure!** from Rackmore''s Log, at the wreck. If your log is full, drop Centaur Bounty when it''s done.'
+    it: '**Claim Rackmore''s Treasure!** dal Rackmore''s Log, al relitto. Se il log è pieno, lascia Centaur Bounty quando l''hai finita.'
+  - id: ds024
+    k: D
+    en: '**Claim Rackmore''s Treasure!**: the Silver Key from the Drysnap crawlers in the water and the Golden Key from the Slitherblade naga just north'
+    it: '**Claim Rackmore''s Treasure!**: la Silver Key dai Drysnap crawler in acqua e la Golden Key dalle naga Slitherblade poco più a nord'
+  - id: ds025
+    k: G
+    en: go northeast to Thunder Axe Fortress @(56.0,29.0)
+    it: vai a nord-est fino a Thunder Axe Fortress @(56.0,29.0)
+  - id: ds026
+    k: T
+    en: '**Vahlarriel''s Search** in the main building @(54.0,26.0)'
+    it: '**Vahlarriel''s Search** nell''edificio principale @(54.0,26.0)'
+  - id: ds027
+    k: A
+    en: '**Search for Tyranis** in the same place'
+    it: '**Search for Tyranis** nello stesso posto'
+  - id: ds028
+    k: D
+    en: '**Sceptre of Light**: kill the Burning Blade Seer in the tower to the right of the entrance'
+    it: '**Sceptre of Light**: uccidi il Burning Blade Seer nella torre a destra dell''ingresso'
+  - id: ds029
+    k: D
+    en: '**Search for Tyranis**: kill Tyranis Malem in the building west of the entrance @(53.0,29.0)'
+    it: '**Search for Tyranis**: uccidi Tyranis Malem nell''edificio a ovest dell''ingresso @(53.0,29.0)'
+  - id: ds030
+    k: T
+    en: '**Search for Tyranis** in the main building. Clear the room to the right first: the escort starts there.'
+    it: '**Search for Tyranis** nell''edificio principale. Prima ripulisci la stanza a destra: la scorta parte da lì.'
+  - id: ds031
+    k: A
+    en: '**Return to Vahlarriel** from Dalinda Malem'
+    it: '**Return to Vahlarriel** da Dalinda Malem'
+  - id: ds032
+    k: D
+    en: '**Return to Vahlarriel**: escort Dalinda out of the fortress. Don''t attack anything until it hits her or you.'
+    it: '**Return to Vahlarriel**: scorta Dalinda fuori dalla fortezza. Non attaccare niente finché non colpisce lei o te.'
+  - id: ds033
+    k: T
+    en: '**Bone Collector** to Bibbly F''utzbuckle @(62.0,38.0)'
+    it: '**Bone Collector** a Bibbly F''utzbuckle @(62.0,38.0)'
+  - id: ds034
+    k: T
+    en: '**Sceptre of Light** to Azore Aldamort @(38.0,27.0)'
+    it: '**Sceptre of Light** ad Azore Aldamort @(38.0,27.0)'
+  - id: ds035
+    k: A
+    en: '**Book of the Ancients** from Azore Aldamort'
+    it: '**Book of the Ancients** da Azore Aldamort'
+  - id: ds036
+    k: D
+    en: '**Claim Rackmore''s Treasure!**: swim northwest to Ranazjar Isle and open Rackmore''s Chest @(30.0,9.0)'
+    it: '**Claim Rackmore''s Treasure!**: nuota a nord-ovest fino a Ranazjar Isle e apri il Rackmore''s Chest @(30.0,9.0)'
+  - id: ds037
+    k: D
+    en: '**Book of the Ancients**: clear around the serpent statue at the back of the island, then use the gem in your bags and click the statue @(28.0,7.0). Clicking the statue first can bug the quest.'
+    it: '**Book of the Ancients**: ripulisci intorno alla statua del serpente sul retro dell''isola, poi usa la gemma nelle borse e clicca la statua @(28.0,7.0). Se clicchi prima la statua la quest può buggarsi.'
+  - id: ds038
+    k: T
+    en: '**Claim Rackmore''s Treasure!** at the chest'
+    it: '**Claim Rackmore''s Treasure!** al forziere'
+  - id: ds039
+    k: T
+    en: '**Book of the Ancients** to Azore Aldamort @(38.0,27.0)'
+    it: '**Book of the Ancients** ad Azore Aldamort @(38.0,27.0)'
+- title: {en: 5 · Nijel's Point and out (35), it: 5 · Nijel's Point e partenza (35)}
+  steps:
+  - id: ds040
+    k: G
+    en: walk back northeast along the road to Nijel's Point
+    it: torna a piedi verso nord-est lungo la strada fino a Nijel's Point
+  - id: ds041
+    k: T
+    en: '**Reagents for Reclaimers Inc.** and **The Karnitol Shipwreck** to Kreldig Ungor'
+    it: '**Reagents for Reclaimers Inc.** e **The Karnitol Shipwreck** a Kreldig Ungor'
+  - k: N
+    en: 'Kreldig then offers more Reclaimers and Karnitol quests: skip them, they''re level 39–40.'
+    it: 'Kreldig poi offre altre quest dei Reclaimers e del Karnitol: saltale, sono di livello 39–40.'
+  - id: ds042
+    k: T
+    en: '**Centaur Bounty** and **Return to Vahlarriel**, to Corporal Melkins and Vahlarriel Demonslayer'
+    it: '**Centaur Bounty** e **Return to Vahlarriel**, a Corporal Melkins e a Vahlarriel Demonslayer'
+  - id: ds043
+    k: A
+    en: '**Vahlarriel''s Vengeance** from Vahlarriel Demonslayer, if she offers it. It''s new in Forever and worth 2,650 XP.'
+    it: '**Vahlarriel''s Vengeance** da Vahlarriel Demonslayer, se te la offre. È nuova di Forever e vale 2.650 XP.'
+  - id: ds044
+    k: H
+    en: hearth to Booty Bay
+    it: hearthstone per Booty Bay

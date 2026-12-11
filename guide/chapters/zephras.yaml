@@ -1,0 +1,1213 @@
+# zephras: Zephras Isle
+# Format: guide/README.md
+
+title: Zephras Isle
+zone: Zephras Isle
+levels: 1–14
+sections:
+- title: 1 · Thendal Grove (1–5)
+  steps:
+  - id: zi001
+    k: A
+    en: '**Coming of Age** from Ailee Farheart, beside you when you wake @(42.8,23.4)'
+    it: '**Coming of Age** da Ailee Farheart, accanto a te quando ti svegli @(42.8,23.4)'
+  - id: zi002
+    k: T
+    en: '**Coming of Age** to Rorian the Dayseeker, a few steps west @(42.1,23.5)'
+    it: '**Coming of Age** a Rorian the Dayseeker, pochi passi a ovest @(42.1,23.5)'
+  - id: zi003
+    k: A
+    en: '**Harmony in Balance** from Rorian the Dayseeker'
+    it: '**Harmony in Balance** da Rorian the Dayseeker'
+  - id: zi004
+    k: A
+    en: '**Infestation Investigation** from Elatrell Featherlight, at the south edge of the grove @(43.4,24.8)'
+    it: '**Infestation Investigation** da Elatrell Featherlight, sul bordo sud della radura @(43.4,24.8)'
+  - id: zi005
+    k: D
+    en: '**Harmony in Balance** and **Infestation Investigation**: Juvenile Vuldren and Pesky Cirrusflies in the meadow just south-east of the grove'
+    it: '**Harmony in Balance** e **Infestation Investigation**: Juvenile Vuldren e Pesky Cirrusfly nel prato appena a sud-est della radura'
+  - id: zi006
+    k: A
+    en: '**The Anchors of Zephras** from Halaan Hawk-Eye, at the top of the watchtower @(43.8,24.1)'
+    it: '**The Anchors of Zephras** da Halaan Hawk-Eye, in cima alla torre di guardia @(43.8,24.1)'
+  - id: zi007
+    k: D
+    en: '**The Anchors of Zephras**: listen to Halaan'
+    it: '**The Anchors of Zephras**: ascolta Halaan'
+  - id: zi008
+    k: T
+    en: '**The Anchors of Zephras** to Halaan Hawk-Eye'
+    it: '**The Anchors of Zephras** a Halaan Hawk-Eye'
+  - id: zi009
+    k: A
+    en: '**Falling With Style** from Myriaal Mistwake, beside him @(43.7,24.1)'
+    it: '**Falling With Style** da Myriaal Mistwake, accanto a lui @(43.7,24.1)'
+  - id: zi010
+    k: D
+    en: '**Falling With Style**: cast Walk on Air and float down from the top of the tower to Rorian'
+    it: '**Falling With Style**: lancia Walk on Air e scendi planando dalla cima della torre fino a Rorian'
+  - id: zi011
+    k: T
+    en: '**Harmony in Balance** and **Falling With Style** to Rorian the Dayseeker'
+    it: '**Harmony in Balance** e **Falling With Style** a Rorian the Dayseeker'
+  - id: zi012
+    k: A
+    class: [rogue]
+    en: '**At Home in the Shadows** from Rorian the Dayseeker: read the Simple Note'
+    it: '**At Home in the Shadows** da Rorian the Dayseeker: leggi la Simple Note'
+  - id: zi259
+    k: A
+    class: [druid]
+    en: '**A Student of Nature** from Rorian the Dayseeker'
+    it: '**A Student of Nature** da Rorian the Dayseeker'
+  - id: zi245
+    k: A
+    class: [mage]
+    en: '**A Student of the Arcane** from Rorian the Dayseeker'
+    it: '**A Student of the Arcane** da Rorian the Dayseeker'
+  - id: zi213
+    k: A
+    class: [warrior]
+    en: '**The Warrior''s Path** from Rorian the Dayseeker'
+    it: '**The Warrior''s Path** da Rorian the Dayseeker'
+  - id: zi214
+    k: A
+    class: [hunter]
+    en: '**The Way of the Hunter** from Rorian the Dayseeker'
+    it: '**The Way of the Hunter** da Rorian the Dayseeker'
+  - id: zi013
+    k: A
+    en: '**Elemental Unrest** from Rorian the Dayseeker'
+    it: '**Elemental Unrest** da Rorian the Dayseeker'
+  - id: zi014
+    k: A
+    en: '**Reading the Leylines** from Falorne Fallwind @(43.3,24.9)'
+    it: '**Reading the Leylines** da Falorne Fallwind @(43.3,24.9)'
+  - id: zi015
+    k: T
+    en: '**Infestation Investigation** to Elatrell Featherlight'
+    it: '**Infestation Investigation** a Elatrell Featherlight'
+  - id: zi016
+    k: A
+    en: '**The Cirrusfly Queen** from Elatrell Featherlight'
+    it: '**The Cirrusfly Queen** da Elatrell Featherlight'
+  - id: zi017
+    k: T
+    class: [rogue]
+    en: '**At Home in the Shadows** to Akeri Duskblade, in the watchtower @(43.7,24.4)'
+    it: '**At Home in the Shadows** ad Akeri Duskblade, nella torre di guardia @(43.7,24.4)'
+  - id: zi018
+    k: TR
+    class: [rogue]
+    en: your first spells from Akeri Duskblade
+    it: le prime spell da Akeri Duskblade
+  - id: zi260
+    k: T
+    class: [druid]
+    en: '**A Student of Nature** to Xyton Silverwind, on the ground floor of the tree behind Rorian @(41.9,23.4)'
+    it: '**A Student of Nature** a Xyton Silverwind, al piano terra dell''albero dietro Rorian @(41.9,23.4)'
+  - id: zi261
+    k: TR
+    class: [druid]
+    en: your first spells from Xyton Silverwind
+    it: le prime spell da Xyton Silverwind
+  - id: zi246
+    k: T
+    class: [mage]
+    en: '**A Student of the Arcane** to Dorii Brightwhisper, at the foot of the watchtower @(41.6,23.7)'
+    it: '**A Student of the Arcane** a Dorii Brightwhisper, ai piedi della torre di guardia @(41.6,23.7)'
+  - id: zi247
+    k: TR
+    class: [mage]
+    en: your first spells from Dorii Brightwhisper
+    it: le prime spell da Dorii Brightwhisper
+  - id: zi215
+    k: T
+    class: [warrior]
+    en: '**The Warrior''s Path** to Blademaster Ren, in the watchtower @(43.7,24.1)'
+    it: '**The Warrior''s Path** a Blademaster Ren, nella torre di guardia @(43.7,24.1)'
+  - id: zi216
+    k: TR
+    class: [warrior]
+    en: your first spells from Blademaster Ren
+    it: le prime spell da Blademaster Ren
+  - id: zi217
+    k: T
+    class: [hunter]
+    en: '**The Way of the Hunter** to Tai''ree Farsight, at the foot of the watchtower @(42.5,23.8)'
+    it: '**The Way of the Hunter** a Tai''ree Farsight, ai piedi della torre di guardia @(42.5,23.8)'
+  - id: zi218
+    k: TR
+    class: [hunter]
+    en: your first spells from Tai'ree Farsight
+    it: le prime spell da Tai'ree Farsight
+  - id: zi019
+    k: A
+    en: '**Harvesting Windstones** from Dalia the Collector @(43.4,24.0)'
+    it: '**Harvesting Windstones** da Dalia the Collector @(43.4,24.0)'
+  - id: zi020
+    k: D
+    en: '**Harvesting Windstones**: the Raw Windstones on the ground just south of the grove'
+    it: '**Harvesting Windstones**: le Raw Windstone a terra appena a sud della radura'
+  - id: zi021
+    k: T
+    en: '**Harvesting Windstones** to Dalia the Collector'
+    it: '**Harvesting Windstones** a Dalia the Collector'
+  - id: zi022
+    k: D
+    en: '**Reading the Leylines**: cast your racial Read Leyline at the Ley Line north of Yala Windwatcher @(46.3,17.9)'
+    it: '**Reading the Leylines**: lancia la tua racial Read Leyline sulla Ley Line a nord di Yala Windwatcher @(46.3,17.9)'
+  - id: zi023
+    k: T
+    en: '**Elemental Unrest** to Yala Windwatcher, east of the grove @(47.2,22.0)'
+    it: '**Elemental Unrest** a Yala Windwatcher, a est della radura @(47.2,22.0)'
+  - id: zi024
+    k: A
+    en: '**Agitators** from Yala Windwatcher'
+    it: '**Agitators** da Yala Windwatcher'
+  - id: zi025
+    k: D
+    en: '**Agitators**: the Al''Aketh Converts and Roiling Winds just north of her @(47.4,21.7)'
+    it: '**Agitators**: gli Al''Aketh Convert e i Roiling Winds appena a nord di lei @(47.4,21.7)'
+  - id: zi026
+    k: T
+    en: '**Agitators** to Yala Windwatcher'
+    it: '**Agitators** a Yala Windwatcher'
+  - id: zi027
+    k: A
+    en: '**Return to Rorian** from Yala Windwatcher'
+    it: '**Return to Rorian** da Yala Windwatcher'
+  - id: zi028
+    k: D
+    en: '**The Cirrusfly Queen**: kill her over the meadow between Yala and the grove'
+    it: '**The Cirrusfly Queen**: uccidila sopra il prato tra Yala e la radura'
+  - id: zi029
+    k: T
+    en: '**Reading the Leylines** to Falorne Fallwind'
+    it: '**Reading the Leylines** a Falorne Fallwind'
+  - id: zi030
+    k: T
+    en: '**The Cirrusfly Queen** to Elatrell Featherlight'
+    it: '**The Cirrusfly Queen** a Elatrell Featherlight'
+  - id: zi031
+    k: TR
+    class: [rogue]
+    en: Backstab and Pick Pocket at 4 from Akeri Duskblade
+    it: Backstab e Pick Pocket al 4 da Akeri Duskblade
+  - id: zi262
+    k: TR
+    class: [druid]
+    en: Moonfire and Rejuvenation at level 4 from Xyton Silverwind
+    it: Moonfire and Rejuvenation al livello 4 da Xyton Silverwind
+  - id: zi248
+    k: TR
+    class: [mage]
+    en: Conjure Water and Frostbolt at level 4 from Dorii Brightwhisper
+    it: Conjure Water and Frostbolt al livello 4 da Dorii Brightwhisper
+  - id: zi219
+    k: TR
+    class: [warrior]
+    en: Charge and Rend at level 4 from Blademaster Ren
+    it: Charge and Rend al livello 4 da Blademaster Ren
+  - id: zi220
+    k: TR
+    class: [hunter]
+    en: Aspect of the Monkey and Serpent Sting at level 4 from Tai'ree Farsight
+    it: Aspect of the Monkey and Serpent Sting al livello 4 da Tai'ree Farsight
+  - id: zi032
+    k: T
+    en: '**Return to Rorian** to Rorian the Dayseeker'
+    it: '**Return to Rorian** a Rorian the Dayseeker'
+  - id: zi033
+    k: A
+    en: '**Aetheen of the Gales** from Rorian the Dayseeker'
+    it: '**Aetheen of the Gales** da Rorian the Dayseeker'
+  - id: zi034
+    k: T
+    en: '**Aetheen of the Gales** to Aetheen of the Gales @(42.8,23.7)'
+    it: '**Aetheen of the Gales** ad Aetheen of the Gales @(42.8,23.7)'
+  - id: zi035
+    k: A
+    en: '**Foul Matriarch** from Aetheen of the Gales'
+    it: '**Foul Matriarch** da Aetheen of the Gales'
+  - id: zi036
+    k: A
+    en: '**Aggressive Encroachment** from Valreaa Valewind @(42.4,25.2)'
+    it: '**Aggressive Encroachment** da Valreaa Valewind @(42.4,25.2)'
+  - id: zi037
+    k: D
+    en: '**Aggressive Encroachment**: Scrawny Ursera Claws from the Scrawny Ursera in the woods west of the grove @(41.4,26.4)'
+    it: '**Aggressive Encroachment**: Scrawny Ursera Claw dagli Scrawny Ursera nel bosco a ovest della radura @(41.4,26.4)'
+  - id: zi038
+    k: D
+    en: '**Foul Matriarch**: Ursera Scavengers in the den west of the grove, and the Head of Urs''anah at the back of it'
+    it: '**Foul Matriarch**: gli Ursera Scavenger nella tana a ovest della radura, e la Head of Urs''anah in fondo alla tana'
+  - k: N
+    en: 'This den is one of the hardest spots of any starting zone: the bears stand close together and respawn fast. Pull from the edge and don''t rush in.'
+    it: 'Questa tana è uno dei punti più duri di tutte le zone di partenza: gli orsi stanno vicini e respawnano in fretta. Tira dal bordo e non buttarti dentro.'
+  - id: zi039
+    k: T
+    en: '**Aggressive Encroachment** to Valreaa Valewind'
+    it: '**Aggressive Encroachment** a Valreaa Valewind'
+  - id: zi040
+    k: T
+    en: '**Foul Matriarch** to Aetheen of the Gales'
+    it: '**Foul Matriarch** ad Aetheen of the Gales'
+  - id: zi041
+    k: A
+    en: '**The Next Step** and **The Adventurer** from Aetheen of the Gales'
+    it: '**The Next Step** e **The Adventurer** da Aetheen of the Gales'
+  - id: zi042
+    k: A
+    en: '**Al''Aketh Thugs** from Hanaa Nightwind, south-west of the grove on the way south @(38.3,30.2)'
+    it: '**Al''Aketh Thugs** da Hanaa Nightwind, a sud-ovest della radura sulla strada verso sud @(38.3,30.2)'
+  - id: zi043
+    k: D
+    en: '**Al''Aketh Thugs**: Al''Aketh Brutes and Neophytes and Malduko Cloudcrush, at the camp south-west of her'
+    it: '**Al''Aketh Thugs**: Al''Aketh Brute e Neophyte e Malduko Cloudcrush, al campo a sud-ovest di lei'
+  - k: N
+    en: 'Malduko casts shocks: drag him away from the other cultists before you fight him.'
+    it: 'Malduko lancia scariche: allontanalo dagli altri cultisti prima di combatterlo.'
+  - id: zi044
+    k: T
+    en: '**Al''Aketh Thugs** to Hanaa Nightwind'
+    it: '**Al''Aketh Thugs** a Hanaa Nightwind'
+- title: {en: 2 · Shen'dar Village and Falaath (5–9), it: 2 · Shen'dar Village e Falaath (5–9)}
+  steps:
+  - id: zi045
+    k: T
+    en: '**The Next Step** to Constable Aonda, in the middle of Shen''dar Village @(45.7,45.5)'
+    it: '**The Next Step** a Constable Aonda, al centro di Shen''dar Village @(45.7,45.5)'
+  - id: zi046
+    k: A
+    en: '**Welcome to Shen''dar Village** from Constable Aonda'
+    it: '**Welcome to Shen''dar Village** da Constable Aonda'
+  - id: zi047
+    k: A
+    en: '**The High Order** from Rathiril Sunlance @(45.0,46.4)'
+    it: '**The High Order** da Rathiril Sunlance @(45.0,46.4)'
+  - id: zi048
+    k: D
+    en: '**The High Order**: listen to him'
+    it: '**The High Order**: ascoltalo'
+  - id: zi049
+    k: T
+    en: '**The High Order** to Rathiril Sunlance'
+    it: '**The High Order** a Rathiril Sunlance'
+  - id: zi050
+    k: A
+    en: '**A Magical Affront** from Rathiril Sunlance'
+    it: '**A Magical Affront** da Rathiril Sunlance'
+  - id: zi051
+    k: D
+    en: '**Welcome to Shen''dar Village**: talk to Rathiril Sunlance and to Innkeeper Coriella Calmbreeze @(43.0,43.2)'
+    it: '**Welcome to Shen''dar Village**: parla con Rathiril Sunlance e con Innkeeper Coriella Calmbreeze @(43.0,43.2)'
+  - id: zi052
+    k: H
+    en: set your hearthstone with Innkeeper Coriella Calmbreeze
+    it: imposta la hearthstone da Innkeeper Coriella Calmbreeze
+  - id: zi053
+    k: T
+    en: '**The Adventurer** to Raan Wildwind, by the fire west of the village @(41.7,44.8)'
+    it: '**The Adventurer** a Raan Wildwind, vicino al fuoco a ovest del villaggio @(41.7,44.8)'
+  - id: zi054
+    k: A
+    en: '**The Great Outdoors** from Raan Wildwind'
+    it: '**The Great Outdoors** da Raan Wildwind'
+  - id: zi055
+    k: D
+    en: '**The Great Outdoors**: sit by his campfire until you get Boosted Rest'
+    it: '**The Great Outdoors**: siediti al suo falò finché ottieni Boosted Rest'
+  - id: zi056
+    k: T
+    en: '**The Great Outdoors** to Raan Wildwind'
+    it: '**The Great Outdoors** a Raan Wildwind'
+  - id: zi057
+    k: T
+    en: '**Welcome to Shen''dar Village** to Constable Aonda'
+    it: '**Welcome to Shen''dar Village** a Constable Aonda'
+  - id: zi058
+    k: A
+    en: '**The Criminal Element** from Constable Aonda'
+    it: '**The Criminal Element** da Constable Aonda'
+  - id: zi059
+    k: A
+    en: '**The Problem With Prideclaws** from Indari Sunseam @(44.7,44.5)'
+    it: '**The Problem With Prideclaws** da Indari Sunseam @(44.7,44.5)'
+  - id: zi060
+    k: A
+    en: '**A Little Beauty** from Taleen Shimmerthread @(44.9,44.3)'
+    it: '**A Little Beauty** da Taleen Shimmerthread @(44.9,44.3)'
+  - id: zi061
+    k: A
+    en: '**Hippogryph Harassment** and **Pilfered Windstones** from Teeri Wellwind @(44.5,45.0)'
+    it: '**Hippogryph Harassment** e **Pilfered Windstones** da Teeri Wellwind @(44.5,45.0)'
+  - id: zi062
+    k: A
+    en: '**Restocking the Larders** from Zerril Softbreeze @(43.9,43.8)'
+    it: '**Restocking the Larders** da Zerril Softbreeze @(43.9,43.8)'
+  - id: zi063
+    k: TR
+    class: [rogue]
+    en: Gouge and Sinister Strike (Rank 2) at 6 from Miriaan Mistblade @(43.2,43.3)
+    it: Gouge e Sinister Strike (Rank 2) al 6 da Miriaan Mistblade @(43.2,43.3)
+  - id: zi263
+    k: TR
+    class: [druid]
+    en: Thorns at level 6 from Naeluna Swiftmend @(45.2,44.2)
+    it: Thorns al livello 6 da Naeluna Swiftmend @(45.2,44.2)
+  - id: zi249
+    k: TR
+    class: [mage]
+    en: Conjure Food and Fire Blast at level 6 from Shenaan Spellwind @(45.1,45.9)
+    it: Conjure Food and Fire Blast al livello 6 da Shenaan Spellwind @(45.1,45.9)
+  - id: zi221
+    k: TR
+    class: [warrior]
+    en: Thunder Clap at level 6 from Corsan Earthrazer @(44.9,45.1)
+    it: Thunder Clap al livello 6 da Corsan Earthrazer @(44.9,45.1)
+  - id: zi222
+    k: TR
+    class: [hunter]
+    en: Arcane Shot and Hunter's Mark at level 6 from Elayaa Easewind @(45.3,44.2)
+    it: Arcane Shot and Hunter's Mark al livello 6 da Elayaa Easewind @(45.3,44.2)
+  - id: zi064
+    k: D
+    en: '**Restocking the Larders**: Small Eggs and Strider Meat from the Galestriders just west of the village @(42.1,39.4)'
+    it: '**Restocking the Larders**: Small Egg e Strider Meat dai Galestrider appena a ovest del villaggio @(42.1,39.4)'
+  - id: zi065
+    k: D
+    en: '**The Problem With Prideclaws**: Prideclaw Pelts from the Prideclaws in the same grasslands'
+    it: '**The Problem With Prideclaws**: Prideclaw Pelt dai Prideclaw nelle stesse praterie'
+  - id: zi066
+    k: T
+    en: '**Restocking the Larders** to Zerril Softbreeze'
+    it: '**Restocking the Larders** a Zerril Softbreeze'
+  - id: zi067
+    k: T
+    en: '**The Problem With Prideclaws** to Indari Sunseam'
+    it: '**The Problem With Prideclaws** a Indari Sunseam'
+  - id: zi068
+    k: D
+    en: '**The Criminal Element** and **Pilfered Windstones**: Highlands Bandits and the Pilfered Windstones at their camp north-east of the village, and "Badwind" Bennic at its far north end'
+    it: '**The Criminal Element** e **Pilfered Windstones**: gli Highlands Bandit e le Pilfered Windstone al loro campo a nord-est del villaggio, e "Badwind" Bennic all''estremità nord'
+  - k: N
+    en: The bandits stand in close groups and many players died in this camp. Pull them one at a time from the edge.
+    it: I banditi stanno in gruppi stretti e in questo campo sono morti molti giocatori. Tirali uno alla volta dal bordo.
+  - id: zi069
+    k: T
+    en: '**The Criminal Element** to Constable Aonda'
+    it: '**The Criminal Element** a Constable Aonda'
+  - id: zi070
+    k: A
+    en: '**Infiltrating the Cult** from Constable Aonda'
+    it: '**Infiltrating the Cult** da Constable Aonda'
+  - id: zi071
+    k: T
+    en: '**Infiltrating the Cult** to Sania Silverstream, beside him @(44.9,45.5)'
+    it: '**Infiltrating the Cult** a Sania Silverstream, accanto a lui @(44.9,45.5)'
+  - id: zi072
+    k: A
+    en: '**Falaath Village** from Sania Silverstream'
+    it: '**Falaath Village** da Sania Silverstream'
+  - id: zi073
+    k: T
+    en: '**Pilfered Windstones** to Teeri Wellwind'
+    it: '**Pilfered Windstones** a Teeri Wellwind'
+  - id: zi074
+    k: TR
+    class: [rogue]
+    en: Evasion and Eviscerate (Rank 2) at 8 from Miriaan Mistblade
+    it: Evasion ed Eviscerate (Rank 2) all'8 da Miriaan Mistblade
+  - id: zi264
+    k: TR
+    class: [druid]
+    en: Entangling Roots at level 8 from Naeluna Swiftmend
+    it: Entangling Roots al livello 8 da Naeluna Swiftmend
+  - id: zi250
+    k: TR
+    class: [mage]
+    en: Arcane Missiles and Polymorph at level 8 from Shenaan Spellwind
+    it: Arcane Missiles and Polymorph al livello 8 da Shenaan Spellwind
+  - id: zi223
+    k: TR
+    class: [warrior]
+    en: Hamstring and Heroic Strike (Rank 2) at level 8 from Corsan Earthrazer
+    it: Hamstring and Heroic Strike (Rank 2) al livello 8 da Corsan Earthrazer
+  - id: zi224
+    k: TR
+    class: [hunter]
+    en: Concussive Shot, Parry and Raptor Strike (Rank 2) at level 8 from Elayaa Easewind
+    it: Concussive Shot, Parry and Raptor Strike (Rank 2) al livello 8 da Elayaa Easewind
+  - id: zi075
+    k: T
+    en: '**Falaath Village** to Missionary Jasaan, at the entrance of Falaath Village south of Shen''dar @(46.9,56.2)'
+    it: '**Falaath Village** a Missionary Jasaan, all''ingresso di Falaath Village a sud di Shen''dar @(46.9,56.2)'
+  - id: zi076
+    k: A
+    en: '**Among the Faithful** from Missionary Jasaan'
+    it: '**Among the Faithful** da Missionary Jasaan'
+  - id: zi077
+    k: D
+    en: '**Among the Faithful**: search the wardrobe in the village: the Mark of Akir lets you walk among the faithful @(48.8,53.9)'
+    it: '**Among the Faithful**: fruga nell''armadio del villaggio: il Mark of Akir ti fa passare tra i fedeli @(48.8,53.9)'
+  - id: zi078
+    k: T
+    en: '**Among the Faithful** to Constable Aonda'
+    it: '**Among the Faithful** a Constable Aonda'
+  - id: zi079
+    k: A
+    en: '**Havoc in the Highlands** and **The Western Watch** from Constable Aonda'
+    it: '**Havoc in the Highlands** e **The Western Watch** da Constable Aonda'
+  - id: zi080
+    k: A
+    en: '**Stolen Supplies** from Danarii Bellowveil @(45.2,45.2)'
+    it: '**Stolen Supplies** da Danarii Bellowveil @(45.2,45.2)'
+  - id: zi081
+    k: D
+    en: '**Havoc in the Highlands** and **Stolen Supplies**: Al''Aketh Stormcallers and Living Lightning in Falaath, the supplies from the Stormcallers, and Commander Cyclas''s Head at the south end of the village'
+    it: '**Havoc in the Highlands** e **Stolen Supplies**: gli Al''Aketh Stormcaller e la Living Lightning a Falaath, le provviste dagli Stormcaller, e la Commander Cyclas''s Head all''estremità sud del villaggio'
+  - id: zi082
+    k: T
+    en: '**The Western Watch** to Peacekeeper Vaaniel, south-west of Falaath @(42.3,62.0)'
+    it: '**The Western Watch** a Peacekeeper Vaaniel, a sud-ovest di Falaath @(42.3,62.0)'
+  - id: zi083
+    k: A
+    en: '**A Last Request** from Peacekeeper Vaaniel'
+    it: '**A Last Request** da Peacekeeper Vaaniel'
+  - id: zi084
+    k: D
+    en: '**A Last Request**: the Bloody Note, Skypriest Aanders, Raani''s Lucky Feather and the Shadowsong Family Signet, just south of her'
+    it: '**A Last Request**: la Bloody Note, Skypriest Aanders, la Raani''s Lucky Feather e lo Shadowsong Family Signet, appena a sud di lei'
+  - id: zi085
+    k: D
+    en: '**Hippogryph Harassment** and **A Little Beauty**: Hippogryph Youths, Protectors and the Matriarch at the nests on the western cliffs, and the Hippogryph Down around them'
+    it: '**Hippogryph Harassment** e **A Little Beauty**: Hippogryph Youth, Protector e la Matriarch ai nidi sulle scogliere a ovest, e la Hippogryph Down intorno'
+  - id: zi086
+    k: D
+    en: '**A Magical Affront**: the Windshaper Novice Seers in the clearing west of Shen''dar, on the way back'
+    it: '**A Magical Affront**: i Windshaper Novice Seer nella radura a ovest di Shen''dar, sulla strada del ritorno'
+  - id: zi087
+    k: T
+    en: '**Hippogryph Harassment** to Teeri Wellwind'
+    it: '**Hippogryph Harassment** a Teeri Wellwind'
+  - id: zi088
+    k: T
+    en: '**A Little Beauty** to Taleen Shimmerthread'
+    it: '**A Little Beauty** a Taleen Shimmerthread'
+  - id: zi089
+    k: T
+    en: '**Stolen Supplies** to Danarii Bellowveil'
+    it: '**Stolen Supplies** a Danarii Bellowveil'
+  - id: zi090
+    k: T
+    en: '**Havoc in the Highlands** and **A Last Request** to Constable Aonda'
+    it: '**Havoc in the Highlands** e **A Last Request** a Constable Aonda'
+  - id: zi091
+    k: A
+    en: '**To Valanaar** and **Deliver the Signet** from Constable Aonda'
+    it: '**To Valanaar** e **Deliver the Signet** da Constable Aonda'
+  - id: zi092
+    k: T
+    en: '**A Magical Affront** to Rathiril Sunlance'
+    it: '**A Magical Affront** a Rathiril Sunlance'
+- title: {en: 3 · Valanaar and the Gustberry Lowlands (9–11), it: 3 · Valanaar e le Gustberry Lowlands (9–11)}
+  steps:
+  - id: zi093
+    k: A
+    en: '**Al''Aketh Assassins** from Fendaal Windstone, on the road south-east to Valanaar @(56.8,61.1)'
+    it: '**Al''Aketh Assassins** da Fendaal Windstone, sulla strada a sud-est verso Valanaar @(56.8,61.1)'
+  - id: zi094
+    k: D
+    en: '**Al''Aketh Assassins**: the assassins just north of him. They stand close together: pull them one at a time.'
+    it: '**Al''Aketh Assassins**: gli assassini appena a nord di lui. Stanno vicini: tirali uno alla volta.'
+  - id: zi095
+    k: T
+    en: '**Al''Aketh Assassins** to Fendaal Windstone'
+    it: '**Al''Aketh Assassins** a Fendaal Windstone'
+  - id: zi096
+    k: A
+    en: '**Blood Tithe** from Alvarion Windfield, by the inn on the west side of Valanaar @(62.1,73.3)'
+    it: '**Blood Tithe** da Alvarion Windfield, vicino alla locanda sul lato ovest di Valanaar @(62.1,73.3)'
+  - id: zi097
+    k: D
+    en: '**Blood Tithe**: listen to his story'
+    it: '**Blood Tithe**: ascolta la sua storia'
+  - id: zi098
+    k: A
+    en: '**Unnerving Silence** from Lotheluum Starbreeze @(64.0,75.1)'
+    it: '**Unnerving Silence** da Lotheluum Starbreeze @(64.0,75.1)'
+  - id: zi099
+    k: A
+    en: '**Aid For The Refugees** and **The Fate of a Loved One** from Ealaane Nimbuswalker @(66.0,74.3)'
+    it: '**Aid For The Refugees** e **The Fate of a Loved One** da Ealaane Nimbuswalker @(66.0,74.3)'
+  - id: zi100
+    k: T
+    en: '**Deliver the Signet** to Talaanis Shadowsong, upstairs at the north end of the town @(66.2,76.5)'
+    it: '**Deliver the Signet** a Talaanis Shadowsong, al piano di sopra all''estremità nord della città @(66.2,76.5)'
+  - id: zi101
+    k: T
+    en: '**To Valanaar** to Valennia Stormfist, upstairs beside her @(66.1,76.6)'
+    it: '**To Valanaar** a Valennia Stormfist, al piano di sopra accanto a lei @(66.1,76.6)'
+  - id: zi102
+    k: A
+    en: '**The Supreme Magister** and **Bugged** from Valennia Stormfist'
+    it: '**The Supreme Magister** e **Bugged** da Valennia Stormfist'
+  - id: zi103
+    k: T
+    en: '**The Supreme Magister** to Elaadrin Evengale, at the south end of the town @(66.6,79.9)'
+    it: '**The Supreme Magister** a Elaadrin Evengale, all''estremità sud della città @(66.6,79.9)'
+  - id: zi104
+    k: A
+    en: '**A Grand Adventure** from Elaadrin Evengale'
+    it: '**A Grand Adventure** da Elaadrin Evengale'
+  - id: zi105
+    k: D
+    en: '**A Grand Adventure**: listen to her'
+    it: '**A Grand Adventure**: ascoltala'
+  - id: zi106
+    k: T
+    en: '**A Grand Adventure** to Elaadrin Evengale'
+    it: '**A Grand Adventure** a Elaadrin Evengale'
+  - id: zi107
+    k: A
+    en: '**The Missing Scholar** from Dondallion Whisperwind @(66.3,79.8)'
+    it: '**The Missing Scholar** da Dondallion Whisperwind @(66.3,79.8)'
+  - id: zi108
+    k: A
+    en: '**Unwelcome Visitors** from Iaadaria Bitterwind @(66.3,79.5)'
+    it: '**Unwelcome Visitors** da Iaadaria Bitterwind @(66.3,79.5)'
+  - id: zi109
+    k: D
+    en: '**Bugged**: the Skyhoppers in the fields west of Valanaar @(66.3,76.2)'
+    it: '**Bugged**: gli Skyhopper nei campi a ovest di Valanaar @(66.3,76.2)'
+  - id: zi110
+    k: T
+    en: '**Bugged** to Valennia Stormfist'
+    it: '**Bugged** a Valennia Stormfist'
+  - id: zi111
+    k: H
+    en: set your hearthstone with Innkeeper Donaal Downbreeze, by the west gate @(62.2,72.6)
+    it: imposta la hearthstone da Innkeeper Donaal Downbreeze, vicino alla porta ovest @(62.2,72.6)
+  - id: zi112
+    k: A
+    en: '**Crab Season** from Nyalah Brightfire, inside @(60.6,72.7)'
+    it: '**Crab Season** da Nyalah Brightfire, dentro @(60.6,72.7)'
+  - id: zi113
+    k: TR
+    class: [rogue]
+    en: Slice and Dice, Sprint, Sap and Dual Wield at 10 from Eltheen Nightbreeze @(59.9,72.5)
+    it: Slice and Dice, Sprint, Sap e Dual Wield al 10 da Eltheen Nightbreeze @(59.9,72.5)
+  - id: zi265
+    k: TR
+    class: [druid]
+    en: 'Nature''s Grasp and Demoralizing Roar at level 10 from Lotheluum Starbreeze, between the west gate and Valennia''s house @(64.0,75.1). First talent point: Furor.'
+    it: 'Nature''s Grasp and Demoralizing Roar al livello 10 da Lotheluum Starbreeze, tra il cancello ovest e la casa di Valennia @(64.0,75.1). Primo punto talento: Furor.'
+  - id: zi266
+    k: A
+    class: [druid]
+    en: '**The Great Ursera Spirit** from Lotheluum Starbreeze: Urs''endris waits by the falls north of the watchtower, where the route goes next'
+    it: '**The Great Ursera Spirit** da Lotheluum Starbreeze: Urs''endris aspetta vicino alle cascate a nord della torre di guardia, dove il percorso va dopo'
+  - id: zi251
+    k: TR
+    class: [mage]
+    en: 'Frost Nova at level 10 from Anathamaas Aetherwind, at the south end of the town @(65.9,80.6). First talent point: Improved Frostbolt.'
+    it: 'Frost Nova al livello 10 da Anathamaas Aetherwind, all''estremità sud della città @(65.9,80.6). Primo punto talento: Improved Frostbolt.'
+  - id: zi252
+    k: A
+    class: [mage]
+    en: '**Speak with Belann** from Anathamaas Aetherwind'
+    it: '**Speak with Belann** da Anathamaas Aetherwind'
+  - id: zi253
+    k: T
+    class: [mage]
+    en: '**Speak with Belann** to Belann Windwood, the staff merchant a few steps away @(62.9,77.4)'
+    it: '**Speak with Belann** a Belann Windwood, il venditore di bastoni a pochi passi @(62.9,77.4)'
+  - id: zi254
+    k: A
+    class: [mage]
+    en: '**Boughs in the Wind** from Belann Windwood'
+    it: '**Boughs in the Wind** da Belann Windwood'
+  - id: zi225
+    k: TR
+    class: [warrior]
+    en: 'Bloodrage and Rend (Rank 2) at level 10 from Seena Skybreaker, beside Eltheen @(59.9,72.9). First talent point: Shield Specialization.'
+    it: 'Bloodrage and Rend (Rank 2) al livello 10 da Seena Skybreaker, accanto a Eltheen @(59.9,72.9). Primo punto talento: Shield Specialization.'
+  - id: zi226
+    k: A
+    class: [warrior]
+    en: '**The Skybreaker Bulwark** from Seena Skybreaker: Zaal Stormshield holds the Bulwark at the Shrine of Akir, where *Making Our Move* takes you at 12'
+    it: '**The Skybreaker Bulwark** da Seena Skybreaker: lo Skybreaker Bulwark ce l''ha Zaal Stormshield allo Shrine of Akir, dove ti porta *Making Our Move* al 12'
+  - id: zi227
+    k: TR
+    class: [hunter]
+    en: 'Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) at level 10 from Quel''ana Quickgale @(59.6,72.6). First talent point: Deadly Aspects.'
+    it: 'Aspect of the Hawk, Track Humanoids and Serpent Sting (Rank 2) al livello 10 da Quel''ana Quickgale @(59.6,72.6). Primo punto talento: Deadly Aspects.'
+  - id: zi228
+    k: A
+    class: [hunter]
+    en: '**Taming the Beast** from Quel''ana Quickgale: the first Taming Rod'
+    it: '**Taming the Beast** da Quel''ana Quickgale: la prima Taming Rod'
+  - id: zi114
+    k: T
+    en: '**The Missing Scholar** at the Bloodstained Satchel, by the path west of Valanaar @(53.3,72.1)'
+    it: '**The Missing Scholar** alla Bloodstained Satchel, lungo il sentiero a ovest di Valanaar @(53.3,72.1)'
+  - id: zi115
+    k: A
+    en: the next **The Missing Scholar** from the Bloodstained Satchel
+    it: la **The Missing Scholar** successiva dalla Bloodstained Satchel
+  - id: zi116
+    k: D
+    en: '**The Missing Scholar**: follow the trail below ground'
+    it: '**The Missing Scholar**: segui le tracce sottoterra'
+  - id: zi117
+    k: D
+    en: '**Crab Season**: Windsong Crawler Meat from the crabs along the shore, also under water @(51.6,70.6)'
+    it: '**Crab Season**: Windsong Crawler Meat dai granchi lungo la riva, anche sott''acqua @(51.6,70.6)'
+  - id: zi229
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Windsong Crawler among the crabs with the Taming Rod @(51.6,70.6)'
+    it: '**Taming the Beast**: addomestica un Windsong Crawler tra i granchi con la Taming Rod @(51.6,70.6)'
+  - id: zi118
+    k: T
+    en: '**The Missing Scholar** to Fillion Flamebreeze, at his camp north-west of the shore @(52.1,69.4)'
+    it: '**The Missing Scholar** a Fillion Flamebreeze, al suo campo a nord-ovest della riva @(52.1,69.4)'
+  - id: zi119
+    k: A
+    en: the last **The Missing Scholar** from Fillion Flamebreeze
+    it: l'ultima **The Missing Scholar** da Fillion Flamebreeze
+  - id: zi120
+    k: D
+    en: '**The Missing Scholar**: the Shriekling Matriarch''s Head, from the nest just west of the camp, below ground'
+    it: '**The Missing Scholar**: la Shriekling Matriarch''s Head, dal nido appena a ovest del campo, sottoterra'
+  - id: zi121
+    k: T
+    en: '**Blood Tithe** to Aamelia Windfield, at the farm in the south-west lowlands @(46.7,81.9)'
+    it: '**Blood Tithe** ad Aamelia Windfield, alla fattoria nelle lowlands a sud-ovest @(46.7,81.9)'
+  - id: zi122
+    k: A
+    en: '**Make Yourself Useful**, **Flutterfly Dust** and **Ornery Ornery Galestriders** from Aamelia Windfield'
+    it: '**Make Yourself Useful**, **Flutterfly Dust** e **Ornery Ornery Galestriders** da Aamelia Windfield'
+  - id: zi123
+    k: A
+    en: '**What Is My Purpose?** from the Malfunctioning Cyclone Construct, in the field north-east of the farm @(48.9,78.2)'
+    it: '**What Is My Purpose?** dal Malfunctioning Cyclone Construct, nel campo a nord-est della fattoria @(48.9,78.2)'
+  - id: zi124
+    k: D
+    en: '**Make Yourself Useful**, **Flutterfly Dust** and **Ornery Ornery Galestriders**: Ripe Stormapples and Hungry Bandits in the orchard, Flutterfly Dust in the fields north-east of it, Galestrider Tenderloin all around'
+    it: '**Make Yourself Useful**, **Flutterfly Dust** e **Ornery Ornery Galestriders**: Ripe Stormapple e Hungry Bandit nel frutteto, Flutterfly Dust nei campi a nord-est, Galestrider Tenderloin tutto intorno'
+  - id: zi125
+    k: T
+    en: '**Make Yourself Useful**, **Ornery Ornery Galestriders**, **Flutterfly Dust** and **What Is My Purpose?** to Aamelia Windfield'
+    it: '**Make Yourself Useful**, **Ornery Ornery Galestriders**, **Flutterfly Dust** e **What Is My Purpose?** ad Aamelia Windfield'
+  - id: zi126
+    k: A
+    en: '**The Hills Have Eyes** from Aamelia Windfield'
+    it: '**The Hills Have Eyes** da Aamelia Windfield'
+  - id: zi127
+    k: D
+    en: '**The Hills Have Eyes**: Blood-Stained Bandit Masks from the Bandit Highwaymen in the hills north of the farm'
+    it: '**The Hills Have Eyes**: Blood-Stained Bandit Mask dai Bandit Highwayman sulle colline a nord della fattoria'
+  - id: zi128
+    k: T
+    en: '**The Hills Have Eyes** to Aamelia Windfield'
+    it: '**The Hills Have Eyes** ad Aamelia Windfield'
+  - id: zi129
+    k: A
+    en: '**Standing Our Ground** from Aamelia Windfield'
+    it: '**Standing Our Ground** da Aamelia Windfield'
+  - id: zi130
+    k: D
+    en: '**Standing Our Ground**: tell her you''re ready and kill Ferauu the Bludgeon'
+    it: '**Standing Our Ground**: dille che sei pronto e uccidi Ferauu the Bludgeon'
+  - id: zi131
+    k: T
+    en: '**Standing Our Ground** to Aamelia Windfield'
+    it: '**Standing Our Ground** ad Aamelia Windfield'
+  - id: zi132
+    k: A
+    en: '**Deliver the News** from Aamelia Windfield'
+    it: '**Deliver the News** da Aamelia Windfield'
+  - id: zi133
+    k: T
+    en: '**Deliver the News** to Alvarion Windfield, in Valanaar'
+    it: '**Deliver the News** ad Alvarion Windfield, a Valanaar'
+  - id: zi134
+    k: T
+    en: '**Crab Season** to Nyalah Brightfire'
+    it: '**Crab Season** a Nyalah Brightfire'
+  - id: zi230
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Quel''ana Quickgale @(59.6,72.6)'
+    it: '**Taming the Beast** a Quel''ana Quickgale @(59.6,72.6)'
+  - id: zi231
+    k: A
+    class: [hunter]
+    en: the next **Taming the Beast** from Quel'ana Quickgale
+    it: la **Taming the Beast** successiva da Quel'ana Quickgale
+  - id: zi232
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame an Ornery Galestrider in the fields just north of her'
+    it: '**Taming the Beast**: addomestica un Ornery Galestrider nei campi appena a nord di lei'
+  - id: zi233
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Quel''ana Quickgale'
+    it: '**Taming the Beast** a Quel''ana Quickgale'
+  - id: zi234
+    k: A
+    class: [hunter]
+    en: the last **Taming the Beast** from Quel'ana Quickgale
+    it: l'ultima **Taming the Beast** da Quel'ana Quickgale
+  - id: zi235
+    k: D
+    class: [hunter]
+    en: '**Taming the Beast**: tame a Vuldren Alpha in the same fields'
+    it: '**Taming the Beast**: addomestica un Vuldren Alpha negli stessi campi'
+  - id: zi236
+    k: T
+    class: [hunter]
+    en: '**Taming the Beast** to Quel''ana Quickgale: you learn Tame Beast, Call Pet, Feed Pet and Revive Pet'
+    it: '**Taming the Beast** a Quel''ana Quickgale: impari Tame Beast, Call Pet, Feed Pet e Revive Pet'
+  - id: zi237
+    k: A
+    class: [hunter]
+    en: '**Training the Beast** from Quel''ana Quickgale'
+    it: '**Training the Beast** da Quel''ana Quickgale'
+  - id: zi238
+    k: T
+    class: [hunter]
+    en: '**Training the Beast** to Quel''dora Quickgale, beside her @(59.7,72.8): you learn Beast Training'
+    it: '**Training the Beast** a Quel''dora Quickgale, accanto a lei @(59.7,72.8): impari Beast Training'
+  - k: N
+    class: [hunter]
+    en: 'Now tame your own pet: a beast of your level from the fields around Valanaar. You keep it when the quests are done.'
+    it: 'Ora addomestica il tuo pet: una bestia del tuo livello nei campi intorno a Valanaar. Resta con te finite le quest.'
+  - id: zi135
+    k: T
+    en: '**The Missing Scholar** to Fillion Flamebreeze, now in Valanaar @(66.2,79.9)'
+    it: '**The Missing Scholar** a Fillion Flamebreeze, ora a Valanaar @(66.2,79.9)'
+  - id: zi136
+    k: A
+    en: '**Fillion''s Mission** from Fillion Flamebreeze'
+    it: '**Fillion''s Mission** da Fillion Flamebreeze'
+  - id: zi137
+    k: T
+    en: '**Fillion''s Mission** to Elaadrin Evengale'
+    it: '**Fillion''s Mission** a Elaadrin Evengale'
+  - id: zi138
+    k: A
+    en: '**Catching Wind** from Elaadrin Evengale'
+    it: '**Catching Wind** da Elaadrin Evengale'
+- title: {en: 4 · The watchtower and the turncoat (11–12), it: 4 · La torre di guardia e il traditore (11–12)}
+  steps:
+  - id: zi139
+    k: D
+    en: '**Catching Wind**: the Windstone Formations on the rise west of Fillion''s old camp'
+    it: '**Catching Wind**: le Windstone Formation sull''altura a ovest del vecchio campo di Fillion'
+  - id: zi255
+    k: D
+    class: [mage]
+    en: '**Boughs in the Wind**: the Wind-Infused Bough lies on the ground by the Windstone Formations, in one of two spots; it doesn''t sparkle @(48.4,68.2)'
+    it: '**Boughs in the Wind**: il Wind-Infused Bough è a terra vicino alle Windstone Formations, in uno di due punti; non brilla @(48.4,68.2)'
+  - id: zi140
+    k: T
+    en: '**Catching Wind** to Elaadrin Evengale'
+    it: '**Catching Wind** a Elaadrin Evengale'
+  - id: zi256
+    k: T
+    class: [mage]
+    en: '**Boughs in the Wind** to Belann Windwood @(62.9,77.4): you get the Windbough Wand'
+    it: '**Boughs in the Wind** a Belann Windwood @(62.9,77.4): ricevi la Windbough Wand'
+  - id: zi141
+    k: A
+    en: '**Avenged Tenfold** and **In Service of Zephras** from Elaadrin Evengale'
+    it: '**Avenged Tenfold** e **In Service of Zephras** da Elaadrin Evengale'
+  - id: zi142
+    k: T
+    en: '**In Service of Zephras** to Valennia Stormfist, upstairs'
+    it: '**In Service of Zephras** a Valennia Stormfist, al piano di sopra'
+  - id: zi143
+    k: A
+    en: '**Tower Defense** from Valennia Stormfist'
+    it: '**Tower Defense** da Valennia Stormfist'
+  - id: zi144
+    k: T
+    en: '**Tower Defense** to Yorana Windyreed, at the watchtower north of Valanaar @(69.6,67.1)'
+    it: '**Tower Defense** a Yorana Windyreed, alla torre di guardia a nord di Valanaar @(69.6,67.1)'
+  - id: zi145
+    k: A
+    en: '**Disrupting Logistics** and **Breaking the Breaker** from Yorana Windyreed'
+    it: '**Disrupting Logistics** e **Breaking the Breaker** da Yorana Windyreed'
+  - id: zi267
+    k: T
+    class: [druid]
+    en: '**The Great Ursera Spirit** to Urs''endris, by the falls just north of the watchtower @(69.8,61.7)'
+    it: '**The Great Ursera Spirit** a Urs''endris, vicino alle cascate appena a nord della torre di guardia @(69.8,61.7)'
+  - id: zi268
+    k: A
+    class: [druid]
+    en: '**Strength and Mercy** from Urs''endris: Ur''endra prowls the highlands south-west of the Dead Cultist, on your way there'
+    it: '**Strength and Mercy** da Urs''endris: Ur''endra si aggira sugli altopiani a sud-ovest del Dead Cultist, sulla tua strada'
+  - id: zi146
+    k: D
+    en: '**Disrupting Logistics**, **Breaking the Breaker** and **Avenged Tenfold**: Al''Aketh Healers and Brawlers in the camp just west of the tower, Commander Belguilos at its north end, and the Windstone Charms they drop @(65.4,68.4)'
+    it: '**Disrupting Logistics**, **Breaking the Breaker** e **Avenged Tenfold**: Al''Aketh Healer e Brawler nel campo appena a ovest della torre, Commander Belguilos all''estremità nord, e i Windstone Charm che lasciano @(65.4,68.4)'
+  - id: zi147
+    k: T
+    en: '**Disrupting Logistics** and **Breaking the Breaker** to Yorana Windyreed'
+    it: '**Disrupting Logistics** e **Breaking the Breaker** a Yorana Windyreed'
+  - id: zi148
+    k: A
+    en: '**Return to Valanaar** from Yorana Windyreed'
+    it: '**Return to Valanaar** da Yorana Windyreed'
+  - id: zi149
+    k: T
+    en: '**Avenged Tenfold** to Elaadrin Evengale'
+    it: '**Avenged Tenfold** a Elaadrin Evengale'
+  - id: zi150
+    k: T
+    en: '**Return to Valanaar** to Valennia Stormfist'
+    it: '**Return to Valanaar** a Valennia Stormfist'
+  - id: zi151
+    k: A
+    en: '**The High Elder''s Request** from Valennia Stormfist'
+    it: '**The High Elder''s Request** da Valennia Stormfist'
+  - id: zi152
+    k: T
+    en: '**The High Elder''s Request** to Talaanis Shadowsong, upstairs'
+    it: '**The High Elder''s Request** a Talaanis Shadowsong, al piano di sopra'
+  - id: zi153
+    k: A
+    en: '**The Turncoat** from Talaanis Shadowsong'
+    it: '**The Turncoat** da Talaanis Shadowsong'
+  - id: zi154
+    k: T
+    en: '**The Turncoat** at the Dead Cultist, north-west along the road past Fendaal Windstone @(56.2,59.0)'
+    it: '**The Turncoat** al Dead Cultist, a nord-ovest lungo la strada oltre Fendaal Windstone @(56.2,59.0)'
+  - id: zi269
+    k: D
+    class: [druid]
+    en: '**Strength and Mercy**: defeat Ur''endra in the highlands south-west of the Dead Cultist @(55.2,68.1)'
+    it: '**Strength and Mercy**: sconfiggi Ur''endra sugli altopiani a sud-ovest del Dead Cultist @(55.2,68.1)'
+  - id: zi155
+    k: A
+    en: '**Unfortunate News** from the Dead Cultist'
+    it: '**Unfortunate News** dal Dead Cultist'
+  - id: zi156
+    k: T
+    en: '**Unfortunate News** to Talaanis Shadowsong'
+    it: '**Unfortunate News** a Talaanis Shadowsong'
+  - id: zi157
+    k: A
+    en: '**The Cult''s True Plans** from Talaanis Shadowsong'
+    it: '**The Cult''s True Plans** da Talaanis Shadowsong'
+  - id: zi158
+    k: D
+    en: '**The Cult''s True Plans**: listen to her'
+    it: '**The Cult''s True Plans**: ascoltala'
+  - id: zi159
+    k: T
+    en: '**The Cult''s True Plans** to Talaanis Shadowsong'
+    it: '**The Cult''s True Plans** a Talaanis Shadowsong'
+  - id: zi160
+    k: A
+    en: '**Desperate Times** from Talaanis Shadowsong'
+    it: '**Desperate Times** da Talaanis Shadowsong'
+  - id: zi161
+    k: D
+    en: '**Desperate Times**: talk to Valennia Stormfist, to Ayessa Dawnsinger of the Horde (her name is red, but she talks to you) and to Elaadrin Evengale @(59.2,79.7)'
+    it: '**Desperate Times**: parla con Valennia Stormfist, con Ayessa Dawnsinger dell''Horde (il suo nome è rosso, ma ti parla lo stesso) e con Elaadrin Evengale @(59.2,79.7)'
+  - id: zi162
+    k: T
+    en: '**Desperate Times** to Valennia Stormfist'
+    it: '**Desperate Times** a Valennia Stormfist'
+  - id: zi270
+    k: T
+    class: [druid]
+    en: '**Strength and Mercy** to Urs''endris, by the falls north of the watchtower @(69.8,61.7): you learn Bear Form'
+    it: '**Strength and Mercy** a Urs''endris, vicino alle cascate a nord della torre di guardia @(69.8,61.7): impari Bear Form'
+  - id: zi163
+    k: A
+    en: '**Prepare for Battle** from Valennia Stormfist'
+    it: '**Prepare for Battle** da Valennia Stormfist'
+  - id: zi164
+    k: TR
+    class: [rogue]
+    en: Kick, Parry and Backstab (Rank 2) at 12 from Eltheen Nightbreeze
+    it: Kick, Parry e Backstab (Rank 2) al 12 da Eltheen Nightbreeze
+  - id: zi271
+    k: TR
+    class: [druid]
+    en: Enrage, Regrowth and Revive at level 12 from Lotheluum Starbreeze
+    it: Enrage, Regrowth and Revive al livello 12 da Lotheluum Starbreeze
+  - id: zi257
+    k: TR
+    class: [mage]
+    en: Dampen Magic and Slow Fall at level 12 from Anathamaas Aetherwind
+    it: Dampen Magic and Slow Fall al livello 12 da Anathamaas Aetherwind
+  - id: zi239
+    k: TR
+    class: [warrior]
+    en: Overpower, Shield Bash and Battle Shout (Rank 2) at level 12 from Seena Skybreaker
+    it: Overpower, Shield Bash and Battle Shout (Rank 2) al livello 12 da Seena Skybreaker
+  - id: zi240
+    k: TR
+    class: [hunter]
+    en: Distracting Shot, Mend Pet, Wing Clip and Arcane Shot (Rank 2) at level 12 from Quel'ana Quickgale
+    it: Distracting Shot, Mend Pet, Wing Clip and Arcane Shot (Rank 2) al livello 12 da Quel'ana Quickgale
+  - id: zi165
+    k: D
+    en: '**Prepare for Battle**: meet Valennia at the gate @(61.2,71.0)'
+    it: '**Prepare for Battle**: raggiungi Valennia alla porta @(61.2,71.0)'
+  - id: zi166
+    k: T
+    en: '**Prepare for Battle** to Valennia Stormfist'
+    it: '**Prepare for Battle** a Valennia Stormfist'
+  - id: zi167
+    k: A
+    en: '**Making Our Move** from Valennia Stormfist'
+    it: '**Making Our Move** da Valennia Stormfist'
+- title:
+    en: 5 · Shadowgale Forest and the Shrine of Akir (12–13)
+    it: 5 · Shadowgale Forest e lo Shrine of Akir (12–13)
+    _flow: false
+  steps:
+  - id: zi168
+    k: T
+    en: '**Unnerving Silence** to Elegael Thornpaw, in the east of Shadowgale Forest @(61.7,39.2)'
+    it: '**Unnerving Silence** a Elegael Thornpaw, nella parte est di Shadowgale Forest @(61.7,39.2)'
+  - id: zi169
+    k: A
+    en: '**Tears of the Lady**, **Feathers for Binding** and **Unwanted and Unworthy** from Elegael Thornpaw'
+    it: '**Tears of the Lady**, **Feathers for Binding** e **Unwanted and Unworthy** da Elegael Thornpaw'
+  - id: zi170
+    k: D
+    en: '**Tears of the Lady**, **Unwanted and Unworthy**, **Feathers for Binding** and **Unwelcome Visitors**: the Lady''s Tear Moss along the stream west of her, the Bloody Heirloom from the Stormchasers and Footsoldiers just north of her, and the feathers and talons from the Shrieklings west of her'
+    it: '**Tears of the Lady**, **Unwanted and Unworthy**, **Feathers for Binding** e **Unwelcome Visitors**: la Lady''s Tear Moss lungo il ruscello a ovest di lei, il Bloody Heirloom dagli Stormchaser e Footsoldier appena a nord, e piume e artigli dagli Shriekling a ovest'
+  - id: zi171
+    k: T
+    en: '**Tears of the Lady**, **Unwanted and Unworthy** and **Feathers for Binding** to Elegael Thornpaw'
+    it: '**Tears of the Lady**, **Unwanted and Unworthy** e **Feathers for Binding** a Elegael Thornpaw'
+  - id: zi172
+    k: A
+    en: '**The Ties That Bind** and **The Wounds of Betrayal** from Elegael Thornpaw'
+    it: '**The Ties That Bind** e **The Wounds of Betrayal** da Elegael Thornpaw'
+  - id: zi173
+    k: A
+    en: '**Mercy Falls on Deaf Ears** from Vayn Moongaze, north-east of Elegael @(63.8,35.9)'
+    it: '**Mercy Falls on Deaf Ears** da Vayn Moongaze, a nord-est di Elegael @(63.8,35.9)'
+  - id: zi174
+    k: D
+    en: '**The Ties That Bind**: Commander Haalien''s head, east of Vayn''s camp. He can also drop a Ripped Missive: take its quest if he does.'
+    it: '**The Ties That Bind**: la testa di Commander Haalien, a est del campo di Vayn. Può lasciare anche un Ripped Missive: se lo lascia, prendi la sua quest.'
+  - id: zi175
+    k: D
+    en: '**The Wounds of Betrayal**: in the Nightfang Den heal 7 injured druids, then find Jorel Windsinger'
+    it: '**The Wounds of Betrayal**: nella Nightfang Den cura 7 druidi feriti, poi trova Jorel Windsinger'
+  - id: zi176
+    k: D
+    en: '**Mercy Falls on Deaf Ears**: Al''Aketh Cultist''s Ears from the Stormchasers and Footsoldiers around Vayn''s camp @(63.7,37.1)'
+    it: '**Mercy Falls on Deaf Ears**: Al''Aketh Cultist''s Ear dagli Stormchaser e Footsoldier intorno al campo di Vayn @(63.7,37.1)'
+  - id: zi177
+    k: T
+    en: '**Mercy Falls on Deaf Ears** to Vayn Moongaze'
+    it: '**Mercy Falls on Deaf Ears** a Vayn Moongaze'
+  - id: zi178
+    k: T
+    en: '**The Ties That Bind**, **The Wounds of Betrayal** and **Ripped Missive** to Elegael Thornpaw. Ripped Missive only if Haalien dropped it.'
+    it: '**The Ties That Bind**, **The Wounds of Betrayal** e **Ripped Missive** a Elegael Thornpaw. Ripped Missive solo se Haalien l''ha lasciato.'
+  - id: zi179
+    k: A
+    en: '**The Strange Hermit** from the Strange Hermit, west of Elegael @(54.0,38.9)'
+    it: '**The Strange Hermit** dallo Strange Hermit, a ovest di Elegael @(54.0,38.9)'
+  - id: zi180
+    k: D
+    en: '**The Strange Hermit**: talk to him'
+    it: '**The Strange Hermit**: parla con lui'
+  - id: zi181
+    k: T
+    en: '**The Strange Hermit** to the Strange Hermit'
+    it: '**The Strange Hermit** allo Strange Hermit'
+  - id: zi182
+    k: A
+    en: '**The Forest''s Bounty** and **Free the Hollows** from the Strange Hermit'
+    it: '**The Forest''s Bounty** e **Free the Hollows** dallo Strange Hermit'
+  - id: zi183
+    k: D
+    en: '**The Forest''s Bounty**, **Free the Hollows**, **Aid For The Refugees** and **The Fate of a Loved One**: the Zephyrseed Cones in the woods between his hut and Elegael, the Wind Hollows around the refugees'' camp north of them, the Abandoned Belongings between the tents and Resaan''s Heirloom at the camp''s north end'
+    it: '**The Forest''s Bounty**, **Free the Hollows**, **Aid For The Refugees** e **The Fate of a Loved One**: le Zephyrseed Cone nel bosco tra la sua capanna ed Elegael, i Wind Hollow intorno al campo dei profughi a nord, gli Abandoned Belongings tra le tende e il Resaan''s Heirloom all''estremità nord del campo'
+  - id: zi184
+    k: T
+    en: '**The Forest''s Bounty** and **Free the Hollows** to the Strange Hermit'
+    it: '**The Forest''s Bounty** e **Free the Hollows** allo Strange Hermit'
+  - id: zi185
+    k: D
+    en: '**Making Our Move**: Al''Aketh Guardians, Spiritcallers and Blademasters on the approach to the Shrine of Akir @(63.5,51.0)'
+    it: '**Making Our Move**: Al''Aketh Guardian, Spiritcaller e Blademaster sulla salita allo Shrine of Akir @(63.5,51.0)'
+  - id: zi241
+    k: D
+    class: [warrior]
+    en: '**The Skybreaker Bulwark**: defeat Zaal Stormshield, west of the shrine''s approach, for the Bulwark @(56.6,50.4)'
+    it: '**The Skybreaker Bulwark**: sconfiggi Zaal Stormshield, a ovest dell''accesso allo shrine, per lo Skybreaker Bulwark @(56.6,50.4)'
+  - id: zi186
+    k: D
+    en: '**Making Our Move**: talk to Hyusaa Quickbreeze at the shrine''s door @(63.8,50.5)'
+    it: '**Making Our Move**: parla con Hyusaa Quickbreeze alla porta del santuario @(63.8,50.5)'
+  - id: zi187
+    k: T
+    en: '**Making Our Move** to Hyusaa Quickbreeze'
+    it: '**Making Our Move** a Hyusaa Quickbreeze'
+  - id: zi188
+    k: A
+    en: '**The Inner Sanctum** from Hyusaa Quickbreeze'
+    it: '**The Inner Sanctum** da Hyusaa Quickbreeze'
+  - id: zi189
+    k: T
+    en: '**The Inner Sanctum** to Valennia Stormfist, upstairs in the sanctum @(65.2,50.4)'
+    it: '**The Inner Sanctum** a Valennia Stormfist, al piano di sopra nel sancta sanctorum @(65.2,50.4)'
+  - id: zi190
+    k: A
+    en: '**Confront Lorthuna** from Valennia Stormfist'
+    it: '**Confront Lorthuna** da Valennia Stormfist'
+  - id: zi191
+    k: D
+    en: '**Confront Lorthuna**: take the Portal to Rohashi Spires beside Valennia, cross the heights east and defeat Lorthuna. The Portal to Valanaar beside her takes you back. @(74.3,53.7)'
+    it: '**Confront Lorthuna**: prendi il Portal to Rohashi Spires accanto a Valennia, attraversa le alture verso est e sconfiggi Lorthuna. Il Portal to Valanaar accanto a lei ti riporta indietro. @(74.3,53.7)'
+- title: {en: 6 · Leaving the isle (13), it: 6 · Si lascia l'isola (13)}
+  steps:
+  - id: zi192
+    k: T
+    en: '**Confront Lorthuna** to Elaadrin Evengale, where the portal sets you down @(66.6,79.9)'
+    it: '**Confront Lorthuna** a Elaadrin Evengale, dove ti lascia il portale @(66.6,79.9)'
+  - id: zi193
+    k: A
+    en: '**The Fate of Zephras** from Elaadrin Evengale'
+    it: '**The Fate of Zephras** da Elaadrin Evengale'
+  - id: zi194
+    k: T
+    en: '**Unwelcome Visitors** to Iaadaria Bitterwind'
+    it: '**Unwelcome Visitors** a Iaadaria Bitterwind'
+  - id: zi195
+    k: D
+    en: '**The Fate of Zephras**: talk to Talaanis Shadowsong, upstairs'
+    it: '**The Fate of Zephras**: parla con Talaanis Shadowsong, al piano di sopra'
+  - id: zi196
+    k: T
+    en: '**The Fate of Zephras** to Talaanis Shadowsong'
+    it: '**The Fate of Zephras** a Talaanis Shadowsong'
+  - id: zi242
+    k: T
+    class: [warrior]
+    en: '**The Skybreaker Bulwark** to Seena Skybreaker @(59.9,72.9): you learn Defensive Stance'
+    it: '**The Skybreaker Bulwark** a Seena Skybreaker @(59.9,72.9): impari Defensive Stance'
+  - id: zi197
+    k: A
+    en: '**What Comes Next** from Talaanis Shadowsong'
+    it: '**What Comes Next** da Talaanis Shadowsong'
+  - id: zi198
+    k: T
+    en: '**Aid For The Refugees** and **The Fate of a Loved One** to Ealaane Nimbuswalker'
+    it: '**Aid For The Refugees** e **The Fate of a Loved One** a Ealaane Nimbuswalker'
+  - id: zi199
+    k: T
+    en: '**What Comes Next** to Elaadrin Evengale'
+    it: '**What Comes Next** a Elaadrin Evengale'
+  - id: zi200
+    k: A
+    en: '**The Magical City of Dalaran** from Elaadrin Evengale'
+    it: '**The Magical City of Dalaran** da Elaadrin Evengale'
+  - id: zi201
+    k: G
+    en: take the skycutter from the dock tower just south of Valanaar @(65.8,83.6)
+    it: prendi lo skycutter dalla torre del molo appena a sud di Valanaar @(65.8,83.6)
+  - id: zi202
+    k: T
+    en: '**The Magical City of Dalaran** to Denaaris Stargale, inside by the Skyborne Portal, at the Kirin Tor camp west of Dalaran @(12.3,56.3|Alterac Mountains)'
+    it: '**The Magical City of Dalaran** a Denaaris Stargale, dentro accanto al Skyborne Portal, al campo del Kirin Tor a ovest di Dalaran @(12.3,56.3|Alterac Mountains)'
+  - id: zi203
+    k: A
+    en: '**Welcome to Azeroth** from Denaaris Stargale'
+    it: '**Welcome to Azeroth** da Denaaris Stargale'
+  - id: zi272
+    k: A
+    class: [druid]
+    en: '**Child of Nature** from Alfina Nightgaze, beside Denaaris: Sheldras Moontree in Stormwind takes it @(11.8,56.6|Alterac Mountains)'
+    it: '**Child of Nature** da Alfina Nightgaze, accanto a Denaaris: la prende Sheldras Moontree a Stormwind @(11.8,56.6|Alterac Mountains)'
+  - id: zi204
+    k: G
+    en: take the Skyborne Portal to Stormwind
+    it: prendi il Skyborne Portal per Stormwind
+- title:
+    en: 7 · Stormwind, Ironforge and the road to Loch Modan (13–14)
+    it: 7 · Stormwind, Ironforge e la strada per Loch Modan (13–14)
+    _flow: false
+  steps:
+  - id: zi205
+    k: D
+    en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City)
+    it: impara il flight path di Stormwind da Dungar Longdrink, al Gryphon Roost accanto al Trade District @(71.0,72.5|Stormwind City)
+  - id: zi206
+    k: T
+    en: '**Welcome to Azeroth** to Highlord Bolvar Fordragon, in the throne room of Stormwind Keep @(80.2,38.3|Stormwind City)'
+    it: '**Welcome to Azeroth** a Highlord Bolvar Fordragon, nella sala del trono di Stormwind Keep @(80.2,38.3|Stormwind City)'
+  - id: zi207
+    k: A
+    en: '**Journey to Sentinel Hill** from Highlord Bolvar Fordragon. Keep it: you hand it to Gryan Stoutmantle in *Westfall I*.'
+    it: '**Journey to Sentinel Hill** da Highlord Bolvar Fordragon. Tienila: la consegni a Gryan Stoutmantle in *Westfall I*.'
+  - id: zi208
+    k: TR
+    class: [rogue]
+    en: Expose Armor, Garrote and Sinister Strike (Rank 3) at 14, if you are 14, from Osborne the Night Man in Old Town @(77.4,65.3|Stormwind City)
+    it: Expose Armor, Garrote e Sinister Strike (Rank 3) al 14, se sei al 14, da Osborne the Night Man a Old Town @(77.4,65.3|Stormwind City)
+  - id: zi273
+    k: T
+    class: [druid]
+    en: '**Child of Nature** to Sheldras Moontree @(35.9,67.4|Stormwind City): she teaches you Teleport: Moonglade'
+    it: '**Child of Nature** a Sheldras Moontree @(35.9,67.4|Stormwind City): ti insegna Teleport: Moonglade'
+  - id: zi274
+    k: A
+    class: [druid]
+    en: '**Moonglade** from Sheldras Moontree: Dendrite Starblaze takes it on your Kalimdor trip at the end of *Redridge Mountains I*'
+    it: '**Moonglade** da Sheldras Moontree: la prende Dendrite Starblaze nel viaggio a Kalimdor alla fine di *Redridge Mountains I*'
+  - id: zi275
+    k: TR
+    class: [druid]
+    en: Bash at level 14 from Sheldras Moontree, if you are 14
+    it: Bash al livello 14 da Sheldras Moontree, se sei al 14
+  - id: zi258
+    k: TR
+    class: [mage]
+    en: Arcane Explosion at level 14 from Jennea Cannon, at the top of the Wizard's Sanctum @(49.5,85.8|Stormwind City), if you are 14
+    it: Arcane Explosion al livello 14 da Jennea Cannon, in cima al Wizard's Sanctum @(49.5,85.8|Stormwind City), se sei al 14
+  - id: zi243
+    k: TR
+    class: [warrior]
+    en: Demoralizing Shout, Revenge and Tactical Mastery at level 14 from Wu Shen in Old Town @(80.5,59.9|Stormwind City), if you are 14
+    it: Demoralizing Shout, Revenge and Tactical Mastery al livello 14 da Wu Shen nella Old Town @(80.5,59.9|Stormwind City), se sei al 14
+  - id: zi244
+    k: TR
+    class: [hunter]
+    en: Eagle Eye, Eyes of the Beast and Scare Beast at level 14 from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City), if you are 14
+    it: Eagle Eye, Eyes of the Beast and Scare Beast al livello 14 da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City), se sei al 14
+  - id: zi209
+    k: D
+    class: [rogue]
+    en: 'learn Swords from Woo Ping in the Trade District, 10 silver: a slow sword in the main hand is the leveling weapon of a Combat Rogue @(63.9,69.1|Stormwind City)'
+    it: 'impara Swords da Woo Ping nel Trade District, 10 silver: una spada lenta nella main hand è l''arma di leveling di un Rogue Combat @(63.9,69.1|Stormwind City)'
+  - id: zi210
+    k: G
+    en: take the Deeprun Tram from the Dwarven District to Ironforge
+    it: prendi il Deeprun Tram dal Dwarven District per Ironforge
+  - id: zi211
+    k: D
+    en: learn the Ironforge flight path from Gryth Thurden, in the Great Forge @(55.5,47.7|Ironforge)
+    it: impara il flight path di Ironforge da Gryth Thurden, nella Great Forge @(55.5,47.7|Ironforge)
+  - id: zi212
+    k: G
+    en: leave Ironforge by the front gate and follow the road east through Dun Morogh, past Kharanos and through the South Gate Pass, into Loch Modan
+    it: esci da Ironforge dalla porta principale e segui la strada verso est attraverso Dun Morogh, oltre Kharanos e per il South Gate Pass, fino a Loch Modan

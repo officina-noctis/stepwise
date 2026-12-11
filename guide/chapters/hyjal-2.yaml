@@ -1,0 +1,646 @@
+# hyjal-2: Mount Hyjal II · Elderwild and the Summit
+# Format: guide/README.md
+
+title: Mount Hyjal II · Elderwild and the Summit
+zone: Mount Hyjal
+levels: 57–59
+sections:
+- title:
+    en: 1 · Malorne's Retreat and Barkskin Burrow (57)
+    it: 1 · Malorne's Retreat e Barkskin Burrow (57)
+    _flow: false
+  steps:
+  - id: hk001
+    k: T
+    en: '**The Capricious Corvid** to the Curious Crow, at the southern end of Felblood Scar @(48.3,85.7)'
+    it: '**The Capricious Corvid** al Curious Crow, all''estremità sud di Felblood Scar @(48.3,85.7)'
+  - id: hk002
+    k: A
+    en: '**Heading Up the Mountain** from the Curious Crow. Jereman is in the Cradle of Tranquility, later: keep it.'
+    it: '**Heading Up the Mountain** dal Curious Crow. Jereman è nel Cradle of Tranquility, più avanti: tienila.'
+  - id: hk003
+    k: G
+    en: 'ride west along the southern slopes to Malorne''s Retreat: Fenwick Togglespring, a gnome test pilot, hangs tangled in a tree @(25.3,75.9)'
+    it: 'vai a ovest lungo i pendii a sud fino a Malorne''s Retreat: Fenwick Togglespring, un pilota collaudatore gnomo, è impigliato su un albero @(25.3,75.9)'
+  - id: hk004
+    k: A
+    en: '**Branch Out** from Fenwick Togglespring'
+    it: '**Branch Out** da Fenwick Togglespring'
+  - id: hk005
+    k: D
+    en: '**Branch Out**: the Sturdy Tree Branch, just south of him @(24.9,77.5)'
+    it: '**Branch Out**: lo Sturdy Tree Branch, appena a sud di lui @(24.9,77.5)'
+  - id: hk006
+    k: T
+    en: '**Branch Out** to Fenwick Togglespring'
+    it: '**Branch Out** a Fenwick Togglespring'
+  - id: hk007
+    k: A
+    en: '**Tree Free** from Fenwick Togglespring'
+    it: '**Tree Free** da Fenwick Togglespring'
+  - id: hk008
+    k: D
+    en: '**Tree Free**: break the Tree Branch above his head @(25.3,76.2)'
+    it: '**Tree Free**: spezza il Tree Branch sopra la sua testa @(25.3,76.2)'
+  - id: hk009
+    k: T
+    en: '**Tree Free** to Fenwick Togglespring'
+    it: '**Tree Free** a Fenwick Togglespring'
+  - id: hk010
+    k: A
+    en: '**Supply Drop** from Fenwick Togglespring'
+    it: '**Supply Drop** da Fenwick Togglespring'
+  - id: hk011
+    k: T
+    en: '**Supply Drop** at his Personal Survival Pack, just north of the tree @(25.5,74.6)'
+    it: '**Supply Drop** al suo Personal Survival Pack, appena a nord dell''albero @(25.5,74.6)'
+  - id: hk012
+    k: A
+    en: '**Contents Under Pressure** from the Personal Survival Pack'
+    it: '**Contents Under Pressure** dal Personal Survival Pack'
+  - id: hk013
+    k: T
+    en: '**Contents Under Pressure** at the pack, once its safety lock has discharged (about half a minute)'
+    it: '**Contents Under Pressure** al pack, quando il blocco di sicurezza si è scaricato (circa mezzo minuto)'
+  - id: hk014
+    k: A
+    en: '**Balance Through Strength** from Brerufa, just north of the mouth of Barkskin Burrow, north-west of Fenwick @(20.6,71.7). The Barkskin furbolgs show as hostile but don''t attack.'
+    it: '**Balance Through Strength** da Brerufa, appena a nord dell''ingresso di Barkskin Burrow, a nord-ovest di Fenwick @(20.6,71.7). I furbolg Barkskin risultano ostili ma non attaccano.'
+  - id: hk015
+    k: D
+    en: '**Balance Through Strength**: 9 Deadwood Den Guardians on the slopes north and east of Brerufa @(24.2,69.5)'
+    it: '**Balance Through Strength**: 9 Deadwood Den Guardian sui pendii a nord e a est di Brerufa @(24.2,69.5)'
+  - id: hk016
+    k: T
+    en: '**Balance Through Strength** to Brerufa'
+    it: '**Balance Through Strength** a Brerufa'
+  - id: hk017
+    k: A
+    en: '**Of Friend and Fur** from Brerufa'
+    it: '**Of Friend and Fur** da Brerufa'
+  - id: hk018
+    k: T
+    en: '**Of Friend and Fur** to Osi Mistpaw, at the far end of the burrow @(21.1,80.2)'
+    it: '**Of Friend and Fur** a Osi Mistpaw, in fondo alla tana @(21.1,80.2)'
+  - id: hk019
+    k: A
+    en: '**Sweetpaw Jam** from Osi Mistpaw'
+    it: '**Sweetpaw Jam** da Osi Mistpaw'
+  - id: hk020
+    k: D
+    en: '**Sweetpaw Jam**: 30 Bear Berries on the slopes around the burrow, most of them east of it @(25.2,77.0) and @(22.3,73.7). Grimroot (elite, 60) walks the slopes west of the burrow, around 16–20,58–66.'
+    it: '**Sweetpaw Jam**: 30 Bear Berries sui pendii intorno alla tana, quasi tutte a est @(25.2,77.0) e @(22.3,73.7). Grimroot (elite, 60) cammina sui pendii a ovest della tana, intorno a 16–20,58–66.'
+  - id: hk021
+    k: T
+    en: '**Sweetpaw Jam** to Osi Mistpaw @(21.1,80.2)'
+    it: '**Sweetpaw Jam** a Osi Mistpaw @(21.1,80.2)'
+  - id: hk022
+    k: A
+    en: '**Meet the Elders** from Osi Mistpaw'
+    it: '**Meet the Elders** da Osi Mistpaw'
+  - id: hk023
+    k: D
+    en: '**Meet the Elders**: talk to Elder Pinespeaker @(21.8,79.4) and Elder Mistpaw @(21.8,79.0), at the back of the burrow'
+    it: '**Meet the Elders**: parla con l''Elder Pinespeaker @(21.8,79.4) e l''Elder Mistpaw @(21.8,79.0), in fondo alla tana'
+  - id: hk024
+    k: T
+    en: '**Meet the Elders** to Elder Mistpaw'
+    it: '**Meet the Elders** all''Elder Mistpaw'
+  - id: hk025
+    k: A
+    en: '**Deal Dread to Deadwood** from Elder Mistpaw. You come back here for it later: keep it.'
+    it: '**Deal Dread to Deadwood** dall''Elder Mistpaw. Torni qui più avanti per farla: tienila.'
+  - id: hk026
+    k: A
+    en: '**Barkbound Blessings** from Suma Mossmane, beside Osi @(20.8,79.8)'
+    it: '**Barkbound Blessings** da Suma Mossmane, accanto a Osi @(20.8,79.8)'
+  - id: hk027
+    k: A
+    en: '**Windswept Wards** from Thobon Sapclaw, a little north-west @(18.5,78.6)'
+    it: '**Windswept Wards** da Thobon Sapclaw, poco a nord-ovest @(18.5,78.6)'
+- title: {en: 2 · Elderwild and Mourning's Rest (58), it: 2 · Elderwild e Mourning's Rest (58)}
+  steps:
+  - id: hk028
+    k: G
+    en: ride north up the valley to Elderwild, where the Alliance and Horde outposts stand side by side @(15.7,54.7)
+    it: risali la valle a nord fino a Elderwild, dove gli avamposti Alliance e Horde stanno fianco a fianco @(15.7,54.7)
+  - id: hk029
+    k: T
+    en: '**The Western Post** to Sefira Everbright @(15.7,54.7)'
+    it: '**The Western Post** a Sefira Everbright @(15.7,54.7)'
+  - id: hk030
+    k: A
+    en: '**Blight No More** from Sefira Everbright'
+    it: '**Blight No More** da Sefira Everbright'
+  - id: hk031
+    k: A
+    en: '**Final Death** from Sefira Everbright, only if you''ll be 58 by Mourning''s Rest'
+    it: '**Final Death** da Sefira Everbright, solo se sarai 58 a Mourning''s Rest'
+  - id: hk032
+    k: A
+    en: '**Feathers in Flight** from Hnaz Blunderflame @(15.6,50.0)'
+    it: '**Feathers in Flight** da Hnaz Blunderflame @(15.6,50.0)'
+  - id: hk033
+    k: D
+    en: '**Barkbound Blessings**: 12 Moonveil Moss around Elderwild, by the outposts and on the slopes north of them @(14.3,46.5) and @(13.1,55.0)'
+    it: '**Barkbound Blessings**: 12 Moonveil Moss intorno a Elderwild, vicino agli avamposti e sui pendii a nord @(14.3,46.5) e @(13.1,55.0)'
+  - id: hk034
+    k: A
+    en: '**Eyes of the Watchers** from Eluneth, on the slope above Mourning''s Rest, south-east of Elderwild @(18.8,62.0)'
+    it: '**Eyes of the Watchers** da Eluneth, sul pendio sopra Mourning''s Rest, a sud-est di Elderwild @(18.8,62.0)'
+  - id: hk035
+    k: D
+    en: '**Feathers in Flight**: 9 Hyjal Owl Feathers from the Hyjal Owls on the slopes between Eluneth and Barkskin Burrow @(19.6,67.4). Grimroot walks beside Eluneth: he leaves you alone unless you hit him.'
+    it: '**Feathers in Flight**: 9 Hyjal Owl Feather dagli Hyjal Owl sui pendii tra Eluneth e Barkskin Burrow @(19.6,67.4). Grimroot cammina accanto a Eluneth: ti lascia stare se non lo colpisci.'
+  - id: hk036
+    k: A
+    en: '**Disturbed Grave** from the Unmarked Grave, at the northern end of Mourning''s Rest @(22.5,48.7)'
+    it: '**Disturbed Grave** dall''Unmarked Grave, all''estremità nord di Mourning''s Rest @(22.5,48.7)'
+  - id: hk037
+    k: D
+    en: '**Blight No More**: 3 Forgotten Soldiers and 12 Fleshflay Raveners in the ruins of Mourning''s Rest, east of Elderwild @(23.4,54.0). Death Wailers (rare elite, 61) drift overhead: keep out of their way.'
+    it: '**Blight No More**: 3 Forgotten Soldier e 12 Fleshflay Ravener tra le rovine di Mourning''s Rest, a est di Elderwild @(23.4,54.0). I Death Wailer (rare elite, 61) fluttuano sopra: stagli lontano.'
+  - id: hk038
+    k: D
+    en: '**Eyes of the Watchers**: 8 Watcher''s Eyes from the Scourge of Mourning''s Rest @(25.3,52.4)'
+    it: '**Eyes of the Watchers**: 8 Watcher''s Eye dallo Scourge di Mourning''s Rest @(25.3,52.4)'
+  - id: hk039
+    k: D
+    en: '**Disturbed Grave**: the Ring of the Fallen Soldier from the Fleshflay Raveners around the grave @(23.4,49.7)'
+    it: '**Disturbed Grave**: il Ring of the Fallen Soldier dai Fleshflay Ravener intorno alla tomba @(23.4,49.7)'
+  - id: hk040
+    k: D
+    en: '**Final Death**: burn the bone pile at the south-eastern end of Mourning''s Rest with the Survivor''s Torch, then kill the Scourge Reanimator (59–60) that answers for its amulet @(28.0,57.7). Only at 58, last, with the ruins around it cleared.'
+    it: '**Final Death**: brucia il mucchio di ossa all''estremità sud-est di Mourning''s Rest con la Survivor''s Torch, poi uccidi lo Scourge Reanimator (59–60) che risponde, per il suo amuleto @(28.0,57.7). Solo al 58, per ultima, con le rovine intorno già ripulite.'
+  - id: hk041
+    k: T
+    en: '**Eyes of the Watchers** to Eluneth @(18.8,62.0)'
+    it: '**Eyes of the Watchers** a Eluneth @(18.8,62.0)'
+  - id: hk042
+    k: A
+    en: '**Anywhere But Here** from the ghostly Veteran of the Third War, who wanders Mourning''s Rest from its western edge to about 25,51 @(20.4,59.4)'
+    it: '**Anywhere But Here** dal Veteran of the Third War, uno spettro che vaga per Mourning''s Rest dal bordo ovest fino a circa 25,51 @(20.4,59.4)'
+  - id: hk043
+    k: G
+    en: ride west to the Alliance outpost at Elderwild
+    it: torna a ovest all'avamposto Alliance di Elderwild
+  - id: hk044
+    k: T
+    en: '**Feathers in Flight** to Hnaz Blunderflame @(15.6,50.0)'
+    it: '**Feathers in Flight** a Hnaz Blunderflame @(15.6,50.0)'
+  - id: hk045
+    k: T
+    en: '**Blight No More** and **Disturbed Grave** to Sefira Everbright @(15.7,54.7)'
+    it: '**Blight No More** e **Disturbed Grave** a Sefira Everbright @(15.7,54.7)'
+  - id: hk046
+    k: A
+    en: '**More Work?** from Sefira Everbright'
+    it: '**More Work?** da Sefira Everbright'
+  - id: hk047
+    k: T
+    en: '**Final Death** to Sefira Everbright, if you did it'
+    it: '**Final Death** a Sefira Everbright, se l''hai fatta'
+  - id: hk048
+    k: A
+    en: '**To the Summit of Eternity** from Sefira Everbright, if you handed in Final Death. It goes to Thisalee Crow at the Summit: keep it.'
+    it: '**To the Summit of Eternity** da Sefira Everbright, se hai consegnato Final Death. Va a Thisalee Crow al Summit: tienila.'
+  - id: hk049
+    k: D
+    en: '**More Work?**: talk to the peasant just north of Sefira @(15.1,51.5)'
+    it: '**More Work?**: parla con il contadino appena a nord di Sefira @(15.1,51.5)'
+  - id: hk050
+    k: T
+    en: '**More Work?** to Daythor Brellan, between them @(15.6,52.1)'
+    it: '**More Work?** a Daythor Brellan, tra i due @(15.6,52.1)'
+  - id: hk051
+    k: A
+    en: '**More of the Same** from Daythor Brellan'
+    it: '**More of the Same** da Daythor Brellan'
+  - id: hk052
+    k: T
+    en: '**More of the Same** to Sefira Everbright'
+    it: '**More of the Same** a Sefira Everbright'
+  - id: hk053
+    k: A
+    en: '**Belle''s Ring** from Sefira Everbright'
+    it: '**Belle''s Ring** da Sefira Everbright'
+  - id: hk054
+    k: T
+    en: '**Belle''s Ring** to Daythor Brellan'
+    it: '**Belle''s Ring** a Daythor Brellan'
+  - k: N
+    en: 'Daythor then offers the second Belle''s Ring, for Michelle Belle in Goldshire: take it only if you''ll pass by.'
+    it: 'Daythor poi offre il secondo Belle''s Ring, per Michelle Belle a Goldshire: prendilo solo se ci passerai.'
+  - id: hk055
+    k: T
+    en: '**Anywhere But Here** at the Embroidered Scabbard, at the overlook west of Elderwild @(8.8,46.5)'
+    it: '**Anywhere But Here** all''Embroidered Scabbard, sul belvedere a ovest di Elderwild @(8.8,46.5)'
+  - id: hk056
+    k: A
+    en: '**Battle Recall** from the Embroidered Scabbard'
+    it: '**Battle Recall** dall''Embroidered Scabbard'
+  - id: hk057
+    k: D
+    en: '**Battle Recall**: use the scabbard; the veteran''s spirit appears: talk to him'
+    it: '**Battle Recall**: usa il fodero; appare lo spirito del veterano: parlagli'
+  - id: hk058
+    k: T
+    en: '**Battle Recall** to the Veteran of the Third War'
+    it: '**Battle Recall** al Veteran of the Third War'
+- title: {en: 3 · The Cradle of Tranquility (58), it: 3 · Il Cradle of Tranquility (58)}
+  steps:
+  - id: hk059
+    k: G
+    en: ride east past Mourning's Rest into the Cradle of Tranquility
+    it: vai a est oltre Mourning's Rest fino al Cradle of Tranquility
+  - id: hk060
+    k: A
+    en: '**Kits and Cats** from Shalla''kal, the great cat by the path @(31.3,50.3)'
+    it: '**Kits and Cats** da Shalla''kal, il grande felino accanto al sentiero @(31.3,50.3)'
+  - id: hk061
+    k: A
+    en: '**Sacred Refreshment** from Galvinquam Leafsyre, in the ruins just south of her @(32.9,54.4)'
+    it: '**Sacred Refreshment** da Galvinquam Leafsyre, tra le rovine appena a sud di lei @(32.9,54.4)'
+  - id: hk062
+    k: A
+    en: '**Past Wing and Claw** from Lisbael Highfeather, east across the Cradle @(42.1,52.1). It goes to Phoebe Highfeather at the Shrine of Aviana: keep it.'
+    it: '**Past Wing and Claw** da Lisbael Highfeather, a est attraverso il Cradle @(42.1,52.1). Va a Phoebe Highfeather allo Shrine of Aviana: tienila.'
+  - id: hk063
+    k: T
+    en: '**Heading Up the Mountain** to Jereman, the crow wild god: touch the crow effigy on the old bridge north over the Cradle and he appears @(41.3,45.3)'
+    it: '**Heading Up the Mountain** a Jereman, il dio selvaggio corvo: tocca l''effigie del corvo sul vecchio ponte a nord sopra il Cradle e appare @(41.3,45.3)'
+  - id: hk064
+    k: A
+    en: '**The Balance of Life and Death** and **Violent Venison** from Jereman'
+    it: '**The Balance of Life and Death** e **Violent Venison** da Jereman'
+  - id: hk065
+    k: D
+    en: '**Sacred Refreshment**: fill the gourd at the falls @(41.6,44.6)'
+    it: '**Sacred Refreshment**: riempi la zucca alle cascate @(41.6,44.6)'
+  - id: hk066
+    k: D
+    en: '**Kits and Cats**: walk up to Solstice, the first kitten @(38.5,47.3)'
+    it: '**Kits and Cats**: avvicinati a Solstice, il primo gattino @(38.5,47.3)'
+  - id: hk067
+    k: A
+    en: '**Area Denial Skunks** from Johun "Punchy" Dillas, north at his camp by the crates @(43.9,37.8)'
+    it: '**Area Denial Skunks** da Johun "Punchy" Dillas, a nord al suo campo vicino alle casse @(43.9,37.8)'
+  - id: hk068
+    k: D
+    en: '**Area Denial Skunks**: drive the skunks out from behind the crates without attacking them @(43.4,36.6)'
+    it: '**Area Denial Skunks**: fai uscire le puzzole da dietro le casse senza attaccarle @(43.4,36.6)'
+  - id: hk069
+    k: T
+    en: '**Area Denial Skunks** to Johun "Punchy" Dillas'
+    it: '**Area Denial Skunks** a Johun "Punchy" Dillas'
+  - id: hk070
+    k: A
+    en: '**Fox Hole** from Johun "Punchy" Dillas'
+    it: '**Fox Hole** da Johun "Punchy" Dillas'
+  - id: hk071
+    k: D
+    en: '**Kits and Cats**: walk up to Brie, the second kitten, just west of Johun''s camp @(41.4,36.4)'
+    it: '**Kits and Cats**: avvicinati a Brie, il secondo gattino, appena a ovest del campo di Johun @(41.4,36.4)'
+  - id: hk072
+    k: D
+    en: '**Fox Hole**: 9 Rustleaf Fox Tails from the foxes in the woods around the camp @(42.5,35.0). Jezerelle the Swaying (rare, 61) walks the woods north of the camp: leave her be.'
+    it: '**Fox Hole**: 9 Rustleaf Fox Tail dalle volpi nei boschi intorno al campo @(42.5,35.0). Jezerelle the Swaying (rare, 61) cammina nei boschi a nord del campo: lasciala stare.'
+  - id: hk073
+    k: T
+    en: '**Fox Hole** to Johun "Punchy" Dillas @(43.9,37.8)'
+    it: '**Fox Hole** a Johun "Punchy" Dillas @(43.9,37.8)'
+  - id: hk074
+    k: A
+    en: '**Resupply** from Johun "Punchy" Dillas'
+    it: '**Resupply** da Johun "Punchy" Dillas'
+  - id: hk075
+    k: T
+    en: '**Violent Venison** to Kala''th, the wild god west across the Cradle @(28.7,43.0)'
+    it: '**Violent Venison** a Kala''th, il dio selvaggio a ovest attraverso il Cradle @(28.7,43.0)'
+  - id: hk076
+    k: A
+    en: '**Prey and Predator** from Kala''th'
+    it: '**Prey and Predator** da Kala''th'
+  - id: hk077
+    k: D
+    en: '**Resupply**: 30 Nails and 6 Metal Brackets in the rubble of the burnt buildings east of Kala''th @(33.9,48.2) and @(31.5,44.5)'
+    it: '**Resupply**: 30 Nails e 6 Metal Bracket tra le macerie degli edifici bruciati a est di Kala''th @(33.9,48.2) e @(31.5,44.5)'
+  - id: hk078
+    k: D
+    en: '**Prey and Predator**: 6 Predatory Hyjal Stags in the same meadows @(33.2,43.5). Spectral Frostwyrms (elite, 61) circle over the western meadows: keep out from under them.'
+    it: '**Prey and Predator**: 6 Predatory Hyjal Stag negli stessi prati @(33.2,43.5). Gli Spectral Frostwyrm (elite, 61) volteggiano sui prati a ovest: non starci sotto.'
+  - id: hk079
+    k: T
+    en: '**Prey and Predator** to Kala''th @(28.7,43.0)'
+    it: '**Prey and Predator** a Kala''th @(28.7,43.0)'
+  - id: hk080
+    k: T
+    en: '**The Balance of Life and Death** to Marrosis, the wild god at Mourning''s Rest''s eastern edge @(27.1,50.0)'
+    it: '**The Balance of Life and Death** a Marrosis, il dio selvaggio al bordo est di Mourning''s Rest @(27.1,50.0)'
+  - id: hk081
+    k: A
+    en: '**Stolen Life** and **Bone Sweet Bone** from Marrosis. Stolen Life goes to Ketharas: keep it.'
+    it: '**Stolen Life** e **Bone Sweet Bone** da Marrosis. Stolen Life va a Ketharas: tienila.'
+  - id: hk082
+    k: D
+    en: '**Bone Sweet Bone**: 20 Sun-Bleached Bones all over Mourning''s Rest @(25.4,53.5)'
+    it: '**Bone Sweet Bone**: 20 Sun-Bleached Bones in tutta Mourning''s Rest @(25.4,53.5)'
+  - id: hk083
+    k: D
+    en: '**Stolen Life**: the Drop of Stolen Life from a Fleshflay Ravener @(26.2,52.7)'
+    it: '**Stolen Life**: la Drop of Stolen Life da un Fleshflay Ravener @(26.2,52.7)'
+  - id: hk084
+    k: T
+    en: '**Bone Sweet Bone** to Marrosis @(27.1,50.0)'
+    it: '**Bone Sweet Bone** a Marrosis @(27.1,50.0)'
+  - id: hk085
+    k: D
+    en: '**Kits and Cats**: walk up to Whisperfur, the last kitten, at the southern end of Mourning''s Rest @(27.0,61.9)'
+    it: '**Kits and Cats**: avvicinati a Whisperfur, l''ultimo gattino, all''estremità sud di Mourning''s Rest @(27.0,61.9)'
+  - id: hk086
+    k: T
+    en: '**Kits and Cats** to Shalla''kal @(31.3,50.3)'
+    it: '**Kits and Cats** a Shalla''kal @(31.3,50.3)'
+  - id: hk087
+    k: T
+    en: '**Sacred Refreshment** to Galvinquam Leafsyre @(32.9,54.4)'
+    it: '**Sacred Refreshment** a Galvinquam Leafsyre @(32.9,54.4)'
+  - id: hk088
+    k: A
+    en: '**Trail Assist** from Galvinquam Leafsyre. It goes to Marn Euhorn at the Summit: keep it.'
+    it: '**Trail Assist** da Galvinquam Leafsyre. Va a Marn Euhorn al Summit: tienila.'
+- title: {en: 4 · The Shrine of Aviana (58), it: 4 · Lo Shrine of Aviana (58)}
+  steps:
+  - id: hk089
+    k: G
+    en: ride east from the Cradle towards the Shrine of Aviana, where the Wormwing harpies nest
+    it: vai a est dal Cradle verso lo Shrine of Aviana, dove nidificano le arpie Wormwing
+  - id: hk090
+    k: A
+    en: '**Fetid Corruption** from the Corrupted Growth on the shrine''s western slope @(48.5,56.3)'
+    it: '**Fetid Corruption** dal Corrupted Growth sul pendio ovest del santuario @(48.5,56.3)'
+  - id: hk091
+    k: D
+    en: '**Fetid Corruption**: remove the corrupted knots from the trees north-west of the shrine @(49.7,59.4)'
+    it: '**Fetid Corruption**: togli i nodi corrotti dagli alberi a nord-ovest del santuario @(49.7,59.4)'
+  - id: hk092
+    k: T
+    en: '**Taking to New Heights** to Skylord Omnuron, at the Shrine of Aviana @(54.3,63.9)'
+    it: '**Taking to New Heights** allo Skylord Omnuron, allo Shrine of Aviana @(54.3,63.9)'
+  - id: hk093
+    k: A
+    en: '**A Bit of the Sky** and **Spear of the Skylord** from Skylord Omnuron. A Bit of the Sky goes to Ketharas: keep it.'
+    it: '**A Bit of the Sky** e **Spear of the Skylord** dallo Skylord Omnuron. A Bit of the Sky va a Ketharas: tienila.'
+  - id: hk094
+    k: T
+    en: '**Past Wing and Claw** and **Fetid Corruption** to Phoebe Highfeather, beside him @(54.5,63.9)'
+    it: '**Past Wing and Claw** e **Fetid Corruption** a Phoebe Highfeather, accanto a lui @(54.5,63.9)'
+  - id: hk095
+    k: A
+    en: '**Highfeather Helper** and **Tarnished Treasures** from Phoebe Highfeather'
+    it: '**Highfeather Helper** e **Tarnished Treasures** da Phoebe Highfeather'
+  - id: hk096
+    k: D
+    en: '**Highfeather Helper**: 18 Wormwing Pinfeathers from the Wormwing harpies on the slopes north-west of the shrine @(51.7,57.0)'
+    it: '**Highfeather Helper**: 18 Wormwing Pinfeather dalle arpie Wormwing sui pendii a nord-ovest del santuario @(51.7,57.0)'
+  - id: hk097
+    k: D
+    en: '**Windswept Wards**: 16 Enchanted Harpy Amulets from the same harpies @(51.2,56.9)'
+    it: '**Windswept Wards**: 16 Enchanted Harpy Amulet dalle stesse arpie @(51.2,56.9)'
+  - id: hk098
+    k: D
+    en: '**Tarnished Treasures**: 8 Tarnished Highfeather Bangles in the harpies'' nests @(53.0,60.4)'
+    it: '**Tarnished Treasures**: 8 Tarnished Highfeather Bangle nei nidi delle arpie @(53.0,60.4)'
+  - id: hk099
+    k: D
+    en: '**A Bit of the Sky**: the Jewel of the Horizon, in a nest on the western slope @(47.7,59.4)'
+    it: '**A Bit of the Sky**: il Jewel of the Horizon, in un nido sul pendio ovest @(47.7,59.4)'
+  - id: hk100
+    k: D
+    en: '**Spear of the Skylord**: Omnuron''s Spear, from the harpies'' leader on the same slopes @(48.5,57.0)'
+    it: '**Spear of the Skylord**: l''Omnuron''s Spear, dal capo delle arpie sugli stessi pendii @(48.5,57.0)'
+  - id: hk101
+    k: T
+    en: '**Spear of the Skylord** to Skylord Omnuron @(54.3,63.9)'
+    it: '**Spear of the Skylord** allo Skylord Omnuron @(54.3,63.9)'
+  - id: hk102
+    k: T
+    en: '**Highfeather Helper** and **Tarnished Treasures** to Phoebe Highfeather @(54.5,63.9)'
+    it: '**Highfeather Helper** e **Tarnished Treasures** a Phoebe Highfeather @(54.5,63.9)'
+- title: {en: 5 · The Deadwood camps (58), it: 5 · I campi Deadwood (58)}
+  steps:
+  - id: hk103
+    k: G
+    en: 'ride round to the mouth of Malorne''s Retreat in the south-east and follow the valley in: there''s no way down into it from Mourning''s Rest'
+    it: 'fai il giro fino all''imbocco di Malorne''s Retreat a sud-est e segui la valle verso l''interno: da Mourning''s Rest non c''è modo di scendere'
+  - id: hk104
+    k: D
+    en: '**Deal Dread to Deadwood**: 8 Deadwood Totemics and 8 Deadwood Fel-Tenders in the camps on the slopes east of Barkskin Burrow @(23.6,65.5) and @(23.9,68.5). Head Scratcher, an elite (60), may roam the camps'' eastern end.'
+    it: '**Deal Dread to Deadwood**: 8 Deadwood Totemic e 8 Deadwood Fel-Tender nei campi sui pendii a est di Barkskin Burrow @(23.6,65.5) e @(23.9,68.5). Head Scratcher, un elite (60), può girare all''estremità est dei campi.'
+  - id: hk105
+    k: T
+    en: '**Deal Dread to Deadwood** to Elder Pinespeaker, in the burrow @(21.8,79.4)'
+    it: '**Deal Dread to Deadwood** all''Elder Pinespeaker, nella tana @(21.8,79.4)'
+  - id: hk106
+    k: T
+    en: '**Barkbound Blessings** to Suma Mossmane @(20.8,79.8)'
+    it: '**Barkbound Blessings** a Suma Mossmane @(20.8,79.8)'
+  - id: hk107
+    k: T
+    en: '**Windswept Wards** to Thobon Sapclaw @(18.5,78.6)'
+    it: '**Windswept Wards** a Thobon Sapclaw @(18.5,78.6)'
+- title: 6 · Dae'gun (59)
+  steps:
+  - id: hk108
+    k: A
+    en: '**A Clever Creature** from Jereman, at the crow effigy on the old bridge @(41.3,45.3). It goes to Renalard in Dae''gun.'
+    it: '**A Clever Creature** da Jereman, all''effigie del corvo sul vecchio ponte @(41.3,45.3). Va a Renalard a Dae''gun.'
+  - id: hk109
+    k: T
+    en: '**Resupply** to Johun "Punchy" Dillas, north-east at his camp on the edge of Dae''gun @(43.9,37.8)'
+    it: '**Resupply** a Johun "Punchy" Dillas, a nord-est al suo campo al margine di Dae''gun @(43.9,37.8)'
+  - id: hk110
+    k: A
+    en: '**Avalanche of Corruption** from Johun "Punchy" Dillas'
+    it: '**Avalanche of Corruption** da Johun "Punchy" Dillas'
+  - id: hk111
+    k: A
+    en: '**Siphoned Ephemeral Essence** from Elaena Moonwhisper, at Dae''gun''s western edge @(43.8,32.2)'
+    it: '**Siphoned Ephemeral Essence** da Elaena Moonwhisper, al bordo ovest di Dae''gun @(43.8,32.2)'
+  - id: hk112
+    k: A
+    en: '**Stemming the Demon Tide** from Witherbeard, beside her @(43.7,31.9)'
+    it: '**Stemming the Demon Tide** da Witherbeard, accanto a lei @(43.7,31.9)'
+  - id: hk113
+    k: A
+    en: '**Blademaster''s Bonfires** from Yashiro, a little east @(49.3,32.6)'
+    it: '**Blademaster''s Bonfires** da Yashiro, poco a est @(49.3,32.6)'
+  - id: hk114
+    k: A
+    en: '**Maerion''s Misery** from Maerion Thaelemaches, at the northern ruins of Dae''gun @(63.3,25.8). Legion Hulks (rare elite, 60) stomp through the camps, and Doomguard Xarkul (elite, 61) walks this corner: give them room.'
+    it: '**Maerion''s Misery** da Maerion Thaelemaches, alle rovine nord di Dae''gun @(63.3,25.8). I Legion Hulk (rare elite, 60) attraversano i campi e il Doomguard Xarkul (elite, 61) gira in quest''angolo: dagli spazio.'
+  - id: hk115
+    k: T
+    en: '**A Clever Creature** to Renalard, the wild god, indoors at Dae''gun''s south-eastern edge @(60.0,49.3)'
+    it: '**A Clever Creature** a Renalard, il dio selvaggio, al chiuso al bordo sud-est di Dae''gun @(60.0,49.3)'
+  - id: hk116
+    k: A
+    en: '**Ashes of the Legion Ascent** and **To Outfox a Demon** from Renalard. Ashes goes to Ketharas: keep it.'
+    it: '**Ashes of the Legion Ascent** e **To Outfox a Demon** da Renalard. Ashes va a Ketharas: tienila.'
+  - id: hk117
+    k: D
+    en: '**Stemming the Demon Tide**: 12 Felguard Sentinels all over Dae''gun @(50.7,33.5). Doomguards (elite, 58–59) stand among them: pull the sentinels to you.'
+    it: '**Stemming the Demon Tide**: 12 Felguard Sentinel in tutta Dae''gun @(50.7,33.5). Tra loro ci sono i Doomguard (elite, 58–59): tira le sentinelle verso di te.'
+  - id: hk118
+    k: D
+    en: '**Siphoned Ephemeral Essence**: 6 Ephemeral Essences from the Defiling Hounds @(51.6,37.2)'
+    it: '**Siphoned Ephemeral Essence**: 6 Ephemeral Essence dai Defiling Hound @(51.6,37.2)'
+  - id: hk119
+    k: D
+    en: '**Maerion''s Misery**: 12 Felhound Spikes from the same hounds @(60.4,31.1)'
+    it: '**Maerion''s Misery**: 12 Felhound Spike dagli stessi segugi @(60.4,31.1)'
+  - id: hk120
+    k: D
+    en: '**Rubble Rummage**: 5 Frayed Wire @(51.5,37.0), 5 Calcified Excrement @(62.5,41.5) and 5 Warped Metal Scrap @(56.0,41.2) in the rubble of the old Horde base'
+    it: '**Rubble Rummage**: 5 Frayed Wire @(51.5,37.0), 5 Calcified Excrement @(62.5,41.5) e 5 Warped Metal Scrap @(56.0,41.2) tra le macerie della vecchia base Horde'
+  - id: hk121
+    k: D
+    en: '**Blademaster''s Bonfires**: light the South Bonfire @(49.1,36.0) and the Southeast Bonfire @(54.8,40.0)'
+    it: '**Blademaster''s Bonfires**: accendi il South Bonfire @(49.1,36.0) e il Southeast Bonfire @(54.8,40.0)'
+  - id: hk122
+    k: D
+    en: '**Avalanche of Corruption**: scout the Horde tower @(53.7,33.5)'
+    it: '**Avalanche of Corruption**: esplora la torre Horde @(53.7,33.5)'
+  - id: hk123
+    k: D
+    en: '**To Outfox a Demon**: 8 Abandoned Supplies around Dae''gun @(50.2,37.0)'
+    it: '**To Outfox a Demon**: 8 Abandoned Supplies intorno a Dae''gun @(50.2,37.0)'
+  - id: hk124
+    k: D
+    en: '**Ashes of the Legion Ascent**: Azgalor''s Ashes @(49.5,34.6)'
+    it: '**Ashes of the Legion Ascent**: le Azgalor''s Ashes @(49.5,34.6)'
+  - id: hk125
+    k: T
+    en: '**Siphoned Ephemeral Essence** to Elaena Moonwhisper @(43.8,32.2)'
+    it: '**Siphoned Ephemeral Essence** a Elaena Moonwhisper @(43.8,32.2)'
+  - id: hk126
+    k: T
+    en: '**Stemming the Demon Tide** to Witherbeard @(43.7,31.9)'
+    it: '**Stemming the Demon Tide** a Witherbeard @(43.7,31.9)'
+  - id: hk127
+    k: T
+    en: '**Blademaster''s Bonfires** to Yashiro @(49.2,32.7)'
+    it: '**Blademaster''s Bonfires** a Yashiro @(49.2,32.7)'
+  - id: hk128
+    k: A
+    en: '**Drawing Down the Malevolent** from Elaena Moonwhisper @(43.8,32.2)'
+    it: '**Drawing Down the Malevolent** da Elaena Moonwhisper @(43.8,32.2)'
+  - id: hk129
+    k: T
+    en: '**Avalanche of Corruption** to Johun "Punchy" Dillas @(43.9,37.8)'
+    it: '**Avalanche of Corruption** a Johun "Punchy" Dillas @(43.9,37.8)'
+  - id: hk130
+    k: D
+    en: '**Drawing Down the Malevolent**: drain Bethra''zel with Elaena''s eye, then kill him @(58.6,32.3). Undrained he is an elite (60).'
+    it: '**Drawing Down the Malevolent**: prosciuga Bethra''zel con l''occhio di Elaena, poi uccidilo @(58.6,32.3). Senza prosciugarlo è un elite (60).'
+  - id: hk131
+    k: T
+    en: '**Maerion''s Misery** to Maerion Thaelemaches, in the same corner @(63.3,25.8)'
+    it: '**Maerion''s Misery** a Maerion Thaelemaches, nello stesso angolo @(63.3,25.8)'
+  - id: hk132
+    k: D
+    en: '**Drawing Down the Malevolent**: drain Mazzogore the Weak in the middle of Dae''gun the same way, then kill him @(50.3,39.5). Doomguards stand around him: pull him out to you.'
+    it: '**Drawing Down the Malevolent**: prosciuga allo stesso modo Mazzogore the Weak, al centro di Dae''gun, poi uccidilo @(50.3,39.5). Intorno a lui ci sono i Doomguard: tiralo fuori verso di te.'
+  - id: hk133
+    k: T
+    en: '**Drawing Down the Malevolent** to Elaena Moonwhisper @(43.8,32.2)'
+    it: '**Drawing Down the Malevolent** a Elaena Moonwhisper @(43.8,32.2)'
+  - id: hk134
+    k: A
+    en: '**As the Crow Flies** from Elaena Moonwhisper. It goes to Thisalee Crow at the Summit: keep it.'
+    it: '**As the Crow Flies** da Elaena Moonwhisper. Va a Thisalee Crow al Summit: tienila.'
+  - id: hk135
+    k: T
+    en: '**To Outfox a Demon** to Renalard @(60.0,49.3)'
+    it: '**To Outfox a Demon** a Renalard @(60.0,49.3)'
+- title: {en: 7 · The Summit of Eternity (59), it: 7 · Il Summit of Eternity (59)}
+  steps:
+  - id: hk136
+    k: G
+    en: ride east up to the Summit of Eternity, the druids' camp @(69.0,50.0)
+    it: sali a est fino al Summit of Eternity, il campo dei druidi @(69.0,50.0)
+  - id: hk137
+    k: D
+    en: learn the Summit of Eternity flight path from Fayran Elthas, at its north end @(68.7,46.8)
+    it: impara il flight path del Summit of Eternity da Fayran Elthas, all'estremità nord @(68.7,46.8)
+  - id: hk138
+    k: T
+    en: '**Trail Assist** to Marn Euhorn @(68.3,46.7)'
+    it: '**Trail Assist** a Marn Euhorn @(68.3,46.7)'
+  - id: hk139
+    k: A
+    en: '**Mending Communications** from Sebelia @(70.9,51.5). It goes to Innkeeper Vizzie in Everlook, at the end: keep it.'
+    it: '**Mending Communications** da Sebelia @(70.9,51.5). Va all''Innkeeper Vizzie a Everlook, alla fine: tienila.'
+  - id: hk140
+    k: H
+    en: set your hearthstone with Sebelia @(70.9,51.5)
+    it: imposta la hearthstone da Sebelia @(70.9,51.5)
+  - id: hk141
+    k: T
+    en: '**To the Summit of Eternity** and **As the Crow Flies** to Thisalee Crow @(69.0,50.0)'
+    it: '**To the Summit of Eternity** e **As the Crow Flies** a Thisalee Crow @(69.0,50.0)'
+  - k: N
+    en: 'Marn Euhorn, Toron Rockhoof, Thisalee Crow and Tiala Whitemane offer the Blackthorne quests, among elite cultists of 60 north-east of the Summit: with a group only.'
+    it: 'Marn Euhorn, Toron Rockhoof, Thisalee Crow e Tiala Whitemane offrono le quest Blackthorne, tra cultisti elite di 60 a nord-est del Summit: solo in gruppo.'
+- title: {en: 8 · Back to the foothills and Everlook (59), it: 8 · Ritorno alle colline ed Everlook (59)}
+  steps:
+  - id: hk142
+    k: G
+    en: fly from the Summit of Eternity to the Tainted Foothills
+    it: vola dal Summit of Eternity alle Tainted Foothills
+  - id: hk143
+    k: T
+    en: '**Rubble Rummage** to Kaylaena Springwhisper, north of Bluebell @(60.1,61.2)'
+    it: '**Rubble Rummage** a Kaylaena Springwhisper, a nord di Bluebell @(60.1,61.2)'
+  - id: hk144
+    k: A
+    en: '**Siegecraft** from Kaylaena Springwhisper'
+    it: '**Siegecraft** da Kaylaena Springwhisper'
+  - id: hk145
+    k: D
+    en: '**Siegecraft**: turn the two gears and connect the two battery terminals on both sides of her glaive thrower @(60.6,61.2). Ghansurok (elite, 61) prowls around the workshop.'
+    it: '**Siegecraft**: gira i due ingranaggi e collega i due morsetti della batteria ai due lati del suo glaive thrower @(60.6,61.2). Ghansurok (elite, 61) si aggira intorno al laboratorio.'
+  - id: hk146
+    k: T
+    en: '**Siegecraft** to Kaylaena Springwhisper'
+    it: '**Siegecraft** a Kaylaena Springwhisper'
+  - id: hk147
+    k: T
+    en: '**Stolen Life**, **Ashes of the Legion Ascent** and **A Bit of the Sky** to Ketharas, at the Hermit''s Abode @(73.3,81.9)'
+    it: '**Stolen Life**, **Ashes of the Legion Ascent** e **A Bit of the Sky** a Ketharas, all''Hermit''s Abode @(73.3,81.9)'
+  - id: hk148
+    k: A
+    en: '**The Staff of the Mountain** from Ketharas'
+    it: '**The Staff of the Mountain** da Ketharas'
+  - id: hk149
+    k: H
+    en: hearth to the Summit of Eternity
+    it: hearthstone per il Summit of Eternity
+  - id: hk150
+    k: T
+    en: '**The Staff of the Mountain** to Tiala Whitemane, indoors next to Thisalee Crow @(68.8,50.6)'
+    it: '**The Staff of the Mountain** a Tiala Whitemane, al chiuso accanto a Thisalee Crow @(68.8,50.6)'
+  - k: N
+    en: 'Tiala then offers Paying Back the Pact, among the Blackthorne elites: with a group only.'
+    it: 'Tiala poi offre Paying Back the Pact, tra gli elite Blackthorne: solo in gruppo.'
+  - id: hk151
+    k: G
+    en: fly from the Summit of Eternity to Everlook
+    it: vola dal Summit of Eternity a Everlook
+  - id: hk152
+    k: T
+    en: '**Mending Communications** to Innkeeper Vizzie, in Everlook''s inn @(61.4,38.8|Winterspring)'
+    it: '**Mending Communications** all''Innkeeper Vizzie, nella locanda di Everlook @(61.4,38.8|Winterspring)'
+  - k: N
+    en: 'Next: Silithus, from Everlook (chapter *Silithus*).'
+    it: 'Prossima tappa: Silithus, da Everlook (capitolo *Silithus*).'

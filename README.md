@@ -13,7 +13,7 @@ for every Alliance race and class, in English and Italian.
 | Path | What |
 | --- | --- |
 | `Stepwise/` | the addon, as it goes into `Interface\AddOns` (`Data.lua` is generated) |
-| `guide/` | the leveling guide `Data.lua` is built from: `data/route.json`, `zones/en`, `zones/it` |
+| `guide/` | the leveling guide `Data.lua` is built from, in YAML ([format](guide/README.md)) |
 | `tools/` | the build (`build_addon_data.py`, `questie_export.lua`), the tests (`harness.lua`), the CurseForge upload |
 | `docs/` | logo and CurseForge description |
 

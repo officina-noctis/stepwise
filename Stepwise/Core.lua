@@ -295,7 +295,7 @@ function FG:GuideHasClass(token)
     return false
 end
 
--- Races the guide's steps for a class are written for (route.json races: Gnome Priest,
+-- Races the guide's steps for a class are written for (route.yaml races: Gnome Priest,
 -- Dwarf Warrior). nil when the data lists none (every race).
 function FG:GuideRaces(token)
     local r = Data.races and Data.races[token]
@@ -303,7 +303,7 @@ function FG:GuideRaces(token)
     return r
 end
 
--- The race token as route.json writes it: "NightElf" -> "nightelf", and every spelling of the
+-- The race token as route.yaml writes it: "NightElf" -> "nightelf", and every spelling of the
 -- High Order Skyborne ("Skyborne", "HighOrderSkyborne", ...) -> "skyborne".
 function FG.NormRace(token)
     token = (token or ""):lower():gsub("[^a-z]", "")

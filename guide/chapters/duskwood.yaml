@@ -1,0 +1,432 @@
+# duskwood: Duskwood · The Stockade
+# Format: guide/README.md
+
+title: Duskwood · The Stockade
+zone: Duskwood
+levels: 26–28
+sections:
+- title: 1 · Darkshire (26)
+  steps:
+  - id: dw001
+    k: G
+    en: from Three Corners, follow the road into Duskwood to Darkshire
+    it: da Three Corners, segui la strada che entra in Duskwood fino a Darkshire
+  - id: dw002
+    k: D
+    en: learn the Darkshire flight path from Felicia Maline @(77.5,44.3)
+    it: impara il flight path di Darkshire da Felicia Maline @(77.5,44.3)
+  - id: dw003
+    k: A
+    en: '**The Night Watch** from Commander Althea Ebonlocke @(73.5,46.8)'
+    it: '**The Night Watch** da Commander Althea Ebonlocke @(73.5,46.8)'
+  - id: dw004
+    k: A
+    en: '**The Legend of Stalvan** and **The Totem of Infliction** from Madame Eva @(75.8,45.3)'
+    it: '**The Legend of Stalvan** e **The Totem of Infliction** da Madame Eva @(75.8,45.3)'
+  - id: dw005
+    k: T
+    en: '**The Legend of Stalvan** to Clerk Daltry @(72.5,46.9)'
+    it: '**The Legend of Stalvan** a Clerk Daltry @(72.5,46.9)'
+  - k: N
+    en: 'Daltry then offers the next Legend of Stalvan: skip it, the chain crosses Westfall and Elwynn Forest.'
+    it: 'Daltry poi offre la Legend of Stalvan successiva: saltala, la chain attraversa Westfall ed Elwynn Forest.'
+  - id: dw006
+    k: A
+    en: '**The Valor Family** from Sirra Von''Indi @(72.6,47.6). It is new in Forever.'
+    it: '**The Valor Family** da Sirra Von''Indi @(72.6,47.6). È nuova di Forever.'
+  - id: dw007
+    k: A
+    en: '**Crime and Punishment** from Councilman Millstipe, only if you plan to run The Stockade @(72.0,47.8)'
+    it: '**Crime and Punishment** da Councilman Millstipe, solo se pensi di fare The Stockade @(72.0,47.8)'
+  - id: dw008
+    k: A
+    en: '**Raven Hill**, **Deliveries to Sven** and **The Hermit** from Elaine Carevin @(75.3,48.7)'
+    it: '**Raven Hill**, **Deliveries to Sven** e **The Hermit** da Elaine Carevin @(75.3,48.7)'
+  - id: dw009
+    k: A
+    en: '**Look to the Stars** from Viktori Prism''Antras @(79.8,48.1)'
+    it: '**Look to the Stars** da Viktori Prism''Antras @(79.8,48.1)'
+  - id: dw010
+    k: D
+    en: '**Look to the Stars**: Viktori wants a Bronze Tube. Buy a Box of Assorted Parts from Herble Baubbletump @(78.0,48.3) and open it.'
+    it: '**Look to the Stars**: Viktori vuole un Bronze Tube. Compra una Box of Assorted Parts da Herble Baubbletump @(78.0,48.3) e aprila.'
+  - id: dw011
+    k: T
+    en: '**Look to the Stars** to Viktori Prism''Antras'
+    it: '**Look to the Stars** a Viktori Prism''Antras'
+  - id: dw012
+    k: A
+    en: 'the second **Look to the Stars** from Viktori Prism''Antras: talk to Blind Mary'
+    it: 'la seconda **Look to the Stars** da Viktori Prism''Antras: parla con Blind Mary'
+- title: 2 · Tranquil Gardens (26)
+  steps:
+  - id: dw013
+    k: T
+    en: '**Look to the Stars** to Blind Mary, in the house south of Darkshire @(81.5,59.0)'
+    it: '**Look to the Stars** a Blind Mary, nella casa a sud di Darkshire @(81.5,59.0)'
+  - id: dw014
+    k: A
+    en: the third **Look to the Stars** from Blind Mary
+    it: la terza **Look to the Stars** da Blind Mary
+  - id: dw015
+    k: D
+    en: '**The Night Watch**: 8 Skeletal Warriors and 6 Skeletal Mages in Tranquil Gardens Cemetery @(79.4,70.3)'
+    it: '**The Night Watch**: 8 Skeletal Warrior e 6 Skeletal Mage nel Tranquil Gardens Cemetery @(79.4,70.3)'
+  - id: dw016
+    k: D
+    en: '**Look to the Stars**: Mary''s Looking Glass from the Insane Ghoul in the same cemetery @(80.9,71.6)'
+    it: '**Look to the Stars**: il Mary''s Looking Glass dall''Insane Ghoul nello stesso cimitero @(80.9,71.6)'
+  - id: dw017
+    k: T
+    en: '**The Night Watch** to Commander Althea Ebonlocke'
+    it: '**The Night Watch** a Commander Althea Ebonlocke'
+  - id: dw018
+    k: A
+    en: the second **The Night Watch** from Commander Althea Ebonlocke
+    it: la seconda **The Night Watch** da Commander Althea Ebonlocke
+  - id: dw019
+    k: T
+    en: '**Look to the Stars** to Viktori Prism''Antras'
+    it: '**Look to the Stars** a Viktori Prism''Antras'
+  - k: N
+    en: 'The fourth Look to the Stars is a level 30 elite ogre: skip it.'
+    it: 'La quarta Look to the Stars è un ogre elite di livello 30: saltala.'
+- title:
+    en: '3 · The west: Raven Hill, Sven and Abercrombie (26–27)'
+    it: '3 · L''ovest: Raven Hill, Sven e Abercrombie (26–27)'
+    _flow: false
+  steps:
+  - id: dw020
+    k: G
+    en: take the road west past Watcher Dodds' bridge @(45.1,67.0) to Raven Hill
+    it: prendi la strada verso ovest, oltre il ponte di Watcher Dodds @(45.1,67.0), fino a Raven Hill
+  - id: dw021
+    k: T
+    en: '**Raven Hill** to Jitters @(18.4,56.4)'
+    it: '**Raven Hill** a Jitters @(18.4,56.4)'
+  - id: dw022
+    k: A
+    en: '**Jitters'' Growling Gut** from Jitters'
+    it: '**Jitters'' Growling Gut** da Jitters'
+  - id: dw023
+    k: D
+    en: '**The Valor Family**: the Raven Hill Tome from the Memory of Valor, in Raven Hill @(21.2,55.7)'
+    it: '**The Valor Family**: il Raven Hill Tome dal Memory of Valor, a Raven Hill @(21.2,55.7)'
+  - id: dw087
+    k: D
+    en: kill **Lost Watcher**, a level 24 ghost that wanders the fields of Addle's Stead, just west of Raven Hill @(13.5,61.0). It always drops Merrick's Bow.
+    it: uccidi **Lost Watcher**, un fantasma di livello 24 che gira per i campi di Addle's Stead, appena a ovest di Raven Hill @(13.5,61.0). Droppa sempre Merrick's Bow.
+  - id: dw088
+    k: A
+    en: '**Merrick''s Bow**: right-click the bow'
+    it: '**Merrick''s Bow**: clic destro sull''arco'
+  - id: dw024
+    k: G
+    en: go northwest to Sven's camp
+    it: vai a nord-ovest fino al campo di Sven
+  - id: dw025
+    k: T
+    en: '**Deliveries to Sven** to Sven Yorgen @(7.8,34.1)'
+    it: '**Deliveries to Sven** a Sven Yorgen @(7.8,34.1)'
+  - id: dw026
+    k: A
+    en: '**Sven''s Revenge** from Sven Yorgen'
+    it: '**Sven''s Revenge** da Sven Yorgen'
+  - k: N
+    en: 'Sven offers The Shadowy Figure only after you bring him the book from his farm (Sven''s Camp): you take it on the second trip west.'
+    it: 'Sven offre The Shadowy Figure solo dopo che gli hai portato il libro della sua fattoria (Sven''s Camp): la prendi nella seconda traversata verso ovest.'
+  - k: N
+    en: 'Lars, next to Sven, offers Wolves at Our Heels: skip it.'
+    it: 'Lars, accanto a Sven, offre Wolves at Our Heels: saltala.'
+  - id: dw027
+    k: T
+    en: '**The Hermit** to Abercrombie, in the hut to the east @(28.1,31.5)'
+    it: '**The Hermit** ad Abercrombie, nella capanna a est @(28.1,31.5)'
+  - id: dw028
+    k: A
+    en: '**Supplies from Darkshire** from Abercrombie'
+    it: '**Supplies from Darkshire** da Abercrombie'
+  - id: dw029
+    k: D
+    en: '**The Night Watch**: 15 Skeletal Fiends and 15 Skeletal Horrors in Raven Hill Cemetery @(20.4,47.0)'
+    it: '**The Night Watch**: 15 Skeletal Fiend e 15 Skeletal Horror nel Raven Hill Cemetery @(20.4,47.0)'
+  - id: dw030
+    k: D
+    en: '**The Totem of Infliction**: 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom from the ghouls, skeletons and spiders around the same cemetery @(21.2,47.1)'
+    it: '**The Totem of Infliction**: 10 Ghoul Fang, 10 Skeleton Finger e 5 Vial of Spider Venom da ghoul, scheletri e ragni intorno allo stesso cimitero @(21.2,47.1)'
+  - id: dw031
+    k: D
+    en: '**Merrick''s Bow**: 8 Splinter Fist Warriors and 4 Splinter Fist Taskmasters at the ogre mound south of Raven Hill @(33.8,68.2)'
+    it: '**Merrick''s Bow**: 8 Splinter Fist Warrior e 4 Splinter Fist Taskmaster al tumulo degli ogre a sud di Raven Hill @(33.8,68.2)'
+  - id: dw032
+    k: G
+    en: go back east along the road toward Darkshire
+    it: torna a est lungo la strada verso Darkshire
+  - id: dw033
+    k: T
+    en: '**Sven''s Revenge** at the mound of loose dirt behind the old stump at the Yorgen Farmstead @(49.9,77.7)'
+    it: '**Sven''s Revenge** al mound of loose dirt dietro il vecchio ceppo, alla Yorgen Farmstead @(49.9,77.7)'
+  - id: dw034
+    k: A
+    en: '**Sven''s Camp** from the mound of loose dirt'
+    it: '**Sven''s Camp** dal mound of loose dirt'
+  - id: dw035
+    k: D
+    en: '**Ira''s Dagger**: if the Lost Stalker dropped the dagger, use it, then kill 10 Young Black Ravagers and 7 Black Ravagers around the Yorgen Farmstead @(54.8,63.4)'
+    it: '**Ira''s Dagger**: se il Lost Stalker ha droppato il pugnale, usalo, poi uccidi 10 Young Black Ravager e 7 Black Ravager intorno alla Yorgen Farmstead @(54.8,63.4)'
+- title: {en: 4 · Darkshire again (27), it: 4 · Di nuovo Darkshire (27)}
+  steps:
+  - id: dw036
+    k: T
+    en: '**The Totem of Infliction** and **Supplies from Darkshire** to Madame Eva @(75.8,45.3)'
+    it: '**The Totem of Infliction** e **Supplies from Darkshire** a Madame Eva @(75.8,45.3)'
+  - id: dw037
+    k: A
+    en: '**Ghost Hair Thread** from Madame Eva'
+    it: '**Ghost Hair Thread** da Madame Eva'
+  - id: dw042
+    k: T
+    en: '**Jitters'' Growling Gut** to Chef Grual, in the same inn @(73.8,43.5)'
+    it: '**Jitters'' Growling Gut** a Chef Grual, nella stessa inn @(73.8,43.5)'
+  - k: N
+    en: 'Grual then offers Dusky Crab Cakes: skip it.'
+    it: 'Grual poi offre Dusky Crab Cakes: saltala.'
+  - id: dw043
+    k: T
+    en: the second **The Night Watch** to Commander Althea Ebonlocke
+    it: la seconda **The Night Watch** a Commander Althea Ebonlocke
+  - id: dw044
+    k: A
+    en: the third **The Night Watch** from Commander Althea Ebonlocke
+    it: la terza **The Night Watch** da Commander Althea Ebonlocke
+  - id: dw045
+    k: T
+    en: '**The Valor Family**, **Ira''s Dagger** and **Merrick''s Bow** to Sirra Von''Indi. Turn in the ones you have.'
+    it: '**The Valor Family**, **Ira''s Dagger** e **Merrick''s Bow** a Sirra Von''Indi. Consegna quelle che hai.'
+  - id: dw046
+    k: A
+    en: '**Worgen in the Woods** from Calor @(75.8,47.6)'
+    it: '**Worgen in the Woods** da Calor @(75.8,47.6)'
+  - id: dw047
+    k: T
+    en: '**Ghost Hair Thread** to Blind Mary @(81.5,59.0)'
+    it: '**Ghost Hair Thread** a Blind Mary @(81.5,59.0)'
+  - id: dw048
+    k: A
+    en: '**Return the Comb** from Blind Mary'
+    it: '**Return the Comb** da Blind Mary'
+  - id: dw049
+    k: T
+    en: '**Return the Comb** to Madame Eva'
+    it: '**Return the Comb** a Madame Eva'
+  - id: dw050
+    k: A
+    en: '**Deliver the Thread** from Madame Eva'
+    it: '**Deliver the Thread** da Madame Eva'
+- title: {en: 5 · The west again (27–28), it: 5 · Di nuovo l'ovest (27–28)}
+  steps:
+  - id: dw051
+    k: G
+    en: take the road west to Raven Hill again
+    it: riprendi la strada verso ovest fino a Raven Hill
+  - id: dw052
+    k: D
+    en: '**Ira''s Dagger**: the Black Ravagers on the way, if you got the dagger now and not before'
+    it: '**Ira''s Dagger**: i Black Ravager lungo la strada, se il pugnale l''hai ottenuto adesso e non prima'
+  - id: dw055
+    k: D
+    en: '**The Night Watch**: 20 Plague Spreaders in the eastern mausoleum of Raven Hill Cemetery'
+    it: '**The Night Watch**: 20 Plague Spreader nel mausoleo est del Raven Hill Cemetery'
+  - id: dw056
+    k: D
+    en: '**Merrick''s Bow**: the ogres south of Raven Hill, only if you didn''t find the Lost Watcher on the first trip. Look for it again at Addle''s Stead @(13.5,61.0) first. @(33.8,68.2)'
+    it: '**Merrick''s Bow**: gli ogre a sud di Raven Hill, solo se nella prima traversata non hai trovato il Lost Watcher. Prima cercalo di nuovo ad Addle''s Stead @(13.5,61.0). @(33.8,68.2)'
+  - id: dw057
+    k: T
+    en: '**Sven''s Camp** to Sven Yorgen @(7.8,34.1)'
+    it: '**Sven''s Camp** a Sven Yorgen @(7.8,34.1)'
+  - id: dw084
+    k: A
+    en: '**The Shadowy Figure** from Sven Yorgen'
+    it: '**The Shadowy Figure** da Sven Yorgen'
+  - id: dw061
+    k: T
+    en: '**Deliver the Thread** to Abercrombie'
+    it: '**Deliver the Thread** ad Abercrombie'
+  - id: dw062
+    k: A
+    en: '**Zombie Juice** from Abercrombie'
+    it: '**Zombie Juice** da Abercrombie'
+  - id: dw063
+    k: G
+    en: take the road east toward Darkshire
+    it: prendi la strada verso est in direzione di Darkshire
+  - id: dw064
+    k: D
+    en: '**Worgen in the Woods**: 6 Nightbane Shadow Weavers in Brightwood Grove, west of Darkshire @(63.6,41.2)'
+    it: '**Worgen in the Woods**: 6 Nightbane Shadow Weaver nel Brightwood Grove, a ovest di Darkshire @(63.6,41.2)'
+- title:
+    en: 6 · Darkshire, Stormwind and back to the Wetlands (28)
+    it: 6 · Darkshire, Stormwind e ritorno nelle Wetlands (28)
+    _flow: false
+  steps:
+  - id: dw085
+    k: T
+    en: '**The Shadowy Figure** to Madame Eva @(75.8,45.3)'
+    it: '**The Shadowy Figure** a Madame Eva @(75.8,45.3)'
+  - id: dw086
+    k: A
+    en: '**The Shadowy Search Continues** from Madame Eva'
+    it: '**The Shadowy Search Continues** da Madame Eva'
+  - id: dw038
+    k: T
+    en: '**The Shadowy Search Continues** to Clerk Daltry'
+    it: '**The Shadowy Search Continues** a Clerk Daltry'
+  - id: dw039
+    k: A
+    en: '**Inquire at the Inn** from Clerk Daltry'
+    it: '**Inquire at the Inn** da Clerk Daltry'
+  - id: dw040
+    k: T
+    en: '**Inquire at the Inn** to Tavernkeep Smitts @(73.8,44.5)'
+    it: '**Inquire at the Inn** a Tavernkeep Smitts @(73.8,44.5)'
+  - id: dw041
+    k: A
+    en: '**Finding the Shadowy Figure** from Tavernkeep Smitts, and keep it: Jitters is back in Raven Hill, and the rest of the chain (Return to Sven, Proving Your Worth, then Morbent Fel) will be placed at the 30+ review.'
+    it: '**Finding the Shadowy Figure** da Tavernkeep Smitts, e tienila: Jitters è di nuovo a Raven Hill, e il resto della chain (Return to Sven, Proving Your Worth, poi Morbent Fel) verrà inserito nella revisione dopo il 30.'
+  - id: dw065
+    k: T
+    en: '**Zombie Juice** to Tavernkeep Smitts'
+    it: '**Zombie Juice** a Tavernkeep Smitts'
+  - k: N
+    en: 'Smitts then offers Gather Rot Blossoms and Juice Delivery: skip them, they need a third trip west.'
+    it: 'Smitts poi offre Gather Rot Blossoms e Juice Delivery: saltale, richiedono un terzo viaggio a ovest.'
+  - id: dw066
+    k: T
+    en: the third **The Night Watch** to Commander Althea Ebonlocke
+    it: la terza **The Night Watch** a Commander Althea Ebonlocke
+  - id: dw067
+    k: T
+    en: '**Worgen in the Woods** to Calor'
+    it: '**Worgen in the Woods** a Calor'
+  - k: N
+    en: Calor offers the next Worgen in the Woods (29), against the fast Nightbane Dark Runners in the same woods. Take it only if you are still far from 28.
+    it: Calor offre la Worgen in the Woods successiva (29), contro i veloci Nightbane Dark Runner negli stessi boschi. Prendila solo se sei ancora lontano dal 28.
+  - id: dw068
+    k: T
+    en: '**Ira''s Dagger** and **Merrick''s Bow** to Sirra Von''Indi, if you finished them on this trip'
+    it: '**Ira''s Dagger** e **Merrick''s Bow** a Sirra Von''Indi, se le hai finite in questo giro'
+  - id: dw069
+    k: G
+    en: fly from Darkshire to Stormwind
+    it: vola da Darkshire a Stormwind
+  - id: dw070
+    k: TR
+    class: [priest]
+    en: train your new ranks in the Cathedral of Light. As in the other chapters, skip the spells you don't need for leveling.
+    it: allena i nuovi rank nella Cathedral of Light. Come negli altri capitoli, salta le spell che non servono per livellare.
+  - id: dw089
+    k: TR
+    class: [warrior]
+    en: Challenging Shout, Charge (Rank 2) and Mocking Blow (Rank 2) at 26, and Shield Wall, Overpower (Rank 2) and Thunder Clap (Rank 3) if you are 28, from Wu Shen in Old Town @(80.5,59.9|Stormwind City)
+    it: Challenging Shout, Charge (Rank 2) e Mocking Blow (Rank 2) al 26, e Shield Wall, Overpower (Rank 2) e Thunder Clap (Rank 3) se sei al 28, da Wu Shen nell'Old Town @(80.5,59.9|Stormwind City)
+  - id: dw090
+    k: TR
+    class: [hunter]
+    en: Beast Lore, Track Hidden and Raptor Strike (Rank 4) at 24, and Rapid Fire, Track Elementals, Immolation Trap (Rank 2) and Serpent Sting (Rank 4) at 26, from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City). If you are 28, add Frost Trap, Arcane Shot (Rank 4), Aspect of the Hawk (Rank 3) and Mend Pet (Rank 3). Restock arrows while you're in town.
+    it: Beast Lore, Track Hidden e Raptor Strike (Rank 4) al 24, e Rapid Fire, Track Elementals, Immolation Trap (Rank 2) e Serpent Sting (Rank 4) al 26, da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City). Se sei al 28, aggiungi Frost Trap, Arcane Shot (Rank 4), Aspect of the Hawk (Rank 3) e Mend Pet (Rank 3). Rifornisci le frecce finché sei in città.
+  - id: dw091
+    k: TR
+    class: [rogue]
+    en: Detect Traps, Shank, Mind-numbing Poison and Eviscerate (Rank 4) at 24, and Cheap Shot, Ambush (Rank 2), Expose Armor (Rank 2) and Kick (Rank 2) at 26, from Osborne the Night Man in Old Town @(77.4,65.3|Stormwind City). If you are 28, add Instant Poison II, Backstab (Rank 4), Rupture (Rank 2) and Feint (Rank 2).
+    it: Detect Traps, Shank, Mind-numbing Poison ed Eviscerate (Rank 4) al 24, e Cheap Shot, Ambush (Rank 2), Expose Armor (Rank 2) e Kick (Rank 2) al 26, da Osborne the Night Man a Old Town @(77.4,65.3|Stormwind City). Se sei al 28, aggiungi Instant Poison II, Backstab (Rank 4), Rupture (Rank 2) e Feint (Rank 2).
+  - id: dw092
+    k: A
+    class: [rogue]
+    en: '**The Manor, Ravenholdt** from the Elegant Letter: ask Master Mathias Shaw for it in SI:7, then open it @(78.3,70.7|Stormwind City). Keep it: you take it to Ravenholdt Manor at 37, in *Alterac · Arathi Highlands*, on the same trip that opens Myrokos''s jobs.'
+    it: '**The Manor, Ravenholdt** dall''Elegant Letter: chiedila a Master Mathias Shaw nello SI:7, poi aprila @(78.3,70.7|Stormwind City). Tienila: la porti a Ravenholdt Manor al 37, in *Alterac · Arathi Highlands*, nello stesso viaggio che apre i lavori di Myrokos.'
+  - id: dw093
+    k: TR
+    class: [druid]
+    en: Rake and Remove Curse at 24, Dash and Abolish Poison at 26, and Challenging Roar and Cower if you are 28, from Sheldras Moontree @(35.9,67.4|Stormwind City)
+    it: Rake e Remove Curse al 24, Dash e Abolish Poison al 26, e Challenging Roar e Cower se sei al 28, da Sheldras Moontree @(35.9,67.4|Stormwind City)
+  - id: dw098
+    k: TR
+    class: [paladin]
+    en: Turn Undead at 24; plus your other 24 and 26 ranks, from Lord Grayson Shadowbreaker in the Cathedral of Light @(48.4,50.2|Stormwind City)
+    it: Turn Undead al 24; più gli altri rank del 24 e 26, da Lord Grayson Shadowbreaker nella Cathedral of Light @(48.4,50.2|Stormwind City)
+  - id: dw097
+    k: TR
+    class: [warlock]
+    en: Drain Mana and Sense Demons at 24; Curse of Tongues and Detect Invisibility at 26; plus your other 24 and 26 ranks, from Ursula Deline, in the cellar of the Slaughtered Lamb @(39.9,84.2|Stormwind City)
+    it: Drain Mana e Sense Demons al 24; Curse of Tongues e Detect Invisibility al 26; più gli altri rank del 24 e 26, da Ursula Deline, nella cantina dello Slaughtered Lamb @(39.9,84.2|Stormwind City)
+  - id: dw096
+    k: TR
+    class: [mage]
+    en: Counterspell at 24; Cone of Cold at 26; plus your other 24 and 26 ranks, from Jennea Cannon, at the top of the Wizard's Sanctum @(49.5,85.8|Stormwind City)
+    it: Counterspell al 24; Cone of Cold al 26; più gli altri rank del 24 e 26, da Jennea Cannon, in cima al Wizard's Sanctum @(49.5,85.8|Stormwind City)
+  - id: dw071
+    k: T
+    en: '**A Friend of the Family** to Highlord Bolvar Fordragon, in Stormwind Keep'
+    it: '**A Friend of the Family** a Highlord Bolvar Fordragon, nello Stormwind Keep'
+  - id: dw072
+    k: T
+    en: '**An Old History Book** to Milton Sheaf in the Royal Library of Stormwind Keep, if one dropped in Duskwood'
+    it: '**An Old History Book** a Milton Sheaf nella Royal Library dello Stormwind Keep, se ne è caduto uno a Duskwood'
+  - id: dw073
+    k: A
+    en: '**Quell the Uprising** from Warden Thelwater, at the Stockade entrance, with your group'
+    it: '**Quell the Uprising** da Warden Thelwater, all''ingresso dello Stockade, con il tuo gruppo'
+  - id: dw074
+    k: A
+    en: '**The Color of Blood** from Nikova Raskol in Old Town, with your group'
+    it: '**The Color of Blood** da Nikova Raskol in Old Town, con il tuo gruppo'
+  - id: dw080
+    k: A
+    en: '**Bazil Thredd** from Baros Alexston in Cathedral Square, only if you turned in The Unsent Letter in *Westfall II*'
+    it: '**Bazil Thredd** da Baros Alexston in Cathedral Square, solo se hai consegnato The Unsent Letter in *Westfall II*'
+  - id: dw075
+    k: T
+    en: '**Bazil Thredd** to Warden Thelwater'
+    it: '**Bazil Thredd** a Warden Thelwater'
+  - id: dw081
+    k: A
+    en: '**The Stockade Riots** from Warden Thelwater'
+    it: '**The Stockade Riots** da Warden Thelwater'
+  - id: dw076
+    k: D
+    en: '**Quell the Uprising**, **The Color of Blood**, **Crime and Punishment**, **The Stockade Riots** and **What Comes Around...**: with your group in The Stockade. Targorr the Dread has the head for What Comes Around..., Dextren Ward the hand for Crime and Punishment, and Bazil Thredd is at the far end.'
+    it: '**Quell the Uprising**, **The Color of Blood**, **Crime and Punishment**, **The Stockade Riots** e **What Comes Around...**: con il tuo gruppo nello Stockade. Targorr the Dread ha la testa per What Comes Around..., Dextren Ward la mano per Crime and Punishment, Bazil Thredd è in fondo.'
+  - k: N
+    en: 'Keep What Comes Around...: you turn it in to Guard Berton when you pass through Lakeshire at 30. The Fury Runs Deep (Kam Deepfury) isn''t on the route: its pre-quest, The Dark Iron War, is a group quest at Dun Modr that opens at 25, after your first Wetlands visit, so there is no way to bring it here.'
+    it: 'Tieni What Comes Around...: lo consegni a Guard Berton quando ripassi da Lakeshire al 30. The Fury Runs Deep (Kam Deepfury) non è nel percorso: la quest prima, The Dark Iron War, è una quest di gruppo a Dun Modr che si apre al 25, dopo la tua prima visita nelle Wetlands, quindi non c''è modo di portarla qui.'
+  - id: dw077
+    k: T
+    en: '**Quell the Uprising** and **The Stockade Riots** to Warden Thelwater'
+    it: '**Quell the Uprising** e **The Stockade Riots** a Warden Thelwater'
+  - id: dw078
+    k: T
+    en: '**The Color of Blood** to Nikova Raskol'
+    it: '**The Color of Blood** a Nikova Raskol'
+  - id: dw094
+    k: G
+    class: [shaman]
+    en: 'Stormwind has no shaman trainer: take the Deeprun Tram to Ironforge'
+    it: 'Stormwind non ha un trainer da Shaman: prendi il Deeprun Tram per Ironforge'
+  - id: dw095
+    k: TR
+    class: [shaman]
+    en: Magma Totem, Mana Spring Totem and Far Sight at 26, and Fire Resistance Totem, Flametongue Totem and Water Walking if you are 28, from Eldrun Stormbreaker @(47.1,13.8|Ironforge). The Crime and Punishment flight and the hearth work from Ironforge too.
+    it: Magma Totem, Mana Spring Totem e Far Sight al 26, e Fire Resistance Totem, Flametongue Totem e Water Walking se sei al 28, da Eldrun Stormbreaker @(47.1,13.8|Ironforge). Il volo per Crime and Punishment e la hearth funzionano anche da Ironforge.
+  - id: dw082
+    k: G
+    en: 'if you finished Crime and Punishment, fly back to Darkshire: it''s worth the short flight'
+    it: 'se hai finito Crime and Punishment, vola di nuovo a Darkshire: il volo breve vale la consegna'
+  - id: dw083
+    k: T
+    en: '**Crime and Punishment** to Councilman Millstipe'
+    it: '**Crime and Punishment** a Councilman Millstipe'
+  - id: dw079
+    k: H
+    en: hearth to Menethil Harbor for *Wetlands II*
+    it: usa l'hearthstone per Menethil Harbor, per *Wetlands II*

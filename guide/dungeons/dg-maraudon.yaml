@@ -1,0 +1,155 @@
+# dg-maraudon: Maraudon
+# Format: guide/README.md
+
+title: Maraudon
+zone: Desolace
+levels: 46–55
+sections:
+- title: {en: 1 · Theramore and Nijel's Point (41+), it: 1 · Theramore e Nijel's Point (41+)}
+  steps:
+  - id: xmr001
+    k: A
+    loc: out
+    en: '**Shadowshard Fragments** from Archmage Tervosh, in the tower of Theramore @(66.4,49.3|Dustwallow Marsh)'
+    it: '**Shadowshard Fragments** dall''Archmage Tervosh, nella torre di Theramore @(66.4,49.3|Dustwallow Marsh)'
+  - id: xmr002
+    k: G
+    loc: out
+    en: fly from Theramore to Nijel's Point
+    it: vola da Theramore a Nijel's Point
+  - id: xmr003
+    k: A
+    loc: out
+    en: '**Vyletongue Corruption** from Talendria @(68.4,8.9|Desolace)'
+    it: '**Vyletongue Corruption** da Talendria @(68.4,8.9|Desolace)'
+  - id: xmr004
+    k: A
+    loc: out
+    en: '**Corruption of Earth and Seed** from Keeper Marandis @(63.8,10.7|Desolace)'
+    it: '**Corruption of Earth and Seed** dal Keeper Marandis @(63.8,10.7|Desolace)'
+  - id: xmr005
+    k: G
+    loc: out
+    en: south along the road
+    it: a sud lungo la strada
+  - id: xmr006
+    k: A
+    loc: out
+    en: '**Twisted Evils** from Willow, at Kormek''s Hut near Thunder Axe Fortress @(62.2,39.6|Desolace)'
+    it: '**Twisted Evils** da Willow, alla Kormek''s Hut vicino a Thunder Axe Fortress @(62.2,39.6|Desolace)'
+  - id: xmr007
+    k: A
+    loc: out
+    en: '**The Pariah''s Instructions** from the Centaur Pariah, who walks the road south of Mannoroc Coven @(50.4,86.6|Desolace)'
+    it: '**The Pariah''s Instructions** dal Centaur Pariah, che percorre la strada a sud della Mannoroc Coven @(50.4,86.6|Desolace)'
+  - id: xmr008
+    k: G
+    loc: out
+    en: west to the Maraudon caves, in the canyon on the west side of Desolace
+    it: a ovest fino alle grotte di Maraudon, nel canyon sul lato ovest di Desolace
+- title: {en: 2 · Outside the portal, it: 2 · Fuori dal portale}
+  steps:
+  - id: xmr009
+    k: A
+    loc: out
+    en: '**Legends of Maraudon** from Cavindra, in the caves outside @(31.9,63.8|Desolace)'
+    it: '**Legends of Maraudon** da Cavindra, nelle grotte esterne @(31.9,63.8|Desolace)'
+  - id: xmr010
+    k: D
+    loc: out
+    en: '**Shadowshard Fragments**: 10 Shadowshard Fragments from the Shadowshard Rumblers and Smashers (elites) outside the entrance @(28.0,58.1|Desolace)'
+    it: '**Shadowshard Fragments**: 10 Shadowshard Fragment dagli Shadowshard Rumbler e Smasher (elite) fuori dall''ingresso @(28.0,58.1|Desolace)'
+  - id: xmr011
+    k: D
+    loc: out
+    en: '**The Pariah''s Instructions** and **Twisted Evils**: kill the Nameless Prophet for the Amulet of Spirits. He respawns fast and drops Theradric Crystal Carvings reliably: farm some of the 25 here. @(28.2,64.2|Desolace)'
+    it: '**The Pariah''s Instructions** e **Twisted Evils**: uccidi il Nameless Prophet per l''Amulet of Spirits. Ricompare in fretta e lascia sempre Theradric Crystal Carving: prendine qui una parte delle 25. @(28.2,64.2|Desolace)'
+  - id: xmr012
+    k: D
+    loc: out
+    en: '**Vyletongue Corruption**: at the split take the right path to the orange entrance and fill the Coated Cerulean Vial at the orange-crystal pool. The blue water where Cavindra stands doesn''t count.'
+    it: '**Vyletongue Corruption**: al bivio prendi a destra verso l''ingresso arancione e riempi la Coated Cerulean Vial alla pozza dai cristalli arancioni. L''acqua blu dove sta Cavindra non vale.'
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xmr013
+    k: D
+    loc: in
+    en: '**The Pariah''s Instructions**: use the Amulet of Spirits on the five Khans, Kolk, Gelk, Magra, Maraudos and Veng, and loot their gems'
+    it: '**The Pariah''s Instructions**: usa l''Amulet of Spirits sui cinque Khan, Kolk, Gelk, Magra, Maraudos e Veng, e prendi le loro gemme'
+  - id: xmr014
+    k: D
+    loc: in
+    en: '**Twisted Evils**: the rest of the 25 Theradric Crystal Carvings from the mobs inside'
+    it: '**Twisted Evils**: il resto delle 25 Theradric Crystal Carving dai mob dentro'
+  - id: xmr015
+    k: D
+    loc: in
+    en: '**Vyletongue Corruption**: on the orange side, use the Filled Cerulean Vial near the Vylestem Vines and kill the Noxxious Scions that appear (immune to Nature). Heal 8 plants.'
+    it: '**Vyletongue Corruption**: sul lato arancione usa la Filled Cerulean Vial vicino alle Vylestem Vine e uccidi i Noxxious Scion che compaiono (immuni alla Natura). Cura 8 piante.'
+  - id: xmr016
+    k: D
+    loc: in
+    en: '**Legends of Maraudon**: the Celebrian Rod from Noxxion and the Celebrian Diamond from Lord Vyletongue'
+    it: '**Legends of Maraudon**: la Celebrian Rod da Noxxion e il Celebrian Diamond da Lord Vyletongue'
+  - id: xmr017
+    k: T
+    loc: in
+    en: '**Legends of Maraudon** to Celebras the Redeemed, who appears after you defeat Celebras the Cursed'
+    it: '**Legends of Maraudon** a Celebras the Redeemed, che compare dopo che hai sconfitto Celebras the Cursed'
+  - id: xmr018
+    k: A
+    loc: in
+    en: '**The Scepter of Celebras** from Celebras the Redeemed'
+    it: '**The Scepter of Celebras** da Celebras the Redeemed'
+  - id: xmr019
+    k: D
+    loc: in
+    en: '**The Scepter of Celebras**: follow Celebras and wait for him to finish the ritual'
+    it: '**The Scepter of Celebras**: segui Celebras e aspetta che finisca il rituale'
+  - id: xmr020
+    k: T
+    loc: in
+    en: '**The Scepter of Celebras** to Celebras the Redeemed'
+    it: '**The Scepter of Celebras** a Celebras the Redeemed'
+  - id: xmr021
+    k: D
+    loc: in
+    en: '**Corruption of Earth and Seed**: kill Princess Theradras, the last boss'
+    it: '**Corruption of Earth and Seed**: uccidi Princess Theradras, l''ultimo boss'
+  - id: xmr022
+    k: A
+    loc: in
+    en: '**Seed of Life** from Zaetar''s Spirit, who appears after Theradras'
+    it: '**Seed of Life** dallo Zaetar''s Spirit, che compare dopo Theradras'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xmr023
+    k: T
+    loc: out
+    en: '**Twisted Evils** to Willow @(62.2,39.6|Desolace)'
+    it: '**Twisted Evils** a Willow @(62.2,39.6|Desolace)'
+  - id: xmr024
+    k: T
+    loc: out
+    en: '**The Pariah''s Instructions** to the Centaur Pariah, on the southern road @(50.4,86.6|Desolace)'
+    it: '**The Pariah''s Instructions** al Centaur Pariah, sulla strada del sud @(50.4,86.6|Desolace)'
+  - id: xmr025
+    k: T
+    loc: out
+    en: '**Vyletongue Corruption** to Talendria @(68.4,8.9|Desolace)'
+    it: '**Vyletongue Corruption** a Talendria @(68.4,8.9|Desolace)'
+  - id: xmr026
+    k: T
+    loc: out
+    en: '**Corruption of Earth and Seed** to Keeper Marandis @(63.8,10.7|Desolace)'
+    it: '**Corruption of Earth and Seed** al Keeper Marandis @(63.8,10.7|Desolace)'
+  - id: xmr027
+    k: T
+    loc: out
+    en: '**Shadowshard Fragments** to Archmage Tervosh, on your next visit to Theramore @(66.4,49.3|Dustwallow Marsh)'
+    it: '**Shadowshard Fragments** all''Archmage Tervosh, alla prossima visita a Theramore @(66.4,49.3|Dustwallow Marsh)'
+  - id: xmr028
+    k: T
+    loc: out
+    en: '**Seed of Life** to Keeper Remulos in Moonglade, on your next visit @(36.2,41.8|Moonglade)'
+    it: '**Seed of Life** al Keeper Remulos a Moonglade, alla prossima visita @(36.2,41.8|Moonglade)'

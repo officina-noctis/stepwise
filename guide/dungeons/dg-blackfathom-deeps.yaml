@@ -1,0 +1,140 @@
+# dg-blackfathom-deeps: Blackfathom Deeps
+# Format: guide/README.md
+
+title: Blackfathom Deeps
+zone: Ashenvale
+levels: 24–32
+sections:
+- title: {en: 1 · Ironforge and Stormwind (20+), it: 1 · Ironforge e Stormwind (20+)}
+  steps:
+  - id: xbf001
+    k: A
+    loc: out
+    en: '**Knowledge in the Deeps** from Gerrig Bonegrip, in the Forlorn Caverns @(50.8,5.6|Ironforge)'
+    it: '**Knowledge in the Deeps** da Gerrig Bonegrip, nelle Forlorn Caverns @(50.8,5.6|Ironforge)'
+  - id: xbf002
+    k: G
+    loc: out
+    en: take the Deeprun Tram to Stormwind
+    it: prendi il Deeprun Tram per Stormwind
+  - id: xbf003
+    k: A
+    loc: out
+    en: '**The Corruption Abroad** from Argos Nightwhisper, in the Mage Quarter @(36.3,67.6|Stormwind City)'
+    it: '**The Corruption Abroad** da Argos Nightwhisper, nel Mage Quarter @(36.3,67.6|Stormwind City)'
+  - id: xbf004
+    k: G
+    loc: out
+    en: take the boat from Stormwind Harbor to Auberdine
+    it: prendi la nave da Stormwind Harbor ad Auberdine
+- title: {en: 2 · Auberdine and Darnassus, it: 2 · Auberdine e Darnassus}
+  steps:
+  - id: xbf005
+    k: T
+    loc: out
+    en: '**The Corruption Abroad** to Gershala Nightwhisper @(38.3,43.0|Darkshore)'
+    it: '**The Corruption Abroad** a Gershala Nightwhisper @(38.3,43.0|Darkshore)'
+  - id: xbf006
+    k: A
+    loc: out
+    en: '**Researching the Corruption** from Gershala Nightwhisper'
+    it: '**Researching the Corruption** da Gershala Nightwhisper'
+  - id: xbf007
+    k: D
+    loc: out
+    en: learn the Auberdine flight path from Caylais Moonfeather, on the hill south of the inn @(36.3,45.6|Darkshore)
+    it: impara il flight path di Auberdine da Caylais Moonfeather, sulla collina a sud della locanda @(36.3,45.6|Darkshore)
+  - id: xbf008
+    k: G
+    loc: out
+    en: fly from Auberdine to Rut'theran Village and take the portal up to Darnassus
+    it: vola da Auberdine a Rut'theran Village e prendi il portale per Darnassus
+  - id: xbf009
+    k: A
+    loc: out
+    en: '**In Search of Thaelrid** from Dawnwatcher Shaedlass, on the Craftsmen''s Terrace @(55.4,25.1|Darnassus)'
+    it: '**In Search of Thaelrid** dalla Dawnwatcher Shaedlass, sul Craftsmen''s Terrace @(55.4,25.1|Darnassus)'
+  - id: xbf010
+    k: A
+    loc: out
+    en: '**Twilight Falls** from Argent Guard Manados, beside her @(55.3,24.0|Darnassus)'
+    it: '**Twilight Falls** dall''Argent Guard Manados, accanto a lei @(55.3,24.0|Darnassus)'
+  - id: xbf011
+    k: G
+    loc: out
+    en: back down to Rut'theran and fly to Auberdine
+    it: torna giù a Rut'theran e vola ad Auberdine
+  - id: xbf012
+    k: H
+    loc: out
+    en: 'set your hearthstone at the Auberdine inn: you come back here after the run'
+    it: 'imposta la hearthstone alla locanda di Auberdine: ci torni dopo la run'
+  - id: xbf013
+    k: G
+    loc: out
+    en: ride south along the coast into Ashenvale, to the sunken temple off the Zoram Strand, in the north-west corner of the zone
+    it: vai a sud lungo la costa fino ad Ashenvale, al tempio sommerso al largo della Zoram Strand, nell'angolo nord-ovest della zona
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: xbf014
+    k: D
+    loc: both
+    en: '**Researching the Corruption**: 8 Corrupted Brain Stems from the naga and satyrs, inside and outside the dungeon'
+    it: '**Researching the Corruption**: 8 Corrupted Brain Stem da naga e satiri, dentro e fuori il dungeon'
+  - id: xbf015
+    k: D
+    loc: in
+    en: '**Twilight Falls**: 10 Twilight Pendants from the Twilight''s Hammer cultists'
+    it: '**Twilight Falls**: 10 Twilight Pendant dai cultisti del Twilight''s Hammer'
+  - id: xbf016
+    k: D
+    loc: in
+    en: '**Knowledge in the Deeps**: the Lorgalis Manuscript, in an alcove of the room where you fight Ghamoo-ra'
+    it: '**Knowledge in the Deeps**: il Lorgalis Manuscript, in una nicchia della stanza dove combatti Ghamoo-ra'
+  - id: xbf017
+    k: T
+    loc: in
+    en: '**In Search of Thaelrid** to Argent Guard Thaelrid, in an alcove of the same room'
+    it: '**In Search of Thaelrid** all''Argent Guard Thaelrid, in una nicchia della stessa stanza'
+  - id: xbf018
+    k: A
+    loc: in
+    en: '**Blackfathom Villainy** from Argent Guard Thaelrid'
+    it: '**Blackfathom Villainy** dall''Argent Guard Thaelrid'
+  - id: xbf019
+    k: D
+    loc: in
+    en: '**Blackfathom Villainy**: the Head of Kelris, from Twilight Lord Kelris'
+    it: '**Blackfathom Villainy**: la Head of Kelris, dal Twilight Lord Kelris'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: xbf020
+    k: H
+    loc: out
+    en: hearth to Auberdine
+    it: hearthstone per Auberdine
+  - id: xbf021
+    k: T
+    loc: out
+    en: '**Researching the Corruption** to Gershala Nightwhisper @(38.3,43.0|Darkshore)'
+    it: '**Researching the Corruption** a Gershala Nightwhisper @(38.3,43.0|Darkshore)'
+  - id: xbf022
+    k: G
+    loc: out
+    en: fly from Auberdine to Rut'theran Village and take the portal up to Darnassus
+    it: vola da Auberdine a Rut'theran Village e prendi il portale per Darnassus
+  - id: xbf023
+    k: T
+    loc: out
+    en: '**Twilight Falls** to Argent Guard Manados @(55.3,24.0|Darnassus)'
+    it: '**Twilight Falls** all''Argent Guard Manados @(55.3,24.0|Darnassus)'
+  - id: xbf024
+    k: T
+    loc: out
+    en: '**Blackfathom Villainy** to Dawnwatcher Selgorm, on the Craftsmen''s Terrace @(56.2,24.4|Darnassus)'
+    it: '**Blackfathom Villainy** alla Dawnwatcher Selgorm, sul Craftsmen''s Terrace @(56.2,24.4|Darnassus)'
+  - id: xbf025
+    k: T
+    loc: out
+    en: '**Knowledge in the Deeps** to Gerrig Bonegrip, on your next visit to Ironforge @(50.8,5.6|Ironforge)'
+    it: '**Knowledge in the Deeps** a Gerrig Bonegrip, alla prossima visita a Ironforge @(50.8,5.6|Ironforge)'

@@ -1,0 +1,154 @@
+# redridge-2: Redridge Mountains II
+# Format: guide/README.md
+
+title: Redridge Mountains II
+zone: Redridge Mountains
+levels: 25–26
+sections:
+- title: 1 · Lakeshire (25)
+  steps:
+  - id: r2001
+    k: G
+    en: fly from Menethil Harbor to Lakeshire
+    it: vola da Menethil Harbor a Lakeshire
+  - id: r2002
+    k: A
+    en: '**Solomon''s Law** from Bailiff Conacher, in the Town Hall @(24.6,44.3)'
+    it: '**Solomon''s Law** da Bailiff Conacher, nel Town Hall @(24.6,44.3)'
+  - id: r2003
+    k: A
+    en: '**Alther''s Mill** from Foreman Oslow, if you didn''t take it in *Redridge Mountains I* @(27.1,48.6). It''s new in Forever and opens when you turn in The Everstill Bridge.'
+    it: '**Alther''s Mill** da Foreman Oslow, se non l''hai presa in *Redridge Mountains I* @(27.1,48.6). È nuova di Forever e si sblocca consegnando The Everstill Bridge.'
+  - id: r2004
+    k: A
+    en: '**An Unwelcome Guest** from Martie Jainrose, at the west edge of town @(16.8,46.3)'
+    it: '**An Unwelcome Guest** da Martie Jainrose, al margine ovest del paese @(16.8,46.3)'
+  - id: r2005
+    k: A
+    en: '**Blackrock Bounty** from Guard Howe, by the bridge south of town @(26.4,57.9)'
+    it: '**Blackrock Bounty** da Guard Howe, vicino al ponte a sud del paese @(26.4,57.9)'
+  - id: r2023
+    k: A
+    en: '**Songblade Search** from Dorin Songblade, the armorer in Lakeshire, for the Excavation Site @(25.6,46.6). It''s new in Forever and worth 6,150 XP, and its follow-up another 6,150.'
+    it: '**Songblade Search** da Dorin Songblade, l''armaiolo di Lakeshire, per l''Excavation Site @(25.6,46.6). È nuova di Forever e vale 6.150 XP, e il seguito altri 6.150.'
+  - id: r2024
+    k: A
+    en: '**What Comes Around...** from Guard Berton @(21.2,46.6), only if you plan to run The Stockade'
+    it: '**What Comes Around...** da Guard Berton @(21.2,46.6), solo se pensi di fare The Stockade'
+  - id: r2006
+    k: A
+    en: '**WANTED: Lieutenant Fangore** from the poster in front of the inn, only with your group @(21.7,46.4)'
+    it: '**WANTED: Lieutenant Fangore** dal cartello davanti alla inn, solo con il tuo gruppo @(21.7,46.4)'
+  - k: N
+    en: 'Don''t take Shadow Magic, Tharil''zun or WANTED: Gath''Ilzogg: they are elite Stonewatch Keep quests.'
+    it: 'Non prendere Shadow Magic, Tharil''zun né WANTED: Gath''Ilzogg: sono quest elite di Stonewatch Keep.'
+- title: {en: 2 · Alther's Mill and Galardell Valley (25), it: 2 · Alther's Mill e Galardell Valley (25)}
+  steps:
+  - id: r2007
+    k: D
+    en: '**Alther''s Mill**: 12 Greater Tarantulas and 6 Tarantula Eggs at the lumber mill northeast of the lake @(46.5,37.5)'
+    it: '**Alther''s Mill**: 12 Greater Tarantula e 6 Tarantula Egg alla segheria a nord-est del lago @(46.5,37.5)'
+  - k: N
+    en: Chatter, a level 23 rare spider, roams among the tarantulas. Pull it alone.
+    it: Chatter, un ragno rare di livello 23, gira tra le tarantole. Pullalo da solo.
+  - id: r2025
+    k: G
+    class: [shaman]
+    en: 'east along the north shore of the lake to Stonewatch Falls, where Lake Everstill pours out at the east end of Redridge. Murloc Nightcrawlers gather at its foot, and Stonewatch Keep''s orcs stand above: stay by the water.'
+    it: 'a est lungo la riva nord del lago fino alle Stonewatch Falls, dove il Lake Everstill si getta all''estremità est di Redridge. Ai piedi della cascata si radunano i Murloc Nightcrawler, e sopra ci sono gli orchi di Stonewatch Keep: resta vicino all''acqua.'
+  - id: r2026
+    k: D
+    class: [shaman]
+    en: '**Call of Water**: fill the Unfilled Red Waterskin at the foot of the falls. If it vanishes without counting, Hervdana gives you a new one. @(71.9,60.3)'
+    it: '**Call of Water**: riempi l''Unfilled Red Waterskin ai piedi della cascata. Se sparisce senza contare, Hervdana te ne dà uno nuovo. @(71.9,60.3)'
+  - id: r2027
+    k: G
+    class: [shaman]
+    en: back west along the lake
+    it: torna a ovest lungo il lago
+  - id: r2008
+    k: D
+    en: '**Solomon''s Law**: 10 Shadowhide Pendants from the Shadowhide gnolls in Galardell Valley @(72.4,36.3)'
+    it: '**Solomon''s Law**: 10 Shadowhide Pendant dagli gnoll Shadowhide della Galardell Valley @(72.4,36.3)'
+  - id: r2009
+    k: D
+    en: '**WANTED: Lieutenant Fangore**: with your group, his paw from Fangore (26), at the back of the same camp @(75.1,37.1)'
+    it: '**WANTED: Lieutenant Fangore**: con il tuo gruppo, la zampa di Fangore (26), in fondo allo stesso campo @(75.1,37.1)'
+  - k: N
+    en: 'A Glowing Shadowhide Pendant may drop. It starts Theocritus'' Retrieval, which ends in Elwynn Forest: off the route, so sell it.'
+    it: 'Può cadere un Glowing Shadowhide Pendant. Avvia Theocritus'' Retrieval, che finisce a Elwynn Forest: fuori percorso, quindi vendilo.'
+- title: 3 · Render's Rock (25)
+  steps:
+  - id: r2010
+    k: G
+    en: go back west along the north shore of the lake and take the road north to Render's Rock, the cave at the top of the zone
+    it: torna a ovest lungo la riva nord del lago e prendi la strada a nord fino a Render's Rock, la grotta in cima alla zona
+  - id: r2011
+    k: D
+    en: '**Blackrock Bounty**: 15 Blackrock Champions in the cave. Kill them on the way down, which also clears the path for the escort.'
+    it: '**Blackrock Bounty**: 15 Blackrock Champion nella grotta. Uccidili mentre scendi, così liberi anche la strada per la scorta.'
+  - id: r2012
+    k: A
+    en: '**Missing In Action** from Corporal Keeshan, at the bottom of the cave, down the left-hand path @(28.4,12.6)'
+    it: '**Missing In Action** da Corporal Keeshan, in fondo alla grotta, seguendo il percorso di sinistra @(28.4,12.6)'
+  - id: r2013
+    k: D
+    en: '**Missing In Action**: escort Keeshan out of the cave. He is a level 25 elite and fights well, so stay close.'
+    it: '**Missing In Action**: scorta Keeshan fuori dalla grotta. È un elite di livello 25 e combatte bene, quindi stagli vicino.'
+  - k: N
+    class: [priest]
+    en: 'Heal him. Blackrock packs ambush you on the way: shield yourself, use Psychic Scream if three come at once.'
+    it: 'Curalo. Lungo la strada ti attaccano gruppi di Blackrock: mettiti lo shield e usa Psychic Scream se ne arrivano tre insieme.'
+  - k: N
+    class: [warrior]
+    en: 'Blackrock packs ambush you on the way: Thunder Clap and Demoralizing Shout, and Taunt the ones on Keeshan.'
+    it: 'Lungo la strada ti attaccano gruppi di Blackrock: Thunder Clap e Demoralizing Shout, e Taunt su chi attacca Keeshan.'
+  - k: N
+    class: [hunter]
+    en: 'Blackrock packs ambush you on the way: send the pet on one, Freezing Trap on another, and keep Keeshan''s target under fire.'
+    it: 'Lungo la strada ti attaccano gruppi di Blackrock: il pet su uno, Freezing Trap su un altro, e spara al bersaglio di Keeshan.'
+  - k: N
+    class: [rogue]
+    en: 'Blackrock packs ambush you on the way: Gouge one, kill the others beside Keeshan, and Evasion if two turn on you.'
+    it: 'Lungo la strada ti attaccano gruppi di Blackrock: Gouge su uno, uccidi gli altri accanto a Keeshan, ed Evasion se due si girano su di te.'
+  - k: N
+    en: If the escort fails, Keeshan respawns at the bottom of the cave after a few minutes.
+    it: Se la scorta fallisce, Keeshan ricompare in fondo alla grotta dopo qualche minuto.
+  - id: r2014
+    k: G
+    en: follow the road south back to Lakeshire
+    it: segui la strada verso sud fino a Lakeshire
+- title: {en: 4 · Turn-ins and out to Duskwood (25–26), it: 4 · Consegne e via verso Duskwood (25–26)}
+  steps:
+  - id: r2015
+    k: T
+    en: '**Missing In Action** to Marshal Marris @(28.4,49.0)'
+    it: '**Missing In Action** a Marshal Marris @(28.4,49.0)'
+  - id: r2016
+    k: T
+    en: '**Alther''s Mill** to Foreman Oslow'
+    it: '**Alther''s Mill** a Foreman Oslow'
+  - id: r2017
+    k: T
+    en: '**Solomon''s Law** to Bailiff Conacher in the Town Hall'
+    it: '**Solomon''s Law** a Bailiff Conacher nel Town Hall'
+  - id: r2018
+    k: T
+    en: '**WANTED: Lieutenant Fangore** to Magistrate Solomon, in the Town Hall'
+    it: '**WANTED: Lieutenant Fangore** a Magistrate Solomon, nel Town Hall'
+  - id: r2019
+    k: T
+    en: '**Blackrock Bounty** to Guard Howe'
+    it: '**Blackrock Bounty** a Guard Howe'
+  - id: r2020
+    k: D
+    en: '**An Unwelcome Guest**: Bellygrub, an elite boar (24), forages in the field west of Lakeshire @(10.6,49.3). Pull him from range toward the Lakeshire guards, who help you kill him.'
+    it: '**An Unwelcome Guest**: Bellygrub, un cinghiale elite (24), pascola nel campo a ovest di Lakeshire @(10.6,49.3). Tiralo da lontano verso le guardie di Lakeshire, che ti aiutano a ucciderlo.'
+  - id: r2021
+    k: T
+    en: '**An Unwelcome Guest** to Martie Jainrose'
+    it: '**An Unwelcome Guest** a Martie Jainrose'
+  - id: r2022
+    k: G
+    en: walk west to Three Corners and take the road south into Duskwood, to Darkshire, for *Duskwood*
+    it: cammina a ovest fino a Three Corners e prendi la strada a sud per Duskwood, fino a Darkshire, per *Duskwood*

@@ -1,0 +1,368 @@
+# dg-blackrock-depths: Blackrock Depths
+# Format: guide/README.md
+
+title: Blackrock Depths
+zone: Burning Steppes
+levels: 52–60
+sections:
+- title: 1 · Ironforge (50+)
+  steps:
+  - id: xbd001
+    k: A
+    loc: out
+    en: '**The Smoldering Ruins of Thaurissan** from Royal Historian Archesonus, next to King Magni @(38.4,55.3|Ironforge)'
+    it: '**The Smoldering Ruins of Thaurissan** dal Royal Historian Archesonus, accanto a King Magni @(38.4,55.3|Ironforge)'
+  - id: xbd002
+    k: D
+    loc: out
+    en: '**The Smoldering Ruins of Thaurissan**: listen to his story'
+    it: '**The Smoldering Ruins of Thaurissan**: ascolta la sua storia'
+  - id: xbd003
+    k: T
+    loc: out
+    en: '**The Smoldering Ruins of Thaurissan** to Royal Historian Archesonus'
+    it: '**The Smoldering Ruins of Thaurissan** al Royal Historian Archesonus'
+  - id: xbd004
+    k: A
+    loc: out
+    en: the next **The Smoldering Ruins of Thaurissan** from Royal Historian Archesonus
+    it: la **The Smoldering Ruins of Thaurissan** successiva dal Royal Historian Archesonus
+  - id: xbd007
+    k: G
+    loc: out
+    en: fly from Ironforge to Morgan's Vigil
+    it: vola da Ironforge a Morgan's Vigil
+- title:
+    en: 2 · Burning Steppes, then the True Masters relay
+    it: 2 · Burning Steppes, poi la staffetta dei True Masters
+    _flow: false
+  steps:
+  - id: xbd008
+    k: A
+    loc: out
+    en: '**The Good Stuff** from Oralius @(84.6,68.7|Burning Steppes)'
+    it: '**The Good Stuff** da Oralius @(84.6,68.7|Burning Steppes)'
+  - id: xbd009
+    k: A
+    loc: out
+    en: '**Overmaster Pyron** from Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+    it: '**Overmaster Pyron** da Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+  - id: xbd010
+    k: A
+    loc: out
+    en: '**Dragonkin Menace** from Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    it: '**Dragonkin Menace** da Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+  - id: xbd011
+    k: D
+    loc: out
+    en: '**Dragonkin Menace**: 15 Black Broodlings, 10 Black Dragonspawn, 4 Black Wyrmkin and a Black Drake, on the slopes north of Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
+    it: '**Dragonkin Menace**: 15 Black Broodling, 10 Black Dragonspawn, 4 Black Wyrmkin e un Black Drake, sui pendii a nord di Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
+  - id: xbd032
+    k: D
+    loc: out
+    en: '**The Smoldering Ruins of Thaurissan**: 12 Thaurissan Relics in the Ruins of Thaurissan, among mobs of 53–57: bring your group @(61.9,39.0|Burning Steppes)'
+    it: '**The Smoldering Ruins of Thaurissan**: 12 Thaurissan Relic nelle Ruins of Thaurissan, tra mob di 53–57: porta il gruppo @(61.9,39.0|Burning Steppes)'
+  - id: xbd012
+    k: T
+    loc: out
+    en: '**Dragonkin Menace** to Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    it: '**Dragonkin Menace** a Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+  - id: xbd013
+    k: A
+    loc: out
+    en: '**The True Masters** from Helendis Riverhorn'
+    it: '**The True Masters** da Helendis Riverhorn'
+  - id: xbd014
+    k: G
+    loc: out
+    en: fly from Morgan's Vigil to Lakeshire
+    it: vola da Morgan's Vigil a Lakeshire
+  - id: xbd015
+    k: T
+    loc: out
+    en: '**The True Masters** to Magistrate Solomon, in the town hall @(24.9,44.4|Redridge Mountains)'
+    it: '**The True Masters** al Magistrate Solomon, nel municipio @(24.9,44.4|Redridge Mountains)'
+  - id: xbd016
+    k: A
+    loc: out
+    en: the next **The True Masters** from Magistrate Solomon
+    it: la **The True Masters** successiva dal Magistrate Solomon
+  - id: xbd017
+    k: G
+    loc: out
+    en: fly from Lakeshire to Stormwind
+    it: vola da Lakeshire a Stormwind
+  - id: xbd018
+    k: T
+    loc: out
+    en: '**The True Masters** to Highlord Bolvar Fordragon, in Stormwind Keep @(80.2,38.3|Stormwind City)'
+    it: '**The True Masters** all''Highlord Bolvar Fordragon, a Stormwind Keep @(80.2,38.3|Stormwind City)'
+  - id: xbd019
+    k: A
+    loc: out
+    en: the next **The True Masters** from Highlord Bolvar Fordragon
+    it: la **The True Masters** successiva dall'Highlord Bolvar Fordragon
+  - id: xbd020
+    k: D
+    loc: out
+    en: '**The True Masters**: listen to Bolvar'
+    it: '**The True Masters**: ascolta Bolvar'
+  - id: xbd021
+    k: T
+    loc: out
+    en: '**The True Masters** to Highlord Bolvar Fordragon'
+    it: '**The True Masters** all''Highlord Bolvar Fordragon'
+  - id: xbd022
+    k: A
+    loc: out
+    en: the next **The True Masters** from Highlord Bolvar Fordragon
+    it: la **The True Masters** successiva dall'Highlord Bolvar Fordragon
+  - id: xbd065
+    k: G
+    loc: out
+    en: take the Deeprun Tram to Ironforge
+    it: prendi il Deeprun Tram per Ironforge
+  - id: xbd066
+    k: T
+    loc: out
+    en: '**The Smoldering Ruins of Thaurissan** to Royal Historian Archesonus @(38.4,55.3|Ironforge)'
+    it: '**The Smoldering Ruins of Thaurissan** al Royal Historian Archesonus @(38.4,55.3|Ironforge)'
+  - id: xbd067
+    k: A
+    loc: out
+    en: '**Kharan Mighthammer** from King Magni Bronzebeard, beside him @(39.1,56.2|Ironforge)'
+    it: '**Kharan Mighthammer** da King Magni Bronzebeard, accanto a lui @(39.1,56.2|Ironforge)'
+  - id: xbd005
+    k: G
+    loc: out
+    en: ride out to Kharanos
+    it: esci a cavallo fino a Kharanos
+  - id: xbd006
+    k: A
+    loc: out
+    en: '**Hurley Blackbreath** from Ragnar Thunderbrew, in the Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
+    it: '**Hurley Blackbreath** da Ragnar Thunderbrew, nella Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
+  - id: xbd023
+    k: G
+    loc: out
+    en: back to Ironforge and fly to Lakeshire
+    it: torna a Ironforge e vola a Lakeshire
+  - id: xbd024
+    k: T
+    loc: out
+    en: '**The True Masters** to Magistrate Solomon @(24.9,44.4|Redridge Mountains)'
+    it: '**The True Masters** al Magistrate Solomon @(24.9,44.4|Redridge Mountains)'
+  - id: xbd025
+    k: A
+    loc: out
+    en: the next **The True Masters** from Magistrate Solomon
+    it: la **The True Masters** successiva dal Magistrate Solomon
+  - id: xbd026
+    k: G
+    loc: out
+    en: fly from Lakeshire to Morgan's Vigil
+    it: vola da Lakeshire a Morgan's Vigil
+  - id: xbd027
+    k: T
+    loc: out
+    en: '**The True Masters** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+    it: '**The True Masters** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+  - id: xbd028
+    k: A
+    loc: out
+    en: the last **The True Masters** from Marshal Maxwell
+    it: l'ultima **The True Masters** dal Marshal Maxwell
+  - id: xbd029
+    k: D
+    loc: out
+    en: '**The True Masters**: listen to Maxwell'
+    it: '**The True Masters**: ascolta Maxwell'
+  - id: xbd030
+    k: T
+    loc: out
+    en: '**The True Masters** to Marshal Maxwell'
+    it: '**The True Masters** al Marshal Maxwell'
+  - id: xbd031
+    k: A
+    loc: out
+    en: '**Marshal Windsor** from Marshal Maxwell'
+    it: '**Marshal Windsor** dal Marshal Maxwell'
+  - id: xbd033
+    k: G
+    loc: out
+    en: west along the road to Flame Crest
+    it: a ovest lungo la strada fino a Flame Crest
+  - id: xbd034
+    k: A
+    loc: out
+    en: '**The Heart of the Mountain** from Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+    it: '**The Heart of the Mountain** da Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+  - id: xbd035
+    k: A
+    loc: out
+    en: '**Ribbly Screwspigot** from Yuka Screwspigot, beside him @(66.0,22.0|Burning Steppes)'
+    it: '**Ribbly Screwspigot** da Yuka Screwspigot, accanto a lui @(66.0,22.0|Burning Steppes)'
+- title: 3 · Blackrock Mountain
+  steps:
+  - id: xbd036
+    k: G
+    loc: out
+    en: west into Blackrock Mountain
+    it: a ovest dentro Blackrock Mountain
+  - id: xbd037
+    k: A
+    loc: out
+    en: '**Dark Iron Legacy** from Franclorn Forgewright: he''s a ghost and you only see him while you''re dead. Die near his statue, in the middle of the mountain, and talk to him before you resurrect. @(29.0,28.9|Burning Steppes)'
+    it: '**Dark Iron Legacy** da Franclorn Forgewright: è un fantasma e lo vedi solo da morto. Muori vicino alla sua statua, al centro della montagna, e parlagli prima di resuscitare. @(29.0,28.9|Burning Steppes)'
+  - id: xbd038
+    k: T
+    loc: out
+    en: '**Dark Iron Legacy** to Franclorn Forgewright'
+    it: '**Dark Iron Legacy** a Franclorn Forgewright'
+  - id: xbd039
+    k: A
+    loc: out
+    en: the next **Dark Iron Legacy** from Franclorn Forgewright
+    it: la **Dark Iron Legacy** successiva da Franclorn Forgewright
+  - id: xbd040
+    k: D
+    loc: out
+    en: '**Overmaster Pyron**: kill Overmaster Pyron, an elite (52) at the gate of Blackrock Depths, just before the portal'
+    it: '**Overmaster Pyron**: uccidi l''Overmaster Pyron, un elite (52) al cancello di Blackrock Depths, appena prima del portale'
+  - id: xbd041
+    k: G
+    loc: out
+    en: 'back to Morgan''s Vigil, about four minutes: Incendius! is a dungeon quest'
+    it: 'torna a Morgan''s Vigil, circa quattro minuti: Incendius! è una quest del dungeon'
+  - id: xbd042
+    k: T
+    loc: out
+    en: '**Overmaster Pyron** to Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+    it: '**Overmaster Pyron** a Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+  - id: xbd043
+    k: A
+    loc: out
+    en: '**Incendius!** from Jalinda Sprig'
+    it: '**Incendius!** da Jalinda Sprig'
+  - id: xbd044
+    k: G
+    loc: out
+    en: back to Blackrock Mountain and through the portal
+    it: di nuovo a Blackrock Mountain e dentro il portale
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: xbd045
+    k: D
+    loc: in
+    en: '**The Good Stuff**: 20 Dark Iron Fanny Packs from the Dark Iron dwarves'
+    it: '**The Good Stuff**: 20 Dark Iron Fanny Pack dai nani Dark Iron'
+  - id: xbd046
+    k: D
+    loc: in
+    en: '**Marshal Windsor**: find Marshal Windsor in the Detention Block'
+    it: '**Marshal Windsor**: trova il Marshal Windsor nel Detention Block'
+  - id: xbd047
+    k: T
+    loc: in
+    en: '**Marshal Windsor** to Marshal Windsor'
+    it: '**Marshal Windsor** al Marshal Windsor'
+  - id: xbd048
+    k: A
+    loc: in
+    en: '**Abandoned Hope** from Marshal Windsor'
+    it: '**Abandoned Hope** dal Marshal Windsor'
+  - k: N
+    en: 'Some Dark Iron mobs drop A Crumpled Up Note: it starts A Crumpled Up Note, then A Shred of Hope, then Jail Break!, Windsor''s escort out of the Detention Block.'
+    it: 'Alcuni mob Dark Iron lasciano A Crumpled Up Note: avvia A Crumpled Up Note, poi A Shred of Hope, poi Jail Break!, la scorta di Windsor fuori dal Detention Block.'
+  - id: xbd049
+    k: T
+    loc: in
+    en: '**Kharan Mighthammer** to Kharan Mighthammer: loot the Prison Cell Key from High Interrogator Gerstahn to open his cell'
+    it: '**Kharan Mighthammer** a Kharan Mighthammer: prendi la Prison Cell Key dall''High Interrogator Gerstahn per aprire la sua cella'
+  - id: xbd050
+    k: A
+    loc: in
+    en: '**Kharan''s Tale** from Kharan Mighthammer'
+    it: '**Kharan''s Tale** da Kharan Mighthammer'
+  - id: xbd068
+    k: T
+    loc: in
+    en: '**Kharan''s Tale** to Kharan Mighthammer, once he has told it'
+    it: '**Kharan''s Tale** a Kharan Mighthammer, quando ha finito di raccontare'
+  - id: xbd069
+    k: A
+    loc: in
+    en: '**The Bearer of Bad News** from Kharan Mighthammer'
+    it: '**The Bearer of Bad News** da Kharan Mighthammer'
+  - id: xbd051
+    k: D
+    loc: in
+    en: '**Incendius!**: kill Lord Incendius'
+    it: '**Incendius!**: uccidi Lord Incendius'
+  - id: xbd052
+    k: D
+    loc: in
+    en: '**Dark Iron Legacy**: take Ironfel from Fineous Darkvire and place it at the Monument of Franclorn Forgewright, behind Pyromancer Loregrain. You get the Shadowforge Key.'
+    it: '**Dark Iron Legacy**: prendi Ironfel da Fineous Darkvire e mettilo al Monument of Franclorn Forgewright, dietro il Pyromancer Loregrain. Ricevi la Shadowforge Key.'
+  - id: xbd053
+    k: D
+    loc: in
+    en: '**Hurley Blackbreath**: break the three Thunderbrew Lager Kegs in the Grim Guzzler''s storage to call Hurley, then take the Lost Thunderbrew Recipe'
+    it: '**Hurley Blackbreath**: rompi i tre Thunderbrew Lager Keg nel magazzino del Grim Guzzler per chiamare Hurley, poi prendi la Lost Thunderbrew Recipe'
+  - id: xbd054
+    k: D
+    loc: in
+    en: '**Ribbly Screwspigot**: talk to Ribbly in the Grim Guzzler until he''s attackable and take his head'
+    it: '**Ribbly Screwspigot**: parla con Ribbly nel Grim Guzzler finché non diventa attaccabile e prendi la sua testa'
+  - id: xbd055
+    k: D
+    loc: in
+    en: '**The Heart of the Mountain**: 12 Relic Coffer Keys from the Dark Iron mobs, open the coffers in the Black Vault, then kill Watchman Doomgrip and the golems for the red gem'
+    it: '**The Heart of the Mountain**: 12 Relic Coffer Key dai mob Dark Iron, apri i forzieri nel Black Vault, poi uccidi il Watchman Doomgrip e i golem per la gemma rossa'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: xbd056
+    k: T
+    loc: out
+    en: '**The Good Stuff** to Oralius @(84.6,68.7|Burning Steppes)'
+    it: '**The Good Stuff** a Oralius @(84.6,68.7|Burning Steppes)'
+  - id: xbd057
+    k: T
+    loc: out
+    en: '**Incendius!** to Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+    it: '**Incendius!** a Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+  - id: xbd058
+    k: T
+    loc: out
+    en: '**Abandoned Hope** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+    it: '**Abandoned Hope** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+  - id: xbd059
+    k: T
+    loc: out
+    en: '**The Heart of the Mountain** to Maxwort Uberglint, at Flame Crest @(65.1,23.9|Burning Steppes)'
+    it: '**The Heart of the Mountain** a Maxwort Uberglint, a Flame Crest @(65.1,23.9|Burning Steppes)'
+  - id: xbd060
+    k: T
+    loc: out
+    en: '**Ribbly Screwspigot** to Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
+    it: '**Ribbly Screwspigot** a Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
+  - id: xbd061
+    k: G
+    loc: out
+    en: fly from Morgan's Vigil to Ironforge
+    it: vola da Morgan's Vigil a Ironforge
+  - id: xbd062
+    k: T
+    loc: out
+    en: '**The Bearer of Bad News** to King Magni Bronzebeard @(39.1,56.2|Ironforge)'
+    it: '**The Bearer of Bad News** a King Magni Bronzebeard @(39.1,56.2|Ironforge)'
+  - id: xbd063
+    k: A
+    loc: out
+    en: '**The Fate of the Kingdom** from King Magni Bronzebeard, for your second run: kill Emperor Dagran Thaurissan without killing Princess Moira'
+    it: '**The Fate of the Kingdom** da King Magni Bronzebeard, per la seconda run: uccidi l''Emperor Dagran Thaurissan senza uccidere Princess Moira'
+  - id: xbd064
+    k: T
+    loc: out
+    en: '**Hurley Blackbreath** to Ragnar Thunderbrew in Kharanos @(46.8,52.4|Dun Morogh)'
+    it: '**Hurley Blackbreath** a Ragnar Thunderbrew a Kharanos @(46.8,52.4|Dun Morogh)'

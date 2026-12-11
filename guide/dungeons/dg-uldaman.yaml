@@ -1,0 +1,327 @@
+# dg-uldaman: Uldaman
+# Format: guide/README.md
+
+title: Uldaman
+zone: Badlands
+levels: 41–51
+sections:
+- title: {en: 1 · Ironforge and Loch Modan (38+), it: 1 · Ironforge e Loch Modan (38+)}
+  steps:
+  - id: xul001
+    k: A
+    loc: out
+    en: '**Reclaimed Treasures** from Krom Stoutarm, in the Hall of Explorers @(74.2,9.4|Ironforge)'
+    it: '**Reclaimed Treasures** da Krom Stoutarm, nella Hall of Explorers @(74.2,9.4|Ironforge)'
+  - id: xul002
+    k: A
+    loc: out
+    en: '**The Lost Dwarves** and **Ironband Wants You!** from Prospector Stormpike, beside him @(74.6,11.7|Ironforge)'
+    it: '**The Lost Dwarves** e **Ironband Wants You!** dal Prospector Stormpike, accanto a lui @(74.6,11.7|Ironforge)'
+  - id: xul003
+    k: G
+    loc: out
+    en: fly from Ironforge to Thelsamar
+    it: vola da Ironforge a Thelsamar
+  - id: xul004
+    k: A
+    loc: out
+    en: '**Badlands Reagent Run** from Ghak Healtouch @(37.1,49.4|Loch Modan)'
+    it: '**Badlands Reagent Run** da Ghak Healtouch @(37.1,49.4|Loch Modan)'
+  - id: xul005
+    k: T
+    loc: out
+    en: '**Ironband Wants You!** to Prospector Ironband, at the excavation site east of the lake @(65.9,65.6|Loch Modan)'
+    it: '**Ironband Wants You!** al Prospector Ironband, allo scavo a est del lago @(65.9,65.6|Loch Modan)'
+  - id: xul006
+    k: A
+    loc: out
+    en: '**Find Agmond** from Prospector Ironband'
+    it: '**Find Agmond** dal Prospector Ironband'
+  - id: xul007
+    k: G
+    loc: out
+    en: south through the Loch Modan pass into the Badlands
+    it: a sud attraverso il passo di Loch Modan fino alle Badlands
+- title: {en: '2 · Badlands, first round', it: '2 · Badlands, primo giro'}
+  steps:
+  - id: xul008
+    k: A
+    loc: out
+    en: '**A Sign of Hope** from the Crumpled Map, at Hammertoe''s Digsite @(53.0,33.9|Badlands)'
+    it: '**A Sign of Hope** dalla Crumpled Map, all''Hammertoe''s Digsite @(53.0,33.9|Badlands)'
+  - id: xul009
+    k: T
+    loc: out
+    en: '**A Sign of Hope** to Prospector Ryedol, south of the digsite @(53.4,43.4|Badlands)'
+    it: '**A Sign of Hope** al Prospector Ryedol, a sud dello scavo @(53.4,43.4|Badlands)'
+  - id: xul010
+    k: A
+    loc: out
+    en: the next **A Sign of Hope** from Prospector Ryedol
+    it: la **A Sign of Hope** successiva dal Prospector Ryedol
+  - id: xul011
+    k: D
+    loc: out
+    en: '**Badlands Reagent Run**: 10 Crag Coyote Fangs from the coyotes around Ryedol @(51.2,45.0|Badlands), 5 Buzzard Gizzards from the buzzards further south @(50.3,60.0|Badlands), and 5 Rock Elemental Shards from the Lesser Rock Elementals in the west @(21.6,47.9|Badlands)'
+    it: '**Badlands Reagent Run**: 10 Crag Coyote Fang dai coyote intorno a Ryedol @(51.2,45.0|Badlands), 5 Buzzard Gizzard dagli avvoltoi più a sud @(50.3,60.0|Badlands) e 5 Rock Elemental Shard dai Lesser Rock Elemental a ovest @(21.6,47.9|Badlands)'
+  - id: xul012
+    k: T
+    loc: out
+    en: '**Find Agmond** at the Battered Dwarven Skeleton @(50.9,62.4|Badlands)'
+    it: '**Find Agmond** al Battered Dwarven Skeleton @(50.9,62.4|Badlands)'
+  - id: xul013
+    k: A
+    loc: out
+    en: '**Murdaloc** from the Battered Dwarven Skeleton'
+    it: '**Murdaloc** dal Battered Dwarven Skeleton'
+  - id: xul014
+    k: D
+    loc: out
+    en: '**Murdaloc**: kill Murdaloc @(49.6,66.3|Badlands) and 12 Stonevault Bonesnappers around him @(49.7,71.7|Badlands)'
+    it: '**Murdaloc**: uccidi Murdaloc @(49.6,66.3|Badlands) e 12 Stonevault Bonesnapper intorno a lui @(49.7,71.7|Badlands)'
+  - id: xul015
+    k: A
+    loc: out
+    en: '**Solution to Doom** from Theldurin the Lost, a little further south @(51.4,76.9|Badlands)'
+    it: '**Solution to Doom** da Theldurin the Lost, poco più a sud @(51.4,76.9|Badlands)'
+  - id: xul016
+    k: G
+    loc: out
+    en: north to the excavation in the north of the Badlands
+    it: a nord fino allo scavo nel nord delle Badlands
+  - id: xul017
+    k: T
+    loc: out
+    en: '**A Sign of Hope** to Hammertoe Grez @(37.9,10.6|Badlands)'
+    it: '**A Sign of Hope** ad Hammertoe Grez @(37.9,10.6|Badlands)'
+  - id: xul018
+    k: A
+    loc: out
+    en: '**Amulet of Secrets** from Hammertoe Grez'
+    it: '**Amulet of Secrets** da Hammertoe Grez'
+  - id: xul019
+    k: D
+    loc: out
+    en: '**Reclaimed Treasures**: Krom Stoutarm''s Chest, in the outer caves of Uldaman @(35.6,23.5|Badlands)'
+    it: '**Reclaimed Treasures**: il Krom Stoutarm''s Chest, nelle grotte esterne di Uldaman @(35.6,23.5|Badlands)'
+  - id: xul020
+    k: D
+    loc: out
+    en: '**Amulet of Secrets**: kill Magregan Deepshadow, just outside the dungeon portal, for Hammertoe''s Amulet @(39.0,19.7|Badlands)'
+    it: '**Amulet of Secrets**: uccidi Magregan Deepshadow, appena fuori dal portale, per l''Hammertoe''s Amulet @(39.0,19.7|Badlands)'
+  - id: xul021
+    k: T
+    loc: out
+    en: '**Amulet of Secrets** to Hammertoe Grez @(37.9,10.6|Badlands)'
+    it: '**Amulet of Secrets** ad Hammertoe Grez @(37.9,10.6|Badlands)'
+  - id: xul022
+    k: A
+    loc: out
+    en: '**Prospect of Faith** from Hammertoe Grez'
+    it: '**Prospect of Faith** da Hammertoe Grez'
+  - id: xul023
+    k: T
+    loc: out
+    en: '**Prospect of Faith** to Prospector Ryedol @(53.4,43.4|Badlands)'
+    it: '**Prospect of Faith** al Prospector Ryedol @(53.4,43.4|Badlands)'
+  - id: xul024
+    k: A
+    loc: out
+    en: the next **Prospect of Faith** from Prospector Ryedol
+    it: la **Prospect of Faith** successiva dal Prospector Ryedol
+  - id: xul025
+    k: G
+    loc: out
+    en: north through the pass back into Loch Modan
+    it: a nord attraverso il passo di nuovo a Loch Modan
+- title: {en: 3 · Loch Modan and Ironforge, it: 3 · Loch Modan e Ironforge}
+  steps:
+  - id: xul026
+    k: T
+    loc: out
+    en: '**Murdaloc** to Prospector Ironband @(65.9,65.6|Loch Modan)'
+    it: '**Murdaloc** al Prospector Ironband @(65.9,65.6|Loch Modan)'
+  - id: xul027
+    k: A
+    loc: out
+    en: '**Agmond''s Fate** from Prospector Ironband'
+    it: '**Agmond''s Fate** dal Prospector Ironband'
+  - id: xul028
+    k: T
+    loc: out
+    en: '**Badlands Reagent Run** to Ghak Healtouch @(37.1,49.4|Loch Modan)'
+    it: '**Badlands Reagent Run** a Ghak Healtouch @(37.1,49.4|Loch Modan)'
+  - id: xul029
+    k: A
+    loc: out
+    en: '**Uldaman Reagent Run** from Ghak Healtouch'
+    it: '**Uldaman Reagent Run** da Ghak Healtouch'
+  - id: xul030
+    k: G
+    loc: out
+    en: fly from Thelsamar to Ironforge
+    it: vola da Thelsamar a Ironforge
+  - id: xul031
+    k: T
+    loc: out
+    en: '**Reclaimed Treasures** to Krom Stoutarm @(74.2,9.4|Ironforge)'
+    it: '**Reclaimed Treasures** a Krom Stoutarm @(74.2,9.4|Ironforge)'
+  - id: xul032
+    k: T
+    loc: out
+    en: '**Prospect of Faith** to Historian Karnik @(77.5,11.8|Ironforge)'
+    it: '**Prospect of Faith** all''Historian Karnik @(77.5,11.8|Ironforge)'
+  - id: xul033
+    k: A
+    loc: out
+    en: '**Passing Word of a Threat** from Historian Karnik'
+    it: '**Passing Word of a Threat** dall''Historian Karnik'
+  - id: xul034
+    k: T
+    loc: out
+    en: '**Passing Word of a Threat** to Advisor Belgrum, beside him @(77.3,9.7|Ironforge)'
+    it: '**Passing Word of a Threat** all''Advisor Belgrum, accanto a lui @(77.3,9.7|Ironforge)'
+  - id: xul035
+    k: A
+    loc: out
+    en: the next **Passing Word of a Threat** from Advisor Belgrum
+    it: la **Passing Word of a Threat** successiva dall'Advisor Belgrum
+  - id: xul036
+    k: T
+    loc: out
+    en: '**Passing Word of a Threat** to Historian Karnik'
+    it: '**Passing Word of a Threat** all''Historian Karnik'
+  - id: xul037
+    k: A
+    loc: out
+    en: '**An Ambassador of Evil** from Historian Karnik'
+    it: '**An Ambassador of Evil** dall''Historian Karnik'
+  - id: xul038
+    k: H
+    loc: out
+    en: set your hearthstone in Ironforge if it isn't there already
+    it: imposta la hearthstone a Ironforge se non è già lì
+  - id: xul039
+    k: G
+    loc: out
+    en: fly to Thelsamar and ride back south into the Badlands
+    it: vola a Thelsamar e torna a sud nelle Badlands
+- title: {en: '4 · Badlands, second round', it: '4 · Badlands, secondo giro'}
+  steps:
+  - id: xul040
+    k: D
+    loc: out
+    en: '**An Ambassador of Evil**: kill Ambassador Infernus for his bracer @(42.1,28.9|Badlands)'
+    it: '**An Ambassador of Evil**: uccidi l''Ambassador Infernus per il suo bracciale @(42.1,28.9|Badlands)'
+  - id: xul041
+    k: D
+    loc: out
+    en: '**Agmond''s Fate**: 4 Carved Stone Urns, in the outer caves of Uldaman @(35.0,22.1|Badlands)'
+    it: '**Agmond''s Fate**: 4 Carved Stone Urn, nelle grotte esterne di Uldaman @(35.0,22.1|Badlands)'
+  - id: xul042
+    k: H
+    loc: out
+    en: hearth to Ironforge
+    it: hearthstone per Ironforge
+  - id: xul043
+    k: T
+    loc: out
+    en: '**An Ambassador of Evil** to Advisor Belgrum @(77.3,9.7|Ironforge)'
+    it: '**An Ambassador of Evil** all''Advisor Belgrum @(77.3,9.7|Ironforge)'
+  - id: xul044
+    k: A
+    loc: out
+    en: '**The Lost Tablets of Will** from Advisor Belgrum'
+    it: '**The Lost Tablets of Will** dall''Advisor Belgrum'
+  - id: xul045
+    k: G
+    loc: out
+    en: fly to Thelsamar and ride to the Uldaman entrance, through the outer caves past Hammertoe's excavation
+    it: vola a Thelsamar e vai all'ingresso di Uldaman, attraverso le grotte esterne oltre lo scavo di Hammertoe
+  - k: N
+    en: 'Short on time? Drop The Lost Tablets of Will and skip the hearth: you save about 25 minutes and lose about 20,000 XP.'
+    it: 'Poco tempo? Lascia The Lost Tablets of Will e salta la hearthstone: risparmi circa 25 minuti e perdi circa 20.000 XP.'
+- title: {en: 5 · Inside, it: 5 · Dentro}
+  steps:
+  - id: xul046
+    k: T
+    loc: in
+    en: '**The Lost Dwarves** to Baelog, in the first big hall'
+    it: '**The Lost Dwarves** a Baelog, nella prima grande sala'
+  - id: xul047
+    k: A
+    loc: in
+    en: '**The Hidden Chamber** from Baelog'
+    it: '**The Hidden Chamber** da Baelog'
+  - id: xul048
+    k: D
+    loc: in
+    en: '**The Hidden Chamber**: open the chest beside Baelog for the Gni''kiv Medallion, combine it with the Shaft of Tsol from Revelosh into the Staff of Prehistoria, use it on the machine above the miniature town to call Ironaya, kill her, and walk into the chamber she came from'
+    it: '**The Hidden Chamber**: apri il forziere accanto a Baelog per il Gni''kiv Medallion, combinalo con lo Shaft of Tsol di Revelosh nello Staff of Prehistoria, usalo sulla macchina sopra la città in miniatura per chiamare Ironaya, uccidila ed entra nella camera da cui è uscita'
+  - id: xul049
+    k: D
+    loc: in
+    en: '**Uldaman Reagent Run**: 12 Magenta Fungus Caps, on the ground all through the dungeon'
+    it: '**Uldaman Reagent Run**: 12 Magenta Fungus Cap, a terra in tutto il dungeon'
+  - id: xul050
+    k: D
+    loc: in
+    en: '**The Lost Tablets of Will**: the Tablet of Will, near Galgann Firehammer'
+    it: '**The Lost Tablets of Will**: la Tablet of Will, vicino a Galgann Firehammer'
+  - id: xul051
+    k: D
+    loc: in
+    en: '**Solution to Doom**: the Tablet of Ryun''eh, in the same area'
+    it: '**Solution to Doom**: la Tablet of Ryun''eh, nella stessa zona'
+  - id: xul052
+    k: A
+    loc: in
+    en: '**The Platinum Discs** from the Discs of Norgannon, behind Archaedas, the last boss'
+    it: '**The Platinum Discs** dai Discs of Norgannon, dietro Archaedas, l''ultimo boss'
+  - id: xul053
+    k: T
+    loc: in
+    en: '**The Platinum Discs** at the Discs of Norgannon'
+    it: '**The Platinum Discs** ai Discs of Norgannon'
+  - id: xul054
+    k: A
+    loc: in
+    en: the next **The Platinum Discs** from the Discs of Norgannon
+    it: la **The Platinum Discs** successiva dai Discs of Norgannon
+- title: {en: 6 · After the run, it: 6 · Dopo la run}
+  steps:
+  - id: xul055
+    k: T
+    loc: out
+    en: '**Solution to Doom** to Theldurin the Lost @(51.4,76.9|Badlands)'
+    it: '**Solution to Doom** a Theldurin the Lost @(51.4,76.9|Badlands)'
+  - id: xul056
+    k: T
+    loc: out
+    en: '**Agmond''s Fate** to Prospector Ironband @(65.9,65.6|Loch Modan)'
+    it: '**Agmond''s Fate** al Prospector Ironband @(65.9,65.6|Loch Modan)'
+  - id: xul057
+    k: T
+    loc: out
+    en: '**Uldaman Reagent Run** to Ghak Healtouch @(37.1,49.4|Loch Modan)'
+    it: '**Uldaman Reagent Run** a Ghak Healtouch @(37.1,49.4|Loch Modan)'
+  - id: xul058
+    k: G
+    loc: out
+    en: fly from Thelsamar to Ironforge
+    it: vola da Thelsamar a Ironforge
+  - id: xul059
+    k: T
+    loc: out
+    en: '**The Lost Tablets of Will** to Advisor Belgrum @(77.3,9.7|Ironforge)'
+    it: '**The Lost Tablets of Will** all''Advisor Belgrum @(77.3,9.7|Ironforge)'
+  - id: xul060
+    k: T
+    loc: out
+    en: '**The Hidden Chamber** to Prospector Stormpike @(74.6,11.7|Ironforge)'
+    it: '**The Hidden Chamber** al Prospector Stormpike @(74.6,11.7|Ironforge)'
+  - id: xul061
+    k: T
+    loc: out
+    en: '**The Platinum Discs** to High Explorer Magellas @(69.9,18.5|Ironforge)'
+    it: '**The Platinum Discs** all''High Explorer Magellas @(69.9,18.5|Ironforge)'
