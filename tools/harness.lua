@@ -1107,6 +1107,40 @@ do
     realprint("ALL OK hearth order")
 end
 
+-- Step coordinates on the map of their quest: a coordinate that matches one of the quest's
+-- QuestieDB points only on another map has the wrong zone (the chapter's, not the one it's in)
+do
+    local D = ns.Data
+    local mapName = {}
+    for n, m in pairs(D.zoneMaps) do mapName[m] = mapName[m] or n end
+    local function near(a, b) return math.abs(a[1] - b[1]) <= 0.8 and math.abs(a[2] - b[2]) <= 0.8 end
+    local wrong = {}
+    for cid, ch in pairs(D.chapters) do
+        for _, st in ipairs(ch.steps) do
+            for _, c in ipairs(st.q and st.c or {}) do
+                local m, same, other = D.zoneMaps[c[3]], false, nil
+                for _, key in ipairs(st.q) do
+                    local q = D.quests[key] or {}
+                    for _, f in ipairs({ "g", "e", "o" }) do
+                        for _, p in ipairs(q[f] or {}) do
+                            if near(c, p) then
+                                if p[3] == m then same = true else other = mapName[p[3]] or tostring(p[3]) end
+                            end
+                        end
+                    end
+                end
+                if not same and other then wrong[#wrong + 1] = st.id .. " " .. tostring(c[3]) .. " -> " .. other end
+            end
+        end
+    end
+    table.sort(wrong)
+    check(#wrong == 0, "step coordinates on their quest's map (" .. table.concat(wrong, ", ", 1, math.min(#wrong, 5)) .. ")")
+    check(FG.stepById["ug007"].c[1][3] == "Tanaris" and FG.stepById["ws050"].c[1][3] == "Un'Goro Crater",
+        "Gadgetzan in the Un'Goro chapter is in Tanaris, Torwa in the Winterspring chapter in Un'Goro")
+    check(FG.stepById["ar024"].c[1][3] == "Hillsbrad Foothills", "the way to Thoradin's Wall in the Arathi chapter is in Hillsbrad")
+    realprint("ALL OK coordinate zones")
+end
+
 -- 2026-11-30 guide: The Riverglades I and II (40-45), quests not in QuestieDB yet
 do
     local D = ns.Data
