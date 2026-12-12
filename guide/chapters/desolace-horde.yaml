@@ -8,10 +8,30 @@ provisional: true
 sections:
 - title: {en: 1 · Through the Charred Vale (33), it: 1 · Attraverso la Charred Vale (33)}
   steps:
+  - id: dh051
+    k: G
+    en: 'north-west from Sun Rock Retreat, up to the abandoned camp on the hill @(40.6,52.4|Stonetalon Mountains)'
+    it: 'a nord-ovest da Sun Rock Retreat, fino all''accampamento abbandonato sulla collina @(40.6,52.4|Stonetalon Mountains)'
+  - id: dh052
+    k: T
+    en: '**Stepping Stones** at the Pocket Litter, on top of a box in the abandoned camp @(40.6,52.4|Stonetalon Mountains)'
+    it: '**Stepping Stones** alla Pocket Litter, sopra una cassa nell''accampamento abbandonato @(40.6,52.4|Stonetalon Mountains)'
+  - id: dh053
+    k: A
+    en: '**Scramble** from the same Pocket Litter'
+    it: '**Scramble** dalla stessa Pocket Litter'
+  - id: dh054
+    k: T
+    en: '**Scramble** at the Mound of Dirt on the hillside: from the camp go north up the hill, and the mound is below you on the slope. Jump down onto it without falling too far. @(39.6,49.9|Stonetalon Mountains)'
+    it: '**Scramble** al Mound of Dirt sul pendio: dall''accampamento sali a nord sulla collina, e il cumulo è sotto di te sul pendio. Salta giù senza cadere troppo in basso. @(39.6,49.9|Stonetalon Mountains)'
+  - id: dh055
+    k: A
+    en: '**Wet Job** from the Mound of Dirt. The next step is on the Loch Modan dam, at the end of the Arathi chapter.'
+    it: '**Wet Job** dal Mound of Dirt. Il prossimo passo è sulla diga di Loch Modan, alla fine del capitolo di Arathi.'
   - id: dh001
     k: G
-    en: 'south along the road from Sun Rock Retreat, through the Charred Vale and into Desolace'
-    it: 'a sud lungo la strada da Sun Rock Retreat, attraverso la Charred Vale fino a Desolace'
+    en: 'back past Sun Rock Retreat and south along the road, through the Charred Vale and into Desolace'
+    it: 'torna oltre Sun Rock Retreat e a sud lungo la strada, attraverso la Charred Vale fino a Desolace'
   - id: dh002
     k: G
     en: 'south along the road to Ghost Walker Post, in the middle of the zone @(56.2,59.6)'

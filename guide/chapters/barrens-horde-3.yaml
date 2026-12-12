@@ -66,6 +66,10 @@ sections:
   - k: N
     en: 'Aean Swiftriver, a level 26 rare elite, can be up among the mounds: keep well clear of him.'
     it: 'Aean Swiftriver, un elite raro di livello 26, può trovarsi tra i tumuli: stagli ben lontano.'
+  - id: sb054
+    k: A
+    en: '**…and that note you found** from the Burned-Out Remains in the burned tower at the south end of the Field of Giants @(46.1,74.3). It starts the Cozy Sleeping Bag chain (+3% XP): keep it, the next step is in Westfall, from Stranglethorn at 31.'
+    it: '**…and that note you found** dai Burned-Out Remains nella torre bruciata all''estremità sud del Field of Giants @(46.1,74.3). Avvia la chain della Cozy Sleeping Bag (+3% XP): tienila, il prossimo passo è a Westfall, da Stranglethorn al 31.'
   - id: sb012
     k: D
     en: '**Chen''s Empty Keg**: a Kodo Liver from the Barrens Kodos by the road @(45.8,67.9)'

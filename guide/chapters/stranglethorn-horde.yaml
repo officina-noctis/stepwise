@@ -23,6 +23,22 @@ sections:
   - k: N
     en: 'Nimboya''s Hunt for Yenniku waits for the next visit: the Bloodscalp trolls are level 34 to 37.'
     it: 'Hunt for Yenniku di Nimboya aspetta la prossima visita: i troll Bloodscalp sono di livello 34–37.'
+  - id: sv024
+    k: G
+    en: 'for the Cozy Sleeping Bag: swim north from Grom''gol along the coast, well off the shore, to the southern beaches of Westfall, then go north to the Alexston Farmstead @(37.4,50.7|Westfall). It takes about 15–20 minutes there and back.'
+    it: 'per la Cozy Sleeping Bag: nuota a nord da Grom''gol lungo la costa, ben lontano dalla riva, fino alle spiagge a sud di Westfall, poi vai a nord fino all''Alexston Farmstead @(37.4,50.7|Westfall). Andata e ritorno richiedono circa 15–20 minuti.'
+  - id: sv025
+    k: T
+    en: '**…and that note you found** at the Burned-Out Remains in the Alexston Farmstead @(37.4,50.7|Westfall)'
+    it: '**…and that note you found** ai Burned-Out Remains nell''Alexston Farmstead @(37.4,50.7|Westfall)'
+  - id: sv026
+    k: A
+    en: '**Stepping Stones** from the Nailed Plank beside them. Keep it: the next step is in Stonetalon Mountains, on your way to Desolace.'
+    it: '**Stepping Stones** dalla Nailed Plank lì accanto. Tienila: il prossimo passo è a Stonetalon Mountains, sulla strada per Desolace.'
+  - id: sv027
+    k: G
+    en: 'swim back south along the coast to Grom''gol @(32.5,29.4). Keep away from the naga on the beach by the camp.'
+    it: 'torna a nuoto a sud lungo la costa fino a Grom''gol @(32.5,29.4). Stai lontano dai naga sulla spiaggia vicino al campo.'
   - id: sv004
     k: G
     en: 'north along the road, then west down to Nesingwary''s Expedition at the river''s edge @(35.6,10.6)'
