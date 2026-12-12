@@ -1208,7 +1208,7 @@ do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     FG.CDB.prep, FG.CDB.prepDone = nil, {}
     local D = ns.Data
-    check(#D.prep == 50 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "50 prep guides, the how-it-works page left out")
+    check(#D.prep == 52 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "52 prep guides, the how-it-works page left out")
     check(D.chapters["dg-ruins-of-lordaeron-horde"].faction == "horde" and D.chapters["dg-ruins-of-lordaeron"].faction == "alliance",
         "data: each faction has its own Ruins of Lordaeron guide")
     do
@@ -1239,7 +1239,9 @@ do
             and turnin("dg-blackmaw-hold-horde", "ybh025") == 92346 and turnin("dg-blackmaw-hold-horde", "ybh045") == 97198
             and turnin("dg-shapers-terrace-horde", "ysh011") == 95928 and turnin("dg-scholomance-horde", "ysc001") == 964
             and turnin("dg-scholomance-horde", "ysc031") == 5341 and turnin("dg-gnomeregan-horde", "ygn016") == 2841
-            and turnin("dg-stratholme-horde", "ysr053") == 6163 and turnin("dg-scarlet-monastery-horde", "ysm023") == 1051,
+            and turnin("dg-stratholme-horde", "ysr053") == 6163 and turnin("dg-scarlet-monastery-horde", "ysm023") == 1051
+            and turnin("dg-upper-blackrock-spire-horde", "yub047") == 4743 and turnin("dg-upper-blackrock-spire-horde", "yub063") == 6602
+            and turnin("dg-upper-blackrock-spire", "xub051") == 6502 and turnin("dg-blackrock-depths", "xbd077") == 4322,
             "data: the Horde prep guides take the Horde's quests, and Ragefire's Hidden Enemies goes on from Durotar's")
     end
     for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
@@ -1334,7 +1336,7 @@ do
     SlashCmdList.STEPWISE("prep")
     local shown = 0
     for _, r in ipairs(StepwisePrepMenu.rows) do if r:IsShown() then shown = shown + 1 end end
-    check(StepwisePrepMenu:IsShown() and shown == 26, "/fg prep opens the list of the 26 Alliance guides")
+    check(StepwisePrepMenu:IsShown() and shown == 27, "/fg prep opens the list of the 27 Alliance guides")
     StepwisePrepMenu.rows[4]:GetScript("OnClick")(StepwisePrepMenu.rows[4])
     check(FG:Chapter().id == D.prep[4] and not StepwisePrepMenu:IsShown(), "click: opens " .. D.prep[4])
     SlashCmdList.STEPWISE("prep stop")
