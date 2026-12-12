@@ -1,0 +1,280 @@
+# ashenvale-horde: Ashenvale
+# Format: guide/README.md
+
+title: Ashenvale
+zone: Ashenvale
+levels: 27–29
+provisional: true
+sections:
+- title: {en: 1 · To Splintertree Post (27), it: 1 · Verso Splintertree Post (27)}
+  steps:
+  - id: ah001
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to the Crossroads from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola alle Crossroads da Doras @(45.1,63.9|Orgrimmar)'
+  - id: ah002
+    k: G
+    race: [tauren]
+    en: 'fly to the Crossroads from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola alle Crossroads da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: ah003
+    k: G
+    en: 'north along the road through Mor''shan Rampart into Ashenvale, then east along the road to Splintertree Post @(73.2,61.6)'
+    it: 'a nord lungo la strada attraverso Mor''shan Rampart dentro Ashenvale, poi a est lungo la strada fino a Splintertree Post @(73.2,61.6)'
+  - id: ah004
+    k: D
+    en: 'learn the Splintertree Post flight path from Vhulgra @(73.2,61.6)'
+    it: 'impara il flight path di Splintertree Post da Vhulgra @(73.2,61.6)'
+  - id: ah005
+    k: A
+    en: '**The Ashenvale Hunt** from Senani Thunderheart @(73.8,61.5)'
+    it: '**The Ashenvale Hunt** da Senani Thunderheart @(73.8,61.5)'
+  - id: ah006
+    k: T
+    en: '**The Ashenvale Hunt** to Senani Thunderheart: she names the three beasts of the hunt'
+    it: '**The Ashenvale Hunt** a Senani Thunderheart: ti nomina le tre bestie della caccia'
+  - id: ah007
+    k: A
+    en: '**Stonetalon Standstill** from Mastok Wrilehiss @(73.7,60.0)'
+    it: '**Stonetalon Standstill** da Mastok Wrilehiss @(73.7,60.0)'
+  - id: ah008
+    k: A
+    en: '**Satyr Horns** from Pixel @(73.1,61.5)'
+    it: '**Satyr Horns** da Pixel @(73.1,61.5)'
+  - id: ah009
+    k: S
+    en: '**Warsong Supplies** from Locke Okarr: one of the four supplies is a crate of axes in Booty Bay. Skip it.'
+    it: '**Warsong Supplies** da Locke Okarr: una delle quattro forniture è una cassa di asce a Booty Bay. Saltala.'
+  - id: ah010
+    k: A
+    en: '**Ashenvale Outrunners** from Kuray''bin, at the south edge of the camp @(71.1,68.1)'
+    it: '**Ashenvale Outrunners** da Kuray''bin, al bordo sud del campo @(71.1,68.1)'
+- title: {en: 2 · The Outrunners, Torek and Mystral Lake (27), it: 2 · Gli Outrunner, Torek e Mystral Lake (27)}
+  steps:
+  - id: ah011
+    k: D
+    en: '**Ashenvale Outrunners**: 9 Ashenvale Outrunners in the woods south of the camp @(73.3,71.9)'
+    it: '**Ashenvale Outrunners**: 9 Ashenvale Outrunner nei boschi a sud del campo @(73.3,71.9)'
+  - k: N
+    en: 'The Outrunners move in stealth. Sharptalon, a level 31 hippogryph, circles these woods: you come back for him at the end.'
+    it: 'Gli Outrunner si muovono in stealth. Sharptalon, un ippogrifo di livello 31, gira in questi boschi: torni per lui alla fine.'
+  - id: ah012
+    k: T
+    en: '**Ashenvale Outrunners** to Kuray''bin @(71.1,68.1)'
+    it: '**Ashenvale Outrunners** a Kuray''bin @(71.1,68.1)'
+  - id: ah013
+    k: A
+    en: '**Torek''s Assault** from Torek, south-west of the camp @(68.3,75.3)'
+    it: '**Torek''s Assault** da Torek, a sud-ovest del campo @(68.3,75.3)'
+  - k: N
+    en: 'If Torek is missing, another player has just run his escort: he comes back within 5 minutes.'
+    it: 'Se Torek non c''è, un altro giocatore ha appena fatto la sua scorta: torna entro 5 minuti.'
+  - id: ah014
+    k: D
+    en: '**Torek''s Assault**: stay with Torek while his raiders storm Silverwing Outpost, then kill Duriel Moonfire on the balcony @(64.6,75.3)'
+    it: '**Torek''s Assault**: resta con Torek mentre i suoi raider assaltano Silverwing Outpost, poi uccidi Duriel Moonfire sul balcone @(64.6,75.3)'
+  - k: N
+    en: 'Let the raiders draw the Sentinels and Warriors first, and keep Torek alive.'
+    it: 'Lascia che i raider attirino prima Sentinel e Warrior, e tieni Torek in vita.'
+  - id: ah015
+    k: G
+    en: 'west to Mystral Lake @(49.2,70.5)'
+    it: 'a ovest fino a Mystral Lake @(49.2,70.5)'
+  - id: ah016
+    k: D
+    en: '**Stonetalon Standstill**: stand on the gazebo on the water for the scouting credit @(48.9,69.6)'
+    it: '**Stonetalon Standstill**: sali sul gazebo sull''acqua per la ricognizione @(48.9,69.6)'
+  - id: ah017
+    k: D
+    en: '**Stonetalon Standstill**: 12 Befouled Water Elementals around the lake @(49.2,70.5)'
+    it: '**Stonetalon Standstill**: 12 Befouled Water Elemental attorno al lago @(49.2,70.5)'
+  - id: ah018
+    k: A
+    en: '**The Befouled Element** from the Befouled Water Globe an elemental drops'
+    it: '**The Befouled Element** dal Befouled Water Globe che lascia un elementale'
+- title: {en: '3 · Va''xug and Ursangous (27–28)', it: '3 · Va''xug e Ursangous (27–28)'}
+  steps:
+  - id: ah019
+    k: A
+    en: '**Never Coming Back** from Va''xug Firefure, north-west of Fallen Sky Lake @(40.5,61.4)'
+    it: '**Never Coming Back** da Va''xug Firefure, a nord-ovest di Fallen Sky Lake @(40.5,61.4)'
+  - id: ah020
+    k: D
+    en: '**Never Coming Back**: 6 Shadowhorn Stags and 6 Ashenvale Bears around him @(44.7,60.2)'
+    it: '**Never Coming Back**: 6 Shadowhorn Stag e 6 Ashenvale Bear attorno a lui @(44.7,60.2)'
+  - id: ah021
+    k: A
+    en: '**Ursangous''s Paw** from the paw of Ursangous, a great bear who walks the path to the south-west @(39.8,65.2)'
+    it: '**Ursangous''s Paw** dalla zampa di Ursangous, un grande orso che percorre il sentiero a sud-ovest @(39.8,65.2)'
+  - k: N
+    en: 'A Wandering Protector, a level 35 elite, walks the same path: let him pass before you pull Ursangous.'
+    it: 'Un Wandering Protector, elite di livello 35, percorre lo stesso sentiero: lascialo passare prima di tirare Ursangous.'
+  - id: ah022
+    k: T
+    en: '**Never Coming Back** to Va''xug Firefure @(40.5,61.4)'
+    it: '**Never Coming Back** a Va''xug Firefure @(40.5,61.4)'
+  - id: ah023
+    k: A
+    en: '**A Void Path** from Va''xug Firefure'
+    it: '**A Void Path** da Va''xug Firefure'
+  - id: ah024
+    k: T
+    en: '**A Void Path**: lead the Eye of Kilrogg north-east to the main road @(44.4,56.5)'
+    it: '**A Void Path**: guida l''Eye of Kilrogg a nord-est fino alla strada principale @(44.4,56.5)'
+- title: 4 · Zoram'gar Outpost (28)
+  steps:
+  - id: ah025
+    k: G
+    en: 'north-west to Zoram''gar Outpost on the coast, round the north side of Astranaar @(12.2,33.8)'
+    it: 'a nord-ovest fino a Zoram''gar Outpost sulla costa, passando a nord di Astranaar @(12.2,33.8)'
+  - k: N
+    en: 'Astranaar is an Alliance town with guards: keep well clear of it.'
+    it: 'Astranaar è una città dell''Alleanza con le guardie: stalle ben lontano.'
+  - id: ah026
+    k: D
+    en: 'learn the Zoram''gar Outpost flight path from Andruk @(12.2,33.8)'
+    it: 'impara il flight path di Zoram''gar Outpost da Andruk @(12.2,33.8)'
+  - id: ah027
+    k: T
+    en: '**Trouble in the Deeps** to Je''neu Sancrea @(11.6,34.3)'
+    it: '**Trouble in the Deeps** a Je''neu Sancrea @(11.6,34.3)'
+  - id: ah028
+    k: S
+    en: '**The Essence of Aku''Mai** from Je''neu: the sapphires are inside Blackfathom Deeps. Take it only if you''ll run the dungeon.'
+    it: '**The Essence of Aku''Mai** da Je''neu: gli zaffiri sono dentro Blackfathom Deeps. Prendila solo se farai il dungeon.'
+  - id: ah029
+    k: A
+    en: '**Between a Rock and a Thistlefur** from Karang Amakkar @(11.9,34.5)'
+    it: '**Between a Rock and a Thistlefur** da Karang Amakkar @(11.9,34.5)'
+  - id: ah030
+    k: A
+    en: '**Troll Charm** from Mitsuwa, inside the hut @(11.7,34.9)'
+    it: '**Troll Charm** da Mitsuwa, dentro la capanna @(11.7,34.9)'
+  - id: ah031
+    k: S
+    en: '**Naga at the Zoram Strand** from Marukai: it is a level 19 quest and gives almost no XP at this level. Skip it.'
+    it: '**Naga at the Zoram Strand** da Marukai: è una quest di livello 19 e a questo livello non dà quasi XP. Saltala.'
+  - id: ah032
+    k: A
+    en: '**Vorsha the Lasher** from Muglash: the escort starts at once, so be at full health @(12.1,34.6)'
+    it: '**Vorsha the Lasher** da Muglash: la scorta parte subito, quindi abbi la vita piena @(12.1,34.6)'
+  - id: ah033
+    k: D
+    en: '**Vorsha the Lasher**: follow Muglash north to the brazier, put it out, then fight off the naga waves and Vorsha @(9.6,27.6)'
+    it: '**Vorsha the Lasher**: segui Muglash a nord fino al braciere, spegnilo, poi respingi le ondate di naga e Vorsha @(9.6,27.6)'
+  - k: N
+    en: 'Let Muglash hold Vorsha for a few seconds before you join. If he is missing, another player has the quest: he comes back about 1 minute after they finish.'
+    it: 'Lascia che Muglash tenga Vorsha per qualche secondo prima di intervenire. Se non c''è, un altro giocatore ha la quest: torna circa 1 minuto dopo che ha finito.'
+  - id: ah034
+    k: T
+    en: '**Vorsha the Lasher** to the Warsong Runner @(12.2,34.2)'
+    it: '**Vorsha the Lasher** al Warsong Runner @(12.2,34.2)'
+- title: {en: 5 · Thistlefur Village and Thistlefur Hold (28), it: 5 · Thistlefur Village e Thistlefur Hold (28)}
+  steps:
+  - id: ah035
+    k: D
+    en: '**Between a Rock and a Thistlefur**: 8 Thistlefur Avengers and 8 Thistlefur Shamans in Thistlefur Village, east of Zoram''gar @(35.2,37.5)'
+    it: '**Between a Rock and a Thistlefur**: 8 Thistlefur Avenger e 8 Thistlefur Shaman a Thistlefur Village, a est di Zoram''gar @(35.2,37.5)'
+  - id: ah036
+    k: D
+    en: '**Troll Charm**: 8 Troll Charms from the Troll Chests deep in Thistlefur Hold, the cave north-east of the village @(41.2,34.5)'
+    it: '**Troll Charm**: 8 Troll Charm dai Troll Chest in fondo a Thistlefur Hold, la grotta a nord-est del villaggio @(41.2,34.5)'
+  - k: N
+    en: 'About 35 furbolgs fill the tunnels: clear your way in, it is your way out too.'
+    it: 'Circa 35 furbolg riempiono i tunnel: pulisci la strada all''andata, è anche quella del ritorno.'
+  - id: ah037
+    k: A
+    en: '**Freedom to Ruul** from Ruul Snowhoof, at the back of the Hold @(41.5,34.5)'
+    it: '**Freedom to Ruul** da Ruul Snowhoof, in fondo alla Hold @(41.5,34.5)'
+  - id: ah038
+    k: D
+    en: '**Freedom to Ruul**: lead Ruul out of the Hold to the village entrance @(38.7,36.9)'
+    it: '**Freedom to Ruul**: porta Ruul fuori dalla Hold fino all''ingresso del villaggio @(38.7,36.9)'
+  - k: N
+    en: 'Three furbolgs ambush you halfway along the tunnel and three more at the village entrance: start at full health.'
+    it: 'Tre furbolg ti tendono un agguato a metà del tunnel e altri tre all''ingresso del villaggio: parti con la vita piena.'
+  - id: ah039
+    k: T
+    en: '**Between a Rock and a Thistlefur** to Karang Amakkar, back at Zoram''gar @(11.9,34.5)'
+    it: '**Between a Rock and a Thistlefur** a Karang Amakkar, di nuovo a Zoram''gar @(11.9,34.5)'
+  - id: ah040
+    k: S
+    en: '**King of the Foulweald** from Karang: the quest itself says it is no task for one player, against Chief Murgut and the furbolg waves. Take it only with a group.'
+    it: '**King of the Foulweald** da Karang: la quest stessa dice che non è un compito per un solo giocatore, contro Chief Murgut e le ondate di furbolg. Prendila solo in gruppo.'
+  - id: ah041
+    k: T
+    en: '**Troll Charm** to Mitsuwa @(11.7,34.9)'
+    it: '**Troll Charm** a Mitsuwa @(11.7,34.9)'
+- title: {en: 6 · Splintertree, Shadumbra, Night Run and Sharptalon (28–29), it: 6 · Splintertree, Shadumbra, Night Run e Sharptalon (28–29)}
+  steps:
+  - id: ah042
+    k: G
+    en: 'fly to Splintertree Post from Andruk @(12.2,33.8)'
+    it: 'vola a Splintertree Post da Andruk @(12.2,33.8)'
+  - id: ah043
+    k: T
+    en: '**Freedom to Ruul** to Yama Snowhoof, inside the inn @(74.1,60.9)'
+    it: '**Freedom to Ruul** a Yama Snowhoof, dentro la locanda @(74.1,60.9)'
+  - id: ah044
+    k: T
+    en: '**Torek''s Assault** to Ertog Ragetusk @(73.0,62.5)'
+    it: '**Torek''s Assault** a Ertog Ragetusk @(73.0,62.5)'
+  - id: ah045
+    k: T
+    en: '**Stonetalon Standstill** and **The Befouled Element** to Mastok Wrilehiss @(73.7,60.0)'
+    it: '**Stonetalon Standstill** e **The Befouled Element** a Mastok Wrilehiss @(73.7,60.0)'
+  - id: ah046
+    k: A
+    en: '**Je''neu of the Earthen Ring** from Mastok Wrilehiss: Je''neu is at Zoram''gar, keep it'
+    it: '**Je''neu of the Earthen Ring** da Mastok Wrilehiss: Je''neu è a Zoram''gar, tienila'
+  - id: ah047
+    k: T
+    en: '**Ursangous''s Paw** to Senani Thunderheart @(73.8,61.5)'
+    it: '**Ursangous''s Paw** a Senani Thunderheart @(73.8,61.5)'
+  - id: ah048
+    k: A
+    en: '**Shadumbra''s Head** from the head of Shadumbra, a black panther who walks the road west of Raynewood Retreat @(57.5,56.0)'
+    it: '**Shadumbra''s Head** dalla testa di Shadumbra, una pantera nera che percorre la strada a ovest di Raynewood Retreat @(57.5,56.0)'
+  - id: ah049
+    k: D
+    en: '**Satyr Horns**: 16 Satyr Horns from the Felmusk satyrs at Night Run, north-east of the road @(66.2,53.4)'
+    it: '**Satyr Horns**: 16 Satyr Horns dai satiri Felmusk a Night Run, a nord-est della strada @(66.2,53.4)'
+  - k: N
+    en: 'The Felmusk satyrs can silence a caster for 6 seconds: heal early. A Wandering Protector, a level 35 elite, may walk the western approach.'
+    it: 'I satiri Felmusk possono silenziare un caster per 6 secondi: curati per tempo. Un Wandering Protector, elite di livello 35, può percorrere l''accesso da ovest.'
+  - id: ah050
+    k: T
+    en: '**Satyr Horns** to Pixel, back at Splintertree @(73.1,61.5)'
+    it: '**Satyr Horns** a Pixel, di nuovo a Splintertree @(73.1,61.5)'
+  - id: ah051
+    k: T
+    en: '**Shadumbra''s Head** to Senani Thunderheart @(73.8,61.5)'
+    it: '**Shadumbra''s Head** a Senani Thunderheart @(73.8,61.5)'
+  - id: ah052
+    k: A
+    en: '**Sharptalon''s Claw** from the claw of Sharptalon, the hippogryph who circles the woods south of the camp @(75.0,70.1)'
+    it: '**Sharptalon''s Claw** dall''artiglio di Sharptalon, l''ippogrifo che gira nei boschi a sud del campo @(75.0,70.1)'
+  - k: N
+    en: 'Sharptalon is level 31: lead him to the Splintertree guards, but do more than half of his damage or he drops no claw.'
+    it: 'Sharptalon è di livello 31: portalo dalle guardie di Splintertree, ma fai più di metà del suo danno o non lascia l''artiglio.'
+  - id: ah053
+    k: T
+    en: '**Sharptalon''s Claw** to Senani Thunderheart @(73.8,61.5)'
+    it: '**Sharptalon''s Claw** a Senani Thunderheart @(73.8,61.5)'
+  - id: ah054
+    k: A
+    en: '**The Hunt Completed** from Senani Thunderheart'
+    it: '**The Hunt Completed** da Senani Thunderheart'
+  - id: ah055
+    k: T
+    en: '**The Hunt Completed** to Senani Thunderheart'
+    it: '**The Hunt Completed** a Senani Thunderheart'
+  - id: ah056
+    k: G
+    en: 'fly to Zoram''gar Outpost from Vhulgra @(73.2,61.6)'
+    it: 'vola a Zoram''gar Outpost da Vhulgra @(73.2,61.6)'
+  - id: ah057
+    k: T
+    en: '**Je''neu of the Earthen Ring** to Je''neu Sancrea @(11.6,34.3)'
+    it: '**Je''neu of the Earthen Ring** a Je''neu Sancrea @(11.6,34.3)'

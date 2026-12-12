@@ -200,6 +200,7 @@ function FG:BuildIndexes()
     self.order = {}        -- global list of steps across the route
 
     self.srcByKey = {}
+    local byRace = {}      -- IDs taken from a race's own copy: they win over a plain key's
     for key, q in pairs(Data.quests) do
         self.titleByKey[key] = q.title
         local n = norm(q.title)
@@ -207,10 +208,12 @@ function FG:BuildIndexes()
         tinsert(self.titleIndex[n], key)
         -- a step that stands for each race's own copy of a quest (The Tome of Valor: human
         -- 1793, dwarf 1794) carries the other races' IDs in q.r
-        local id = q.r and q.r[self.raceToken or ""] or q.id
+        local raceId = q.r and q.r[self.raceToken or ""]
+        local id = raceId or q.id
         if id then
             self.idByKey[key] = id
-            self.keyById[id] = key
+            if raceId or not byRace[id] then self.keyById[id] = key end
+            if raceId then byRace[id] = true end
             self.srcByKey[key] = q.src or "data"
         end
     end
