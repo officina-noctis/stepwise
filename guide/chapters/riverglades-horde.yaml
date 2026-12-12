@@ -1,0 +1,420 @@
+# riverglades-horde: The Riverglades I · Rog'mar and Sunnyglade
+# Format: guide/README.md
+
+title: The Riverglades I · Rog'mar and Sunnyglade
+zone: The Riverglades
+levels: 40–42
+provisional: true
+sections:
+- title: {en: 1 · Training and the road to Tanaris (40), it: 1 · Addestramento e la strada per Tanaris (40)}
+  steps:
+  - id: rh001
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Orgrimmar from Bragok @(63.1,37.2|The Barrens)'
+    it: 'vola a Orgrimmar da Bragok @(63.1,37.2|The Barrens)'
+  - id: rh002
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 40 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi del livello 40 dal trainer della tua classe a Orgrimmar'
+  - id: rh003
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+  - id: rh004
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Bragok @(63.1,37.2|The Barrens)'
+    it: 'vola a Thunder Bluff da Bragok @(63.1,37.2|The Barrens)'
+  - id: rh005
+    k: TR
+    race: [tauren]
+    en: 'your level 40 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 40 dal trainer della tua classe a Thunder Bluff'
+  - id: rh006
+    k: T
+    en: '**The Black Shield** to Mosarn @(54.0,80.8|Thunder Bluff)'
+    it: '**The Black Shield** a Mosarn @(54.0,80.8|Thunder Bluff)'
+  - id: rh007
+    k: D
+    en: 'only if you plan to run Krol''dok Stronghold at 45: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Thunder Bluff. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them.'
+    it: 'solo se pensi di fare Krol''dok Stronghold al 45: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Thunder Bluff. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende.'
+  - id: rh008
+    k: G
+    en: 'fly to Freewind Post from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola a Freewind Post da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: rh009
+    k: G
+    en: 'east from Freewind Post down into the Shimmering Flats, then south along the road into Tanaris, to Gadgetzan'
+    it: 'a est da Freewind Post giù nelle Shimmering Flats, poi a sud lungo la strada fino a Tanaris, a Gadgetzan'
+  - id: rh010
+    k: D
+    en: 'learn the Gadgetzan flight path from Bulkrek Ragefist @(51.6,25.4|Tanaris)'
+    it: 'impara il flight path di Gadgetzan da Bulkrek Ragefist @(51.6,25.4|Tanaris)'
+  - id: rh011
+    k: G
+    en: 'ride north-east to Steamwheedle Port and take the boat to Powderfuse Port, from the dock by Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
+    it: 'cavalca a nord-est fino a Steamwheedle Port e prendi la barca per Powderfuse Port, dal molo vicino a Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
+- title: {en: 2 · Powderfuse Port and the road west (40), it: 2 · Powderfuse Port e la strada verso ovest (40)}
+  steps:
+  - k: N
+    en: 'Gul''gash, a rare elite (49), walks the coast around the port: keep an eye out for him.'
+    it: 'Gul''gash, un élite raro (49), gira sulla costa attorno al porto: tienilo d''occhio.'
+  - id: rh012
+    k: A
+    en: '**Frazzlespark''s Crate** from Friz Frazzlespark, at the west end of the docks @(77.1,52.9)'
+    it: '**Frazzlespark''s Crate** da Friz Frazzlespark, all''estremità ovest dei moli @(77.1,52.9)'
+  - k: N
+    en: 'The port''s other quests are for 42 and up: you come back for them in the next chapter.'
+    it: 'Le altre missioni del porto sono dal livello 42: torni a prenderle nel prossimo capitolo.'
+  - id: rh013
+    k: A
+    en: '**Gaseous Gold** from Sleebo Fizzlespout, at his workshop on the hill by the road west @(68.2,48.6)'
+    it: '**Gaseous Gold** da Sleebo Fizzlespout, nella sua officina sulla collina lungo la strada verso ovest @(68.2,48.6)'
+  - id: rh014
+    k: G
+    en: 'west along the road to Rog''mar, the Horde fort @(59.6,45.1)'
+    it: 'a ovest lungo la strada fino a Rog''mar, il forte dell''Orda @(59.6,45.1)'
+- title: 3 · Rog'mar (40)
+  steps:
+  - id: rh015
+    k: D
+    en: 'learn the Rog''mar flight path from Grakna @(59.6,45.1)'
+    it: 'impara il flight path di Rog''mar da Grakna @(59.6,45.1)'
+  - id: rh016
+    k: T
+    en: '**Frazzlespark''s Crate** to Krom''rosh @(59.4,45.6)'
+    it: '**Frazzlespark''s Crate** a Krom''rosh @(59.4,45.6)'
+  - id: rh017
+    k: A
+    en: '**A Message in Blood** and **Food for the Taking** from Krom''rosh'
+    it: '**A Message in Blood** e **Food for the Taking** da Krom''rosh'
+  - id: rh018
+    k: A
+    en: '**Borrowed Blades** from Kreza Darkthorn @(59.9,46.0)'
+    it: '**Borrowed Blades** da Kreza Darkthorn @(59.9,46.0)'
+  - id: rh019
+    k: H
+    en: 'set your hearthstone with Innkeeper Toka @(58.0,45.1)'
+    it: 'imposta la pietra del ritorno da Innkeeper Toka @(58.0,45.1)'
+  - id: rh020
+    k: A
+    en: '**Fetch ''n'' Fletch** from Tan''jani @(58.1,45.3)'
+    it: '**Fetch ''n'' Fletch** da Tan''jani @(58.1,45.3)'
+  - id: rh021
+    k: A
+    en: '**Feathers for Fletching** from Neza Bloodsnout @(60.5,47.9)'
+    it: '**Feathers for Fletching** da Neza Bloodsnout @(60.5,47.9)'
+- title: {en: 4 · The plains, the logging camp and Meadowsbrook (40–41), it: 4 · Le pianure, il campo dei taglialegna e Meadowsbrook (40–41)}
+  steps:
+  - k: N
+    en: 'Terral''s Watch, the tower south of the marsh, is an Alliance outpost: keep clear of it.'
+    it: 'Terral''s Watch, la torre a sud della palude, è un avamposto dell''Alleanza: stanne lontano.'
+  - id: rh022
+    k: A
+    en: '**A Feast for Buzzards** from the Picked Carcass in the grass south-east of Rog''mar @(61.6,58.8)'
+    it: '**A Feast for Buzzards** dalla Picked Carcass nell''erba a sud-est di Rog''mar @(61.6,58.8)'
+  - id: rh023
+    k: D
+    en: '**Gaseous Gold**: fill 8 Marsh Gas Vials at the vents in the marsh beside the carcass @(62.1,58.7)'
+    it: '**Gaseous Gold**: riempi 8 Marsh Gas Vial alle bocche di gas nella palude accanto alla carcassa @(62.1,58.7)'
+  - id: rh024
+    k: D
+    en: '**Feathers for Fletching**: 6 Plains Buzzard Feathers from the Low Plains Buzzards on the plains just east @(65.4,56.7)'
+    it: '**Feathers for Fletching**: 6 Plains Buzzard Feather dai Low Plains Buzzard nelle pianure appena a est @(65.4,56.7)'
+  - id: rh025
+    k: D
+    en: '**Borrowed Blades**: 10 Woodworker''s Axes from the lumberjacks at Turner''s Logging Camp, west across the river @(40.2,62.8)'
+    it: '**Borrowed Blades**: 10 Woodworker''s Axe dai taglialegna del Turner''s Logging Camp, a ovest oltre il fiume @(40.2,62.8)'
+  - id: rh026
+    k: D
+    en: '**Fetch ''n'' Fletch**: Wood Bundles from the Peasant Woodpiles around the camp @(38.3,63.1), then turn them into 20 Makeshift Stickin'' Spears'
+    it: '**Fetch ''n'' Fletch**: Wood Bundle dalle Peasant Woodpile attorno al campo @(38.3,63.1), poi trasformali in 20 Makeshift Stickin'' Spear'
+  - id: rh027
+    k: D
+    en: '**A Message in Blood** and **Food for the Taking**: 12 Meadowsbrook Farmhands and 6 Feed Satchels at the Meadowsbrook farm, south down the river @(45.6,81.1)'
+    it: '**A Message in Blood** e **Food for the Taking**: 12 Meadowsbrook Farmhand e 6 Feed Satchel alla fattoria di Meadowsbrook, a sud lungo il fiume @(45.6,81.1)'
+  - id: rh028
+    k: G
+    en: 'back north to Rog''mar'
+    it: 'torna a nord a Rog''mar'
+- title: {en: '5 · Rog''mar and the training grounds (41)', it: '5 · Rog''mar e il campo di addestramento (41)'}
+  steps:
+  - id: rh029
+    k: T
+    en: '**Borrowed Blades** to Kreza Darkthorn @(59.9,46.0)'
+    it: '**Borrowed Blades** a Kreza Darkthorn @(59.9,46.0)'
+  - id: rh030
+    k: A
+    en: '**The Goblin Trader** from Kreza Darkthorn: keep it for Friz in Powderfuse Port'
+    it: '**The Goblin Trader** da Kreza Darkthorn: tienila per Friz a Powderfuse Port'
+  - id: rh031
+    k: T
+    en: '**A Message in Blood** and **Food for the Taking** to Krom''rosh @(59.4,45.6)'
+    it: '**A Message in Blood** e **Food for the Taking** a Krom''rosh @(59.4,45.6)'
+  - id: rh032
+    k: A
+    en: '**A Gift From Our Enemies** and **Show Them How It''s Done** from Krom''rosh'
+    it: '**A Gift From Our Enemies** e **Show Them How It''s Done** da Krom''rosh'
+  - id: rh033
+    k: T
+    en: '**A Gift From Our Enemies** to Gorg @(58.6,44.6)'
+    it: '**A Gift From Our Enemies** a Gorg @(58.6,44.6)'
+  - id: rh034
+    k: A
+    en: '**A Serving of Strength** from Gorg'
+    it: '**A Serving of Strength** da Gorg'
+  - id: rh035
+    k: T
+    en: '**Fetch ''n'' Fletch** to Tan''jani @(58.1,45.3)'
+    it: '**Fetch ''n'' Fletch** a Tan''jani @(58.1,45.3)'
+  - id: rh036
+    k: A
+    en: '**Stick ''Em** from Tan''jani'
+    it: '**Stick ''Em** da Tan''jani'
+  - id: rh037
+    k: T
+    en: '**Feathers for Fletching** and **A Feast for Buzzards** to Neza Bloodsnout @(60.5,47.9)'
+    it: '**Feathers for Fletching** e **A Feast for Buzzards** a Neza Bloodsnout @(60.5,47.9)'
+  - id: rh038
+    k: A
+    en: '**Poison Tips** and **Song of the Strider** from Neza Bloodsnout'
+    it: '**Poison Tips** e **Song of the Strider** da Neza Bloodsnout'
+  - id: rh039
+    k: D
+    en: '**A Serving of Strength**: feed 8 Rog''mar Trainees on the training grounds north of the fort @(59.6,37.2)'
+    it: '**A Serving of Strength**: dai da mangiare a 8 Rog''mar Trainee nel campo di addestramento a nord del forte @(59.6,37.2)'
+  - id: rh040
+    k: T
+    en: '**A Serving of Strength** to Gorg @(58.6,44.6)'
+    it: '**A Serving of Strength** a Gorg @(58.6,44.6)'
+- title: {en: 6 · The Wildplains (41), it: 6 · Le Wildplains (41)}
+  steps:
+  - id: rh041
+    k: D
+    en: '**Song of the Strider**: an Intact Tallstrider Beak from the Roving Tallstriders south-east of Rog''mar @(64.9,56.3)'
+    it: '**Song of the Strider**: un Intact Tallstrider Beak dai Roving Tallstrider a sud-est di Rog''mar @(64.9,56.3)'
+  - id: rh042
+    k: D
+    en: '**Poison Tips**: 4 Glade Viper Venoms from the Glade Vipers in the marsh @(62.0,58.6)'
+    it: '**Poison Tips**: 4 Glade Viper Venom dalle Glade Viper nella palude @(62.0,58.6)'
+  - id: rh043
+    k: T
+    en: '**Song of the Strider** and **Poison Tips** to Neza Bloodsnout @(60.5,47.9)'
+    it: '**Song of the Strider** e **Poison Tips** a Neza Bloodsnout @(60.5,47.9)'
+  - id: rh044
+    k: A
+    en: '**A Hunter''s Quiver** from Neza Bloodsnout'
+    it: '**A Hunter''s Quiver** da Neza Bloodsnout'
+  - id: rh045
+    k: D
+    en: '**A Hunter''s Quiver**: 6 Prized Lion Hides from the Wildplains lions on the plains south of Rog''mar @(59.4,53.5)'
+    it: '**A Hunter''s Quiver**: 6 Prized Lion Hide dai leoni delle Wildplains nelle pianure a sud di Rog''mar @(59.4,53.5)'
+  - k: N
+    en: 'Ombassa, an elite lion (41), prowls these plains: pull away from him.'
+    it: 'Ombassa, un leone élite (41), gira in queste pianure: tira i mostri lontano da lui.'
+  - id: rh046
+    k: T
+    en: '**A Hunter''s Quiver** to Neza Bloodsnout'
+    it: '**A Hunter''s Quiver** a Neza Bloodsnout'
+  - id: rh047
+    k: A
+    en: '**Gnoll Infestation** from Neza Bloodsnout'
+    it: '**Gnoll Infestation** da Neza Bloodsnout'
+  - id: rh048
+    k: A
+    en: '**Snargl''s Snout** from Neza Bloodsnout, with your group: Snargl is an elite gnoll (40)'
+    it: '**Snargl''s Snout** da Neza Bloodsnout, con il gruppo: Snargl è uno gnoll élite (40)'
+  - id: rh049
+    k: A
+    en: '**King of the Wild Plains** from Neza Bloodsnout, with your group: Ombassa is an elite lion (41)'
+    it: '**King of the Wild Plains** da Neza Bloodsnout, con il gruppo: Ombassa è un leone élite (41)'
+  - id: rh050
+    k: A
+    en: '**Bristle Hills Bandits** from Kreza Darkthorn @(59.9,46.0)'
+    it: '**Bristle Hills Bandits** da Kreza Darkthorn @(59.9,46.0)'
+  - id: rh051
+    k: D
+    en: '**King of the Wild Plains**: use the Tallstrider Call on the plains to call Ombassa, and take his hide, with your group @(59.4,53.9)'
+    it: '**King of the Wild Plains**: usa la Tallstrider Call nelle pianure per chiamare Ombassa, e prendi la sua pelle, con il gruppo @(59.4,53.9)'
+- title: {en: 7 · The river and the Bristle Hills (41–42), it: 7 · Il fiume e le Bristle Hills (41–42)}
+  steps:
+  - id: rh052
+    k: D
+    en: '**Stick ''Em**: impale 10 Freshwater Crocolisks with the spears, along the river south-west of Rog''mar @(52.5,57.4)'
+    it: '**Stick ''Em**: infilza 10 Freshwater Crocolisk con le lance, lungo il fiume a sud-ovest di Rog''mar @(52.5,57.4)'
+  - k: N
+    en: 'Ghostmaw, an elite crocolisk (42), prowls the river: if he comes your way, back off and let him pass.'
+    it: 'Ghostmaw, un coccodrillo élite (42), gira lungo il fiume: se viene verso di te, allontanati e lascialo passare.'
+  - id: rh053
+    k: D
+    en: '**Show Them How It''s Done**: 8 Farholde Priests and 12 Farholde Scouts in the camps south of the river @(47.8,66.7)'
+    it: '**Show Them How It''s Done**: 8 Farholde Priest e 12 Farholde Scout negli accampamenti a sud del fiume @(47.8,66.7)'
+  - id: rh054
+    k: D
+    en: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes in the gnoll camps of the Bristle Hills, far to the south-west @(29.0,64.7)'
+    it: '**Gnoll Infestation**: 8 Redridge Mystic, 8 Redridge Trapper e 6 Redridge Brute negli accampamenti gnoll delle Bristle Hills, lontano a sud-ovest @(29.0,64.7)'
+  - id: rh055
+    k: D
+    en: '**Bristle Hills Bandits**: 40 Stolen Ore from the same gnolls'
+    it: '**Bristle Hills Bandits**: 40 Stolen Ore dagli stessi gnoll'
+  - id: rh056
+    k: A
+    en: '**Clear ''em Out** and **Proof of Profit** from Gelinda Coppergleam, the prospector camped south of the gnolls @(30.2,69.1)'
+    it: '**Clear ''em Out** e **Proof of Profit** da Gelinda Coppergleam, la cercatrice accampata a sud degli gnoll @(30.2,69.1)'
+  - id: rh057
+    k: D
+    en: '**Clear ''em Out**: 8 Cinderscale Whelps and 4 Cinderscale Warriors in the hollow @(29.8,72.5)'
+    it: '**Clear ''em Out**: 8 Cinderscale Whelp e 4 Cinderscale Warrior nella conca @(29.8,72.5)'
+  - id: rh058
+    k: D
+    en: '**Proof of Profit**: the Cubic Draconia at the back of the hollow, by the warriors @(30.1,73.3)'
+    it: '**Proof of Profit**: la Cubic Draconia in fondo alla conca, vicino ai guerrieri @(30.1,73.3)'
+  - k: N
+    en: 'Scaldaron, a rare elite drake (43), can be in the hollow: leave him alone.'
+    it: 'Scaldaron, un draco élite raro (43), può essere nella conca: lascialo stare.'
+  - id: rh059
+    k: T
+    en: '**Clear ''em Out** and **Proof of Profit** to Gelinda Coppergleam'
+    it: '**Clear ''em Out** e **Proof of Profit** a Gelinda Coppergleam'
+  - k: N
+    en: 'Snargl, the elite, roams the south-western camps: pull the gnolls away from him.'
+    it: 'Snargl, l''élite, gira negli accampamenti a sud-ovest: tira gli gnoll lontano da lui.'
+  - id: rh060
+    k: D
+    en: '**Snargl''s Snout**: kill Snargl with your group @(16.0,73.2)'
+    it: '**Snargl''s Snout**: uccidi Snargl con il gruppo @(16.0,73.2)'
+  - id: rh061
+    k: H
+    en: 'hearth to Rog''mar'
+    it: 'usa la pietra del ritorno per Rog''mar'
+  - id: rh062
+    k: T
+    en: '**Gnoll Infestation**, **Snargl''s Snout** and **King of the Wild Plains** to Neza Bloodsnout @(60.5,47.9)'
+    it: '**Gnoll Infestation**, **Snargl''s Snout** e **King of the Wild Plains** a Neza Bloodsnout @(60.5,47.9)'
+  - id: rh063
+    k: T
+    en: '**Bristle Hills Bandits** to Kreza Darkthorn @(59.9,46.0)'
+    it: '**Bristle Hills Bandits** a Kreza Darkthorn @(59.9,46.0)'
+  - id: rh064
+    k: T
+    en: '**Show Them How It''s Done** to Krom''rosh @(59.4,45.6)'
+    it: '**Show Them How It''s Done** a Krom''rosh @(59.4,45.6)'
+  - id: rh065
+    k: T
+    en: '**Stick ''Em** to Tan''jani @(58.1,45.3)'
+    it: '**Stick ''Em** a Tan''jani @(58.1,45.3)'
+  - id: rh066
+    k: A
+    en: '**Encroaching Twilight** and **Twilight Missives** from Tran''gul @(59.5,44.0)'
+    it: '**Encroaching Twilight** e **Twilight Missives** da Tran''gul @(59.5,44.0)'
+- title: 8 · Sunnyglade (42)
+  steps:
+  - k: N
+    en: 'Sunnyglade is the farm town west of Rog''mar, taken by the Twilight''s Hammer. Chogg''Zac, an elite two-headed ogre (41), walks its western streets.'
+    it: 'Sunnyglade è il villaggio di fattorie a ovest di Rog''mar, preso dal Twilight''s Hammer. Chogg''Zac, un ogre élite a due teste (41), gira nelle sue strade a ovest.'
+  - id: rh067
+    k: A
+    en: '**Biting the Hand** from Fuzzle, the kobold in a cage at the south edge of town @(47.3,51.4)'
+    it: '**Biting the Hand** da Fuzzle, il coboldo in gabbia al margine sud del villaggio @(47.3,51.4)'
+  - id: rh068
+    k: D
+    en: '**Encroaching Twilight**: 8 Twilight Raiders and 8 Twilight Neophytes in the streets and fields @(48.0,48.5)'
+    it: '**Encroaching Twilight**: 8 Twilight Raider e 8 Twilight Neophyte nelle strade e nei campi @(48.0,48.5)'
+  - id: rh069
+    k: D
+    en: '**Twilight Missives**: 3 Twilight Missives from the Twilight Shadowmancers @(47.2,47.8)'
+    it: '**Twilight Missives**: 3 Twilight Missive dai Twilight Shadowmancer @(47.2,47.8)'
+  - id: rh070
+    k: D
+    en: '**Biting the Hand**: 20 Twilight Finger Bones from the cultists'
+    it: '**Biting the Hand**: 20 Twilight Finger Bone dai cultisti'
+  - id: rh071
+    k: T
+    en: '**Encroaching Twilight** and **Twilight Missives** to Tran''gul, back in Rog''mar @(59.5,44.0)'
+    it: '**Encroaching Twilight** e **Twilight Missives** a Tran''gul, di nuovo a Rog''mar @(59.5,44.0)'
+  - id: rh072
+    k: A
+    en: '**Digging for Answers** from Tran''gul'
+    it: '**Digging for Answers** da Tran''gul'
+  - id: rh073
+    k: D
+    en: '**Digging for Answers**: beat Clubtoe, the ogre miner at the eastern edge of Sunnyglade, until he gives in @(50.0,47.0)'
+    it: '**Digging for Answers**: batti Clubtoe, l''ogre minatore al margine est di Sunnyglade, finché non si arrende @(50.0,47.0)'
+  - id: rh074
+    k: T
+    en: '**Digging for Answers** to Clubtoe'
+    it: '**Digging for Answers** a Clubtoe'
+  - id: rh075
+    k: A
+    en: '**The Purple Ones** and **Sickening Lights** from Clubtoe'
+    it: '**The Purple Ones** e **Sickening Lights** da Clubtoe'
+  - id: rh076
+    k: T
+    en: '**The Purple Ones** to the Twilight Brute in the caves under the town @(47.6,49.2)'
+    it: '**The Purple Ones** al Twilight Brute nelle grotte sotto il villaggio @(47.6,49.2)'
+  - id: rh077
+    k: A
+    en: 'the next **The Purple Ones** from the Twilight Brute'
+    it: 'la successiva **The Purple Ones** dal Twilight Brute'
+  - id: rh078
+    k: D
+    en: '**The Purple Ones**: 5 Empowered Brutes and 10 Twilight Ritualists in the caves @(48.4,50.2)'
+    it: '**The Purple Ones**: 5 Empowered Brute e 10 Twilight Ritualist nelle grotte @(48.4,50.2)'
+  - id: rh079
+    k: D
+    en: '**Sickening Lights**: destroy 5 Twilight Ritual Circles in the caves @(47.4,50.1)'
+    it: '**Sickening Lights**: distruggi 5 Twilight Ritual Circle nelle grotte @(47.4,50.1)'
+  - id: rh080
+    k: T
+    en: '**The Purple Ones** and **Sickening Lights** to Clubtoe @(50.0,47.0)'
+    it: '**The Purple Ones** e **Sickening Lights** a Clubtoe @(50.0,47.0)'
+  - id: rh081
+    k: A
+    en: '**Twilight No More!** from Clubtoe, with your group: Chogg''Zac is an elite (41). Its follow-ups open Bolder''ok''s quests in the next chapter.'
+    it: '**Twilight No More!** da Clubtoe, con il gruppo: Chogg''Zac è un élite (41). Le missioni che seguono aprono quelle di Bolder''ok nel prossimo capitolo.'
+  - id: rh082
+    k: D
+    en: '**Twilight No More!**: Chogg''s Head and Zac''s Head from Chogg''Zac, with your group, at the western edge of town @(44.9,51.2)'
+    it: '**Twilight No More!**: Chogg''s Head e Zac''s Head da Chogg''Zac, con il gruppo, al margine ovest del villaggio @(44.9,51.2)'
+  - id: rh083
+    k: T
+    en: '**Twilight No More!** to Clubtoe'
+    it: '**Twilight No More!** a Clubtoe'
+  - id: rh084
+    k: A
+    en: '**Spread the Word** from Clubtoe'
+    it: '**Spread the Word** da Clubtoe'
+  - id: rh085
+    k: T
+    en: '**Biting the Hand** to Fuzzle in his cage @(47.3,51.4)'
+    it: '**Biting the Hand** a Fuzzle nella sua gabbia @(47.3,51.4)'
+  - id: rh086
+    k: A
+    en: 'the next **Biting the Hand** from Fuzzle'
+    it: 'la successiva **Biting the Hand** da Fuzzle'
+  - id: rh087
+    k: D
+    en: '**Biting the Hand**: lead Fuzzle west out of town to his treasure and keep the cultists off him @(41.6,47.7)'
+    it: '**Biting the Hand**: porta Fuzzle a ovest fuori dal villaggio fino al suo tesoro e tieni lontani i cultisti @(41.6,47.7)'
+  - id: rh088
+    k: T
+    en: '**Biting the Hand** at Fuzzle''s Treasure'
+    it: '**Biting the Hand** al Fuzzle''s Treasure'
+  - id: rh089
+    k: T
+    en: '**Spread the Word** to Tran''gul in Rog''mar @(59.5,44.0)'
+    it: '**Spread the Word** a Tran''gul a Rog''mar @(59.5,44.0)'
+  - id: rh090
+    k: A
+    en: '**Land of Giants** from Tran''gul: keep it for Clugfist in Bolder''ok'
+    it: '**Land of Giants** da Tran''gul: tienila per Clugfist a Bolder''ok'
+  - id: rh091
+    k: A
+    en: '**On the Other Side** from Tan''jani @(58.1,45.3): keep it for Witch Doctor Uzer''i at Camp Mojache in Feralas, later'
+    it: '**On the Other Side** da Tan''jani @(58.1,45.3): tienila per Witch Doctor Uzer''i a Camp Mojache in Feralas, più avanti'
+  - k: N
+    en: 'Next: Bolder''ok, the ogre town north of Rog''mar (chapter *The Riverglades II*).'
+    it: 'Prossima tappa: Bolder''ok, la città degli ogre a nord di Rog''mar (capitolo *The Riverglades II*).'
