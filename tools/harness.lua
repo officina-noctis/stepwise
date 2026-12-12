@@ -1693,6 +1693,43 @@ do
     realprint("ALL OK Tirisfal")
 end
 
+-- Zephras Isle for the Windshapers: the Horde Skyborne share the chapter, with steps of their own
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race, faction)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return faction, faction end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.windshaper == "zephras-horde" and D.routes["zephras-horde"][1] == "zephras" and D.raceFaction.windshaper == "horde",
+        "data: the Windshapers start in Zephras Isle, on a Horde route")
+    login("Shaman", "SHAMAN", "Skyborne", "Horde")
+    check(FG.raceToken == "windshaper" and FG.routeName == "zephras-horde" and FG.CDB.chapter == "zephras" and FG:CurrentStep().id == "zi001",
+        "windshaper shaman: Zephras Isle at zi001")
+    local v = function(id) return FG:IsVisible(FG.stepById[id]) end
+    check(v("zi276") and v("zi280") and not v("zi014") and not v("zi205") and v("zi345"),
+        "windshaper shaman: Embracing the Elements and The Gift of Skysight, not Reading the Leylines or Stormwind")
+    login("Druid", "DRUID", "Skyborne", "Horde")
+    check(v("zi349") and not v("zi272") and not v("zi276"), "windshaper druid: Child of Nature in Mulgore, not the Alliance one")
+    login("Druid", "DRUID", "Skyborne", "Alliance")
+    check(FG.routeName == "zephras" and v("zi014") and v("zi272") and not v("zi280") and not v("zi349") and not v("zi345"),
+        "skyborne druid: the Alliance steps only")
+    check(D.quests["zi300:to-valanaar"].id == 92579 and D.quests["zi300:to-valanaar"].r.skyborne == 92701
+        and D.quests["zi141:in-service-of-zephras"].r.windshaper == 92871 and D.quests["zi352:moonglade"].id == 94913,
+        "same-title quests of the two Skyborne: each faction checks its own ID")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome", "Alliance")
+    UnitFactionGroup = nil
+    realprint("ALL OK Windshaper")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
@@ -1718,7 +1755,7 @@ do
         end
     end
     check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
-    check(horde_n == 23, "23 Horde race/class pairs: Orc, Troll, Tauren and Undead (" .. horde_n .. ")")
+    check(horde_n == 28, "28 Horde race/class pairs: Orc, Troll, Tauren, Undead and Windshaper (" .. horde_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do
