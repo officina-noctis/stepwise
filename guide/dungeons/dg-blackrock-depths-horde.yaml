@@ -1,0 +1,278 @@
+# dg-blackrock-depths-horde: Blackrock Depths (Horde)
+# Format: guide/README.md
+
+title: Blackrock Depths
+zone: Burning Steppes
+levels: 52–60
+faction: horde
+sections:
+- title: {en: 1 · The Undercity and Mulgore (50+), it: 1 · Undercity e Mulgore (50+)}
+  steps:
+  - id: ybd001
+    k: A
+    loc: out
+    en: '**Vivian Lagrave** from Apothecary Zinge, in the Apothecarium @(50.1,68.0|Undercity)'
+    it: '**Vivian Lagrave** dall''Apothecary Zinge, nell''Apothecarium @(50.1,68.0|Undercity)'
+  - id: ybd002
+    k: A
+    loc: out
+    en: '**Fragment of the Firelands** from Alaana Stormwalker, on the Skywatcher Plateau just north of Thunder Bluff @(33.4,22.5|Mulgore), if you pass by'
+    it: '**Fragment of the Firelands** da Alaana Stormwalker, sullo Skywatcher Plateau appena a nord di Thunder Bluff @(33.4,22.5|Mulgore), se passi di lì'
+  - id: ybd003
+    k: G
+    loc: out
+    en: fly to Kargath, in the Badlands
+    it: vola a Kargath, nelle Badlands
+- title: {en: 2 · Kargath and Lotwil, it: 2 · Kargath e Lotwil}
+  steps:
+  - id: ybd004
+    k: T
+    loc: out
+    en: '**Vivian Lagrave** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    it: '**Vivian Lagrave** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+  - id: ybd005
+    k: A
+    loc: out
+    en: '**Lost Thunderbrew Recipe** from Shadowmage Vivian Lagrave'
+    it: '**Lost Thunderbrew Recipe** dalla Shadowmage Vivian Lagrave'
+  - id: ybd006
+    k: A
+    loc: out
+    en: '**Disharmony of Flame** from Thunderheart @(3.3,48.3|Badlands)'
+    it: '**Disharmony of Flame** da Thunderheart @(3.3,48.3|Badlands)'
+  - id: ybd007
+    k: A
+    loc: out
+    en: '**KILL ON SIGHT: Dark Iron Dwarves** from the WANTED poster by Warlord Goretooth @(5.8,47.5|Badlands)'
+    it: '**KILL ON SIGHT: Dark Iron Dwarves** dal manifesto WANTED vicino al Warlord Goretooth @(5.8,47.5|Badlands)'
+  - id: ybd008
+    k: A
+    loc: out
+    en: 'the next **The Rise of the Machines** from Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), after its first part'
+    it: 'la successiva **The Rise of the Machines** dalla Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), dopo la prima parte'
+  - id: ybd009
+    k: G
+    loc: out
+    en: east along the road to Lotwil Veriatus's camp
+    it: a est lungo la strada fino all'accampamento di Lotwil Veriatus
+  - id: ybd010
+    k: T
+    loc: out
+    en: '**The Rise of the Machines** to Lotwil Veriatus @(26.0,44.9|Badlands)'
+    it: '**The Rise of the Machines** a Lotwil Veriatus @(26.0,44.9|Badlands)'
+  - id: ybd011
+    k: A
+    loc: out
+    en: 'the next **The Rise of the Machines** from Lotwil Veriatus'
+    it: 'la successiva **The Rise of the Machines** da Lotwil Veriatus'
+  - id: ybd012
+    k: G
+    loc: out
+    en: back west to Kargath and fly to Flame Crest
+    it: torna a ovest a Kargath e vola a Flame Crest
+  - id: ybd013
+    k: A
+    loc: out
+    en: '**The Heart of the Mountain** from Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+    it: '**The Heart of the Mountain** da Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+  - id: ybd014
+    k: A
+    loc: out
+    en: '**Ribbly Screwspigot** from Yuka Screwspigot, beside him @(66.0,22.0|Burning Steppes)'
+    it: '**Ribbly Screwspigot** da Yuka Screwspigot, accanto a lui @(66.0,22.0|Burning Steppes)'
+- title: {en: 3 · Blackrock Mountain, it: 3 · Blackrock Mountain}
+  steps:
+  - id: ybd015
+    k: G
+    loc: out
+    en: west into Blackrock Mountain
+    it: a ovest dentro Blackrock Mountain
+  - id: ybd016
+    k: A
+    loc: out
+    en: '**Dark Iron Legacy** from Franclorn Forgewright: he''s a ghost and you only see him while you''re dead. Die near his statue, in the middle of the mountain, and talk to him before you resurrect. @(29.0,28.9|Burning Steppes)'
+    it: '**Dark Iron Legacy** da Franclorn Forgewright: è un fantasma e lo vedi solo da morto. Muori vicino alla sua statua, al centro della montagna, e parlagli prima di resuscitare. @(29.0,28.9|Burning Steppes)'
+  - id: ybd017
+    k: T
+    loc: out
+    en: '**Dark Iron Legacy** to Franclorn Forgewright'
+    it: '**Dark Iron Legacy** a Franclorn Forgewright'
+  - id: ybd018
+    k: A
+    loc: out
+    en: the next **Dark Iron Legacy** from Franclorn Forgewright
+    it: la **Dark Iron Legacy** successiva da Franclorn Forgewright
+  - id: ybd019
+    k: D
+    loc: out
+    en: '**Disharmony of Flame**: kill Overmaster Pyron, an elite (52) at the gate of Blackrock Depths, just before the portal'
+    it: '**Disharmony of Flame**: uccidi Overmaster Pyron, un elite (52) al cancello di Blackrock Depths, poco prima del portale'
+  - id: ybd020
+    k: G
+    loc: out
+    en: 'back east to Flame Crest and fly to Kargath: Disharmony of Fire and Commander Gor''shak are dungeon quests'
+    it: 'torna a est a Flame Crest e vola a Kargath: Disharmony of Fire e Commander Gor''shak sono quest del dungeon'
+  - id: ybd021
+    k: T
+    loc: out
+    en: '**Disharmony of Flame** to Thunderheart @(3.3,48.3|Badlands)'
+    it: '**Disharmony of Flame** a Thunderheart @(3.3,48.3|Badlands)'
+  - id: ybd022
+    k: A
+    loc: out
+    en: '**Disharmony of Fire** from Thunderheart'
+    it: '**Disharmony of Fire** da Thunderheart'
+  - id: ybd023
+    k: A
+    loc: out
+    en: '**Commander Gor''shak** from Galamav the Marksman @(6.0,47.7|Badlands)'
+    it: '**Commander Gor''shak** da Galamav the Marksman @(6.0,47.7|Badlands)'
+  - id: ybd024
+    k: A
+    loc: out
+    en: '**The Last Element** from Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    it: '**The Last Element** dalla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+  - id: ybd025
+    k: G
+    loc: out
+    en: fly to Flame Crest, then west into Blackrock Mountain and through the portal
+    it: vola a Flame Crest, poi a ovest in Blackrock Mountain e attraverso il portale
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: ybd026
+    k: D
+    loc: in
+    en: '**KILL ON SIGHT: Dark Iron Dwarves**: 15 Anvilrage Guardsmen, 10 Anvilrage Wardens and 5 Anvilrage Footmen'
+    it: '**KILL ON SIGHT: Dark Iron Dwarves**: 15 Anvilrage Guardsman, 10 Anvilrage Warden e 5 Anvilrage Footman'
+  - id: ybd027
+    k: D
+    loc: in
+    en: '**The Last Element**: 10 Essence of the Elements from the golems and the fire elementals'
+    it: '**The Last Element**: 10 Essence of the Elements dai golem e dagli elementali del fuoco'
+  - id: ybd028
+    k: T
+    loc: in
+    en: '**Commander Gor''shak** to Commander Gor''shak, in a cell of the Detention Block: loot the Prison Cell Key from High Interrogator Gerstahn to open it'
+    it: '**Commander Gor''shak** al Commander Gor''shak, in una cella del Detention Block: prendi la Prison Cell Key dall''High Interrogator Gerstahn per aprirla'
+  - id: ybd029
+    k: A
+    loc: in
+    en: '**What Is Going On?** from Commander Gor''shak'
+    it: '**What Is Going On?** dal Commander Gor''shak'
+  - id: ybd030
+    k: D
+    loc: in
+    en: '**What Is Going On?**: defend Gor''shak from the waves of guards'
+    it: '**What Is Going On?**: difendi Gor''shak dalle ondate di guardie'
+  - id: ybd031
+    k: T
+    loc: in
+    en: '**What Is Going On?** to Commander Gor''shak'
+    it: '**What Is Going On?** al Commander Gor''shak'
+  - id: ybd032
+    k: A
+    loc: in
+    en: 'the next **What Is Going On?** from Commander Gor''shak'
+    it: 'la successiva **What Is Going On?** dal Commander Gor''shak'
+  - id: ybd033
+    k: D
+    loc: in
+    en: '**What Is Going On?**: talk to Kharan Mighthammer, in a cell nearby'
+    it: '**What Is Going On?**: parla con Kharan Mighthammer, in una cella vicina'
+  - id: ybd034
+    k: D
+    loc: in
+    en: '**Disharmony of Fire**: kill Lord Incendius and take the Tablet of Kurniya'
+    it: '**Disharmony of Fire**: uccidi Lord Incendius e prendi la Tablet of Kurniya'
+  - id: ybd035
+    k: D
+    loc: in
+    en: '**Dark Iron Legacy**: take Ironfel from Fineous Darkvire and place it at the Monument of Franclorn Forgewright, behind Pyromancer Loregrain. You get the Shadowforge Key.'
+    it: '**Dark Iron Legacy**: prendi Ironfel da Fineous Darkvire e mettilo al Monument of Franclorn Forgewright, dietro il Pyromancer Loregrain. Ricevi la Shadowforge Key.'
+  - id: ybd036
+    k: D
+    loc: in
+    en: '**The Rise of the Machines**: Golem Lord Argelmach''s head, and 10 Intact Elemental Cores from the Ragereaver Golems and Warbringer Constructs around him'
+    it: '**The Rise of the Machines**: la testa del Golem Lord Argelmach, e 10 Intact Elemental Core dai Ragereaver Golem e Warbringer Construct intorno a lui'
+  - id: ybd037
+    k: D
+    loc: in
+    en: '**Lost Thunderbrew Recipe**: break the three Thunderbrew Lager Kegs in the Grim Guzzler''s storage to call Hurley Blackbreath, then take the Lost Thunderbrew Recipe'
+    it: '**Lost Thunderbrew Recipe**: rompi i tre Thunderbrew Lager Keg nel magazzino del Grim Guzzler per chiamare Hurley Blackbreath, poi prendi la Lost Thunderbrew Recipe'
+  - id: ybd038
+    k: D
+    loc: in
+    en: '**Ribbly Screwspigot**: talk to Ribbly in the Grim Guzzler until he''s attackable and take his head'
+    it: '**Ribbly Screwspigot**: parla con Ribbly nel Grim Guzzler finché non diventa attaccabile e prendi la sua testa'
+  - id: ybd039
+    k: D
+    loc: in
+    en: '**The Heart of the Mountain**: 12 Relic Coffer Keys from the Dark Iron mobs, open the coffers in the Black Vault, then kill Watchman Doomgrip and the golems for the red gem'
+    it: '**The Heart of the Mountain**: 12 Relic Coffer Key dai mob Dark Iron, apri i forzieri nel Black Vault, poi uccidi il Watchman Doomgrip e i golem per la gemma rossa'
+  - id: ybd040
+    k: D
+    loc: in
+    en: '**Fragment of the Firelands**: the Fragment of the Firelands from Magmus, at the gate of the Emperor''s throne room'
+    it: '**Fragment of the Firelands**: il Fragment of the Firelands da Magmus, al cancello della sala del trono dell''Imperatore'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: ybd041
+    k: T
+    loc: out
+    en: '**The Heart of the Mountain** to Maxwort Uberglint, at Flame Crest @(65.1,23.9|Burning Steppes)'
+    it: '**The Heart of the Mountain** a Maxwort Uberglint, a Flame Crest @(65.1,23.9|Burning Steppes)'
+  - id: ybd042
+    k: T
+    loc: out
+    en: '**Ribbly Screwspigot** to Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
+    it: '**Ribbly Screwspigot** a Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
+  - id: ybd043
+    k: G
+    loc: out
+    en: fly from Flame Crest to Kargath
+    it: vola da Flame Crest a Kargath
+  - id: ybd044
+    k: T
+    loc: out
+    en: '**KILL ON SIGHT: Dark Iron Dwarves** to Warlord Goretooth @(5.8,47.5|Badlands)'
+    it: '**KILL ON SIGHT: Dark Iron Dwarves** al Warlord Goretooth @(5.8,47.5|Badlands)'
+  - id: ybd045
+    k: T
+    loc: out
+    en: '**Disharmony of Fire** to Thunderheart @(3.3,48.3|Badlands)'
+    it: '**Disharmony of Fire** a Thunderheart @(3.3,48.3|Badlands)'
+  - id: ybd046
+    k: T
+    loc: out
+    en: '**Lost Thunderbrew Recipe** and **The Last Element** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    it: '**Lost Thunderbrew Recipe** e **The Last Element** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+  - id: ybd047
+    k: T
+    loc: out
+    en: '**The Rise of the Machines** to Lotwil Veriatus, east along the road @(26.0,44.9|Badlands)'
+    it: '**The Rise of the Machines** a Lotwil Veriatus, a est lungo la strada @(26.0,44.9|Badlands)'
+  - id: ybd048
+    k: T
+    loc: out
+    en: '**What Is Going On?** to Thrall @(31.7,37.8|Orgrimmar), on your next visit to Orgrimmar'
+    it: '**What Is Going On?** a Thrall @(31.7,37.8|Orgrimmar), alla prossima visita a Orgrimmar'
+  - id: ybd049
+    k: A
+    loc: out
+    en: '**The Eastern Kingdom** from Thrall'
+    it: '**The Eastern Kingdom** da Thrall'
+  - id: ybd050
+    k: T
+    loc: out
+    en: '**The Eastern Kingdom** to Thrall: hear his plan'
+    it: '**The Eastern Kingdom** a Thrall: ascolta il suo piano'
+  - id: ybd051
+    k: A
+    loc: out
+    en: '**The Royal Rescue** from Thrall, for your second run: kill Emperor Dagran Thaurissan without killing Princess Moira'
+    it: '**The Royal Rescue** da Thrall, per la seconda run: uccidi l''Emperor Dagran Thaurissan senza uccidere la Princess Moira'
+  - id: ybd052
+    k: T
+    loc: out
+    en: '**Fragment of the Firelands** to Alaana Stormwalker @(33.4,22.5|Mulgore), on your next visit to Thunder Bluff'
+    it: '**Fragment of the Firelands** ad Alaana Stormwalker @(33.4,22.5|Mulgore), alla prossima visita a Thunder Bluff'
