@@ -1082,7 +1082,7 @@ end
 -- Where the quests in the log are turned in, from the game: the quest markers it puts on
 -- each zone map (C_QuestLog.GetQuestsOnMap; a complete quest's marker is its turn-in).
 -- ids: set of quest IDs. Returns { [id] = { zone = "Dun Morogh", x = 22.6, y = 71.4,
--- here = true when it's your zone } }. A quest with no marker on any zone gets the game's
+-- here = true when it's your zone } }. A quest with no marker on any zone map gets the game's
 -- next waypoint toward it (C_QuestLog.GetNextWaypoint and its text), if there is one.
 function FG:TurnInPlaces(ids)
     local out, left = {}, 0
@@ -1100,22 +1100,30 @@ function FG:TurnInPlaces(ids)
         local ok, info = pcall(C_Map.GetMapInfo, m)
         return ok and info and info.name or nil
     end
+    -- a map also lists the markers of other zones inside its frame, with x and y on its own frame:
+    -- those are kept only when the marker's own zone gives nothing
+    local spare = {}
     if C_QuestLog.GetQuestsOnMap then
         for _, m in ipairs(maps) do
             local ok, list = pcall(C_QuestLog.GetQuestsOnMap, m)
             if ok and type(list) == "table" then
                 for _, e in ipairs(list) do
                     local id = e.questID
-                    if ids[id] and not out[id] and e.x and e.y and e.x > 0 and e.y > 0 then
-                        local map = e.mapID and e.mapID > 0 and e.mapID or m
-                        out[id] = { zone = mapName(map), x = round1(e.x), y = round1(e.y), here = map == here }
-                        left = left - 1
+                    if ids[id] and not out[id] and e.x and e.y and e.x > 0 and e.y > 0 and e.x < 1 and e.y < 1 then
+                        local p = { zone = mapName(m), x = round1(e.x), y = round1(e.y), here = m == here }
+                        if not e.mapID or e.mapID <= 0 or e.mapID == m then
+                            out[id], spare[id] = p, nil
+                            left = left - 1
+                        elseif not spare[id] then
+                            spare[id] = p
+                        end
                     end
                 end
             end
             if left == 0 then return out end
         end
     end
+    for id, p in pairs(spare) do out[id] = p end
     for id in pairs(ids) do
         if not out[id] and C_QuestLog.GetNextWaypoint then
             local ok, m, x, y = pcall(C_QuestLog.GetNextWaypoint, id)

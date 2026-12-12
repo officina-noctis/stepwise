@@ -20,7 +20,11 @@ function CreateFrame(kind, name, parent, template)
     f.SetScript = function(self, ev, fn) self._scripts[ev] = fn end
     f.GetScript = function(self, ev) return self._scripts[ev] end
     f.Show = function(self) self._shown = true end
-    f.Hide = function(self) self._shown = false end
+    f.Hide = function(self)
+        local was = self._shown
+        self._shown = false
+        if was and self._scripts.OnHide then self._scripts.OnHide(self) end
+    end
     f.IsShown = function(self) return self._shown end
     f.SetText = function(self, t) self._text = t end
     f.GetText = function(self) return self._text end
@@ -1855,11 +1859,16 @@ do
         FG:SetChapter(here)
     end
     -- 0.9.8: where each ready quest is turned in, from the game's quest markers
-    questPOIs[1432] = { { questID = 999001, x = 0.351, y = 0.482 } }
-    questPOIs[1426] = { { questID = 999002, x = 0.226, y = 0.714 }, { questID = 999009, x = 0.5, y = 0.5 } }
+    questPOIs[1432] = { { questID = 999001, x = 0.351, y = 0.482 }, { questID = 999005, x = 0.4, y = 0.3 } }
+    questPOIs[1426] = { { questID = 999002, x = 0.226, y = 0.714 }, { questID = 999009, x = 0.5, y = 0.5 },
+        { questID = 999005, x = 0.912, y = 0.25, mapID = 1432 }, { questID = 999006, x = 0.7, y = 0.1, mapID = 1455 } }
     nextWaypoint[999003] = { 1455, 0.181, 0.512 }
     C_QuestLog.GetNextWaypointText = function(id) if id == 999003 then return "Take the tram to Ironforge" end end
-    local places = FG:TurnInPlaces({ [999001] = true, [999002] = true, [999003] = true, [999004] = true })
+    local places = FG:TurnInPlaces({ [999001] = true, [999002] = true, [999003] = true, [999004] = true, [999005] = true, [999006] = true })
+    check(places[999005] and places[999005].zone == "Loch Modan" and places[999005].x == 40 and places[999005].y == 30,
+        "turn-in place: another zone's marker seen on your map gives way to the one on its own map")
+    check(places[999006] and places[999006].zone == "Dun Morogh" and places[999006].x == 70 and places[999006].y == 10,
+        "turn-in place: a marker seen only on a nearby map is named after that map")
     check(places[999001] and places[999001].zone == "Loch Modan" and places[999001].x == 35.1 and places[999001].y == 48.2
         and not places[999001].here, "turn-in place: the quest marker on another zone's map (Loch Modan 35.1, 48.2)")
     check(places[999002] and places[999002].zone == "Dun Morogh" and places[999002].here, "turn-in place: in your zone")
@@ -1872,18 +1881,28 @@ do
     FG.DB.ui.xpOpen = { ready = true, other = true }
     FG:HideXPPanel()
     FG.frame.ready:GetScript("OnEnter")(FG.frame.ready)
+    local function shown()
+        local t = {}
+        for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then t[#t + 1] = row.left:GetText() or "" end end
+        return table.concat(t, "\n")
+    end
+    check(shown():find("3 more ready outside this chapter", 1, true) and not shown():find("Loch Modan 35.1", 1, true),
+        "XP panel: the quests outside the chapter folded at first, even if saved open")
+    FG.xpOtherOpen = true
+    FG:RenderXPPanel()
     local lines = {}
     for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then lines[#lines + 1] = row.left:GetText() or "" end end
     local all = table.concat(lines, "\n")
     check(all:find("Loch Modan 35.1, 48.2", 1, true) and all:find("Take the tram to Ironforge (Ironforge 18.1, 51.2)", 1, true)
         and not all:find("Keeneye", 1, true), "XP panel: the turn-in place under each ready quest, no NPC")
-    FG.DB.ui.xpOpen = { ready = true }
+    FG.xpPanel:Hide()
+    FG.xpPanel:Show()
     FG:RenderXPPanel()
     lines = {}
     for _, row in ipairs(FG.xpPanel.rows) do if row:IsShown() then lines[#lines + 1] = row.left:GetText() or "" end end
     all = table.concat(lines, "\n")
     check(all:find("3 more ready outside this chapter", 1, true) and not all:find("Loch Modan 35.1", 1, true),
-        "XP panel: the quests outside the chapter folded by default")
+        "XP panel: the quests outside the chapter fold again when the panel closes")
     FG:HideXPPanel()
     wipe(questPOIs) wipe(nextWaypoint) wipe(qlog) wipe(qorder)
     C_QuestLog.GetNextWaypointText = nil
