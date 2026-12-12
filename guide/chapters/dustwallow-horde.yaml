@@ -1,0 +1,211 @@
+# dustwallow-horde: Dustwallow Marsh
+# Format: guide/README.md
+
+title: Dustwallow Marsh
+zone: Dustwallow Marsh
+levels: 39–40
+provisional: true
+sections:
+- title: {en: 1 · Training and the road to the marsh (39), it: 1 · Addestramento e la strada per la palude (39)}
+  steps:
+  - id: bw001
+    k: G
+    en: 'fly to the Undercity from Urda @(73.0,32.7|Arathi Highlands)'
+    it: 'vola a Undercity da Urda @(73.0,32.7|Arathi Highlands)'
+  - id: bw002
+    k: G
+    en: 'out of the Undercity to the zeppelin tower @(60.7,58.9|Tirisfal Glades), then take the zeppelin to Orgrimmar'
+    it: 'esci da Undercity fino alla torre degli zeppelin @(60.7,58.9|Tirisfal Glades), poi prendi lo zeppelin per Orgrimmar'
+  - id: bw003
+    k: G
+    en: 'into Orgrimmar through the main gate'
+    it: 'entra a Orgrimmar dal cancello principale'
+  - id: bw004
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 38 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi del livello 38 dal trainer della tua classe a Orgrimmar'
+  - id: bw005
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+  - id: bw006
+    k: TR
+    race: [tauren]
+    en: 'your level 38 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 38 dal trainer della tua classe a Thunder Bluff'
+  - k: N
+    en: 'Buy 3 Soothing Spices from a trade goods vendor in the city: they''re for Jarl, in the marsh.'
+    it: 'Compra 3 Soothing Spices da un venditore di trade goods in città: servono a Jarl, nella palude.'
+  - id: bw007
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Camp Taurajo from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Camp Taurajo da Doras @(45.1,63.9|Orgrimmar)'
+  - id: bw008
+    k: G
+    race: [tauren]
+    en: 'fly to Camp Taurajo from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola a Camp Taurajo da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: bw009
+    k: G
+    en: 'east out of Camp Taurajo along the road into Dustwallow Marsh, to the burned Shady Rest Inn @(29.6,48.0)'
+    it: 'a est fuori da Camp Taurajo lungo la strada fino a Dustwallow Marsh, alla Shady Rest Inn bruciata @(29.6,48.0)'
+- title: {en: 2 · The Shady Rest Inn (39), it: 2 · La Shady Rest Inn (39)}
+  steps:
+  - id: bw010
+    k: A
+    en: '**Suspicious Hoofprints** from the hoofprints outside the inn @(29.7,47.6)'
+    it: '**Suspicious Hoofprints** dalle impronte fuori dalla inn @(29.7,47.6)'
+  - id: bw011
+    k: A
+    en: '**Lieutenant Paval Reethe** from the Theramore Guard Badge on the floorboards inside @(29.8,48.2)'
+    it: '**Lieutenant Paval Reethe** dal Theramore Guard Badge sulle assi del pavimento all''interno @(29.8,48.2)'
+  - id: bw012
+    k: A
+    en: '**The Black Shield** from the shield over the fireplace @(29.6,48.6)'
+    it: '**The Black Shield** dallo scudo sopra il camino @(29.6,48.6)'
+  - id: bw013
+    k: G
+    en: 'north along the road to Brackenwall Village @(35.6,31.8)'
+    it: 'a nord lungo la strada fino a Brackenwall Village @(35.6,31.8)'
+- title: 3 · Brackenwall Village (39)
+  steps:
+  - id: bw014
+    k: D
+    en: 'learn the Brackenwall Village flight path from Shardi @(35.6,31.9)'
+    it: 'impara il flight path di Brackenwall Village da Shardi @(35.6,31.9)'
+  - id: bw015
+    k: T
+    en: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** and **The Black Shield** to Krog @(36.4,31.9)'
+    it: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** e **The Black Shield** a Krog @(36.4,31.9)'
+  - id: bw016
+    k: A
+    en: 'the next **The Black Shield** from Krog'
+    it: 'la successiva **The Black Shield** da Krog'
+  - id: bw017
+    k: T
+    en: '**The Black Shield** to Do''gol @(36.5,30.8)'
+    it: '**The Black Shield** a Do''gol @(36.5,30.8)'
+  - id: bw018
+    k: A
+    en: 'the next **The Black Shield** from Do''gol'
+    it: 'la successiva **The Black Shield** da Do''gol'
+  - id: bw019
+    k: A
+    en: '**Theramore Spies** from Nazeer Bloodpike @(35.2,30.7)'
+    it: '**Theramore Spies** da Nazeer Bloodpike @(35.2,30.7)'
+  - k: N
+    en: 'Skip Nazeer''s The Theramore Docks: the footlocker is in Theramore''s harbour, among Alliance guards.'
+    it: 'Salta The Theramore Docks di Nazeer: il forziere è nel porto di Theramore, tra le guardie dell''Alleanza.'
+- title: {en: 4 · The swamp loop (39–40), it: 4 · Il giro della palude (39–40)}
+  steps:
+  - id: bw020
+    k: A
+    en: '**Hungry!** from Mudcrush Durtfeet, south of the village @(35.2,38.3)'
+    it: '**Hungry!** da Mudcrush Durtfeet, a sud del villaggio @(35.2,38.3)'
+  - id: bw021
+    k: A
+    en: '**Questioning Reethe** from Ogron, to the east @(41.0,36.7)'
+    it: '**Questioning Reethe** da Ogron, a est @(41.0,36.7)'
+  - id: bw022
+    k: D
+    en: '**Questioning Reethe**: follow Ogron to Paval Reethe and kill Reethe''s men when they attack @(42.6,38.1)'
+    it: '**Questioning Reethe**: segui Ogron fino a Paval Reethe e uccidi gli uomini di Reethe quando attaccano @(42.6,38.1)'
+  - k: N
+    en: 'Keep out of the Quagmire, south-east of Ogron: its oozes are elites.'
+    it: 'Stai fuori dal Quagmire, a sud-est di Ogron: le sue melme sono élite.'
+  - id: bw023
+    k: D
+    en: '**The Black Shield**: 6 Acidic Venom Sacs from the Darkfang spiders, in the marsh all the way north-east'
+    it: '**The Black Shield**: 6 Acidic Venom Sac dai ragni Darkfang, nella palude fino a nord-est'
+  - id: bw024
+    k: D
+    en: '**Theramore Spies**: 9 Theramore Infiltrators, stealthed in the marsh east of the village @(39.3,26.2)'
+    it: '**Theramore Spies**: 9 Theramore Infiltrator, in stealth nella palude a est del villaggio @(39.3,26.2)'
+  - id: bw025
+    k: A
+    en: '**Soothing Spices** from "Swamp Eye" Jarl, at his house in the north-east @(55.4,26.3)'
+    it: '**Soothing Spices** da "Swamp Eye" Jarl, nella sua casa a nord-est @(55.4,26.3)'
+  - id: bw026
+    k: T
+    en: '**Soothing Spices** to "Swamp Eye" Jarl, right away'
+    it: '**Soothing Spices** a "Swamp Eye" Jarl, subito'
+  - id: bw027
+    k: A
+    en: '**Jarl Needs Eyes** from "Swamp Eye" Jarl'
+    it: '**Jarl Needs Eyes** da "Swamp Eye" Jarl'
+  - id: bw028
+    k: A
+    en: '**The Lost Report** from the Loose Dirt beside the house @(55.4,25.9)'
+    it: '**The Lost Report** dalla Loose Dirt accanto alla casa @(55.4,25.9)'
+  - id: bw029
+    k: D
+    en: '**Hungry!**: 12 Mirefin Heads from the murlocs on the coast to the north-east @(57.3,15.7)'
+    it: '**Hungry!**: 12 Mirefin Head dai murloc sulla costa a nord-est @(57.3,15.7)'
+  - id: bw030
+    k: A
+    en: '**Stinky''s Escape** from "Stinky" Ignatz @(46.9,17.5). Clear the raptors around him first.'
+    it: '**Stinky''s Escape** da "Stinky" Ignatz @(46.9,17.5). Prima elimina i raptor attorno a lui.'
+  - id: bw031
+    k: D
+    en: '**Stinky''s Escape**: follow him and kill what attacks him'
+    it: '**Stinky''s Escape**: seguilo e uccidi ciò che lo attacca'
+  - id: bw032
+    k: D
+    en: '**Jarl Needs Eyes**: 40 Unpopped Darkmist Eyes from the Darkmist spiders in and around Darkmist Cavern, north-west of the village @(32.5,21.9)'
+    it: '**Jarl Needs Eyes**: 40 Unpopped Darkmist Eye dai ragni Darkmist dentro e fuori la Darkmist Cavern, a nord-ovest del villaggio @(32.5,21.9)'
+- title: {en: 5 · Turn-ins and out (40), it: 5 · Consegne e partenza (40)}
+  steps:
+  - id: bw033
+    k: T
+    en: '**Theramore Spies** and **The Lost Report** to Nazeer Bloodpike @(35.2,30.7)'
+    it: '**Theramore Spies** e **The Lost Report** a Nazeer Bloodpike @(35.2,30.7)'
+  - id: bw034
+    k: T
+    en: '**The Black Shield** to Do''gol @(36.5,30.8)'
+    it: '**The Black Shield** a Do''gol @(36.5,30.8)'
+  - id: bw035
+    k: A
+    en: 'the next **The Black Shield** from Do''gol'
+    it: 'la successiva **The Black Shield** da Do''gol'
+  - id: bw036
+    k: T
+    en: '**The Black Shield** and **Questioning Reethe** to Krog @(36.4,31.9)'
+    it: '**The Black Shield** e **Questioning Reethe** a Krog @(36.4,31.9)'
+  - id: bw037
+    k: A
+    en: 'the last **The Black Shield** from Krog: keep it for your next stop in Thunder Bluff'
+    it: 'l''ultima **The Black Shield** da Krog: tienila per la tua prossima tappa a Thunder Bluff'
+  - id: bw038
+    k: T
+    en: '**Hungry!** to Mudcrush Durtfeet @(35.2,38.3)'
+    it: '**Hungry!** a Mudcrush Durtfeet @(35.2,38.3)'
+  - id: bw039
+    k: T
+    en: '**Jarl Needs Eyes** to "Swamp Eye" Jarl @(55.4,26.3)'
+    it: '**Jarl Needs Eyes** a "Swamp Eye" Jarl @(55.4,26.3)'
+  - k: N
+    en: 'Skip Jarl Needs a Blade: the Moonsteel Broadsword is a blacksmith''s craft.'
+    it: 'Salta Jarl Needs a Blade: la Moonsteel Broadsword è un oggetto creato dai fabbri.'
+  - id: bw040
+    k: A
+    en: '**The Severed Head** from the Loose Dirt @(55.4,25.9)'
+    it: '**The Severed Head** dalla Loose Dirt @(55.4,25.9)'
+  - id: bw041
+    k: T
+    en: '**The Severed Head** to Nazeer Bloodpike, back in Brackenwall Village @(35.2,30.7)'
+    it: '**The Severed Head** a Nazeer Bloodpike, di nuovo a Brackenwall Village @(35.2,30.7)'
+  - id: bw042
+    k: A
+    en: '**The Troll Witchdoctor** from Nazeer Bloodpike: keep it for Kin''weelay in Grom''gol'
+    it: '**The Troll Witchdoctor** da Nazeer Bloodpike: tienila per Kin''weelay a Grom''gol'
+  - id: bw043
+    k: G
+    en: 'fly to Ratchet from Shardi @(35.6,31.9)'
+    it: 'vola a Ratchet da Shardi @(35.6,31.9)'
+  - id: bw044
+    k: T
+    en: '**Stinky''s Escape** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Stinky''s Escape** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
