@@ -76,14 +76,25 @@ sections:
     class: [hunter]
     en: '**The Way of the Hunter** from Rorian the Dayseeker'
     it: '**The Way of the Hunter** da Rorian the Dayseeker'
+  - id: zi276
+    k: A
+    class: [shaman]
+    en: '**Embracing the Elements** from Rorian the Dayseeker'
+    it: '**Embracing the Elements** da Rorian the Dayseeker'
   - id: zi013
     k: A
     en: '**Elemental Unrest** from Rorian the Dayseeker'
     it: '**Elemental Unrest** da Rorian the Dayseeker'
   - id: zi014
     k: A
+    faction: alliance
     en: '**Reading the Leylines** from Falorne Fallwind @(43.3,24.9)'
     it: '**Reading the Leylines** da Falorne Fallwind @(43.3,24.9)'
+  - id: zi280
+    k: A
+    faction: horde
+    en: '**The Gift of Skysight** from Ventaari Brightwish @(42.6,24.4)'
+    it: '**The Gift of Skysight** da Ventaari Brightwish @(42.6,24.4)'
   - id: zi015
     k: T
     en: '**Infestation Investigation** to Elatrell Featherlight'
@@ -142,6 +153,21 @@ sections:
     class: [hunter]
     en: your first spells from Tai'ree Farsight
     it: le prime spell da Tai'ree Farsight
+  - id: zi277
+    k: T
+    class: [shaman]
+    en: '**Embracing the Elements** to Windshaper Boro, in the grove @(42.8,23.6)'
+    it: '**Embracing the Elements** a Windshaper Boro, nel boschetto @(42.8,23.6)'
+  - id: zi278
+    k: TR
+    class: [shaman]
+    en: 'your first spells from Windshaper Boro'
+    it: 'i tuoi primi incantesimi da Windshaper Boro'
+  - id: zi279
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from Windshaper Boro, at level 3'
+    it: '**Call of Earth** da Windshaper Boro, al livello 3'
   - id: zi019
     k: A
     en: '**Harvesting Windstones** from Dalia the Collector @(43.4,24.0)'
@@ -156,8 +182,14 @@ sections:
     it: '**Harvesting Windstones** a Dalia the Collector'
   - id: zi022
     k: D
+    faction: alliance
     en: '**Reading the Leylines**: cast your racial Read Leyline at the Ley Line north of Yala Windwatcher @(46.3,17.9)'
     it: '**Reading the Leylines**: lancia la tua racial Read Leyline sulla Ley Line a nord di Yala Windwatcher @(46.3,17.9)'
+  - id: zi281
+    k: D
+    faction: horde
+    en: '**The Gift of Skysight**: cast your racial Skysight at the Elemental Convergence north-east of Yala Windwatcher @(48.3,20.6)'
+    it: '**The Gift of Skysight**: lancia il tuo racial Skysight all''Elemental Convergence a nord-est di Yala Windwatcher @(48.3,20.6)'
   - id: zi023
     k: T
     en: '**Elemental Unrest** to Yala Windwatcher, east of the grove @(47.2,22.0)'
@@ -170,6 +202,11 @@ sections:
     k: D
     en: '**Agitators**: the Al''Aketh Converts and Roiling Winds just north of her @(47.4,21.7)'
     it: '**Agitators**: gli Al''Aketh Convert e i Roiling Winds appena a nord di lei @(47.4,21.7)'
+  - id: zi282
+    k: D
+    class: [shaman]
+    en: '**Call of Earth**: a Signet of Akir from the Al''Aketh Converts'
+    it: '**Call of Earth**: un Signet of Akir dagli Al''Aketh Convert'
   - id: zi026
     k: T
     en: '**Agitators** to Yala Windwatcher'
@@ -184,12 +221,47 @@ sections:
     it: '**The Cirrusfly Queen**: uccidila sopra il prato tra Yala e la radura'
   - id: zi029
     k: T
+    faction: alliance
     en: '**Reading the Leylines** to Falorne Fallwind'
     it: '**Reading the Leylines** a Falorne Fallwind'
+  - id: zi283
+    k: T
+    faction: horde
+    en: '**The Gift of Skysight** to Ventaari Brightwish @(42.6,24.4)'
+    it: '**The Gift of Skysight** a Ventaari Brightwish @(42.6,24.4)'
   - id: zi030
     k: T
     en: '**The Cirrusfly Queen** to Elatrell Featherlight'
     it: '**The Cirrusfly Queen** a Elatrell Featherlight'
+  - id: zi284
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Windshaper Boro @(42.8,23.6)'
+    it: '**Call of Earth** a Windshaper Boro @(42.8,23.6)'
+  - id: zi285
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from Windshaper Boro'
+    it: '**Call of Earth** da Windshaper Boro'
+  - id: zi286
+    k: T
+    class: [shaman]
+    en: '**Call of Earth**: drink the Earth Sapta at the Rise of Spirits, east of Yala, and talk to the Minor Manifestation of Earth @(49.7,23.8)'
+    it: '**Call of Earth**: bevi la Earth Sapta al Rise of Spirits, a est di Yala, e parla con la Minor Manifestation of Earth @(49.7,23.8)'
+  - id: zi287
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from the Minor Manifestation of Earth'
+    it: '**Call of Earth** dalla Minor Manifestation of Earth'
+  - k: N
+    class: [shaman]
+    en: 'The drop from the Rise of Spirits is long: walk down, don''t jump.'
+    it: 'Il salto dal Rise of Spirits è lungo: scendi a piedi, non saltare.'
+  - id: zi288
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Windshaper Boro @(42.8,23.6): you get your Earth Totem'
+    it: '**Call of Earth** a Windshaper Boro @(42.8,23.6): ricevi il tuo Earth Totem'
   - id: zi031
     k: TR
     class: [rogue]
@@ -215,6 +287,11 @@ sections:
     class: [hunter]
     en: Aspect of the Monkey and Serpent Sting at level 4 from Tai'ree Farsight
     it: Aspect of the Monkey and Serpent Sting al livello 4 da Tai'ree Farsight
+  - id: zi289
+    k: TR
+    class: [shaman]
+    en: 'your level 4 spells from Windshaper Boro'
+    it: 'i tuoi incantesimi del livello 4 da Windshaper Boro'
   - id: zi032
     k: T
     en: '**Return to Rorian** to Rorian the Dayseeker'
@@ -281,28 +358,64 @@ sections:
     it: '**The Next Step** a Constable Aonda, al centro di Shen''dar Village @(45.7,45.5)'
   - id: zi046
     k: A
+    faction: alliance
+    en: '**Welcome to Shen''dar Village** from Constable Aonda'
+    it: '**Welcome to Shen''dar Village** da Constable Aonda'
+  - id: zi290
+    k: A
+    faction: horde
     en: '**Welcome to Shen''dar Village** from Constable Aonda'
     it: '**Welcome to Shen''dar Village** da Constable Aonda'
   - id: zi047
     k: A
+    faction: alliance
     en: '**The High Order** from Rathiril Sunlance @(45.0,46.4)'
     it: '**The High Order** da Rathiril Sunlance @(45.0,46.4)'
   - id: zi048
     k: D
+    faction: alliance
     en: '**The High Order**: listen to him'
     it: '**The High Order**: ascoltalo'
   - id: zi049
     k: T
+    faction: alliance
     en: '**The High Order** to Rathiril Sunlance'
     it: '**The High Order** a Rathiril Sunlance'
   - id: zi050
     k: A
+    faction: alliance
     en: '**A Magical Affront** from Rathiril Sunlance'
     it: '**A Magical Affront** da Rathiril Sunlance'
+  - id: zi291
+    k: A
+    faction: horde
+    en: '**The Windshapers** from Illaya Amberwind @(43.5,44.8)'
+    it: '**The Windshapers** da Illaya Amberwind @(43.5,44.8)'
+  - id: zi292
+    k: D
+    faction: horde
+    en: '**The Windshapers**: listen to her'
+    it: '**The Windshapers**: ascoltala'
+  - id: zi293
+    k: T
+    faction: horde
+    en: '**The Windshapers** to Illaya Amberwind'
+    it: '**The Windshapers** a Illaya Amberwind'
+  - id: zi294
+    k: A
+    faction: horde
+    en: '**Meddlesome Mages** from Illaya Amberwind'
+    it: '**Meddlesome Mages** da Illaya Amberwind'
   - id: zi051
     k: D
+    faction: alliance
     en: '**Welcome to Shen''dar Village**: talk to Rathiril Sunlance and to Innkeeper Coriella Calmbreeze @(43.0,43.2)'
     it: '**Welcome to Shen''dar Village**: parla con Rathiril Sunlance e con Innkeeper Coriella Calmbreeze @(43.0,43.2)'
+  - id: zi295
+    k: D
+    faction: horde
+    en: '**Welcome to Shen''dar Village**: talk to Illaya Amberwind and to Innkeeper Coriella Calmbreeze @(43.0,43.2)'
+    it: '**Welcome to Shen''dar Village**: parla con Illaya Amberwind e con Innkeeper Coriella Calmbreeze @(43.0,43.2)'
   - id: zi052
     k: H
     en: set your hearthstone with Innkeeper Coriella Calmbreeze
@@ -372,6 +485,11 @@ sections:
     class: [hunter]
     en: Arcane Shot and Hunter's Mark at level 6 from Elayaa Easewind @(45.3,44.2)
     it: Arcane Shot and Hunter's Mark al livello 6 da Elayaa Easewind @(45.3,44.2)
+  - id: zi296
+    k: TR
+    class: [shaman]
+    en: 'your level 6 spells from Aarnor Galestrike @(43.5,44.9)'
+    it: 'i tuoi incantesimi del livello 6 da Aarnor Galestrike @(43.5,44.9)'
   - id: zi064
     k: D
     en: '**Restocking the Larders**: Small Eggs and Strider Meat from the Galestriders just west of the village @(42.1,39.4)'
@@ -388,6 +506,11 @@ sections:
     k: T
     en: '**The Problem With Prideclaws** to Indari Sunseam'
     it: '**The Problem With Prideclaws** a Indari Sunseam'
+  - id: zi297
+    k: D
+    faction: horde
+    en: '**Meddlesome Mages**: 6 High Order Apprentices on the slopes north of Shen''dar, on the way to the bandits @(44.6,39.0)'
+    it: '**Meddlesome Mages**: 6 High Order Apprentice sui pendii a nord di Shen''dar, sulla strada per i banditi @(44.6,39.0)'
   - id: zi068
     k: D
     en: '**The Criminal Element** and **Pilfered Windstones**: Highlands Bandits and the Pilfered Windstones at their camp north-east of the village, and "Badwind" Bennic at its far north end'
@@ -415,6 +538,11 @@ sections:
     k: T
     en: '**Pilfered Windstones** to Teeri Wellwind'
     it: '**Pilfered Windstones** a Teeri Wellwind'
+  - id: zi298
+    k: T
+    faction: horde
+    en: '**Meddlesome Mages** to Illaya Amberwind @(43.5,44.8)'
+    it: '**Meddlesome Mages** a Illaya Amberwind @(43.5,44.8)'
   - id: zi074
     k: TR
     class: [rogue]
@@ -440,6 +568,11 @@ sections:
     class: [hunter]
     en: Concussive Shot, Parry and Raptor Strike (Rank 2) at level 8 from Elayaa Easewind
     it: Concussive Shot, Parry and Raptor Strike (Rank 2) al livello 8 da Elayaa Easewind
+  - id: zi299
+    k: TR
+    class: [shaman]
+    en: 'your level 8 spells from Aarnor Galestrike'
+    it: 'i tuoi incantesimi del livello 8 da Aarnor Galestrike'
   - id: zi075
     k: T
     en: '**Falaath Village** to Missionary Jasaan, at the entrance of Falaath Village south of Shen''dar @(46.9,56.2)'
@@ -486,6 +619,7 @@ sections:
     it: '**Hippogryph Harassment** e **A Little Beauty**: Hippogryph Youth, Protector e la Matriarch ai nidi sulle scogliere a ovest, e la Hippogryph Down intorno'
   - id: zi086
     k: D
+    faction: alliance
     en: '**A Magical Affront**: the Windshaper Novice Seers in the clearing west of Shen''dar, on the way back'
     it: '**A Magical Affront**: i Windshaper Novice Seer nella radura a ovest di Shen''dar, sulla strada del ritorno'
   - id: zi087
@@ -506,10 +640,17 @@ sections:
     it: '**Havoc in the Highlands** e **A Last Request** a Constable Aonda'
   - id: zi091
     k: A
+    faction: alliance
+    en: '**To Valanaar** and **Deliver the Signet** from Constable Aonda'
+    it: '**To Valanaar** e **Deliver the Signet** da Constable Aonda'
+  - id: zi300
+    k: A
+    faction: horde
     en: '**To Valanaar** and **Deliver the Signet** from Constable Aonda'
     it: '**To Valanaar** e **Deliver the Signet** da Constable Aonda'
   - id: zi092
     k: T
+    faction: alliance
     en: '**A Magical Affront** to Rathiril Sunlance'
     it: '**A Magical Affront** a Rathiril Sunlance'
 - title: {en: 3 · Valanaar and the Gustberry Lowlands (9–11), it: 3 · Valanaar e le Gustberry Lowlands (9–11)}
@@ -552,32 +693,89 @@ sections:
     it: '**To Valanaar** a Valennia Stormfist, al piano di sopra accanto a lei @(66.1,76.6)'
   - id: zi102
     k: A
+    faction: alliance
     en: '**The Supreme Magister** and **Bugged** from Valennia Stormfist'
     it: '**The Supreme Magister** e **Bugged** da Valennia Stormfist'
+  - id: zi301
+    k: A
+    faction: horde
+    en: '**The Grand Skyseer** and **Bugged** from Valennia Stormfist'
+    it: '**The Grand Skyseer** e **Bugged** da Valennia Stormfist'
   - id: zi103
     k: T
+    faction: alliance
     en: '**The Supreme Magister** to Elaadrin Evengale, at the south end of the town @(66.6,79.9)'
     it: '**The Supreme Magister** a Elaadrin Evengale, all''estremità sud della città @(66.6,79.9)'
   - id: zi104
     k: A
+    faction: alliance
     en: '**A Grand Adventure** from Elaadrin Evengale'
     it: '**A Grand Adventure** da Elaadrin Evengale'
   - id: zi105
     k: D
+    faction: alliance
     en: '**A Grand Adventure**: listen to her'
     it: '**A Grand Adventure**: ascoltala'
   - id: zi106
     k: T
+    faction: alliance
     en: '**A Grand Adventure** to Elaadrin Evengale'
     it: '**A Grand Adventure** a Elaadrin Evengale'
   - id: zi107
     k: A
+    faction: alliance
     en: '**The Missing Scholar** from Dondallion Whisperwind @(66.3,79.8)'
     it: '**The Missing Scholar** da Dondallion Whisperwind @(66.3,79.8)'
   - id: zi108
     k: A
+    faction: alliance
     en: '**Unwelcome Visitors** from Iaadaria Bitterwind @(66.3,79.5)'
     it: '**Unwelcome Visitors** da Iaadaria Bitterwind @(66.3,79.5)'
+  - id: zi302
+    k: T
+    faction: horde
+    en: '**The Grand Skyseer** to Ayessa Dawnsinger, in her lodge on the south-west side of the town @(59.1,79.8)'
+    it: '**The Grand Skyseer** ad Ayessa Dawnsinger, nella sua casa sul lato sud-ovest della città @(59.1,79.8)'
+  - id: zi303
+    k: A
+    faction: horde
+    en: '**A Grand Adventure** from Ayessa Dawnsinger'
+    it: '**A Grand Adventure** da Ayessa Dawnsinger'
+  - id: zi304
+    k: D
+    faction: horde
+    en: '**A Grand Adventure**: listen to her'
+    it: '**A Grand Adventure**: ascoltala'
+  - id: zi305
+    k: T
+    faction: horde
+    en: '**A Grand Adventure** to Ayessa Dawnsinger'
+    it: '**A Grand Adventure** ad Ayessa Dawnsinger'
+  - id: zi306
+    k: A
+    faction: horde
+    en: '**The Broken Construct** from Ayessa Dawnsinger'
+    it: '**The Broken Construct** da Ayessa Dawnsinger'
+  - id: zi307
+    k: A
+    faction: horde
+    en: '**Unwelcome Spirits** from Endaria Mistgaze, beside the lodge @(58.1,78.3)'
+    it: '**Unwelcome Spirits** da Endaria Mistgaze, accanto alla casa @(58.1,78.3)'
+  - id: zi308
+    k: T
+    faction: horde
+    en: '**The Broken Construct** to Riaani Nightwind, just outside the west gate @(59.1,73.0)'
+    it: '**The Broken Construct** a Riaani Nightwind, appena fuori dalla porta ovest @(59.1,73.0)'
+  - id: zi309
+    k: A
+    faction: horde
+    en: '**The Broken Construct** from Riaani Nightwind'
+    it: '**The Broken Construct** da Riaani Nightwind'
+  - id: zi310
+    k: D
+    faction: horde
+    en: '**The Broken Construct**: listen to Riaani'
+    it: '**The Broken Construct**: ascolta Riaani'
   - id: zi109
     k: D
     en: '**Bugged**: the Skyhoppers in the fields west of Valanaar @(66.3,76.2)'
@@ -649,16 +847,29 @@ sections:
     class: [hunter]
     en: '**Taming the Beast** from Quel''ana Quickgale: the first Taming Rod'
     it: '**Taming the Beast** da Quel''ana Quickgale: la prima Taming Rod'
+  - id: zi311
+    k: TR
+    class: [shaman]
+    en: 'your level 10 spells from Sessaria Skystride, by the lodge of Ayessa @(58.3,78.5)'
+    it: 'i tuoi incantesimi del livello 10 da Sessaria Skystride, accanto alla casa di Ayessa @(58.3,78.5)'
+  - id: zi312
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Sessaria Skystride, at level 10'
+    it: '**Call of Fire** da Sessaria Skystride, al livello 10'
   - id: zi114
     k: T
+    faction: alliance
     en: '**The Missing Scholar** at the Bloodstained Satchel, by the path west of Valanaar @(53.3,72.1)'
     it: '**The Missing Scholar** alla Bloodstained Satchel, lungo il sentiero a ovest di Valanaar @(53.3,72.1)'
   - id: zi115
     k: A
+    faction: alliance
     en: the next **The Missing Scholar** from the Bloodstained Satchel
     it: la **The Missing Scholar** successiva dalla Bloodstained Satchel
   - id: zi116
     k: D
+    faction: alliance
     en: '**The Missing Scholar**: follow the trail below ground'
     it: '**The Missing Scholar**: segui le tracce sottoterra'
   - id: zi117
@@ -672,20 +883,47 @@ sections:
     it: '**Taming the Beast**: addomestica un Windsong Crawler tra i granchi con la Taming Rod @(51.6,70.6)'
   - id: zi118
     k: T
+    faction: alliance
     en: '**The Missing Scholar** to Fillion Flamebreeze, at his camp north-west of the shore @(52.1,69.4)'
     it: '**The Missing Scholar** a Fillion Flamebreeze, al suo campo a nord-ovest della riva @(52.1,69.4)'
   - id: zi119
     k: A
+    faction: alliance
     en: the last **The Missing Scholar** from Fillion Flamebreeze
     it: l'ultima **The Missing Scholar** da Fillion Flamebreeze
   - id: zi120
     k: D
+    faction: alliance
     en: '**The Missing Scholar**: the Shriekling Matriarch''s Head, from the nest just west of the camp, below ground'
     it: '**The Missing Scholar**: la Shriekling Matriarch''s Head, dal nido appena a ovest del campo, sottoterra'
+  - id: zi313
+    k: D
+    faction: horde
+    en: '**The Broken Construct**: the Crystallized Lightning from the Construct Parts on the lowest floor of the Shriekling Den, west of the shore @(51.9,67.2)'
+    it: '**The Broken Construct**: il Crystallized Lightning dalle Construct Parts al piano più basso della Shriekling Den, a ovest della riva @(51.9,67.2)'
+  - id: zi314
+    k: D
+    faction: horde
+    en: '**The Broken Construct**: the Enchanted Gyrozephyr from the Construct Parts up north, below the Shrine of Akir @(52.9,49.6)'
+    it: '**The Broken Construct**: l''Enchanted Gyrozephyr dalle Construct Parts più a nord, sotto lo Shrine of Akir @(52.9,49.6)'
+  - k: N
+    faction: horde
+    en: 'Al''Aketh cultists of level 10 and 11 guard the shrine just east: take the part and go back south.'
+    it: 'Cultisti Al''Aketh di livello 10 e 11 sorvegliano il santuario appena a est: prendi il pezzo e torna a sud.'
   - id: zi121
     k: T
     en: '**Blood Tithe** to Aamelia Windfield, at the farm in the south-west lowlands @(46.7,81.9)'
     it: '**Blood Tithe** ad Aamelia Windfield, alla fattoria nelle lowlands a sud-ovest @(46.7,81.9)'
+  - id: zi315
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Olariaan Swiftburn, at the Shrine of Flames south-east of the farm @(51.2,86.2)'
+    it: '**Call of Fire** a Olariaan Swiftburn, allo Shrine of Flames a sud-est della fattoria @(51.2,86.2)'
+  - id: zi316
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Olariaan Swiftburn: Skypriest Faladiel waits north of Valanaar, keep it for later'
+    it: '**Call of Fire** da Olariaan Swiftburn: Skypriest Faladiel ti aspetta a nord di Valanaar, tienila per dopo'
   - id: zi122
     k: A
     en: '**Make Yourself Useful**, **Flutterfly Dust** and **Ornery Ornery Galestriders** from Aamelia Windfield'
@@ -710,6 +948,11 @@ sections:
     k: D
     en: '**The Hills Have Eyes**: Blood-Stained Bandit Masks from the Bandit Highwaymen in the hills north of the farm'
     it: '**The Hills Have Eyes**: Blood-Stained Bandit Mask dai Bandit Highwayman sulle colline a nord della fattoria'
+  - id: zi317
+    k: D
+    faction: horde
+    en: '**The Broken Construct**: the Air Construct Core from the Construct Parts in the same hills @(43.5,75.0)'
+    it: '**The Broken Construct**: l''Air Construct Core dalle Construct Parts nelle stesse colline @(43.5,75.0)'
   - id: zi128
     k: T
     en: '**The Hills Have Eyes** to Aamelia Windfield'
@@ -789,24 +1032,116 @@ sections:
     it: 'Ora addomestica il tuo pet: una bestia del tuo livello nei campi intorno a Valanaar. Resta con te finite le quest.'
   - id: zi135
     k: T
+    faction: alliance
     en: '**The Missing Scholar** to Fillion Flamebreeze, now in Valanaar @(66.2,79.9)'
     it: '**The Missing Scholar** a Fillion Flamebreeze, ora a Valanaar @(66.2,79.9)'
   - id: zi136
     k: A
+    faction: alliance
     en: '**Fillion''s Mission** from Fillion Flamebreeze'
     it: '**Fillion''s Mission** da Fillion Flamebreeze'
   - id: zi137
     k: T
+    faction: alliance
     en: '**Fillion''s Mission** to Elaadrin Evengale'
     it: '**Fillion''s Mission** a Elaadrin Evengale'
   - id: zi138
     k: A
+    faction: alliance
     en: '**Catching Wind** from Elaadrin Evengale'
     it: '**Catching Wind** da Elaadrin Evengale'
+  - id: zi318
+    k: T
+    faction: horde
+    en: '**The Broken Construct** to Riaani Nightwind @(59.1,73.0)'
+    it: '**The Broken Construct** a Riaani Nightwind @(59.1,73.0)'
+  - id: zi319
+    k: A
+    faction: horde
+    en: '**The Broken Construct** from Riaani Nightwind'
+    it: '**The Broken Construct** da Riaani Nightwind'
+  - id: zi320
+    k: T
+    faction: horde
+    en: '**The Broken Construct** to Ayessa Dawnsinger @(59.1,79.8)'
+    it: '**The Broken Construct** ad Ayessa Dawnsinger @(59.1,79.8)'
+  - id: zi321
+    k: A
+    faction: horde
+    en: '**A Firm Response** from Ayessa Dawnsinger'
+    it: '**A Firm Response** da Ayessa Dawnsinger'
+  - id: zi322
+    k: D
+    faction: horde
+    en: '**A Firm Response**: confront Belathaan Brightwish, on the road north to the Shrine of Akir @(59.9,56.9)'
+    it: '**A Firm Response**: affronta Belathaan Brightwish, sulla strada a nord verso lo Shrine of Akir @(59.9,56.9)'
+  - id: zi323
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: Faladiel''s Heart from Skypriest Faladiel, at the north-west edge of the Al''Aketh camp east of the road @(64.4,63.6)'
+    it: '**Call of Fire**: Faladiel''s Heart da Skypriest Faladiel, al margine nord-ovest dell''accampamento Al''Aketh a est della strada @(64.4,63.6)'
+  - k: N
+    class: [shaman]
+    en: 'Faladiel is level 10: pull him away from the camp.'
+    it: 'Faladiel è di livello 10: tiralo lontano dall''accampamento.'
+  - id: zi324
+    k: T
+    faction: horde
+    en: '**A Firm Response** to Ayessa Dawnsinger @(59.1,79.8)'
+    it: '**A Firm Response** ad Ayessa Dawnsinger @(59.1,79.8)'
+  - id: zi325
+    k: A
+    faction: horde
+    en: '**In Service of Zephras** and **Blood for Blood** from Ayessa Dawnsinger'
+    it: '**In Service of Zephras** e **Blood for Blood** da Ayessa Dawnsinger'
+  - id: zi326
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Olariaan Swiftburn @(51.2,86.2)'
+    it: '**Call of Fire** a Olariaan Swiftburn @(51.2,86.2)'
+  - id: zi327
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Olariaan Swiftburn'
+    it: '**Call of Fire** da Olariaan Swiftburn'
+  - id: zi328
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: Kuramaa''s Mask from Kuramaa, at his stump in the Shen''dar Highlands @(42.4,68.9)'
+    it: '**Call of Fire**: Kuramaa''s Mask da Kuramaa, al suo ceppo nelle Shen''dar Highlands @(42.4,68.9)'
+  - k: N
+    class: [shaman]
+    en: 'Put on Flametongue Weapon before you click the stump: Kuramaa knocks you back.'
+    it: 'Metti Flametongue Weapon prima di cliccare il ceppo: Kuramaa ti respinge.'
+  - id: zi329
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Olariaan Swiftburn @(51.2,86.2)'
+    it: '**Call of Fire** a Olariaan Swiftburn @(51.2,86.2)'
+  - id: zi330
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Olariaan Swiftburn'
+    it: '**Call of Fire** da Olariaan Swiftburn'
+  - id: zi331
+    k: D
+    class: [shaman]
+    en: '**Call of Fire**: when Olariaan''s ritual ends, light the Torch at the Brazier of Offering and carry the Eternal Flame to the brazier in Valanaar @(58.4,78.8)'
+    it: '**Call of Fire**: quando il rituale di Olariaan finisce, accendi la torcia al Brazier of Offering e porta l''Eternal Flame al braciere di Valanaar @(58.4,78.8)'
+  - k: N
+    class: [shaman]
+    en: 'The flame lasts about five minutes: go straight to Valanaar.'
+    it: 'La fiamma dura circa cinque minuti: vai dritto a Valanaar.'
+  - id: zi332
+    k: T
+    class: [shaman]
+    en: '**Call of Fire** to Sessaria Skystride @(58.3,78.5): you get your Fire Totem'
+    it: '**Call of Fire** a Sessaria Skystride @(58.3,78.5): ricevi il tuo Fire Totem'
 - title: {en: 4 · The watchtower and the turncoat (11–12), it: 4 · La torre di guardia e il traditore (11–12)}
   steps:
   - id: zi139
     k: D
+    faction: alliance
     en: '**Catching Wind**: the Windstone Formations on the rise west of Fillion''s old camp'
     it: '**Catching Wind**: le Windstone Formation sull''altura a ovest del vecchio campo di Fillion'
   - id: zi255
@@ -816,6 +1151,7 @@ sections:
     it: '**Boughs in the Wind**: il Wind-Infused Bough è a terra vicino alle Windstone Formations, in uno di due punti; non brilla @(48.4,68.2)'
   - id: zi140
     k: T
+    faction: alliance
     en: '**Catching Wind** to Elaadrin Evengale'
     it: '**Catching Wind** a Elaadrin Evengale'
   - id: zi256
@@ -825,6 +1161,7 @@ sections:
     it: '**Boughs in the Wind** a Belann Windwood @(62.9,77.4): ricevi la Windbough Wand'
   - id: zi141
     k: A
+    faction: alliance
     en: '**Avenged Tenfold** and **In Service of Zephras** from Elaadrin Evengale'
     it: '**Avenged Tenfold** e **In Service of Zephras** da Elaadrin Evengale'
   - id: zi142
@@ -855,8 +1192,14 @@ sections:
     it: '**Strength and Mercy** da Urs''endris: Ur''endra si aggira sugli altopiani a sud-ovest del Dead Cultist, sulla tua strada'
   - id: zi146
     k: D
+    faction: alliance
     en: '**Disrupting Logistics**, **Breaking the Breaker** and **Avenged Tenfold**: Al''Aketh Healers and Brawlers in the camp just west of the tower, Commander Belguilos at its north end, and the Windstone Charms they drop @(65.4,68.4)'
     it: '**Disrupting Logistics**, **Breaking the Breaker** e **Avenged Tenfold**: Al''Aketh Healer e Brawler nel campo appena a ovest della torre, Commander Belguilos all''estremità nord, e i Windstone Charm che lasciano @(65.4,68.4)'
+  - id: zi333
+    k: D
+    faction: horde
+    en: '**Disrupting Logistics**, **Breaking the Breaker** and **Blood for Blood**: Al''Aketh Healers and Brawlers in the camp just west of the tower, Commander Belguilos at its north end, and the Windstone Charms they drop @(65.4,68.4)'
+    it: '**Disrupting Logistics**, **Breaking the Breaker** e **Blood for Blood**: Al''Aketh Healer e Brawler nel campo appena a ovest della torre, Commander Belguilos all''estremità nord, e i Windstone Charm che lasciano @(65.4,68.4)'
   - id: zi147
     k: T
     en: '**Disrupting Logistics** and **Breaking the Breaker** to Yorana Windyreed'
@@ -867,8 +1210,14 @@ sections:
     it: '**Return to Valanaar** da Yorana Windyreed'
   - id: zi149
     k: T
+    faction: alliance
     en: '**Avenged Tenfold** to Elaadrin Evengale'
     it: '**Avenged Tenfold** a Elaadrin Evengale'
+  - id: zi334
+    k: T
+    faction: horde
+    en: '**Blood for Blood** to Ayessa Dawnsinger @(59.1,79.8)'
+    it: '**Blood for Blood** ad Ayessa Dawnsinger @(59.1,79.8)'
   - id: zi150
     k: T
     en: '**Return to Valanaar** to Valennia Stormfist'
@@ -920,8 +1269,14 @@ sections:
     it: '**Desperate Times** da Talaanis Shadowsong'
   - id: zi161
     k: D
+    faction: alliance
     en: '**Desperate Times**: talk to Valennia Stormfist, to Ayessa Dawnsinger of the Horde (her name is red, but she talks to you) and to Elaadrin Evengale @(59.2,79.7)'
     it: '**Desperate Times**: parla con Valennia Stormfist, con Ayessa Dawnsinger dell''Horde (il suo nome è rosso, ma ti parla lo stesso) e con Elaadrin Evengale @(59.2,79.7)'
+  - id: zi335
+    k: D
+    faction: horde
+    en: '**Desperate Times**: talk to Valennia Stormfist, to Ayessa Dawnsinger and to Elaadrin Evengale of the High Order (her name is red, but she talks to you) @(59.2,79.7)'
+    it: '**Desperate Times**: parla con Valennia Stormfist, con Ayessa Dawnsinger e con Elaadrin Evengale dell''High Order (il suo nome è rosso, ma ti parla lo stesso) @(59.2,79.7)'
   - id: zi162
     k: T
     en: '**Desperate Times** to Valennia Stormfist'
@@ -960,6 +1315,11 @@ sections:
     class: [hunter]
     en: Distracting Shot, Mend Pet, Wing Clip and Arcane Shot (Rank 2) at level 12 from Quel'ana Quickgale
     it: Distracting Shot, Mend Pet, Wing Clip and Arcane Shot (Rank 2) al livello 12 da Quel'ana Quickgale
+  - id: zi336
+    k: TR
+    class: [shaman]
+    en: 'your level 12 spells from Sessaria Skystride'
+    it: 'i tuoi incantesimi del livello 12 da Sessaria Skystride'
   - id: zi165
     k: D
     en: '**Prepare for Battle**: meet Valennia at the gate @(61.2,71.0)'
@@ -987,8 +1347,14 @@ sections:
     it: '**Tears of the Lady**, **Feathers for Binding** e **Unwanted and Unworthy** da Elegael Thornpaw'
   - id: zi170
     k: D
+    faction: alliance
     en: '**Tears of the Lady**, **Unwanted and Unworthy**, **Feathers for Binding** and **Unwelcome Visitors**: the Lady''s Tear Moss along the stream west of her, the Bloody Heirloom from the Stormchasers and Footsoldiers just north of her, and the feathers and talons from the Shrieklings west of her'
     it: '**Tears of the Lady**, **Unwanted and Unworthy**, **Feathers for Binding** e **Unwelcome Visitors**: la Lady''s Tear Moss lungo il ruscello a ovest di lei, il Bloody Heirloom dagli Stormchaser e Footsoldier appena a nord, e piume e artigli dagli Shriekling a ovest'
+  - id: zi337
+    k: D
+    faction: horde
+    en: '**Tears of the Lady**, **Unwanted and Unworthy** and **Feathers for Binding**: the Lady''s Tear Moss along the stream west of her, the Bloody Heirloom from the Stormchasers and Footsoldiers just north of her, and the feathers from the Shrieklings west of her'
+    it: '**Tears of the Lady**, **Unwanted and Unworthy** e **Feathers for Binding**: la Lady''s Tear Moss lungo il ruscello a ovest di lei, il Bloody Heirloom dagli Stormchaser e Footsoldier appena a nord, e le piume dagli Shriekling a ovest'
   - id: zi171
     k: T
     en: '**Tears of the Lady**, **Unwanted and Unworthy** and **Feathers for Binding** to Elegael Thornpaw'
@@ -1041,6 +1407,11 @@ sections:
     k: D
     en: '**The Forest''s Bounty**, **Free the Hollows**, **Aid For The Refugees** and **The Fate of a Loved One**: the Zephyrseed Cones in the woods between his hut and Elegael, the Wind Hollows around the refugees'' camp north of them, the Abandoned Belongings between the tents and Resaan''s Heirloom at the camp''s north end'
     it: '**The Forest''s Bounty**, **Free the Hollows**, **Aid For The Refugees** e **The Fate of a Loved One**: le Zephyrseed Cone nel bosco tra la sua capanna ed Elegael, i Wind Hollow intorno al campo dei profughi a nord, gli Abandoned Belongings tra le tende e il Resaan''s Heirloom all''estremità nord del campo'
+  - id: zi338
+    k: D
+    faction: horde
+    en: '**Unwelcome Spirits**: 10 Wind Hollow Essences from the Wind Hollows you free'
+    it: '**Unwelcome Spirits**: 10 Wind Hollow Essence dai Wind Hollow che liberi'
   - id: zi184
     k: T
     en: '**The Forest''s Bounty** and **Free the Hollows** to the Strange Hermit'
@@ -1072,6 +1443,12 @@ sections:
     it: '**The Inner Sanctum** a Valennia Stormfist, al piano di sopra nel sancta sanctorum @(65.2,50.4)'
   - id: zi190
     k: A
+    faction: alliance
+    en: '**Confront Lorthuna** from Valennia Stormfist'
+    it: '**Confront Lorthuna** da Valennia Stormfist'
+  - id: zi339
+    k: A
+    faction: horde
     en: '**Confront Lorthuna** from Valennia Stormfist'
     it: '**Confront Lorthuna** da Valennia Stormfist'
   - id: zi191
@@ -1082,16 +1459,34 @@ sections:
   steps:
   - id: zi192
     k: T
+    faction: alliance
     en: '**Confront Lorthuna** to Elaadrin Evengale, where the portal sets you down @(66.6,79.9)'
     it: '**Confront Lorthuna** a Elaadrin Evengale, dove ti lascia il portale @(66.6,79.9)'
   - id: zi193
     k: A
+    faction: alliance
     en: '**The Fate of Zephras** from Elaadrin Evengale'
     it: '**The Fate of Zephras** da Elaadrin Evengale'
   - id: zi194
     k: T
+    faction: alliance
     en: '**Unwelcome Visitors** to Iaadaria Bitterwind'
     it: '**Unwelcome Visitors** a Iaadaria Bitterwind'
+  - id: zi340
+    k: T
+    faction: horde
+    en: '**Confront Lorthuna** to Ayessa Dawnsinger, in her lodge @(59.1,79.8)'
+    it: '**Confront Lorthuna** ad Ayessa Dawnsinger, nella sua casa @(59.1,79.8)'
+  - id: zi341
+    k: A
+    faction: horde
+    en: '**The Fate of Zephras** from Ayessa Dawnsinger'
+    it: '**The Fate of Zephras** da Ayessa Dawnsinger'
+  - id: zi342
+    k: T
+    faction: horde
+    en: '**Unwelcome Spirits** to Endaria Mistgaze @(58.1,78.3)'
+    it: '**Unwelcome Spirits** a Endaria Mistgaze @(58.1,78.3)'
   - id: zi195
     k: D
     en: '**The Fate of Zephras**: talk to Talaanis Shadowsong, upstairs'
@@ -1107,6 +1502,12 @@ sections:
     it: '**The Skybreaker Bulwark** a Seena Skybreaker @(59.9,72.9): impari Defensive Stance'
   - id: zi197
     k: A
+    faction: alliance
+    en: '**What Comes Next** from Talaanis Shadowsong'
+    it: '**What Comes Next** da Talaanis Shadowsong'
+  - id: zi343
+    k: A
+    faction: horde
     en: '**What Comes Next** from Talaanis Shadowsong'
     it: '**What Comes Next** da Talaanis Shadowsong'
   - id: zi198
@@ -1115,33 +1516,55 @@ sections:
     it: '**Aid For The Refugees** e **The Fate of a Loved One** a Ealaane Nimbuswalker'
   - id: zi199
     k: T
+    faction: alliance
     en: '**What Comes Next** to Elaadrin Evengale'
     it: '**What Comes Next** a Elaadrin Evengale'
   - id: zi200
     k: A
+    faction: alliance
     en: '**The Magical City of Dalaran** from Elaadrin Evengale'
     it: '**The Magical City of Dalaran** da Elaadrin Evengale'
   - id: zi201
     k: G
+    faction: alliance
     en: take the skycutter from the dock tower just south of Valanaar @(65.8,83.6)
     it: prendi lo skycutter dalla torre del molo appena a sud di Valanaar @(65.8,83.6)
   - id: zi202
     k: T
+    faction: alliance
     en: '**The Magical City of Dalaran** to Denaaris Stargale, inside by the Skyborne Portal, at the Kirin Tor camp west of Dalaran @(12.3,56.3|Alterac Mountains)'
     it: '**The Magical City of Dalaran** a Denaaris Stargale, dentro accanto al Skyborne Portal, al campo del Kirin Tor a ovest di Dalaran @(12.3,56.3|Alterac Mountains)'
   - id: zi203
     k: A
+    faction: alliance
     en: '**Welcome to Azeroth** from Denaaris Stargale'
     it: '**Welcome to Azeroth** da Denaaris Stargale'
   - id: zi272
     k: A
+    faction: alliance
     class: [druid]
     en: '**Child of Nature** from Alfina Nightgaze, beside Denaaris: Sheldras Moontree in Stormwind takes it @(11.8,56.6|Alterac Mountains)'
     it: '**Child of Nature** da Alfina Nightgaze, accanto a Denaaris: la prende Sheldras Moontree a Stormwind @(11.8,56.6|Alterac Mountains)'
   - id: zi204
     k: G
+    faction: alliance
     en: take the Skyborne Portal to Stormwind
     it: prendi il Skyborne Portal per Stormwind
+  - id: zi344
+    k: T
+    faction: horde
+    en: '**What Comes Next** to Ayessa Dawnsinger @(59.1,79.8)'
+    it: '**What Comes Next** ad Ayessa Dawnsinger @(59.1,79.8)'
+  - id: zi345
+    k: A
+    faction: horde
+    en: '**The Earthen Ring** from Ayessa Dawnsinger'
+    it: '**The Earthen Ring** da Ayessa Dawnsinger'
+  - id: zi346
+    k: G
+    faction: horde
+    en: 'take the Windshapers'' skycutter from the dock beside Ayessa''s lodge, to Mulgore @(58.1,80.4)'
+    it: 'prendi lo skycutter dei Windshaper dal molo accanto alla casa di Ayessa, per Mulgore @(58.1,80.4)'
 - title:
     en: 7 · Stormwind, Ironforge and the road to Loch Modan (13–14)
     it: 7 · Stormwind, Ironforge e la strada per Loch Modan (13–14)
@@ -1149,65 +1572,125 @@ sections:
   steps:
   - id: zi205
     k: D
+    faction: alliance
     en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City)
     it: impara il flight path di Stormwind da Dungar Longdrink, al Gryphon Roost accanto al Trade District @(71.0,72.5|Stormwind City)
   - id: zi206
     k: T
+    faction: alliance
     en: '**Welcome to Azeroth** to Highlord Bolvar Fordragon, in the throne room of Stormwind Keep @(80.2,38.3|Stormwind City)'
     it: '**Welcome to Azeroth** a Highlord Bolvar Fordragon, nella sala del trono di Stormwind Keep @(80.2,38.3|Stormwind City)'
   - id: zi207
     k: A
+    faction: alliance
     en: '**Journey to Sentinel Hill** from Highlord Bolvar Fordragon. Keep it: you hand it to Gryan Stoutmantle in *Westfall I*.'
     it: '**Journey to Sentinel Hill** da Highlord Bolvar Fordragon. Tienila: la consegni a Gryan Stoutmantle in *Westfall I*.'
   - id: zi208
     k: TR
+    faction: alliance
     class: [rogue]
     en: Expose Armor, Garrote and Sinister Strike (Rank 3) at 14, if you are 14, from Osborne the Night Man in Old Town @(77.4,65.3|Stormwind City)
     it: Expose Armor, Garrote e Sinister Strike (Rank 3) al 14, se sei al 14, da Osborne the Night Man a Old Town @(77.4,65.3|Stormwind City)
   - id: zi273
     k: T
+    faction: alliance
     class: [druid]
     en: '**Child of Nature** to Sheldras Moontree @(35.9,67.4|Stormwind City): she teaches you Teleport: Moonglade'
     it: '**Child of Nature** a Sheldras Moontree @(35.9,67.4|Stormwind City): ti insegna Teleport: Moonglade'
   - id: zi274
     k: A
+    faction: alliance
     class: [druid]
     en: '**Moonglade** from Sheldras Moontree: Dendrite Starblaze takes it on your Kalimdor trip at the end of *Redridge Mountains I*'
     it: '**Moonglade** da Sheldras Moontree: la prende Dendrite Starblaze nel viaggio a Kalimdor alla fine di *Redridge Mountains I*'
   - id: zi275
     k: TR
+    faction: alliance
     class: [druid]
     en: Bash at level 14 from Sheldras Moontree, if you are 14
     it: Bash al livello 14 da Sheldras Moontree, se sei al 14
   - id: zi258
     k: TR
+    faction: alliance
     class: [mage]
     en: Arcane Explosion at level 14 from Jennea Cannon, at the top of the Wizard's Sanctum @(49.5,85.8|Stormwind City), if you are 14
     it: Arcane Explosion al livello 14 da Jennea Cannon, in cima al Wizard's Sanctum @(49.5,85.8|Stormwind City), se sei al 14
   - id: zi243
     k: TR
+    faction: alliance
     class: [warrior]
     en: Demoralizing Shout, Revenge and Tactical Mastery at level 14 from Wu Shen in Old Town @(80.5,59.9|Stormwind City), if you are 14
     it: Demoralizing Shout, Revenge and Tactical Mastery al livello 14 da Wu Shen nella Old Town @(80.5,59.9|Stormwind City), se sei al 14
   - id: zi244
     k: TR
+    faction: alliance
     class: [hunter]
     en: Eagle Eye, Eyes of the Beast and Scare Beast at level 14 from Einris Brightspear in the Dwarven District @(67.4,36.2|Stormwind City), if you are 14
     it: Eagle Eye, Eyes of the Beast and Scare Beast al livello 14 da Einris Brightspear nel Dwarven District @(67.4,36.2|Stormwind City), se sei al 14
   - id: zi209
     k: D
+    faction: alliance
     class: [rogue]
     en: 'learn Swords from Woo Ping in the Trade District, 10 silver: a slow sword in the main hand is the leveling weapon of a Combat Rogue @(63.9,69.1|Stormwind City)'
     it: 'impara Swords da Woo Ping nel Trade District, 10 silver: una spada lenta nella main hand è l''arma di leveling di un Rogue Combat @(63.9,69.1|Stormwind City)'
   - id: zi210
     k: G
+    faction: alliance
     en: take the Deeprun Tram from the Dwarven District to Ironforge
     it: prendi il Deeprun Tram dal Dwarven District per Ironforge
   - id: zi211
     k: D
+    faction: alliance
     en: learn the Ironforge flight path from Gryth Thurden, in the Great Forge @(55.5,47.7|Ironforge)
     it: impara il flight path di Ironforge da Gryth Thurden, nella Great Forge @(55.5,47.7|Ironforge)
   - id: zi212
     k: G
+    faction: alliance
     en: leave Ironforge by the front gate and follow the road east through Dun Morogh, past Kharanos and through the South Gate Pass, into Loch Modan
     it: esci da Ironforge dalla porta principale e segui la strada verso est attraverso Dun Morogh, oltre Kharanos e per il South Gate Pass, fino a Loch Modan
+
+- title: {en: 8 · Mulgore and the road to the Crossroads (13), it: 8 · Mulgore e la strada per le Crossroads (13)}
+  steps:
+  - id: zi347
+    k: T
+    faction: horde
+    en: '**The Earthen Ring** to Alaana Stormwalker, where the skycutter lands on the Skywatcher Plateau @(33.4,22.5|Mulgore)'
+    it: '**The Earthen Ring** ad Alaana Stormwalker, dove atterra lo skycutter sullo Skywatcher Plateau @(33.4,22.5|Mulgore)'
+  - id: zi348
+    k: A
+    faction: horde
+    en: '**Welcome to Azeroth** from Alaana Stormwalker'
+    it: '**Welcome to Azeroth** da Alaana Stormwalker'
+  - k: N
+    faction: horde
+    en: 'Keep Welcome to Azeroth: Thrall takes it in Orgrimmar, on your first visit there.'
+    it: 'Tieni Welcome to Azeroth: la prende Thrall a Orgrimmar, alla tua prima visita.'
+  - id: zi349
+    k: A
+    class: [druid]
+    race: [windshaper]
+    en: '**Child of Nature** from Muln Earthfury, beside Alaana @(33.4,22.6|Mulgore)'
+    it: '**Child of Nature** da Muln Earthfury, accanto ad Alaana @(33.4,22.6|Mulgore)'
+  - id: zi350
+    k: G
+    class: [druid]
+    race: [windshaper]
+    en: 'Thunder Bluff, south of the plateau, up the lift'
+    it: 'Thunder Bluff, a sud dell''altopiano, con l''ascensore'
+  - id: zi351
+    k: T
+    class: [druid]
+    race: [windshaper]
+    en: '**Child of Nature** to Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff): he teaches you Teleport: Moonglade'
+    it: '**Child of Nature** a Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff): ti insegna Teleport: Moonglade'
+  - id: zi352
+    k: A
+    class: [druid]
+    race: [windshaper]
+    en: '**Moonglade** from Turak Runetotem: Teleport: Moonglade takes you to Dendrite Starblaze whenever you like'
+    it: '**Moonglade** da Turak Runetotem: Teleport: Moonglade ti porta da Dendrite Starblaze quando vuoi'
+  - id: zi353
+    k: G
+    faction: horde
+    en: 'east along the road out of Mulgore into the Barrens, then north along the road to the Crossroads @(52.2,31.0|The Barrens)'
+    it: 'a est lungo la strada che esce da Mulgore, nelle Barrens, poi a nord lungo la strada fino alle Crossroads @(52.2,31.0|The Barrens)'
