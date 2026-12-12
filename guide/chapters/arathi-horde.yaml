@@ -1,0 +1,216 @@
+# arathi-horde: Arathi Highlands
+# Format: guide/README.md
+
+title: Arathi Highlands
+zone: Arathi Highlands
+levels: 38–39
+provisional: true
+sections:
+- title: {en: 1 · Into the Arathi Highlands (38), it: 1 · Negli Arathi Highlands (38)}
+  steps:
+  - id: hf001
+    k: G
+    en: 'east along the road from Tarren Mill, through the gate in Thoradin''s Wall into the Arathi Highlands'
+    it: 'a est lungo la strada da Tarren Mill, attraverso la porta nel Thoradin''s Wall fino agli Arathi Highlands'
+  - id: hf002
+    k: D
+    en: '**The Hammer May Fall**: 8 Boulderfist Ogres and 10 Boulderfist Enforcers at Boulder''gor, south of the road @(34.6,45.3)'
+    it: '**The Hammer May Fall**: 8 Boulderfist Ogre e 10 Boulderfist Enforcer a Boulder''gor, a sud della strada @(34.6,45.3)'
+  - k: N
+    en: 'From now on in Arathi, kill the Highland Striders and Thrashers you pass, and the Plains Creepers: their raptor eyes and spider silk are for quests you get in Hammerfall.'
+    it: 'Da ora in poi ad Arathi uccidi gli Highland Strider e Thrasher che incontri, e i Plains Creeper: occhi di raptor e seta di ragno servono per missioni che prendi a Hammerfall.'
+  - id: hf003
+    k: G
+    en: 'east along the road to Hammerfall, in the north-east @(73.1,32.6)'
+    it: 'a est lungo la strada fino a Hammerfall, a nord-est @(73.1,32.6)'
+- title: 2 · Hammerfall (38)
+  steps:
+  - id: hf004
+    k: D
+    en: 'learn the Hammerfall flight path from Urda @(73.0,32.7)'
+    it: 'impara il flight path di Hammerfall da Urda @(73.0,32.7)'
+  - id: hf005
+    k: H
+    en: 'set your hearthstone with Innkeeper Adegwa @(73.8,32.5)'
+    it: 'imposta l''hearthstone da Innkeeper Adegwa @(73.8,32.5)'
+  - id: hf006
+    k: T
+    en: '**The Hammer May Fall** to Drum Fel @(74.2,33.9)'
+    it: '**The Hammer May Fall** a Drum Fel @(74.2,33.9)'
+  - id: hf007
+    k: A
+    en: '**Call to Arms** from Drum Fel'
+    it: '**Call to Arms** da Drum Fel'
+  - id: hf008
+    k: T
+    en: '**Trollbane** to Zengu @(73.8,34.0)'
+    it: '**Trollbane** a Zengu @(73.8,34.0)'
+  - k: N
+    en: 'Skip Zengu''s Sigil of Strom: the Syndicate in Stromgarde are elites.'
+    it: 'Salta Sigil of Strom di Zengu: la Syndicate a Stromgarde è élite.'
+  - id: hf009
+    k: A
+    en: '**Hammerfall** from Gor''mul @(72.6,33.9)'
+    it: '**Hammerfall** da Gor''mul @(72.6,33.9)'
+  - id: hf010
+    k: T
+    en: '**Hammerfall** to Tor''gan @(74.7,36.3)'
+    it: '**Hammerfall** a Tor''gan @(74.7,36.3)'
+  - id: hf011
+    k: A
+    en: '**Raising Spirits** and **Foul Magics** from Tor''gan'
+    it: '**Raising Spirits** e **Foul Magics** da Tor''gan'
+  - id: hf012
+    k: A
+    en: '**Silky Sutures** from Doctor Gregory Victor @(73.4,36.9)'
+    it: '**Silky Sutures** da Doctor Gregory Victor @(73.4,36.9)'
+- title: 3 · Drywhisker Gorge (38)
+  steps:
+  - id: hf013
+    k: A
+    en: '**The Princess Trapped** from the Shards of Myzrael, the crystal on the hill west of Hammerfall @(62.5,33.7)'
+    it: '**The Princess Trapped** dagli Shards of Myzrael, il cristallo sulla collina a ovest di Hammerfall @(62.5,33.7)'
+  - id: hf014
+    k: D
+    en: '**The Princess Trapped**: 12 Motes of Myzrael from the Drywhisker kobolds in the gorge east of Hammerfall @(78.5,37.8)'
+    it: '**The Princess Trapped**: 12 Mote of Myzrael dai kobold Drywhisker nella gola a est di Hammerfall @(78.5,37.8)'
+  - id: hf015
+    k: T
+    en: '**The Princess Trapped** at the Iridescent Shards, at the far end of the gorge @(84.3,31.0)'
+    it: '**The Princess Trapped** agli Iridescent Shards, in fondo alla gola @(84.3,31.0)'
+  - id: hf016
+    k: A
+    en: '**Stones of Binding** from the Iridescent Shards'
+    it: '**Stones of Binding** dagli Iridescent Shards'
+  - id: hf017
+    k: D
+    en: '**Stones of Binding**: the Cresting Key at the Stone of East Binding @(66.7,29.7)'
+    it: '**Stones of Binding**: la Cresting Key alla Stone of East Binding @(66.7,29.7)'
+- title: 4 · Witherbark Village (38)
+  steps:
+  - id: hf018
+    k: D
+    en: '**Call to Arms**: 10 Witherbark Axe Throwers, 10 Headhunters and 8 Witch Doctors, around Witherbark Village in the south-east @(68.0,69.0)'
+    it: '**Call to Arms**: 10 Witherbark Axe Thrower, 10 Headhunter e 8 Witch Doctor, attorno a Witherbark Village a sud-est @(68.0,69.0)'
+  - id: hf019
+    k: A
+    en: '**The Giant in the Den** from the Goliath''s Wristguards, if you kill the Witherbark Goliath south of the village @(69.6,81.6)'
+    it: '**The Giant in the Den** dai Goliath''s Wristguards, se uccidi il Witherbark Goliath a sud del villaggio @(69.6,81.6)'
+  - id: hf020
+    k: D
+    en: '**Raising Spirits** and **Silky Sutures**: finish the 10 raptor eyes and the 12 spider silks on the way back north'
+    it: '**Raising Spirits** e **Silky Sutures**: finisci i 10 occhi di raptor e le 12 sete di ragno tornando a nord'
+  - id: hf021
+    k: T
+    en: '**Call to Arms** to Drum Fel, back in Hammerfall @(74.2,33.9)'
+    it: '**Call to Arms** a Drum Fel, di nuovo a Hammerfall @(74.2,33.9)'
+  - id: hf022
+    k: A
+    en: '**Call to Arms** from Drum Fel'
+    it: '**Call to Arms** da Drum Fel'
+  - id: hf023
+    k: T
+    en: '**The Giant in the Den** to Drum Fel, if you have it'
+    it: '**The Giant in the Den** a Drum Fel, se ce l''hai'
+  - id: hf024
+    k: T
+    en: '**Raising Spirits** to Tor''gan @(74.7,36.3)'
+    it: '**Raising Spirits** a Tor''gan @(74.7,36.3)'
+  - id: hf025
+    k: A
+    en: '**Raising Spirits** from Tor''gan: the amulet goes to Gor''mul'
+    it: '**Raising Spirits** da Tor''gan: l''amuleto va a Gor''mul'
+  - id: hf026
+    k: T
+    en: '**Raising Spirits** to Gor''mul @(72.6,33.9)'
+    it: '**Raising Spirits** a Gor''mul @(72.6,33.9)'
+  - id: hf027
+    k: A
+    en: '**Raising Spirits** from Gor''mul'
+    it: '**Raising Spirits** da Gor''mul'
+  - id: hf028
+    k: T
+    en: '**Raising Spirits** to Tor''gan @(74.7,36.3)'
+    it: '**Raising Spirits** a Tor''gan @(74.7,36.3)'
+  - id: hf029
+    k: A
+    en: '**Guile of the Raptor** from Tor''gan'
+    it: '**Guile of the Raptor** da Tor''gan'
+  - id: hf030
+    k: T
+    en: '**Silky Sutures** to Doctor Gregory Victor @(73.4,36.9)'
+    it: '**Silky Sutures** a Doctor Gregory Victor @(73.4,36.9)'
+  - id: hf031
+    k: A
+    en: '**Ward Restocking** from Doctor Gregory Victor'
+    it: '**Ward Restocking** da Doctor Gregory Victor'
+- title: {en: '5 · Go''shek Farm and Boulderfist Hall (38–39)', it: '5 · Go''shek Farm e Boulderfist Hall (38–39)'}
+  steps:
+  - id: hf032
+    k: D
+    en: '**Ward Restocking**: the Packaged Tonics in Jorell''s lab at Go''shek Farm, south-west of Hammerfall @(60.2,58.9)'
+    it: '**Ward Restocking**: i Packaged Tonics nel laboratorio di Jorell a Go''shek Farm, a sud-ovest di Hammerfall @(60.2,58.9)'
+  - id: hf033
+    k: D
+    en: '**Guile of the Raptor**: 12 Raptor Hearts from the Highland Fleshstalkers south of the farm @(50.2,68.8)'
+    it: '**Guile of the Raptor**: 12 Raptor Heart dagli Highland Fleshstalker a sud della fattoria @(50.2,68.8)'
+  - id: hf034
+    k: D
+    en: '**Call to Arms**: 10 Boulderfist Brutes and 4 Boulderfist Magi, at Boulderfist Hall @(53.1,75.6)'
+    it: '**Call to Arms**: 10 Boulderfist Brute e 4 Boulderfist Magus, a Boulderfist Hall @(53.1,75.6)'
+  - id: hf035
+    k: D
+    en: '**Stones of Binding**: the Thundering Key at the Stone of Outer Binding, on the way north @(52.0,50.7)'
+    it: '**Stones of Binding**: la Thundering Key alla Stone of Outer Binding, andando a nord @(52.0,50.7)'
+- title: {en: 6 · Northfold Manor and the binding stones (39), it: 6 · Northfold Manor e le pietre del vincolo (39)}
+  steps:
+  - id: hf036
+    k: D
+    en: '**Foul Magics**: 10 Bloodstone Amulets from the Syndicate at Northfold Manor, in the north-west @(32.2,28.9)'
+    it: '**Foul Magics**: 10 Bloodstone Amulet dalla Syndicate a Northfold Manor, a nord-ovest @(32.2,28.9)'
+  - id: hf037
+    k: D
+    en: '**Stones of Binding**: the Burning Key at the Stone of West Binding @(25.5,30.1)'
+    it: '**Stones of Binding**: la Burning Key alla Stone of West Binding @(25.5,30.1)'
+  - id: hf038
+    k: T
+    en: '**Stones of Binding** at the Stone of Inner Binding, in the circle south of the road @(36.2,57.4)'
+    it: '**Stones of Binding** alla Stone of Inner Binding, nel cerchio a sud della strada @(36.2,57.4)'
+  - k: N
+    en: 'The next step, Breaking the Keystone, is level 42: skip it. Keep away from Stromgarde, west of the circle: its Syndicate and ogres are elites.'
+    it: 'Il passo successivo, Breaking the Keystone, è di livello 42: saltalo. Stai lontano da Stromgarde, a ovest del cerchio: Syndicate e ogre lì sono élite.'
+  - id: hf039
+    k: H
+    en: 'hearth to Hammerfall'
+    it: 'hearth a Hammerfall'
+  - id: hf040
+    k: T
+    en: '**Foul Magics** and **Guile of the Raptor** to Tor''gan @(74.7,36.3)'
+    it: '**Foul Magics** e **Guile of the Raptor** a Tor''gan @(74.7,36.3)'
+  - id: hf041
+    k: A
+    en: '**Guile of the Raptor** from Tor''gan: the orb goes to Gor''mul'
+    it: '**Guile of the Raptor** da Tor''gan: la sfera va a Gor''mul'
+  - id: hf042
+    k: T
+    en: '**Guile of the Raptor** to Gor''mul @(72.6,33.9)'
+    it: '**Guile of the Raptor** a Gor''mul @(72.6,33.9)'
+  - id: hf043
+    k: A
+    en: '**Guile of the Raptor** from Gor''mul'
+    it: '**Guile of the Raptor** da Gor''mul'
+  - id: hf044
+    k: T
+    en: '**Guile of the Raptor** to Tor''gan @(74.7,36.3)'
+    it: '**Guile of the Raptor** a Tor''gan @(74.7,36.3)'
+  - id: hf045
+    k: T
+    en: '**Call to Arms** to Drum Fel @(74.2,33.9)'
+    it: '**Call to Arms** a Drum Fel @(74.2,33.9)'
+  - id: hf046
+    k: T
+    en: '**Ward Restocking** to Doctor Gregory Victor @(73.4,36.9)'
+    it: '**Ward Restocking** a Doctor Gregory Victor @(73.4,36.9)'
+  - k: N
+    en: 'Tor''gan''s and Drum Fel''s next quests are level 40: skip them for now.'
+    it: 'Le missioni successive di Tor''gan e Drum Fel sono di livello 40: per ora saltale.'
