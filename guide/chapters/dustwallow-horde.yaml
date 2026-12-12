@@ -10,8 +10,8 @@ sections:
   steps:
   - id: bw001
     k: G
-    en: 'fly to the Undercity from Urda @(73.0,32.7|Arathi Highlands)'
-    it: 'vola a Undercity da Urda @(73.0,32.7|Arathi Highlands)'
+    en: 'fly to the Undercity from Zarise @(60.1,18.6|Hillsbrad Foothills)'
+    it: 'vola a Undercity da Zarise @(60.1,18.6|Hillsbrad Foothills)'
   - id: bw002
     k: G
     en: 'out of the Undercity to the zeppelin tower @(60.7,58.9|Tirisfal Glades), then take the zeppelin to Orgrimmar'
@@ -38,6 +38,10 @@ sections:
   - k: N
     en: 'Buy 3 Soothing Spices from a trade goods vendor in the city: they''re for Jarl, in the marsh.'
     it: 'Compra 3 Soothing Spices da un venditore di trade goods in città: servono a Jarl, nella palude.'
+  - id: bw045
+    k: D
+    en: 'buy a Moonsteel Broadsword at the Auction House while you''re in the city: it''s for Jarl Needs a Blade, later in the marsh. Blacksmiths make it.'
+    it: 'compra una Moonsteel Broadsword alla Auction House mentre sei in città: serve per Jarl Needs a Blade, più avanti nella palude. La creano i fabbri.'
   - id: bw007
     k: G
     race: [orc, troll, windshaper, undead]
@@ -186,9 +190,14 @@ sections:
     k: T
     en: '**Jarl Needs Eyes** to "Swamp Eye" Jarl @(55.4,26.3)'
     it: '**Jarl Needs Eyes** a "Swamp Eye" Jarl @(55.4,26.3)'
-  - k: N
-    en: 'Skip Jarl Needs a Blade: the Moonsteel Broadsword is a blacksmith''s craft.'
-    it: 'Salta Jarl Needs a Blade: la Moonsteel Broadsword è un oggetto creato dai fabbri.'
+  - id: bw046
+    k: A
+    en: '**Jarl Needs a Blade** from "Swamp Eye" Jarl'
+    it: '**Jarl Needs a Blade** da "Swamp Eye" Jarl'
+  - id: bw047
+    k: T
+    en: '**Jarl Needs a Blade** to "Swamp Eye" Jarl: the Moonsteel Broadsword from the Auction House'
+    it: '**Jarl Needs a Blade** a "Swamp Eye" Jarl: la Moonsteel Broadsword della Auction House'
   - id: bw040
     k: A
     en: '**The Severed Head** from the Loose Dirt @(55.4,25.9)'
