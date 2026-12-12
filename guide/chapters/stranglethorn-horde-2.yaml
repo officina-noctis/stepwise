@@ -1,0 +1,256 @@
+# stranglethorn-horde-2: Stranglethorn Vale II
+# Format: guide/README.md
+
+title: Stranglethorn Vale II
+zone: Stranglethorn Vale
+levels: 35–37
+provisional: true
+sections:
+- title: {en: 1 · The boat to Booty Bay (35), it: 1 · La barca per Booty Bay (35)}
+  steps:
+  - id: gg001
+    k: G
+    en: 'fly to Ratchet from Thalon @(21.6,74.1|Desolace)'
+    it: 'vola a Ratchet da Thalon @(21.6,74.1|Desolace)'
+  - id: gg002
+    k: G
+    en: 'take the boat to Booty Bay, at the end of the Ratchet docks @(63.7,38.6|The Barrens)'
+    it: 'prendi la barca per Booty Bay, in fondo ai moli di Ratchet @(63.7,38.6|The Barrens)'
+  - id: gg003
+    k: D
+    en: 'learn the Booty Bay flight path from Gringer @(26.9,77.1)'
+    it: 'impara il flight path di Booty Bay da Gringer @(26.9,77.1)'
+  - id: gg004
+    k: H
+    en: 'set your hearthstone with Innkeeper Skindle @(27.0,77.3)'
+    it: 'imposta l''hearthstone da Innkeeper Skindle @(27.0,77.3)'
+  - id: gg005
+    k: A
+    en: '**Singing Blue Shards** from Crank Fizzlebub, in the inn @(27.1,77.2)'
+    it: '**Singing Blue Shards** da Crank Fizzlebub, nella inn @(27.1,77.2)'
+  - id: gg006
+    k: A
+    en: '**Bloodscalp Ears** and **Hostile Takeover** from Kebok, in the inn @(27.0,77.1)'
+    it: '**Bloodscalp Ears** e **Hostile Takeover** da Kebok, nella inn @(27.0,77.1)'
+  - id: gg007
+    k: A
+    en: '**Investigate the Camp** from Krazek, on the top floor of the inn @(26.9,77.2)'
+    it: '**Investigate the Camp** da Krazek, all''ultimo piano della inn @(26.9,77.2)'
+  - id: gg008
+    k: A
+    en: '**Supply and Demand** from Drizzlik in Tan-Your-Hide Leatherworks, down the ramp from the flight master @(28.3,77.6)'
+    it: '**Supply and Demand** da Drizzlik nella Tan-Your-Hide Leatherworks, giù dalla rampa del maestro di volo @(28.3,77.6)'
+  - id: gg009
+    k: G
+    en: 'north along the road through the jungle to Grom''gol Base Camp @(32.5,29.4)'
+    it: 'a nord lungo la strada nella giungla fino a Grom''gol Base Camp @(32.5,29.4)'
+- title: 2 · Grom'gol (35)
+  steps:
+  - id: gg010
+    k: A
+    en: '**Hunt for Yenniku** from Nimboya @(32.2,27.7)'
+    it: '**Hunt for Yenniku** da Nimboya @(32.2,27.7)'
+  - id: gg011
+    k: A
+    en: '**Bloody Bone Necklaces** and **The Vile Reef** from Kin''weelay @(32.3,27.7)'
+    it: '**Bloody Bone Necklaces** e **The Vile Reef** da Kin''weelay @(32.3,27.7)'
+  - id: gg012
+    k: A
+    en: '**The Defense of Grom''gol** from Commander Aggro''gosh @(32.2,28.9)'
+    it: '**The Defense of Grom''gol** da Commander Aggro''gosh @(32.2,28.9)'
+  - id: gg013
+    k: A
+    en: '**Mok''thardin''s Enchantment** from Far Seer Mok''thardin @(32.1,29.2)'
+    it: '**Mok''thardin''s Enchantment** da Far Seer Mok''thardin @(32.1,29.2)'
+  - id: gg014
+    k: A
+    en: '**Weed Whacked** from Gemmil @(32.8,28.5)'
+    it: '**Weed Whacked** da Gemmil @(32.8,28.5)'
+  - id: gg015
+    k: A
+    en: '**Trollbane** from Nimboya. Keep it: Zengu is at Hammerfall, in the Arathi Highlands, your next stop.'
+    it: '**Trollbane** da Nimboya. Tienila: Zengu è a Hammerfall, negli Arathi Highlands, la tua prossima tappa.'
+  - k: N
+    en: 'Skip Aggro''gosh''s Report to Rog''mar for now: it''s for the Riverglades.'
+    it: 'Per ora salta Report to Rog''mar di Aggro''gosh: è per le Riverglades.'
+  - id: gg016
+    k: D
+    en: '**Weed Whacked**: 6 Carnivorous Weeds, just south of the camp @(34.1,28.7)'
+    it: '**Weed Whacked**: 6 Carnivorous Weed, appena a sud del campo @(34.1,28.7)'
+  - id: gg017
+    k: T
+    en: '**Weed Whacked** to Nerrist, Gemmil''s mother @(32.7,29.2)'
+    it: '**Weed Whacked** a Nerrist, la madre di Gemmil @(32.7,29.2)'
+- title: {en: 3 · Panthers, raptors and Nesingwary (36), it: 3 · Pantere, raptor e Nesingwary (36)}
+  steps:
+  - id: gg018
+    k: D
+    en: '**Panther Mastery**: 10 Shadowmaw Panthers, east of the camp @(40.7,34.8)'
+    it: '**Panther Mastery**: 10 Shadowmaw Panther, a est del campo @(40.7,34.8)'
+  - id: gg019
+    k: D
+    en: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws from the same panthers, and a Pristine Tigress Fang from the Stranglethorn Tigresses among them'
+    it: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claw dalle stesse pantere, e una Pristine Tigress Fang dalle Stranglethorn Tigress tra loro'
+  - id: gg020
+    k: D
+    en: '**Hostile Takeover**: 8 Tumbled Crystals from the Venture Co. Geologists at the camp on Lake Nazferiti @(44.2,19.7)'
+    it: '**Hostile Takeover**: 8 Tumbled Crystal dai Venture Co. Geologist al campo sul Lake Nazferiti @(44.2,19.7)'
+  - id: gg021
+    k: D
+    en: '**The Defense of Grom''gol** and **Raptor Mastery**: 15 and 10 Lashtail Raptors, west of the lake @(35.6,23.7)'
+    it: '**The Defense of Grom''gol** e **Raptor Mastery**: 15 e 10 Lashtail Raptor, a ovest del lago @(35.6,23.7)'
+  - id: gg022
+    k: D
+    en: '**Tiger Mastery**: 10 Elder Stranglethorn Tigers on the hill to the north-west @(33.2,18.7)'
+    it: '**Tiger Mastery**: 10 Elder Stranglethorn Tiger sulla collina a nord-ovest @(33.2,18.7)'
+  - id: gg023
+    k: G
+    en: 'north to Nesingwary''s Expedition @(35.6,10.6)'
+    it: 'a nord fino a Nesingwary''s Expedition @(35.6,10.6)'
+  - id: gg024
+    k: D
+    en: '**Investigate the Camp**: you''ve found it once you reach the camp'
+    it: '**Investigate the Camp**: la trovi appena arrivi al campo'
+  - id: gg025
+    k: T
+    en: '**Hemet Nesingwary** and **Hunting in Stranglethorn** to Hemet Nesingwary Jr. @(35.7,10.8)'
+    it: '**Hemet Nesingwary** e **Hunting in Stranglethorn** a Hemet Nesingwary Jr. @(35.7,10.8)'
+  - id: gg026
+    k: T
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery**, to Ajeck Rouack, Sir S. J. Erlgadin and Hemet Nesingwary Jr. @(35.6,10.6)'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery**, ad Ajeck Rouack, Sir S. J. Erlgadin e Hemet Nesingwary Jr. @(35.6,10.6)'
+  - id: gg027
+    k: A
+    en: 'the next **Tiger Mastery** from Ajeck Rouack'
+    it: 'la successiva **Tiger Mastery** da Ajeck Rouack'
+  - k: N
+    en: 'Keep the next Panther and Raptor Mastery for later: Bhag''thera is elite and the Jungle Stalkers are level 41 and more.'
+    it: 'Le successive Panther e Raptor Mastery aspettano: Bhag''thera è élite e gli Jungle Stalker sono di livello 41 e oltre.'
+  - id: gg028
+    k: D
+    en: '**Supply and Demand**: 2 Large River Crocolisk Skins from the River Crocolisks by the camp @(36.9,10.5)'
+    it: '**Supply and Demand**: 2 Large River Crocolisk Skin dai River Crocolisk vicino al campo @(36.9,10.5)'
+  - id: gg029
+    k: D
+    en: '**Tiger Mastery**: the Paw of Sin''Dall, from Sin''Dall on the hilltop to the south @(31.8,16.4)'
+    it: '**Tiger Mastery**: la Paw of Sin''Dall, da Sin''Dall in cima alla collina a sud @(31.8,16.4)'
+  - id: gg030
+    k: T
+    en: '**Tiger Mastery** to Ajeck Rouack @(35.6,10.6)'
+    it: '**Tiger Mastery** ad Ajeck Rouack @(35.6,10.6)'
+- title: {en: '4 · The Bloodscalp ruins and Zul''Kunda (36–37)', it: '4 · Le rovine Bloodscalp e Zul''Kunda (36–37)'}
+  steps:
+  - id: gg031
+    k: A
+    en: '**Anything of Value** from the Thoroughly Scavenged Supplies, in the zeppelin wreck west of the camp @(31.5,12.9)'
+    it: '**Anything of Value** dai Thoroughly Scavenged Supplies, nel relitto dello zeppelin a ovest del campo @(31.5,12.9)'
+  - id: gg032
+    k: D
+    en: '**Singing Blue Shards**: 10 Singing Crystal Shards from the Crystal Spine Basilisks on the way west @(26.7,16.9)'
+    it: '**Singing Blue Shards**: 10 Singing Crystal Shard dai Crystal Spine Basilisk andando a ovest @(26.7,16.9)'
+  - id: gg033
+    k: D
+    en: '**Hunt for Yenniku**, **Bloody Bone Necklaces** and **Bloodscalp Ears**: 9 tusks, 25 necklaces and 15 ears from the Bloodscalp trolls in the ruins @(25.0,12.0)'
+    it: '**Hunt for Yenniku**, **Bloody Bone Necklaces** e **Bloodscalp Ears**: 9 zanne, 25 collane e 15 orecchie dai troll Bloodscalp nelle rovine @(25.0,12.0)'
+  - id: gg034
+    k: A
+    en: '**Where''s the Key?** from Zimmix Sputterspark, the goblin held in the Ruins of Zul''Kunda @(23.5,12.8)'
+    it: '**Where''s the Key?** da Zimmix Sputterspark, il goblin prigioniero nelle Ruins of Zul''Kunda @(23.5,12.8)'
+  - id: gg035
+    k: D
+    en: '**Where''s the Key?**: the Primitive Key from the trolls in the Ruins of Zul''Kunda'
+    it: '**Where''s the Key?**: la Primitive Key dai troll nelle Ruins of Zul''Kunda'
+  - id: gg036
+    k: D
+    en: '**Anything of Value**: 8 Stolen Shipments, on the ground in the same ruins @(24.8,10.2)'
+    it: '**Anything of Value**: 8 Stolen Shipment, a terra nelle stesse rovine @(24.8,10.2)'
+  - id: gg037
+    k: T
+    en: '**Where''s the Key?** to Zimmix Sputterspark'
+    it: '**Where''s the Key?** a Zimmix Sputterspark'
+  - id: gg038
+    k: A
+    en: '**Zimmix''s Great Escape** from Zimmix Sputterspark'
+    it: '**Zimmix''s Great Escape** da Zimmix Sputterspark'
+  - id: gg039
+    k: D
+    en: '**Zimmix''s Great Escape**: guard Zimmix while he walks out of the ruins. He stops just east of them @(26.8,11.4).'
+    it: '**Zimmix''s Great Escape**: proteggi Zimmix mentre esce dalle rovine. Si ferma appena a est @(26.8,11.4).'
+  - id: gg040
+    k: D
+    en: '**The Vile Reef**: the Tablet Shard from Gri''lek the Wanderer, under the water south-west of the ruins @(24.8,23.0)'
+    it: '**The Vile Reef**: il Tablet Shard da Gri''lek the Wanderer, sott''acqua a sud-ovest delle rovine @(24.8,23.0)'
+  - k: N
+    en: 'The Saltscale murlocs on the reef are elites: swim straight to the tablet and back.'
+    it: 'I murloc Saltscale sulla scogliera sono élite: nuota dritto alla tavoletta e torna indietro.'
+- title: {en: '5 · Grom''gol and the ogres (37)', it: '5 · Grom''gol e gli ogre (37)'}
+  steps:
+  - id: gg041
+    k: G
+    en: 'back south-east to Grom''gol @(32.2,28.9)'
+    it: 'torna a sud-est fino a Grom''gol @(32.2,28.9)'
+  - id: gg042
+    k: T
+    en: '**Hunt for Yenniku** to Nimboya @(32.2,27.7)'
+    it: '**Hunt for Yenniku** a Nimboya @(32.2,27.7)'
+  - id: gg043
+    k: A
+    en: '**Headhunting** from Nimboya: keep it for the next visit, the Bloodscalp Headhunters are in Zul''Kunda'
+    it: '**Headhunting** da Nimboya: tienila per la prossima visita, i Bloodscalp Headhunter sono a Zul''Kunda'
+  - id: gg044
+    k: T
+    en: '**Bloody Bone Necklaces** and **The Vile Reef** to Kin''weelay @(32.3,27.7)'
+    it: '**Bloody Bone Necklaces** e **The Vile Reef** a Kin''weelay @(32.3,27.7)'
+  - k: N
+    en: 'Kin''weelay then offers The Gurubashi Legends of Old: skip it for now, it''s level 40.'
+    it: 'Kin''weelay poi offre The Gurubashi Legends of Old: per ora saltala, è di livello 40.'
+  - id: gg045
+    k: T
+    en: '**Mok''thardin''s Enchantment** to Far Seer Mok''thardin @(32.1,29.2)'
+    it: '**Mok''thardin''s Enchantment** a Far Seer Mok''thardin @(32.1,29.2)'
+  - id: gg046
+    k: T
+    en: '**The Defense of Grom''gol** to Commander Aggro''gosh @(32.2,28.9)'
+    it: '**The Defense of Grom''gol** a Commander Aggro''gosh @(32.2,28.9)'
+  - id: gg047
+    k: A
+    en: '**The Defense of Grom''gol** from Commander Aggro''gosh'
+    it: '**The Defense of Grom''gol** da Commander Aggro''gosh'
+  - id: gg048
+    k: D
+    en: '**The Defense of Grom''gol**: 10 Mosh''Ogg Brutes and 5 Witch Doctors, at the ogre camp east of Grom''gol @(37.3,30.9)'
+    it: '**The Defense of Grom''gol**: 10 Mosh''Ogg Brute e 5 Witch Doctor, all''accampamento ogre a est di Grom''gol @(37.3,30.9)'
+  - id: gg049
+    k: T
+    en: '**The Defense of Grom''gol** to Commander Aggro''gosh @(32.2,28.9)'
+    it: '**The Defense of Grom''gol** a Commander Aggro''gosh @(32.2,28.9)'
+- title: {en: 6 · Booty Bay turn-ins (37), it: 6 · Consegne a Booty Bay (37)}
+  steps:
+  - id: gg050
+    k: H
+    en: 'hearth to Booty Bay'
+    it: 'hearth a Booty Bay'
+  - id: gg051
+    k: T
+    en: '**Singing Blue Shards** to Crank Fizzlebub @(27.1,77.2)'
+    it: '**Singing Blue Shards** a Crank Fizzlebub @(27.1,77.2)'
+  - id: gg052
+    k: T
+    en: '**Bloodscalp Ears** and **Hostile Takeover** to Kebok @(27.0,77.1)'
+    it: '**Bloodscalp Ears** e **Hostile Takeover** a Kebok @(27.0,77.1)'
+  - id: gg053
+    k: T
+    en: '**Investigate the Camp** to Krazek @(26.9,77.2)'
+    it: '**Investigate the Camp** a Krazek @(26.9,77.2)'
+  - id: gg054
+    k: T
+    en: '**Supply and Demand** to Drizzlik @(28.3,77.6)'
+    it: '**Supply and Demand** a Drizzlik @(28.3,77.6)'
+  - id: gg055
+    k: A
+    en: '**Some Assembly Required** from Drizzlik: keep it for the next visit'
+    it: '**Some Assembly Required** da Drizzlik: tienila per la prossima visita'
+  - id: gg056
+    k: T
+    en: '**Zimmix''s Great Escape** and **Anything of Value** to Wharfmaster Lozgil, on the docks @(26.4,73.6)'
+    it: '**Zimmix''s Great Escape** e **Anything of Value** a Wharfmaster Lozgil, sui moli @(26.4,73.6)'
