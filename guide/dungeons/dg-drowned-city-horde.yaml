@@ -1,0 +1,161 @@
+# dg-drowned-city-horde: The Drowned City (Horde)
+# Format: guide/README.md
+
+title: The Drowned City
+zone: Stranglethorn Vale
+levels: 35–42
+faction: horde
+sections:
+- title: {en: 1 · Before Stranglethorn (34+), it: 1 · Prima di Stranglethorn (34+)}
+  steps:
+  - id: ydc001
+    k: A
+    loc: out
+    en: '**Ancient Gurubashi Idol** from Mazu''kon, in northern Mulgore @(32.5,20.7|Mulgore), if you pass through Mulgore'
+    it: '**Ancient Gurubashi Idol** da Mazu''kon, nel nord di Mulgore @(32.5,20.7|Mulgore), se passi da Mulgore'
+  - id: ydc002
+    k: G
+    loc: out
+    en: take the zeppelin from Orgrimmar or the Undercity to Grom'gol Base Camp
+    it: prendi lo zeppelin da Orgrimmar o da Undercity fino a Grom'gol Base Camp
+- title: {en: 2 · Grom'gol and the Vile Reef, it: 2 · Grom'gol e il Vile Reef}
+  steps:
+  - id: ydc003
+    k: A
+    loc: out
+    en: '**The Gurubashi Legends of Old** from Kin''weelay @(32.3,27.7|Stranglethorn Vale), after The Vile Reef'
+    it: '**The Gurubashi Legends of Old** da Kin''weelay @(32.3,27.7|Stranglethorn Vale), dopo The Vile Reef'
+  - id: ydc004
+    k: D
+    loc: out
+    en: '**The Gurubashi Legends of Old**: use the hide and charcoal on the Fall of Gurubashi tablet, in the Ruins of Zul''Kunda @(23.0,12.0|Stranglethorn Vale)'
+    it: '**The Gurubashi Legends of Old**: usa pelle e carboncino sulla tavoletta Fall of Gurubashi, nelle Ruins of Zul''Kunda @(23.0,12.0|Stranglethorn Vale)'
+  - id: ydc005
+    k: T
+    loc: out
+    en: '**The Gurubashi Legends of Old** to Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+    it: '**The Gurubashi Legends of Old** a Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+  - id: ydc006
+    k: A
+    loc: out
+    en: '**Locating the Lost City** from Kin''weelay'
+    it: '**Locating the Lost City** da Kin''weelay'
+  - id: ydc007
+    k: A
+    loc: out
+    en: '**Enemies in the Water** from Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+    it: '**Enemies in the Water** dal Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+  - id: ydc008
+    k: G
+    loc: out
+    en: west to the Vile Reef, off the coast
+    it: a ovest fino al Vile Reef, al largo della costa
+  - id: ydc009
+    k: D
+    loc: out
+    en: '**Enemies in the Water**: 10 Brinescale Tridents from the Brinescale Skirmishers on the reef @(20.3,26.8|Stranglethorn Vale)'
+    it: '**Enemies in the Water**: 10 Brinescale Trident dai Brinescale Skirmisher sul reef @(20.3,26.8|Stranglethorn Vale)'
+  - id: ydc010
+    k: D
+    loc: out
+    en: '**Locating the Lost City**: find the Sunken Hollow cave, west of the reef, with a big stone tablet in front of it @(21.4,27.8|Stranglethorn Vale)'
+    it: '**Locating the Lost City**: trova la grotta Sunken Hollow, a ovest del reef, con una grande tavoletta di pietra davanti @(21.4,27.8|Stranglethorn Vale)'
+  - id: ydc011
+    k: G
+    loc: out
+    en: back east to Grom'gol
+    it: torna a est verso Grom'gol
+  - id: ydc012
+    k: T
+    loc: out
+    en: '**Locating the Lost City** to Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+    it: '**Locating the Lost City** a Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+  - id: ydc013
+    k: A
+    loc: out
+    en: '**The Drowned City** from Kin''weelay'
+    it: '**The Drowned City** da Kin''weelay'
+  - id: ydc014
+    k: T
+    loc: out
+    en: '**Enemies in the Water** to Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+    it: '**Enemies in the Water** al Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+  - id: ydc015
+    k: A
+    loc: out
+    en: '**The Only Good Brinescale...** from Commander Aggro''gosh'
+    it: '**The Only Good Brinescale...** dal Commander Aggro''gosh'
+  - id: ydc016
+    k: A
+    loc: out
+    en: '**Shady Saltseers** and **The Saltseer Captain** from Krazek, on the top floor of the Booty Bay inn @(27.0,77.2|Stranglethorn Vale), only if you''re in Booty Bay anyway'
+    it: '**Shady Saltseers** e **The Saltseer Captain** da Krazek, all''ultimo piano della locanda di Booty Bay @(27.0,77.2|Stranglethorn Vale), solo se sei già a Booty Bay'
+  - id: ydc017
+    k: G
+    loc: out
+    en: back west and swim down into the Sunken Hollow @(21.4,27.8|Stranglethorn Vale). Bring water breathing if you can.
+    it: torna a ovest e nuota giù nella Sunken Hollow @(21.4,27.8|Stranglethorn Vale). Porta la respiro subacqueo se puoi.
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: ydc018
+    k: D
+    loc: in
+    en: '**The Drowned City**: the rubbings of the four I''lalai tablets'
+    it: '**The Drowned City**: i ricalchi delle quattro tavolette I''lalai'
+  - id: ydc019
+    k: D
+    loc: in
+    en: '**Shady Saltseers**: 10 Voodoo-Infused Artifacts from the Saltseer pirates'
+    it: '**Shady Saltseers**: 10 Voodoo-Infused Artifact dai pirati Saltseer'
+  - id: ydc020
+    k: D
+    loc: in
+    en: '**The Saltseer Captain**: Captain Dreadrise and 3 Saltseer Coroners'
+    it: '**The Saltseer Captain**: il Captain Dreadrise e 3 Saltseer Coroner'
+  - id: ydc021
+    k: D
+    loc: in
+    en: '**The Only Good Brinescale...**: kill Var''Taka'
+    it: '**The Only Good Brinescale...**: uccidi Var''Taka'
+  - id: ydc022
+    k: D
+    loc: in
+    en: '**Ancient Gurubashi Idol**: the idol from the Deathless Marrow'
+    it: '**Ancient Gurubashi Idol**: l''idolo dal Deathless Marrow'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: ydc023
+    k: G
+    loc: out
+    en: back east to Grom'gol
+    it: torna a est verso Grom'gol
+  - id: ydc024
+    k: T
+    loc: out
+    en: '**The Drowned City** to Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+    it: '**The Drowned City** a Kin''weelay @(32.3,27.7|Stranglethorn Vale)'
+  - id: ydc025
+    k: A
+    loc: out
+    en: '**A Tale Spun Around the Fire** from Kin''weelay'
+    it: '**A Tale Spun Around the Fire** da Kin''weelay'
+  - id: ydc026
+    k: T
+    loc: out
+    en: '**The Only Good Brinescale...** to Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+    it: '**The Only Good Brinescale...** al Commander Aggro''gosh @(32.2,28.9|Stranglethorn Vale)'
+  - id: ydc027
+    k: T
+    loc: out
+    en: '**Shady Saltseers** and **The Saltseer Captain** to Krazek @(27.0,77.2|Stranglethorn Vale), on your next visit to Booty Bay'
+    it: '**Shady Saltseers** e **The Saltseer Captain** a Krazek @(27.0,77.2|Stranglethorn Vale), alla prossima visita a Booty Bay'
+  - id: ydc028
+    k: T
+    loc: out
+    en: '**A Tale Spun Around the Fire** to Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), on your next trip to Orgrimmar'
+    it: '**A Tale Spun Around the Fire** al Master Gadrin, a Sen''jin Village @(56.0,74.7|Durotar), al prossimo viaggio a Orgrimmar'
+  - id: ydc029
+    k: T
+    loc: out
+    en: '**Ancient Gurubashi Idol** to Mazu''kon @(32.5,20.7|Mulgore), on your next trip to Mulgore'
+    it: '**Ancient Gurubashi Idol** a Mazu''kon @(32.5,20.7|Mulgore), al prossimo viaggio a Mulgore'
