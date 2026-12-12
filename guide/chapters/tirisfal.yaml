@@ -1179,5 +1179,5 @@ sections:
     it: 'La parte successiva di A Lesson in Divinity ti rimanda a Bandarion Keep e a Venomweb Vale: falla alla prossima visita a Tirisfal.'
   - id: tf246
     k: G
-    en: 'leave Undercity and follow the road south into Silverpine Forest, to the Sepulcher: **Delivery to Silverpine Forest** goes there @(42.8,40.9|Silverpine Forest)'
-    it: 'esci da Undercity e segui la strada verso sud fino a Silverpine Forest, al Sepulcher: **Delivery to Silverpine Forest** va lì @(42.8,40.9|Silverpine Forest)'
+    en: 'leave Undercity and follow the road south-west into Silverpine Forest, to Deathstalker Erland @(56.2,9.2|Silverpine Forest)'
+    it: 'esci da Undercity e segui la strada verso sud-ovest fino a Silverpine Forest, da Deathstalker Erland @(56.2,9.2|Silverpine Forest)'
