@@ -1208,7 +1208,7 @@ do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     FG.CDB.prep, FG.CDB.prepDone = nil, {}
     local D = ns.Data
-    check(#D.prep == 39 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "39 prep guides, the how-it-works page left out")
+    check(#D.prep == 42 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "42 prep guides, the how-it-works page left out")
     check(D.chapters["dg-ruins-of-lordaeron-horde"].faction == "horde" and D.chapters["dg-ruins-of-lordaeron"].faction == "alliance",
         "data: each faction has its own Ruins of Lordaeron guide")
     do
@@ -1231,7 +1231,9 @@ do
             and turnin("dg-scarlet-monastery-horde", "ysm015") == 1160 and turnin("dg-scarlet-monastery-horde", "ysm017") == 6628
             and turnin("dg-drowned-city-horde", "ydc024") == 95775 and turnin("dg-razorfen-downs-horde", "yrd017") == 6521
             and turnin("dg-kroldok-stronghold-horde", "yks016") == 94968 and turnin("dg-uldaman-horde", "yul023") == 2280
-            and turnin("dg-uldaman-horde", "yul030") == 2338 and turnin("dg-zulfarrak-horde", "yzf038") == 2936,
+            and turnin("dg-uldaman-horde", "yul030") == 2338 and turnin("dg-zulfarrak-horde", "yzf038") == 2936
+            and turnin("dg-maraudon-horde", "ymr031") == 7064 and turnin("dg-alcaz-island-prison-horde", "yap029") == 96376
+            and turnin("dg-sunken-temple-horde", "ytt029") == 1445,
             "data: the Horde prep guides take the Horde's quests, and Ragefire's Hidden Enemies goes on from Durotar's")
     end
     for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
