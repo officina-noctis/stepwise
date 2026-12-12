@@ -167,8 +167,8 @@ sections:
     it: '**Gadgetzan Water Survey** a Senior Surveyor Fizzledowser, a Gadgetzan'
   - id: tz038
     k: A
-    en: '**Noxious Lair Investigation** from Senior Surveyor Fizzledowser. Its chain ends with Rise of the Silithid, for Orgrimmar at the end of this chapter.'
-    it: '**Noxious Lair Investigation** da Senior Surveyor Fizzledowser. La sua catena finisce con Rise of the Silithid, per Orgrimmar alla fine di questo capitolo.'
+    en: '**Noxious Lair Investigation** from Senior Surveyor Fizzledowser. Its chain goes on in the chapter *Un''Goro Crater*.'
+    it: '**Noxious Lair Investigation** da Senior Surveyor Fizzledowser. La sua catena continua nel capitolo *Un''Goro Crater*.'
   - id: tz039
     k: T
     en: '**Divino-matic Rod** to Chief Engineer Bilgewhizzle, if you ran Zul''Farrak'
@@ -243,26 +243,6 @@ sections:
     k: T
     en: '**Noxious Lair Investigation** to Alchemist Pestlezugg @(50.9,27.0)'
     it: '**Noxious Lair Investigation** ad Alchemist Pestlezugg @(50.9,27.0)'
-  - id: tz057
-    k: A
-    en: '**Insect Part Analysis** from Senior Surveyor Fizzledowser @(50.2,27.5)'
-    it: '**Insect Part Analysis** da Senior Surveyor Fizzledowser @(50.2,27.5)'
-  - id: tz058
-    k: T
-    en: '**Insect Part Analysis** to Alchemist Pestlezugg'
-    it: '**Insect Part Analysis** ad Alchemist Pestlezugg'
-  - id: tz059
-    k: A
-    en: 'the next **Insect Part Analysis** from Alchemist Pestlezugg'
-    it: 'il seguito di **Insect Part Analysis** da Alchemist Pestlezugg'
-  - id: tz060
-    k: T
-    en: '**Insect Part Analysis** to Senior Surveyor Fizzledowser'
-    it: '**Insect Part Analysis** a Senior Surveyor Fizzledowser'
-  - id: tz061
-    k: A
-    en: '**Rise of the Silithid** from Senior Surveyor Fizzledowser'
-    it: '**Rise of the Silithid** da Senior Surveyor Fizzledowser'
 - title: 6 · Orgrimmar (48)
   steps:
   - id: tz062
@@ -283,8 +263,8 @@ sections:
     it: '**The Gordunni Orb** a Uthel''nay, nella Darkbriar Lodge @(39.2,86.3|Orgrimmar)'
   - id: tz066
     k: T
-    en: '**Zukk''ash Report** and **Rise of the Silithid** to Zilzibin Drumlore, in the Drag @(56.3,46.7|Orgrimmar)'
-    it: '**Zukk''ash Report** e **Rise of the Silithid** a Zilzibin Drumlore, nel Drag @(56.3,46.7|Orgrimmar)'
+    en: '**Zukk''ash Report** to Zilzibin Drumlore, in the Drag @(56.3,46.7|Orgrimmar)'
+    it: '**Zukk''ash Report** a Zilzibin Drumlore, nel Drag @(56.3,46.7|Orgrimmar)'
   - id: tz067
     k: T
     en: '**A Grim Discovery** to Belgrom Rockmaul, in the Valley of Honor @(75.2,34.2|Orgrimmar)'
