@@ -372,57 +372,56 @@ sections:
     k: A
     en: '**Enraged Thunder Lizards** from Jorn Skyseer'
     it: '**Enraged Thunder Lizards** da Jorn Skyseer'
+  - k: N
+    en: 'Jorn also offers The Ashenvale Hunt, which only sends you to Splintertree Post: skip it, Senani gives you the hunt there.'
+    it: 'Jorn offre anche The Ashenvale Hunt, che ti manda solo a Splintertree Post: saltala, Senani ti dà la caccia lì.'
   - id: st078
-    k: S
-    en: '**The Ashenvale Hunt** from Jorn: it sends you to Ashenvale, which comes later.'
-    it: '**The Ashenvale Hunt** da Jorn: ti manda ad Ashenvale, che viene più avanti.'
-  - id: st079
     k: D
     en: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood from the Thunderheads, south-east of Camp Taurajo @(47.1,62.2)'
     it: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood dai Thunderhead, a sud-est di Camp Taurajo @(47.1,62.2)'
-  - id: st080
+  - id: st079
     k: T
     en: '**Lakota''mani** to Jorn Skyseer, if you killed him'
     it: '**Lakota''mani** a Jorn Skyseer, se lo hai ucciso'
-  - id: st081
+  - id: st080
     k: T
     en: '**Enraged Thunder Lizards** to Jorn Skyseer @(44.9,59.1)'
     it: '**Enraged Thunder Lizards** a Jorn Skyseer @(44.9,59.1)'
-  - id: st082
+  - id: st081
     k: A
     en: '**Cry of the Thunderhawk** from Jorn Skyseer'
     it: '**Cry of the Thunderhawk** da Jorn Skyseer'
-  - id: st083
+  - id: st082
     k: D
     en: '**Cry of the Thunderhawk**: Thunderhawk Wings from a Thunderhawk Cloudscraper, by the Thunderheads @(47.4,61.9)'
     it: '**Cry of the Thunderhawk**: le Thunderhawk Wings da un Thunderhawk Cloudscraper, vicino ai Thunderhead @(47.4,61.9)'
-  - id: st084
+  - id: st083
     k: T
     en: '**Cry of the Thunderhawk** to Jorn Skyseer @(44.9,59.1)'
     it: '**Cry of the Thunderhawk** a Jorn Skyseer @(44.9,59.1)'
   - k: N
     en: 'Jorn''s next quest, Mahren Skyseer, is for level 27: leave it for later.'
     it: 'La prossima quest di Jorn, Mahren Skyseer, è per il livello 27: lasciala per dopo.'
-  - id: st085
+  - id: st084
     k: G
     en: 'fly to the Crossroads'
     it: 'vola alle Crossroads'
-  - id: st086
+  - id: st085
     k: D
     en: '**Serena Bloodfeather**: her head from Serena, among the Witchwing Slayers at the far north-west of the harpy hills @(39.2,12.2)'
     it: '**Serena Bloodfeather**: la sua testa da Serena, tra i Witchwing Slayer all''estremità nord-ovest delle colline delle arpie @(39.2,12.2)'
   - k: N
     en: 'Clear the harpies around Serena first: the Slayers cast Execute when you are low.'
     it: 'Pulisci prima le arpie intorno a Serena: gli Slayer lanciano Execute quando hai poca vita.'
-  - id: st087
+  - id: st086
     k: T
     en: '**Serena Bloodfeather** to Darsok Swiftdagger @(51.6,30.9)'
     it: '**Serena Bloodfeather** a Darsok Swiftdagger @(51.6,30.9)'
-  - id: st088
+  - id: st087
     k: A
     en: '**Letter to Jin''Zil** from Darsok Swiftdagger'
     it: '**Letter to Jin''Zil** da Darsok Swiftdagger'
-  - id: st089
+  - id: st088
     k: A
     en: '**Egg Hunt** from Korran: the eggs are in the southern Barrens, keep it @(51.1,29.6)'
     it: '**Egg Hunt** da Korran: le uova sono nelle Barrens del sud, tienila @(51.1,29.6)'
