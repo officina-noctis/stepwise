@@ -272,6 +272,11 @@ sections:
     race: [tauren]
     en: 'your level 50 and 52 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi dei livelli 50 e 52 dal trainer della tua classe a Thunder Bluff'
+  - id: bg058
+    k: A
+    race: [tauren]
+    en: '**Un''Goro Soil** from Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff). The soil is in Un''Goro, in the next chapter: keep it.'
+    it: '**Un''Goro Soil** da Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff). Il terreno è a Un''Goro, nel prossimo capitolo: tienila.'
   - k: N
     en: 'Next: Un''Goro Crater, by way of Ratchet and Gadgetzan (chapter *Un''Goro Crater*).'
     it: 'Prossima tappa: Un''Goro Crater, passando da Ratchet e Gadgetzan (capitolo *Un''Goro Crater*).'
