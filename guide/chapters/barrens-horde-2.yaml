@@ -324,91 +324,101 @@ sections:
     en: '**The Elder Crone** to Magatha Grimtotem, on Elder Rise @(69.8,30.9|Thunder Bluff)'
     it: '**The Elder Crone** a Magatha Grimtotem, su Elder Rise @(69.8,30.9|Thunder Bluff)'
   - id: st068
-    k: S
+    k: A
     race: [tauren]
-    en: '**Forsaken Aid** from Magatha: it goes to the Undercity. Skip it.'
-    it: '**Forsaken Aid** da Magatha: va a Undercity. Saltala.'
+    en: '**Forsaken Aid** from Magatha Grimtotem'
+    it: '**Forsaken Aid** da Magatha Grimtotem'
   - id: st069
+    k: T
+    race: [tauren]
+    en: '**Forsaken Aid** to Apothecary Zamah, in the Pools of Vision under Spirit Rise @(22.8,20.9|Thunder Bluff)'
+    it: '**Forsaken Aid** ad Apothecary Zamah, nelle Pools of Vision sotto Spirit Rise @(22.8,20.9|Thunder Bluff)'
+  - id: st070
+    k: A
+    race: [tauren]
+    en: '**Journey to Tarren Mill** from Apothecary Zamah: keep it for Hillsbrad'
+    it: '**Journey to Tarren Mill** da Apothecary Zamah: tienila per Hillsbrad'
+  - id: st071
     k: TR
     race: [tauren]
     en: 'your level 20 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 20 dal trainer della tua classe a Thunder Bluff'
-  - id: st070
+  - id: st072
     k: H
     en: 'hearth to Camp Taurajo'
     it: 'hearth a Camp Taurajo'
 - title: {en: 6 · Camp Taurajo, the thunder lizards and Serena (20–21), it: 6 · Camp Taurajo, le lucertole del tuono e Serena (20–21)}
   steps:
-  - id: st071
+  - id: st073
     k: T
     en: '**Tribes at War** to Mangletooth @(44.5,59.3)'
     it: '**Tribes at War** a Mangletooth @(44.5,59.3)'
-  - id: st072
+  - id: st074
     k: A
     en: '**Blood Shards of Agamaggan** from Mangletooth'
     it: '**Blood Shards of Agamaggan** da Mangletooth'
-  - id: st073
+  - id: st075
     k: T
     en: '**Blood Shards of Agamaggan** to Mangletooth: hand in one of the Blood Shards you kept'
     it: '**Blood Shards of Agamaggan** a Mangletooth: consegna uno dei Blood Shard che hai tenuto'
   - k: N
     en: 'Trade the other Blood Shards with Mangletooth for his buffs.'
     it: 'Scambia gli altri Blood Shard con Mangletooth per i suoi buff.'
-  - id: st074
+  - id: st076
     k: T
     en: '**Ishamuhale** to Jorn Skyseer @(44.9,59.1)'
     it: '**Ishamuhale** a Jorn Skyseer @(44.9,59.1)'
-  - id: st075
+  - id: st077
     k: A
     en: '**Enraged Thunder Lizards** from Jorn Skyseer'
     it: '**Enraged Thunder Lizards** da Jorn Skyseer'
-  - id: st076
+  - id: st078
     k: S
     en: '**The Ashenvale Hunt** from Jorn: it sends you to Ashenvale, which comes later.'
     it: '**The Ashenvale Hunt** da Jorn: ti manda ad Ashenvale, che viene più avanti.'
-  - id: st077
+  - id: st079
     k: D
     en: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood from the Thunderheads, south-east of Camp Taurajo @(47.1,62.2)'
     it: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood dai Thunderhead, a sud-est di Camp Taurajo @(47.1,62.2)'
-  - id: st078
+  - id: st080
     k: T
     en: '**Lakota''mani** to Jorn Skyseer, if you killed him'
     it: '**Lakota''mani** a Jorn Skyseer, se lo hai ucciso'
-  - id: st079
+  - id: st081
     k: T
     en: '**Enraged Thunder Lizards** to Jorn Skyseer @(44.9,59.1)'
     it: '**Enraged Thunder Lizards** a Jorn Skyseer @(44.9,59.1)'
-  - id: st080
+  - id: st082
     k: A
     en: '**Cry of the Thunderhawk** from Jorn Skyseer'
     it: '**Cry of the Thunderhawk** da Jorn Skyseer'
-  - id: st081
+  - id: st083
     k: D
     en: '**Cry of the Thunderhawk**: Thunderhawk Wings from a Thunderhawk Cloudscraper, by the Thunderheads @(47.4,61.9)'
     it: '**Cry of the Thunderhawk**: le Thunderhawk Wings da un Thunderhawk Cloudscraper, vicino ai Thunderhead @(47.4,61.9)'
-  - id: st082
+  - id: st084
     k: T
     en: '**Cry of the Thunderhawk** to Jorn Skyseer @(44.9,59.1)'
     it: '**Cry of the Thunderhawk** a Jorn Skyseer @(44.9,59.1)'
   - k: N
     en: 'Jorn''s next quest, Mahren Skyseer, is for level 27: leave it for later.'
     it: 'La prossima quest di Jorn, Mahren Skyseer, è per il livello 27: lasciala per dopo.'
-  - id: st083
+  - id: st085
     k: G
     en: 'fly to the Crossroads'
     it: 'vola alle Crossroads'
-  - id: st084
+  - id: st086
     k: D
     en: '**Serena Bloodfeather**: her head from Serena, among the Witchwing Slayers at the far north-west of the harpy hills @(39.2,12.2)'
     it: '**Serena Bloodfeather**: la sua testa da Serena, tra i Witchwing Slayer all''estremità nord-ovest delle colline delle arpie @(39.2,12.2)'
   - k: N
     en: 'Clear the harpies around Serena first: the Slayers cast Execute when you are low.'
     it: 'Pulisci prima le arpie intorno a Serena: gli Slayer lanciano Execute quando hai poca vita.'
-  - id: st085
+  - id: st087
     k: T
     en: '**Serena Bloodfeather** to Darsok Swiftdagger @(51.6,30.9)'
     it: '**Serena Bloodfeather** a Darsok Swiftdagger @(51.6,30.9)'
-  - id: st086
+  - id: st088
     k: A
     en: '**Letter to Jin''Zil** from Darsok Swiftdagger'
     it: '**Letter to Jin''Zil** da Darsok Swiftdagger'
