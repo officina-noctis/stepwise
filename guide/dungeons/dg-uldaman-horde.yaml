@@ -1,0 +1,203 @@
+# dg-uldaman-horde: Uldaman (Horde)
+# Format: guide/README.md
+
+title: Uldaman
+zone: Badlands
+levels: 41–51
+faction: horde
+sections:
+- title: {en: 1 · Orgrimmar and the Undercity (38+), it: 1 · Orgrimmar e Undercity (38+)}
+  steps:
+  - id: yul001
+    k: A
+    loc: out
+    en: '**Necklace Recovery** from Dran Droffers, in the Valley of Honor @(59.5,36.6|Orgrimmar)'
+    it: '**Necklace Recovery** da Dran Droffers, nella Valley of Honor @(59.5,36.6|Orgrimmar)'
+  - id: yul002
+    k: A
+    loc: out
+    en: '**Reclaimed Treasures** from Patrick Garrett, in the Trade Quarter @(62.3,48.6|Undercity), if you pass through the Undercity'
+    it: '**Reclaimed Treasures** da Patrick Garrett, nel Trade Quarter @(62.3,48.6|Undercity), se passi da Undercity'
+  - id: yul003
+    k: G
+    loc: out
+    en: 'get to Kargath, in the far west of the Badlands. The first time, fly to Hammerfall in the Arathi Highlands and ride south over Thandol Span, through the Wetlands and Loch Modan, then through the pass into the Badlands. These are Alliance lands: stay off the roads near their towns.'
+    it: 'raggiungi Kargath, all''estremo ovest delle Badlands. La prima volta, vola a Hammerfall nelle Arathi Highlands e cavalca a sud oltre il Thandol Span, attraverso le Wetlands e Loch Modan, poi oltre il passo nelle Badlands. Sono terre dell''Alleanza: stai lontano dalle strade vicino alle loro città.'
+  - id: yul004
+    k: D
+    loc: out
+    en: learn the Kargath flight path from Gorrik @(4.0,44.8|Badlands)
+    it: impara il flight path di Kargath da Gorrik @(4.0,44.8|Badlands)
+- title: {en: 2 · The Badlands, it: 2 · Le Badlands}
+  steps:
+  - id: yul005
+    k: A
+    loc: out
+    en: '**Badlands Reagent Run** from Jarkal Mossmeld @(2.4,46.1|Badlands)'
+    it: '**Badlands Reagent Run** da Jarkal Mossmeld @(2.4,46.1|Badlands)'
+  - id: yul006
+    k: D
+    loc: out
+    en: '**Badlands Reagent Run**: 5 Rock Elemental Shards from the Lesser Rock Elementals in the west @(21.6,47.9|Badlands), 10 Crag Coyote Fangs from the coyotes in the middle of the zone @(51.2,45.0|Badlands), and 5 Buzzard Gizzards from the buzzards further south @(50.3,60.0|Badlands)'
+    it: '**Badlands Reagent Run**: 5 Rock Elemental Shard dai Lesser Rock Elemental a ovest @(21.6,47.9|Badlands), 10 Crag Coyote Fang dai coyote al centro della zona @(51.2,45.0|Badlands), e 5 Buzzard Gizzard dagli avvoltoi più a sud @(50.3,60.0|Badlands)'
+  - id: yul007
+    k: A
+    loc: out
+    en: '**Solution to Doom** from Theldurin the Lost, further south @(51.4,76.9|Badlands)'
+    it: '**Solution to Doom** da Theldurin the Lost, più a sud @(51.4,76.9|Badlands)'
+  - id: yul008
+    k: G
+    loc: out
+    en: back west to Kargath
+    it: torna a ovest verso Kargath
+  - id: yul009
+    k: T
+    loc: out
+    en: '**Badlands Reagent Run** to Jarkal Mossmeld @(2.4,46.1|Badlands)'
+    it: '**Badlands Reagent Run** a Jarkal Mossmeld @(2.4,46.1|Badlands)'
+  - id: yul010
+    k: A
+    loc: out
+    en: '**Uldaman Reagent Run** from Jarkal Mossmeld'
+    it: '**Uldaman Reagent Run** da Jarkal Mossmeld'
+  - id: yul011
+    k: G
+    loc: out
+    en: north-east to the excavation in the north of the Badlands. The dungeon portal is at the back of the outer caves, past Hammertoe's excavation.
+    it: a nord-est fino allo scavo nel nord delle Badlands. Il portale del dungeon è in fondo alle grotte esterne, dopo lo scavo di Hammertoe.
+  - id: yul012
+    k: D
+    loc: both
+    en: '**Necklace Recovery**: the Shattered Necklace from the Shadowforge dwarves and Stonevault troggs, in the outer caves @(35.6,23.5|Badlands) or inside'
+    it: '**Necklace Recovery**: lo Shattered Necklace dai nani Shadowforge e dai trogg Stonevault, nelle grotte esterne @(35.6,23.5|Badlands) o dentro'
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: yul013
+    k: D
+    loc: in
+    en: '**Reclaimed Treasures**: the Garrett Family Treasure, in the Garrett Family Chest in the South Common Hall'
+    it: '**Reclaimed Treasures**: il Garrett Family Treasure, nel Garrett Family Chest nella South Common Hall'
+  - id: yul014
+    k: D
+    loc: in
+    en: '**Uldaman Reagent Run**: 12 Magenta Fungus Caps, on the ground all through the dungeon'
+    it: '**Uldaman Reagent Run**: 12 Magenta Fungus Cap, a terra in tutto il dungeon'
+  - id: yul015
+    k: D
+    loc: in
+    en: '**Solution to Doom**: the Tablet of Ryun''eh, in the Ancient Chest near Galgann Firehammer'
+    it: '**Solution to Doom**: la Tablet of Ryun''eh, nell''Ancient Chest vicino a Galgann Firehammer'
+  - id: yul016
+    k: A
+    loc: in
+    en: '**The Platinum Discs** from the Discs of Norgannon, behind Archaedas, the last boss'
+    it: '**The Platinum Discs** dai Discs of Norgannon, dietro Archaedas, l''ultimo boss'
+  - id: yul017
+    k: T
+    loc: in
+    en: '**The Platinum Discs** at the Discs of Norgannon'
+    it: '**The Platinum Discs** ai Discs of Norgannon'
+  - id: yul018
+    k: A
+    loc: in
+    en: the next **The Platinum Discs** from the Discs of Norgannon
+    it: la successiva **The Platinum Discs** dai Discs of Norgannon
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: yul019
+    k: T
+    loc: out
+    en: '**Solution to Doom** to Theldurin the Lost @(51.4,76.9|Badlands)'
+    it: '**Solution to Doom** a Theldurin the Lost @(51.4,76.9|Badlands)'
+  - id: yul020
+    k: T
+    loc: out
+    en: '**Uldaman Reagent Run** to Jarkal Mossmeld, in Kargath @(2.4,46.1|Badlands)'
+    it: '**Uldaman Reagent Run** a Jarkal Mossmeld, a Kargath @(2.4,46.1|Badlands)'
+  - id: yul021
+    k: T
+    loc: out
+    en: '**Necklace Recovery** to Dran Droffers @(59.5,36.6|Orgrimmar), on your next visit to Orgrimmar'
+    it: '**Necklace Recovery** a Dran Droffers @(59.5,36.6|Orgrimmar), alla prossima visita a Orgrimmar'
+  - id: yul022
+    k: A
+    loc: out
+    en: '**Necklace Recovery, Take 2** from Dran Droffers. It goes on inside Uldaman: keep it for a second run.'
+    it: '**Necklace Recovery, Take 2** da Dran Droffers. Continua dentro Uldaman: tienila per una seconda run.'
+  - id: yul023
+    k: T
+    loc: out
+    en: '**The Platinum Discs** to Sage Truthseeker, on Spirit Rise @(34.4,46.9|Thunder Bluff), on your next visit to Thunder Bluff'
+    it: '**The Platinum Discs** al Sage Truthseeker, su Spirit Rise @(34.4,46.9|Thunder Bluff), alla prossima visita a Thunder Bluff'
+  - id: yul024
+    k: T
+    loc: out
+    en: '**Reclaimed Treasures** to Patrick Garrett @(62.3,48.6|Undercity), on your next visit to the Undercity'
+    it: '**Reclaimed Treasures** a Patrick Garrett @(62.3,48.6|Undercity), alla prossima visita a Undercity'
+- title: {en: 5 · A second run, it: 5 · Una seconda run}
+  steps:
+  - id: yul025
+    k: T
+    loc: in
+    en: '**Necklace Recovery, Take 2** at the Remains of a Paladin, in the hallway beside Revelosh'
+    it: '**Necklace Recovery, Take 2** ai Remains of a Paladin, nel corridoio accanto a Revelosh'
+  - id: yul026
+    k: A
+    loc: in
+    en: '**Translating the Journal** from the Remains of a Paladin'
+    it: '**Translating the Journal** dai Remains of a Paladin'
+  - id: yul027
+    k: G
+    loc: out
+    en: 'leave the dungeon and ride to Kargath: the gems only drop once Jarkal has read the journal. Your group keeps the same instance.'
+    it: 'esci dal dungeon e cavalca fino a Kargath: le gemme droppano solo dopo che Jarkal ha letto il diario. Il gruppo mantiene la stessa istanza.'
+  - id: yul028
+    k: T
+    loc: out
+    en: '**Translating the Journal** to Jarkal Mossmeld @(2.4,46.1|Badlands)'
+    it: '**Translating the Journal** a Jarkal Mossmeld @(2.4,46.1|Badlands)'
+  - id: yul029
+    k: A
+    loc: out
+    en: the next **Translating the Journal** from Jarkal Mossmeld
+    it: la successiva **Translating the Journal** da Jarkal Mossmeld
+  - id: yul030
+    k: T
+    loc: out
+    en: '**Translating the Journal** to Jarkal Mossmeld: lend him the necklace'
+    it: '**Translating the Journal** a Jarkal Mossmeld: prestagli la collana'
+  - id: yul031
+    k: A
+    loc: out
+    en: '**Find the Gems and Power Source** from Jarkal Mossmeld, then ride back into Uldaman'
+    it: '**Find the Gems and Power Source** da Jarkal Mossmeld, poi torna dentro Uldaman'
+  - id: yul032
+    k: D
+    loc: in
+    en: '**Find the Gems and Power Source**: the ruby in the Shadowforge Cache, in a barricaded Shadowforge area; the topaz in the Conspicuous Urn, in a trogg area near some Alliance dwarves; the sapphire from Grimlok, the trogg leader; the power source from Archaedas'
+    it: '**Find the Gems and Power Source**: il rubino nella Shadowforge Cache, in una zona Shadowforge barricata; il topazio nella Conspicuous Urn, in una zona di trogg vicino ad alcuni nani dell''Alleanza; lo zaffiro da Grimlok, il capo dei trogg; la fonte di energia da Archaedas'
+  - id: yul033
+    k: T
+    loc: out
+    en: '**Find the Gems and Power Source** to Jarkal Mossmeld @(2.4,46.1|Badlands)'
+    it: '**Find the Gems and Power Source** a Jarkal Mossmeld @(2.4,46.1|Badlands)'
+  - id: yul034
+    k: A
+    loc: out
+    en: '**Deliver the Gems** from Jarkal Mossmeld'
+    it: '**Deliver the Gems** da Jarkal Mossmeld'
+  - id: yul035
+    k: T
+    loc: out
+    en: '**Deliver the Gems** to Dran Droffers @(59.5,36.6|Orgrimmar), on your next visit to Orgrimmar'
+    it: '**Deliver the Gems** a Dran Droffers @(59.5,36.6|Orgrimmar), alla prossima visita a Orgrimmar'
+  - id: yul036
+    k: A
+    loc: out
+    en: '**Necklace Recovery, Take 3** from Dran Droffers'
+    it: '**Necklace Recovery, Take 3** da Dran Droffers'
+  - id: yul037
+    k: T
+    loc: out
+    en: '**Necklace Recovery, Take 3** to Jarkal Mossmeld @(2.4,46.1|Badlands), on your next visit to Kargath'
+    it: '**Necklace Recovery, Take 3** a Jarkal Mossmeld @(2.4,46.1|Badlands), alla prossima visita a Kargath'
