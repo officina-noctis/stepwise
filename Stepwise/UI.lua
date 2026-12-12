@@ -850,6 +850,8 @@ function FG:CreateXPPanel()
     p.close:SetPoint("TOPRIGHT", -6, -7)
     p.rows = {}
     p:SetScript("OnLeave", function() FG:XPPanelLeave() end)
+    -- the quests outside the chapter fold again each time the panel closes
+    p:SetScript("OnHide", function() FG.xpOtherOpen = nil end)
     p:Hide()
     tinsert(UISpecialFrames, "StepwiseXPPanel")
     return p
@@ -908,6 +910,7 @@ function FG:RenderXPPanel()
     p.section:SetText(r.chapter or "")
     local open = self.DB.ui.xpOpen or {}
     self.DB.ui.xpOpen = open
+    open.other = nil
     local inner = XP_WIDTH - 2 * PAD - 4
     local y = -(PAD + 34)
     local n = 0
@@ -976,15 +979,15 @@ function FG:RenderXPPanel()
         end
         if isOpen then quests(grp.list, g.key == "ready", 12) end
         -- the quests ready to turn in that this chapter doesn't turn in: a line of their own, not
-        -- counted in the figures above, that unfolds like a group
+        -- counted in the figures above, folded each time the panel opens
         local o = r.other
         if g.key == "ready" and #o.list > 0 then
-            local oOpen = open.other
+            local oOpen = self.xpOtherOpen
             local oHead = line(format("%s |cff888888%d more ready outside this chapter|r", oOpen and "|cff888888-|r" or "|cff888888+|r", #o.list),
                 format("|cff%s%s%s XP|r", g.color, FG.FormatNumber(o.total), o.unknown > 0 and "+" or ""), 1, 1, 1, 12)
             oHead.hl:Show()
             oHead:SetScript("OnClick", function()
-                open.other = not open.other or nil
+                FG.xpOtherOpen = not FG.xpOtherOpen or nil
                 FG:RenderXPPanel()
             end)
             if oOpen then quests(o.list, true, 24) end
