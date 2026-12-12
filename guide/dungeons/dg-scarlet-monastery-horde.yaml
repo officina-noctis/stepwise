@@ -1,0 +1,115 @@
+# dg-scarlet-monastery-horde: Scarlet Monastery (Horde)
+# Format: guide/README.md
+
+title: Scarlet Monastery
+zone: Tirisfal Glades
+levels: 30–46
+faction: horde
+sections:
+- title: {en: 1 · Thunder Bluff and the Undercity (33+), it: 1 · Thunder Bluff e Undercity (33+)}
+  steps:
+  - id: ysm001
+    k: A
+    race: [orc, troll, tauren, windshaper]
+    loc: out
+    en: '**Compendium of the Fallen** from Sage Truthseeker, on Spirit Rise @(34.4,46.9|Thunder Bluff), if you pass through Thunder Bluff. Undead can''t take it.'
+    it: '**Compendium of the Fallen** dal Sage Truthseeker, su Spirit Rise @(34.4,46.9|Thunder Bluff), se passi da Thunder Bluff. I non morti non possono prenderla.'
+  - id: ysm002
+    k: A
+    loc: out
+    en: '**Into The Scarlet Monastery** from Varimathras, in the Royal Quarter @(56.3,92.2|Undercity)'
+    it: '**Into The Scarlet Monastery** da Varimathras, nel Royal Quarter @(56.3,92.2|Undercity)'
+  - id: ysm003
+    k: A
+    loc: out
+    en: '**Hearts of Zeal** from Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity), after Going, Going, Guano!'
+    it: '**Hearts of Zeal** dal Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity), dopo Going, Going, Guano!'
+  - id: ysm004
+    k: A
+    loc: out
+    en: '**Test of Lore** from Parqual Fintallas, in the Apothecarium @(57.8,65.4|Undercity), only if you did the Test of Lore chain from Thousand Needles and Stonetalon'
+    it: '**Test of Lore** da Parqual Fintallas, nell''Apothecarium @(57.8,65.4|Undercity), solo se hai fatto la chain di Test of Lore da Thousand Needles e Stonetalon'
+  - id: ysm005
+    k: G
+    loc: out
+    en: out of the Undercity and east along the road through Tirisfal Glades to the Scarlet Monastery, in the north-east corner of the zone
+    it: esci da Undercity e vai a est lungo la strada di Tirisfal Glades fino allo Scarlet Monastery, nell'angolo nord-est della zona
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: ysm006
+    k: D
+    loc: in
+    en: '**Hearts of Zeal**: 20 Hearts of Zeal from the Scarlet humanoids, in every wing'
+    it: '**Hearts of Zeal**: 20 Heart of Zeal dagli umanoidi Scarlet, in ogni ala'
+  - id: ysm007
+    k: D
+    loc: in
+    en: '**Into The Scarlet Monastery**: Houndmaster Loksey, the first boss of the Library'
+    it: '**Into The Scarlet Monastery**: Houndmaster Loksey, il primo boss della Library'
+  - id: ysm008
+    k: D
+    loc: in
+    en: '**Test of Lore**: the Beginnings of the Undead Threat, open on a table in the first rooms after Houndmaster Loksey. Read it: Parqual asks about it.'
+    it: '**Test of Lore**: il Beginnings of the Undead Threat, aperto su un tavolo nelle prime stanze dopo Houndmaster Loksey. Leggilo: Parqual ti fa una domanda.'
+  - id: ysm009
+    k: D
+    race: [orc, troll, tauren, windshaper]
+    loc: in
+    en: '**Compendium of the Fallen**: the black book on a shelf at the start of the last hallway before Arcanist Doan'
+    it: '**Compendium of the Fallen**: il libro nero su uno scaffale all''inizio dell''ultimo corridoio prima di Arcanist Doan'
+  - id: ysm010
+    k: D
+    loc: in
+    en: '**Into The Scarlet Monastery**: Arcanist Doan, at the end of the Library'
+    it: '**Into The Scarlet Monastery**: Arcanist Doan, in fondo alla Library'
+  - id: ysm011
+    k: D
+    loc: in
+    en: '**Into The Scarlet Monastery**: Herod, at the end of the Armory'
+    it: '**Into The Scarlet Monastery**: Herod, in fondo all''Armory'
+  - id: ysm012
+    k: D
+    loc: in
+    en: '**Into The Scarlet Monastery**: Scarlet Commander Mograine, at the end of the Cathedral'
+    it: '**Into The Scarlet Monastery**: lo Scarlet Commander Mograine, in fondo alla Cathedral'
+  - k: N
+    en: 'Vorrel''s Revenge, from the dying Vorrel Sengutz in the Graveyard, needs a ring from Nancy Vishas in the Alterac Mountains: skip it unless you pass by there.'
+    it: 'Vorrel''s Revenge, dal moribondo Vorrel Sengutz nel Graveyard, richiede un anello da Nancy Vishas nelle Alterac Mountains: saltala a meno che tu non passi di lì.'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: ysm013
+    k: G
+    loc: out
+    en: back west along the road to the Undercity
+    it: torna a ovest lungo la strada fino a Undercity
+  - id: ysm014
+    k: T
+    loc: out
+    en: '**Hearts of Zeal** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    it: '**Hearts of Zeal** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
+  - id: ysm015
+    k: T
+    loc: out
+    en: '**Test of Lore** to Parqual Fintallas @(57.8,65.4|Undercity)'
+    it: '**Test of Lore** a Parqual Fintallas @(57.8,65.4|Undercity)'
+  - id: ysm016
+    k: A
+    loc: out
+    en: the last **Test of Lore** from Parqual Fintallas
+    it: l'ultima **Test of Lore** da Parqual Fintallas
+  - id: ysm017
+    k: T
+    loc: out
+    en: '**Test of Lore**: answer Parqual''s question about the book'
+    it: '**Test of Lore**: rispondi alla domanda di Parqual sul libro'
+  - id: ysm018
+    k: T
+    loc: out
+    en: '**Into The Scarlet Monastery** to Varimathras @(56.3,92.2|Undercity)'
+    it: '**Into The Scarlet Monastery** a Varimathras @(56.3,92.2|Undercity)'
+  - id: ysm019
+    k: T
+    race: [orc, troll, tauren, windshaper]
+    loc: out
+    en: '**Compendium of the Fallen** to Sage Truthseeker @(34.4,46.9|Thunder Bluff), on your next visit to Thunder Bluff'
+    it: '**Compendium of the Fallen** al Sage Truthseeker @(34.4,46.9|Thunder Bluff), alla prossima visita a Thunder Bluff'
