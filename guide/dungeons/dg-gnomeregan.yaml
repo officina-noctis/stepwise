@@ -4,6 +4,7 @@
 title: Gnomeregan
 zone: Dun Morogh
 levels: 29–38
+faction: alliance
 sections:
 - title: {en: 1 · Stormwind and Ironforge (25+), it: 1 · Stormwind e Ironforge (25+)}
   steps:

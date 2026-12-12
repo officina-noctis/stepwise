@@ -4,6 +4,7 @@
 title: The Stockade
 zone: Stormwind City
 levels: 24–32
+faction: alliance
 sections:
 - title: {en: '1 · Dun Modr (only from Ironforge, 22+)', it: '1 · Dun Modr (solo da Ironforge, 22+)'}
   steps:

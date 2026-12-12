@@ -4,6 +4,7 @@
 title: Alcaz Island Prison
 zone: Dustwallow Marsh
 levels: 48–55
+faction: alliance
 sections:
 - title: {en: 1 · Stormwind and Dalaran (48+), it: 1 · Stormwind e Dalaran (48+)}
   steps:

@@ -1,6 +1,7 @@
 # The routes of the guide and the dungeon prep guides, in their order.
 # version: shown by the addon as Data.version
-# races: the route each race follows, and the classes the guide is written for
+# races: the route each race follows, its faction (alliance when not said), and the classes the guide is written for
+# main: the route of each faction for a race or class the guide has no route for
 # routes: chapters in guide/chapters, by id (the file name)
 # dungeons: prep guides in guide/dungeons, by id, in the order of the addon's menu
 
@@ -11,9 +12,19 @@ races:
   gnome: {name: Gnome, route: ironforge, classes: [priest, warrior, rogue, mage, warlock]}
   nightelf: {name: Night Elf, route: teldrassil, classes: [hunter, druid, warrior, rogue, priest]}
   skyborne: {name: High Order Skyborne, route: zephras, classes: [rogue, warrior, hunter, mage, druid]}
+  orc: {name: Orc, faction: horde, route: durotar, classes: [warrior, hunter, rogue, shaman, warlock, mage]}
+  troll: {name: Troll, faction: horde, route: durotar, classes: [warrior, hunter, rogue, priest, shaman, mage, warlock]}
+  tauren: {name: Tauren, faction: horde, route: mulgore, classes: [warrior, hunter, druid, shaman]}
+  undead: {name: Undead, faction: horde, route: tirisfal, classes: [warrior, paladin, rogue, priest, mage, warlock]}
+  windshaper: {name: Windshaper Skyborne, faction: horde, route: zephras-horde, classes: [warrior, hunter, rogue, shaman, druid]}
+main: {alliance: ironforge, horde: durotar}
 routes:
   ironforge: [dun-morogh, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
   teldrassil: [teldrassil, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
   zephras: [zephras, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
   elwynn: [elwynn, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
+  durotar: [durotar, barrens-horde, barrens-horde-2, hillsbrad-horde, barrens-horde-3, stonetalon-horde, ashenvale-horde, needles-horde, hillsbrad-horde-2, stranglethorn-horde, needles-horde-2, desolace-horde, stranglethorn-horde-2, alterac-horde, arathi-horde, dustwallow-horde, riverglades-horde]
+  mulgore: [mulgore, barrens-horde, barrens-horde-2, hillsbrad-horde, barrens-horde-3, stonetalon-horde, ashenvale-horde, needles-horde, hillsbrad-horde-2, stranglethorn-horde, needles-horde-2, desolace-horde, stranglethorn-horde-2, alterac-horde, arathi-horde, dustwallow-horde, riverglades-horde]
+  tirisfal: [tirisfal, silverpine, barrens-horde, barrens-horde-2, hillsbrad-horde, barrens-horde-3, stonetalon-horde, ashenvale-horde, needles-horde, hillsbrad-horde-2, stranglethorn-horde, needles-horde-2, desolace-horde, stranglethorn-horde-2, alterac-horde, arathi-horde, dustwallow-horde, riverglades-horde]
+  zephras-horde: [zephras, barrens-horde, barrens-horde-2, hillsbrad-horde, barrens-horde-3, stonetalon-horde, ashenvale-horde, needles-horde, hillsbrad-horde-2, stranglethorn-horde, needles-horde-2, desolace-horde, stranglethorn-horde-2, alterac-horde, arathi-horde, dustwallow-horde, riverglades-horde]
 dungeons: [dg-hall-of-thanes, dg-ruins-of-lordaeron, dg-wailing-caverns, dg-deadmines, dg-blackfathom-deeps, dg-stockade, dg-excavation-site, dg-city-of-dalaran, dg-razorfen-kraul, dg-gnomeregan, dg-scarlet-monastery, dg-drowned-city, dg-razorfen-downs, dg-kroldok-stronghold, dg-uldaman, dg-zulfarrak, dg-maraudon, dg-alcaz-island-prison, dg-sunken-temple, dg-blackrock-depths, dg-dire-maul, dg-lower-blackrock-spire, dg-blackmaw-hold, dg-shapers-terrace, dg-stratholme, dg-scholomance]

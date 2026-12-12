@@ -4,6 +4,7 @@
 title: Excavation Site
 zone: Wetlands
 levels: 26–33
+faction: alliance
 sections:
 - title: 1 · Lakeshire (24+)
   steps:

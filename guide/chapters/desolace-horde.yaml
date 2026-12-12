@@ -1,0 +1,237 @@
+# desolace-horde: Desolace
+# Format: guide/README.md
+
+title: Desolace
+zone: Desolace
+levels: 33–35
+provisional: true
+sections:
+- title: {en: 1 · Through the Charred Vale (33), it: 1 · Attraverso la Charred Vale (33)}
+  steps:
+  - id: dh001
+    k: G
+    en: 'south along the road from Sun Rock Retreat, through the Charred Vale and into Desolace'
+    it: 'a sud lungo la strada da Sun Rock Retreat, attraverso la Charred Vale fino a Desolace'
+  - id: dh002
+    k: G
+    en: 'south along the road to Ghost Walker Post, in the middle of the zone @(56.2,59.6)'
+    it: 'a sud lungo la strada fino a Ghost Walker Post, al centro della zona @(56.2,59.6)'
+  - k: N
+    en: 'Keep away from Nijel''s Point, the Alliance town in the north-east.'
+    it: 'Stai lontano da Nijel''s Point, la città dell''Alleanza a nord-est.'
+- title: {en: 2 · Ghost Walker Post and the kodos (33), it: 2 · Ghost Walker Post e i kodo (33)}
+  steps:
+  - id: dh003
+    k: T
+    en: '**Family Tree** to Nataka Longhorn, at the north end of the post @(55.4,55.8)'
+    it: '**Family Tree** a Nataka Longhorn, all''estremità nord dell''avamposto @(55.4,55.8)'
+  - id: dh004
+    k: A
+    en: '**Catch of the Day** from Nataka Longhorn'
+    it: '**Catch of the Day** da Nataka Longhorn'
+  - id: dh005
+    k: A
+    en: '**Khan Dez''hepah** from Felgur Twocuts @(56.2,59.6)'
+    it: '**Khan Dez''hepah** da Felgur Twocuts @(56.2,59.6)'
+  - k: N
+    en: 'Skip Gurda Wildmane''s Magram and Gelkis quests: they need Friendly standing with a centaur clan, a long grind.'
+    it: 'Salta le missioni Magram e Gelkis di Gurda Wildmane: chiedono la reputazione Friendly con un clan di centauri, un grind lungo.'
+  - id: dh006
+    k: A
+    en: '**Kodo Roundup** from Smeed Scrabblescrew, east of the post @(60.9,61.9)'
+    it: '**Kodo Roundup** da Smeed Scrabblescrew, a est dell''avamposto @(60.9,61.9)'
+  - id: dh007
+    k: D
+    en: '**Kodo Roundup**: use the Kodo Kombobulator on the kodos in the Kodo Graveyard and walk each one back to Smeed, five in all @(51.0,58.0)'
+    it: '**Kodo Roundup**: usa il Kodo Kombobulator sui kodo del Kodo Graveyard e riporta ognuno da Smeed, cinque in tutto @(51.0,58.0)'
+  - id: dh008
+    k: T
+    en: '**Kodo Roundup** to Smeed Scrabblescrew @(60.9,61.9)'
+    it: '**Kodo Roundup** a Smeed Scrabblescrew @(60.9,61.9)'
+- title: 3 · Shadowprey Village (33)
+  steps:
+  - id: dh009
+    k: G
+    en: 'west along the road to Shadowprey Village, on the south-west coast @(24.1,68.2)'
+    it: 'a ovest lungo la strada fino a Shadowprey Village, sulla costa sud-ovest @(24.1,68.2)'
+  - id: dh010
+    k: D
+    en: 'learn the Shadowprey Village flight path from Thalon @(21.6,74.1)'
+    it: 'impara il flight path di Shadowprey Village da Thalon @(21.6,74.1)'
+  - id: dh011
+    k: H
+    en: 'set your hearthstone with Innkeeper Sikewa @(24.1,68.2)'
+    it: 'imposta l''hearthstone da Innkeeper Sikewa @(24.1,68.2)'
+  - id: dh012
+    k: A
+    en: '**Hate the Hatefury** from Aka''rai @(25.3,67.1)'
+    it: '**Hate the Hatefury** da Aka''rai @(25.3,67.1)'
+  - id: dh013
+    k: A
+    en: '**Hand of Iruxos** from Taiga Wisemane @(25.8,68.2)'
+    it: '**Hand of Iruxos** da Taiga Wisemane @(25.8,68.2)'
+  - id: dh014
+    k: A
+    en: '**Hunting in Stranglethorn** from Roon Wildmane @(25.1,72.3). Keep it for the next visit to Stranglethorn.'
+    it: '**Hunting in Stranglethorn** da Roon Wildmane @(25.1,72.3). Tienila per la prossima visita a Stranglethorn.'
+  - id: dh015
+    k: A
+    en: '**Clam Bait** from Mai''Lahii @(22.6,72.0)'
+    it: '**Clam Bait** da Mai''Lahii @(22.6,72.0)'
+  - id: dh016
+    k: A
+    en: '**Other Fish to Fry** from Drulzegar Skraghook @(23.3,72.9)'
+    it: '**Other Fish to Fry** da Drulzegar Skraghook @(23.3,72.9)'
+  - id: dh017
+    k: D
+    en: '**Catch of the Day**: talk to Jinar''Zillen by the docks for the Bloodbelly Fish @(22.4,73.1)'
+    it: '**Catch of the Day**: parla con Jinar''Zillen vicino ai moli per i Bloodbelly Fish @(22.4,73.1)'
+- title: {en: 4 · The coast and the naga (34), it: 4 · La costa e i naga (34)}
+  steps:
+  - id: dh018
+    k: G
+    en: 'north along the coast to the Karnitol wreck, on the beach below the tower of Ethel Rethor @(36.1,30.4)'
+    it: 'a nord lungo la costa fino al relitto della Karnitol, sulla spiaggia sotto la torre di Ethel Rethor @(36.1,30.4)'
+  - id: dh019
+    k: A
+    en: '**Claim Rackmore''s Treasure!** from Rackmore''s Log, at the wreck @(36.1,30.4)'
+    it: '**Claim Rackmore''s Treasure!** dal Rackmore''s Log, al relitto @(36.1,30.4)'
+  - id: dh020
+    k: D
+    en: '**Clam Bait**: Soft-shelled Clam Meat from the Giant Softshell Clams in the shallows and the Enraged Reef Crawlers around the wreck @(33.2,29.1)'
+    it: '**Clam Bait**: Soft-shelled Clam Meat dalle Giant Softshell Clam nelle acque basse e dagli Enraged Reef Crawler attorno al relitto @(33.2,29.1)'
+  - id: dh021
+    k: D
+    en: '**Claim Rackmore''s Treasure!**: Rackmore''s Silver Key from the Drysnap crawlers and pincers in the same shallows @(33.0,31.0)'
+    it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Silver Key dai Drysnap Crawler e Pincer nelle stesse acque @(33.0,31.0)'
+  - id: dh022
+    k: A
+    en: '**Sceptre of Light** from Azore Aldamort, at the top of the tower @(38.9,27.2)'
+    it: '**Sceptre of Light** da Azore Aldamort, in cima alla torre @(38.9,27.2)'
+  - id: dh023
+    k: D
+    en: '**Other Fish to Fry**: 7 Slitherblade Naga, 5 Sorceresses and 7 Myrmidons, north along the coast @(36.7,23.1) to @(32.1,14.7)'
+    it: '**Other Fish to Fry**: 7 Slitherblade Naga, 5 Sorceress e 7 Myrmidon, a nord lungo la costa @(36.7,23.1) fino a @(32.1,14.7)'
+  - id: dh024
+    k: D
+    en: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key from the same naga'
+    it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Golden Key dagli stessi naga'
+  - id: dh025
+    k: T
+    en: '**Claim Rackmore''s Treasure!**: swim north-west to Ranazjar Isle and open Rackmore''s Chest @(30.0,8.7)'
+    it: '**Claim Rackmore''s Treasure!**: nuota a nord-ovest fino a Ranazjar Isle e apri il Rackmore''s Chest @(30.0,8.7)'
+- title: 5 · Thunder Axe Fortress (34)
+  steps:
+  - id: dh026
+    k: G
+    en: 'east to Thunder Axe Fortress @(54.0,28.0)'
+    it: 'a est fino a Thunder Axe Fortress @(54.0,28.0)'
+  - id: dh027
+    k: D
+    en: '**Sceptre of Light**: kill the Burning Blade Seer in the tower to the right of the entrance @(55.2,30.1)'
+    it: '**Sceptre of Light**: uccidi il Burning Blade Seer nella torre a destra dell''ingresso @(55.2,30.1)'
+  - id: dh028
+    k: D
+    en: '**Hand of Iruxos**: use the Demon Pick on the red crystal in the main building, then kill the level 37 Demon Spirit that comes out for the Demon Box @(55.0,26.6)'
+    it: '**Hand of Iruxos**: usa la Demon Pick sul cristallo rosso nell''edificio principale, poi uccidi il Demon Spirit di livello 37 che esce per la Demon Box @(55.0,26.6)'
+  - id: dh029
+    k: A
+    en: '**The Corrupter** from the Flayed Demon Skin, if one dropped from the Burning Blade'
+    it: '**The Corrupter** dalla Flayed Demon Skin, se è caduta da un Burning Blade'
+  - id: dh030
+    k: G
+    en: 'back west to the tower of Ethel Rethor @(38.9,27.2)'
+    it: 'torna a ovest alla torre di Ethel Rethor @(38.9,27.2)'
+  - id: dh031
+    k: T
+    en: '**Sceptre of Light** to Azore Aldamort @(38.9,27.2)'
+    it: '**Sceptre of Light** ad Azore Aldamort @(38.9,27.2)'
+  - k: N
+    en: 'Skip Azore''s Book of the Ancients: Lord Kragaru is level 38.'
+    it: 'Salta Book of the Ancients di Azore: Lord Kragaru è di livello 38.'
+- title: {en: '6 · Sargeron and Khan Dez''hepah (34–35)', it: '6 · Sargeron e Khan Dez''hepah (34–35)'}
+  steps:
+  - id: dh032
+    k: G
+    en: 'east past Thunder Axe Fortress to Sargeron, the satyr camp in the north-east @(75.5,19.5)'
+    it: 'a est oltre Thunder Axe Fortress fino a Sargeron, il campo dei satiri a nord-est @(75.5,19.5)'
+  - id: dh033
+    k: D
+    en: '**Hate the Hatefury**: 2 each of Hatefury Tricksters, Hellcallers, Shadowstalkers, Felsworn and Rogues @(75.5,19.5)'
+    it: '**Hate the Hatefury**: 2 per tipo di Hatefury Trickster, Hellcaller, Shadowstalker, Felsworn e Rogue @(75.5,19.5)'
+  - id: dh034
+    k: G
+    en: 'south to Kolkar Village @(72.0,45.0)'
+    it: 'a sud fino a Kolkar Village @(72.0,45.0)'
+  - id: dh035
+    k: D
+    en: '**Khan Dez''hepah**: Khan Dez''hepah''s Head, in the east of the village @(73.3,46.7)'
+    it: '**Khan Dez''hepah**: la testa di Khan Dez''hepah, nella parte est del villaggio @(73.3,46.7)'
+  - id: dh036
+    k: T
+    en: '**Khan Dez''hepah** to Felgur Twocuts, back at Ghost Walker Post @(56.2,59.6)'
+    it: '**Khan Dez''hepah** a Felgur Twocuts, di nuovo a Ghost Walker Post @(56.2,59.6)'
+  - id: dh037
+    k: A
+    en: '**Centaur Bounty** from Felgur Twocuts'
+    it: '**Centaur Bounty** da Felgur Twocuts'
+  - id: dh038
+    k: T
+    en: '**Catch of the Day** to Nataka Longhorn @(55.4,55.8)'
+    it: '**Catch of the Day** a Nataka Longhorn @(55.4,55.8)'
+  - id: dh039
+    k: T
+    en: '**The Corrupter** to Maurin Bonesplitter, at the edge of the Kodo Graveyard, if you have it @(52.3,53.4)'
+    it: '**The Corrupter** a Maurin Bonesplitter, al bordo del Kodo Graveyard, se ce l''hai @(52.3,53.4)'
+  - k: N
+    en: 'Skip the rest of The Corrupter: it goes back to Sargeron and the naga, then to an elite at Mannoroc Coven.'
+    it: 'Salta il resto di The Corrupter: torna a Sargeron e dai naga, poi a un élite a Mannoroc Coven.'
+- title: {en: 7 · The Gizelton caravan (35), it: 7 · La carovana Gizelton (35)}
+  steps:
+  - id: dh040
+    k: G
+    en: 'north-east to the Gizelton caravan, on the road north of Kolkar Village @(66.5,37.5)'
+    it: 'a nord-est fino alla carovana Gizelton, sulla strada a nord di Kolkar Village @(66.5,37.5)'
+  - id: dh041
+    k: A
+    en: '**Bodyguard for Hire** from Cork Gizelton @(66.5,37.5)'
+    it: '**Bodyguard for Hire** da Cork Gizelton @(66.5,37.5)'
+  - id: dh042
+    k: D
+    en: '**Bodyguard for Hire**: escort the caravan south past Kolkar Village. Kill the centaurs that attack it.'
+    it: '**Bodyguard for Hire**: scorta la carovana a sud oltre Kolkar Village. Uccidi i centauri che la attaccano.'
+  - id: dh043
+    k: D
+    en: '**Centaur Bounty**: 15 Centaur Ears from the attackers, and from the Kolkar in the village if you need more @(70.0,46.0)'
+    it: '**Centaur Bounty**: 15 Centaur Ear dagli assalitori, e dai Kolkar nel villaggio se te ne servono altre @(70.0,46.0)'
+  - id: dh044
+    k: T
+    en: '**Bodyguard for Hire** to Smeed Scrabblescrew @(60.9,61.9)'
+    it: '**Bodyguard for Hire** a Smeed Scrabblescrew @(60.9,61.9)'
+  - id: dh045
+    k: T
+    en: '**Centaur Bounty** to Felgur Twocuts @(56.2,59.6)'
+    it: '**Centaur Bounty** a Felgur Twocuts @(56.2,59.6)'
+  - id: dh046
+    k: H
+    en: 'hearth to Shadowprey Village'
+    it: 'hearth a Shadowprey Village'
+  - id: dh047
+    k: T
+    en: '**Hate the Hatefury** to Aka''rai @(25.3,67.1)'
+    it: '**Hate the Hatefury** ad Aka''rai @(25.3,67.1)'
+  - id: dh048
+    k: T
+    en: '**Hand of Iruxos** to Taiga Wisemane @(25.8,68.2)'
+    it: '**Hand of Iruxos** a Taiga Wisemane @(25.8,68.2)'
+  - k: N
+    en: 'Taiga then offers Portals of the Legion, at Mannoroc Coven: skip it, it''s level 38 among the demons.'
+    it: 'Taiga poi offre Portals of the Legion, a Mannoroc Coven: saltala, è di livello 38 tra i demoni.'
+  - id: dh049
+    k: T
+    en: '**Clam Bait** to Mai''Lahii @(22.6,72.0)'
+    it: '**Clam Bait** a Mai''Lahii @(22.6,72.0)'
+  - id: dh050
+    k: T
+    en: '**Other Fish to Fry** to Drulzegar Skraghook @(23.3,72.9)'
+    it: '**Other Fish to Fry** a Drulzegar Skraghook @(23.3,72.9)'

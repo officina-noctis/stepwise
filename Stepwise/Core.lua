@@ -1,5 +1,5 @@
 -- Stepwise (Stepwise: Forever Leveling Guide): in-game companion for the WoW Forever leveling guide,
--- every Alliance race and class; one route per starting zone, picked from the race.
+-- every race and class of both factions; one route per starting zone, picked from the race.
 -- Core: data indexes, quest tracking, quest ID learning, logging, waypoints, events.
 
 local ADDON, ns = ...
@@ -200,6 +200,7 @@ function FG:BuildIndexes()
     self.order = {}        -- global list of steps across the route
 
     self.srcByKey = {}
+    local byRace = {}      -- IDs taken from a race's own copy: they win over a plain key's
     for key, q in pairs(Data.quests) do
         self.titleByKey[key] = q.title
         local n = norm(q.title)
@@ -207,10 +208,12 @@ function FG:BuildIndexes()
         tinsert(self.titleIndex[n], key)
         -- a step that stands for each race's own copy of a quest (The Tome of Valor: human
         -- 1793, dwarf 1794) carries the other races' IDs in q.r
-        local id = q.r and q.r[self.raceToken or ""] or q.id
+        local raceId = q.r and q.r[self.raceToken or ""]
+        local id = raceId or q.id
         if id then
             self.idByKey[key] = id
-            self.keyById[id] = key
+            if raceId or not byRace[id] then self.keyById[id] = key end
+            if raceId then byRace[id] = true end
             self.srcByKey[key] = q.src or "data"
         end
     end
@@ -262,7 +265,8 @@ function FG:BuildIndexes()
     self.prepOrder = {}
     for pi, cid in ipairs(Data.prep or {}) do
         local ch = Data.chapters[cid]
-        if ch then
+        -- the other faction's prep guides are not part of this guide
+        if ch and self:ForFaction(ch.faction) then
             ch.id = cid
             ch.index = pi
             ch.prep = true
@@ -303,12 +307,37 @@ function FG:GuideRaces(token)
     return r
 end
 
--- The race token as route.yaml writes it: "NightElf" -> "nightelf", and every spelling of the
--- High Order Skyborne ("Skyborne", "HighOrderSkyborne", ...) -> "skyborne".
-function FG.NormRace(token)
+-- The race token as route.yaml writes it: "NightElf" -> "nightelf", "Scourge" -> "undead", and
+-- every spelling of the Skyborne -> "skyborne" (Alliance, High Order) or "windshaper" (Horde).
+function FG.NormRace(token, faction)
     token = (token or ""):lower():gsub("[^a-z]", "")
-    if token:find("skyborne", 1, true) then return "skyborne" end
+    if token:find("windshaper", 1, true) then return "windshaper" end
+    if token:find("skyborne", 1, true) then
+        return (faction or ""):lower() == "horde" and "windshaper" or "skyborne"
+    end
+    if token == "scourge" then return "undead" end
     return token
+end
+
+-- The character's faction, "alliance" or "horde": the game's, else the race's in the data.
+function FG:Faction()
+    local rf = Data.raceFaction
+    return self.factionToken or rf and rf[self.raceToken or ""] or "alliance"
+end
+
+-- A chapter or race of this faction (nil: both, or a guide that has only the Alliance).
+function FG:ForFaction(faction)
+    return faction == nil or faction == self:Faction()
+end
+
+-- A route of this faction: one that a race of the faction follows (every route, without the Horde).
+function FG:IsFactionRoute(name)
+    local rf = Data.raceFaction
+    if not rf then return true end
+    for race, r in pairs(Data.raceRoute or {}) do
+        if r == name and self:ForFaction(rf[race]) then return true end
+    end
+    return false
 end
 
 -- The route the character follows (each starts in its race's zone: Dun Morogh, Teldrassil,
@@ -318,14 +347,15 @@ function FG:RouteName()
     local routes = Data.routes
     if not routes then return nil end
     local set = self.CDB and self.CDB.route
-    if set and routes[set] then return set, "set" end
+    if set and routes[set] and self:IsFactionRoute(set) then return set, "set" end
     local rr = Data.raceRoute or {}
     local r = rr[self.raceToken or ""]
     if r and routes[r] then return r, "race" end
+    local rf = Data.raceFaction or {}
     for _, race in ipairs((Data.races or {})[self.classToken or ""] or {}) do
-        if rr[race] and routes[rr[race]] then return rr[race], "class" end
+        if rr[race] and routes[rr[race]] and self:ForFaction(rf[race]) then return rr[race], "class" end
     end
-    local main = Data.mainRoute
+    local main = Data.mainRoutes and Data.mainRoutes[self:Faction()] or Data.mainRoute
     if main and routes[main] then return main, "default" end
     return next(routes), "default"
 end
@@ -1280,6 +1310,9 @@ local ZONE_FALLBACK = {
     ["Elwynn Forest"] = { 1429, 37 }, ["Stormwind City"] = { 1453, 84 }, ["Duskwood"] = { 1431, 47 },
     ["Ashenvale"] = { 1440, 63 }, ["Darkshore"] = { 1439, 62 }, ["The Barrens"] = { 1413, 10 },
     ["Stonetalon Mountains"] = { 1442, 65 }, ["Searing Gorge"] = { 1427, 32 }, ["Badlands"] = { 1418, 15 },
+    ["Durotar"] = { 1411, 1 }, ["Orgrimmar"] = { 1454, 85 }, ["Mulgore"] = { 1412, 7 },
+    ["Thunder Bluff"] = { 1456, 88 }, ["Tirisfal Glades"] = { 1420, 18 }, ["Undercity"] = { 1458, 90 },
+    ["Silverpine Forest"] = { 1421, 21 }, ["Hillsbrad Foothills"] = { 1424, 25 },
 }
 ZONE_FALLBACK["Stormwind"] = ZONE_FALLBACK["Stormwind City"]
 
@@ -1901,7 +1934,7 @@ function FG:MarkFlightChecksForReview()
             if isFlightStep(st) and self.CDB.done[st.id] == true then self.CDB.flightCheck[st.id] = true end
         end
     end
-    for _, cid in ipairs(Data.prep or {}) do
+    for _, cid in ipairs(self.prepOrder or {}) do
         for _, st in ipairs(Data.chapters[cid].steps) do
             if isFlightStep(st) and self.CDB.done[st.id] == true then self.CDB.flightCheck[st.id] = true end
         end
@@ -1943,7 +1976,7 @@ function FG:CheckFlightPaths(how)
     local changed = rechecked
     local all = {}
     for _, cid in ipairs(Data.route) do all[#all + 1] = cid end
-    for _, cid in ipairs(Data.prep or {}) do all[#all + 1] = cid end
+    for _, cid in ipairs(self.prepOrder or {}) do all[#all + 1] = cid end
     for _, cid in ipairs(all) do
         for _, st in ipairs(Data.chapters[cid].steps) do
             if isFlightStep(st) and self.CDB.done[st.id] == nil and self:IsVisible(st) and not self:IsDone(st) then
@@ -2210,7 +2243,8 @@ end
 
 function handlers.PLAYER_LOGIN()
     FG.classToken = (select(2, UnitClass("player")) or ""):lower()
-    FG.raceToken = FG.NormRace(select(2, UnitRace("player")))
+    FG.factionToken = (UnitFactionGroup and UnitFactionGroup("player") or "Alliance"):lower()
+    FG.raceToken = FG.NormRace(select(2, UnitRace("player")), FG.factionToken)
     FG:ApplyRoute()
     FG:BuildIndexes()
     FG:MarkFlightChecksForReview()
@@ -2222,11 +2256,16 @@ function handlers.PLAYER_LOGIN()
     elseif not FG:GuideHasRace(FG.classToken, FG.raceToken) then
         local function cap(t) return (t:gsub("^%l", string.upper)) end
         local names = {}
+        local rf = Data.raceFaction or {}
         for _, r in ipairs(FG:GuideRaces(FG.classToken)) do
-            names[#names + 1] = Data.raceNames and Data.raceNames[r] or cap(r)
+            if FG:ForFaction(rf[r]) then names[#names + 1] = Data.raceNames and Data.raceNames[r] or cap(r) end
         end
-        FG:Print("the %s steps are written for a %s %s: race-specific quests may not auto-check",
-            FG.classToken, table.concat(names, "/"), cap(FG.classToken))
+        if #names > 0 then
+            FG:Print("the %s steps are written for a %s %s: race-specific quests may not auto-check",
+                FG.classToken, table.concat(names, "/"), cap(FG.classToken))
+        else
+            FG:Print("the guide has no %s steps for your faction yet: you see only the common steps", FG.classToken)
+        end
     end
     -- first start on this character (or its chapter left the route): the chapter and the
     -- section of its level
@@ -2455,12 +2494,14 @@ local HELP = {
 function FG:RouteCommand(arg)
     local a = (arg or ""):lower()
     local names = {}
-    for name in pairs(Data.routes or {}) do names[#names + 1] = name end
+    for name in pairs(Data.routes or {}) do
+        if self:IsFactionRoute(name) then names[#names + 1] = name end
+    end
     table.sort(names)
     if a ~= "" then
         if a == "auto" then
             self.CDB.route = nil
-        elseif Data.routes and Data.routes[a] then
+        elseif Data.routes and Data.routes[a] and self:IsFactionRoute(a) then
             self.CDB.route = a
         else
             self:Print("unknown route %s. Routes: %s", a, table.concat(names, ", "))

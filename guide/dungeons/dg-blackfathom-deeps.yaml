@@ -4,6 +4,7 @@
 title: Blackfathom Deeps
 zone: Ashenvale
 levels: 24–32
+faction: alliance
 sections:
 - title: {en: 1 · Ironforge and Stormwind (20+), it: 1 · Ironforge e Stormwind (20+)}
   steps:

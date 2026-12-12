@@ -1,0 +1,190 @@
+# hillsbrad-horde-2: Hillsbrad Foothills II
+# Format: guide/README.md
+
+title: Hillsbrad Foothills II
+zone: Hillsbrad Foothills
+levels: 30–31
+provisional: true
+sections:
+- title: {en: 1 · Back to Tarren Mill (30), it: 1 · Ritorno a Tarren Mill (30)}
+  steps:
+  - id: hn001
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
+    it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
+  - id: hn002
+    k: G
+    race: [tauren]
+    en: 'fly to the Crossroads from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola alle Crossroads da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: hn003
+    k: G
+    race: [tauren]
+    en: 'north along the road past Far Watch Post, round Orgrimmar to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
+    it: 'a nord lungo la strada oltre Far Watch Post, attorno a Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
+  - id: hn004
+    k: G
+    en: 'take the zeppelin to the Undercity, then get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades)'
+    it: 'prendi lo zeppelin per Undercity, poi scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades)'
+  - id: hn005
+    k: G
+    en: 'into the Undercity through the Ruins of Lordaeron, to the flight master @(63.2,48.6|Undercity)'
+    it: 'entra a Undercity dalle Ruins of Lordaeron, fino al maestro di volo @(63.2,48.6|Undercity)'
+  - id: hn006
+    k: D
+    race: [orc, troll, tauren, windshaper]
+    en: 'learn the Undercity flight path from Michael Garrett @(63.2,48.6|Undercity)'
+    it: 'impara il flight path di Undercity da Michael Garrett @(63.2,48.6|Undercity)'
+  - id: hn007
+    k: G
+    en: 'fly to Tarren Mill from Michael Garrett'
+    it: 'vola a Tarren Mill da Michael Garrett'
+  - id: hn008
+    k: H
+    en: 'set your hearthstone with Innkeeper Shay @(62.8,19.1)'
+    it: 'imposta l''hearthstone da Innkeeper Shay @(62.8,19.1)'
+  - id: hn009
+    k: A
+    en: '**Battle of Hillsbrad** from High Executor Darthalia @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** da High Executor Darthalia @(62.3,20.4)'
+  - id: hn010
+    k: A
+    en: '**Dangerous!** from the Dangerous! poster in town @(62.6,19.7)'
+    it: '**Dangerous!** dal manifesto Dangerous! in paese @(62.6,19.7)'
+  - id: hn011
+    k: A
+    en: '**Elixir of Agony** from Apothecary Lydon @(61.4,19.1)'
+    it: '**Elixir of Agony** da Apothecary Lydon @(61.4,19.1)'
+  - id: hn012
+    k: A
+    en: '**Helcular''s Revenge** from Novice Thaivand @(63.9,19.7)'
+    it: '**Helcular''s Revenge** da Novice Thaivand @(63.9,19.7)'
+  - k: N
+    en: 'Skip Humbert''s Sword from Deathguard Humbert: the sword drops at Dun Garok, a fort of elite dwarves.'
+    it: 'Salta Humbert''s Sword di Deathguard Humbert: la spada cade a Dun Garok, un forte di nani élite.'
+- title: {en: 2 · The yeti cave and Hillsbrad Fields (30), it: 2 · La grotta degli yeti e Hillsbrad Fields (30)}
+  steps:
+  - id: hn013
+    k: D
+    en: '**Helcular''s Revenge**: Helcular''s Rod from the Cave Yetis and Ferocious Yetis, in the cave north of the fields @(44.9,31.8)'
+    it: '**Helcular''s Revenge**: l''Helcular''s Rod dai Cave Yeti e dai Ferocious Yeti, nella grotta a nord dei campi @(44.9,31.8)'
+  - id: hn014
+    k: D
+    en: '**Dangerous!**: Citizen Wilkes, north of the forge @(32.6,39.8)'
+    it: '**Dangerous!**: Citizen Wilkes, a nord della forgia @(32.6,39.8)'
+  - id: hn015
+    k: D
+    en: '**Battle of Hillsbrad**: Blacksmith Verringtan and 4 Hillsbrad Apprentice Blacksmiths at the forge, and the Shipment of Iron beside it @(32.1,44.4)'
+    it: '**Battle of Hillsbrad**: Blacksmith Verringtan e 4 Hillsbrad Apprentice Blacksmith alla forgia, e lo Shipment of Iron accanto @(32.1,44.4)'
+  - id: hn016
+    k: D
+    en: '**Dangerous!**: Clerk Horrace Whitesteed, in the town hall @(29.5,42.4)'
+    it: '**Dangerous!**: Clerk Horrace Whitesteed, nel municipio @(29.5,42.4)'
+  - id: hn017
+    k: D
+    en: '**Dangerous!**: Miner Hackett, at the mine to the south @(31.8,52.7)'
+    it: '**Dangerous!**: Miner Hackett, alla miniera a sud @(31.8,52.7)'
+  - id: hn018
+    k: D
+    en: '**Dangerous!**: Farmer Kalaba, in the fields to the east @(35.9,46.6)'
+    it: '**Dangerous!**: Farmer Kalaba, nei campi a est @(35.9,46.6)'
+  - id: hn019
+    k: T
+    en: '**Battle of Hillsbrad** to High Executor Darthalia, back in Tarren Mill @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** a High Executor Darthalia, di nuovo a Tarren Mill @(62.3,20.4)'
+  - id: hn020
+    k: T
+    en: '**Dangerous!** to High Executor Darthalia'
+    it: '**Dangerous!** a High Executor Darthalia'
+  - id: hn021
+    k: A
+    en: '**Battle of Hillsbrad** from High Executor Darthalia'
+    it: '**Battle of Hillsbrad** da High Executor Darthalia'
+  - id: hn022
+    k: T
+    en: '**Helcular''s Revenge** to Novice Thaivand @(63.9,19.7)'
+    it: '**Helcular''s Revenge** a Novice Thaivand @(63.9,19.7)'
+  - id: hn023
+    k: A
+    en: '**Helcular''s Revenge** from Novice Thaivand'
+    it: '**Helcular''s Revenge** da Novice Thaivand'
+- title: {en: '3 · The flames, the town hall and Helcular''s grave (30–31)', it: '3 · Le fiamme, il municipio e la tomba di Helcular (30–31)'}
+  steps:
+  - id: hn024
+    k: D
+    en: '**Helcular''s Revenge**: charge the rod at the Flame of Azel, in the yeti cave @(43.9,28.1)'
+    it: '**Helcular''s Revenge**: carica la verga alla Flame of Azel, nella grotta degli yeti @(43.9,28.1)'
+  - id: hn025
+    k: D
+    en: '**Helcular''s Revenge**: then at the Flame of Veraz, deeper in @(44.0,26.6)'
+    it: '**Helcular''s Revenge**: poi alla Flame of Veraz, più in fondo @(44.0,26.6)'
+  - id: hn026
+    k: D
+    en: '**Helcular''s Revenge**: then at the Flame of Uzel, in the Mountain Yeti cave up in Alterac @(37.5,66.2|Alterac Mountains)'
+    it: '**Helcular''s Revenge**: poi alla Flame of Uzel, nella grotta dei Mountain Yeti su ad Alterac @(37.5,66.2|Alterac Mountains)'
+  - id: hn027
+    k: D
+    en: '**Battle of Hillsbrad**: Magistrate Burnside and 5 Hillsbrad Councilmen in the town hall; destroy the Hillsbrad Proclamation and take the Town Registry @(29.7,41.6)'
+    it: '**Battle of Hillsbrad**: Magistrate Burnside e 5 Hillsbrad Councilman nel municipio; distruggi la Hillsbrad Proclamation e prendi il Town Registry @(29.7,41.6)'
+  - id: hn028
+    k: D
+    en: '**Helcular''s Revenge**: drive the charged rod into Helcular''s Grave, at the north edge of Southshore''s graveyard @(52.8,53.4)'
+    it: '**Helcular''s Revenge**: pianta la verga carica nella Helcular''s Grave, al bordo nord del cimitero di Southshore @(52.8,53.4)'
+  - k: N
+    en: 'Southshore is an Alliance town and its guards are level 55: come at the graveyard from the north and leave the same way.'
+    it: 'Southshore è una città dell''Alleanza e le sue guardie sono di livello 55: arriva al cimitero da nord e vattene dalla stessa parte.'
+  - id: hn029
+    k: D
+    en: '**Elixir of Agony**: 6 Mudsnout Blossoms, around the gnoll camp east of Southshore @(64.6,61.3)'
+    it: '**Elixir of Agony**: 6 Mudsnout Blossom, attorno all''accampamento gnoll a est di Southshore @(64.6,61.3)'
+  - id: hn030
+    k: T
+    en: '**Battle of Hillsbrad** to High Executor Darthalia, back in Tarren Mill @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** a High Executor Darthalia, di nuovo a Tarren Mill @(62.3,20.4)'
+  - id: hn031
+    k: A
+    en: '**Battle of Hillsbrad** from High Executor Darthalia'
+    it: '**Battle of Hillsbrad** da High Executor Darthalia'
+  - id: hn032
+    k: T
+    en: '**Helcular''s Revenge** to Novice Thaivand @(63.9,19.7)'
+    it: '**Helcular''s Revenge** a Novice Thaivand @(63.9,19.7)'
+  - id: hn033
+    k: T
+    en: '**Elixir of Agony** to Apothecary Lydon @(61.4,19.1)'
+    it: '**Elixir of Agony** ad Apothecary Lydon @(61.4,19.1)'
+  - id: hn034
+    k: A
+    en: '**Elixir of Agony** from Apothecary Lydon: the composite goes to Faranell in the Undercity'
+    it: '**Elixir of Agony** da Apothecary Lydon: il composto va a Faranell a Undercity'
+- title: 4 · Azurelode Mine (31)
+  steps:
+  - id: hn035
+    k: D
+    en: '**Battle of Hillsbrad**: Foreman Bonds and 10 Hillsbrad Miners, in Azurelode Mine south of the fields @(30.1,55.6)'
+    it: '**Battle of Hillsbrad**: Foreman Bonds e 10 Hillsbrad Miner, nella Azurelode Mine a sud dei campi @(30.1,55.6)'
+  - id: hn036
+    k: H
+    en: 'hearth to Tarren Mill'
+    it: 'hearth a Tarren Mill'
+  - id: hn037
+    k: T
+    en: '**Battle of Hillsbrad** to High Executor Darthalia @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** a High Executor Darthalia @(62.3,20.4)'
+  - k: N
+    en: 'Skip the next Battle of Hillsbrad, at Dun Garok: the dwarves there are elites, and Captain Ironhill is a level 32 elite.'
+    it: 'Salta la successiva Battle of Hillsbrad, a Dun Garok: i nani lì sono élite, e Captain Ironhill è un élite di livello 32.'
+- title: {en: 5 · The Undercity (31), it: 5 · Undercity (31)}
+  steps:
+  - id: hn038
+    k: G
+    en: 'fly to the Undercity from Zarise @(60.1,18.6)'
+    it: 'vola a Undercity da Zarise @(60.1,18.6)'
+  - id: hn039
+    k: T
+    en: '**Elixir of Agony** to Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity)'
+    it: '**Elixir of Agony** a Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity)'
+  - k: N
+    en: 'Skip Faranell''s next Elixir of Agony: it needs a Strong Troll''s Blood Potion, scales and eyes from both ends of the Hillsbrad coast, then the keg at Dun Garok.'
+    it: 'Salta la successiva Elixir of Agony di Faranell: chiede una Strong Troll''s Blood Potion, scaglie e occhi dai due capi della costa di Hillsbrad, poi il barile a Dun Garok.'

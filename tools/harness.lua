@@ -1451,16 +1451,413 @@ do
     -- every chapter of every route renders
     for name, list in pairs(D.routes) do
         FG.CDB.route = name
+        -- a route is followed by a character of its faction
+        for race, r in pairs(D.raceRoute) do
+            if r == name then FG.factionToken = (D.raceFaction or {})[race] or "alliance" end
+        end
         FG:ApplyRoute() FG:BuildIndexes()
         local n = 0
         for _, cid in ipairs(list) do if FG:SetChapter(cid) then n = n + 1 end end
         check(n == #list, string.format("%s: all %d chapters render", name, #list))
     end
     FG.CDB.route = nil
+    FG.factionToken = "alliance"
     login("Priest", "PRIEST", "Gnome")
     level = 1
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
     realprint("ALL OK race routes")
+end
+
+-- Horde: the faction picks the routes, the race tokens and the prep guides (a test route on the data)
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local saved = { raceRoute = D.raceRoute, raceFaction = D.raceFaction, mainRoutes = D.mainRoutes, prep = D.prep, races = D.races }
+    -- the Alliance races of the data, and a test route for three Horde races
+    local rr, rf = {}, {}
+    for k, v in pairs(D.raceRoute) do
+        if (D.raceFaction or {})[k] ~= "horde" then rr[k], rf[k] = v, "alliance" end
+    end
+    rr.orc, rr.undead, rr.windshaper = "h-orc", "h-orc", "h-orc"
+    rf.orc, rf.undead, rf.windshaper = "horde", "horde", "horde"
+    D.raceRoute, D.raceFaction = rr, rf
+    D.mainRoutes = { alliance = D.mainRoute, horde = "h-orc" }
+    D.races = {}
+    for c, list in pairs(saved.races) do
+        D.races[c] = {}
+        for _, r in ipairs(list) do if rf[r] == "alliance" then table.insert(D.races[c], r) end end
+    end
+    D.races.shaman = { "orc" }
+    D.chapters["h-test"] = { title = { en = "Durotar", it = "Durotar" }, zone = "Durotar", levels = "1–10",
+        sections = { en = { "1 · Valley of Trials (1–5)" }, it = { "1 · Valley of Trials (1–5)" } },
+        steps = {
+            { id = "hx001", k = "G", sec = 1, en = "go to the Den", it = "vai alla Den" },
+            { id = "hx002", k = "G", sec = 1, f = { race = "orc,undead,windshaper" }, en = "the Horde only", it = "solo Orda" },
+        } }
+    D.chapters["dg-h-test"] = { title = { en = "Horde prep", it = "Horde prep" }, zone = "Durotar", levels = "13–18",
+        prep = true, faction = "horde", sections = { en = { "1 · Prep (13–18)" }, it = { "1 · Prep (13–18)" } },
+        steps = { { id = "xhx001", k = "G", sec = 1, loc = "out", en = "go", it = "vai" } } }
+    D.routes["h-orc"] = { "h-test" }
+    local prep = {}
+    for _, cid in ipairs(saved.prep) do
+        prep[#prep + 1] = cid
+        D.chapters[cid].faction = D.chapters[cid].faction or "alliance"
+    end
+    prep[#prep + 1] = "dg-h-test"
+    D.prep = prep
+    local function login(name, token, race, faction)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return faction, faction end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local function hasPrep(cid) for _, x in ipairs(FG.prepOrder) do if x == cid then return true end end return false end
+
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    check(FG:Faction() == "horde" and FG.routeName == "h-orc" and FG.routeWhy == "race", "orc: the Horde route of its race")
+    check(FG.CDB.chapter == "h-test" and FG:CurrentStep().id == "hx001", "orc: starts in the Horde starting zone")
+    check(FG:IsVisible(FG.stepById["hx002"]) and FG.stepById["dm001"] == nil, "orc: Horde steps shown, Alliance chapters left out")
+    check(hasPrep("dg-h-test") and not hasPrep(saved.prep[1]), "orc: only the Horde prep guides")
+    login("Warrior", "WARRIOR", "Scourge", "Horde")
+    check(FG.raceToken == "undead" and FG.routeName == "h-orc", "race token Scourge -> undead")
+    for _, tok in ipairs({ "Skyborne", "HighOrderSkyborne", "SKYBORNE_HORDE" }) do
+        login("Warrior", "WARRIOR", tok, "Horde")
+        check(FG.raceToken == "windshaper" and FG.routeName == "h-orc", "Horde race token " .. tok .. " -> windshaper")
+    end
+    login("Warrior", "WARRIOR", "Windshaper", "Horde")
+    check(FG.raceToken == "windshaper", "race token Windshaper -> windshaper")
+    -- a Horde race the guide has no route for: the class's Horde race, else the Horde main route
+    login("Shaman", "SHAMAN", "Tauren", "Horde")
+    check(FG.routeName == "h-orc" and FG.routeWhy == "class", "tauren shaman: the route of the Orc Shaman")
+    login("Paladin", "PALADIN", "Tauren", "Horde")
+    check(FG.routeName == "h-orc" and FG.routeWhy == "default", "a Horde paladin: the Horde main route, not an Alliance one")
+    check(said("no paladin steps for your faction") and not said("Human"), "a Horde paladin: told the Horde has no paladin steps, no Alliance race named")
+    -- /sw route lists and takes only the routes of your faction
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    printed = {}
+    SlashCmdList.STEPWISE("route ironforge")
+    check(said("unknown route") and said("h%-orc") and not said("teldrassil") and FG.routeName == "h-orc",
+        "/sw route: an Alliance route is refused for an orc")
+    FG.CDB.route = "ironforge"
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    check(FG.routeName == "h-orc", "a saved Alliance route is ignored on a Horde character")
+    FG.CDB.route = nil
+    -- the Alliance is unchanged
+    login("Priest", "PRIEST", "Gnome", "Alliance")
+    check(FG.routeName == "ironforge" and FG.stepById["hx001"] == nil and not hasPrep("dg-h-test") and hasPrep(saved.prep[1]),
+        "gnome priest: no Horde chapter or prep guide")
+    login("Rogue", "ROGUE", "Skyborne", "Alliance")
+    check(FG.raceToken == "skyborne" and FG.routeName == "zephras", "Alliance Skyborne: still Zephras Isle")
+
+    for k, v in pairs(saved) do D[k] = v end
+    D.chapters["h-test"], D.chapters["dg-h-test"], D.routes["h-orc"] = nil, nil, nil
+    UnitFactionGroup = nil
+    FG.CDB.chapter, FG.CDB.prep = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    level = 1
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    realprint("ALL OK Horde routes")
+end
+
+-- Durotar: the Orc and Troll starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.orc == "durotar" and D.raceRoute.troll == "durotar" and D.raceFaction.orc == "horde"
+        and D.mainRoutes.horde == "durotar", "data: Orc and Troll start in Durotar")
+    login("Warrior", "WARRIOR", "Orc")
+    check(FG.routeName == "durotar" and FG.CDB.chapter == "durotar" and FG:CurrentStep().id == "du001", "orc warrior: Durotar at du001")
+    check(FG:IsVisible(FG.stepById["du004"]) and not FG:IsVisible(FG.stepById["du005"]), "orc warrior: Simple Parchment, not the troll's Simple Tablet")
+    check(FG:IsVisible(FG.stepById["du034"]) and not FG:IsVisible(FG.stepById["du024"]), "orc warrior: Zureetha's Vile Familiars, not the warlock's")
+    check(FG.stepById["dm001"] == nil and #FG.prepOrder == 0, "orc warrior: no Alliance chapter or prep guide")
+    login("Warlock", "WARLOCK", "Troll")
+    check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])
+        and not FG:IsVisible(FG.stepById["du186"]), "troll warlock: Tainted Tablet and Ruzan's quests, not the orc-only Creature of the Void")
+    check(D.quests["du024:vile-familiars"].id == 1485 and D.quests["du043:vile-familiars"].id == 1499 and D.quests["du034:vile-familiars"].id == 792,
+        "Vile Familiars: 1485 and 1499 for warlocks, 792 for the others")
+    check(D.quests["du109:threat-from-below"].id == 99049 and D.quests["du134:threat-from-below"].id == 99051
+        and D.quests["du189:hidden-enemies"].id == 5726 and D.quests["du195:hidden-enemies"].id == 5727,
+        "same-title chains: Threat from Below 99049 then 99051, Hidden Enemies 5726 then 5727")
+    accept(4641, "Your Place In The World")
+    check(FG:IsDone(FG.stepById["du001"]) and FG:CurrentStep().id == "du002", "accepting Your Place In The World checks du001")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Durotar")
+end
+
+-- Mulgore: the Tauren starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.tauren == "mulgore" and D.raceFaction.tauren == "horde", "data: Tauren start in Mulgore")
+    login("Warrior", "WARRIOR", "Tauren")
+    check(FG.routeName == "mulgore" and FG.CDB.chapter == "mulgore" and FG:CurrentStep().id == "mu001", "tauren warrior: Mulgore at mu001")
+    check(FG:IsVisible(FG.stepById["mu008"]) and not FG:IsVisible(FG.stepById["mu011"]) and FG.stepById["du001"] == nil,
+        "tauren warrior: Simple Note, not the druid's Verdant Note, no Durotar")
+    login("Druid", "DRUID", "Tauren")
+    check(FG:IsVisible(FG.stepById["mu011"]) and FG:IsVisible(FG.stepById["mu127"]) and not FG:IsVisible(FG.stepById["mu126"]),
+        "tauren druid: Verdant Note and Heeding the Call, not the hunter's Taming the Beast")
+    login("Warrior", "WARRIOR", "Orc")
+    check(FG.routeName == "durotar" and FG.stepById["mu001"] == nil, "orc warrior: no Mulgore")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "mu027:call-of-earth", "mu039:call-of-earth", "mu041:call-of-earth" }) == "1519,1520,1521"
+        and ids({ "du049:call-of-earth", "du062:call-of-earth", "du065:call-of-earth" }) == "1516,1517,1518",
+        "Call of Earth: 1519-1521 in Mulgore, 1516-1518 in Durotar, each chain on its own")
+    check(ids({ "mu054:rite-of-vision", "mu062:rite-of-vision", "mu076:rite-of-vision" }) == "767,771,772"
+        and ids({ "mu014:rites-of-the-earthmother", "mu037:rites-of-the-earthmother", "mu117:rites-of-the-earthmother" }) == "755,763,776"
+        and ids({ "mu126:taming-the-beast", "mu133:taming-the-beast", "mu136:taming-the-beast" }) == "6061,6087,6088",
+        "same-title chains: Rite of Vision, Rites of the Earthmother, Taming the Beast in order")
+    accept(747, "The Hunt Begins")
+    login("Warrior", "WARRIOR", "Tauren")
+    check(FG:IsDone(FG.stepById["mu001"]) and FG:CurrentStep().id == "mu002", "accepting The Hunt Begins checks mu001")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Mulgore")
+end
+
+-- Tirisfal Glades: the Undead starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.undead == "tirisfal" and D.raceFaction.undead == "horde", "data: Undead start in Tirisfal Glades")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(FG.routeName == "tirisfal" and FG.CDB.chapter == "tirisfal" and FG:CurrentStep().id == "tf001", "undead warrior: Tirisfal at tf001")
+    check(FG:IsVisible(FG.stepById["tf008"]) and not FG:IsVisible(FG.stepById["tf009"]) and not FG:IsVisible(FG.stepById["tf127"])
+        and FG.stepById["mu001"] == nil, "undead warrior: Simple Scroll, not the rogue's or the warlock's quests, no Mulgore")
+    login("Paladin", "PALADIN", "Scourge")
+    check(FG:IsVisible(FG.stepById["tf013"]) and not FG:IsVisible(FG.stepById["tf008"]) and not FG:IsVisible(FG.stepById["tf119"]),
+        "undead paladin: A Difficult Path, not the warrior's quests")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "tf063:at-war-with-the-scarlet-crusade", "tf095:at-war-with-the-scarlet-crusade", "tf165:at-war-with-the-scarlet-crusade",
+        "tf181:at-war-with-the-scarlet-crusade" }) == "427,370,371,372"
+        and ids({ "tf078:a-new-plague", "tf099:a-new-plague", "tf111:a-new-plague", "tf178:a-new-plague" }) == "367,368,369,492"
+        and ids({ "tf055:fields-of-grief", "tf099:fields-of-grief" }) == "365,407",
+        "same-title chains: At War With The Scarlet Crusade, A New Plague, Fields of Grief in order")
+    accept(363, "Rude Awakening")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(FG:IsDone(FG.stepById["tf001"]) and FG:CurrentStep().id == "tf003",
+        "accepting Rude Awakening checks tf001; the warlock's tf002 is skipped")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Tirisfal")
+end
+
+-- Zephras Isle for the Windshapers: the Horde Skyborne share the chapter, with steps of their own
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race, faction)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return faction, faction end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.windshaper == "zephras-horde" and D.routes["zephras-horde"][1] == "zephras" and D.raceFaction.windshaper == "horde",
+        "data: the Windshapers start in Zephras Isle, on a Horde route")
+    login("Shaman", "SHAMAN", "Skyborne", "Horde")
+    check(FG.raceToken == "windshaper" and FG.routeName == "zephras-horde" and FG.CDB.chapter == "zephras" and FG:CurrentStep().id == "zi001",
+        "windshaper shaman: Zephras Isle at zi001")
+    local v = function(id) return FG:IsVisible(FG.stepById[id]) end
+    check(v("zi276") and v("zi280") and not v("zi014") and not v("zi205") and v("zi345"),
+        "windshaper shaman: Embracing the Elements and The Gift of Skysight, not Reading the Leylines or Stormwind")
+    login("Druid", "DRUID", "Skyborne", "Horde")
+    check(v("zi349") and not v("zi272") and not v("zi276"), "windshaper druid: Child of Nature in Mulgore, not the Alliance one")
+    login("Druid", "DRUID", "Skyborne", "Alliance")
+    check(FG.routeName == "zephras" and v("zi014") and v("zi272") and not v("zi280") and not v("zi349") and not v("zi345"),
+        "skyborne druid: the Alliance steps only")
+    check(D.quests["zi300:to-valanaar"].id == 92579 and D.quests["zi300:to-valanaar"].r.skyborne == 92701
+        and D.quests["zi141:in-service-of-zephras"].r.windshaper == 92871 and D.quests["zi352:moonglade"].id == 94913,
+        "same-title quests of the two Skyborne: each faction checks its own ID")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome", "Alliance")
+    UnitFactionGroup = nil
+    realprint("ALL OK Windshaper")
+end
+
+-- Silverpine Forest: the Undead go on from Tirisfal Glades
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race or "Scourge", race or "Scourge" end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.routes.tirisfal[1] == "tirisfal" and D.routes.tirisfal[2] == "silverpine", "data: the Undead route goes on to Silverpine Forest")
+    login("Rogue", "ROGUE")
+    local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
+    check(v("sp001") and v("sp006") and v("sp065"), "undead rogue: Silverpine, with the Deathstalkers quests")
+    login("Mage", "MAGE")
+    check(v("sp001") and not v("sp006") and not v("sp065"), "undead mage: Silverpine, without the rogue's quests")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "sp020:arugals-folly", "sp029:arugals-folly", "sp046:arugals-folly" }) == "422,423,424"
+        and ids({ "sp065:the-deathstalkers", "sp067:the-deathstalkers", "sp070:the-deathstalkers" }) == "1898,1899,1978",
+        "same-title chains: Arugal's Folly and The Deathstalkers in order")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Silverpine")
+end
+
+-- The Barrens: every Horde route meets at the Crossroads
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local joined = true
+    for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
+        local n = #D.routes[r]
+        joined = joined and D.routes[r][n - 15] == "barrens-horde" and D.routes[r][n - 14] == "barrens-horde-2"
+            and D.routes[r][n - 13] == "hillsbrad-horde" and D.routes[r][n - 12] == "barrens-horde-3"
+            and D.routes[r][n - 11] == "stonetalon-horde" and D.routes[r][n - 10] == "ashenvale-horde"
+            and D.routes[r][n - 9] == "needles-horde" and D.routes[r][n - 8] == "hillsbrad-horde-2"
+            and D.routes[r][n - 7] == "stranglethorn-horde" and D.routes[r][n - 6] == "needles-horde-2"
+            and D.routes[r][n - 5] == "desolace-horde" and D.routes[r][n - 4] == "stranglethorn-horde-2"
+            and D.routes[r][n - 3] == "alterac-horde" and D.routes[r][n - 2] == "arathi-horde"
+            and D.routes[r][n - 1] == "dustwallow-horde"
+            and D.routes[r][n] == "riverglades-horde"
+    end
+    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale, Thousand Needles, Hillsbrad again, Stranglethorn, the Shimmering Flats, Desolace, Stranglethorn again, Alterac, Arathi, Dustwallow and the Riverglades")
+    local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
+    login("Shaman", "SHAMAN", "Orc")
+    check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
+        "orc shaman: Far Watch Post and Swart's Call of Fire, not the Undead's or the Windshapers' steps")
+    check(v("st001") and not v("st041") and v("hh012") and not v("hh013"),
+        "orc shaman: Zor Lonetree's Spirits of Stonetalon and Renferrel's letter, not Magatha's chain")
+    check(v("sb007") and not v("sb001") and not v("sm015") and v("sm051"),
+        "orc shaman: no Thunder Bluff trips or Zamah's sky port, level 26 training in Orgrimmar")
+    check(v("ah001") and not v("ah002"), "orc shaman: flies from Orgrimmar to the Crossroads for Ashenvale")
+    check(v("nd056") and not v("nd036") and not v("nd058"), "orc shaman: level 30 training in Orgrimmar, no Sacred Fire for Thunder Bluff")
+    check(v("hn001") and not v("hn002") and v("hn006"), "orc shaman: from Orgrimmar to the zeppelin, learns the Undercity flight path")
+    check(v("sv020") and not v("sv021") and not v("sv023"), "orc shaman: level 32 training in Orgrimmar")
+    check(v("sf001") and not v("sf002"), "orc shaman: flies to Freewind Post from Orgrimmar")
+    check(v("ha003") and not v("ha004") and not v("ha006"), "orc shaman: level 34 and 36 training in Orgrimmar")
+    check(v("bw004") and v("bw007") and not v("bw005") and not v("bw008"), "orc shaman: level 38 training in Orgrimmar, flies to Camp Taurajo from there")
+    check(v("rh001") and v("rh002") and v("rh003") and not v("rh004") and not v("rh005"), "orc shaman: level 40 training in Orgrimmar, then a flight to Thunder Bluff")
+    login("Shaman", "SHAMAN", "Tauren")
+    check(v("cx025") and not v("cx024") and not v("cx004") and v("cx015"), "tauren shaman: Narm's Call of Fire and Journey to the Crossroads")
+    check(v("st041") and not v("st001") and v("hh013") and v("hh025") and not v("hh001"),
+        "tauren shaman: Magatha's chain through Zamah to Tarren Mill, and the road to the zeppelin with no Orgrimmar flight")
+    check(v("sb002") and v("sm015") and v("sm028") and v("sm054") and not v("sm051"),
+        "tauren shaman: Zamah's sky port and Tah's pigments, turned in at Thunder Bluff")
+    check(v("nd036") and v("nd059") and not v("nd056"), "tauren shaman: Sacred Fire to Magatha, training in Thunder Bluff")
+    check(not v("hn001") and v("hn002") and v("hn003") and v("hn006"), "tauren shaman: flies from Thunder Bluff, walks to the zeppelin from the Crossroads, learns the Undercity flight path")
+    check(not v("sv020") and v("sv021") and v("sv022") and v("sv023"), "tauren shaman: learns the Orgrimmar flight path, level 32 training in Thunder Bluff")
+    check(not v("sf001") and v("sf002"), "tauren shaman: flies to Freewind Post from Thunder Bluff")
+    check(not v("ha003") and v("ha004") and v("ha005") and v("ha006"), "tauren shaman: level 34 and 36 training in Thunder Bluff")
+    check(not v("bw004") and v("bw005") and v("bw006") and v("bw008"), "tauren shaman: level 38 training in Thunder Bluff, flies to Camp Taurajo from there")
+    check(not v("rh001") and not v("rh003") and v("rh004") and v("rh005") and v("rh006"), "tauren shaman: level 40 training in Thunder Bluff")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(v("cx001") and not v("cx045") and not v("cx072"), "undead warrior: Orgrimmar first, no Path of Defense, no Meats to Orgrimmar")
+    check(not v("hn006") and v("hn007"), "undead warrior: already knows the Undercity flight path")
+    login("Shaman", "SHAMAN", "Skyborne")
+    check(v("cx050") and not v("cx026"), "windshaper shaman: Thrall in Orgrimmar, not the Durotar Call of Fire")
+    local function step_ids(ids)
+        local t = {}
+        for _, id in ipairs(ids) do
+            local k = FG.stepById[id] and FG.stepById[id].q and FG.stepById[id].q[1]
+            t[#t + 1] = k and D.quests[k] and D.quests[k].id or 0
+        end
+        return table.concat(t, ",")
+    end
+    check(step_ids({ "cx024", "cx025", "cx026", "cx060" }) == "2983,2984,1524,1527"
+        and step_ids({ "cx015", "cx066" }) == "854,98024"
+        and step_ids({ "st046", "st047", "st043", "st027" }) == "821,822,1094,1483"
+        and step_ids({ "st068", "st069", "st070", "hh013" }) == "1064,1064,1065,1065"
+        and step_ids({ "hh032", "hh033", "hh044", "hh045" }) == "501,502,496,499"
+        and step_ids({ "st088", "sb040", "sb027", "sb028" }) == "868,868,846,849"
+        and step_ids({ "ah005", "ah006", "ah027", "ah046", "ah057" }) == "6383,6383,6562,824,824"
+        and step_ids({ "nd004", "nd009", "nd010", "nd038", "nd039", "nd055" }) == "5881,4542,4841,4881,4966,1153"
+        and step_ids({ "hn019", "hn021", "hn030", "hn031", "hn034", "hn039" }) == "529,532,532,539,513,513"
+        and step_ids({ "sv005", "sv007", "sv011", "sv015", "sv016" }) == "583,185,186,186,187"
+        and step_ids({ "sf004", "sf008", "dh003", "dh005", "dh029", "dh036", "dh037" }) == "5361,1110,5361,1365,1480,1365,1366"
+        and step_ids({ "gg018", "gg022", "gg025", "gg027", "gg030", "gg046", "gg047", "gg049" }) == "192,187,5762,188,188,568,569,569"
+        and step_ids({ "ha013", "ha017", "ha018", "ha021", "ha022", "ha025", "ha023" }) == "533,533,503,503,506,506,95534"
+        and step_ids({ "hf007", "hf021", "hf022", "hf045", "hf024", "hf025", "hf027", "hf029", "hf041", "hf043" }) == "677,677,678,678,672,674,675,701,702,847"
+        and step_ids({ "bw012", "bw016", "bw018", "bw035", "bw037", "bw025", "bw026", "bw027", "bw040" }) == "1251,1321,1322,1323,1276,1218,1218,1206,1239"
+        and step_ids({ "rh006", "rh032", "rh044", "rh056", "rh059", "rh067", "rh076", "rh077", "rh086", "rh090" }) == "1276,94480,96109,95792,95792,94961,95417,95601,94963,95420"
+        and step_ids({ "sm012", "sm013", "sm020", "sm008" }) == "1090,1092,6421,1095",
+        "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Barrens")
 end
 
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
@@ -1471,6 +1868,8 @@ do
     local function login(name, token, race)
         UnitClass = function() return name, token end
         UnitRace = function() return race, race end
+        local f = (D.raceFaction or {})[FG.NormRace(race)] == "horde" and "Horde" or "Alliance"
+        UnitFactionGroup = function() return f, f end
         level = 1
         printed = {}
         fire("PLAYER_LOGIN")
@@ -1479,9 +1878,14 @@ do
         for _, l in ipairs(printed) do if l:find(pat) then return true end end
         return false
     end
-    local pairs_n = 0
-    for _, list in pairs(D.races) do pairs_n = pairs_n + #list end
-    check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 race/class pairs (" .. pairs_n .. ")")
+    local pairs_n, horde_n = 0, 0
+    for _, list in pairs(D.races) do
+        for _, r in ipairs(list) do
+            if (D.raceFaction or {})[r] == "horde" then horde_n = horde_n + 1 else pairs_n = pairs_n + 1 end
+        end
+    end
+    check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
+    check(horde_n == 28, "28 Horde race/class pairs: Orc, Troll, Tauren, Undead and Windshaper (" .. horde_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do
@@ -1531,6 +1935,7 @@ do
     FG.CDB.chapter = nil
     login("Priest", "PRIEST", "Gnome")
     check(FG.routeName == "ironforge" and FG.CDB.chapter == "dun-morogh", "gnome priest: Dun Morogh again")
+    UnitFactionGroup = nil
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
     realprint("ALL OK 0.9.2 races and classes")
 end

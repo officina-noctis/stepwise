@@ -1,0 +1,161 @@
+# alterac-horde: Hillsbrad Foothills III · Alterac Mountains
+# Format: guide/README.md
+
+title: Hillsbrad Foothills III · Alterac Mountains
+zone: Hillsbrad Foothills
+levels: 37–38
+provisional: true
+sections:
+- title: {en: 1 · Training and the zeppelins (37), it: 1 · Addestramento e zeppelin (37)}
+  steps:
+  - id: ha001
+    k: G
+    en: 'fly to Grom''gol from Gringer @(26.9,77.1|Stranglethorn Vale)'
+    it: 'vola a Grom''gol da Gringer @(26.9,77.1|Stranglethorn Vale)'
+  - id: ha002
+    k: G
+    en: 'take the zeppelin to Orgrimmar from the Grom''gol tower, then into Orgrimmar through the main gate'
+    it: 'prendi lo zeppelin per Orgrimmar dalla torre di Grom''gol, poi entra a Orgrimmar dal cancello principale'
+  - id: ha003
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 34 and 36 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 dal trainer della tua classe a Orgrimmar'
+  - id: ha004
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+  - id: ha005
+    k: TR
+    race: [tauren]
+    en: 'your level 34 and 36 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 dal trainer della tua classe a Thunder Bluff'
+  - id: ha006
+    k: G
+    race: [tauren]
+    en: 'fly back to Orgrimmar from Tal'
+    it: 'torna in volo a Orgrimmar da Tal'
+  - id: ha007
+    k: G
+    en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
+    it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
+  - id: ha008
+    k: G
+    en: 'take the zeppelin to the Undercity, then get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades)'
+    it: 'prendi lo zeppelin per Undercity, poi scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades)'
+  - id: ha009
+    k: G
+    en: 'into the Undercity and fly to Tarren Mill from Michael Garrett @(63.2,48.6|Undercity)'
+    it: 'entra a Undercity e vola a Tarren Mill da Michael Garrett @(63.2,48.6|Undercity)'
+- title: 2 · Tarren Mill (37)
+  steps:
+  - id: ha010
+    k: H
+    en: 'set your hearthstone with Innkeeper Shay @(62.8,19.0)'
+    it: 'imposta l''hearthstone da Innkeeper Shay @(62.8,19.0)'
+  - id: ha011
+    k: A
+    en: '**Stone Tokens** from Keeper Bel''varil @(61.5,20.9)'
+    it: '**Stone Tokens** da Keeper Bel''varil @(61.5,20.9)'
+  - id: ha012
+    k: A
+    en: '**Prison Break In** and **Key to the City** from Magus Wordeen Voidglare @(61.6,20.9)'
+    it: '**Prison Break In** e **Key to the City** da Magus Wordeen Voidglare @(61.6,20.9)'
+  - id: ha013
+    k: A
+    en: '**Infiltration** from Krusk @(63.2,20.7)'
+    it: '**Infiltration** da Krusk @(63.2,20.7)'
+  - id: ha014
+    k: A
+    en: '**The Hammer May Fall** from Tallow @(61.9,19.6). Keep it for the Arathi Highlands.'
+    it: '**The Hammer May Fall** da Tallow @(61.9,19.6). Tienila per gli Arathi Highlands.'
+- title: {en: 3 · The Syndicate and Strahnbrad (37), it: 3 · La Syndicate e Strahnbrad (37)}
+  steps:
+  - id: ha015
+    k: G
+    en: 'north into Alterac, to the Syndicate camp on the hillside @(57.7,68.0|Alterac Mountains)'
+    it: 'a nord ad Alterac, fino all''accampamento della Syndicate sul pendio @(57.7,68.0|Alterac Mountains)'
+  - id: ha016
+    k: D
+    en: '**Infiltration**: the Syndicate Missive from the Syndicate Footpads and Thieves @(57.7,68.0|Alterac Mountains)'
+    it: '**Infiltration**: la Syndicate Missive dai Syndicate Footpad e Thief @(57.7,68.0|Alterac Mountains)'
+  - k: N
+    en: 'A Syndicate Wizard here or in Strahnbrad can drop a Singed Note: it starts Strahnbrad Mystery.'
+    it: 'Un Syndicate Wizard qui o a Strahnbrad può lasciare una Singed Note: avvia Strahnbrad Mystery.'
+  - id: ha017
+    k: T
+    en: '**Infiltration** to Krusk, back in Tarren Mill @(63.2,20.7)'
+    it: '**Infiltration** a Krusk, di nuovo a Tarren Mill @(63.2,20.7)'
+  - id: ha018
+    k: A
+    en: '**Gol''dir** from Krusk'
+    it: '**Gol''dir** da Krusk'
+  - id: ha019
+    k: G
+    en: 'north past the Syndicate camp to Strahnbrad @(60.0,44.0|Alterac Mountains)'
+    it: 'a nord oltre l''accampamento della Syndicate fino a Strahnbrad @(60.0,44.0|Alterac Mountains)'
+  - id: ha020
+    k: D
+    en: '**Gol''dir**: the Rusted Iron Key from Jailor Borhuin, who walks the village @(62.1,43.4|Alterac Mountains)'
+    it: '**Gol''dir**: la Rusted Iron Key da Jailor Borhuin, che gira per il villaggio @(62.1,43.4|Alterac Mountains)'
+  - id: ha021
+    k: T
+    en: '**Gol''dir**: free Gol''dir with the key @(60.0,43.7|Alterac Mountains)'
+    it: '**Gol''dir**: libera Gol''dir con la chiave @(60.0,43.7|Alterac Mountains)'
+  - id: ha022
+    k: A
+    en: '**Blackmoore''s Legacy** from Gol''dir'
+    it: '**Blackmoore''s Legacy** da Gol''dir'
+  - id: ha023
+    k: A
+    en: '**Strahnbrad Mystery** from the Singed Note, if one dropped'
+    it: '**Strahnbrad Mystery** dalla Singed Note, se è caduta'
+  - id: ha024
+    k: D
+    en: '**Strahnbrad Mystery**: the Ancient Fire Elemental in the old bellows of the smithy @(60.1,45.6|Alterac Mountains)'
+    it: '**Strahnbrad Mystery**: l''Ancient Fire Elemental nel vecchio mantice della forgia @(60.1,45.6|Alterac Mountains)'
+  - id: ha025
+    k: T
+    en: '**Blackmoore''s Legacy** to Krusk, back in Tarren Mill @(63.2,20.7)'
+    it: '**Blackmoore''s Legacy** a Krusk, di nuovo a Tarren Mill @(63.2,20.7)'
+  - k: N
+    en: 'Skip Krusk''s Lord Aliden Perenolde: it''s level 42, behind the elite ogres of the Ruins of Alterac.'
+    it: 'Salta Lord Aliden Perenolde di Krusk: è di livello 42, oltre gli ogre élite delle Ruins of Alterac.'
+  - id: ha026
+    k: T
+    en: '**Strahnbrad Mystery** to Shara Blazen, if you have it @(63.7,21.2)'
+    it: '**Strahnbrad Mystery** a Shara Blazen, se ce l''hai @(63.7,21.2)'
+- title: 4 · Lordamere Internment Camp (37–38)
+  steps:
+  - id: ha027
+    k: G
+    en: 'west along the road north of the Hillsbrad Fields, then north to the Lordamere Internment Camp @(19.5,87.5|Alterac Mountains)'
+    it: 'a ovest lungo la strada a nord di Hillsbrad Fields, poi a nord fino al Lordamere Internment Camp @(19.5,87.5|Alterac Mountains)'
+  - id: ha028
+    k: D
+    en: '**Prison Break In**: the four traitors in the camp, Ricter @(19.7,87.2|Alterac Mountains), Dermot @(19.3,88.7|Alterac Mountains), Alina @(19.8,89.1|Alterac Mountains) and Kegan Darkmar @(17.2,86.1|Alterac Mountains)'
+    it: '**Prison Break In**: i quattro traditori nel campo, Ricter @(19.7,87.2|Alterac Mountains), Dermot @(19.3,88.7|Alterac Mountains), Alina @(19.8,89.1|Alterac Mountains) e Kegan Darkmar @(17.2,86.1|Alterac Mountains)'
+  - id: ha029
+    k: D
+    en: '**Key to the City**: the Grimy Key in the Warden''s Footlocker, at the west end of the camp @(16.3,89.3|Alterac Mountains)'
+    it: '**Key to the City**: la Grimy Key nel Warden''s Footlocker, all''estremità ovest del campo @(16.3,89.3|Alterac Mountains)'
+  - id: ha030
+    k: D
+    en: '**Stone Tokens**: 10 Worn Stone Tokens from the Dalaran Shield Guards in the camp @(19.9,88.9|Alterac Mountains)'
+    it: '**Stone Tokens**: 10 Worn Stone Token dai Dalaran Shield Guard nel campo @(19.9,88.9|Alterac Mountains)'
+  - id: ha031
+    k: H
+    en: 'hearth to Tarren Mill'
+    it: 'hearth a Tarren Mill'
+  - id: ha032
+    k: T
+    en: '**Stone Tokens** to Keeper Bel''varil @(61.5,20.9)'
+    it: '**Stone Tokens** a Keeper Bel''varil @(61.5,20.9)'
+  - id: ha033
+    k: T
+    en: '**Prison Break In** and **Key to the City** to Magus Wordeen Voidglare @(61.6,20.9)'
+    it: '**Prison Break In** e **Key to the City** a Magus Wordeen Voidglare @(61.6,20.9)'
+  - k: N
+    en: 'Skip Bracers of Binding and Dalaran Patrols: both are at the edge of Dalaran, a second trip to the far west.'
+    it: 'Salta Bracers of Binding e Dalaran Patrols: sono entrambe ai margini di Dalaran, un secondo viaggio all''estremo ovest.'
