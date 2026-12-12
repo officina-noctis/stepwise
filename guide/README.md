@@ -6,7 +6,7 @@ The leveling guide that `tools/build_addon_data.py` turns into `Stepwise/Data.lu
 
 | Path | What |
 | --- | --- |
-| `route.yaml` | the routes (one per starting zone), the route and classes of each race, the dungeon prep guides in their menu order |
+| `route.yaml` | the routes (one per starting zone), the route, faction and classes of each race, the dungeon prep guides in their menu order |
 | `chapters/<id>.yaml` | a chapter of the route; the file name is the id `route.yaml` uses |
 | `dungeons/<id>.yaml` | a dungeon prep guide, same format as a chapter |
 | `overview.yaml` | the Overview (the book button): general pages, racials, each class's notes and talents |
@@ -34,10 +34,17 @@ is quoted too. A YAML editor shows the mistakes.
 version: 2026-12-09d            # Data.version
 races:
   dwarf: {name: Dwarf, route: ironforge, classes: [warrior, shaman, priest, hunter, rogue, paladin]}
+  orc: {name: Orc, faction: horde, route: durotar, classes: [...]}   # faction: alliance when not said
+main: {alliance: ironforge, horde: durotar}    # for a race or class without a route of its own
 routes:
   ironforge: [dun-morogh, loch-modan, ...]     # chapters, in order
 dungeons: [dg-hall-of-thanes, ...]             # prep guides, in the order of the menu
 ```
+
+A route belongs to the faction of the races that follow it, and so do its chapters: the build
+matches their quests among the quests of that faction. A chapter both factions have (Zephras
+Isle, for the two Skyborne) marks its faction-only steps with `faction`. The Skyborne are
+`skyborne` in the Alliance and `windshaper` in the Horde.
 
 ## Chapters and prep guides
 
@@ -46,6 +53,7 @@ title: Dun Morogh               # or {en: ..., it: ...}
 zone: Dun Morogh                # the zone of coordinates that don't name one
 levels: 1–11
 provisional: true               # optional: marks the chapter as not yet tested
+faction: alliance               # prep guides: the faction it is for (both when not said)
 sections:
 - title: 1 · Coldridge Valley (1–3)
   steps:
@@ -71,6 +79,7 @@ A step:
 | `id` | unique in the guide, and kept once published: the addon saves progress by step id. Not on notes. |
 | `k` | `A` accept, `T` turn in, `D` do (kill, collect, use), `G` go to, `H` hearth (or set it), `TR` train, `S` skip a quest (it doesn't hold up the route), `N` note |
 | `class`, `race` | optional: the step shows only for these classes or races |
+| `faction` | optional: `alliance` or `horde`, the step shows only for the races of that faction |
 | `loc` | prep guides: `in` inside the instance, `out` outside, `both` either |
 | `en`, `it` | the text |
 

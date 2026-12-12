@@ -4,6 +4,7 @@
 title: The Drowned City
 zone: Stranglethorn Vale
 levels: 35–42
+faction: alliance
 sections:
 - title: {en: 1 · The Rebel Camp (34+), it: 1 · Il Rebel Camp (34+)}
   steps:

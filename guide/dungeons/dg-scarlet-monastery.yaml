@@ -4,6 +4,7 @@
 title: Scarlet Monastery
 zone: Tirisfal Glades
 levels: 30–46
+faction: alliance
 sections:
 - title: {en: 1 · Ironforge and Stormwind (34+), it: 1 · Ironforge e Stormwind (34+)}
   steps:

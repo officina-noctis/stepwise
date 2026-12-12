@@ -33,7 +33,10 @@ import yaml
 # Do steps are written "D" in the guide; Data.lua keeps the kind "C".
 KIND_ALIAS = {"D": "C"}
 STEP_KINDS = {"A", "T", "D", "G", "H", "TR", "S", "N"}
-STEP_KEYS = {"id", "k", "class", "race", "loc", "en", "it"}
+STEP_KEYS = {"id", "k", "class", "race", "faction", "loc", "en", "it"}
+FACTIONS = ("alliance", "horde")
+# faction -> its races in route.yaml, set by main(): a faction filter is a race filter on them
+FACTION_RACES = {}
 COORD_RE = re.compile(r"@\((\d{1,2}(?:\.\d+)?),\s*(\d{1,2}(?:\.\d+)?)(?:\|([^)]+))?\)")
 BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]+\)")
@@ -197,6 +200,18 @@ def load_chapter(path, problems):
                 continue
             kind = KIND_ALIAS.get(kind, kind)
             filters = {f: filter_value(st.get(f)) for f in ("class", "race") if filter_value(st.get(f))}
+            fac = filter_value(st.get("faction"))
+            if fac:
+                if fac not in FACTIONS:
+                    problems.append("%s: faction %r isn't alliance or horde" % (where, fac))
+                else:
+                    races = FACTION_RACES.get(fac, [])
+                    if filters.get("race"):
+                        races = [r for r in filters["race"].split(",") if r in races]
+                    if races:
+                        filters["race"] = ",".join(races)
+                    else:
+                        problems.append("%s: no race of the %s fits the step" % (where, fac))
             loc = st.get("loc")
             if loc is not None and loc not in LOC_VALUES:
                 problems.append("%s: loc %r isn't in, out or both" % (where, loc))
@@ -522,9 +537,9 @@ def lua_val(v):
 # QuestieDB matching
 # ---------------------------------------------------------------------------
 
-# requiredRaces bits; Forever's Alliance Skyborne (race 95) is bit 32
+# requiredRaces bits; Forever's Skyborne are bit 32 (Alliance, race 95) and 33 (Horde Windshaper, 96)
 RACE_BITS = {"human": 1, "orc": 2, "dwarf": 4, "nightelf": 8, "scourge": 16, "undead": 16,
-             "tauren": 32, "gnome": 64, "troll": 128, "skyborne": 4294967296}
+             "tauren": 32, "gnome": 64, "troll": 128, "skyborne": 4294967296, "windshaper": 8589934592}
 # requiredClasses bits (classic): the guide's classes, from route.yaml
 CLASS_BITS = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64,
               "mage": 128, "warlock": 256, "druid": 1024}
@@ -902,21 +917,43 @@ def main():
     key_steps = {}
     raw_text = {}
 
+    problems = []
     route = load_yaml(guide / "route.yaml")
     global GUIDE_CLASSES, CLASS_RACES
     CLASS_RACES = {}
     race_route = {}
+    race_faction = {}
+    FACTION_RACES.clear()
     for race, rmeta in route.get("races", {}).items():
         race_route[race] = rmeta.get("route", "ironforge")
+        race_faction[race] = rmeta.get("faction", "alliance")
+        if race_faction[race] not in FACTIONS:
+            problems.append("race %s: faction %r isn't alliance or horde" % (race, race_faction[race]))
+        FACTION_RACES.setdefault(race_faction[race], []).append(race)
         for c in rmeta.get("classes") or []:
             CLASS_RACES.setdefault(c, []).append(race)
     if CLASS_RACES:
         GUIDE_CLASSES = list(CLASS_RACES)
     routes_all = {name: list(lst) for name, lst in route["routes"].items()}
-    main_route = "ironforge" if "ironforge" in routes_all else next(iter(routes_all))
+    # the route of each faction a character falls back on when its race has none
+    main_routes = {f: r for f, r in (route.get("main") or {}).items() if r in routes_all}
+    main_route = main_routes.get("alliance") or ("ironforge" if "ironforge" in routes_all else next(iter(routes_all)))
+    main_routes.setdefault("alliance", main_route)
     order = chapter_order(routes_all, main_route)
-    all_routes = frozenset(routes_all)
     routes_of = {cid: frozenset(n for n, lst in routes_all.items() if cid in lst) for cid in order}
+    # a route is the faction's of the races that follow it; a chapter, of its routes
+    route_factions = {}
+    for race, r in race_route.items():
+        route_factions.setdefault(r, set()).add(race_faction[race])
+    for r in routes_all:
+        if len(route_factions.get(r, ())) > 1:
+            problems.append("route %s: races of both factions follow it" % r)
+
+    def scope_of(factions):
+        """The races a chapter of these factions is for; None when it's for every race."""
+        if not factions or set(factions) >= set(FACTION_RACES):
+            return None
+        return {r for f in factions for r in FACTION_RACES.get(f, [])}
     # dungeon prep guides: chapters outside the route, opened as a detour in game
     prep_order = list(route.get("dungeons") or [])
 
@@ -924,13 +961,13 @@ def main():
     open_instance = {}   # (slug, class filter, race filter) -> key of the latest instance
     key_classes = {}     # key -> classes whose steps name it (None: every class)
     key_races = {}       # key -> races whose steps name it (None: every race)
+    key_scope = {}       # key -> races of the factions of the chapters naming it (None: every race)
     race_siblings = {}   # key -> race-split instances a step without a race filter also stands for
     turned_in = set()    # keys already turned in
     chapters_out = {}
     route_out = []
     prep_out = []
-    key_group = {}       # key -> "main" or the prep chapter that created it
-    problems = []
+    key_group = {}       # key -> "main" (or "main-horde"), or the prep chapter that created it
     global TALENT_TREES
     TALENT_TREES = load_talent_trees(Path(__file__).with_name("talent_ranks.json"))
     zones_path = Path(args.zones) if args.zones else None
@@ -945,7 +982,52 @@ def main():
         diff = {lv: t for lv, t in plan.items() if t != ov_talents.get(cls, {}).get(lv)}
         if diff:
             talents_it[cls] = diff
-    branch = None        # (open_instance, turned_in before the starting zones, {routes: state})
+    # Quest state along each route: {open, turned, base, seq}. Routes share one state until a
+    # chapter only some of them have (a starting zone); there they go on with a copy each, and a
+    # chapter they have again in common merges their copies. Every faction has its own routes.
+    seq = [0]
+    route_state = {}
+    init = {"open": {}, "turned": set(), "base": None, "seq": 0}
+    for name in routes_all:
+        route_state[name] = init
+
+    def branch_off(st):
+        seq[0] += 1
+        return {"open": dict(st["open"]), "turned": set(st["turned"]),
+                "base": (dict(st["open"]), set(st["turned"])), "seq": seq[0]}
+
+    def state_for(rset):
+        """The state a chapter of the routes rset starts from (and goes on with)."""
+        states = []
+        for name in routes_all:
+            st = route_state[name]
+            if name in rset and all(st is not x for x in states):
+                states.append(st)
+        states.sort(key=lambda x: x["seq"])
+        holders = {n for n, x in route_state.items() if any(x is y for y in states)}
+        if len(states) == 1:
+            st = states[0]
+            if holders != set(rset) or st is init:
+                st = branch_off(st)
+        else:
+            # what every copy started from, and what each one changed
+            base_open, base_turned = next((x["base"] for x in states if x["base"]), ({}, set()))
+            open_instance, turned_in = dict(base_open), set(base_turned)
+            for x in states:
+                o, t = x["open"], x["turned"]
+                for k, v in o.items():
+                    # an instance its own starting zone already turned in stays there
+                    if base_open.get(k) != v and v not in t:
+                        prev = open_instance.get(k)
+                        if prev not in (None, base_open.get(k)) and not (prev in turned_in and v in t):
+                            problems.append("two starting zones open %s: %s kept" % (k[0], v))
+                        open_instance[k] = v
+                turned_in |= t
+            seq[0] += 1
+            st = {"open": open_instance, "turned": turned_in, "base": None, "seq": seq[0]}
+        for name in rset:
+            route_state[name] = st
+        return st
 
     for cid in order + prep_order:
         is_prep = cid in prep_order and cid not in order
@@ -954,30 +1036,8 @@ def main():
             open_instance = {}
             turned_in = set()
         else:
-            # chapters only some routes have (starting zones) start from the same state, each
-            # on its own; the chapters all routes share go on with what all of them opened
-            rset = routes_of.get(cid, all_routes)
-            if rset != all_routes:
-                if branch is None:
-                    branch = (dict(open_instance), set(turned_in), {})
-                base_open, base_turned, states = branch
-                if rset not in states:
-                    states[rset] = (dict(base_open), set(base_turned))
-                open_instance, turned_in = states[rset]
-            elif branch is not None:
-                base_open, base_turned, states = branch
-                open_instance, turned_in = dict(base_open), set(base_turned)
-                for o, t in states.values():
-                    for k, v in o.items():
-                        # an instance its own starting zone already turned in stays there
-                        if base_open.get(k) != v and v not in t:
-                            prev = open_instance.get(k)
-                            if prev not in (None, base_open.get(k)) and not (prev in turned_in and v in t):
-                                problems.append("two starting zones open %s: %s kept" % (k[0], v))
-                            open_instance[k] = v
-                    turned_in |= t
-                branch = None
-        group = cid if is_prep else "main"
+            st = state_for(routes_of[cid])
+            open_instance, turned_in = st["open"], st["turned"]
         ch_path = guide / ("dungeons" if is_prep else "chapters") / ("%s.yaml" % cid)
         if not ch_path.exists():
             problems.append("%s: no %s" % (cid, ch_path.relative_to(guide)))
@@ -985,9 +1045,22 @@ def main():
         meta, sections, steps_en, steps_it = load_chapter(ch_path, problems)
         it_by_id = {s["id"]: s for s in steps_it}
         zone = meta.get("zone") or ""
+        # the factions the chapter is for: a prep guide says it (both when it doesn't), a
+        # chapter of the route is its routes'
+        if is_prep:
+            factions = {meta["faction"]} if meta.get("faction") else set(FACTIONS)
+            if not factions <= set(FACTIONS):
+                problems.append("%s: faction %r isn't alliance or horde" % (cid, meta["faction"]))
+        else:
+            factions = set().union(*(route_factions.get(r, set()) for r in routes_of[cid]))
+        scope = scope_of(factions)
+        # the route's quests are matched by faction: the same title is often a quest of each
+        group = cid if is_prep else ("main" if "alliance" in factions or not factions else "main-" + "-".join(sorted(factions)))
 
         steps_out = []
         for s in steps_en:
+            if s["id"] in raw_text and s["k"] != "N":
+                problems.append("%s: step id %s is used in another chapter too" % (cid, s["id"]))
             raw_text[s["id"]] = s["text"]
             refs = []
             heads = quest_head(s["text"], True) if s["k"] in STEP_KINDS_WITH_QUESTS else []
@@ -1037,6 +1110,11 @@ def main():
                     key_races[key] = None
                 elif key not in key_races or key_races[key] is not None:
                     key_races.setdefault(key, set()).update(r.strip() for r in rcs.split(","))
+                # the races of the chapter's factions, for a quest no step limits by race
+                if scope is None or key_scope.get(key, set()) is None:
+                    key_scope[key] = None
+                else:
+                    key_scope.setdefault(key, set()).update(scope)
             if s["id"] in overrides:
                 refs = []
                 for qid in overrides[s["id"]]:
@@ -1127,6 +1205,7 @@ def main():
             "sections": sections,
             "steps": steps_out,
             "prep": True if is_prep else None,
+            "faction": meta.get("faction") if is_prep else None,
         }
         (prep_out if is_prep else route_out).append(cid)
 
@@ -1179,8 +1258,13 @@ def main():
         qdb = Questie(args.questie)
         kc = {k: sorted(v) for k, v in key_classes.items() if v}
         kr = {k: set(v) for k, v in key_races.items() if v}
-        # the route, then each prep guide on its own: same-title chains restart in every guide
-        for grp in ["main"] + prep_out:
+        for k, v in key_scope.items():
+            if v and k not in kr:
+                kr[k] = set(v)
+        # the route of each faction, then each prep guide on its own: same-title chains restart
+        # in every guide
+        main_groups = sorted({g for g in key_group.values() if g.startswith("main")}, key=lambda g: (g != "main", g))
+        for grp in (main_groups or ["main"]) + prep_out:
             sub = {k: q for k, q in quests.items() if key_group.get(k, "main") == grp}
             lines_r = match_quests(qdb, sub, key_steps, zone_maps, kc, kr)
             report += [l if grp == "main" else l.replace("  ", "  [%s] " % grp, 1) for l in lines_r]
@@ -1209,7 +1293,7 @@ def main():
     # has an ID yet) uses the route's key: one quest, one state, checked in both places.
     main_by_id, main_by_title = {}, {}
     for key, q in quests.items():
-        if key_group.get(key, "main") != "main":
+        if not key_group.get(key, "main").startswith("main"):
             continue
         if q.get("id"):
             main_by_id.setdefault(q["id"], key)
@@ -1217,7 +1301,7 @@ def main():
             main_by_title.setdefault(norm_name(q.get("title")), []).append(key)
     alias = {}
     for key, q in quests.items():
-        if key_group.get(key, "main") == "main":
+        if key_group.get(key, "main").startswith("main"):
             continue
         if q.get("id") and q["id"] in main_by_id:
             alias[key] = main_by_id[q["id"]]
@@ -1311,6 +1395,9 @@ def main():
         "  routes = %s," % lua_val(routes_out),
         "  mainRoute = %s," % lua_str(main_route),
         "  raceRoute = %s," % lua_val(race_route),
+        # only once the guide has the Horde: the addon reads a missing table as Alliance only
+        *(["  raceFaction = %s," % lua_val(race_faction),
+           "  mainRoutes = %s," % lua_val(main_routes)] if set(race_faction.values()) != {"alliance"} else []),
         "  prep = %s," % lua_val(prep_out),
         "  overview = %s," % lua_val({"en": ov_pages["en"], "it": ov_pages["it"] or None}),
         "  talents = %s," % lua_val(ov_talents),

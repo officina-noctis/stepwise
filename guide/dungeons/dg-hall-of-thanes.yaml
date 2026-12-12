@@ -4,6 +4,7 @@
 title: Hall of Thanes
 zone: Dun Morogh
 levels: 13–20
+faction: alliance
 sections:
 - title: {en: 1 · Before the run (13+), it: 1 · Prima della run (13+)}
   steps:
