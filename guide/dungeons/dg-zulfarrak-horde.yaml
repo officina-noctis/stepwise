@@ -1,0 +1,216 @@
+# dg-zulfarrak-horde: Zul'Farrak (Horde)
+# Format: guide/README.md
+
+title: Zul'Farrak
+zone: Tanaris
+levels: 44–54
+faction: horde
+sections:
+- title: {en: 1 · Before the run (44+), it: 1 · Prima della run (44+)}
+  steps:
+  - id: yzf001
+    k: A
+    loc: out
+    en: '**The Spider God** from Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), only if you did Apothecary Lydon''s venom sac chain in the Hinterlands'
+    it: '**The Spider God** dal Master Gadrin, a Sen''jin Village @(56.0,74.7|Durotar), solo se hai fatto la chain delle sacche di veleno dell''Apothecary Lydon nelle Hinterlands'
+  - id: yzf002
+    k: A
+    loc: out
+    en: '**Zum''rah''s Head** from Mazu''kon, in northern Mulgore @(32.5,20.7|Mulgore), if you pass through Mulgore'
+    it: '**Zum''rah''s Head** da Mazu''kon, nel nord di Mulgore @(32.5,20.7|Mulgore), se passi da Mulgore'
+  - id: yzf003
+    k: G
+    loc: out
+    en: 'for Gahz''rilla, someone in your group needs the Mallet of Zul''Farrak. If nobody has it, fly to Revantusk Village in the Hinterlands with your group'
+    it: 'per Gahz''rilla, a qualcuno del gruppo serve il Mallet of Zul''Farrak. Se nessuno ce l''ha, vola a Revantusk Village nelle Hinterlands con il gruppo'
+  - id: yzf004
+    k: D
+    loc: out
+    en: 'the Sacred Mallet, for Gahz''rilla: with a group, kill Qiaga the Keeper (elite 50) at the top of the Altar of Zul and loot it. Morta''gya the Keeper (elite 50) stands beside her: pull them together and kill Qiaga first. Skip this and the next two steps if someone in your Zul''Farrak group already has the Mallet of Zul''Farrak. @(48.6,68.2|The Hinterlands)'
+    it: 'il Sacred Mallet, per Gahz''rilla: con un gruppo, uccidi Qiaga the Keeper (elite 50) in cima all''Altar of Zul e prendilo dal suo corpo. Accanto a lei c''è Morta''gya the Keeper (elite 50): tirale insieme e uccidi prima Qiaga. Salta questo step e i due successivi se qualcuno nel tuo gruppo per Zul''Farrak ha già il Mallet of Zul''Farrak. @(48.6,68.2|The Hinterlands)'
+  - id: yzf005
+    k: G
+    loc: out
+    en: 'with the same group, east to Jintha''Alor and up its terraces to the altar at the top, in front of the cave. From the middle terraces up the Vilebranch trolls are elites (47–51) in groups of two or three, with wolves: clear the ramps as you climb. @(59.6,77.8|The Hinterlands)'
+    it: 'con lo stesso gruppo, a est fino a Jintha''Alor e su per le sue terrazze fino all''altare in cima, davanti alla grotta. Dalle terrazze di mezzo in su i troll Vilebranch sono elite (47–51) in gruppi di due o tre, con dei lupi: ripulisci le rampe mentre sali. @(59.6,77.8|The Hinterlands)'
+  - id: yzf006
+    k: D
+    loc: out
+    en: 'kill Vile Priestess Hexx (elite 51) and the Aman''zasi Guards at the altar, then use the Sacred Mallet beside it: after a short channel it becomes the Mallet of Zul''Farrak. @(59.6,77.8|The Hinterlands)'
+    it: 'uccidi Vile Priestess Hexx (elite 51) e gli Aman''zasi Guard all''altare, poi usa il Sacred Mallet accanto all''altare: dopo una breve canalizzazione diventa il Mallet of Zul''Farrak. @(59.6,77.8|The Hinterlands)'
+  - id: yzf007
+    k: G
+    loc: out
+    en: fly from Revantusk Village to Orgrimmar
+    it: vola da Revantusk Village a Orgrimmar
+- title: {en: 2 · Dustwallow Marsh and Tanaris, it: 2 · Dustwallow Marsh e Tanaris}
+  steps:
+  - id: yzf008
+    k: G
+    loc: out
+    en: fly from Orgrimmar to Brackenwall Village and ride south to the Quagmire
+    it: vola da Orgrimmar a Brackenwall Village e cavalca a sud fino al Quagmire
+  - id: yzf009
+    k: A
+    loc: out
+    en: '**Tiara of the Deep** from Tabetha, in her hut in the Quagmire @(46.1,57.1|Dustwallow Marsh)'
+    it: '**Tiara of the Deep** da Tabetha, nella sua capanna nel Quagmire @(46.1,57.1|Dustwallow Marsh)'
+  - id: yzf010
+    k: G
+    loc: out
+    en: back to Brackenwall Village and fly to Gadgetzan
+    it: torna a Brackenwall Village e vola a Gadgetzan
+  - id: yzf011
+    k: A
+    loc: out
+    en: '**Divino-matic Rod** from Chief Engineer Bilgewhizzle, by the water tower @(52.5,28.5|Tanaris)'
+    it: '**Divino-matic Rod** dal Chief Engineer Bilgewhizzle, vicino alla torre dell''acqua @(52.5,28.5|Tanaris)'
+  - id: yzf012
+    k: A
+    loc: out
+    en: '**Troll Temper** from Trenton Lighthammer @(51.4,28.7|Tanaris)'
+    it: '**Troll Temper** da Trenton Lighthammer @(51.4,28.7|Tanaris)'
+  - id: yzf013
+    k: A
+    loc: out
+    en: '**Scarab Shells** from Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Scarab Shells** da Tran''rek @(51.6,26.8|Tanaris)'
+  - id: yzf014
+    k: G
+    loc: out
+    en: ride east to Steamwheedle Port
+    it: vai a est fino a Steamwheedle Port
+  - id: yzf015
+    k: A
+    loc: out
+    en: '**Screecher Spirits** from Yeh''kinya @(67.0,22.4|Tanaris)'
+    it: '**Screecher Spirits** da Yeh''kinya @(67.0,22.4|Tanaris)'
+- title: {en: 3 · Feralas and back, it: 3 · Feralas e ritorno}
+  steps:
+  - id: yzf016
+    k: G
+    loc: out
+    en: fly from Gadgetzan to Camp Mojache and ride west into central Feralas
+    it: vola da Gadgetzan a Camp Mojache e cavalca a ovest nel centro di Feralas
+  - id: yzf017
+    k: D
+    loc: out
+    en: '**Screecher Spirits**: kill a Vale Screecher or Rogue Vale Screecher, use Yeh''kinya''s Bramble on the corpse and talk to the spirit. Three times. @(57.6,59.4|Feralas) and @(47.9,55.7|Feralas)'
+    it: '**Screecher Spirits**: uccidi un Vale Screecher o un Rogue Vale Screecher, usa lo Yeh''kinya''s Bramble sul corpo e parla con lo spirito. Tre volte. @(57.6,59.4|Feralas) e @(47.9,55.7|Feralas)'
+  - id: yzf018
+    k: G
+    loc: out
+    en: fly from Camp Mojache to Gadgetzan and ride to Steamwheedle Port
+    it: vola da Camp Mojache a Gadgetzan e cavalca fino a Steamwheedle Port
+  - id: yzf019
+    k: T
+    loc: out
+    en: '**Screecher Spirits** to Yeh''kinya @(67.0,22.4|Tanaris)'
+    it: '**Screecher Spirits** a Yeh''kinya @(67.0,22.4|Tanaris)'
+  - id: yzf020
+    k: A
+    loc: out
+    en: '**The Prophecy of Mosh''aru** from Yeh''kinya'
+    it: '**The Prophecy of Mosh''aru** da Yeh''kinya'
+  - id: yzf021
+    k: G
+    loc: out
+    en: north from Gadgetzan into Thousand Needles, to the Shimmering Flats
+    it: a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats
+  - id: yzf022
+    k: A
+    loc: out
+    en: '**Gahz''rilla** from Wizzle Brassbolts @(78.1,77.1|Thousand Needles), if you or someone in your group has the Mallet of Zul''Farrak'
+    it: '**Gahz''rilla** da Wizzle Brassbolts @(78.1,77.1|Thousand Needles), se tu o qualcuno del gruppo ha il Mallet of Zul''Farrak'
+  - id: yzf023
+    k: G
+    loc: out
+    en: back to Tanaris and north-west to the Zul'Farrak gate, north of the Sandsorrow Watch pool @(38.7,20.1|Tanaris)
+    it: torna a Tanaris e vai a nord-ovest fino al cancello di Zul'Farrak, a nord della pozza di Sandsorrow Watch @(38.7,20.1|Tanaris)
+- title: {en: 4 · Inside, it: 4 · Dentro}
+  steps:
+  - id: yzf024
+    k: D
+    loc: in
+    en: '**Scarab Shells**: 5 Uncracked Scarab Shells from the scarabs all through the city'
+    it: '**Scarab Shells**: 5 Uncracked Scarab Shell dagli scarabei in tutta la città'
+  - id: yzf025
+    k: D
+    loc: in
+    en: '**Troll Temper**: 20 Troll Temper from the elite trolls'
+    it: '**Troll Temper**: 20 Troll Temper dai troll elite'
+  - id: yzf026
+    k: D
+    loc: in
+    en: '**The Prophecy of Mosh''aru**: the First Mosh''aru Tablet from Theka the Martyr'
+    it: '**The Prophecy of Mosh''aru**: la First Mosh''aru Tablet da Theka the Martyr'
+  - id: yzf027
+    k: D
+    loc: in
+    en: '**Tiara of the Deep** and **The Prophecy of Mosh''aru**: the Tiara and the Second Mosh''aru Tablet from Hydromancer Velratha, at the sacred pool'
+    it: '**Tiara of the Deep** e **The Prophecy of Mosh''aru**: la Tiara e la Second Mosh''aru Tablet dall''Hydromancer Velratha, alla pozza sacra'
+  - id: yzf028
+    k: D
+    loc: in
+    en: '**Gahz''rilla**: clear the trolls around the sacred pool, then whoever carries the Mallet of Zul''Farrak clicks the gong beside the pool to summon him. Take Gahz''rilla''s Electrified Scale: it drops for everyone on the quest.'
+    it: '**Gahz''rilla**: ripulisci i troll intorno alla pozza sacra, poi chi ha il Mallet of Zul''Farrak clicca il gong accanto alla pozza per evocarlo. Prendi la Gahz''rilla''s Electrified Scale: cade per tutti quelli che hanno la quest.'
+  - id: yzf029
+    k: D
+    loc: in
+    en: '**The Spider God**: read the Tablet of Theka, near Theka the Martyr, to learn the spider god''s name'
+    it: '**The Spider God**: leggi la Tablet of Theka, vicino a Theka the Martyr, per scoprire il nome del dio ragno'
+  - id: yzf030
+    k: D
+    loc: in
+    en: '**Zum''rah''s Head**: Zum''rah''s Head from Witch Doctor Zum''rah, in the graveyard'
+    it: '**Zum''rah''s Head**: la testa di Zum''rah dal Witch Doctor Zum''rah, nel cimitero'
+  - id: yzf031
+    k: D
+    loc: in
+    en: '**Divino-matic Rod**: free Sergeant Bly and his crew, survive the stairs event, then take the Rod from Bly'
+    it: '**Divino-matic Rod**: libera il Sergeant Bly e la sua squadra, sopravvivi all''evento delle scale, poi prendi la Rod da Bly'
+- title: {en: 5 · After the run, it: 5 · Dopo la run}
+  steps:
+  - id: yzf032
+    k: T
+    loc: out
+    en: '**Divino-matic Rod** to Chief Engineer Bilgewhizzle @(52.5,28.5|Tanaris)'
+    it: '**Divino-matic Rod** al Chief Engineer Bilgewhizzle @(52.5,28.5|Tanaris)'
+  - id: yzf033
+    k: T
+    loc: out
+    en: '**Troll Temper** to Trenton Lighthammer @(51.4,28.7|Tanaris)'
+    it: '**Troll Temper** a Trenton Lighthammer @(51.4,28.7|Tanaris)'
+  - id: yzf034
+    k: T
+    loc: out
+    en: '**Scarab Shells** to Tran''rek @(51.6,26.8|Tanaris)'
+    it: '**Scarab Shells** a Tran''rek @(51.6,26.8|Tanaris)'
+  - id: yzf035
+    k: T
+    loc: out
+    en: '**The Prophecy of Mosh''aru** to Yeh''kinya, in Steamwheedle Port @(67.0,22.4|Tanaris)'
+    it: '**The Prophecy of Mosh''aru** a Yeh''kinya, a Steamwheedle Port @(67.0,22.4|Tanaris)'
+  - k: N
+    en: 'Yeh''kinya then offers The Ancient Egg, which leads to the Sunken Temple: take it if you plan that dungeon.'
+    it: 'Yeh''kinya poi offre The Ancient Egg, che porta al Sunken Temple: prendila se pensi di fare quel dungeon.'
+  - id: yzf036
+    k: T
+    loc: out
+    en: '**Gahz''rilla** to Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+    it: '**Gahz''rilla** a Wizzle Brassbolts @(78.1,77.1|Thousand Needles)'
+  - id: yzf037
+    k: T
+    loc: out
+    en: '**Tiara of the Deep** to Tabetha @(46.1,57.1|Dustwallow Marsh), on your next trip through Dustwallow Marsh'
+    it: '**Tiara of the Deep** a Tabetha @(46.1,57.1|Dustwallow Marsh), al prossimo passaggio da Dustwallow Marsh'
+  - id: yzf038
+    k: T
+    loc: out
+    en: '**The Spider God** to Master Gadrin @(56.0,74.7|Durotar), on your next trip to Orgrimmar'
+    it: '**The Spider God** al Master Gadrin @(56.0,74.7|Durotar), al prossimo viaggio a Orgrimmar'
+  - id: yzf039
+    k: T
+    loc: out
+    en: '**Zum''rah''s Head** to Mazu''kon @(32.5,20.7|Mulgore), on your next trip to Mulgore'
+    it: '**Zum''rah''s Head** a Mazu''kon @(32.5,20.7|Mulgore), al prossimo viaggio a Mulgore'
