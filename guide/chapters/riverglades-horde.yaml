@@ -41,6 +41,10 @@ sections:
     k: D
     en: 'only if you plan to run Krol''dok Stronghold at 45: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Thunder Bluff. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them.'
     it: 'solo se pensi di fare Krol''dok Stronghold al 45: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Thunder Bluff. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende.'
+  - id: rh092
+    k: D
+    en: 'buy 10 Heavy Weightstones at the Auction House too: Hamur in Bolder''ok wants them for Step Two: More Rock (2,450 XP), and only blacksmiths make them. Look also for 10 Briny Seafood Stew, for Jasper''s Not My Circus in Powderfuse Port.'
+    it: 'compra anche 10 Heavy Weightstone alla Auction House: Hamur a Bolder''ok le vuole per Step Two: More Rock (2.450 XP), e le creano solo i fabbri. Cerca anche 10 Briny Seafood Stew, per Not My Circus di Jasper a Powderfuse Port.'
   - id: rh008
     k: G
     en: 'fly to Freewind Post from Tal @(47.0,49.8|Thunder Bluff)'
@@ -83,6 +87,10 @@ sections:
     k: D
     en: 'learn the Rog''mar flight path from Grakna @(59.6,45.1)'
     it: 'impara il flight path di Rog''mar da Grakna @(59.6,45.1)'
+  - id: rh093
+    k: T
+    en: '**Report to Rog''mar** to Krom''rosh, if you took it in Grom''gol'
+    it: '**Report to Rog''mar** a Krom''rosh, se l''hai presa a Grom''gol'
   - id: rh016
     k: T
     en: '**Frazzlespark''s Crate** to Krom''rosh @(59.4,45.6)'
@@ -99,6 +107,10 @@ sections:
     k: H
     en: 'set your hearthstone with Innkeeper Toka @(58.0,45.1)'
     it: 'imposta la pietra del ritorno da Innkeeper Toka @(58.0,45.1)'
+  - id: rh094
+    k: T
+    en: '**Finding Tan''jani** to Tan''jani @(58.1,45.3), if you took it in Hammerfall'
+    it: '**Finding Tan''jani** a Tan''jani @(58.1,45.3), se l''hai presa a Hammerfall'
   - id: rh020
     k: A
     en: '**Fetch ''n'' Fletch** from Tan''jani @(58.1,45.3)'
