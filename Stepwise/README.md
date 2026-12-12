@@ -21,7 +21,7 @@ The guide covers every race and class of both factions: 28 Alliance pairs and 28
 | Undead | Warrior, Paladin, Rogue, Priest, Mage, Warlock | Tirisfal Glades (1-13), then Silverpine Forest (13-16) |
 | Windshaper Skyborne | Warrior, Hunter, Rogue, Shaman, Druid | Zephras Isle (1-14) |
 
-After the starting zone the Alliance routes go on through Loch Modan, Westfall, Wetlands, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60. The Horde routes go through the Barrens, Hillsbrad, Ashenvale, Thousand Needles, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, also up to Silithus. Class and race steps only show for the characters they're written for. Each faction has its own dungeon prep guides, 26 for the Alliance and 24 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
+After the starting zone the Alliance routes go on through Loch Modan, Westfall, Wetlands, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60. The Horde routes go through the Barrens, Hillsbrad, Ashenvale, Thousand Needles, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, also up to Silithus. Class and race steps only show for the characters they're written for. Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
 
 A character that already has some levels when the addon is first installed starts at the
 chapter and section of its level (a level 7 dwarf: Dun Morogh, *Brewnall Village and Frostmane
