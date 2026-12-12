@@ -1,0 +1,118 @@
+# stranglethorn-horde: Stranglethorn Vale I
+# Format: guide/README.md
+
+title: Stranglethorn Vale I
+zone: Stranglethorn Vale
+levels: 31–32
+provisional: true
+sections:
+- title: {en: '1 · The zeppelin to Grom''gol (31)', it: '1 · Lo zeppelin per Grom''gol (31)'}
+  steps:
+  - id: sv001
+    k: G
+    en: 'out of the Undercity through the Ruins of Lordaeron, to the zeppelin tower @(60.7,58.9|Tirisfal Glades)'
+    it: 'esci da Undercity dalle Ruins of Lordaeron, fino alla torre degli zeppelin @(60.7,58.9|Tirisfal Glades)'
+  - id: sv002
+    k: G
+    en: 'take the zeppelin to Grom''gol from Hin Denburg''s platform @(61.8,59.2|Tirisfal Glades)'
+    it: 'prendi lo zeppelin per Grom''gol dalla piattaforma di Hin Denburg @(61.8,59.2|Tirisfal Glades)'
+  - id: sv003
+    k: D
+    en: 'learn the Grom''gol flight path from Thysta @(32.5,29.4)'
+    it: 'impara il flight path di Grom''gol da Thysta @(32.5,29.4)'
+  - k: N
+    en: 'Nimboya''s Hunt for Yenniku waits for the next visit: the Bloodscalp trolls are level 34 to 37.'
+    it: 'Hunt for Yenniku di Nimboya aspetta la prossima visita: i troll Bloodscalp sono di livello 34–37.'
+  - id: sv004
+    k: G
+    en: 'north along the road, then west down to Nesingwary''s Expedition at the river''s edge @(35.6,10.6)'
+    it: 'a nord lungo la strada, poi a ovest giù fino a Nesingwary''s Expedition, sulla riva del fiume @(35.6,10.6)'
+- title: 2 · Nesingwary's Expedition (31)
+  steps:
+  - id: sv005
+    k: A
+    en: '**Welcome to the Jungle** from Barnil Stonepot @(35.7,10.5)'
+    it: '**Welcome to the Jungle** da Barnil Stonepot @(35.7,10.5)'
+  - id: sv006
+    k: T
+    en: '**Welcome to the Jungle** to Hemet Nesingwary Jr. @(35.7,10.8)'
+    it: '**Welcome to the Jungle** a Hemet Nesingwary Jr. @(35.7,10.8)'
+  - id: sv007
+    k: A
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery**, from Ajeck Rouack, Sir S. J. Erlgadin and Hemet Nesingwary Jr. @(35.6,10.6)'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery**, da Ajeck Rouack, Sir S. J. Erlgadin e Hemet Nesingwary Jr. @(35.6,10.6)'
+  - id: sv008
+    k: D
+    en: '**Tiger Mastery**: 10 Young Stranglethorn Tigers, around and behind the camp @(35.5,11.6)'
+    it: '**Tiger Mastery**: 10 Young Stranglethorn Tiger, attorno e dietro il campo @(35.5,11.6)'
+  - id: sv009
+    k: D
+    en: '**Panther Mastery**: 10 Young Panthers, east along the road @(41.3,12.5)'
+    it: '**Panther Mastery**: 10 Young Panther, a est lungo la strada @(41.3,12.5)'
+  - id: sv010
+    k: T
+    en: '**Tiger Mastery** and **Panther Mastery**, to Ajeck Rouack and Sir S. J. Erlgadin @(35.6,10.6)'
+    it: '**Tiger Mastery** e **Panther Mastery**, ad Ajeck Rouack e Sir S. J. Erlgadin @(35.6,10.6)'
+  - id: sv011
+    k: A
+    en: 'the next **Tiger Mastery** and the next **Panther Mastery**'
+    it: 'la successiva **Tiger Mastery** e la successiva **Panther Mastery**'
+- title: {en: 3 · The western hills (32), it: 3 · Le colline a ovest (32)}
+  steps:
+  - id: sv012
+    k: D
+    en: '**Tiger Mastery**: 10 Stranglethorn Tigers on the hill to the west @(29.0,10.0)'
+    it: '**Tiger Mastery**: 10 Stranglethorn Tiger sulla collina a ovest @(29.0,10.0)'
+  - id: sv013
+    k: D
+    en: '**Panther Mastery**: 10 Panthers on the same hill @(28.0,12.0)'
+    it: '**Panther Mastery**: 10 Panther sulla stessa collina @(28.0,12.0)'
+  - id: sv014
+    k: D
+    en: '**Raptor Mastery**: 10 Stranglethorn Raptors on the hill to the south-west @(25.9,16.1)'
+    it: '**Raptor Mastery**: 10 Stranglethorn Raptor sulla collina a sud-ovest @(25.9,16.1)'
+  - k: N
+    en: 'Keep off the Bloodscalp ruins to the west: the trolls there are level 34 to 37.'
+    it: 'Stai lontano dalle rovine Bloodscalp a ovest: i troll lì sono di livello 34–37.'
+  - id: sv015
+    k: T
+    en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery** at Nesingwary''s Expedition @(35.6,10.6)'
+    it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery** a Nesingwary''s Expedition @(35.6,10.6)'
+  - id: sv016
+    k: A
+    en: 'the next **Tiger Mastery**, the next **Panther Mastery** and the next **Raptor Mastery**. Keep all three for the second visit.'
+    it: 'la successiva **Tiger Mastery**, la successiva **Panther Mastery** e la successiva **Raptor Mastery**. Tienile tutte e tre per la seconda visita.'
+- title: {en: 4 · Back to Orgrimmar (32), it: 4 · Ritorno a Orgrimmar (32)}
+  steps:
+  - id: sv017
+    k: G
+    en: 'back south along the road to Grom''gol @(32.5,29.4)'
+    it: 'torna a sud lungo la strada fino a Grom''gol @(32.5,29.4)'
+  - id: sv018
+    k: G
+    en: 'take the zeppelin to Orgrimmar from the Grom''gol tower, then get off at the tower in Durotar @(50.8,13.5|Durotar)'
+    it: 'prendi lo zeppelin per Orgrimmar dalla torre di Grom''gol, poi scendi alla torre di Durotar @(50.8,13.5|Durotar)'
+  - id: sv019
+    k: G
+    en: 'into Orgrimmar through the main gate'
+    it: 'entra a Orgrimmar dal cancello principale'
+  - id: sv020
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 32 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi del livello 32 dal trainer della tua classe a Orgrimmar'
+  - id: sv021
+    k: D
+    race: [tauren]
+    en: 'learn the Orgrimmar flight path from Doras, on top of the tower @(45.1,63.9|Orgrimmar)'
+    it: 'impara il flight path di Orgrimmar da Doras, in cima alla torre @(45.1,63.9|Orgrimmar)'
+  - id: sv022
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Doras'
+    it: 'vola a Thunder Bluff da Doras'
+  - id: sv023
+    k: TR
+    race: [tauren]
+    en: 'your level 32 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 32 dal trainer della tua classe a Thunder Bluff'
