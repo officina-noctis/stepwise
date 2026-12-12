@@ -203,6 +203,10 @@ sections:
     k: T
     en: '**Guile of the Raptor** to Tor''gan @(74.7,36.3)'
     it: '**Guile of the Raptor** a Tor''gan @(74.7,36.3)'
+  - id: hf047
+    k: A
+    en: '**Finding Tan''jani** from Tor''gan. Keep it: Tan''jani is in Rog''mar, in the Riverglades, at 40.'
+    it: '**Finding Tan''jani** da Tor''gan. Tienila: Tan''jani è a Rog''mar, nelle Riverglades, al 40.'
   - id: hf045
     k: T
     en: '**Call to Arms** to Drum Fel @(74.2,33.9)'
@@ -214,3 +218,54 @@ sections:
   - k: N
     en: 'Tor''gan''s and Drum Fel''s next quests are level 40: skip them for now.'
     it: 'Le missioni successive di Tor''gan e Drum Fel sono di livello 40: per ora saltale.'
+- title: {en: '7 · The Loch Modan dam and Thoradin''s Wall: the Cozy Sleeping Bag (39)', it: '7 · La diga di Loch Modan e Thoradin''s Wall: la Cozy Sleeping Bag (39)'}
+  steps:
+  - k: N
+    en: 'The last two steps of the chain take a long ride, about 30 minutes on foot, through the Wetlands and back. The bag then gives up to +3% XP for the rest of the climb.'
+    it: 'Gli ultimi due passi della chain richiedono una lunga cavalcata, circa 30 minuti a piedi, nelle Wetlands e ritorno. Poi il sacco dà fino a +3% di XP per il resto della salita.'
+  - id: hf048
+    k: G
+    en: 'south across Arathi to the Thandol Span, the great bridge into the Wetlands, and over it'
+    it: 'a sud attraverso Arathi fino al Thandol Span, il grande ponte verso le Wetlands, e attraversalo'
+  - id: hf049
+    k: G
+    en: 'south along the road through the Wetlands, east through Dun Algaz into Loch Modan, then north-east along the road to the northern end of Stonewrought Dam'
+    it: 'a sud lungo la strada attraverso le Wetlands, a est attraverso Dun Algaz fino a Loch Modan, poi a nord-est lungo la strada fino all''estremità nord della Stonewrought Dam'
+  - k: N
+    en: 'The Mountaineers (30) at Algaz Station and on the dam are Alliance guards: pass Algaz Station without stopping, and don''t linger on the dam.'
+    it: 'I Mountaineer (30) ad Algaz Station e sulla diga sono guardie dell''Alleanza: passa Algaz Station senza fermarti, e non restare sulla diga.'
+  - id: hf050
+    k: T
+    en: '**Wet Job** at the Carved Figurine, a small eagle on one of the three carved dwarven heads on the north side of the dam, facing the Wetlands: drop down onto the heads from the top of the dam. Players say it''s on the easternmost head and that map markers are a little off. @(49.4,12.9|Loch Modan)'
+    it: '**Wet Job** alla Carved Figurine, una piccola aquila su una delle tre teste di nano scolpite sul lato nord della diga, verso le Wetlands: scendi sulle teste dalla cima della diga. I giocatori dicono che è sulla testa più a est e che i segnalini della mappa sono un po'' spostati. @(49.4,12.9|Loch Modan)'
+  - id: hf051
+    k: A
+    en: '**Eagle''s Fist** from the same spot'
+    it: '**Eagle''s Fist** dallo stesso punto'
+  - id: hf052
+    k: G
+    en: 'back the way you came: west through Dun Algaz, north through the Wetlands and over the Thandol Span, then north-west across Arathi to the gate in Thoradin''s Wall, on the road to Tarren Mill'
+    it: 'torna da dove sei venuto: a ovest attraverso Dun Algaz, a nord attraverso le Wetlands e oltre il Thandol Span, poi a nord-ovest attraverso Arathi fino al cancello di Thoradin''s Wall, sulla strada per Tarren Mill'
+  - id: hf053
+    k: G
+    en: 'through the gate into Hillsbrad, turn left and follow Thoradin''s Wall south to a broken cart beside a damaged section. Use the cart to jump onto the wall. @(87.4,49.6|Hillsbrad Foothills)'
+    it: 'attraversa il cancello verso Hillsbrad, gira a sinistra e segui Thoradin''s Wall a sud fino a un carro rotto accanto a un tratto danneggiato. Usa il carro per saltare sul muro. @(87.4,49.6|Hillsbrad Foothills)'
+  - id: hf054
+    k: T
+    en: '**Eagle''s Fist** at the Messenger Bag: from the cart, climb into the wall, walk through the small room and look outside on the right, where the bag hangs'
+    it: '**Eagle''s Fist** alla Messenger Bag: dal carro, entra nel muro, attraversa la stanzetta e guarda fuori a destra, dove è appesa la borsa'
+  - id: hf055
+    k: A
+    en: '**This Must Be the Place** from the Messenger Bag'
+    it: '**This Must Be the Place** dalla Messenger Bag'
+  - id: hf056
+    k: T
+    en: '**This Must Be the Place** at the Hastily Rolled-Up Satchel, just below the Messenger Bag: you get the **Cozy Sleeping Bag**'
+    it: '**This Must Be the Place** all''Hastily Rolled-Up Satchel, subito sotto la Messenger Bag: ricevi la **Cozy Sleeping Bag**'
+  - k: N
+    en: 'From now on, lie in the bag for 3 minutes during the breaks you take anyway, and at the end of every session: up to +3% XP for an hour, and it counts as a rested area. You can''t use it while mounted.'
+    it: 'Da ora in poi, sdraiati nel sacco per 3 minuti nelle pause che fai comunque, e alla fine di ogni sessione: fino a +3% di XP per un''ora, e conta come area rested. Non puoi usarlo in sella.'
+  - id: hf057
+    k: G
+    en: 'north-west to Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'
+    it: 'a nord-ovest fino a Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'
