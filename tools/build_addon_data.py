@@ -754,10 +754,17 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
     for key in quests:
         by_slug.setdefault(key.split(":", 1)[-1], []).append(key)
 
+    def shared(a, b):
+        """Whether two keys can be the same character's: their races overlap."""
+        ra, rb = (key_races or {}).get(a), (key_races or {}).get(b)
+        return not ra or not rb or bool(set(ra) & set(rb))
+
     for key, q in quests.items():
         steps = key_steps.get(key, [])
         kc = (key_classes or {}).get(key)
         kr = (key_races or {}).get(key)
+        # the same title in another race's starting zone is another chain
+        mine = {qid for qid, k in used.items() if shared(k, key)}
         cands = [i for i in qdb.by_name.get(norm_name(q["title"]), []) if qdb.allowed(qdb.quests[i], kc, kr)]
         if q.get("id"):
             chosen, conf = q["id"], q.get("src") or "data"
@@ -771,7 +778,8 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
             step_coords = [(x, y, zone_maps.get(zz)) for cs in key_coords(steps) for (x, y, zz) in cs]
             # instances of the same title earlier in the route
             siblings = by_slug[key.split(":", 1)[-1]]
-            earlier = [quests[s].get("qid") for s in siblings[:siblings.index(key)] if quests[s].get("qid")]
+            earlier = [quests[s].get("qid") for s in siblings[:siblings.index(key)]
+                       if quests[s].get("qid") and shared(s, key)]
             scored = []
             for i in cands:
                 qq = qdb.quests[i]
@@ -793,11 +801,11 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
                     s += 2  # first instance: prefer the start of a same-name chain
                 if earlier and i in earlier:
                     s -= 10
-                if i in used:
+                if i in mine:
                     s -= 6
                 # same title, different chains ("Return to Chillwind Camp" after each cauldron):
                 # the one whose prerequisite the route has already met
-                if len(cands) > 1 and pre & set(used):
+                if len(cands) > 1 and pre & mine:
                     s += 3
                 scored.append((s, -i, i))
             scored.sort(reverse=True)
@@ -961,7 +969,7 @@ def main():
     open_instance = {}   # (slug, class filter, race filter) -> key of the latest instance
     key_classes = {}     # key -> classes whose steps name it (None: every class)
     key_races = {}       # key -> races whose steps name it (None: every race)
-    key_scope = {}       # key -> races of the factions of the chapters naming it (None: every race)
+    key_scope = {}       # key -> races the chapters naming it are for (None: every race)
     race_siblings = {}   # key -> race-split instances a step without a race filter also stands for
     turned_in = set()    # keys already turned in
     chapters_out = {}
@@ -1054,6 +1062,11 @@ def main():
         else:
             factions = set().union(*(route_factions.get(r, set()) for r in routes_of[cid]))
         scope = scope_of(factions)
+        # a chapter of the route is for the races that follow its routes
+        if not is_prep:
+            followers = {r for r, rt in race_route.items() if rt in routes_of[cid]}
+            if followers and followers != set(race_route) and (scope is None or followers < scope):
+                scope = followers
         # the route's quests are matched by faction: the same title is often a quest of each
         group = cid if is_prep else ("main" if "alliance" in factions or not factions else "main-" + "-".join(sorted(factions)))
 
