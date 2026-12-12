@@ -1765,6 +1765,53 @@ do
     realprint("ALL OK Silverpine")
 end
 
+-- The Barrens: every Horde route meets at the Crossroads
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local joined = true
+    for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
+        joined = joined and D.routes[r][#D.routes[r]] == "barrens-horde"
+    end
+    check(joined, "data: every Horde route goes on to the Barrens")
+    local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
+    login("Shaman", "SHAMAN", "Orc")
+    check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
+        "orc shaman: Far Watch Post and Swart's Call of Fire, not the Undead's or the Windshapers' steps")
+    login("Shaman", "SHAMAN", "Tauren")
+    check(v("cx025") and not v("cx024") and not v("cx004") and v("cx015"), "tauren shaman: Narm's Call of Fire and Journey to the Crossroads")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(v("cx001") and not v("cx045") and not v("cx072"), "undead warrior: Orgrimmar first, no Path of Defense, no Meats to Orgrimmar")
+    login("Shaman", "SHAMAN", "Skyborne")
+    check(v("cx050") and not v("cx026"), "windshaper shaman: Thrall in Orgrimmar, not the Durotar Call of Fire")
+    local function step_ids(ids)
+        local t = {}
+        for _, id in ipairs(ids) do
+            local k = FG.stepById[id] and FG.stepById[id].q and FG.stepById[id].q[1]
+            t[#t + 1] = k and D.quests[k] and D.quests[k].id or 0
+        end
+        return table.concat(t, ",")
+    end
+    check(step_ids({ "cx024", "cx025", "cx026", "cx060" }) == "2983,2984,1524,1527"
+        and step_ids({ "cx015", "cx066" }) == "854,98024",
+        "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Barrens")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
