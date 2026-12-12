@@ -3,7 +3,7 @@
 ## Notes: 1-60 leveling guide for WoW Forever: step list, waypoints and quests checked off on their own. Every Alliance race and class: Human, Dwarf, Gnome, Night Elf, High Order Skyborne.
 ## Author: robgazia
 # x-release-please-start-version
-## Version: 1.1.2
+## Version: 1.1.3
 # x-release-please-end
 ## SavedVariables: StepwiseDB
 ## SavedVariablesPerCharacter: StepwiseCharDB
