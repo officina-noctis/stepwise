@@ -48,9 +48,6 @@ sections:
     loc: out
     en: the next **The Restless Souls** from Egan
     it: la **The Restless Souls** successiva da Egan
-  - k: N
-    en: 'Nathanos Blightcaller''s Ramstein comes only after his whole chain, with two elite kills of level 60 and 61: skip it.'
-    it: 'Ramstein di Nathanos Blightcaller arriva solo dopo tutta la sua catena, con due elite di livello 60 e 61 da uccidere: saltala.'
 - title:
     en: 2 · Tirion's chain (only with a group, or on the Scholomance trip)
     it: 2 · La catena di Tirion (solo con un gruppo, o nel viaggio per Scholomance)
@@ -106,7 +103,55 @@ sections:
     loc: out
     en: 'north to Stratholme, at the north edge of the Eastern Plaguelands: the main gate for the living side, the service gate around the back for the undead side'
     it: 'a nord fino a Stratholme, al bordo nord delle Eastern Plaguelands: il cancello principale per il lato vivo, quello di servizio sul retro per il lato non morto'
-- title: {en: 3 · Main gate (living side), it: 3 · Cancello principale (lato vivo)}
+- title:
+    en: 3 · Nathanos's chain, for Ramstein (with a group)
+    it: 3 · La catena di Nathanos, per Ramstein (con un gruppo)
+    _flow: false
+  steps:
+  - k: N
+    en: 'Ramstein needs Un-Life''s Little Annoyances and The Ranger Lord''s Behest from the route, To Kill With Purpose, then two elite kills: Duskwing and Borelgore.'
+    it: 'Ramstein richiede Un-Life''s Little Annoyances e The Ranger Lord''s Behest dal percorso, To Kill With Purpose, poi due elite da uccidere: Duskwing e Borelgore.'
+  - id: ysr044
+    k: A
+    loc: out
+    en: '**To Kill With Purpose** from Nathanos Blightcaller, at the Marris Stead @(22.2,63.5|Eastern Plaguelands)'
+    it: '**To Kill With Purpose** da Nathanos Blightcaller, alla Marris Stead @(22.2,63.5|Eastern Plaguelands)'
+  - id: ysr045
+    k: D
+    loc: out
+    en: '**To Kill With Purpose**: 7 Living Rot from the Scourge of Corin''s Crossing @(52.5,57.5|Eastern Plaguelands), then grind them into Coagulated Rot with the Mortar and Pestle. The rot lasts 10 minutes from when you loot it: kill several mobs first, then loot them together.'
+    it: '**To Kill With Purpose**: 7 Living Rot dagli Scourge di Corin''s Crossing @(52.5,57.5|Eastern Plaguelands), poi macinali in Coagulated Rot con il Mortar and Pestle. Il rot dura 10 minuti da quando lo raccogli: uccidi prima diversi mob, poi raccoglili tutti insieme.'
+  - id: ysr046
+    k: T
+    loc: out
+    en: '**To Kill With Purpose** to Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+    it: '**To Kill With Purpose** a Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+  - id: ysr047
+    k: A
+    loc: out
+    en: '**Duskwing, Oh How I Hate Thee...** and **The Corpulent One** from Nathanos Blightcaller'
+    it: '**Duskwing, Oh How I Hate Thee...** e **The Corpulent One** da Nathanos Blightcaller'
+  - id: ysr048
+    k: D
+    loc: out
+    en: '**Duskwing, Oh How I Hate Thee...**: kill Duskwing, a bat that roams north of the Marris Stead, for the Patch of Duskwing''s Fur @(26.1,59.0|Eastern Plaguelands)'
+    it: '**Duskwing, Oh How I Hate Thee...**: uccidi Duskwing, un pipistrello che gira a nord della Marris Stead, per la Patch of Duskwing''s Fur @(26.1,59.0|Eastern Plaguelands)'
+  - id: ysr049
+    k: D
+    loc: out
+    en: '**The Corpulent One**: kill Borelgore, an elite abomination in the northern wastes @(47.7,24.9|Eastern Plaguelands)'
+    it: '**The Corpulent One**: uccidi Borelgore, un abominio elite nelle terre desolate del nord @(47.7,24.9|Eastern Plaguelands)'
+  - id: ysr050
+    k: T
+    loc: out
+    en: '**Duskwing, Oh How I Hate Thee...** and **The Corpulent One** to Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+    it: '**Duskwing, Oh How I Hate Thee...** e **The Corpulent One** a Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+  - id: ysr051
+    k: A
+    loc: out
+    en: '**Ramstein** from Nathanos Blightcaller'
+    it: '**Ramstein** da Nathanos Blightcaller'
+- title: {en: 4 · Main gate (living side), it: 4 · Cancello principale (lato vivo)}
   steps:
   - id: ysr019
     k: D
@@ -146,7 +191,7 @@ sections:
   - k: N
     en: Leave Grand Crusader Dathrophan alive on this run. His Balnazzar head only starts The Truth Comes Crashing Down once The Archivist is handed in, so kill him on a later living-side run.
     it: In questa run lascia vivo il Grand Crusader Dathrophan. La testa di Balnazzar avvia The Truth Comes Crashing Down solo dopo la consegna di The Archivist, quindi uccidilo in una run successiva del lato vivo.
-- title: {en: 4 · Between the two runs, it: 4 · Tra le due run}
+- title: {en: 5 · Between the two runs, it: 5 · Tra le due run}
   steps:
   - id: ysr033
     k: T
@@ -178,7 +223,7 @@ sections:
     loc: out
     en: back north to Stratholme, round the back to the service gate
     it: di nuovo a nord a Stratholme, sul retro fino al cancello di servizio
-- title: {en: 5 · Service gate (undead side), it: 5 · Cancello di servizio (lato non morto)}
+- title: {en: 6 · Service gate (undead side), it: 6 · Cancello di servizio (lato non morto)}
   steps:
   - id: ysr027
     k: T
@@ -195,12 +240,17 @@ sections:
     loc: in
     en: '**The Active Agent**: the Scourge Data box, in one of the three ziggurats'
     it: '**The Active Agent**: la cassetta Scourge Data, in uno dei tre ziggurat'
+  - id: ysr052
+    k: D
+    loc: in
+    en: '**Ramstein**: kill Ramstein the Gorger, the abomination after the ziggurats, before Baron Rivendare, and take his head'
+    it: '**Ramstein**: uccidi Ramstein the Gorger, l''abominio dopo gli ziggurat, prima del Baron Rivendare, e prendi la sua testa'
   - id: ysr039
     k: T
     loc: in
     en: '**Aurius'' Reckoning** to Aurius, after Rivendare'
     it: '**Aurius'' Reckoning** ad Aurius, dopo Rivendare'
-- title: {en: 6 · After the runs, it: 6 · Dopo le run}
+- title: {en: 7 · After the runs, it: 7 · Dopo le run}
   steps:
   - id: ysr042
     k: T
@@ -217,7 +267,12 @@ sections:
     loc: out
     en: '**Of Love and Family** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
     it: '**Of Love and Family** a Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
-- title: {en: '7 · Later runs: the Duke''s chain', it: '7 · Run successive: la catena del Duke'}
+  - id: ysr053
+    k: T
+    loc: out
+    en: '**Ramstein** to Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+    it: '**Ramstein** a Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
+- title: {en: '8 · Later runs: the Duke''s chain', it: '8 · Run successive: la catena del Duke'}
   steps:
   - id: ysr026
     k: A
