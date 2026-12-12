@@ -1781,11 +1781,11 @@ do
     local joined = true
     for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
         local n = #D.routes[r]
-        joined = joined and D.routes[r][n - 4] == "barrens-horde" and D.routes[r][n - 3] == "barrens-horde-2"
-            and D.routes[r][n - 2] == "hillsbrad-horde" and D.routes[r][n - 1] == "barrens-horde-3"
-            and D.routes[r][n] == "stonetalon-horde"
+        joined = joined and D.routes[r][n - 5] == "barrens-horde" and D.routes[r][n - 4] == "barrens-horde-2"
+            and D.routes[r][n - 3] == "hillsbrad-horde" and D.routes[r][n - 2] == "barrens-horde-3"
+            and D.routes[r][n - 1] == "stonetalon-horde" and D.routes[r][n] == "ashenvale-horde"
     end
-    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens and Stonetalon again")
+    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again and Ashenvale")
     local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
     login("Shaman", "SHAMAN", "Orc")
     check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
@@ -1794,6 +1794,7 @@ do
         "orc shaman: Zor Lonetree's Spirits of Stonetalon and Renferrel's letter, not Magatha's chain")
     check(v("sb007") and not v("sb001") and not v("sm015") and v("sm051"),
         "orc shaman: no Thunder Bluff trips or Zamah's sky port, level 26 training in Orgrimmar")
+    check(v("ah001") and not v("ah002"), "orc shaman: flies from Orgrimmar to the Crossroads for Ashenvale")
     login("Shaman", "SHAMAN", "Tauren")
     check(v("cx025") and not v("cx024") and not v("cx004") and v("cx015"), "tauren shaman: Narm's Call of Fire and Journey to the Crossroads")
     check(v("st041") and not v("st001") and v("hh013") and v("hh025") and not v("hh001"),
@@ -1817,7 +1818,8 @@ do
         and step_ids({ "st046", "st047", "st043", "st027" }) == "821,822,1094,1483"
         and step_ids({ "st068", "st069", "st070", "hh013" }) == "1064,1064,1065,1065"
         and step_ids({ "hh032", "hh033", "hh044", "hh045" }) == "501,502,496,499"
-        and step_ids({ "st089", "sb040", "sb027", "sb028" }) == "868,868,846,849"
+        and step_ids({ "st088", "sb040", "sb027", "sb028" }) == "868,868,846,849"
+        and step_ids({ "ah005", "ah006", "ah027", "ah046", "ah057" }) == "6383,6383,6562,824,824"
         and step_ids({ "sm012", "sm013", "sm020", "sm008" }) == "1090,1092,6421,1095",
         "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
