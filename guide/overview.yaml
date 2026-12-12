@@ -20,13 +20,15 @@ pages:
       it: '**Quanto è affidabile?** La beta si fermava al livello 30. Fino al 30 il percorso si basa su route testate in beta. Dal 30 al 40 i capitoli seguono il classico percorso veloce per quei livelli, adattato all''XP delle quest, alle navi e ai dungeon nuovi di Forever, e controllato dopo il lancio con i dati delle quest di Forever: restano segnati come provvisori finché non li abbiamo giocati. **Dal 40 al 60** (dalle Riverglades a Silithus) l''ordine viene dal percorso Polestar, costruito dalle registrazioni dei giocatori, e ogni prerequisito è controllato con i dati delle quest di Forever.'
 - title: {en: 'Dungeons: only when they pay off', it: 'Dungeon: solo quando conviene'}
   blocks:
-  - text:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    text:
       en: 'The goal is level 60 in the least time, so a dungeon is on the route only when its quests are worth more than the questing you would do in the same time. In Forever that usually means a dungeon close to where you already are, with most of its quests nearby. Each dungeon chapter tells you when to skip it: if the group doesn''t come together in about 10 minutes, keep questing.'
       it: 'L''obiettivo è il 60 nel minor tempo possibile, quindi un dungeon entra nel percorso solo se le sue quest rendono più del questing che faresti nello stesso tempo. In Forever questo vuol dire di solito un dungeon vicino a dove sei già, con quasi tutte le quest a portata di mano. Ogni capitolo con un dungeon ti dice quando saltarlo: se il gruppo non si forma in circa 10 minuti, continua a fare quest.'
   - text:
       en: '**If you are behind the chapter levels**, don''t skip the optional dungeons: their quests are the fastest way to catch up, and with a group the run often takes less time than the questing it replaces.'
       it: '**Se sei indietro rispetto ai livelli dei capitoli**, non saltare i dungeon opzionali: le loro quest sono il modo più rapido per recuperare, e con un gruppo la run spesso dura meno del questing che sostituisce.'
-  - table:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    table:
       head: [Dungeon, {en: 'On the route?', it: 'Nel percorso?'}, {en: Why, it: Perché}]
       rows:
       - [Hall of Thanes, {en: 'Yes', it: Sì}, {en: 'Under Ironforge, five quests in one run', it: 'Sotto Ironforge, cinque quest in una run'}]
@@ -49,6 +51,38 @@ pages:
       - [Blackfathom Deeps, 'No', {en: Two boat trips and two Darnassus visits for one dungeon, it: Due viaggi in nave e due visite a Darnassus per un solo dungeon}]
       - [Gnomeregan, 'No', {en: 'Long run, quests spread around Ironforge and Dun Morogh', it: 'Run lunga, quest sparse tra Ironforge e Dun Morogh'}]
       - ['Scarlet Monastery, Razorfen Kraul, Razorfen Downs', 'No', {en: Far from the route in this level range, it: Lontani dal percorso a questi livelli}]
+  - race: [orc, troll, tauren, undead, windshaper]
+    text:
+      en: 'The Horde route has no dungeon runs of its own: every dungeon is a prep guide, opened from the skull button. Each guide takes all of the dungeon''s quests, so the run gives as much XP as it can. The menu shows how much quest XP each one still gives at your level.'
+      it: 'Il percorso dell''Orda non ha run di dungeon proprie: ogni dungeon è una guida di preparazione, che si apre dal pulsante con il teschio. Ogni guida prende tutte le quest del dungeon, così la run rende tutta l''XP possibile. Il menu mostra quanta XP di quest dà ancora ognuna al tuo livello.'
+  - race: [orc, troll, tauren, undead, windshaper]
+    table:
+      head: [Dungeon, {en: Levels, it: Livelli}, {en: Zone, it: Zona}]
+      rows:
+      - ['Ragefire Chasm', '13–18', 'Orgrimmar']
+      - ['Ruins of Lordaeron', '15–22', 'Tirisfal Glades']
+      - ['Wailing Caverns', '15–24', 'The Barrens']
+      - ['Shadowfang Keep', '18–25', 'Silverpine Forest']
+      - ['Blackfathom Deeps', '24–32', 'Ashenvale']
+      - ['City of Dalaran', '30–35', 'Alterac Mountains']
+      - ['Razorfen Kraul', '29–38', 'The Barrens']
+      - ['Gnomeregan', '29–38', 'Dun Morogh']
+      - ['Scarlet Monastery', '30–46', 'Tirisfal Glades']
+      - ['The Drowned City', '35–42', 'Stranglethorn Vale']
+      - ['Razorfen Downs', '37–46', 'The Barrens']
+      - ['Krol''dok Stronghold', '40–47', 'The Riverglades']
+      - ['Uldaman', '41–51', 'Badlands']
+      - ['Zul''Farrak', '44–54', 'Tanaris']
+      - ['Maraudon', '46–55', 'Desolace']
+      - ['Alcaz Island Prison', '48–55', 'Dustwallow Marsh']
+      - ['Sunken Temple', '50–60', 'Swamp of Sorrows']
+      - ['Blackrock Depths', '52–60', 'Burning Steppes']
+      - ['Dire Maul', '54–60', 'Feralas']
+      - ['Lower Blackrock Spire', '55–60', 'Burning Steppes']
+      - ['Blackmaw Hold', '55–60', 'Azshara']
+      - ['The Shaper''s Terrace', '58–60', 'Un''Goro Crater']
+      - ['Stratholme', '58–60', 'Eastern Plaguelands']
+      - ['Scholomance', '58–60', 'Western Plaguelands']
 - title: {en: XP bonuses, it: Bonus di XP}
   blocks:
   - list:
