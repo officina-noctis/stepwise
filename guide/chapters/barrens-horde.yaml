@@ -928,65 +928,73 @@ sections:
     en: '**The Escape** to Sputtervalve @(63.0,37.2)'
     it: '**The Escape** a Sputtervalve @(63.0,37.2)'
   - id: cx190
+    k: A
+    en: '**Ziz Fizziks** from Sputtervalve: Ziz is in Stonetalon, keep it for the next chapter'
+    it: '**Ziz Fizziks** da Sputtervalve: Ziz è a Stonetalon, tienila per il prossimo capitolo'
+  - id: cx191
+    k: A
+    en: '**Deepmoss Spider Eggs** from Mebok Mizzyrix: the eggs are in Stonetalon too @(62.4,37.6)'
+    it: '**Deepmoss Spider Eggs** da Mebok Mizzyrix: anche le uova sono a Stonetalon @(62.4,37.6)'
+  - id: cx192
     k: G
     en: 'west into the plains, to the Stagnant Oasis @(55.6,42.8)'
     it: 'a ovest nelle pianure, fino alla Stagnant Oasis @(55.6,42.8)'
-  - id: cx191
+  - id: cx193
     k: D
     en: '**The Stagnant Oasis**: find the Bubbling Fissure, under the water of the oasis @(55.6,42.8)'
     it: '**The Stagnant Oasis**: trova il Bubbling Fissure, sott''acqua nell''oasi @(55.6,42.8)'
-  - id: cx192
+  - id: cx194
     k: D
     en: '**Verog the Dervish**: kill the Kolkar around the oasis until Verog comes out, then take his head @(53.1,41.7)'
     it: '**Verog the Dervish**: uccidi i Kolkar intorno all''oasi finché esce Verog, poi prendi la sua testa @(53.1,41.7)'
-  - id: cx193
+  - id: cx195
     k: D
     en: '**Centaur Bracers**: finish the 15 bracers on the same Kolkar @(53.5,42.6)'
     it: '**Centaur Bracers**: completa i 15 bracciali sugli stessi Kolkar @(53.5,42.6)'
-  - id: cx194
+  - id: cx196
     k: D
     en: '**The Angry Scytheclaws**: kill Sunscale Scytheclaws, then use their feathers on the blue, red and yellow nests @(52.5,46.3)'
     it: '**The Angry Scytheclaws**: uccidi i Sunscale Scytheclaw, poi usa le loro piume sui nidi blu, rosso e giallo @(52.5,46.3)'
-  - id: cx195
+  - id: cx197
     k: D
     en: '**Raptor Horns**: 5 Intact Raptor Horns from the same Scytheclaws'
     it: '**Raptor Horns**: 5 Intact Raptor Horn dagli stessi Scytheclaw'
   - k: N
     en: 'The Scytheclaws Thrash and hit hard: fight one at a time, at full health.'
     it: 'Gli Scytheclaw usano Thrash e colpiscono forte: combattili uno alla volta, con la vita piena.'
-  - id: cx196
+  - id: cx198
     k: D
     en: '**Lost in Battle**: find Mankrik''s wife, the Beaten Corpse at the small outpost south-west @(49.3,50.3)'
     it: '**Lost in Battle**: trova la moglie di Mankrik, il Beaten Corpse al piccolo avamposto a sud-ovest @(49.3,50.3)'
-  - id: cx197
+  - id: cx199
     k: D
     en: '**Chen''s Empty Keg**: a Thunder Lizard Horn from the Stormsnouts south of the outpost @(46.8,51.8)'
     it: '**Chen''s Empty Keg**: un Thunder Lizard Horn dagli Stormsnout a sud dell''avamposto @(46.8,51.8)'
-  - id: cx198
+  - id: cx200
     k: G
     en: 'south along the road to Camp Taurajo @(44.9,59.0)'
     it: 'a sud lungo la strada fino a Camp Taurajo @(44.9,59.0)'
-  - id: cx199
+  - id: cx201
     k: D
     en: 'learn the Camp Taurajo flight path from Omusa Thunderhorn @(44.5,59.1)'
     it: 'impara il flight path di Camp Taurajo da Omusa Thunderhorn @(44.5,59.1)'
-  - id: cx200
+  - id: cx202
     k: G
     en: 'fly to the Crossroads'
     it: 'vola alle Crossroads'
-  - id: cx201
+  - id: cx203
     k: T
     en: '**Lost in Battle** to Mankrik @(52.0,31.6)'
     it: '**Lost in Battle** a Mankrik @(52.0,31.6)'
-  - id: cx202
+  - id: cx204
     k: T
     en: '**The Stagnant Oasis** to Tonga Runetotem @(52.3,31.9)'
     it: '**The Stagnant Oasis** a Tonga Runetotem @(52.3,31.9)'
-  - id: cx203
+  - id: cx205
     k: T
     en: '**The Angry Scytheclaws** to Sergra Darkthorn @(52.2,31.0)'
     it: '**The Angry Scytheclaws** a Sergra Darkthorn @(52.2,31.0)'
-  - id: cx204
+  - id: cx206
     k: T
     en: '**Centaur Bracers** and **Verog the Dervish** to Regthar Deathgate, west along the road @(45.3,28.4)'
     it: '**Centaur Bracers** e **Verog the Dervish** a Regthar Deathgate, a ovest lungo la strada @(45.3,28.4)'
@@ -998,54 +1006,54 @@ sections:
     it: 'Tieni Chen''s Empty Keg e Raptor Horns per la prossima visita a Ratchet.'
 - title: {en: 9 · Orgrimmar or Thunder Bluff (18), it: 9 · Orgrimmar o Thunder Bluff (18)}
   steps:
-  - id: cx205
+  - id: cx207
     k: G
     race: [orc, troll, windshaper, undead]
     en: 'fly to Orgrimmar from Devrak @(51.5,30.3)'
     it: 'vola a Orgrimmar da Devrak @(51.5,30.3)'
-  - id: cx206
+  - id: cx208
     k: T
     race: [orc, troll, windshaper, undead]
     en: '**Rilli Greasygob** to Rilli Greasygob, in the Valley of Honor @(76.5,24.4|Orgrimmar)'
     it: '**Rilli Greasygob** a Rilli Greasygob, nella Valley of Honor @(76.5,24.4|Orgrimmar)'
-  - id: cx207
+  - id: cx209
     k: TR
     race: [orc, troll, windshaper, undead]
     en: 'your level 16 and 18 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 16 e 18 dal trainer della tua classe a Orgrimmar'
-  - id: cx208
+  - id: cx210
     k: A
     race: [tauren]
     en: '**Apothecary Zamah** from Apothecary Helbrim: 45 minutes to bring it to Thunder Bluff @(51.4,30.1)'
     it: '**Apothecary Zamah** da Apothecary Helbrim: 45 minuti per portarla a Thunder Bluff @(51.4,30.1)'
-  - id: cx209
+  - id: cx211
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Devrak @(51.5,30.3)'
     it: 'vola a Thunder Bluff da Devrak @(51.5,30.3)'
-  - id: cx210
+  - id: cx212
     k: T
     race: [tauren]
     en: '**Apothecary Zamah** to Apothecary Zamah, in the Pools of Vision under Spirit Rise @(22.8,20.9|Thunder Bluff)'
     it: '**Apothecary Zamah** ad Apothecary Zamah, nelle Pools of Vision sotto Spirit Rise @(22.8,20.9|Thunder Bluff)'
-  - id: cx211
+  - id: cx213
     k: TR
     race: [tauren]
     en: 'your level 16 and 18 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 16 e 18 dal trainer della tua classe a Thunder Bluff'
-  - id: cx212
+  - id: cx214
     k: T
     class: [druid]
     race: [tauren]
     en: '**Curing the Sick** to Dendrite Starblaze in Moonglade, with Teleport: Moonglade @(56.2,30.6|Moonglade)'
     it: '**Curing the Sick** a Dendrite Starblaze a Moonglade, con Teleport: Moonglade @(56.2,30.6|Moonglade)'
-  - id: cx213
+  - id: cx215
     k: A
     class: [druid]
     race: [tauren]
     en: '**Power over Poison** from Dendrite Starblaze'
     it: '**Power over Poison** da Dendrite Starblaze'
-  - id: cx214
+  - id: cx216
     k: T
     class: [druid]
     race: [tauren]
