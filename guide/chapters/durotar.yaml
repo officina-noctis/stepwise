@@ -663,6 +663,7 @@ sections:
   - id: du139
     k: A
     class: [shaman]
+    race: [orc, troll]
     en: '**Call of Fire** from Swart, at level 10 @(54.4,42.6)'
     it: '**Call of Fire** da Swart, al livello 10 @(54.4,42.6)'
   - id: du140

@@ -621,6 +621,7 @@ sections:
   - id: mu128
     k: A
     class: [shaman]
+    race: [tauren]
     en: '**Call of Fire** from Narm Skychaser, at level 10 @(47.4,62.5)'
     it: '**Call of Fire** da Narm Skychaser, al livello 10 @(47.4,62.5)'
   - id: mu129
