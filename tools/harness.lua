@@ -1562,6 +1562,44 @@ do
     realprint("ALL OK Horde routes")
 end
 
+-- Durotar: the Orc and Troll starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.orc == "durotar" and D.raceRoute.troll == "durotar" and D.raceFaction.orc == "horde"
+        and D.mainRoutes.horde == "durotar", "data: Orc and Troll start in Durotar")
+    login("Warrior", "WARRIOR", "Orc")
+    check(FG.routeName == "durotar" and FG.CDB.chapter == "durotar" and FG:CurrentStep().id == "du001", "orc warrior: Durotar at du001")
+    check(FG:IsVisible(FG.stepById["du004"]) and not FG:IsVisible(FG.stepById["du005"]), "orc warrior: Simple Parchment, not the troll's Simple Tablet")
+    check(FG:IsVisible(FG.stepById["du034"]) and not FG:IsVisible(FG.stepById["du024"]), "orc warrior: Zureetha's Vile Familiars, not the warlock's")
+    check(FG.stepById["dm001"] == nil and #FG.prepOrder == 0, "orc warrior: no Alliance chapter or prep guide")
+    login("Warlock", "WARLOCK", "Troll")
+    check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])
+        and not FG:IsVisible(FG.stepById["du186"]), "troll warlock: Tainted Tablet and Ruzan's quests, not the orc-only Creature of the Void")
+    check(D.quests["du024:vile-familiars"].id == 1485 and D.quests["du043:vile-familiars"].id == 1499 and D.quests["du034:vile-familiars"].id == 792,
+        "Vile Familiars: 1485 and 1499 for warlocks, 792 for the others")
+    check(D.quests["du109:threat-from-below"].id == 99049 and D.quests["du134:threat-from-below"].id == 99051
+        and D.quests["du189:hidden-enemies"].id == 5726 and D.quests["du195:hidden-enemies"].id == 5727,
+        "same-title chains: Threat from Below 99049 then 99051, Hidden Enemies 5726 then 5727")
+    accept(4641, "Your Place In The World")
+    check(FG:IsDone(FG.stepById["du001"]) and FG:CurrentStep().id == "du002", "accepting Your Place In The World checks du001")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Durotar")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
@@ -1587,6 +1625,7 @@ do
         end
     end
     check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
+    check(horde_n == 13, "13 Horde race/class pairs: Orc and Troll (" .. horde_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do
