@@ -1,0 +1,1183 @@
+# tirisfal: Tirisfal Glades
+# Format: guide/README.md
+
+title: Tirisfal Glades
+zone: Tirisfal Glades
+levels: 1–13
+provisional: true
+sections:
+- title: 1 · Deathknell (1–5)
+  steps:
+  - id: tf001
+    k: A
+    race: [undead]
+    en: '**Rude Awakening** from Undertaker Mordo, just outside the crypt @(30.2,71.7)'
+    it: '**Rude Awakening** da Undertaker Mordo, appena fuori dalla cripta @(30.2,71.7)'
+  - id: tf002
+    k: A
+    class: [warlock]
+    en: '**Piercing the Veil** from Venya Marthand, by the church @(31.0,66.4)'
+    it: '**Piercing the Veil** da Venya Marthand, accanto alla chiesa @(31.0,66.4)'
+  - id: tf003
+    k: T
+    race: [undead]
+    en: '**Rude Awakening** to Shadow Priest Sarvis, in front of the church @(30.8,66.2)'
+    it: '**Rude Awakening** a Shadow Priest Sarvis, davanti alla chiesa @(30.8,66.2)'
+  - id: tf004
+    k: A
+    en: '**The Mindless Ones** from Shadow Priest Sarvis'
+    it: '**The Mindless Ones** da Shadow Priest Sarvis'
+  - id: tf005
+    k: D
+    en: '**The Mindless Ones**: 8 Mindless Zombies and 8 Wretched Zombies, in the graveyard east of the church @(32.5,63.8)'
+    it: '**The Mindless Ones**: 8 Mindless Zombie e 8 Wretched Zombie, nel cimitero a est della chiesa @(32.5,63.8)'
+  - id: tf006
+    k: D
+    class: [warlock]
+    en: '**Piercing the Veil**: 3 Rattlecage Skulls from the Rattlecage Skeletons, just north of the zombies @(33.0,61.6)'
+    it: '**Piercing the Veil**: 3 Rattlecage Skull dai Rattlecage Skeleton, appena a nord degli zombie @(33.0,61.6)'
+  - id: tf007
+    k: T
+    en: '**The Mindless Ones** to Shadow Priest Sarvis @(30.8,66.2)'
+    it: '**The Mindless Ones** a Shadow Priest Sarvis @(30.8,66.2)'
+  - id: tf008
+    k: A
+    class: [warrior]
+    race: [undead]
+    en: '**Simple Scroll** from Shadow Priest Sarvis'
+    it: '**Simple Scroll** da Shadow Priest Sarvis'
+  - id: tf009
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**Encrypted Scroll** from Shadow Priest Sarvis'
+    it: '**Encrypted Scroll** da Shadow Priest Sarvis'
+  - id: tf010
+    k: A
+    class: [priest]
+    race: [undead]
+    en: '**Hallowed Scroll** from Shadow Priest Sarvis'
+    it: '**Hallowed Scroll** da Shadow Priest Sarvis'
+  - id: tf011
+    k: A
+    class: [mage]
+    race: [undead]
+    en: '**Glyphic Scroll** from Shadow Priest Sarvis'
+    it: '**Glyphic Scroll** da Shadow Priest Sarvis'
+  - id: tf012
+    k: A
+    class: [warlock]
+    race: [undead]
+    en: '**Tainted Scroll** from Shadow Priest Sarvis'
+    it: '**Tainted Scroll** da Shadow Priest Sarvis'
+  - id: tf013
+    k: A
+    class: [paladin]
+    en: '**A Difficult Path** from Shadow Priest Sarvis'
+    it: '**A Difficult Path** da Shadow Priest Sarvis'
+  - id: tf014
+    k: A
+    en: '**Rattling the Rattlecages** from Shadow Priest Sarvis'
+    it: '**Rattling the Rattlecages** da Shadow Priest Sarvis'
+  - id: tf015
+    k: T
+    class: [warrior]
+    race: [undead]
+    en: '**Simple Scroll** to Dannal Stern, east of the church @(32.7,65.6)'
+    it: '**Simple Scroll** a Dannal Stern, a est della chiesa @(32.7,65.6)'
+  - id: tf016
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**Encrypted Scroll** to David Trias, east of the church @(32.5,65.7)'
+    it: '**Encrypted Scroll** a David Trias, a est della chiesa @(32.5,65.7)'
+  - id: tf017
+    k: T
+    class: [priest]
+    race: [undead]
+    en: '**Hallowed Scroll** to Dark Cleric Duesten, in the church @(31.1,66.0)'
+    it: '**Hallowed Scroll** a Dark Cleric Duesten, nella chiesa @(31.1,66.0)'
+  - id: tf018
+    k: T
+    class: [mage]
+    race: [undead]
+    en: '**Glyphic Scroll** to Isabella, in the church @(30.9,66.1)'
+    it: '**Glyphic Scroll** a Isabella, nella chiesa @(30.9,66.1)'
+  - id: tf019
+    k: T
+    class: [warlock]
+    race: [undead]
+    en: '**Tainted Scroll** to Maximillion, in the church @(30.9,66.3)'
+    it: '**Tainted Scroll** a Maximillion, nella chiesa @(30.9,66.3)'
+  - id: tf020
+    k: T
+    class: [warlock]
+    en: '**Piercing the Veil** to Venya Marthand @(31.0,66.4)'
+    it: '**Piercing the Veil** a Venya Marthand @(31.0,66.4)'
+  - id: tf021
+    k: T
+    class: [paladin]
+    en: '**A Difficult Path** to Aramis Hammerhand, in the church @(31.1,66.4)'
+    it: '**A Difficult Path** ad Aramis Hammerhand, nella chiesa @(31.1,66.4)'
+  - id: tf022
+    k: A
+    class: [paladin]
+    en: '**Rediscovering the Light** from Aramis Hammerhand'
+    it: '**Rediscovering the Light** da Aramis Hammerhand'
+  - id: tf023
+    k: A
+    en: '**The Damned** from Novice Elreth, in the church @(30.9,66.0)'
+    it: '**The Damned** da Novice Elreth, nella chiesa @(30.9,66.0)'
+  - id: tf024
+    k: D
+    class: [paladin]
+    en: '**Rediscovering the Light**: heal 5 Injured Deathguards with Holy Light, around Deathknell @(31.8,64.0)'
+    it: '**Rediscovering the Light**: cura 5 Injured Deathguard con Holy Light, intorno a Deathknell @(31.8,64.0)'
+  - id: tf025
+    k: D
+    en: '**The Damned**: 6 Scavenger Paws from the Young Scavengers and 6 Duskbat Wings from the Duskbats, all around Deathknell @(30.5,64.5)'
+    it: '**The Damned**: 6 Scavenger Paw dagli Young Scavenger e 6 Duskbat Wing dai Duskbat, tutto intorno a Deathknell @(30.5,64.5)'
+  - id: tf026
+    k: T
+    en: '**The Damned** to Novice Elreth @(30.9,66.0)'
+    it: '**The Damned** a Novice Elreth @(30.9,66.0)'
+  - id: tf027
+    k: A
+    en: '**A Light in the Darkness** from Aramis Hammerhand @(31.1,66.4)'
+    it: '**A Light in the Darkness** da Aramis Hammerhand @(31.1,66.4)'
+  - id: tf028
+    k: A
+    en: '**Scavenging Deathknell** from Deathguard Saltain @(31.6,65.6)'
+    it: '**Scavenging Deathknell** da Deathguard Saltain @(31.6,65.6)'
+  - id: tf029
+    k: A
+    en: '**Night Web''s Hollow** from Executor Arren @(32.1,66.0)'
+    it: '**Night Web''s Hollow** da Executor Arren @(32.1,66.0)'
+  - id: tf030
+    k: D
+    en: '**Rattling the Rattlecages**: 12 Rattlecage Skeletons, north-east of the graveyard @(33.0,61.6)'
+    it: '**Rattling the Rattlecages**: 12 Rattlecage Skeleton, a nord-est del cimitero @(33.0,61.6)'
+  - id: tf031
+    k: D
+    en: '**Scavenging Deathknell**: 6 Scavenged Goods from the Equipment Boxes around the graveyard @(32.9,64.3)'
+    it: '**Scavenging Deathknell**: 6 Scavenged Goods dagli Equipment Boxes intorno al cimitero @(32.9,64.3)'
+  - id: tf032
+    k: T
+    en: '**Rattling the Rattlecages** to Shadow Priest Sarvis @(30.8,66.2)'
+    it: '**Rattling the Rattlecages** a Shadow Priest Sarvis @(30.8,66.2)'
+  - id: tf033
+    k: T
+    class: [paladin]
+    en: '**Rediscovering the Light** to Aramis Hammerhand @(31.1,66.4)'
+    it: '**Rediscovering the Light** ad Aramis Hammerhand @(31.1,66.4)'
+  - id: tf034
+    k: A
+    class: [paladin]
+    en: '**Coming to Terms** and **Continue Your Training** from Aramis Hammerhand, at level 4'
+    it: '**Coming to Terms** e **Continue Your Training** da Aramis Hammerhand, al livello 4'
+  - id: tf035
+    k: T
+    en: '**Scavenging Deathknell** to Deathguard Saltain @(31.6,65.6)'
+    it: '**Scavenging Deathknell** a Deathguard Saltain @(31.6,65.6)'
+  - id: tf036
+    k: A
+    en: '**Marla''s Last Wish** from Novice Elreth @(30.9,66.0)'
+    it: '**Marla''s Last Wish** da Novice Elreth @(30.9,66.0)'
+  - id: tf037
+    k: D
+    class: [paladin]
+    en: '**Coming to Terms**: find the Frightened Paladin, west of the church @(27.7,63.8)'
+    it: '**Coming to Terms**: trova il Frightened Paladin, a ovest della chiesa @(27.7,63.8)'
+  - id: tf038
+    k: D
+    en: '**Night Web''s Hollow**: 10 Young Night Web Spiders at the cave mouth and 8 Night Web Spiders deeper in @(28.3,57.4)'
+    it: '**Night Web''s Hollow**: 10 Young Night Web Spider all''ingresso della grotta e 8 Night Web Spider più in fondo @(28.3,57.4)'
+  - id: tf039
+    k: D
+    en: '**A Light in the Darkness**: free 6 Webbed Victims, in the back of the cave @(24.6,59.5)'
+    it: '**A Light in the Darkness**: libera 6 Webbed Victim, in fondo alla grotta @(24.6,59.5)'
+  - k: N
+    en: 'The Night Web Matriarch, level 5, waits at the north end of the cave. Keep her out of your pulls.'
+    it: 'La Night Web Matriarch, di livello 5, ti aspetta all''estremità nord della grotta. Tienila fuori dai tuoi pull.'
+  - id: tf040
+    k: T
+    en: '**Night Web''s Hollow** to Executor Arren @(32.1,66.0)'
+    it: '**Night Web''s Hollow** a Executor Arren @(32.1,66.0)'
+  - id: tf041
+    k: A
+    en: '**The Scarlet Crusade** from Executor Arren'
+    it: '**The Scarlet Crusade** da Executor Arren'
+  - id: tf042
+    k: T
+    en: '**A Light in the Darkness** to Aramis Hammerhand @(31.1,66.4)'
+    it: '**A Light in the Darkness** ad Aramis Hammerhand @(31.1,66.4)'
+  - id: tf043
+    k: T
+    class: [paladin]
+    en: '**Coming to Terms** to Aramis Hammerhand'
+    it: '**Coming to Terms** ad Aramis Hammerhand'
+  - id: tf044
+    k: D
+    en: '**The Scarlet Crusade**: 12 Scarlet Armbands from the Scarlet Converts and Initiates at the camp east of Deathknell @(37.5,68.0)'
+    it: '**The Scarlet Crusade**: 12 Scarlet Armband dagli Scarlet Convert e Initiate nell''accampamento a est di Deathknell @(37.5,68.0)'
+  - k: N
+    en: 'Leave Meven Korgal alone for now: he is the next quest.'
+    it: 'Per ora lascia stare Meven Korgal: è la prossima quest.'
+  - id: tf045
+    k: D
+    en: '**Marla''s Last Wish**: Samuel Fipps'' Remains from Samuel Fipps, in the ruined camp north of the Scarlet camp @(36.7,61.6)'
+    it: '**Marla''s Last Wish**: Samuel Fipps'' Remains da Samuel Fipps, nell''accampamento in rovina a nord di quello Scarlet @(36.7,61.6)'
+  - id: tf046
+    k: D
+    en: '**Marla''s Last Wish**: bury the remains at Marla''s Grave, behind the church @(31.2,65.1)'
+    it: '**Marla''s Last Wish**: seppellisci i resti nella Marla''s Grave, dietro la chiesa @(31.2,65.1)'
+  - id: tf047
+    k: T
+    en: '**Marla''s Last Wish** to Novice Elreth @(30.9,66.0)'
+    it: '**Marla''s Last Wish** a Novice Elreth @(30.9,66.0)'
+  - id: tf048
+    k: T
+    en: '**The Scarlet Crusade** to Executor Arren @(32.1,66.0)'
+    it: '**The Scarlet Crusade** a Executor Arren @(32.1,66.0)'
+  - id: tf049
+    k: A
+    en: '**The Red Messenger** from Executor Arren'
+    it: '**The Red Messenger** da Executor Arren'
+  - id: tf050
+    k: A
+    class: [priest]
+    race: [undead]
+    en: '**In Favor of Darkness** from Dark Cleric Duesten, at level 5 @(31.1,66.0)'
+    it: '**In Favor of Darkness** da Dark Cleric Duesten, al livello 5 @(31.1,66.0)'
+  - id: tf051
+    k: D
+    en: '**The Red Messenger**: the Scarlet Crusade Documents from Meven Korgal, in the Scarlet camp @(36.6,68.5)'
+    it: '**The Red Messenger**: gli Scarlet Crusade Documents da Meven Korgal, nell''accampamento Scarlet @(36.6,68.5)'
+  - id: tf052
+    k: T
+    en: '**The Red Messenger** to Executor Arren @(32.1,66.0)'
+    it: '**The Red Messenger** a Executor Arren @(32.1,66.0)'
+  - id: tf053
+    k: A
+    en: '**Vital Intelligence** and **The Adventurer** from Executor Arren'
+    it: '**Vital Intelligence** e **The Adventurer** da Executor Arren'
+- title: {en: 2 · The road to Brill (5–6), it: 2 · La strada per Brill (5–6)}
+  steps:
+  - id: tf054
+    k: A
+    en: '**A Rogue''s Deal** from Calvin Montague, by the road east @(38.2,56.8)'
+    it: '**A Rogue''s Deal** da Calvin Montague, lungo la strada verso est @(38.2,56.8)'
+  - id: tf055
+    k: A
+    en: '**Fields of Grief** from Deathguard Simmer @(40.9,54.2)'
+    it: '**Fields of Grief** da Deathguard Simmer @(40.9,54.2)'
+  - id: tf056
+    k: A
+    en: '**Gordo''s Task** from Gordo, the abomination who walks the road @(43.1,54.7)'
+    it: '**Gordo''s Task** da Gordo, l''abominio che cammina lungo la strada @(43.1,54.7)'
+  - id: tf057
+    k: D
+    en: '**Gordo''s Task**: 3 Gloom Weed, which grows along the road to Brill @(47.8,55.0)'
+    it: '**Gordo''s Task**: 3 Gloom Weed, che cresce lungo la strada per Brill @(47.8,55.0)'
+  - id: tf058
+    k: A
+    en: '**A Putrid Task** from Deathguard Dillinger, at the west gate of Brill @(58.2,51.5)'
+    it: '**A Putrid Task** da Deathguard Dillinger, all''ingresso ovest di Brill @(58.2,51.5)'
+  - id: tf059
+    k: A
+    en: '**Sticks and Bones** from Deathguard Bartholomew, who walks the graveyard @(58.5,51.4)'
+    it: '**Sticks and Bones** da Deathguard Bartholomew, che gira per il cimitero @(58.5,51.4)'
+  - id: tf060
+    k: T
+    en: '**Gordo''s Task** to Junior Apothecary Holland, in the graveyard @(57.4,48.9)'
+    it: '**Gordo''s Task** a Junior Apothecary Holland, nel cimitero @(57.4,48.9)'
+  - id: tf061
+    k: A
+    en: '**Doom Weed** from Junior Apothecary Holland'
+    it: '**Doom Weed** da Junior Apothecary Holland'
+  - id: tf062
+    k: T
+    en: '**Vital Intelligence** to Executor Zygand @(60.6,51.8)'
+    it: '**Vital Intelligence** a Executor Zygand @(60.6,51.8)'
+  - id: tf063
+    k: A
+    en: '**At War With The Scarlet Crusade** from Executor Zygand'
+    it: '**At War With The Scarlet Crusade** da Executor Zygand'
+  - id: tf064
+    k: T
+    class: [paladin]
+    en: '**Continue Your Training** to Shari Stilwell @(60.2,52.7)'
+    it: '**Continue Your Training** a Shari Stilwell @(60.2,52.7)'
+  - id: tf065
+    k: T
+    en: '**A Rogue''s Deal** to Innkeeper Renee, in the inn @(61.7,52.0)'
+    it: '**A Rogue''s Deal** a Innkeeper Renee, nella locanda @(61.7,52.0)'
+  - id: tf066
+    k: H
+    en: 'set your hearthstone with Innkeeper Renee'
+    it: 'imposta l''hearthstone da Innkeeper Renee'
+  - id: tf067
+    k: T
+    class: [priest]
+    race: [undead]
+    en: '**In Favor of Darkness** to Dark Cleric Beryl, upstairs in the inn @(61.6,52.2)'
+    it: '**In Favor of Darkness** a Dark Cleric Beryl, al piano di sopra della locanda @(61.6,52.2)'
+  - id: tf068
+    k: A
+    class: [priest]
+    race: [undead]
+    en: '**Garments of Darkness** from Dark Cleric Beryl'
+    it: '**Garments of Darkness** da Dark Cleric Beryl'
+  - id: tf069
+    k: A
+    en: '**Graverobbers** from Magistrate Sevren, in the town hall @(61.3,50.8)'
+    it: '**Graverobbers** da Magistrate Sevren, nel municipio @(61.3,50.8)'
+  - id: tf070
+    k: D
+    en: '**Sticks and Bones**: 6 Dry Branches at the foot of the trees around Brill @(56.5,52.8)'
+    it: '**Sticks and Bones**: 6 Dry Branch ai piedi degli alberi intorno a Brill @(56.5,52.8)'
+  - id: tf071
+    k: T
+    en: '**The Adventurer** and **Sticks and Bones** to Eleanor Shackleton, at her camp south-west of Brill @(57.3,55.5)'
+    it: '**The Adventurer** e **Sticks and Bones** a Eleanor Shackleton, al suo accampamento a sud-ovest di Brill @(57.3,55.5)'
+  - id: tf072
+    k: A
+    en: '**The Great Outdoors** from Eleanor Shackleton'
+    it: '**The Great Outdoors** da Eleanor Shackleton'
+  - id: tf073
+    k: D
+    en: '**The Great Outdoors**: sit by Eleanor''s Basic Campfire until you get Boosted Rest'
+    it: '**The Great Outdoors**: siediti accanto al Basic Campfire di Eleanor finché non ricevi Boosted Rest'
+  - k: N
+    en: 'If the quest doesn''t complete, abandon it, take it again and sit down again.'
+    it: 'Se la quest non si completa, abbandonala, riprendila e siediti di nuovo.'
+  - id: tf074
+    k: T
+    en: '**The Great Outdoors** to Eleanor Shackleton'
+    it: '**The Great Outdoors** a Eleanor Shackleton'
+  - id: tf075
+    k: A
+    en: '**Camping 101: Cooking** from Eleanor Shackleton'
+    it: '**Camping 101: Cooking** da Eleanor Shackleton'
+  - id: tf076
+    k: T
+    en: '**Camping 101: Cooking** to William Pickman @(61.8,51.4)'
+    it: '**Camping 101: Cooking** a William Pickman @(61.8,51.4)'
+  - id: tf077
+    k: A
+    en: '**Discipline** and **Patience** from Executor Zygand, at level 6 @(60.6,51.8)'
+    it: '**Discipline** e **Patience** da Executor Zygand, al livello 6 @(60.6,51.8)'
+  - id: tf078
+    k: A
+    en: '**A New Plague** from Apothecary Johaan @(59.5,52.4)'
+    it: '**A New Plague** da Apothecary Johaan @(59.5,52.4)'
+  - id: tf079
+    k: D
+    en: '**Discipline**: use the Executor''s Motivator on 5 Deathguards in and around Brill @(61.5,53.5)'
+    it: '**Discipline**: usa l''Executor''s Motivator su 5 Deathguard dentro e intorno a Brill @(61.5,53.5)'
+  - id: tf080
+    k: D
+    en: '**Patience**: ask Deathguard Dillinger for his report @(58.2,51.5)'
+    it: '**Patience**: chiedi il rapporto a Deathguard Dillinger @(58.2,51.5)'
+  - id: tf081
+    k: T
+    en: '**Discipline** to Executor Zygand @(60.6,51.8)'
+    it: '**Discipline** a Executor Zygand @(60.6,51.8)'
+- title: {en: 3 · The fields west of Brill (6–7), it: 3 · I campi a ovest di Brill (6–7)}
+  steps:
+  - id: tf082
+    k: D
+    en: '**Patience**: ask Deathguard Kristof for his report, at the camp south-east of Brill @(65.2,60.2)'
+    it: '**Patience**: chiedi il rapporto a Deathguard Kristof, nell''accampamento a sud-est di Brill @(65.2,60.2)'
+  - id: tf083
+    k: A
+    en: '**Hides for the Forsaken** from Shelene Rhobart, beside Kristof @(65.4,60.1)'
+    it: '**Hides for the Forsaken** da Shelene Rhobart, accanto a Kristof @(65.4,60.1)'
+  - k: N
+    en: 'Hides for the Forsaken fills up as you go: Darkhound Hides now, bat wings and murloc skins north of Brill later.'
+    it: 'Hides for the Forsaken si completa strada facendo: ora le Darkhound Hide, più avanti le ali di pipistrello e le pelli dei murloc a nord di Brill.'
+  - id: tf084
+    k: D
+    class: [priest]
+    race: [undead]
+    en: '**Garments of Darkness**: heal Deathguard Kel with Lesser Heal (Rank 2) and give him Power Word: Fortitude, north of Brill @(59.2,46.5)'
+    it: '**Garments of Darkness**: cura Deathguard Kel con Lesser Heal (Rank 2) e dagli Power Word: Fortitude, a nord di Brill @(59.2,46.5)'
+  - id: tf085
+    k: D
+    en: '**A Putrid Task**: 7 Putrid Claws from the Rotting Dead and Ravaged Corpses west of Brill @(53.5,53.8)'
+    it: '**A Putrid Task**: 7 Putrid Claw dai Rotting Dead e dai Ravaged Corpse a ovest di Brill @(53.5,53.8)'
+  - id: tf086
+    k: D
+    en: '**Patience**: ask Gordo for his report, on the road west of Brill @(43.1,54.7)'
+    it: '**Patience**: chiedi il rapporto a Gordo, sulla strada a ovest di Brill @(43.1,54.7)'
+  - id: tf087
+    k: D
+    en: '**A New Plague**: 5 Vials of Darkhound Blood from the Decrepit Darkhounds north of the road @(42.3,47.8)'
+    it: '**A New Plague**: 5 Vial of Darkhound Blood dai Decrepit Darkhound a nord della strada @(42.3,47.8)'
+  - k: N
+    en: 'Cursed Darkhounds of higher level roam among them: look around before each pull.'
+    it: 'Tra loro girano Cursed Darkhound di livello più alto: guardati intorno prima di ogni pull.'
+  - id: tf088
+    k: D
+    en: '**Fields of Grief**: 10 Tirisfal Pumpkins at the Solliden Farmstead @(35.8,50.5)'
+    it: '**Fields of Grief**: 10 Tirisfal Pumpkin alla Solliden Farmstead @(35.8,50.5)'
+  - k: N
+    en: 'The farmers are hostile, and Farmer Solliden is a level 8 rare.'
+    it: 'I contadini sono ostili e Farmer Solliden è un rare di livello 8.'
+  - id: tf089
+    k: D
+    en: '**At War With The Scarlet Crusade**: 10 Scarlet Warriors at the Crusader Outpost, north-west of the farm @(32.1,47.7)'
+    it: '**At War With The Scarlet Crusade**: 10 Scarlet Warrior al Crusader Outpost, a nord-ovest della fattoria @(32.1,47.7)'
+  - id: tf090
+    k: A
+    en: '**Seeking Refuge** from Bareth Dawnstone, on the top floor of the tower @(32.0,46.3)'
+    it: '**Seeking Refuge** da Bareth Dawnstone, all''ultimo piano della torre @(32.0,46.3)'
+  - k: N
+    en: 'Three Scarlet Warriors stand on the top floor: clear them first. If someone else is escorting Bareth, wait for him to come back.'
+    it: 'All''ultimo piano ci sono tre Scarlet Warrior: eliminali prima. Se qualcun altro sta scortando Bareth, aspetta che torni.'
+  - id: tf091
+    k: D
+    en: '**Seeking Refuge**: stay with Bareth until he is clear of the outpost @(39.1,48.8)'
+    it: '**Seeking Refuge**: resta con Bareth finché non è fuori dall''avamposto @(39.1,48.8)'
+  - id: tf092
+    k: H
+    en: 'hearth to Brill'
+    it: 'hearth a Brill'
+  - id: tf093
+    k: T
+    class: [priest]
+    race: [undead]
+    en: '**Garments of Darkness** to Dark Cleric Beryl @(61.6,52.2)'
+    it: '**Garments of Darkness** a Dark Cleric Beryl @(61.6,52.2)'
+  - id: tf094
+    k: T
+    en: '**At War With The Scarlet Crusade** and **Patience** to Executor Zygand @(60.6,51.8)'
+    it: '**At War With The Scarlet Crusade** e **Patience** a Executor Zygand @(60.6,51.8)'
+  - id: tf095
+    k: A
+    en: '**At War With The Scarlet Crusade** from Executor Zygand'
+    it: '**At War With The Scarlet Crusade** da Executor Zygand'
+  - id: tf096
+    k: A
+    en: '**Proof of Demise** from Deathguard Burgess, in the town hall @(60.9,52.0)'
+    it: '**Proof of Demise** da Deathguard Burgess, nel municipio @(60.9,52.0)'
+  - id: tf097
+    k: T
+    en: '**Seeking Refuge** to Shari Stilwell @(60.2,52.7)'
+    it: '**Seeking Refuge** a Shari Stilwell @(60.2,52.7)'
+  - id: tf098
+    k: T
+    en: '**Fields of Grief** and **A New Plague** to Apothecary Johaan @(59.5,52.4)'
+    it: '**Fields of Grief** e **A New Plague** ad Apothecary Johaan @(59.5,52.4)'
+  - id: tf099
+    k: A
+    en: '**Fields of Grief** and **A New Plague** from Apothecary Johaan'
+    it: '**Fields of Grief** e **A New Plague** da Apothecary Johaan'
+  - id: tf100
+    k: T
+    en: '**Fields of Grief** to the Captured Scarlet Zealot, in the cellar of the inn @(62.0,51.3)'
+    it: '**Fields of Grief** al Captured Scarlet Zealot, nella cantina della locanda @(62.0,51.3)'
+  - id: tf101
+    k: T
+    en: '**A Putrid Task** to Deathguard Dillinger @(58.2,51.5)'
+    it: '**A Putrid Task** a Deathguard Dillinger @(58.2,51.5)'
+  - id: tf102
+    k: A
+    en: '**The Mills Overrun** from Deathguard Dillinger'
+    it: '**The Mills Overrun** da Deathguard Dillinger'
+  - k: N
+    en: 'Keep The Mills Overrun for later: the Agamand Mills are done in one trip at level 12.'
+    it: 'Tieni The Mills Overrun per dopo: le Agamand Mills si fanno in un solo giro al livello 12.'
+  - id: tf103
+    k: A
+    en: '**The Chill of Death** from Gretchen Dedmar, upstairs in the inn @(61.9,52.7)'
+    it: '**The Chill of Death** da Gretchen Dedmar, al piano di sopra della locanda @(61.9,52.7)'
+  - k: N
+    en: 'Buy the Coarse Thread from the trade goods vendor in the inn.'
+    it: 'Compra il Coarse Thread dal venditore di merci nella locanda.'
+- title: {en: 4 · North of Brill (7–9), it: 4 · A nord di Brill (7–9)}
+  steps:
+  - id: tf104
+    k: D
+    en: '**Graverobbers**: 8 Embalming Ichor from the Rot Hide Graverobbers and Mongrels at the gnoll camps north of Brill @(55.2,42.5)'
+    it: '**Graverobbers**: 8 Embalming Ichor dai Rot Hide Graverobber e Mongrel negli accampamenti gnoll a nord di Brill @(55.2,42.5)'
+  - id: tf105
+    k: D
+    en: '**Doom Weed**: 10 Doom Weed at the foot of the trees in the gnoll camps @(57.1,39.5)'
+    it: '**Doom Weed**: 10 Doom Weed ai piedi degli alberi negli accampamenti gnoll @(57.1,39.5)'
+  - id: tf106
+    k: D
+    en: '**The Chill of Death** and **Hides for the Forsaken**: Duskbat Pelts and Duskbat Wing Membranes from the Greater Duskbats on the way north @(64.1,33.5)'
+    it: '**The Chill of Death** e **Hides for the Forsaken**: Duskbat Pelt e Duskbat Wing Membrane dai Greater Duskbat salendo verso nord @(64.1,33.5)'
+  - id: tf107
+    k: D
+    en: '**A New Plague**: 5 Vile Fin Scales and **Hides for the Forsaken**: 3 Vile Fin Murloc Skins, from the murlocs on the north shore @(60.0,29.0)'
+    it: '**A New Plague**: 5 Vile Fin Scale e **Hides for the Forsaken**: 3 Vile Fin Murloc Skin, dai murloc sulla riva nord @(60.0,29.0)'
+  - k: N
+    en: 'Only the Muckdwellers and the Minor Oracles drop the skins.'
+    it: 'Solo i Muckdweller e i Minor Oracle droppano le pelli.'
+  - id: tf108
+    k: T
+    en: '**Doom Weed** to Junior Apothecary Holland @(57.4,48.9)'
+    it: '**Doom Weed** a Junior Apothecary Holland @(57.4,48.9)'
+  - id: tf109
+    k: A
+    en: '**Tomb Weed** from Junior Apothecary Holland'
+    it: '**Tomb Weed** da Junior Apothecary Holland'
+  - id: tf110
+    k: T
+    en: '**A New Plague** to Apothecary Johaan @(59.5,52.4)'
+    it: '**A New Plague** ad Apothecary Johaan @(59.5,52.4)'
+  - id: tf111
+    k: A
+    en: '**A New Plague** from Apothecary Johaan'
+    it: '**A New Plague** da Apothecary Johaan'
+  - id: tf112
+    k: T
+    en: '**Graverobbers** to Magistrate Sevren @(61.3,50.8)'
+    it: '**Graverobbers** a Magistrate Sevren @(61.3,50.8)'
+  - id: tf113
+    k: A
+    en: '**The Prodigal Lich** and **Forsaken Duties** from Magistrate Sevren'
+    it: '**The Prodigal Lich** e **Forsaken Duties** da Magistrate Sevren'
+  - id: tf114
+    k: T
+    en: '**The Chill of Death** to Gretchen Dedmar @(61.9,52.7)'
+    it: '**The Chill of Death** a Gretchen Dedmar @(61.9,52.7)'
+  - id: tf115
+    k: T
+    en: '**Forsaken Duties** to Deathguard Linnea, at the camp south-east of Brill @(65.5,60.2)'
+    it: '**Forsaken Duties** a Deathguard Linnea, nell''accampamento a sud-est di Brill @(65.5,60.2)'
+  - id: tf116
+    k: A
+    en: '**Return to the Magistrate** and **Rear Guard Patrol** from Deathguard Linnea'
+    it: '**Return to the Magistrate** e **Rear Guard Patrol** da Deathguard Linnea'
+  - id: tf117
+    k: T
+    en: '**Hides for the Forsaken** to Shelene Rhobart @(65.4,60.1)'
+    it: '**Hides for the Forsaken** a Shelene Rhobart @(65.4,60.1)'
+  - id: tf118
+    k: T
+    en: '**Return to the Magistrate** to Magistrate Sevren @(61.3,50.8)'
+    it: '**Return to the Magistrate** a Magistrate Sevren @(61.3,50.8)'
+- title: {en: 5 · Undercity and Nightmare Vale (10), it: 5 · Undercity e Nightmare Vale (10)}
+  steps:
+  - id: tf119
+    k: A
+    class: [warrior]
+    en: '**Speak with Dillinger** from Austil de Mon, in the inn, at level 10 @(61.9,52.5)'
+    it: '**Speak with Dillinger** da Austil de Mon, nella locanda, al livello 10 @(61.9,52.5)'
+  - id: tf120
+    k: T
+    class: [warrior]
+    en: '**Speak with Dillinger** to Deathguard Dillinger @(58.2,51.5)'
+    it: '**Speak with Dillinger** a Deathguard Dillinger @(58.2,51.5)'
+  - id: tf121
+    k: A
+    class: [warrior]
+    en: '**Ulag the Cleaver** from Deathguard Dillinger'
+    it: '**Ulag the Cleaver** da Deathguard Dillinger'
+  - id: tf122
+    k: D
+    class: [warrior]
+    en: '**Ulag the Cleaver**: open the crypt door north of Brill and kill Ulag @(59.5,48.3)'
+    it: '**Ulag the Cleaver**: apri la porta della cripta a nord di Brill e uccidi Ulag @(59.5,48.3)'
+  - k: N
+    class: [warrior]
+    en: 'Ulag is level 11 and hits hard: start at full health with food ready.'
+    it: 'Ulag è di livello 11 e picchia forte: inizia con la vita piena e il cibo pronto.'
+  - id: tf123
+    k: T
+    class: [warrior]
+    en: '**Ulag the Cleaver** to Deathguard Dillinger @(58.2,51.5)'
+    it: '**Ulag the Cleaver** a Deathguard Dillinger @(58.2,51.5)'
+  - id: tf124
+    k: A
+    class: [warrior]
+    en: '**Speak with Coleman** from Deathguard Dillinger'
+    it: '**Speak with Coleman** da Deathguard Dillinger'
+  - id: tf125
+    k: T
+    class: [warrior]
+    en: '**Speak with Coleman** to Coleman Farthing, in the inn @(61.7,52.3)'
+    it: '**Speak with Coleman** a Coleman Farthing, nella locanda @(61.7,52.3)'
+  - id: tf126
+    k: A
+    class: [warrior]
+    en: '**Agamand Heirlooms** from Coleman Farthing'
+    it: '**Agamand Heirlooms** da Coleman Farthing'
+  - id: tf127
+    k: A
+    class: [warlock]
+    en: '**Halgar''s Summons** from Ageron Kargal, upstairs in the inn, at level 10 @(61.6,52.7)'
+    it: '**Halgar''s Summons** da Ageron Kargal, al piano di sopra della locanda, al livello 10 @(61.6,52.7)'
+  - id: tf128
+    k: A
+    class: [mage]
+    en: '**Speak with Anastasia** from Cain Firesong, in the inn, at level 10 @(62.0,52.5)'
+    it: '**Speak with Anastasia** da Cain Firesong, nella locanda, al livello 10 @(62.0,52.5)'
+  - id: tf129
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**Mennet Carkad** from Marion Call, upstairs in the inn, at level 10 @(61.8,52.0)'
+    it: '**Mennet Carkad** da Marion Call, al piano di sopra della locanda, al livello 10 @(61.8,52.0)'
+  - id: tf130
+    k: A
+    en: '**The Argent Emissary** from Deathguard Terrence, at level 10 @(61.5,53.5)'
+    it: '**The Argent Emissary** da Deathguard Terrence, al livello 10 @(61.5,53.5)'
+  - id: tf131
+    k: G
+    en: 'Undercity: walk south-east to the Ruins of Lordaeron and take the lift down'
+    it: 'Undercity: vai a sud-est fino alle Ruins of Lordaeron e scendi con l''ascensore'
+  - id: tf132
+    k: D
+    en: 'learn the Undercity flight path from Michael Garrett, in the middle of the city @(63.2,48.6|Undercity)'
+    it: 'impara il flight path di Undercity da Michael Garrett, al centro della città @(63.2,48.6|Undercity)'
+  - id: tf133
+    k: T
+    en: '**The Prodigal Lich** to Bethor Iceshard, in the Magic Quarter @(84.1,17.4|Undercity)'
+    it: '**The Prodigal Lich** a Bethor Iceshard, nel Magic Quarter @(84.1,17.4|Undercity)'
+  - id: tf134
+    k: A
+    en: '**The Lich''s Identity** from Bethor Iceshard'
+    it: '**The Lich''s Identity** da Bethor Iceshard'
+  - id: tf135
+    k: T
+    class: [warlock]
+    en: '**Halgar''s Summons** to Carendin Halgar, in the Magic Quarter @(85.1,26.0|Undercity)'
+    it: '**Halgar''s Summons** a Carendin Halgar, nel Magic Quarter @(85.1,26.0|Undercity)'
+  - id: tf136
+    k: A
+    class: [warlock]
+    race: [undead]
+    en: '**Creature of the Void** from Carendin Halgar'
+    it: '**Creature of the Void** da Carendin Halgar'
+  - id: tf137
+    k: T
+    class: [mage]
+    en: '**Speak with Anastasia** to Anastasia Hartwell, in the Magic Quarter @(85.1,10.0|Undercity)'
+    it: '**Speak with Anastasia** ad Anastasia Hartwell, nel Magic Quarter @(85.1,10.0|Undercity)'
+  - id: tf138
+    k: A
+    class: [mage]
+    en: '**The Balnir Farmstead** from Anastasia Hartwell'
+    it: '**The Balnir Farmstead** da Anastasia Hartwell'
+  - id: tf139
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**Mennet Carkad** to Mennet Carkad, in the Rogues'' Quarter @(83.5,69.1|Undercity)'
+    it: '**Mennet Carkad** a Mennet Carkad, nel Rogues'' Quarter @(83.5,69.1|Undercity)'
+  - id: tf140
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** from Mennet Carkad'
+    it: '**The Deathstalkers** da Mennet Carkad'
+  - k: N
+    class: [rogue]
+    race: [undead]
+    en: 'Astor Hadren, who carries the letter, is in Silverpine Forest: keep the quest for there.'
+    it: 'Astor Hadren, che ha la lettera, è a Silverpine Forest: tieni la quest per lì.'
+  - id: tf141
+    k: G
+    en: 'back up the lift, then west of the Ruins to Nightmare Vale'
+    it: 'risali con l''ascensore, poi a ovest delle Ruins fino a Nightmare Vale'
+  - id: tf142
+    k: D
+    en: '**At War With The Scarlet Crusade**: Captain Perrine, 3 Scarlet Zealots and 3 Scarlet Missionaries, at the Scarlet camp in Nightmare Vale @(50.5,67.0)'
+    it: '**At War With The Scarlet Crusade**: Captain Perrine, 3 Scarlet Zealot e 3 Scarlet Missionary, nell''accampamento Scarlet di Nightmare Vale @(50.5,67.0)'
+  - id: tf143
+    k: D
+    en: '**Proof of Demise**: 10 Scarlet Insignia Rings from the Scarlet Crusaders of the camp'
+    it: '**Proof of Demise**: 10 Scarlet Insignia Ring dagli Scarlet dell''accampamento'
+  - id: tf144
+    k: D
+    class: [warlock]
+    race: [undead]
+    en: '**Creature of the Void**: Egalin''s Grimoire from Perrine''s Chest, right beside Captain Perrine @(51.1,67.6)'
+    it: '**Creature of the Void**: Egalin''s Grimoire dal Perrine''s Chest, proprio accanto a Captain Perrine @(51.1,67.6)'
+  - id: tf145
+    k: T
+    en: '**The Argent Emissary** to Hadric Harlson, east of the Ruins @(65.9,61.1)'
+    it: '**The Argent Emissary** a Hadric Harlson, a est delle Ruins @(65.9,61.1)'
+  - id: tf146
+    k: A
+    en: '**The Cult of the Damned** and **Remnants of War** from Hadric Harlson'
+    it: '**The Cult of the Damned** e **Remnants of War** da Hadric Harlson'
+  - id: tf147
+    k: D
+    en: '**The Cult of the Damned**: 8 Dark Neophytes and 8 Dark Enforcers, and **Remnants of War**: 12 Necrotic Crystal Fragments from them and from the ground, at the cult camp just east @(69.0,64.3)'
+    it: '**The Cult of the Damned**: 8 Dark Neophyte e 8 Dark Enforcer, e **Remnants of War**: 12 Necrotic Crystal Fragment da loro e da terra, nell''accampamento del culto appena a est @(69.0,64.3)'
+  - k: N
+    en: 'The Dark Enforcers hit hard and have an instant strike: fight at full health.'
+    it: 'I Dark Enforcer picchiano forte e hanno un colpo istantaneo: combatti con la vita piena.'
+  - id: tf148
+    k: T
+    en: '**The Cult of the Damned** and **Remnants of War** to Hadric Harlson @(65.9,61.1)'
+    it: '**The Cult of the Damned** e **Remnants of War** a Hadric Harlson @(65.9,61.1)'
+  - id: tf149
+    k: A
+    en: '**Bandarion Keep** from Hadric Harlson'
+    it: '**Bandarion Keep** da Hadric Harlson'
+  - k: N
+    en: 'Keep Bandarion Keep for the trip west at level 12.'
+    it: 'Tieni Bandarion Keep per il giro a ovest al livello 12.'
+- title: {en: 6 · Balnir Farmstead and Brightwater Lake (10–11), it: 6 · Balnir Farmstead e Brightwater Lake (10–11)}
+  steps:
+  - id: tf150
+    k: D
+    en: '**Rear Guard Patrol**: 8 Bleeding Horrors and 8 Wandering Spirits at the Balnir Farmstead @(76.2,60.6)'
+    it: '**Rear Guard Patrol**: 8 Bleeding Horror e 8 Wandering Spirit alla Balnir Farmstead @(76.2,60.6)'
+  - id: tf151
+    k: D
+    en: '**Tomb Weed**: 5 Tomb Weed among the Bleeding Horrors @(75.8,61.0)'
+    it: '**Tomb Weed**: 5 Tomb Weed tra i Bleeding Horror @(75.8,61.0)'
+  - id: tf152
+    k: D
+    class: [mage]
+    en: '**The Balnir Farmstead**: Balnir Snapdragons, in the farm''s garden @(77.6,61.9)'
+    it: '**The Balnir Farmstead**: Balnir Snapdragons, nel giardino della fattoria @(77.6,61.9)'
+  - id: tf153
+    k: D
+    en: '**The Lich''s Identity**: the Lich''s Spellbook from Gunther''s Books, on Gunther''s island in Brightwater Lake. Swim across @(68.0,42.1)'
+    it: '**The Lich''s Identity**: il Lich''s Spellbook dai Gunther''s Books, sull''isola di Gunther nel Brightwater Lake. Arrivaci a nuoto @(68.0,42.1)'
+  - id: tf154
+    k: T
+    en: '**Rear Guard Patrol** to Deathguard Linnea @(65.5,60.2)'
+    it: '**Rear Guard Patrol** a Deathguard Linnea @(65.5,60.2)'
+  - id: tf155
+    k: G
+    en: 'Undercity, down the lift in the Ruins of Lordaeron'
+    it: 'Undercity, con l''ascensore nelle Ruins of Lordaeron'
+  - id: tf156
+    k: T
+    en: '**The Lich''s Identity** to Bethor Iceshard @(84.1,17.4|Undercity)'
+    it: '**The Lich''s Identity** a Bethor Iceshard @(84.1,17.4|Undercity)'
+  - id: tf157
+    k: A
+    en: '**Return the Book** from Bethor Iceshard'
+    it: '**Return the Book** da Bethor Iceshard'
+  - id: tf158
+    k: T
+    class: [mage]
+    en: '**The Balnir Farmstead** to Anastasia Hartwell @(85.1,10.0|Undercity)'
+    it: '**The Balnir Farmstead** ad Anastasia Hartwell @(85.1,10.0|Undercity)'
+  - id: tf159
+    k: T
+    class: [warlock]
+    race: [undead]
+    en: '**Creature of the Void** to Carendin Halgar @(85.1,26.0|Undercity)'
+    it: '**Creature of the Void** a Carendin Halgar @(85.1,26.0|Undercity)'
+  - id: tf160
+    k: A
+    class: [warlock]
+    race: [undead]
+    en: '**The Binding** from Carendin Halgar'
+    it: '**The Binding** da Carendin Halgar'
+  - id: tf161
+    k: D
+    class: [warlock]
+    race: [undead]
+    en: '**The Binding**: use the Runes of Summoning to summon a voidwalker, and defeat it'
+    it: '**The Binding**: usa le Runes of Summoning per evocare un voidwalker e sconfiggilo'
+  - id: tf162
+    k: T
+    class: [warlock]
+    race: [undead]
+    en: '**The Binding** to Carendin Halgar'
+    it: '**The Binding** a Carendin Halgar'
+  - id: tf163
+    k: G
+    en: 'back up the lift and north to Brill'
+    it: 'risali con l''ascensore e vai a nord fino a Brill'
+  - id: tf164
+    k: T
+    en: '**At War With The Scarlet Crusade** to Executor Zygand @(60.6,51.8)'
+    it: '**At War With The Scarlet Crusade** a Executor Zygand @(60.6,51.8)'
+  - id: tf165
+    k: A
+    en: '**At War With The Scarlet Crusade** from Executor Zygand'
+    it: '**At War With The Scarlet Crusade** da Executor Zygand'
+  - id: tf166
+    k: T
+    en: '**Proof of Demise** to Deathguard Burgess @(60.9,52.0)'
+    it: '**Proof of Demise** a Deathguard Burgess @(60.9,52.0)'
+  - id: tf167
+    k: T
+    en: '**Tomb Weed** to Junior Apothecary Holland @(57.4,48.9)'
+    it: '**Tomb Weed** a Junior Apothecary Holland @(57.4,48.9)'
+- title: {en: 7 · Gunther, the Crusader Outpost and Venomweb Vale (11–12), it: 7 · Gunther, il Crusader Outpost e Venomweb Vale (11–12)}
+  steps:
+  - id: tf168
+    k: T
+    en: '**Return the Book** to Gunther Arcanus, on his island. Swim across @(68.2,41.9)'
+    it: '**Return the Book** a Gunther Arcanus, sulla sua isola. Arrivaci a nuoto @(68.2,41.9)'
+  - id: tf169
+    k: A
+    en: '**Proving Allegiance** from Gunther Arcanus'
+    it: '**Proving Allegiance** da Gunther Arcanus'
+  - id: tf170
+    k: D
+    en: '**Proving Allegiance**: take a Candle of Beckoning from the Crate of Candles beside Gunther @(68.2,42.0)'
+    it: '**Proving Allegiance**: prendi una Candle of Beckoning dalla Crate of Candles accanto a Gunther @(68.2,42.0)'
+  - id: tf171
+    k: D
+    en: '**Proving Allegiance**: light the candle at Lillith''s Dinner Table, on the small island south-west, and kill Lillith Nefara @(66.6,44.9)'
+    it: '**Proving Allegiance**: accendi la candela alla Lillith''s Dinner Table, sull''isoletta a sud-ovest, e uccidi Lillith Nefara @(66.6,44.9)'
+  - k: N
+    en: 'Lillith is level 12: light the candle at full health and mana.'
+    it: 'Lillith è di livello 12: accendi la candela con vita e mana pieni.'
+  - id: tf172
+    k: T
+    en: '**Proving Allegiance** to Gunther Arcanus @(68.2,41.9)'
+    it: '**Proving Allegiance** a Gunther Arcanus @(68.2,41.9)'
+  - id: tf173
+    k: A
+    en: '**The Prodigal Lich Returns** from Gunther Arcanus'
+    it: '**The Prodigal Lich Returns** da Gunther Arcanus'
+  - id: tf174
+    k: D
+    en: '**At War With The Scarlet Crusade**: Captain Vachon, inside the Scarlet tower, and 5 Scarlet Friars, at the Crusader Outpost east of the lake @(78.8,56.1)'
+    it: '**At War With The Scarlet Crusade**: Captain Vachon, dentro la torre Scarlet, e 5 Scarlet Friar, al Crusader Outpost a est del lago @(78.8,56.1)'
+  - k: N
+    en: 'The Friars heal themselves and each other: kill them first.'
+    it: 'I Friar curano sé stessi e gli altri: uccidili per primi.'
+  - id: tf175
+    k: D
+    en: '**A New Plague**: 4 Vicious Night Web Spider Venoms from the Vicious Night Web Spiders in Venomweb Vale @(86.7,52.5)'
+    it: '**A New Plague**: 4 Vicious Night Web Spider Venom dai Vicious Night Web Spider a Venomweb Vale @(86.7,52.5)'
+  - k: N
+    en: 'Riptear, a level 13 elite, wanders the north-west end of the vale. Stay on the east and south side.'
+    it: 'Riptear, un elite di livello 13, gira all''estremità nord-ovest della valle. Resta sul lato est e sud.'
+  - id: tf176
+    k: H
+    en: 'hearth to Brill'
+    it: 'hearth a Brill'
+  - id: tf177
+    k: T
+    en: '**A New Plague** to Apothecary Johaan @(59.5,52.4)'
+    it: '**A New Plague** ad Apothecary Johaan @(59.5,52.4)'
+  - id: tf178
+    k: A
+    en: '**A New Plague** from Apothecary Johaan'
+    it: '**A New Plague** da Apothecary Johaan'
+  - id: tf179
+    k: T
+    en: '**A New Plague** to the Captured Mountaineer, in the cellar of the inn @(61.9,51.4)'
+    it: '**A New Plague** al Captured Mountaineer, nella cantina della locanda @(61.9,51.4)'
+  - id: tf180
+    k: T
+    en: '**At War With The Scarlet Crusade** to Executor Zygand @(60.6,51.8)'
+    it: '**At War With The Scarlet Crusade** a Executor Zygand @(60.6,51.8)'
+  - id: tf181
+    k: A
+    en: '**At War With The Scarlet Crusade** from Executor Zygand'
+    it: '**At War With The Scarlet Crusade** da Executor Zygand'
+  - id: tf182
+    k: A
+    en: '**WANTED: Maggot Eye** from the poster in the town hall @(60.7,51.5)'
+    it: '**WANTED: Maggot Eye** dal poster nel municipio @(60.7,51.5)'
+  - id: tf183
+    k: A
+    en: '**The Haunted Mills** and **Deaths in the Family** from Coleman Farthing, in the inn @(61.7,52.3)'
+    it: '**The Haunted Mills** e **Deaths in the Family** da Coleman Farthing, nella locanda @(61.7,52.3)'
+  - id: tf184
+    k: A
+    en: '**That Shadowvale Green Elixir** from Carolai Anise @(59.4,52.2)'
+    it: '**That Shadowvale Green Elixir** da Carolai Anise @(59.4,52.2)'
+  - id: tf185
+    k: A
+    class: [paladin]
+    en: '**A Second Home** from Shari Stilwell @(60.2,52.7)'
+    it: '**A Second Home** da Shari Stilwell @(60.2,52.7)'
+- title: {en: 8 · Bandarion Keep and Shadowvale (12), it: 8 · Bandarion Keep e Shadowvale (12)}
+  steps:
+  - id: tf186
+    k: G
+    en: 'west along the road to Bandarion Keep, past Deathknell @(22.0,44.7)'
+    it: 'a ovest lungo la strada fino a Bandarion Keep, oltre Deathknell @(22.0,44.7)'
+  - id: tf187
+    k: T
+    en: '**Bandarion Keep** to Leonid Barthalomew the Revered, on the upper floor of the keep @(22.0,44.7)'
+    it: '**Bandarion Keep** a Leonid Barthalomew the Revered, al piano di sopra della fortezza @(22.0,44.7)'
+  - id: tf188
+    k: A
+    en: '**A Righteous Cause** from Leonid Barthalomew the Revered'
+    it: '**A Righteous Cause** da Leonid Barthalomew the Revered'
+  - id: tf189
+    k: D
+    en: '**A Righteous Cause**: stay beside Leonid while he talks with Danitha Morr'
+    it: '**A Righteous Cause**: resta accanto a Leonid mentre parla con Danitha Morr'
+  - id: tf190
+    k: T
+    en: '**A Righteous Cause** to Leonid Barthalomew the Revered'
+    it: '**A Righteous Cause** a Leonid Barthalomew the Revered'
+  - id: tf191
+    k: A
+    en: '**Leonid''s Letter** from Leonid Barthalomew the Revered'
+    it: '**Leonid''s Letter** da Leonid Barthalomew the Revered'
+  - id: tf192
+    k: T
+    class: [paladin]
+    en: '**A Second Home** to Breton Samuels, in the keep @(21.9,45.2)'
+    it: '**A Second Home** a Breton Samuels, nella fortezza @(21.9,45.2)'
+  - id: tf193
+    k: A
+    class: [paladin]
+    en: '**Murlocs at the Gates** from Breton Samuels'
+    it: '**Murlocs at the Gates** da Breton Samuels'
+  - id: tf194
+    k: A
+    en: '**As Above, So Below** from Hilda the Breaker, outside south of the keep @(22.0,47.2)'
+    it: '**As Above, So Below** da Hilda the Breaker, fuori a sud della fortezza @(22.0,47.2)'
+  - id: tf195
+    k: A
+    en: '**The One That Got Away** from Ephram Barbaro, outside west of the keep @(20.2,46.5)'
+    it: '**The One That Got Away** da Ephram Barbaro, fuori a ovest della fortezza @(20.2,46.5)'
+  - id: tf196
+    k: D
+    class: [paladin]
+    en: '**Murlocs at the Gates**: 8 Vile Fin Attackers and 8 Vile Fin Seers, south-west of the keep @(17.2,55.5)'
+    it: '**Murlocs at the Gates**: 8 Vile Fin Attacker e 8 Vile Fin Seer, a sud-ovest della fortezza @(17.2,55.5)'
+  - id: tf197
+    k: T
+    class: [paladin]
+    en: '**Murlocs at the Gates** to Breton Samuels @(21.9,45.2)'
+    it: '**Murlocs at the Gates** a Breton Samuels @(21.9,45.2)'
+  - id: tf198
+    k: A
+    class: [paladin]
+    en: '**Touring the Grounds** from Breton Samuels'
+    it: '**Touring the Grounds** da Breton Samuels'
+  - id: tf199
+    k: D
+    class: [paladin]
+    en: '**Touring the Grounds**: talk to Hilda the Breaker outside, Jorin Croge in the keep, Danitha Morr upstairs and Ander Solliden on the road south @(25.4,50.4)'
+    it: '**Touring the Grounds**: parla con Hilda the Breaker fuori, Jorin Croge nella fortezza, Danitha Morr al piano di sopra e Ander Solliden sulla strada a sud @(25.4,50.4)'
+  - id: tf200
+    k: T
+    class: [paladin]
+    en: '**Touring the Grounds** to Danitha Morr, upstairs @(22.1,44.7)'
+    it: '**Touring the Grounds** a Danitha Morr, al piano di sopra @(22.1,44.7)'
+  - id: tf201
+    k: A
+    class: [paladin]
+    en: '**The Tarnished** from Danitha Morr'
+    it: '**The Tarnished** da Danitha Morr'
+  - id: tf202
+    k: A
+    class: [paladin]
+    en: '**Making Repairs** from Jorin Croge, in the keep @(22.7,44.7)'
+    it: '**Making Repairs** da Jorin Croge, nella fortezza @(22.7,44.7)'
+  - id: tf203
+    k: D
+    class: [paladin]
+    en: '**The Tarnished**: 8 Tarnished Drudges, 6 Tarnished Zealots and Rudolph Gelhardt''s Head. Rudolph waits upstairs in his building @(11.5,64.2)'
+    it: '**The Tarnished**: 8 Tarnished Drudge, 6 Tarnished Zealot e la testa di Rudolph Gelhardt. Rudolph ti aspetta al piano di sopra del suo edificio @(11.5,64.2)'
+  - id: tf204
+    k: G
+    en: 'the Shadowvale Crypt: the entrance is at the foot of the hill @(9.8,69.3)'
+    it: 'la Shadowvale Crypt: l''ingresso è ai piedi della collina @(9.8,69.3)'
+  - id: tf205
+    k: D
+    en: '**As Above, So Below**: 6 Faintly Glowing Bones from the Shadowvale Lurchers and Mystics in the crypt @(9.8,66.0)'
+    it: '**As Above, So Below**: 6 Faintly Glowing Bone dagli Shadowvale Lurcher e Mystic nella cripta @(9.8,66.0)'
+  - id: tf206
+    k: D
+    en: '**That Shadowvale Green Elixir**: 8 Bottles of Whispering Elixir, on the floor and on the walls of the crypt @(9.7,66.4)'
+    it: '**That Shadowvale Green Elixir**: 8 Bottle of Whispering Elixir, sul pavimento e sulle pareti della cripta @(9.7,66.4)'
+  - id: tf207
+    k: D
+    class: [paladin]
+    en: '**Making Repairs**: 12 Sturdy Lumber from the Lumber Piles in the crypt @(10.0,66.2)'
+    it: '**Making Repairs**: 12 Sturdy Lumber dai Lumber Pile nella cripta @(10.0,66.2)'
+  - id: tf208
+    k: D
+    en: '**The One That Got Away**: the Glowing Crystal Fragment, at the far south end of the crypt @(9.7,69.4)'
+    it: '**The One That Got Away**: il Glowing Crystal Fragment, all''estremità sud della cripta @(9.7,69.4)'
+  - k: N
+    en: 'The Whispering Horror, an elite in the north room, drops the start of Whispering Horror Residue. Kill it only with a partner: nothing else needs it.'
+    it: 'Il Whispering Horror, un elite nella stanza nord, droppa l''inizio di Whispering Horror Residue. Uccidilo solo in compagnia: non serve per nient''altro.'
+  - id: tf209
+    k: T
+    en: '**As Above, So Below** to Hilda the Breaker @(22.0,47.2)'
+    it: '**As Above, So Below** a Hilda the Breaker @(22.0,47.2)'
+  - id: tf210
+    k: T
+    en: '**The One That Got Away** to Ephram Barbaro @(20.2,46.5)'
+    it: '**The One That Got Away** a Ephram Barbaro @(20.2,46.5)'
+  - id: tf211
+    k: T
+    class: [paladin]
+    en: '**Making Repairs** to Jorin Croge @(22.7,44.7)'
+    it: '**Making Repairs** a Jorin Croge @(22.7,44.7)'
+  - id: tf212
+    k: T
+    class: [paladin]
+    en: '**The Tarnished** to Danitha Morr @(22.1,44.7)'
+    it: '**The Tarnished** a Danitha Morr @(22.1,44.7)'
+  - id: tf213
+    k: A
+    class: [paladin]
+    en: '**A Token of Good Faith** and **A Lesson in Divinity** from Danitha Morr'
+    it: '**A Token of Good Faith** e **A Lesson in Divinity** da Danitha Morr'
+- title: {en: 9 · Agamand Mills and the north (12–13), it: 9 · Agamand Mills e il nord (12–13)}
+  steps:
+  - id: tf214
+    k: G
+    en: 'north-east to the Agamand Mills @(47.4,35.0)'
+    it: 'a nord-est fino alle Agamand Mills @(47.4,35.0)'
+  - id: tf215
+    k: D
+    en: '**The Haunted Mills**: Devlin''s Remains from Devlin Agamand, south of the mills @(47.2,40.0)'
+    it: '**The Haunted Mills**: Devlin''s Remains da Devlin Agamand, a sud dei mulini @(47.2,40.0)'
+  - id: tf216
+    k: D
+    en: '**The Mills Overrun**: 5 Notched Ribs from the Rattlecage and Cracked Skull Soldiers and 3 Blackened Skulls from the Darkeye Bonecasters @(47.4,35.0)'
+    it: '**The Mills Overrun**: 5 Notched Rib dai Rattlecage e Cracked Skull Soldier e 3 Blackened Skull dai Darkeye Bonecaster @(47.4,35.0)'
+  - id: tf217
+    k: D
+    en: '**Deaths in the Family**: Nissa''s Remains from Nissa Agamand, who is sometimes inside the building @(49.7,36.3)'
+    it: '**Deaths in the Family**: Nissa''s Remains da Nissa Agamand, che a volte è dentro l''edificio @(49.7,36.3)'
+  - id: tf218
+    k: D
+    en: '**Deaths in the Family**: Thurman''s Remains from Thurman Agamand @(42.8,32.5)'
+    it: '**Deaths in the Family**: Thurman''s Remains da Thurman Agamand @(42.8,32.5)'
+  - id: tf219
+    k: D
+    en: '**Deaths in the Family**: Gregor''s Remains from Gregor Agamand @(45.8,29.4)'
+    it: '**Deaths in the Family**: Gregor''s Remains da Gregor Agamand @(45.8,29.4)'
+  - k: N
+    en: 'The Cracked Skull Soldiers stand close together: start from the fields south of the mills and pull one at a time. Loot every undead here: any of them can drop A Letter Undelivered.'
+    it: 'I Cracked Skull Soldier stanno vicini tra loro: parti dai campi a sud dei mulini e tirali uno alla volta. Raccogli il loot da ogni non morto: chiunque può droppare A Letter Undelivered.'
+  - id: tf220
+    k: D
+    en: '**WANTED: Maggot Eye**: Maggot Eye''s Paw from Maggot Eye, at Garren''s Haunt east of the mills @(58.7,30.8)'
+    it: '**WANTED: Maggot Eye**: Maggot Eye''s Paw da Maggot Eye, a Garren''s Haunt a est dei mulini @(58.7,30.8)'
+  - k: N
+    en: 'The slope down from the mills to Garren''s Haunt is steep: zigzag down.'
+    it: 'Il pendio dai mulini a Garren''s Haunt è ripido: scendi a zigzag.'
+  - id: tf221
+    k: G
+    en: 'south to Brill'
+    it: 'a sud fino a Brill'
+  - id: tf222
+    k: T
+    en: '**The Mills Overrun** to Deathguard Dillinger @(58.2,51.5)'
+    it: '**The Mills Overrun** a Deathguard Dillinger @(58.2,51.5)'
+  - id: tf223
+    k: T
+    en: '**That Shadowvale Green Elixir** to Carolai Anise @(59.4,52.2)'
+    it: '**That Shadowvale Green Elixir** a Carolai Anise @(59.4,52.2)'
+  - id: tf224
+    k: T
+    en: '**WANTED: Maggot Eye** to Executor Zygand @(60.6,51.8)'
+    it: '**WANTED: Maggot Eye** a Executor Zygand @(60.6,51.8)'
+  - id: tf225
+    k: T
+    en: '**The Haunted Mills** and **Deaths in the Family** to Coleman Farthing @(61.7,52.3)'
+    it: '**The Haunted Mills** e **Deaths in the Family** a Coleman Farthing @(61.7,52.3)'
+  - id: tf226
+    k: A
+    en: '**Speak with Sevren** from Coleman Farthing'
+    it: '**Speak with Sevren** da Coleman Farthing'
+  - id: tf227
+    k: T
+    en: '**A Letter Undelivered** to Yvette Farthing, if the letter dropped @(61.6,52.6)'
+    it: '**A Letter Undelivered** a Yvette Farthing, se la lettera è droppata @(61.6,52.6)'
+  - id: tf228
+    k: T
+    en: '**Speak with Sevren** to Magistrate Sevren @(61.3,50.8)'
+    it: '**Speak with Sevren** a Magistrate Sevren @(61.3,50.8)'
+  - id: tf229
+    k: A
+    en: '**The Family Crypt** from Magistrate Sevren'
+    it: '**The Family Crypt** da Magistrate Sevren'
+  - id: tf230
+    k: D
+    en: '**At War With The Scarlet Crusade**: Captain Melrache and his two bodyguards, in the tower of the Scarlet Watch Post, north-east of the lake @(79.5,25.1)'
+    it: '**At War With The Scarlet Crusade**: Captain Melrache e le sue due guardie del corpo, nella torre dello Scarlet Watch Post, a nord-est del lago @(79.5,25.1)'
+  - k: N
+    en: 'Melrache and both bodyguards stand side by side: expect all three at once.'
+    it: 'Melrache e le due guardie stanno fianco a fianco: aspettati di averli tutti e tre insieme.'
+  - id: tf231
+    k: D
+    en: '**The Family Crypt**: 8 Wailing Ancestors, 8 Rotting Ancestors and Dargol''s Skull from Captain Dargol, on the lowest level of the crypt north of the mills @(52.2,28.4)'
+    it: '**The Family Crypt**: 8 Wailing Ancestor, 8 Rotting Ancestor e Dargol''s Skull da Captain Dargol, al livello più basso della cripta a nord dei mulini @(52.2,28.4)'
+  - id: tf232
+    k: D
+    class: [warrior]
+    en: '**Agamand Heirlooms**: the Agamand Family Axe, Dagger, Mace and Sword from the four weapon racks in the crypt @(52.2,26.4)'
+    it: '**Agamand Heirlooms**: Agamand Family Axe, Dagger, Mace e Sword dalle quattro rastrelliere nella cripta @(52.2,26.4)'
+  - k: N
+    en: 'The Ancestors respawn fast: keep moving.'
+    it: 'Gli Ancestor riappaiono in fretta: non fermarti.'
+  - id: tf233
+    k: G
+    en: 'south to Brill'
+    it: 'a sud fino a Brill'
+  - id: tf234
+    k: T
+    en: '**The Family Crypt** to Magistrate Sevren @(61.3,50.8)'
+    it: '**The Family Crypt** a Magistrate Sevren @(61.3,50.8)'
+  - id: tf235
+    k: T
+    en: '**At War With The Scarlet Crusade** to Executor Zygand @(60.6,51.8)'
+    it: '**At War With The Scarlet Crusade** a Executor Zygand @(60.6,51.8)'
+  - id: tf236
+    k: T
+    class: [warrior]
+    en: '**Agamand Heirlooms** to Coleman Farthing @(61.7,52.3)'
+    it: '**Agamand Heirlooms** a Coleman Farthing @(61.7,52.3)'
+  - id: tf237
+    k: A
+    class: [warrior]
+    en: '**Heirloom Weapon** from Coleman Farthing'
+    it: '**Heirloom Weapon** da Coleman Farthing'
+  - id: tf238
+    k: T
+    class: [warrior]
+    en: '**Heirloom Weapon** to Coleman Farthing: pick your weapon'
+    it: '**Heirloom Weapon** a Coleman Farthing: scegli la tua arma'
+  - id: tf239
+    k: A
+    en: '**Delivery to Silverpine Forest** from Apothecary Johaan @(59.5,52.4)'
+    it: '**Delivery to Silverpine Forest** da Apothecary Johaan @(59.5,52.4)'
+- title: {en: 10 · Undercity, then Silverpine Forest (13), it: 10 · Undercity, poi Silverpine Forest (13)}
+  steps:
+  - id: tf240
+    k: G
+    en: 'Undercity, down the lift in the Ruins of Lordaeron'
+    it: 'Undercity, con l''ascensore nelle Ruins of Lordaeron'
+  - id: tf241
+    k: T
+    en: '**The Prodigal Lich Returns** to Bethor Iceshard @(84.1,17.4|Undercity)'
+    it: '**The Prodigal Lich Returns** a Bethor Iceshard @(84.1,17.4|Undercity)'
+  - id: tf242
+    k: T
+    en: '**Leonid''s Letter** to Glix Xizzix @(70.0,47.3|Undercity)'
+    it: '**Leonid''s Letter** a Glix Xizzix @(70.0,47.3|Undercity)'
+  - id: tf243
+    k: T
+    en: '**Whispering Horror Residue** to Father Lankester, in the War Quarter, if you killed the Whispering Horror @(49.1,14.6|Undercity)'
+    it: '**Whispering Horror Residue** a Father Lankester, nel War Quarter, se hai ucciso il Whispering Horror @(49.1,14.6|Undercity)'
+  - id: tf244
+    k: T
+    class: [paladin]
+    en: '**A Lesson in Divinity** to Tanis Alderwood @(65.5,37.5|Undercity)'
+    it: '**A Lesson in Divinity** a Tanis Alderwood @(65.5,37.5|Undercity)'
+  - id: tf245
+    k: T
+    class: [paladin]
+    en: '**A Token of Good Faith** to Lady Sylvanas Windrunner, in the Royal Quarter @(58.0,91.8|Undercity)'
+    it: '**A Token of Good Faith** a Lady Sylvanas Windrunner, nel Royal Quarter @(58.0,91.8|Undercity)'
+  - k: N
+    class: [paladin]
+    en: 'The next part of A Lesson in Divinity sends you back to Bandarion Keep and to Venomweb Vale: do it on your next visit to Tirisfal.'
+    it: 'La parte successiva di A Lesson in Divinity ti rimanda a Bandarion Keep e a Venomweb Vale: falla alla prossima visita a Tirisfal.'
+  - id: tf246
+    k: G
+    en: 'leave Undercity and follow the road south into Silverpine Forest, to the Sepulcher: **Delivery to Silverpine Forest** goes there @(42.8,40.9|Silverpine Forest)'
+    it: 'esci da Undercity e segui la strada verso sud fino a Silverpine Forest, al Sepulcher: **Delivery to Silverpine Forest** va lì @(42.8,40.9|Silverpine Forest)'
