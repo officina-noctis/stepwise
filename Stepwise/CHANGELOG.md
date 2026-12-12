@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/officina-noctis/stepwise/compare/v1.1.2...v1.1.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* correct turn-in coordinates and fold the outside-chapter quests in the XP recap ([#16](https://github.com/officina-noctis/stepwise/issues/16)) ([ca245f3](https://github.com/officina-noctis/stepwise/commit/ca245f3ded2c6979375c1ed5b7667bfcc520567b))
+
 ## [1.1.2](https://github.com/officina-noctis/stepwise/compare/v1.1.1...v1.1.2) (2026-12-11)
 
 
