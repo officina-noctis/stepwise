@@ -163,8 +163,8 @@ sections:
     it: '**The Tome of Valor** a Daphne Stilwell, nella sua fattoria sulla costa sud-ovest: prendi il sentiero a sud accanto all''uscita posteriore delle Deadmines @(41.7,89.3)'
   - k: N
     class: [paladin]
-    en: 'Her next quest is the defense of the farm against three waves of Defias, rated 25: take it with a friend, or come back nearer 25. It ends with Duthorian''s shield, the Bastion of Stormwind, and Sense Undead.'
-    it: 'La sua quest successiva è la difesa della fattoria contro tre ondate di Defias, di livello 25: falla con un amico, o torna più vicino al 25. Finisce con lo scudo di Duthorian, il Bastion of Stormwind, e Sense Undead.'
+    en: 'Her next quest is the defense of the farm against three waves of Defias, rated 25: the Shadowfang Keep guide takes it, with the rest of the chain to Verigan''s Fist. It ends with Duthorian''s shield, the Bastion of Stormwind, and Sense Undead.'
+    it: 'La sua quest successiva è la difesa della fattoria contro tre ondate di Defias, di livello 25: la fa la guida di Shadowfang Keep, con il resto della catena fino a Verigan''s Fist. Finisce con lo scudo di Duthorian, il Bastion of Stormwind, e Sense Undead.'
   - k: N
     class: [priest]
     en: 'The Defias in Moonbrook rush the Traitor as soon as he arrives. Stay next to him and keep him alive with Renew and Power Word: Shield.'

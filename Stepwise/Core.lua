@@ -265,8 +265,9 @@ function FG:BuildIndexes()
     self.prepOrder = {}
     for pi, cid in ipairs(Data.prep or {}) do
         local ch = Data.chapters[cid]
-        -- the other faction's prep guides are not part of this guide
-        if ch and self:ForFaction(ch.faction) then
+        -- the other faction's prep guides, and those for other classes, are not part of this guide
+        if ch and self:ForFaction(ch.faction)
+            and (not ch.class or (","..ch.class..","):find(","..(self.classToken or "")..",", 1, true)) then
             ch.id = cid
             ch.index = pi
             ch.prep = true

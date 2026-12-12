@@ -54,6 +54,7 @@ zone: Dun Morogh                # the zone of coordinates that don't name one
 levels: 1–11
 provisional: true               # optional: marks the chapter as not yet tested
 faction: alliance               # prep guides: the faction it is for (both when not said)
+class: [paladin]                # prep guides, optional: only these classes see it
 sections:
 - title: 1 · Coldridge Valley (1–3)
   steps:
