@@ -1,0 +1,152 @@
+# dg-wailing-caverns-horde: Wailing Caverns (Horde)
+# Format: guide/README.md
+
+title: Wailing Caverns
+zone: The Barrens
+levels: 15–24
+faction: horde
+sections:
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+)}
+  steps:
+  - id: ywc021
+    k: A
+    loc: out
+    en: '**Hamuul Runetotem** from Tonga Runetotem, at the Crossroads @(52.3,31.9|The Barrens), after Altered Beings'
+    it: '**Hamuul Runetotem** da Tonga Runetotem, al Crossroads @(52.3,31.9|The Barrens), dopo Altered Beings'
+  - id: ywc022
+    k: T
+    loc: out
+    en: '**Hamuul Runetotem** to Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff), on your next visit to Thunder Bluff'
+    it: '**Hamuul Runetotem** all''Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff), alla prossima visita a Thunder Bluff'
+  - id: ywc023
+    k: A
+    loc: out
+    en: '**Nara Wildmane** from Arch Druid Hamuul Runetotem'
+    it: '**Nara Wildmane** dall''Arch Druid Hamuul Runetotem'
+  - id: ywc024
+    k: T
+    loc: out
+    en: '**Nara Wildmane** to Nara Wildmane, beside him @(75.6,31.6|Thunder Bluff)'
+    it: '**Nara Wildmane** a Nara Wildmane, accanto a lui @(75.6,31.6|Thunder Bluff)'
+  - id: ywc025
+    k: A
+    loc: out
+    en: '**Leaders of the Fang** from Nara Wildmane'
+    it: '**Leaders of the Fang** da Nara Wildmane'
+  - id: ywc026
+    k: A
+    loc: out
+    en: '**Serpentbloom** from Apothecary Zamah, in the Pools of Vision under Spirit Rise @(22.8,20.9|Thunder Bluff)'
+    it: '**Serpentbloom** dall''Apothecary Zamah, nelle Pools of Vision sotto Spirit Rise @(22.8,20.9|Thunder Bluff)'
+  - id: ywc003
+    k: A
+    loc: out
+    en: '**Trouble at the Docks** from Crane Operator Bigglefuzz, by the crane on the docks in Ratchet @(63.1,37.6|The Barrens)'
+    it: '**Trouble at the Docks** dal Crane Operator Bigglefuzz, vicino alla gru sul molo di Ratchet @(63.1,37.6|The Barrens)'
+  - id: ywc006
+    k: A
+    loc: out
+    en: '**Smart Drinks** from Mebok Mizzyrix @(62.4,37.6|The Barrens), after Raptor Horns, if you didn''t take it in the Barrens'
+    it: '**Smart Drinks** da Mebok Mizzyrix @(62.4,37.6|The Barrens), dopo Raptor Horns, se non l''hai presa nelle Barrens'
+  - id: ywc007
+    k: G
+    loc: out
+    en: west along the road to the Wailing Caverns, in the hills south-west of the Crossroads
+    it: a ovest lungo la strada fino alle Wailing Caverns, sulle colline a sud-ovest del Crossroads
+  - id: ywc008
+    k: A
+    loc: out
+    en: '**Deviate Hides** and **Deviate Eradication**, from Nalpak and Ebru, in a hidden alcove above the cave mouth: climb the hill by the Meeting Stone, cross the top of the cavern and drop onto the ledge @(46.0,35.7|The Barrens)'
+    it: '**Deviate Hides** e **Deviate Eradication**, da Nalpak ed Ebru, in una nicchia nascosta sopra l''imbocco della grotta: sali sulla collina vicino alla Meeting Stone, attraversa la cima della caverna e salta sulla sporgenza @(46.0,35.7|The Barrens)'
+  - id: ywc009
+    k: D
+    loc: out
+    en: '**Trouble at the Docks**: kill Mad Magglish, a stealthed goblin in the cave in front of the dungeon portal, for the 99-Year-Old Port @(46.5,35.5|The Barrens)'
+    it: '**Trouble at the Docks**: uccidi Mad Magglish, un goblin in stealth nella grotta davanti al portale, per il 99-Year-Old Port @(46.5,35.5|The Barrens)'
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: ywc010
+    k: D
+    loc: in
+    en: '**Deviate Eradication**: 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers and 7 Deviate Dreadfangs'
+    it: '**Deviate Eradication**: 7 Deviate Ravager, 7 Deviate Viper, 7 Deviate Shambler e 7 Deviate Dreadfang'
+  - id: ywc011
+    k: D
+    loc: both
+    en: '**Deviate Hides**: 20 Deviate Hides from the elite beasts, inside and in the outer cave. Twenty is a lot for one run: finish in the outer cave if you''re short.'
+    it: '**Deviate Hides**: 20 Deviate Hide dalle bestie elite, dentro e nella grotta esterna. Venti sono tante per una run: finisci nella grotta esterna se ne mancano.'
+  - id: ywc012
+    k: D
+    loc: both
+    en: '**Smart Drinks**: 6 Wailing Essences from the Evolving Ectoplasms, inside or in the outer cave'
+    it: '**Smart Drinks**: 6 Wailing Essence dagli Evolving Ectoplasm, dentro o nella grotta esterna'
+  - id: ywc027
+    k: D
+    loc: both
+    en: '**Serpentbloom**: 10 Serpentbloom, the plants on the ground, inside and in the outer cave'
+    it: '**Serpentbloom**: 10 Serpentbloom, le piante a terra, dentro e nella grotta esterna'
+  - id: ywc028
+    k: D
+    loc: in
+    en: '**Leaders of the Fang**: the gems of Lady Anacondra, Lord Cobrahn, Lord Pythas and Lord Serpentis, the four Fanglord bosses'
+    it: '**Leaders of the Fang**: le gemme di Lady Anacondra, Lord Cobrahn, Lord Pythas e Lord Serpentis, i quattro boss Fanglord'
+  - id: ywc013
+    k: A
+    loc: in
+    en: '**The Glowing Shard**: right-click the Glowing Shard that Mutanus the Devourer, the last boss, drops'
+    it: '**The Glowing Shard**: clic destro sul Glowing Shard che lascia Mutanus the Devourer, l''ultimo boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: ywc014
+    k: T
+    loc: out
+    en: '**Deviate Hides** and **Deviate Eradication**, to Nalpak and Ebru, in the alcove @(46.0,35.7|The Barrens)'
+    it: '**Deviate Hides** e **Deviate Eradication**, a Nalpak ed Ebru, nella nicchia @(46.0,35.7|The Barrens)'
+  - id: ywc015
+    k: G
+    loc: out
+    en: back east to Ratchet
+    it: torna a est verso Ratchet
+  - id: ywc016
+    k: T
+    loc: out
+    en: '**Smart Drinks** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Smart Drinks** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+  - id: ywc017
+    k: T
+    loc: out
+    en: '**Trouble at the Docks** to Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
+    it: '**Trouble at the Docks** al Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
+  - id: ywc018
+    k: D
+    loc: out
+    en: '**The Glowing Shard**: ask Sputtervalve about the shard @(63.0,37.2|The Barrens)'
+    it: '**The Glowing Shard**: chiedi a Sputtervalve del frammento @(63.0,37.2|The Barrens)'
+  - id: ywc019
+    k: T
+    loc: out
+    en: '**The Glowing Shard** to Falla Sagewind, in a hut on the hill above the Wailing Caverns @(48.2,32.8|The Barrens)'
+    it: '**The Glowing Shard** a Falla Sagewind, in una capanna sulla collina sopra le Wailing Caverns @(48.2,32.8|The Barrens)'
+  - id: ywc020
+    k: A
+    loc: out
+    en: '**In Nightmares** from Falla Sagewind. It goes to Arch Druid Hamuul Runetotem in Thunder Bluff: keep it for your next visit.'
+    it: '**In Nightmares** da Falla Sagewind. Va all''Arch Druid Hamuul Runetotem a Thunder Bluff: tienila per la prossima visita.'
+  - k: N
+    en: 'The Glowing Shard and In Nightmares are 7,150 XP for one more ride to the caverns: worth it if you''re going north or west anyway, otherwise leave the shard.'
+    it: 'The Glowing Shard e In Nightmares valgono 7.150 XP per un''altra cavalcata fino alle caverne: conviene se vai comunque a nord o a ovest, altrimenti lascia il frammento.'
+  - id: ywc029
+    k: T
+    loc: out
+    en: '**In Nightmares** to Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff), on your next visit to Thunder Bluff'
+    it: '**In Nightmares** all''Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff), alla prossima visita a Thunder Bluff'
+  - id: ywc030
+    k: T
+    loc: out
+    en: '**Leaders of the Fang** to Nara Wildmane, beside him @(75.6,31.6|Thunder Bluff)'
+    it: '**Leaders of the Fang** a Nara Wildmane, accanto a lui @(75.6,31.6|Thunder Bluff)'
+  - id: ywc031
+    k: T
+    loc: out
+    en: '**Serpentbloom** to Apothecary Zamah, in the Pools of Vision @(22.8,20.9|Thunder Bluff)'
+    it: '**Serpentbloom** all''Apothecary Zamah, nelle Pools of Vision @(22.8,20.9|Thunder Bluff)'
