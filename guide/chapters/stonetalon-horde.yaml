@@ -1,0 +1,282 @@
+# stonetalon-horde: Stonetalon Mountains
+# Format: guide/README.md
+
+title: Stonetalon Mountains
+zone: Stonetalon Mountains
+levels: 26–27
+provisional: true
+sections:
+- title: 1 · Malaka'jin (26)
+  steps:
+  - id: sm001
+    k: G
+    en: 'west along the road to Seereth Stonebreak''s camp, at the edge of Stonetalon @(35.3,27.9|The Barrens)'
+    it: 'a ovest lungo la strada fino all''accampamento di Seereth Stonebreak, al confine di Stonetalon @(35.3,27.9|The Barrens)'
+  - id: sm002
+    k: A
+    en: '**Shredding Machines** from Seereth Stonebreak @(35.3,27.9|The Barrens)'
+    it: '**Shredding Machines** da Seereth Stonebreak @(35.3,27.9|The Barrens)'
+  - id: sm003
+    k: G
+    en: 'into Stonetalon and up the hill to Malaka''jin @(74.5,97.9)'
+    it: 'dentro Stonetalon e su per la collina fino a Malaka''jin @(74.5,97.9)'
+  - id: sm004
+    k: T
+    en: '**Letter to Jin''Zil** to Witch Doctor Jin''Zil, in his cave at the top of Malaka''jin, on the left-hand path @(74.5,97.9)'
+    it: '**Letter to Jin''Zil** a Witch Doctor Jin''Zil, nella sua grotta in cima a Malaka''jin, sul sentiero di sinistra @(74.5,97.9)'
+  - id: sm005
+    k: A
+    en: '**Jin''Zil''s Forest Magic** from Witch Doctor Jin''Zil: everything it needs is in the north of Stonetalon'
+    it: '**Jin''Zil''s Forest Magic** da Witch Doctor Jin''Zil: tutto quello che chiede è nel nord di Stonetalon'
+- title: {en: 2 · The Webwinder Path and Windshear Crag (26), it: 2 · Il Webwinder Path e Windshear Crag (26)}
+  steps:
+  - id: sm006
+    k: A
+    en: '**Arachnophobia** from the Wanted poster on the Webwinder Path @(59.1,75.7)'
+    it: '**Arachnophobia** dal manifesto Wanted sul Webwinder Path @(59.1,75.7)'
+  - id: sm007
+    k: D
+    en: '**Arachnophobia**: Besseleth''s Fang from Besseleth, an elite spider in Sishir Canyon, west of the path @(52.9,72.3)'
+    it: '**Arachnophobia**: la Besseleth''s Fang da Besseleth, un ragno elite a Sishir Canyon, a ovest del sentiero @(52.9,72.3)'
+  - k: N
+    en: 'Besseleth webs you in place for 10 seconds: clear the spiders around her first and go in at full health.'
+    it: 'Besseleth ti immobilizza con la ragnatela per 10 secondi: pulisci prima i ragni attorno a lei ed entra con la vita piena.'
+  - id: sm008
+    k: T
+    en: '**Further Instructions** to Ziz Fizziks @(59.0,62.6)'
+    it: '**Further Instructions** a Ziz Fizziks @(59.0,62.6)'
+  - id: sm009
+    k: A
+    en: '**Gerenzo Wrenchwhistle** from Ziz Fizziks'
+    it: '**Gerenzo Wrenchwhistle** da Ziz Fizziks'
+  - id: sm010
+    k: A
+    en: '**Gerenzo''s Orders** from Piznik, inside the Windshear Mine, west of its mouth @(71.9,60.0)'
+    it: '**Gerenzo''s Orders** da Piznik, dentro la Windshear Mine, a ovest dell''ingresso @(71.9,60.0)'
+  - id: sm011
+    k: D
+    en: '**Gerenzo''s Orders**: guard Piznik while he mines, through three waves of kobolds over about 5 minutes'
+    it: '**Gerenzo''s Orders**: proteggi Piznik mentre scava, per tre ondate di kobold in circa 5 minuti'
+  - k: N
+    en: 'The waves come at about 0:15, 2:15 and 3:20, with up to four kobolds and two casters: eat and drink between them.'
+    it: 'Le ondate arrivano a circa 0:15, 2:15 e 3:20, con fino a quattro kobold e due caster: mangia e bevi tra una e l''altra.'
+  - id: sm012
+    k: T
+    en: '**Gerenzo''s Orders** to Piznik'
+    it: '**Gerenzo''s Orders** a Piznik'
+  - id: sm013
+    k: A
+    en: '**Gerenzo''s Orders** from Piznik: the ore goes to Ziz'
+    it: '**Gerenzo''s Orders** da Piznik: il minerale va a Ziz'
+  - id: sm014
+    k: D
+    en: '**Shredding Machines**: XT:9, who walks the south bank of the river @(64.1,56.6)'
+    it: '**Shredding Machines**: XT:9, che cammina sulla riva sud del fiume @(64.1,56.6)'
+  - id: sm015
+    k: D
+    race: [tauren]
+    en: '**The Flying Machine Airport**: use the Toxic Fogger under the sky port platform, no need to climb @(66.5,45.5)'
+    it: '**The Flying Machine Airport**: usa il Toxic Fogger sotto la piattaforma dello sky port, senza salire @(66.5,45.5)'
+  - id: sm016
+    k: D
+    en: '**Shredding Machines**: XT:4, who walks the north bank @(67.2,46.7)'
+    it: '**Shredding Machines**: XT:4, che cammina sulla riva nord @(67.2,46.7)'
+  - id: sm017
+    k: D
+    en: '**Gerenzo Wrenchwhistle**: Gerenzo''s Mechanical Arm from Gerenzo, on the Venture Co. platform; go up from the east side of Windshear Crag @(63.4,40.2)'
+    it: '**Gerenzo Wrenchwhistle**: il Gerenzo''s Mechanical Arm da Gerenzo, sulla piattaforma della Venture Co.; sali dal lato est di Windshear Crag @(63.4,40.2)'
+  - k: N
+    en: 'Gerenzo is level 27, and the Venture Co. Machine Smiths summon a Compact Harvest Reaper in each fight.'
+    it: 'Gerenzo è di livello 27, e i Venture Co. Machine Smith evocano un Compact Harvest Reaper in ogni combattimento.'
+  - id: sm018
+    k: T
+    en: '**Gerenzo Wrenchwhistle** and **Gerenzo''s Orders** to Ziz Fizziks @(59.0,62.6)'
+    it: '**Gerenzo Wrenchwhistle** e **Gerenzo''s Orders** a Ziz Fizziks @(59.0,62.6)'
+- title: 3 · Sun Rock Retreat (26)
+  steps:
+  - id: sm019
+    k: G
+    en: 'west along the path to Sun Rock Retreat @(47.5,62.0)'
+    it: 'a ovest lungo il sentiero fino a Sun Rock Retreat @(47.5,62.0)'
+  - id: sm020
+    k: T
+    en: '**Boulderslide Ravine** to Mor''rogal @(47.2,64.0)'
+    it: '**Boulderslide Ravine** a Mor''rogal @(47.2,64.0)'
+  - id: sm021
+    k: S
+    en: '**Earthen Arise** from Mor''rogal: it is a level 20 quest against Goggeroc, an elite deep in Boulderslide Ravine. At this level it gives almost no XP. Skip it.'
+    it: '**Earthen Arise** da Mor''rogal: è una quest di livello 20 contro Goggeroc, un elite in fondo a Boulderslide Ravine. A questo livello non dà quasi XP. Saltala.'
+  - id: sm022
+    k: A
+    en: '**Elemental War** and **Trouble in the Deeps** from Tsunaman @(47.4,64.2)'
+    it: '**Elemental War** e **Trouble in the Deeps** da Tsunaman @(47.4,64.2)'
+  - k: N
+    en: 'Trouble in the Deeps goes to Je''neu Sancrea in Ashenvale: keep it.'
+    it: 'Trouble in the Deeps va a Je''neu Sancrea ad Ashenvale: tienila.'
+  - id: sm023
+    k: T
+    en: '**Arachnophobia** to Maggran Earthbinder @(47.2,61.2)'
+    it: '**Arachnophobia** a Maggran Earthbinder @(47.2,61.2)'
+  - id: sm024
+    k: A
+    en: '**Harpies Threaten**, **Bloodfury Trinkets** and **Calling in the Reserves** from Maggran Earthbinder'
+    it: '**Harpies Threaten**, **Bloodfury Trinkets** e **Calling in the Reserves** da Maggran Earthbinder'
+  - k: N
+    en: 'Calling in the Reserves goes to Grish Longrunner at the Great Lift, on the way to Thousand Needles: keep it.'
+    it: 'Calling in the Reserves va a Grish Longrunner al Great Lift, sulla strada per Thousand Needles: tienila.'
+  - id: sm025
+    k: A
+    en: '**Cenarius'' Legacy** from Braelyn Firehand @(45.9,60.4)'
+    it: '**Cenarius'' Legacy** da Braelyn Firehand @(45.9,60.4)'
+  - id: sm026
+    k: A
+    en: '**Cycle of Rebirth** from Tammra Windfield @(47.5,58.4)'
+    it: '**Cycle of Rebirth** da Tammra Windfield @(47.5,58.4)'
+- title: {en: 4 · Mirkfallon Lake and Stonetalon Peak (26–27), it: 4 · Mirkfallon Lake e Stonetalon Peak (26–27)}
+  steps:
+  - id: sm027
+    k: D
+    en: '**Cycle of Rebirth**: 10 Gaea Seeds from the plants around Mirkfallon Lake, north of Sun Rock @(48.9,40.7)'
+    it: '**Cycle of Rebirth**: 10 Gaea Seed dalle piante attorno a Mirkfallon Lake, a nord di Sun Rock @(48.9,40.7)'
+  - id: sm028
+    k: D
+    race: [tauren]
+    en: '**Pigments for Paints**: 30 Mirkweed Pods from the Mirkweed on the shore and the Dried Mirkweed Piles in the water @(48.8,40.4)'
+    it: '**Pigments for Paints**: 30 Mirkweed Pod dalla Mirkweed sulla riva e dai Dried Mirkweed Pile in acqua @(48.8,40.4)'
+  - k: N
+    en: 'Sorrow Wing, a level 27 rare elite, can spawn at the north end of the lake: keep clear if it is up.'
+    it: 'Sorrow Wing, un elite raro di livello 27, può comparire all''estremo nord del lago: stagli lontano se c''è.'
+  - id: sm029
+    k: D
+    en: '**Jin''Zil''s Forest Magic**: 30 Courser Eyes from the Antlered and Great Coursers on the way north-west @(44.9,21.4)'
+    it: '**Jin''Zil''s Forest Magic**: 30 Courser Eye dagli Antlered e Great Courser andando a nord-ovest @(44.9,21.4)'
+  - id: sm030
+    k: D
+    en: '**Cenarius'' Legacy**: 4 Sons of Cenarius, 4 Daughters of Cenarius and 4 Cenarion Botanists, near Stonetalon Peak @(36.2,13.0)'
+    it: '**Cenarius'' Legacy**: 4 Son of Cenarius, 4 Daughter of Cenarius e 4 Cenarion Botanist, vicino a Stonetalon Peak @(36.2,13.0)'
+  - id: sm031
+    k: D
+    en: '**Jin''Zil''s Forest Magic**: 5 Twilight Whiskers from the Twilight Runners, 5 Stonetalon Sap from the Sap Beasts and a Fey Dragon Scale from a Fey Dragon @(34.0,11.8)'
+    it: '**Jin''Zil''s Forest Magic**: 5 Twilight Whisker dai Twilight Runner, 5 Stonetalon Sap dai Sap Beast e una Fey Dragon Scale da un Fey Dragon @(34.0,11.8)'
+  - k: N
+    en: 'Only the plain Sap Beasts carry sap. Nal''taszar, a level 30 rare elite fey dragon west of the peak, also drops the scale: leave him alone.'
+    it: 'Solo i Sap Beast normali hanno la linfa. Anche Nal''taszar, un drago fatato elite raro di livello 30 a ovest del picco, lascia la scaglia: lascialo stare.'
+  - id: sm032
+    k: G
+    en: 'back south to Sun Rock Retreat @(47.5,62.0)'
+    it: 'torna a sud fino a Sun Rock Retreat @(47.5,62.0)'
+  - id: sm033
+    k: T
+    en: '**Cycle of Rebirth** to Tammra Windfield @(47.5,58.4)'
+    it: '**Cycle of Rebirth** a Tammra Windfield @(47.5,58.4)'
+  - id: sm034
+    k: A
+    en: '**New Life** from Tammra Windfield'
+    it: '**New Life** da Tammra Windfield'
+  - id: sm035
+    k: T
+    en: '**Cenarius'' Legacy** to Braelyn Firehand @(45.9,60.4)'
+    it: '**Cenarius'' Legacy** a Braelyn Firehand @(45.9,60.4)'
+  - k: N
+    en: 'Braelyn''s next quest, Ordanus, is for level 29: leave it.'
+    it: 'La prossima quest di Braelyn, Ordanus, è per il livello 29: lasciala.'
+- title: 5 · The Charred Vale (27)
+  steps:
+  - id: sm036
+    k: D
+    en: '**Harpies Threaten**: 7 Bloodfury Harpies, 7 Ambushers, 7 Slayers and 7 Roguefeathers, in the Charred Vale south-west of Sun Rock @(31.6,63.0)'
+    it: '**Harpies Threaten**: 7 Bloodfury Harpy, 7 Ambusher, 7 Slayer e 7 Roguefeather, nella Charred Vale a sud-ovest di Sun Rock @(31.6,63.0)'
+  - id: sm037
+    k: D
+    en: '**Bloodfury Trinkets**: 15 Glittering Sunstones from the same harpies'
+    it: '**Bloodfury Trinkets**: 15 Glittering Sunstone dalle stesse arpie'
+  - k: N
+    en: 'The Slayers can execute you below 20% health and the Ambushers shock often: pull one at a time. Sister Riven, a level 28 rare elite, can be up at the south end.'
+    it: 'Gli Slayer possono giustiziarti sotto il 20% di vita e gli Ambusher lanciano spesso uno shock: tirali uno alla volta. Sister Riven, un elite raro di livello 28, può trovarsi all''estremo sud.'
+  - id: sm038
+    k: D
+    en: '**Elemental War**: 10 Incendrites from the Burning Ravagers and Burning Destroyers @(30.0,66.3)'
+    it: '**Elemental War**: 10 Incendrite dai Burning Ravager e dai Burning Destroyer @(30.0,66.3)'
+  - id: sm039
+    k: D
+    en: '**New Life**: use the Enchanted Gaea Seeds on 10 Gaea Dirt Mounds across the vale @(32.9,68.5)'
+    it: '**New Life**: usa gli Enchanted Gaea Seeds su 10 Gaea Dirt Mound nella valle @(32.9,68.5)'
+  - id: sm040
+    k: T
+    en: '**Bloodfury Trinkets** to Mor''rogal, back at Sun Rock @(47.2,64.0)'
+    it: '**Bloodfury Trinkets** a Mor''rogal, di nuovo a Sun Rock @(47.2,64.0)'
+  - id: sm041
+    k: T
+    en: '**Elemental War** to Tsunaman @(47.4,64.2)'
+    it: '**Elemental War** a Tsunaman @(47.4,64.2)'
+  - id: sm042
+    k: T
+    en: '**Harpies Threaten** to Maggran Earthbinder @(47.2,61.2)'
+    it: '**Harpies Threaten** a Maggran Earthbinder @(47.2,61.2)'
+  - id: sm043
+    k: A
+    en: '**Bloodfury Bloodline** from Maggran Earthbinder'
+    it: '**Bloodfury Bloodline** da Maggran Earthbinder'
+  - id: sm044
+    k: T
+    en: '**New Life** to Tammra Windfield @(47.5,58.4)'
+    it: '**New Life** a Tammra Windfield @(47.5,58.4)'
+  - id: sm045
+    k: D
+    en: '**Bloodfury Bloodline**: Bloodfury Ripper''s Remains from the Bloodfury Ripper, an elite harpy in the Charred Vale @(30.8,61.9)'
+    it: '**Bloodfury Bloodline**: i Bloodfury Ripper''s Remains dalla Bloodfury Ripper, un''arpia elite nella Charred Vale @(30.8,61.9)'
+  - k: N
+    en: 'Attacking the Ripper pulls harpies from far around: kill the nearby ones first. On her own she can be soloed.'
+    it: 'Attaccare la Ripper attira arpie da lontano: uccidi prima quelle vicine. Da sola si può fare in solo.'
+  - id: sm046
+    k: T
+    en: '**Bloodfury Bloodline** to Maggran Earthbinder @(47.2,61.2)'
+    it: '**Bloodfury Bloodline** a Maggran Earthbinder @(47.2,61.2)'
+- title: {en: '6 · Back down to Malaka''jin, then the city (27)', it: '6 · Ritorno a Malaka''jin, poi la città (27)'}
+  steps:
+  - id: sm047
+    k: G
+    en: 'south-east down the Webwinder Path to Malaka''jin @(74.5,97.9)'
+    it: 'a sud-est giù per il Webwinder Path fino a Malaka''jin @(74.5,97.9)'
+  - id: sm048
+    k: T
+    en: '**Jin''Zil''s Forest Magic** to Witch Doctor Jin''Zil @(74.5,97.9)'
+    it: '**Jin''Zil''s Forest Magic** a Witch Doctor Jin''Zil @(74.5,97.9)'
+  - id: sm049
+    k: T
+    en: '**Shredding Machines** to Seereth Stonebreak @(35.3,27.9|The Barrens)'
+    it: '**Shredding Machines** a Seereth Stonebreak @(35.3,27.9|The Barrens)'
+  - id: sm050
+    k: H
+    en: 'hearth to the Crossroads'
+    it: 'hearth alle Crossroads'
+  - id: sm051
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Orgrimmar from Devrak @(51.5,30.3|The Barrens)'
+    it: 'vola a Orgrimmar da Devrak @(51.5,30.3|The Barrens)'
+  - id: sm052
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 26 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi del livello 26 dal trainer della tua classe a Orgrimmar'
+  - id: sm053
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Devrak @(51.5,30.3|The Barrens)'
+    it: 'vola a Thunder Bluff da Devrak @(51.5,30.3|The Barrens)'
+  - id: sm054
+    k: T
+    race: [tauren]
+    en: '**The Flying Machine Airport** to Apothecary Zamah @(22.8,20.9|Thunder Bluff)'
+    it: '**The Flying Machine Airport** ad Apothecary Zamah @(22.8,20.9|Thunder Bluff)'
+  - id: sm055
+    k: T
+    race: [tauren]
+    en: '**Pigments for Paints** to Tah Winterhoof @(54.1,47.1|Thunder Bluff)'
+    it: '**Pigments for Paints** a Tah Winterhoof @(54.1,47.1|Thunder Bluff)'
+  - id: sm056
+    k: TR
+    race: [tauren]
+    en: 'your level 26 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 26 dal trainer della tua classe a Thunder Bluff'

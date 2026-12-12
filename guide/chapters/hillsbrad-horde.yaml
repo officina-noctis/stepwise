@@ -3,7 +3,7 @@
 
 title: Hillsbrad Foothills
 zone: Hillsbrad Foothills
-levels: 21–24
+levels: 21–25
 provisional: true
 sections:
 - title: {en: 1 · To Hillsbrad through Silverpine (21), it: 1 · Verso Hillsbrad attraverso Silverpine (21)}
@@ -234,7 +234,7 @@ sections:
     k: T
     en: '**Elixir of Suffering** to Umpi, beside Lydon @(61.5,19.1)'
     it: '**Elixir of Suffering** a Umpi, accanto a Lydon @(61.5,19.1)'
-- title: {en: 5 · Deathstalker Masoj, then back to the Barrens (24), it: 5 · Deathstalker Masoj, poi ritorno nelle Barrens (24)}
+- title: {en: 5 · Deathstalker Masoj and the three peaks, then back to the Barrens (24–25), it: 5 · Deathstalker Masoj e le tre cime, poi ritorno nelle Barrens (24–25)}
   steps:
   - id: hh047
     k: T
@@ -244,10 +244,29 @@ sections:
     en: 'Lions, moss creepers and gnolls of level 26 to 28 roam around Masoj: pull one at a time.'
     it: 'Leoni, moss creeper e gnoll di livello 26–28 girano attorno a Masoj: tirali uno alla volta.'
   - id: hh048
-    k: S
-    en: '**Valuable Vantages** from Masoj: one of the three peaks is past Dun Garok, among higher-level mobs, and the sources don''t agree on where the vials go. Skip it.'
-    it: '**Valuable Vantages** da Masoj: una delle tre cime è oltre Dun Garok, tra mob di livello più alto, e le fonti non concordano su dove vanno le fiale. Saltala.'
+    k: A
+    en: '**Valuable Vantages** from Deathstalker Masoj: he gives you the three Apothecary Vials'
+    it: '**Valuable Vantages** da Deathstalker Masoj: ti dà le tre Apothecary Vials'
+  - k: N
+    en: 'At each spot, look for the crushed empty vials and uncork a new one there.'
+    it: 'In ogni punto cerca le fiale vuote schiacciate e stappane una nuova lì.'
   - id: hh049
+    k: D
+    en: '**Valuable Vantages**: the southern vial, on the hills bordering Dun Garok @(74.2,73.4)'
+    it: '**Valuable Vantages**: la fiala sud, sulle colline al confine di Dun Garok @(74.2,73.4)'
+  - id: hh050
+    k: D
+    en: '**Valuable Vantages**: the northern vial, on the plateau overlooking Durnholde Keep @(71.5,30.4)'
+    it: '**Valuable Vantages**: la fiala nord, sull''altopiano che domina Durnholde Keep @(71.5,30.4)'
+  - id: hh051
+    k: D
+    en: '**Valuable Vantages**: the western vial, on the ridge above the town of Hillsbrad @(38.6,95.1|Alterac Mountains)'
+    it: '**Valuable Vantages**: la fiala ovest, sulla cresta sopra il paese di Hillsbrad @(38.6,95.1|Alterac Mountains)'
+  - id: hh052
+    k: T
+    en: '**Valuable Vantages** to Deathstalker Masoj @(64.0,53.8)'
+    it: '**Valuable Vantages** a Deathstalker Masoj @(64.0,53.8)'
+  - id: hh053
     k: H
     en: 'hearth to Camp Taurajo'
     it: 'hearth a Camp Taurajo'

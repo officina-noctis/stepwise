@@ -422,6 +422,10 @@ sections:
     k: A
     en: '**Letter to Jin''Zil** from Darsok Swiftdagger'
     it: '**Letter to Jin''Zil** da Darsok Swiftdagger'
+  - id: st089
+    k: A
+    en: '**Egg Hunt** from Korran: the eggs are in the southern Barrens, keep it @(51.1,29.6)'
+    it: '**Egg Hunt** da Korran: le uova sono nelle Barrens del sud, tienila @(51.1,29.6)'
   - k: N
-    en: 'Keep Letter to Jin''Zil and Boulderslide Ravine for your next visit to Stonetalon, at level 23.'
-    it: 'Tieni Letter to Jin''Zil e Boulderslide Ravine per la prossima visita a Stonetalon, al livello 23.'
+    en: 'Keep Letter to Jin''Zil and Boulderslide Ravine for your next visit to Stonetalon, after Hillsbrad.'
+    it: 'Tieni Letter to Jin''Zil e Boulderslide Ravine per la prossima visita a Stonetalon, dopo Hillsbrad.'
