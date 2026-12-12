@@ -35,6 +35,11 @@ sections:
     it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
 - title: {en: 2 · Inside, it: 2 · Dentro}
   steps:
+  - id: xlb025
+    k: A
+    loc: in
+    en: '**Seal of Ascension** from Vaelan, the Scarshield Infiltrator near the start, from level 57. It leads to the key of Upper Blackrock Spire.'
+    it: '**Seal of Ascension** da Vaelan, lo Scarshield Infiltrator vicino all''inizio, dal livello 57. Porta alla chiave di Upper Blackrock Spire.'
   - id: xlb006
     k: D
     loc: in
@@ -103,6 +108,21 @@ sections:
     loc: in
     en: '**General Drakkisath''s Command**: right-click the order that Overlord Wyrmthalak drops. It goes to Maxwell, and leads to Upper Blackrock Spire.'
     it: '**General Drakkisath''s Command**: clic destro sull''ordine che lascia Overlord Wyrmthalak. Va a Maxwell e porta a Upper Blackrock Spire.'
+  - id: xlb026
+    k: D
+    loc: in
+    en: '**Seal of Ascension**: the Gemstone of Spirestone from Highlord Omokk, of Smolderthorn from War Master Voone and of Bloodaxe from Overlord Wyrmthalak, and the Unadorned Seal of Ascension from the Scarshield orcs'
+    it: '**Seal of Ascension**: la Gemstone of Spirestone da Highlord Omokk, quella di Smolderthorn da War Master Voone e quella di Bloodaxe da Overlord Wyrmthalak, e l''Unadorned Seal of Ascension dagli orchi Scarshield'
+  - id: xlb027
+    k: T
+    loc: in
+    en: '**Seal of Ascension** to Vaelan, back near the start'
+    it: '**Seal of Ascension** a Vaelan, di nuovo vicino all''inizio'
+  - id: xlb028
+    k: A
+    loc: in
+    en: 'the next **Seal of Ascension** from Vaelan: it goes on in the Upper Blackrock Spire guide'
+    it: 'la **Seal of Ascension** successiva da Vaelan: continua nella guida di Upper Blackrock Spire'
 - title:
     en: 3 · Morgan's Vigil, in the middle or after the run
     it: 3 · Morgan's Vigil, a metà o dopo la run
