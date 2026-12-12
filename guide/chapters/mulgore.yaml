@@ -1,0 +1,891 @@
+# mulgore: Mulgore
+# Format: guide/README.md
+
+title: Mulgore
+zone: Mulgore
+levels: 1–12
+provisional: true
+sections:
+- title: 1 · Camp Narache (1–5)
+  steps:
+  - id: mu001
+    k: A
+    en: '**The Hunt Begins** from Grull Hawkwind @(44.5,77.5)'
+    it: '**The Hunt Begins** da Grull Hawkwind @(44.5,77.5)'
+  - id: mu002
+    k: A
+    en: '**A Humble Task** from Chief Hawkwind, in the tent just north-west @(43.9,76.7)'
+    it: '**A Humble Task** da Chief Hawkwind, nella tenda appena a nord-ovest @(43.9,76.7)'
+  - id: mu003
+    k: D
+    en: '**The Hunt Begins**: 7 Plainstrider Feathers and 7 Plainstrider Meat from the Plainstriders east of the camp @(47.2,78.2)'
+    it: '**The Hunt Begins**: 7 Plainstrider Feather e 7 Plainstrider Meat dai Plainstrider a est del campo @(47.2,78.2)'
+  - id: mu004
+    k: T
+    en: '**A Humble Task** to Greatmother Hawkwind, by the well south-east of the camp @(48.8,80.9)'
+    it: '**A Humble Task** a Greatmother Hawkwind, accanto al pozzo a sud-est del campo @(48.8,80.9)'
+  - id: mu005
+    k: A
+    en: '**A Humble Task** from Greatmother Hawkwind'
+    it: '**A Humble Task** da Greatmother Hawkwind'
+  - id: mu006
+    k: D
+    en: '**A Humble Task**: a Water Pitcher from the well behind her @(49.0,81.2)'
+    it: '**A Humble Task**: una Water Pitcher dal pozzo dietro di lei @(49.0,81.2)'
+  - id: mu007
+    k: T
+    en: '**The Hunt Begins** to Grull Hawkwind @(44.5,77.5)'
+    it: '**The Hunt Begins** a Grull Hawkwind @(44.5,77.5)'
+  - id: mu008
+    k: A
+    class: [warrior]
+    race: [tauren]
+    en: '**Simple Note** from Grull Hawkwind'
+    it: '**Simple Note** da Grull Hawkwind'
+  - id: mu009
+    k: A
+    class: [hunter]
+    race: [tauren]
+    en: '**Etched Note** from Grull Hawkwind'
+    it: '**Etched Note** da Grull Hawkwind'
+  - id: mu010
+    k: A
+    class: [shaman]
+    race: [tauren]
+    en: '**Rune-Inscribed Note** from Grull Hawkwind'
+    it: '**Rune-Inscribed Note** da Grull Hawkwind'
+  - id: mu011
+    k: A
+    class: [druid]
+    race: [tauren]
+    en: '**Verdant Note** from Grull Hawkwind'
+    it: '**Verdant Note** da Grull Hawkwind'
+  - id: mu012
+    k: A
+    en: '**The Hunt Continues** from Grull Hawkwind'
+    it: '**The Hunt Continues** da Grull Hawkwind'
+  - id: mu013
+    k: T
+    en: '**A Humble Task** to Chief Hawkwind @(43.9,76.7)'
+    it: '**A Humble Task** a Chief Hawkwind @(43.9,76.7)'
+  - id: mu014
+    k: A
+    en: '**Rites of the Earthmother** from Chief Hawkwind'
+    it: '**Rites of the Earthmother** da Chief Hawkwind'
+  - id: mu015
+    k: T
+    class: [warrior]
+    race: [tauren]
+    en: '**Simple Note** to Harutt Thunderhorn, beside the Chief @(43.8,76.7)'
+    it: '**Simple Note** a Harutt Thunderhorn, accanto al Chief @(43.8,76.7)'
+  - id: mu016
+    k: T
+    class: [hunter]
+    race: [tauren]
+    en: '**Etched Note** to Lanka Farshot, just north of the Chief @(44.0,76.3)'
+    it: '**Etched Note** a Lanka Farshot, appena a nord del Chief @(44.0,76.3)'
+  - id: mu017
+    k: T
+    class: [shaman]
+    race: [tauren]
+    en: '**Rune-Inscribed Note** to Meela Dawnstrider @(44.6,76.6)'
+    it: '**Rune-Inscribed Note** a Meela Dawnstrider @(44.6,76.6)'
+  - id: mu018
+    k: T
+    class: [druid]
+    race: [tauren]
+    en: '**Verdant Note** to Gart Mistrunner @(44.6,76.5)'
+    it: '**Verdant Note** a Gart Mistrunner @(44.6,76.5)'
+  - id: mu019
+    k: G
+    en: 'Seer Graytongue, in the hills south of the camp @(42.5,90.1)'
+    it: 'Seer Graytongue, sulle colline a sud del campo @(42.5,90.1)'
+  - id: mu020
+    k: T
+    en: '**Rites of the Earthmother** to Seer Graytongue'
+    it: '**Rites of the Earthmother** a Seer Graytongue'
+  - id: mu021
+    k: A
+    en: '**Rite of Strength** and **Grace of An''she and Mu''sha** from Seer Graytongue'
+    it: '**Rite of Strength** e **Grace of An''she and Mu''sha** da Seer Graytongue'
+  - k: N
+    en: 'The incense burns to ash in ten minutes: go straight to the shrine and leave the cougars for the way back.'
+    it: 'L''incenso si consuma in dieci minuti: vai subito al santuario e lascia i puma per il ritorno.'
+  - id: mu022
+    k: T
+    en: '**Grace of An''she and Mu''sha** to the Ritual Fire, at the shrine in the south-eastern hills @(56.6,88.7)'
+    it: '**Grace of An''she and Mu''sha** al Ritual Fire, nel santuario sulle colline a sud-est @(56.6,88.7)'
+  - id: mu023
+    k: D
+    en: '**The Hunt Continues**: 10 Mountain Cougar Pelts from the Mountain Cougars on the way back west @(49.6,88.6)'
+    it: '**The Hunt Continues**: 10 Mountain Cougar Pelt dai Mountain Cougar tornando verso ovest @(49.6,88.6)'
+  - id: mu024
+    k: T
+    en: '**The Hunt Continues** to Grull Hawkwind @(44.5,77.5)'
+    it: '**The Hunt Continues** a Grull Hawkwind @(44.5,77.5)'
+  - id: mu025
+    k: A
+    en: '**The Battleboars** from Grull Hawkwind'
+    it: '**The Battleboars** da Grull Hawkwind'
+  - id: mu026
+    k: A
+    en: '**Break Sharptusk!** from Brave Windfeather, who walks around the camp @(44.2,77.0)'
+    it: '**Break Sharptusk!** da Brave Windfeather, che gira per il campo @(44.2,77.0)'
+  - id: mu027
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from Seer Ravenfeather, at level 4 @(44.4,76.8)'
+    it: '**Call of Earth** da Seer Ravenfeather, al livello 4 @(44.4,76.8)'
+  - id: mu028
+    k: D
+    en: '**The Battleboars**: 8 Battleboar Snouts and 8 Battleboar Flanks from the Battleboars east of the well @(51.0,79.4)'
+    it: '**The Battleboars**: 8 Battleboar Snout e 8 Battleboar Flank dai Battleboar a est del pozzo @(51.0,79.4)'
+  - id: mu029
+    k: D
+    en: '**Rite of Strength**: 12 Bristleback Belts from the quilboars of Brambleblade Ravine. The cave just east of the Battleboars leads into it @(60.6,79.1)'
+    it: '**Rite of Strength**: 12 Bristleback Belt dai quilboar della Brambleblade Ravine. Ci entri dalla grotta appena a est dei Battleboar @(60.6,79.1)'
+  - id: mu030
+    k: D
+    class: [shaman]
+    en: '**Call of Earth**: 2 Ritual Salves from the Bristleback Shamans in the ravine @(60.0,77.8)'
+    it: '**Call of Earth**: 2 Ritual Salve dai Bristleback Shaman nella ravine @(60.0,77.8)'
+  - id: mu031
+    k: D
+    en: '**Break Sharptusk!**: Chief Sharptusk Thornmantle''s head. He waits in the biggest hut of the camp @(61.0,78.0)'
+    it: '**Break Sharptusk!**: la testa di Chief Sharptusk Thornmantle. Ti aspetta nella capanna più grande dell''accampamento @(61.0,78.0)'
+  - k: N
+    en: 'Sharptusk is level 5. Clear the quilboars around his hut first.'
+    it: 'Sharptusk è di livello 5. Prima pulisci i quilboar intorno alla sua capanna.'
+  - id: mu032
+    k: A
+    en: '**Attack on Camp Narache**: click the Dirt-stained Map, just inside the cave on the south side of the ravine @(59.8,82.2)'
+    it: '**Attack on Camp Narache**: clicca la Dirt-stained Map, appena dentro la grotta sul lato sud della ravine @(59.8,82.2)'
+  - id: mu033
+    k: H
+    en: 'hearth to Camp Narache'
+    it: 'hearth a Camp Narache'
+  - id: mu034
+    k: T
+    en: '**The Battleboars** to Grull Hawkwind'
+    it: '**The Battleboars** a Grull Hawkwind'
+  - id: mu035
+    k: T
+    en: '**Break Sharptusk!** to Brave Windfeather'
+    it: '**Break Sharptusk!** a Brave Windfeather'
+  - id: mu036
+    k: T
+    en: '**Rite of Strength** and **Attack on Camp Narache** to Chief Hawkwind'
+    it: '**Rite of Strength** e **Attack on Camp Narache** a Chief Hawkwind'
+  - id: mu037
+    k: A
+    en: '**Rites of the Earthmother** and **The Adventurer** from Chief Hawkwind'
+    it: '**Rites of the Earthmother** e **The Adventurer** da Chief Hawkwind'
+  - id: mu038
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Seer Ravenfeather'
+    it: '**Call of Earth** a Seer Ravenfeather'
+  - id: mu039
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from Seer Ravenfeather'
+    it: '**Call of Earth** da Seer Ravenfeather'
+  - id: mu040
+    k: T
+    class: [shaman]
+    en: '**Call of Earth**: drink the Earth Sapta at Kodo Rock, east of the well, and talk to the Minor Manifestation of Earth @(52.0,80.4)'
+    it: '**Call of Earth**: bevi la Earth Sapta a Kodo Rock, a est del pozzo, e parla con la Minor Manifestation of Earth @(52.0,80.4)'
+  - id: mu041
+    k: A
+    class: [shaman]
+    en: '**Call of Earth** from the Minor Manifestation of Earth'
+    it: '**Call of Earth** dalla Minor Manifestation of Earth'
+  - id: mu042
+    k: T
+    class: [shaman]
+    en: '**Call of Earth** to Seer Ravenfeather @(44.4,76.8)'
+    it: '**Call of Earth** a Seer Ravenfeather @(44.4,76.8)'
+  - id: mu043
+    k: A
+    en: '**A Task Unfinished** from Antur Fallow, at the arch west of the camp @(39.2,81.2)'
+    it: '**A Task Unfinished** da Antur Fallow, all''arco a ovest del campo @(39.2,81.2)'
+  - id: mu044
+    k: G
+    en: 'take the road down from Red Cloud Mesa, north to Bloodhoof Village @(46.2,67.2)'
+    it: 'prendi la strada che scende dal Red Cloud Mesa, a nord fino a Bloodhoof Village @(46.2,67.2)'
+- title: 2 · Bloodhoof Village (5–6)
+  steps:
+  - id: mu045
+    k: T
+    en: '**The Adventurer** to Kaga Wildhoof, at her camp at the south edge of the village @(46.1,67.4)'
+    it: '**The Adventurer** a Kaga Wildhoof, al suo accampamento al margine sud del villaggio @(46.1,67.4)'
+  - id: mu046
+    k: A
+    en: '**The Great Outdoors** from Kaga Wildhoof'
+    it: '**The Great Outdoors** da Kaga Wildhoof'
+  - id: mu047
+    k: D
+    en: '**The Great Outdoors**: sit by Kaga''s Basic Campfire until you get Boosted Rest'
+    it: '**The Great Outdoors**: siediti accanto al Basic Campfire di Kaga finché non ricevi Boosted Rest'
+  - k: N
+    en: 'If the quest doesn''t complete, abandon it, take it again and sit down again.'
+    it: 'Se la quest non si completa, abbandonala, riprendila e siediti di nuovo.'
+  - id: mu048
+    k: T
+    en: '**The Great Outdoors** to Kaga Wildhoof'
+    it: '**The Great Outdoors** a Kaga Wildhoof'
+  - id: mu049
+    k: A
+    en: '**Camping 101: Cooking** from Kaga Wildhoof'
+    it: '**Camping 101: Cooking** da Kaga Wildhoof'
+  - id: mu050
+    k: A
+    en: '**Dangers of the Windfury** from Ruul Eagletalon @(46.5,64.9)'
+    it: '**Dangers of the Windfury** da Ruul Eagletalon @(46.5,64.9)'
+  - id: mu051
+    k: T
+    en: '**A Task Unfinished** to Innkeeper Kauth, in the inn @(45.9,64.2)'
+    it: '**A Task Unfinished** a Innkeeper Kauth, nella locanda @(45.9,64.2)'
+  - id: mu052
+    k: H
+    en: 'set your hearthstone with Innkeeper Kauth'
+    it: 'imposta l''hearthstone da Innkeeper Kauth'
+  - id: mu053
+    k: T
+    en: '**Rites of the Earthmother** to Baine Bloodhoof @(46.7,63.4)'
+    it: '**Rites of the Earthmother** a Baine Bloodhoof @(46.7,63.4)'
+  - id: mu054
+    k: A
+    en: '**Rite of Vision** and **Sharing the Land** from Baine Bloodhoof'
+    it: '**Rite of Vision** e **Sharing the Land** da Baine Bloodhoof'
+  - id: mu055
+    k: A
+    en: '**Longwalker Malah** from Brave Wildrunner, who walks beside Baine @(46.7,63.8)'
+    it: '**Longwalker Malah** da Brave Wildrunner, che cammina accanto a Baine @(46.7,63.8)'
+  - id: mu056
+    k: A
+    race: [tauren]
+    en: '**Poison Water** from Mull Thunderhorn @(47.5,63.6)'
+    it: '**Poison Water** da Mull Thunderhorn @(47.5,63.6)'
+  - id: mu057
+    k: A
+    en: '**Sparring Match** from Krang Stonehoof @(48.4,63.7)'
+    it: '**Sparring Match** da Krang Stonehoof @(48.4,63.7)'
+  - id: mu058
+    k: D
+    en: '**Sparring Match**: beat 3 Novice Warriors, just east of Krang. Talk to one to start a bout @(48.7,63.7)'
+    it: '**Sparring Match**: batti 3 Novice Warrior, appena a est di Krang. Parla con uno per iniziare l''incontro @(48.7,63.7)'
+  - id: mu059
+    k: T
+    en: '**Sparring Match** to Krang Stonehoof'
+    it: '**Sparring Match** a Krang Stonehoof'
+  - id: mu060
+    k: A
+    en: '**Swoop Hunting** from Harken Windtotem @(47.7,62.7)'
+    it: '**Swoop Hunting** da Harken Windtotem @(47.7,62.7)'
+  - id: mu061
+    k: T
+    en: '**Rite of Vision** to Zarlman Two-Moons @(46.9,61.2)'
+    it: '**Rite of Vision** a Zarlman Two-Moons @(46.9,61.2)'
+  - id: mu062
+    k: A
+    en: '**Rite of Vision** from Zarlman Two-Moons'
+    it: '**Rite of Vision** da Zarlman Two-Moons'
+  - id: mu063
+    k: A
+    en: '**Mazzranache** from Maur Raincaller @(46.2,60.8)'
+    it: '**Mazzranache** da Maur Raincaller @(46.2,60.8)'
+  - id: mu064
+    k: T
+    en: '**Camping 101: Cooking** to Pyall Silentstride @(44.9,61.7)'
+    it: '**Camping 101: Cooking** a Pyall Silentstride @(44.9,61.7)'
+  - id: mu065
+    k: A
+    en: '**Chakuyak** from Yaw Sharpmane @(46.9,59.6)'
+    it: '**Chakuyak** da Yaw Sharpmane @(46.9,59.6)'
+  - id: mu066
+    k: A
+    en: '**Kyle''s Gone Missing!** from Ahab Wheathoof, at the north end of the village @(47.3,57.6)'
+    it: '**Kyle''s Gone Missing!** da Ahab Wheathoof, all''estremità nord del villaggio @(47.3,57.6)'
+- title: {en: 3 · Winterhoof Water Well and the Palemane camp (6–7), it: '3 · Winterhoof Water Well e l''accampamento Palemane (6–7)'}
+  steps:
+  - id: mu067
+    k: D
+    race: [tauren]
+    en: '**Poison Water**: 6 Prairie Wolf Paws and 4 Plainstrider Talons from the Prairie Wolves and Adult Plainstriders south-east of the village @(49.4,68.8)'
+    it: '**Poison Water**: 6 Prairie Wolf Paw e 4 Plainstrider Talon dai Prairie Wolf e dagli Adult Plainstrider a sud-est del villaggio @(49.4,68.8)'
+  - k: N
+    en: 'Keep a Tender Strider Meat from the Adult Plainstriders for Kyle. A Prairie Wolf Heart and a Plainstrider Scale for **Mazzranache** drop here too.'
+    it: 'Tieni una Tender Strider Meat dagli Adult Plainstrider per Kyle. Qui droppano anche il Prairie Wolf Heart e la Plainstrider Scale per **Mazzranache**.'
+  - id: mu068
+    k: D
+    en: '**Rite of Vision**: 2 Ambercorn under the trees @(49.0,68.7) and 2 Well Stones on the ground by the Winterhoof Water Well @(51.8,68.4)'
+    it: '**Rite of Vision**: 2 Ambercorn sotto gli alberi @(49.0,68.7) e 2 Well Stone a terra accanto al Winterhoof Water Well @(51.8,68.4)'
+  - id: mu069
+    k: D
+    en: '**Sharing the Land**: 10 Palemane Tanners, 8 Palemane Skinners and 5 Palemane Poachers at the gnoll camp just south of the well @(51.3,73.6)'
+    it: '**Sharing the Land**: 10 Palemane Tanner, 8 Palemane Skinner e 5 Palemane Poacher nell''accampamento degli gnoll appena a sud del pozzo @(51.3,73.6)'
+  - k: N
+    en: 'Snagglespear, a level 9 rare gnoll, can walk this camp. Keep clear of him.'
+    it: 'In questo accampamento può girare Snagglespear, uno gnoll rare di livello 9. Stagli lontano.'
+  - id: mu070
+    k: G
+    en: 'back north to Bloodhoof Village'
+    it: 'torna a nord a Bloodhoof Village'
+  - id: mu071
+    k: T
+    en: '**Sharing the Land** to Baine Bloodhoof @(46.7,63.4)'
+    it: '**Sharing the Land** a Baine Bloodhoof @(46.7,63.4)'
+  - id: mu072
+    k: A
+    en: '**Dwarven Digging** from Baine Bloodhoof, at level 6'
+    it: '**Dwarven Digging** da Baine Bloodhoof, al livello 6'
+  - id: mu073
+    k: T
+    race: [tauren]
+    en: '**Poison Water** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Poison Water** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu074
+    k: A
+    race: [tauren]
+    en: '**Winterhoof Cleansing** from Mull Thunderhorn'
+    it: '**Winterhoof Cleansing** da Mull Thunderhorn'
+  - id: mu075
+    k: T
+    en: '**Rite of Vision** to Zarlman Two-Moons @(46.9,61.2)'
+    it: '**Rite of Vision** a Zarlman Two-Moons @(46.9,61.2)'
+  - id: mu076
+    k: A
+    en: '**Rite of Vision** from Zarlman Two-Moons'
+    it: '**Rite of Vision** da Zarlman Two-Moons'
+  - k: N
+    en: 'This one ends at Seer Wiserunner, north-west of the village, later in the chapter. The Water of the Seers only shows the way: you don''t need to drink it.'
+    it: 'Questa si chiude da Seer Wiserunner, a nord-ovest del villaggio, più avanti nel capitolo. La Water of the Seers serve solo a mostrare la strada: non serve berla.'
+  - id: mu077
+    k: D
+    en: '**Kyle''s Gone Missing!**: use the Tender Strider Meat near Kyle the Frenzied, the puppy running laps around the village @(46.3,62.3)'
+    it: '**Kyle''s Gone Missing!**: usa la Tender Strider Meat vicino a Kyle the Frenzied, il cucciolo che fa giri intorno al villaggio @(46.3,62.3)'
+  - id: mu078
+    k: T
+    en: '**Kyle''s Gone Missing!** to Ahab Wheathoof @(47.3,57.6)'
+    it: '**Kyle''s Gone Missing!** ad Ahab Wheathoof @(47.3,57.6)'
+  - id: mu079
+    k: D
+    race: [tauren]
+    en: '**Winterhoof Cleansing**: use the Winterhoof Cleansing Totem by the Winterhoof Water Well @(51.8,68.5)'
+    it: '**Winterhoof Cleansing**: usa il Winterhoof Cleansing Totem accanto al Winterhoof Water Well @(51.8,68.5)'
+  - id: mu080
+    k: T
+    race: [tauren]
+    en: '**Winterhoof Cleansing** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Winterhoof Cleansing** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu081
+    k: A
+    race: [tauren]
+    en: '**Thunderhorn Totem** from Mull Thunderhorn'
+    it: '**Thunderhorn Totem** da Mull Thunderhorn'
+- title: {en: 4 · The Ravaged Caravan (7–8), it: 4 · La Ravaged Caravan (7–8)}
+  steps:
+  - id: mu082
+    k: A
+    en: '**The Ravaged Caravan** from Morin Cloudstalker, who walks the road east of the village @(54.8,64.3)'
+    it: '**The Ravaged Caravan** da Morin Cloudstalker, che percorre la strada a est del villaggio @(54.8,64.3)'
+  - id: mu083
+    k: T
+    en: '**Longwalker Malah** to Malah Longwind, further east @(57.6,63.2)'
+    it: '**Longwalker Malah** a Malah Longwind, più a est @(57.6,63.2)'
+  - id: mu084
+    k: A
+    en: '**Grim Tidings** from Malah Longwind'
+    it: '**Grim Tidings** da Malah Longwind'
+  - id: mu085
+    k: T
+    en: '**The Ravaged Caravan** to the Sealed Supply Crate, in the middle of the wrecked caravan to the north @(51.9,53.4)'
+    it: '**The Ravaged Caravan** al Sealed Supply Crate, al centro della carovana distrutta a nord @(51.9,53.4)'
+  - k: N
+    en: 'Venture Co. Laborers and Taskmasters (6–8) work around the caravan. Clear the closest ones first.'
+    it: 'Intorno alla carovana lavorano Venture Co. Laborer e Taskmaster (6–8). Prima abbatti quelli più vicini.'
+  - id: mu086
+    k: A
+    en: '**The Ravaged Caravan** from the Sealed Supply Crate'
+    it: '**The Ravaged Caravan** dal Sealed Supply Crate'
+  - id: mu087
+    k: D
+    race: [tauren]
+    en: '**Thunderhorn Totem**: 6 Stalker Claws and 6 Cougar Claws from the Prairie Stalkers and Flatland Cougars around the caravan @(55.5,53.7)'
+    it: '**Thunderhorn Totem**: 6 Stalker Claws e 6 Cougar Claws dai Prairie Stalker e dai Flatland Cougar intorno alla carovana @(55.5,53.7)'
+  - id: mu088
+    k: D
+    en: '**Swoop Hunting** and **Mazzranache**: 8 Trophy Swoop Quills from the Swoops around the caravan @(48.2,50.1), plus a Swoop Gizzard and a Flatland Cougar Femur'
+    it: '**Swoop Hunting** e **Mazzranache**: 8 Trophy Swoop Quill dagli Swoop intorno alla carovana @(48.2,50.1), più una Swoop Gizzard e un Flatland Cougar Femur'
+  - k: N
+    en: 'Mazzranache, a level 9 rare plainstrider, walks this plain. Leave him unless he comes alone.'
+    it: 'In questa pianura gira Mazzranache, un plainstrider rare di livello 9. Lascialo stare se non è da solo.'
+  - id: mu089
+    k: G
+    en: 'back south to Bloodhoof Village'
+    it: 'torna a sud a Bloodhoof Village'
+  - id: mu090
+    k: T
+    en: '**Grim Tidings** to Brave Wildrunner @(46.7,63.8)'
+    it: '**Grim Tidings** a Brave Wildrunner @(46.7,63.8)'
+  - id: mu091
+    k: A
+    en: '**Our Ancient Enemy** from Brave Wildrunner'
+    it: '**Our Ancient Enemy** da Brave Wildrunner'
+  - id: mu092
+    k: T
+    en: '**Our Ancient Enemy** to Baine Bloodhoof @(46.7,63.4)'
+    it: '**Our Ancient Enemy** a Baine Bloodhoof @(46.7,63.4)'
+  - id: mu093
+    k: A
+    en: '**Drive Them Out** from Baine Bloodhoof'
+    it: '**Drive Them Out** da Baine Bloodhoof'
+  - k: N
+    en: 'The Galak centaurs are level 8–11: keep it for level 10.'
+    it: 'I centauri Galak sono di livello 8–11: tienila per il livello 10.'
+  - id: mu094
+    k: T
+    en: '**Swoop Hunting** to Harken Windtotem @(47.7,62.7)'
+    it: '**Swoop Hunting** a Harken Windtotem @(47.7,62.7)'
+  - id: mu095
+    k: T
+    en: '**Mazzranache** to Maur Raincaller @(46.2,60.8)'
+    it: '**Mazzranache** a Maur Raincaller @(46.2,60.8)'
+  - id: mu096
+    k: T
+    race: [tauren]
+    en: '**Thunderhorn Totem** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Thunderhorn Totem** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu097
+    k: A
+    race: [tauren]
+    en: '**Thunderhorn Cleansing** from Mull Thunderhorn'
+    it: '**Thunderhorn Cleansing** da Mull Thunderhorn'
+  - k: N
+    en: 'Keep the second **The Ravaged Caravan** for Morin: his next quests are for level 10.'
+    it: 'Tieni la seconda **The Ravaged Caravan** per Morin: le sue quest successive sono per il livello 10.'
+- title: {en: '5 · Palemane Rock, Bael''dun and Thunder Bluff (8–9)', it: '5 · Palemane Rock, Bael''dun e Thunder Bluff (8–9)'}
+  steps:
+  - id: mu098
+    k: D
+    en: '**Chakuyak**: Chakuyak''s Pelt from Chakuyak, the wolf west of the village @(39.5,66.2)'
+    it: '**Chakuyak**: la Chakuyak''s Pelt da Chakuyak, la lupa a ovest del villaggio @(39.5,66.2)'
+  - id: mu099
+    k: A
+    en: '**The Longwalkers** from Perith Stormhoof, inside the cave at Palemane Rock @(33.1,65.9)'
+    it: '**The Longwalkers** da Perith Stormhoof, dentro la grotta di Palemane Rock @(33.1,65.9)'
+  - k: N
+    en: 'Snarlsnout, a level 10 gnoll, waits in the cave: clear the gnolls first and fight him at full health. If Perith isn''t there, someone is escorting him: wait for him to come back.'
+    it: 'Nella grotta c''è Snarlsnout, uno gnoll di livello 10: prima pulisci gli gnoll e affrontalo con la vita piena. Se Perith non c''è, qualcuno lo sta scortando: aspetta che torni.'
+  - id: mu100
+    k: D
+    en: '**The Longwalkers**: lead Perith Stormhoof out of the cave @(37.2,64.9)'
+    it: '**The Longwalkers**: accompagna Perith Stormhoof fuori dalla grotta @(37.2,64.9)'
+  - id: mu101
+    k: D
+    en: '**Dwarven Digging**: 5 Prospector''s Picks from the Bael''dun dwarves at the dig to the north, then smash them at the forge in their camp @(33.1,54.8)'
+    it: '**Dwarven Digging**: 5 Prospector''s Pick dai nani Bael''dun allo scavo a nord, poi rompili alla forgia del loro campo @(33.1,54.8)'
+  - k: N
+    en: 'Bael''dun Appraisers heal themselves and the others: kill them first.'
+    it: 'I Bael''dun Appraiser curano sé stessi e gli altri: uccidili per primi.'
+  - id: mu102
+    k: D
+    en: '**Dangers of the Windfury**: 8 Windfury Talons from the harpies just north @(34.6,48.3)'
+    it: '**Dangers of the Windfury**: 8 Windfury Talon dalle arpie appena a nord @(34.6,48.3)'
+  - id: mu103
+    k: T
+    en: '**Rite of Vision** to Seer Wiserunner, inside the cave north of the harpies @(34.3,43.3)'
+    it: '**Rite of Vision** a Seer Wiserunner, dentro la grotta a nord delle arpie @(34.3,43.3)'
+  - id: mu104
+    k: A
+    en: '**Rite of Wisdom** from Seer Wiserunner'
+    it: '**Rite of Wisdom** da Seer Wiserunner'
+  - id: mu105
+    k: G
+    en: 'Thunder Bluff, up the lift north of the cave'
+    it: 'Thunder Bluff, con l''ascensore a nord della grotta'
+  - id: mu106
+    k: D
+    en: 'learn the Thunder Bluff flight path from Tal, by the wind riders on the central rise @(47.0,49.8|Thunder Bluff)'
+    it: 'impara il flight path di Thunder Bluff da Tal, accanto ai wind rider sul rilievo centrale @(47.0,49.8|Thunder Bluff)'
+  - id: mu107
+    k: T
+    en: '**The Longwalkers** to Cairne Bloodhoof, in his lodge @(60.3,51.7|Thunder Bluff)'
+    it: '**The Longwalkers** a Cairne Bloodhoof, nella sua tenda @(60.3,51.7|Thunder Bluff)'
+  - id: mu108
+    k: A
+    race: [tauren]
+    en: '**Stalk With The Earthmother** from Boarton Shadetotem @(39.4,65.8|Thunder Bluff)'
+    it: '**Stalk With The Earthmother** da Boarton Shadetotem @(39.4,65.8|Thunder Bluff)'
+  - id: mu109
+    k: A
+    en: '**Preparation for Ceremony** from Eyahn Eagletalon @(37.8,59.6|Thunder Bluff)'
+    it: '**Preparation for Ceremony** da Eyahn Eagletalon @(37.8,59.6|Thunder Bluff)'
+  - k: N
+    en: 'Keep both for later: the mine charges and the harpy feathers are for level 10 and 11.'
+    it: 'Tienile entrambe per dopo: le cariche della miniera e le piume delle arpie sono per i livelli 10 e 11.'
+  - id: mu110
+    k: G
+    en: 'Red Rocks: take the lift down on the east side of Thunder Bluff and ride east'
+    it: 'Red Rocks: scendi con l''ascensore sul lato est di Thunder Bluff e vai a est'
+  - id: mu111
+    k: A
+    en: '**A Sacred Burial** from Lorekeeper Raintotem @(57.0,34.5)'
+    it: '**A Sacred Burial** da Lorekeeper Raintotem @(57.0,34.5)'
+  - id: mu112
+    k: T
+    en: '**Rite of Wisdom** to the Ancestral Spirit, on top of Red Rocks @(58.3,30.7)'
+    it: '**Rite of Wisdom** all''Ancestral Spirit, in cima alle Red Rocks @(58.3,30.7)'
+  - id: mu113
+    k: A
+    en: '**Journey into Thunder Bluff** from the Ancestral Spirit'
+    it: '**Journey into Thunder Bluff** dall''Ancestral Spirit'
+  - id: mu114
+    k: D
+    en: '**A Sacred Burial**: 8 Bristleback Interlopers around Red Rocks @(58.2,30.8)'
+    it: '**A Sacred Burial**: 8 Bristleback Interloper intorno alle Red Rocks @(58.2,30.8)'
+  - k: N
+    en: 'Thornstarter Igleg, a level 12 quilboar, stands a few steps from the spirit. Pull the Interlopers one at a time, away from him.'
+    it: 'Thornstarter Igleg, un quilboar di livello 12, sta a pochi passi dallo spirito. Tira gli Interloper uno alla volta, lontano da lui.'
+  - id: mu115
+    k: T
+    en: '**A Sacred Burial** to Lorekeeper Raintotem @(57.0,34.5)'
+    it: '**A Sacred Burial** a Lorekeeper Raintotem @(57.0,34.5)'
+  - id: mu116
+    k: T
+    en: '**Journey into Thunder Bluff** to Cairne Bloodhoof: back up the east lift @(60.3,51.7|Thunder Bluff)'
+    it: '**Journey into Thunder Bluff** a Cairne Bloodhoof: risali con l''ascensore est @(60.3,51.7|Thunder Bluff)'
+  - id: mu117
+    k: A
+    en: '**Rites of the Earthmother** from Cairne Bloodhoof'
+    it: '**Rites of the Earthmother** da Cairne Bloodhoof'
+  - k: N
+    en: 'Arra''chea, the kodo of this quest, is level 11: keep it for the end of the chapter.'
+    it: 'Arra''chea, il kodo di questa quest, è di livello 11: tienila per la fine del capitolo.'
+  - id: mu118
+    k: G
+    en: 'down the lift and south along the road to Bloodhoof'
+    it: 'scendi con l''ascensore e vai a sud lungo la strada verso Bloodhoof'
+  - id: mu119
+    k: D
+    race: [tauren]
+    en: '**Thunderhorn Cleansing**: use the Thunderhorn Cleansing Totem by the Thunderhorn Water Well, by the road @(44.1,51.0)'
+    it: '**Thunderhorn Cleansing**: usa il Thunderhorn Cleansing Totem accanto al Thunderhorn Water Well, lungo la strada @(44.1,51.0)'
+  - k: N
+    en: 'Venture Co. Laborers and Taskmasters work around the well. Clear the closest ones first.'
+    it: 'Intorno al pozzo lavorano Venture Co. Laborer e Taskmaster. Prima abbatti quelli più vicini.'
+- title: {en: 6 · Back to Bloodhoof (9–10), it: 6 · Ritorno a Bloodhoof (9–10)}
+  steps:
+  - id: mu120
+    k: T
+    en: '**Chakuyak** to Yaw Sharpmane @(46.9,59.6)'
+    it: '**Chakuyak** a Yaw Sharpmane @(46.9,59.6)'
+  - id: mu121
+    k: T
+    race: [tauren]
+    en: '**Thunderhorn Cleansing** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Thunderhorn Cleansing** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu122
+    k: A
+    race: [tauren]
+    en: '**Wildmane Totem** from Mull Thunderhorn'
+    it: '**Wildmane Totem** da Mull Thunderhorn'
+  - id: mu123
+    k: T
+    en: '**Dwarven Digging** to Baine Bloodhoof @(46.7,63.4)'
+    it: '**Dwarven Digging** a Baine Bloodhoof @(46.7,63.4)'
+  - k: N
+    en: 'Delete the Prospector''s Picks you have left.'
+    it: 'Elimina i Prospector''s Pick che ti sono rimasti.'
+  - id: mu124
+    k: T
+    en: '**Dangers of the Windfury** to Ruul Eagletalon @(46.5,64.9)'
+    it: '**Dangers of the Windfury** a Ruul Eagletalon @(46.5,64.9)'
+  - id: mu125
+    k: A
+    en: '**The Hunter''s Way** from Skorn Whitecloud, at level 10 @(46.0,63.4)'
+    it: '**The Hunter''s Way** da Skorn Whitecloud, al livello 10 @(46.0,63.4)'
+  - id: mu126
+    k: A
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** from Yaw Sharpmane, at level 10 @(46.9,59.6)'
+    it: '**Taming the Beast** da Yaw Sharpmane, al livello 10 @(46.9,59.6)'
+  - id: mu127
+    k: A
+    class: [druid]
+    race: [tauren]
+    en: '**Heeding the Call** from Gennia Runetotem, at level 10 @(47.5,63.0)'
+    it: '**Heeding the Call** da Gennia Runetotem, al livello 10 @(47.5,63.0)'
+  - id: mu128
+    k: A
+    class: [shaman]
+    en: '**Call of Fire** from Narm Skychaser, at level 10 @(47.4,62.5)'
+    it: '**Call of Fire** da Narm Skychaser, al livello 10 @(47.4,62.5)'
+  - id: mu129
+    k: A
+    class: [warrior]
+    en: '**Veteran Uzzek** from Krang Stonehoof, at level 10 @(48.4,63.7)'
+    it: '**Veteran Uzzek** da Krang Stonehoof, al livello 10 @(48.4,63.7)'
+  - k: N
+    class: [shaman, warrior]
+    en: 'Call of Fire and Veteran Uzzek go on in the Barrens: keep them.'
+    it: 'Call of Fire e Veteran Uzzek proseguono nelle Barrens: tienile.'
+  - id: mu130
+    k: TR
+    en: 'your level 10 spells'
+    it: 'gli spell del livello 10'
+  - id: mu131
+    k: D
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast**: use the Taming Rod on an Adult Plainstrider west of the village, from as far as you can @(41.0,59.6)'
+    it: '**Taming the Beast**: usa la Taming Rod su un Adult Plainstrider a ovest del villaggio, dalla distanza più lunga che puoi @(41.0,59.6)'
+  - id: mu132
+    k: T
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** to Yaw Sharpmane'
+    it: '**Taming the Beast** a Yaw Sharpmane'
+  - id: mu133
+    k: A
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** from Yaw Sharpmane: a Prairie Stalker'
+    it: '**Taming the Beast** da Yaw Sharpmane: un Prairie Stalker'
+  - id: mu134
+    k: D
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast**: tame a Prairie Stalker north of the village. Dismiss the plainstrider first @(46.4,55.0)'
+    it: '**Taming the Beast**: addomestica un Prairie Stalker a nord del villaggio. Prima congeda il plainstrider @(46.4,55.0)'
+  - id: mu135
+    k: T
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** to Yaw Sharpmane'
+    it: '**Taming the Beast** a Yaw Sharpmane'
+  - id: mu136
+    k: A
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** from Yaw Sharpmane: a Swoop'
+    it: '**Taming the Beast** da Yaw Sharpmane: uno Swoop'
+  - id: mu137
+    k: D
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast**: tame a Swoop on the plain north of the village. Dismiss the stalker first @(50.1,50.2)'
+    it: '**Taming the Beast**: addomestica uno Swoop nella pianura a nord del villaggio. Prima congeda lo stalker @(50.1,50.2)'
+  - k: N
+    class: [hunter]
+    race: [tauren]
+    en: 'A Swoop''s knockdown breaks the cast: start it again at once.'
+    it: 'L''atterramento dello Swoop interrompe il lancio: ricomincialo subito.'
+  - id: mu138
+    k: T
+    class: [hunter]
+    race: [tauren]
+    en: '**Taming the Beast** to Yaw Sharpmane'
+    it: '**Taming the Beast** a Yaw Sharpmane'
+  - id: mu139
+    k: A
+    class: [hunter]
+    race: [tauren]
+    en: '**Training the Beast** from Yaw Sharpmane: Holt Thunderhorn, in Thunder Bluff'
+    it: '**Training the Beast** da Yaw Sharpmane: Holt Thunderhorn, a Thunder Bluff'
+- title: {en: 7 · The Venture Co. Mine and the Galak (10–11), it: 7 · La Venture Co. Mine e i Galak (10–11)}
+  steps:
+  - id: mu140
+    k: T
+    en: '**The Ravaged Caravan** to Morin Cloudstalker @(54.8,64.3)'
+    it: '**The Ravaged Caravan** a Morin Cloudstalker @(54.8,64.3)'
+  - id: mu141
+    k: A
+    en: '**The Venture Co.** and **Supervisor Fizsprocket** from Morin Cloudstalker'
+    it: '**The Venture Co.** e **Supervisor Fizsprocket** da Morin Cloudstalker'
+  - id: mu142
+    k: D
+    en: '**Drive Them Out**: 6 Galak Centaurs, 4 Galak Outrunners and Herak''s Head from Herak the Pillager, at the centaur camp to the east @(60.5,59.7)'
+    it: '**Drive Them Out**: 6 Galak Centaur, 4 Galak Outrunner e la Herak''s Head da Herak the Pillager, all''accampamento dei centauri a est @(60.5,59.7)'
+  - k: N
+    en: 'Stormherald Ukta, a level 12 centaur, stands just north of Herak. Pull Herak alone.'
+    it: 'Stormherald Ukta, un centauro di livello 12, sta appena a nord di Herak. Tira Herak da solo.'
+  - id: mu143
+    k: D
+    race: [tauren]
+    en: '**Wildmane Totem**: 8 Prairie Alpha Teeth from the Prairie Wolf Alphas around the camp @(60.1,63.7)'
+    it: '**Wildmane Totem**: 8 Prairie Alpha Tooth dai Prairie Wolf Alpha intorno all''accampamento @(60.1,63.7)'
+  - id: mu144
+    k: G
+    en: 'the Venture Co. Mine, north @(61.5,47.5)'
+    it: 'la Venture Co. Mine, a nord @(61.5,47.5)'
+  - id: mu145
+    k: D
+    en: '**The Venture Co.**: 14 Venture Co. Workers and 6 Venture Co. Supervisors, in and around the mine @(58.2,52.9)'
+    it: '**The Venture Co.**: 14 Venture Co. Worker e 6 Venture Co. Supervisor, dentro e intorno alla miniera @(58.2,52.9)'
+  - id: mu146
+    k: D
+    race: [tauren]
+    en: '**Stalk With The Earthmother**: 5 Seaforium Mining Charges from the carts of Blasting Supplies in the mine @(58.5,47.7)'
+    it: '**Stalk With The Earthmother**: 5 Seaforium Mining Charge dai carrelli di Blasting Supplies nella miniera @(58.5,47.7)'
+  - id: mu147
+    k: D
+    en: '**Supervisor Fizsprocket**: his clipboard. He works deep in the mine: follow the right-hand wall @(61.2,49.3)'
+    it: '**Supervisor Fizsprocket**: il suo clipboard. Lavora in fondo alla miniera: segui la parete di destra @(61.2,49.3)'
+  - k: N
+    en: 'Fizsprocket is level 12, among Workers and Supervisors. A bad pull is hard to run from in the tunnels.'
+    it: 'Fizsprocket è di livello 12, tra Worker e Supervisor. Nei tunnel è difficile scappare da un pull sbagliato.'
+  - id: mu148
+    k: A
+    en: '**Fizsprocket''s Notes**: right-click the Mulgore Expansion Plans he drops'
+    it: '**Fizsprocket''s Notes**: clicca col destro le Mulgore Expansion Plans che droppa'
+  - id: mu149
+    k: D
+    en: '**Fizsprocket''s Notes**: the three pages in the mine: Shredder Operation Instructions @(58.6,47.3), One "Gerenzo", of Stonetalon @(59.0,46.4) and Barrens Operations Best Practices @(61.7,47.3)'
+    it: '**Fizsprocket''s Notes**: le tre pagine nella miniera: Shredder Operation Instructions @(58.6,47.3), One "Gerenzo", of Stonetalon @(59.0,46.4) e Barrens Operations Best Practices @(61.7,47.3)'
+  - id: mu150
+    k: T
+    en: '**The Venture Co.**, **Supervisor Fizsprocket** and **Fizsprocket''s Notes** to Morin Cloudstalker @(54.8,64.3)'
+    it: '**The Venture Co.**, **Supervisor Fizsprocket** e **Fizsprocket''s Notes** a Morin Cloudstalker @(54.8,64.3)'
+  - id: mu151
+    k: S
+    en: '**Ceasing Operations** from Morin Cloudstalker: the Clearcutter Key drops from the Venture Co. Clearclutter, a level 12 elite shredder past the far end of the mine. Take it only with a group.'
+    it: '**Ceasing Operations** da Morin Cloudstalker: la Clearcutter Key la droppa il Venture Co. Clearclutter, uno shredder elite di livello 12 oltre il fondo della miniera. Prendila solo in gruppo.'
+  - id: mu152
+    k: T
+    en: '**Drive Them Out** to Baine Bloodhoof @(46.7,63.4)'
+    it: '**Drive Them Out** a Baine Bloodhoof @(46.7,63.4)'
+  - id: mu153
+    k: A
+    en: '**The High Chieftain** from Baine Bloodhoof'
+    it: '**The High Chieftain** da Baine Bloodhoof'
+  - id: mu154
+    k: T
+    race: [tauren]
+    en: '**Wildmane Totem** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Wildmane Totem** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu155
+    k: A
+    race: [tauren]
+    en: '**Wildmane Cleansing** from Mull Thunderhorn'
+    it: '**Wildmane Cleansing** da Mull Thunderhorn'
+- title: {en: 8 · Northern Mulgore and Thunder Bluff (11–12), it: 8 · Mulgore del nord e Thunder Bluff (11–12)}
+  steps:
+  - id: mu156
+    k: D
+    en: '**The Hunter''s Way**: 4 Flatland Prowler Claws from the Flatland Prowlers on the northern plains @(49.3,28.5)'
+    it: '**The Hunter''s Way**: 4 Flatland Prowler Claw dai Flatland Prowler nelle pianure del nord @(49.3,28.5)'
+  - id: mu157
+    k: D
+    en: '**Rites of the Earthmother**: the Horn of Arra''chea from Arra''chea, the kodo that circles northern Mulgore @(51.2,24.8)'
+    it: '**Rites of the Earthmother**: il Horn of Arra''chea da Arra''chea, il kodo che gira per il nord di Mulgore @(51.2,24.8)'
+  - k: N
+    en: 'The Rake, a level 10 rare cat, prowls the same ground. Take them one at a time at full health.'
+    it: 'Nella stessa zona gira The Rake, un felino rare di livello 10. Affrontali uno alla volta con la vita piena.'
+  - id: mu158
+    k: D
+    race: [tauren]
+    en: '**Wildmane Cleansing**: use the Wildmane Cleansing Totem by the Wildmane Water Well @(42.5,24.7)'
+    it: '**Wildmane Cleansing**: usa il Wildmane Cleansing Totem accanto al Wildmane Water Well @(42.5,24.7)'
+  - k: N
+    en: 'Enforcer Emilgund, a level 11 rare goblin, can be in the Venture Co. camp south-west of the well. Use the totem and move on.'
+    it: 'Nel campo della Venture Co. a sud-ovest del pozzo può esserci Enforcer Emilgund, un goblin rare di livello 11. Usa il totem e prosegui.'
+  - id: mu159
+    k: D
+    en: '**Preparation for Ceremony**: 6 Azure Feathers from the Windfury Sorceresses and 6 Bronze Feathers from the Windfury Matriarchs at the harpy camp west of the well @(33.0,31.3)'
+    it: '**Preparation for Ceremony**: 6 Azure Feather dalle Windfury Sorceress e 6 Bronze Feather dalle Windfury Matriarch nell''accampamento delle arpie a ovest del pozzo @(33.0,31.3)'
+  - k: N
+    en: 'The camp is crowded: pull from the edge, one at a time.'
+    it: 'L''accampamento è affollato: tira dal bordo, una alla volta.'
+  - k: N
+    en: 'Ghost Howl, a level 12 rare wolf, walks the northern plains. If you kill him, his Demon Scarred Cloak starts a quest for Skorn Whitecloud.'
+    it: 'Nelle pianure del nord gira Ghost Howl, un lupo rare di livello 12. Se lo uccidi, il suo Demon Scarred Cloak fa partire una quest per Skorn Whitecloud.'
+  - id: mu160
+    k: G
+    en: 'Thunder Bluff, up the lift'
+    it: 'Thunder Bluff, con l''ascensore'
+  - id: mu161
+    k: T
+    en: '**The High Chieftain** and **Rites of the Earthmother** to Cairne Bloodhoof @(60.3,51.7|Thunder Bluff)'
+    it: '**The High Chieftain** e **Rites of the Earthmother** a Cairne Bloodhoof @(60.3,51.7|Thunder Bluff)'
+  - id: mu162
+    k: T
+    en: '**The Hunter''s Way** to Melor Stonehoof, on Hunter Rise @(61.5,80.9|Thunder Bluff)'
+    it: '**The Hunter''s Way** a Melor Stonehoof, sulla Hunter Rise @(61.5,80.9|Thunder Bluff)'
+  - id: mu163
+    k: A
+    en: '**Sergra Darkthorn** from Melor Stonehoof: Sergra waits at the Crossroads'
+    it: '**Sergra Darkthorn** da Melor Stonehoof: Sergra ti aspetta alle Crossroads'
+  - id: mu164
+    k: T
+    class: [hunter]
+    race: [tauren]
+    en: '**Training the Beast** to Holt Thunderhorn, on Hunter Rise @(57.3,89.8|Thunder Bluff)'
+    it: '**Training the Beast** a Holt Thunderhorn, sulla Hunter Rise @(57.3,89.8|Thunder Bluff)'
+  - id: mu165
+    k: T
+    en: '**Preparation for Ceremony** to Eyahn Eagletalon @(37.8,59.6|Thunder Bluff)'
+    it: '**Preparation for Ceremony** a Eyahn Eagletalon @(37.8,59.6|Thunder Bluff)'
+  - id: mu166
+    k: T
+    race: [tauren]
+    en: '**Stalk With The Earthmother** to Boarton Shadetotem @(39.4,65.8|Thunder Bluff)'
+    it: '**Stalk With The Earthmother** a Boarton Shadetotem @(39.4,65.8|Thunder Bluff)'
+  - k: N
+    race: [tauren]
+    en: 'Boarton''s next two quests send you back to the harpies for Windfury Cones, then ask for a Raw Brilliant Smallfish. Take them only if you have time to spare.'
+    it: 'Le due quest successive di Boarton ti rimandano dalle arpie per le Windfury Cone, poi chiedono un Raw Brilliant Smallfish. Prendile solo se hai tempo da dedicarci.'
+  - id: mu167
+    k: T
+    class: [druid]
+    race: [tauren]
+    en: '**Heeding the Call** to Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
+    it: '**Heeding the Call** a Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
+  - id: mu168
+    k: A
+    class: [druid]
+    race: [tauren]
+    en: '**Moonglade** from Turak Runetotem'
+    it: '**Moonglade** da Turak Runetotem'
+  - k: N
+    class: [druid]
+    race: [tauren]
+    en: 'Moonglade starts the bear form quests: Teleport: Moonglade takes you there and back. Do them now or on your next visit.'
+    it: 'Moonglade fa partire le quest della forma d''orso: Teleport: Moonglade ti porta lì e indietro. Falle ora o alla prossima visita.'
+  - id: mu169
+    k: H
+    en: 'hearth to Bloodhoof Village'
+    it: 'hearth a Bloodhoof Village'
+  - id: mu170
+    k: T
+    race: [tauren]
+    en: '**Wildmane Cleansing** to Mull Thunderhorn @(47.5,63.6)'
+    it: '**Wildmane Cleansing** a Mull Thunderhorn @(47.5,63.6)'
+  - id: mu171
+    k: A
+    race: [tauren]
+    en: '**Thunderhorn''s Report** from Mull Thunderhorn'
+    it: '**Thunderhorn''s Report** da Mull Thunderhorn'
+  - k: N
+    race: [tauren]
+    en: 'Keep it for your next visit to Thunder Bluff: Arch Druid Hamuul Runetotem is on Elder Rise.'
+    it: 'Tienila per la prossima visita a Thunder Bluff: Arch Druid Hamuul Runetotem è sulla Elder Rise.'
+  - id: mu172
+    k: T
+    en: '**The Demon Scarred Cloak** to Skorn Whitecloud, if Ghost Howl dropped it @(46.0,63.4)'
+    it: '**The Demon Scarred Cloak** a Skorn Whitecloud, se Ghost Howl l''ha droppato @(46.0,63.4)'
+  - id: mu173
+    k: G
+    en: 'east along the road out of Mulgore into the Barrens, to Camp Taurajo @(44.9,58.6|The Barrens)'
+    it: 'a est lungo la strada che esce da Mulgore, nelle Barrens, fino a Camp Taurajo @(44.9,58.6|The Barrens)'
+  - id: mu174
+    k: A
+    race: [tauren]
+    en: '**Journey to the Crossroads** from Kirge Sternhorn, at the camp''s entrance @(44.9,58.6|The Barrens)'
+    it: '**Journey to the Crossroads** da Kirge Sternhorn, all''ingresso del campo @(44.9,58.6|The Barrens)'
+  - id: mu175
+    k: G
+    en: 'north along the road to the Crossroads: **Sergra Darkthorn** and **Journey to the Crossroads** go there @(52.2,31.0|The Barrens)'
+    it: 'a nord lungo la strada fino alle Crossroads: **Sergra Darkthorn** e **Journey to the Crossroads** vanno lì @(52.2,31.0|The Barrens)'

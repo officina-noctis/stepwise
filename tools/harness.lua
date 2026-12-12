@@ -1474,11 +1474,12 @@ do
     FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
     local D = ns.Data
     local saved = { raceRoute = D.raceRoute, raceFaction = D.raceFaction, mainRoutes = D.mainRoutes, prep = D.prep, races = D.races }
-    local rr = {}
-    for k, v in pairs(D.raceRoute) do rr[k] = v end
+    -- the Alliance races of the data, and a test route for three Horde races
+    local rr, rf = {}, {}
+    for k, v in pairs(D.raceRoute) do
+        if (D.raceFaction or {})[k] ~= "horde" then rr[k], rf[k] = v, "alliance" end
+    end
     rr.orc, rr.undead, rr.windshaper = "h-orc", "h-orc", "h-orc"
-    local rf = {}
-    for k in pairs(D.raceRoute) do rf[k] = "alliance" end
     rf.orc, rf.undead, rf.windshaper = "horde", "horde", "horde"
     D.raceRoute, D.raceFaction = rr, rf
     D.mainRoutes = { alliance = D.mainRoute, horde = "h-orc" }
@@ -1600,6 +1601,52 @@ do
     realprint("ALL OK Durotar")
 end
 
+-- Mulgore: the Tauren starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.tauren == "mulgore" and D.raceFaction.tauren == "horde", "data: Tauren start in Mulgore")
+    login("Warrior", "WARRIOR", "Tauren")
+    check(FG.routeName == "mulgore" and FG.CDB.chapter == "mulgore" and FG:CurrentStep().id == "mu001", "tauren warrior: Mulgore at mu001")
+    check(FG:IsVisible(FG.stepById["mu008"]) and not FG:IsVisible(FG.stepById["mu011"]) and FG.stepById["du001"] == nil,
+        "tauren warrior: Simple Note, not the druid's Verdant Note, no Durotar")
+    login("Druid", "DRUID", "Tauren")
+    check(FG:IsVisible(FG.stepById["mu011"]) and FG:IsVisible(FG.stepById["mu127"]) and not FG:IsVisible(FG.stepById["mu126"]),
+        "tauren druid: Verdant Note and Heeding the Call, not the hunter's Taming the Beast")
+    login("Warrior", "WARRIOR", "Orc")
+    check(FG.routeName == "durotar" and FG.stepById["mu001"] == nil, "orc warrior: no Mulgore")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "mu027:call-of-earth", "mu039:call-of-earth", "mu041:call-of-earth" }) == "1519,1520,1521"
+        and ids({ "du049:call-of-earth", "du062:call-of-earth", "du065:call-of-earth" }) == "1516,1517,1518",
+        "Call of Earth: 1519-1521 in Mulgore, 1516-1518 in Durotar, each chain on its own")
+    check(ids({ "mu054:rite-of-vision", "mu062:rite-of-vision", "mu076:rite-of-vision" }) == "767,771,772"
+        and ids({ "mu014:rites-of-the-earthmother", "mu037:rites-of-the-earthmother", "mu117:rites-of-the-earthmother" }) == "755,763,776"
+        and ids({ "mu126:taming-the-beast", "mu133:taming-the-beast", "mu136:taming-the-beast" }) == "6061,6087,6088",
+        "same-title chains: Rite of Vision, Rites of the Earthmother, Taming the Beast in order")
+    accept(747, "The Hunt Begins")
+    login("Warrior", "WARRIOR", "Tauren")
+    check(FG:IsDone(FG.stepById["mu001"]) and FG:CurrentStep().id == "mu002", "accepting The Hunt Begins checks mu001")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Mulgore")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
@@ -1625,7 +1672,7 @@ do
         end
     end
     check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
-    check(horde_n == 13, "13 Horde race/class pairs: Orc and Troll (" .. horde_n .. ")")
+    check(horde_n == 17, "17 Horde race/class pairs: Orc, Troll and Tauren (" .. horde_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do
