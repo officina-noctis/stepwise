@@ -1730,6 +1730,41 @@ do
     realprint("ALL OK Windshaper")
 end
 
+-- Silverpine Forest: the Undead go on from Tirisfal Glades
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race or "Scourge", race or "Scourge" end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.routes.tirisfal[1] == "tirisfal" and D.routes.tirisfal[2] == "silverpine", "data: the Undead route goes on to Silverpine Forest")
+    login("Rogue", "ROGUE")
+    local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
+    check(v("sp001") and v("sp006") and v("sp065"), "undead rogue: Silverpine, with the Deathstalkers quests")
+    login("Mage", "MAGE")
+    check(v("sp001") and not v("sp006") and not v("sp065"), "undead mage: Silverpine, without the rogue's quests")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "sp020:arugals-folly", "sp029:arugals-folly", "sp046:arugals-folly" }) == "422,423,424"
+        and ids({ "sp065:the-deathstalkers", "sp067:the-deathstalkers", "sp070:the-deathstalkers" }) == "1898,1899,1978",
+        "same-title chains: Arugal's Folly and The Deathstalkers in order")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Silverpine")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
