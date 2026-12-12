@@ -4,6 +4,7 @@
 title: The Deadmines
 zone: Westfall
 levels: 17–26
+faction: alliance
 sections:
 - title: 1 · Stormwind (17+)
   steps:

@@ -1447,16 +1447,115 @@ do
     -- every chapter of every route renders
     for name, list in pairs(D.routes) do
         FG.CDB.route = name
+        -- a route is followed by a character of its faction
+        for race, r in pairs(D.raceRoute) do
+            if r == name then FG.factionToken = (D.raceFaction or {})[race] or "alliance" end
+        end
         FG:ApplyRoute() FG:BuildIndexes()
         local n = 0
         for _, cid in ipairs(list) do if FG:SetChapter(cid) then n = n + 1 end end
         check(n == #list, string.format("%s: all %d chapters render", name, #list))
     end
     FG.CDB.route = nil
+    FG.factionToken = "alliance"
     login("Priest", "PRIEST", "Gnome")
     level = 1
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
     realprint("ALL OK race routes")
+end
+
+-- Horde: the faction picks the routes, the race tokens and the prep guides (a test route on the data)
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local saved = { raceRoute = D.raceRoute, raceFaction = D.raceFaction, mainRoutes = D.mainRoutes, prep = D.prep, races = D.races }
+    local rr = {}
+    for k, v in pairs(D.raceRoute) do rr[k] = v end
+    rr.orc, rr.undead, rr.windshaper = "h-orc", "h-orc", "h-orc"
+    local rf = {}
+    for k in pairs(D.raceRoute) do rf[k] = "alliance" end
+    rf.orc, rf.undead, rf.windshaper = "horde", "horde", "horde"
+    D.raceRoute, D.raceFaction = rr, rf
+    D.mainRoutes = { alliance = D.mainRoute, horde = "h-orc" }
+    D.races = {}
+    for c, list in pairs(saved.races) do D.races[c] = list end
+    D.races.shaman = { "orc" }
+    D.chapters["h-test"] = { title = { en = "Durotar", it = "Durotar" }, zone = "Durotar", levels = "1–10",
+        sections = { en = { "1 · Valley of Trials (1–5)" }, it = { "1 · Valley of Trials (1–5)" } },
+        steps = {
+            { id = "hx001", k = "G", sec = 1, en = "go to the Den", it = "vai alla Den" },
+            { id = "hx002", k = "G", sec = 1, f = { race = "orc,undead,windshaper" }, en = "the Horde only", it = "solo Orda" },
+        } }
+    D.chapters["dg-h-test"] = { title = { en = "Horde prep", it = "Horde prep" }, zone = "Durotar", levels = "13–18",
+        prep = true, faction = "horde", sections = { en = { "1 · Prep (13–18)" }, it = { "1 · Prep (13–18)" } },
+        steps = { { id = "xhx001", k = "G", sec = 1, loc = "out", en = "go", it = "vai" } } }
+    D.routes["h-orc"] = { "h-test" }
+    local prep = {}
+    for _, cid in ipairs(saved.prep) do
+        prep[#prep + 1] = cid
+        D.chapters[cid].faction = D.chapters[cid].faction or "alliance"
+    end
+    prep[#prep + 1] = "dg-h-test"
+    D.prep = prep
+    local function login(name, token, race, faction)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return faction, faction end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    local function said(pat)
+        for _, l in ipairs(printed) do if l:find(pat) then return true end end
+        return false
+    end
+    local function hasPrep(cid) for _, x in ipairs(FG.prepOrder) do if x == cid then return true end end return false end
+
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    check(FG:Faction() == "horde" and FG.routeName == "h-orc" and FG.routeWhy == "race", "orc: the Horde route of its race")
+    check(FG.CDB.chapter == "h-test" and FG:CurrentStep().id == "hx001", "orc: starts in the Horde starting zone")
+    check(FG:IsVisible(FG.stepById["hx002"]) and FG.stepById["dm001"] == nil, "orc: Horde steps shown, Alliance chapters left out")
+    check(hasPrep("dg-h-test") and not hasPrep(saved.prep[1]), "orc: only the Horde prep guides")
+    login("Warrior", "WARRIOR", "Scourge", "Horde")
+    check(FG.raceToken == "undead" and FG.routeName == "h-orc", "race token Scourge -> undead")
+    for _, tok in ipairs({ "Skyborne", "HighOrderSkyborne", "SKYBORNE_HORDE" }) do
+        login("Warrior", "WARRIOR", tok, "Horde")
+        check(FG.raceToken == "windshaper" and FG.routeName == "h-orc", "Horde race token " .. tok .. " -> windshaper")
+    end
+    login("Warrior", "WARRIOR", "Windshaper", "Horde")
+    check(FG.raceToken == "windshaper", "race token Windshaper -> windshaper")
+    -- a Horde race the guide has no route for: the class's Horde race, else the Horde main route
+    login("Shaman", "SHAMAN", "Tauren", "Horde")
+    check(FG.routeName == "h-orc" and FG.routeWhy == "class", "tauren shaman: the route of the Orc Shaman")
+    login("Paladin", "PALADIN", "Tauren", "Horde")
+    check(FG.routeName == "h-orc" and FG.routeWhy == "default", "a Horde paladin: the Horde main route, not an Alliance one")
+    check(said("no paladin steps for your faction") and not said("Human"), "a Horde paladin: told the Horde has no paladin steps, no Alliance race named")
+    -- /sw route lists and takes only the routes of your faction
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    printed = {}
+    SlashCmdList.STEPWISE("route ironforge")
+    check(said("unknown route") and said("h%-orc") and not said("teldrassil") and FG.routeName == "h-orc",
+        "/sw route: an Alliance route is refused for an orc")
+    FG.CDB.route = "ironforge"
+    login("Warrior", "WARRIOR", "Orc", "Horde")
+    check(FG.routeName == "h-orc", "a saved Alliance route is ignored on a Horde character")
+    FG.CDB.route = nil
+    -- the Alliance is unchanged
+    login("Priest", "PRIEST", "Gnome", "Alliance")
+    check(FG.routeName == "ironforge" and FG.stepById["hx001"] == nil and not hasPrep("dg-h-test") and hasPrep(saved.prep[1]),
+        "gnome priest: no Horde chapter or prep guide")
+    login("Rogue", "ROGUE", "Skyborne", "Alliance")
+    check(FG.raceToken == "skyborne" and FG.routeName == "zephras", "Alliance Skyborne: still Zephras Isle")
+
+    for k, v in pairs(saved) do D[k] = v end
+    D.chapters["h-test"], D.chapters["dg-h-test"], D.routes["h-orc"] = nil, nil, nil
+    UnitFactionGroup = nil
+    FG.CDB.chapter, FG.CDB.prep = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    level = 1
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    realprint("ALL OK Horde routes")
 end
 
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
@@ -1467,6 +1566,8 @@ do
     local function login(name, token, race)
         UnitClass = function() return name, token end
         UnitRace = function() return race, race end
+        local f = (D.raceFaction or {})[FG.NormRace(race)] == "horde" and "Horde" or "Alliance"
+        UnitFactionGroup = function() return f, f end
         level = 1
         printed = {}
         fire("PLAYER_LOGIN")
@@ -1475,9 +1576,13 @@ do
         for _, l in ipairs(printed) do if l:find(pat) then return true end end
         return false
     end
-    local pairs_n = 0
-    for _, list in pairs(D.races) do pairs_n = pairs_n + #list end
-    check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 race/class pairs (" .. pairs_n .. ")")
+    local pairs_n, horde_n = 0, 0
+    for _, list in pairs(D.races) do
+        for _, r in ipairs(list) do
+            if (D.raceFaction or {})[r] == "horde" then horde_n = horde_n + 1 else pairs_n = pairs_n + 1 end
+        end
+    end
+    check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do
@@ -1527,6 +1632,7 @@ do
     FG.CDB.chapter = nil
     login("Priest", "PRIEST", "Gnome")
     check(FG.routeName == "ironforge" and FG.CDB.chapter == "dun-morogh", "gnome priest: Dun Morogh again")
+    UnitFactionGroup = nil
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
     realprint("ALL OK 0.9.2 races and classes")
 end

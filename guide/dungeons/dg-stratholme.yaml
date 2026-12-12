@@ -4,6 +4,7 @@
 title: Stratholme
 zone: Eastern Plaguelands
 levels: 58–60
+faction: alliance
 sections:
 - title: 1 · Light's Hope Chapel (55+)
   steps:
