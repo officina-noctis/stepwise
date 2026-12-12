@@ -1,0 +1,239 @@
+# hinterlands-horde: The Hinterlands
+# Format: guide/README.md
+
+title: The Hinterlands
+zone: The Hinterlands
+levels: 48–49
+provisional: true
+sections:
+- title: {en: 1 · The Undercity and the ride across (48), it: 1 · Undercity e la traversata (48)}
+  steps:
+  - id: hv001
+    k: G
+    race: [tauren]
+    en: 'fly to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: hv002
+    k: G
+    en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar), then take the zeppelin to the Undercity'
+    it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar), poi prendi lo zeppelin per Undercity'
+  - id: hv003
+    k: T
+    en: '**Return to Apothecary Zinge** to Apothecary Zinge, in the Apothecarium @(50.1,68.0|Undercity)'
+    it: '**Return to Apothecary Zinge** ad Apothecary Zinge, nell''Apothecarium @(50.1,68.0|Undercity)'
+  - id: hv004
+    k: G
+    en: 'fly to Tarren Mill from Michael Garrett @(63.2,48.6|Undercity)'
+    it: 'vola a Tarren Mill da Michael Garrett @(63.2,48.6|Undercity)'
+  - id: hv005
+    k: G
+    en: 'north-east out of Tarren Mill on the road into the Hinterlands, then east along it across the whole zone to Revantusk Village, the troll village on the east coast @(78.4,80.0). It''s a long ride.'
+    it: 'a nord-est fuori da Tarren Mill sulla strada verso le Hinterlands, poi a est lungo la strada attraverso tutta la zona fino a Revantusk Village, il villaggio troll sulla costa est @(78.4,80.0). È una lunga cavalcata.'
+  - k: N
+    en: 'Aerie Peak, the Wildhammer town just past the border, is Alliance: keep clear of its guards.'
+    it: 'Aerie Peak, la città Wildhammer appena oltre il confine, è dell''Alleanza: stai lontano dalle sue guardie.'
+- title: 2 · Revantusk Village (48)
+  steps:
+  - id: hv006
+    k: D
+    en: 'learn the Revantusk Village flight path from Gorkas, on the cliff by the shore @(81.7,81.8)'
+    it: 'impara il flight path di Revantusk Village da Gorkas, sulla scogliera vicino alla riva @(81.7,81.8)'
+  - id: hv007
+    k: H
+    en: 'set your hearthstone with Lard, the innkeeper @(78.1,81.4)'
+    it: 'imposta la pietra del ritorno da Lard, il locandiere @(78.1,81.4)'
+  - id: hv008
+    k: A
+    en: '**Lard Lost His Lunch** from Lard'
+    it: '**Lard Lost His Lunch** da Lard'
+  - id: hv009
+    k: A
+    en: '**Gammerita, Mon!** and **Snapjaws, Mon!** from Katoom the Angler @(80.3,81.5)'
+    it: '**Gammerita, Mon!** e **Snapjaws, Mon!** da Katoom the Angler @(80.3,81.5)'
+  - id: hv010
+    k: A
+    en: '**Stalking the Stalkers**, **Hunt the Savages**, **Avenging the Fallen** and **Separation Anxiety** from Huntsman Markhor @(79.2,79.5)'
+    it: '**Stalking the Stalkers**, **Hunt the Savages**, **Avenging the Fallen** e **Separation Anxiety** da Huntsman Markhor @(79.2,79.5)'
+  - id: hv011
+    k: A
+    en: '**Message to the Wildhammer** from Otho Moji''ko @(79.4,79.1)'
+    it: '**Message to the Wildhammer** da Otho Moji''ko @(79.4,79.1)'
+  - id: hv012
+    k: A
+    en: '**Cannibalistic Cousins** from Mystic Yayo''jin @(78.8,78.3)'
+    it: '**Cannibalistic Cousins** da Mystic Yayo''jin @(78.8,78.3)'
+  - id: hv013
+    k: A
+    en: '**Vilebranch Hooligans** from Smith Slagtree @(77.2,80.1)'
+    it: '**Vilebranch Hooligans** da Smith Slagtree @(77.2,80.1)'
+  - id: hv014
+    k: A
+    en: '**Witch Doctor Ti''ik** from Qujo @(78.0,77.8)'
+    it: '**Witch Doctor Ti''ik** da Qujo @(78.0,77.8)'
+  - k: N
+    en: 'Primal Torntusk''s Dark Vessels and the Call to Arms! board send you into Jintha''Alor, full of elite trolls: skip them.'
+    it: 'Dark Vessels di Primal Torntusk e la bacheca Call to Arms! ti mandano a Jintha''Alor, piena di troll élite: saltale.'
+- title: {en: 3 · The east coast (48), it: 3 · La costa est (48)}
+  steps:
+  - id: hv015
+    k: D
+    en: '**Snapjaws, Mon!**: 15 Saltwater Snapjaws, the turtles along the shore north of the village @(81.5,60.4)'
+    it: '**Snapjaws, Mon!**: 15 Saltwater Snapjaw, le tartarughe lungo la riva a nord del villaggio @(81.5,60.4)'
+  - id: hv016
+    k: D
+    en: '**Gammerita, Mon!**: Katoom''s Best Lure from Gammerita, an elite turtle (48) on the beach below the Overlook Cliffs, with your group @(80.4,58.2)'
+    it: '**Gammerita, Mon!**: Katoom''s Best Lure da Gammerita, una tartaruga élite (48) sulla spiaggia sotto le Overlook Cliffs, con il gruppo @(80.4,58.2)'
+  - id: hv017
+    k: D
+    en: '**Lard Lost His Lunch**: Lard''s Lunch from the Vilebranch Kidnapper (49) on the small island off the coast to the north @(84.6,41.2)'
+    it: '**Lard Lost His Lunch**: Lard''s Lunch dal Vilebranch Kidnapper (49) sull''isoletta al largo della costa a nord @(84.6,41.2)'
+- title: 4 · Quel'Danil Lodge (48)
+  steps:
+  - id: hv018
+    k: G
+    en: 'west across the north of the zone to Quel''Danil Lodge, the high elf lodge in the hills @(26.7,48.6)'
+    it: 'a ovest attraverso il nord della zona fino a Quel''Danil Lodge, il casale degli alti elfi sulle colline @(26.7,48.6)'
+  - id: hv019
+    k: T
+    en: '**Ripple Recovery** to Gilveradin Sunchaser, in his camp beside the lodge @(26.7,48.6)'
+    it: '**Ripple Recovery** a Gilveradin Sunchaser, nel suo campo accanto al casale @(26.7,48.6)'
+  - id: hv020
+    k: A
+    en: '**A Sticky Situation** from Gilveradin Sunchaser'
+    it: '**A Sticky Situation** da Gilveradin Sunchaser'
+  - id: hv021
+    k: D
+    en: '**Message to the Wildhammer**: 15 each of Highvale Outrunners, Scouts, Marksmen and Rangers, the elves around the lodge @(32.2,48.9). The Rangers (46–47) keep to its west side @(30.6,47.1).'
+    it: '**Message to the Wildhammer**: 15 a testa di Highvale Outrunner, Scout, Marksman e Ranger, gli elfi attorno al casale @(32.2,48.9). I Ranger (46–47) stanno sul lato ovest @(30.6,47.1).'
+  - id: hv022
+    k: A
+    en: '**Rin''ji is Trapped!** from Rin''ji, held inside the lodge @(30.7,46.9)'
+    it: '**Rin''ji is Trapped!** da Rin''ji, prigioniero dentro il casale @(30.7,46.9)'
+  - id: hv023
+    k: D
+    en: '**Rin''ji is Trapped!**: lead Rin''ji out of the lodge and keep the elves off him. His secret waits at the Overlook Cliffs, at the end of the chapter.'
+    it: '**Rin''ji is Trapped!**: porta Rin''ji fuori dal casale e tieni lontani gli elfi. Il suo segreto ti aspetta alle Overlook Cliffs, alla fine del capitolo.'
+- title: {en: 5 · Skulk Rock and the middle of the zone (48–49), it: 5 · Skulk Rock e il centro della zona (48–49)}
+  steps:
+  - id: hv024
+    k: D
+    en: '**A Sticky Situation**: 10 Hinterlands Honey Ripples from the Horde Supply Crates around the abandoned Horde camp at Skulk Rock, east in the middle of the zone @(56.9,41.1)'
+    it: '**A Sticky Situation**: 10 Hinterlands Honey Ripple dalle Horde Supply Crate attorno al campo abbandonato dell''Orda a Skulk Rock, a est al centro della zona @(56.9,41.1)'
+  - id: hv025
+    k: D
+    en: '**Vilebranch Hooligans**: Slagtree''s Lost Tools, on the ground in one of the Vilebranch troll camps east of Skulk Rock @(62.0,43.7)'
+    it: '**Vilebranch Hooligans**: Slagtree''s Lost Tools, a terra in uno dei campi dei troll Vilebranch a est di Skulk Rock @(62.0,43.7)'
+  - id: hv026
+    k: D
+    en: '**Cannibalistic Cousins**: 30 Vilebranch Scalpers in the same camps @(53.9,48.5); the 15 Soothsayers come later, at the Altar of Zul'
+    it: '**Cannibalistic Cousins**: 30 Vilebranch Scalper negli stessi campi @(53.9,48.5); i 15 Soothsayer vengono dopo, all''Altar of Zul'
+  - id: hv027
+    k: D
+    en: '**Hunt the Savages**: 20 Savage Owlbeasts, all over the middle of the zone @(58.4,50.6)'
+    it: '**Hunt the Savages**: 20 Savage Owlbeast, in tutto il centro della zona @(58.4,50.6)'
+  - id: hv028
+    k: D
+    en: '**Avenging the Fallen**: the Skylord Plume from a Razorbeak Skylord (46–48), the big gryphons over the same hills @(60.3,49.8)'
+    it: '**Avenging the Fallen**: la Skylord Plume da un Razorbeak Skylord (46–48), i grifoni grandi sopra le stesse colline @(60.3,49.8)'
+  - id: hv029
+    k: D
+    en: '**Stalking the Stalkers**: 10 Silvermane Stalkers, the wolves a little further east @(66.8,53.5); the Howlers are in the west'
+    it: '**Stalking the Stalkers**: 10 Silvermane Stalker, i lupi un po'' più a est @(66.8,53.5); gli Howler sono a ovest'
+  - id: hv030
+    k: G
+    en: 'back west to Quel''Danil Lodge'
+    it: 'torna a ovest a Quel''Danil Lodge'
+  - id: hv031
+    k: T
+    en: '**A Sticky Situation** to Gilveradin Sunchaser @(26.7,48.6)'
+    it: '**A Sticky Situation** a Gilveradin Sunchaser @(26.7,48.6)'
+  - id: hv032
+    k: A
+    en: '**Ripple Delivery** from Gilveradin Sunchaser. Keep it: Dran Droffers is in Orgrimmar.'
+    it: '**Ripple Delivery** da Gilveradin Sunchaser. Tienila: Dran Droffers è a Orgrimmar.'
+- title: {en: '6 · Ti''ik, the Altar of Zul and the cliffs (49)', it: '6 · Ti''ik, l''Altar of Zul e le scogliere (49)'}
+  steps:
+  - id: hv033
+    k: D
+    en: '**Witch Doctor Ti''ik**: Ti''ik''s Head from Witch Doctor Ti''ik (49), in the cave west of the Witherbark village of Hiri''watha, to the south @(24.5,65.3). His Hexed Larvae come with him: pull him out alone if you can.'
+    it: '**Witch Doctor Ti''ik**: Ti''ik''s Head da Witch Doctor Ti''ik (49), nella grotta a ovest del villaggio Witherbark di Hiri''watha, a sud @(24.5,65.3). Ha con sé le sue Hexed Larvae: tiralo fuori da solo se puoi.'
+  - id: hv034
+    k: D
+    en: '**Stalking the Stalkers**: 10 Silvermane Howlers, in the hills east of the Witherbark villages @(42.9,58.9)'
+    it: '**Stalking the Stalkers**: 10 Silvermane Howler, sulle colline a est dei villaggi Witherbark @(42.9,58.9)'
+  - id: hv035
+    k: D
+    en: '**Cannibalistic Cousins**: 15 Vilebranch Soothsayers (46–47), around the foot of the Altar of Zul @(48.7,65.5). Take them on its west side and don''t climb the temple.'
+    it: '**Cannibalistic Cousins**: 15 Vilebranch Soothsayer (46–47), ai piedi dell''Altar of Zul @(48.7,65.5). Prendili sul lato ovest e non salire sul tempio.'
+  - id: hv036
+    k: D
+    en: '**Separation Anxiety**: Huntsman Malkhor''s Skull, from the Pile of Skulls east of the altar @(58.6,64.8)'
+    it: '**Separation Anxiety**: Huntsman Malkhor''s Skull, dal Pile of Skulls a est dell''altare @(58.6,64.8)'
+  - id: hv037
+    k: D
+    en: '**Separation Anxiety**: Huntsman Malkhor''s Bones, from the Pile of Bones further south-east, below Jintha''Alor @(62.1,75.3). The Vilebranch trolls on the hill above are elites: take the bones and leave.'
+    it: '**Separation Anxiety**: Huntsman Malkhor''s Bones, dal Pile of Bones più a sud-est, sotto Jintha''Alor @(62.1,75.3). I troll Vilebranch sulla collina sopra sono élite: prendi le ossa e vattene.'
+  - id: hv038
+    k: T
+    en: '**Rin''ji is Trapped!** at Rin''ji''s Secret, on the Overlook Cliffs north of Revantusk Village @(86.3,59.0)'
+    it: '**Rin''ji is Trapped!** al Rin''ji''s Secret, sulle Overlook Cliffs a nord di Revantusk Village @(86.3,59.0)'
+  - id: hv039
+    k: A
+    en: '**Rin''ji''s Secret** from the same spot. Keep it: Oran Snakewrithe is in the Undercity.'
+    it: '**Rin''ji''s Secret** dallo stesso punto. Tienila: Oran Snakewrithe è a Undercity.'
+  - id: hv040
+    k: G
+    en: 'south along the coast to Revantusk Village'
+    it: 'a sud lungo la costa fino a Revantusk Village'
+- title: {en: 7 · Revantusk turn-ins (49), it: 7 · Consegne a Revantusk (49)}
+  steps:
+  - id: hv041
+    k: T
+    en: '**Lard Lost His Lunch** to Lard @(78.1,81.4)'
+    it: '**Lard Lost His Lunch** a Lard @(78.1,81.4)'
+  - id: hv042
+    k: T
+    en: '**Gammerita, Mon!** and **Snapjaws, Mon!** to Katoom the Angler @(80.3,81.5)'
+    it: '**Gammerita, Mon!** e **Snapjaws, Mon!** a Katoom the Angler @(80.3,81.5)'
+  - id: hv043
+    k: T
+    en: '**Stalking the Stalkers**, **Hunt the Savages**, **Avenging the Fallen** and **Separation Anxiety** to Huntsman Markhor @(79.2,79.5)'
+    it: '**Stalking the Stalkers**, **Hunt the Savages**, **Avenging the Fallen** e **Separation Anxiety** a Huntsman Markhor @(79.2,79.5)'
+  - id: hv044
+    k: T
+    en: '**Message to the Wildhammer** to Otho Moji''ko @(79.4,79.1)'
+    it: '**Message to the Wildhammer** a Otho Moji''ko @(79.4,79.1)'
+  - k: N
+    en: 'Otho''s next quests want gryphon feathers and a trip into Aerie Peak, an Alliance town: skip them.'
+    it: 'Le prossime missioni di Otho chiedono piume di grifone e un viaggio dentro Aerie Peak, una città dell''Alleanza: saltale.'
+  - id: hv045
+    k: T
+    en: '**Cannibalistic Cousins** to Mystic Yayo''jin @(78.8,78.3)'
+    it: '**Cannibalistic Cousins** a Mystic Yayo''jin @(78.8,78.3)'
+  - id: hv046
+    k: T
+    en: '**Vilebranch Hooligans** to Smith Slagtree @(77.2,80.1)'
+    it: '**Vilebranch Hooligans** a Smith Slagtree @(77.2,80.1)'
+  - id: hv047
+    k: T
+    en: '**Witch Doctor Ti''ik** to Qujo @(78.0,77.8)'
+    it: '**Witch Doctor Ti''ik** a Qujo @(78.0,77.8)'
+  - id: hv048
+    k: G
+    en: 'fly from Revantusk Village to the Undercity'
+    it: 'vola da Revantusk Village a Undercity'
+  - id: hv049
+    k: T
+    en: '**Rin''ji''s Secret** to Oran Snakewrithe, in the Magic Quarter @(73.1,32.9|Undercity)'
+    it: '**Rin''ji''s Secret** a Oran Snakewrithe, nel Magic Quarter @(73.1,32.9|Undercity)'
+  - id: hv050
+    k: A
+    en: '**Oran''s Gratitude** from Oran Snakewrithe'
+    it: '**Oran''s Gratitude** da Oran Snakewrithe'
+  - id: hv051
+    k: T
+    en: '**Oran''s Gratitude** to Oran Snakewrithe'
+    it: '**Oran''s Gratitude** a Oran Snakewrithe'
+  - k: N
+    en: 'Next: Stranglethorn Vale, by zeppelin from the Undercity (chapter *Stranglethorn Vale III*).'
+    it: 'Prossima tappa: Stranglethorn Vale, in zeppelin da Undercity (capitolo *Stranglethorn Vale III*).'

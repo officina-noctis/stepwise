@@ -1,0 +1,321 @@
+# tanaris-horde: Tanaris
+# Format: guide/README.md
+
+title: Tanaris
+zone: Tanaris
+levels: 46–48
+provisional: true
+sections:
+- title: 1 · Gadgetzan (46)
+  steps:
+  - id: tz001
+    k: H
+    en: 'set your hearthstone with Innkeeper Fizzgrimble @(52.5,27.9)'
+    it: 'imposta la pietra del ritorno da Innkeeper Fizzgrimble @(52.5,27.9)'
+  - id: tz002
+    k: T
+    en: '**Into the Field** to Chief Engineer Bilgewhizzle, by the water tower @(52.5,28.5)'
+    it: '**Into the Field** a Chief Engineer Bilgewhizzle, vicino alla torre dell''acqua @(52.5,28.5)'
+  - id: tz003
+    k: A
+    en: '**Slake That Thirst** and **Wastewander Justice** from Chief Engineer Bilgewhizzle'
+    it: '**Slake That Thirst** e **Wastewander Justice** da Chief Engineer Bilgewhizzle'
+  - id: tz004
+    k: A
+    en: '**Water Pouch Bounty** from Spigot Operator Luglunket, next to him @(52.5,28.4)'
+    it: '**Water Pouch Bounty** da Spigot Operator Luglunket, accanto a lui @(52.5,28.4)'
+  - id: tz005
+    k: A
+    en: '**Divino-matic Rod** from Chief Engineer Bilgewhizzle, for Zul''Farrak (12,978 XP)'
+    it: '**Divino-matic Rod** da Chief Engineer Bilgewhizzle, per Zul''Farrak (12.978 XP)'
+  - id: tz006
+    k: A
+    en: '**WANTED: Caliph Scorpidsting** from the Wanted poster by the inn @(51.8,27.0)'
+    it: '**WANTED: Caliph Scorpidsting** dal manifesto Wanted vicino alla inn @(51.8,27.0)'
+  - id: tz007
+    k: A
+    en: '**Gadgetzan Water Survey** from Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**Gadgetzan Water Survey** da Senior Surveyor Fizzledowser @(50.2,27.5)'
+  - id: tz008
+    k: A
+    en: '**Gritty Business** from Quinn @(51.1,27.9)'
+    it: '**Gritty Business** da Quinn @(51.1,27.9)'
+  - id: tz009
+    k: A
+    en: '**Troll Temper** from Trenton Lighthammer @(51.4,28.7), for Zul''Farrak (8,034 XP)'
+    it: '**Troll Temper** da Trenton Lighthammer @(51.4,28.7), per Zul''Farrak (8.034 XP)'
+- title: {en: 2 · Steamwheedle Port and the Noonshade bandits (46), it: 2 · Steamwheedle Port e i banditi di Noonshade (46)}
+  steps:
+  - id: tz010
+    k: G
+    en: 'ride east across the dunes to Steamwheedle Port, the goblin harbour on the north-east coast @(67.1,23.9)'
+    it: 'vai a est attraverso le dune fino a Steamwheedle Port, il porto dei goblin sulla costa nord-est @(67.1,23.9)'
+  - id: tz011
+    k: A
+    en: '**Pirate Hats Ahoy!** from Haughty Modiste @(66.6,22.3)'
+    it: '**Pirate Hats Ahoy!** da Haughty Modiste @(66.6,22.3)'
+  - id: tz012
+    k: A
+    en: '**WANTED: Andre Firebeard** from the Wanted poster beside her @(66.8,22.3)'
+    it: '**WANTED: Andre Firebeard** dal manifesto Wanted accanto a lei @(66.8,22.3)'
+  - id: tz013
+    k: A
+    en: '**Southsea Shakedown** and **Dunemaul Dues** from Security Chief Bilgewhizzle, inside @(67.1,23.9)'
+    it: '**Southsea Shakedown** e **Dunemaul Dues** da Security Chief Bilgewhizzle, all''interno @(67.1,23.9)'
+  - id: tz014
+    k: D
+    en: '**Wastewander Justice**: 10 Wastewander Bandits and 10 Wastewander Thieves in the dunes of the Noonshade Ruins, on the way back west @(63.6,31.2) and @(60.3,23.6). Wastewander Rogues (43–44) move stealthed.'
+    it: '**Wastewander Justice**: 10 Wastewander Bandit e 10 Wastewander Thief nelle dune delle Noonshade Ruins, tornando verso ovest @(63.6,31.2) e @(60.3,23.6). I Wastewander Rogue (43–44) si muovono in stealth.'
+  - id: tz015
+    k: D
+    en: '**Water Pouch Bounty** and **Slake That Thirst**: 10 Wastewander Water Pouches in all, which any Wastewander can drop'
+    it: '**Water Pouch Bounty** e **Slake That Thirst**: 10 Wastewander Water Pouch in tutto, che può lasciare qualsiasi Wastewander'
+  - id: tz016
+    k: D
+    en: '**Gritty Business**: 7 Desert Debris from the Gnomish Garbage piles scattered across the desert around Gadgetzan and the Noonshade Ruins @(55.0,27.0)'
+    it: '**Gritty Business**: 7 Desert Debris dai cumuli di Gnomish Garbage sparsi nel deserto intorno a Gadgetzan e alle Noonshade Ruins @(55.0,27.0)'
+  - id: tz017
+    k: T
+    en: '**Water Pouch Bounty** to Spigot Operator Luglunket, in Gadgetzan'
+    it: '**Water Pouch Bounty** a Spigot Operator Luglunket, a Gadgetzan'
+  - id: tz018
+    k: T
+    en: '**Slake That Thirst** to Chief Engineer Bilgewhizzle: he gives you the Model 4711-FTZ Power Source'
+    it: '**Slake That Thirst** a Chief Engineer Bilgewhizzle: ti dà il Model 4711-FTZ Power Source'
+  - id: tz019
+    k: A
+    en: '**Tanaris Field Sampling** from the power source. It runs out after a while: do the samples right away.'
+    it: '**Tanaris Field Sampling** dal power source. Si scarica dopo un po'': fai subito i campioni.'
+  - id: tz020
+    k: T
+    en: '**Wastewander Justice** to Chief Engineer Bilgewhizzle'
+    it: '**Wastewander Justice** a Chief Engineer Bilgewhizzle'
+  - id: tz021
+    k: A
+    en: '**More Wastewander Justice** from Chief Engineer Bilgewhizzle'
+    it: '**More Wastewander Justice** da Chief Engineer Bilgewhizzle'
+  - id: tz022
+    k: T
+    en: '**Gritty Business** to Quinn @(51.1,27.9)'
+    it: '**Gritty Business** a Quinn @(51.1,27.9)'
+  - id: tz023
+    k: D
+    en: '**Tanaris Field Sampling**: samples from 8 basilisks, 8 hyenas and 8 scorpids with the Field Testing Kit. The Glasshide Basilisks are west of Gadgetzan @(45.7,32.8), the Starving Blisterpaws and Scorpid Hunters all around the town @(49.3,28.5).'
+    it: '**Tanaris Field Sampling**: campioni da 8 basilischi, 8 iene e 8 scorpidi con il Field Testing Kit. I Glasshide Basilisk sono a ovest di Gadgetzan @(45.7,32.8), gli Starving Blisterpaw e gli Scorpid Hunter tutto intorno alla città @(49.3,28.5).'
+  - id: tz024
+    k: T
+    en: '**Tanaris Field Sampling** to Chief Engineer Bilgewhizzle'
+    it: '**Tanaris Field Sampling** a Chief Engineer Bilgewhizzle'
+  - id: tz025
+    k: A
+    en: '**Return to Apothecary Zinge** from Chief Engineer Bilgewhizzle. Keep it: you pass the Undercity on the way to the Hinterlands.'
+    it: '**Return to Apothecary Zinge** da Chief Engineer Bilgewhizzle. Tienila: passi da Undercity sulla strada per le Hinterlands.'
+- title: {en: 3 · Waterspring Field and Lost Rigger Cove (46–47), it: 3 · Waterspring Field e Lost Rigger Cove (46–47)}
+  steps:
+  - id: tz026
+    k: D
+    en: '**More Wastewander Justice**: 8 Wastewander Rogues, 6 Wastewander Assassins and 10 Wastewander Shadow Mages at Waterspring Field, south-east of Gadgetzan @(59.6,37.4). Leave Caliph Scorpidsting, in the middle of the southern camp, for later.'
+    it: '**More Wastewander Justice**: 8 Wastewander Rogue, 6 Wastewander Assassin e 10 Wastewander Shadow Mage a Waterspring Field, a sud-est di Gadgetzan @(59.6,37.4). Lascia Caliph Scorpidsting, al centro del campo sud, per dopo.'
+  - id: tz027
+    k: D
+    en: '**Southsea Shakedown**: 10 Southsea Pirates, 10 Southsea Freebooters, 10 Southsea Dock Workers and 10 Southsea Swashbucklers at Lost Rigger Cove, down the coast to the south-east @(72.6,46.2). Work along the edge and pull one at a time.'
+    it: '**Southsea Shakedown**: 10 Southsea Pirate, 10 Southsea Freebooter, 10 Southsea Dock Worker e 10 Southsea Swashbuckler a Lost Rigger Cove, più a sud-est lungo la costa @(72.6,46.2). Lavora dal margine e tirali uno alla volta.'
+  - id: tz028
+    k: D
+    en: '**Pirate Hats Ahoy!**: 20 Southsea Pirate Hats from the same pirates'
+    it: '**Pirate Hats Ahoy!**: 20 Southsea Pirate Hat dagli stessi pirati'
+  - id: tz029
+    k: D
+    en: '**WANTED: Andre Firebeard**: Firebeard''s Head from Andre Firebeard, on the far side of the cove @(73.4,47.1). Two or three pirates stand with him, and more join from the town once the fight starts.'
+    it: '**WANTED: Andre Firebeard**: Firebeard''s Head da Andre Firebeard, dall''altra parte della baia @(73.4,47.1). Ha con sé due o tre pirati, e quando inizia il combattimento ne arrivano altri dal villaggio.'
+  - k: N
+    en: 'If a pirate drops a Ship Schedule, accept Ship Schedules from it: it goes to Security Chief Bilgewhizzle (4,850 XP).'
+    it: 'Se un pirata ti lascia una Ship Schedule, prendi da lì Ship Schedules: va a Security Chief Bilgewhizzle (4.850 XP).'
+  - id: tz030
+    k: T
+    en: '**WANTED: Andre Firebeard** and **Southsea Shakedown**, to Security Chief Bilgewhizzle in Steamwheedle Port'
+    it: '**WANTED: Andre Firebeard** e **Southsea Shakedown**, a Security Chief Bilgewhizzle a Steamwheedle Port'
+  - id: tz031
+    k: T
+    en: '**Pirate Hats Ahoy!** to Haughty Modiste'
+    it: '**Pirate Hats Ahoy!** a Haughty Modiste'
+  - id: tz032
+    k: T
+    en: '**More Wastewander Justice** to Chief Engineer Bilgewhizzle, back in Gadgetzan'
+    it: '**More Wastewander Justice** a Chief Engineer Bilgewhizzle, di nuovo a Gadgetzan'
+- title: {en: '4 · The pool and Zul''Farrak (47)', it: '4 · La pozza e Zul''Farrak (47)'}
+  steps:
+  - id: tz033
+    k: D
+    en: '**Gadgetzan Water Survey**: use the Untapped Dowsing Widget at the pool in the Sandfury troll camp at Sandsorrow Watch, north-west of Gadgetzan @(39.9,28.4). Tapping it brings Scarabs (44–47) out of the sand: step away from the trolls and fight them one by one.'
+    it: '**Gadgetzan Water Survey**: usa l''Untapped Dowsing Widget alla pozza nel campo dei troll Sandfury a Sandsorrow Watch, a nord-ovest di Gadgetzan @(39.9,28.4). Quando la tocchi escono dalla sabbia degli Scarab (44–47): allontanati dai troll e combattili uno alla volta.'
+  - id: tz034
+    k: G
+    en: 'enter Zul''Farrak, the gate north of the pool @(38.7,20.1)'
+    it: 'entra a Zul''Farrak, la porta a nord della pozza @(38.7,20.1)'
+  - id: tz035
+    k: D
+    en: '**Troll Temper**: 20 Troll Temper from the Sandfury trolls inside'
+    it: '**Troll Temper**: 20 Troll Temper dai troll Sandfury all''interno'
+  - id: tz036
+    k: D
+    en: '**Divino-matic Rod**: Sergeant Bly carries the rod; he''s one of the prisoners on the stairs event'
+    it: '**Divino-matic Rod**: la verga ce l''ha Sergeant Bly, uno dei prigionieri dell''evento delle scale'
+  - id: tz037
+    k: T
+    en: '**Gadgetzan Water Survey** to Senior Surveyor Fizzledowser, in Gadgetzan'
+    it: '**Gadgetzan Water Survey** a Senior Surveyor Fizzledowser, a Gadgetzan'
+  - id: tz038
+    k: A
+    en: '**Noxious Lair Investigation** from Senior Surveyor Fizzledowser. Its chain ends with Rise of the Silithid, for Orgrimmar at the end of this chapter.'
+    it: '**Noxious Lair Investigation** da Senior Surveyor Fizzledowser. La sua catena finisce con Rise of the Silithid, per Orgrimmar alla fine di questo capitolo.'
+  - id: tz039
+    k: T
+    en: '**Divino-matic Rod** to Chief Engineer Bilgewhizzle, if you ran Zul''Farrak'
+    it: '**Divino-matic Rod** a Chief Engineer Bilgewhizzle, se hai fatto Zul''Farrak'
+  - id: tz040
+    k: T
+    en: '**Troll Temper** to Trenton Lighthammer, if you ran Zul''Farrak'
+    it: '**Troll Temper** a Trenton Lighthammer, se hai fatto Zul''Farrak'
+- title: {en: 5 · The Broken Pillar, the Noxious Lair and Tooga (47–48), it: 5 · Il Broken Pillar, il Noxious Lair e Tooga (47–48)}
+  steps:
+  - id: tz041
+    k: A
+    en: '**Gahz''ridian** from Marvon Rivetseeker, at the dig camp by the Broken Pillar to the south @(52.7,45.9)'
+    it: '**Gahz''ridian** da Marvon Rivetseeker, al campo dello scavo vicino al Broken Pillar, a sud @(52.7,45.9)'
+  - id: tz042
+    k: T
+    en: '**The Sunken Temple** to Marvon Rivetseeker, if you took it at Camp Mojache'
+    it: '**The Sunken Temple** a Marvon Rivetseeker, se l''hai presa a Camp Mojache'
+  - id: tz043
+    k: A
+    en: '**The Stone Circle** from Marvon Rivetseeker. The Stone Circle is in Ratchet: keep it for the way to Un''Goro.'
+    it: '**The Stone Circle** da Marvon Rivetseeker. Lo Stone Circle è a Ratchet: tienila per la strada verso Un''Goro.'
+  - id: tz044
+    k: D
+    en: '**Gahz''ridian**: put on the detector helm he gives you and dig up 30 Gahz''ridian Ornaments from the mounds around the camp and south-west toward the ogres @(52.4,50.8)'
+    it: '**Gahz''ridian**: indossa l''elmo rilevatore che ti dà e scava 30 Gahz''ridian Ornament dai cumuli intorno al campo e a sud-ovest verso gli ogre @(52.4,50.8)'
+  - id: tz045
+    k: T
+    en: '**Gahz''ridian** to Marvon Rivetseeker'
+    it: '**Gahz''ridian** a Marvon Rivetseeker'
+  - id: tz046
+    k: D
+    en: '**Dunemaul Dues**: a Brilliantly Polished Bangle from any Dunemaul ogre at the south end of their compound, south-west of the dig @(41.0,56.7). Keep to the south end: the Brutes and Enforcers inside are 46–48.'
+    it: '**Dunemaul Dues**: un Brilliantly Polished Bangle da un qualsiasi ogre Dunemaul all''estremità sud del loro complesso, a sud-ovest dello scavo @(41.0,56.7). Resta all''estremità sud: i Brute e gli Enforcer all''interno sono 46–48.'
+  - id: tz047
+    k: D
+    en: '**Noxious Lair Investigation**: 5 Centipaar Insect Parts from the silithids around the Noxious Lair, north-west of the ogre compound @(33.3,44.3). They''re 48–50: pull them one at a time from the edge.'
+    it: '**Noxious Lair Investigation**: 5 Centipaar Insect Parts dai silitidi intorno al Noxious Lair, a nord-ovest del complesso degli ogre @(33.3,44.3). Sono 48–50: tirali uno alla volta dal margine.'
+  - id: tz048
+    k: A
+    en: '**Tooga''s Quest** from Tooga, the little turtle who wanders the west edge of the Thistleshrub Valley @(30.0,67.0). Take him from the edge and leave the Thistleshrubs (48–50) alone.'
+    it: '**Tooga''s Quest** da Tooga, la tartarughina che gira sul margine ovest della Thistleshrub Valley @(30.0,67.0). Prendilo dal margine e lascia stare i Thistleshrub (48–50).'
+  - id: tz049
+    k: D
+    en: '**Tooga''s Quest**: lead Tooga home to his wife Torta, by the water just east of Steamwheedle Port. He walks slowly and beasts go for him: keep him alive.'
+    it: '**Tooga''s Quest**: riporta Tooga a casa da sua moglie Torta, vicino all''acqua appena a est di Steamwheedle Port. Cammina piano e le bestie lo attaccano: tienilo in vita.'
+  - id: tz050
+    k: T
+    en: '**Tooga''s Quest** to Torta @(66.6,25.7)'
+    it: '**Tooga''s Quest** a Torta @(66.6,25.7)'
+  - id: tz051
+    k: A
+    en: '**Oasis** from Tooga, beside her'
+    it: '**Oasis** da Tooga, accanto a lei'
+  - id: tz052
+    k: T
+    en: '**Oasis** to Tooga'
+    it: '**Oasis** a Tooga'
+  - id: tz053
+    k: T
+    en: '**Dunemaul Dues** to Security Chief Bilgewhizzle, just west in Steamwheedle Port'
+    it: '**Dunemaul Dues** a Security Chief Bilgewhizzle, appena a ovest a Steamwheedle Port'
+  - id: tz054
+    k: D
+    en: '**WANTED: Caliph Scorpidsting**: Caliph''s Head, at Waterspring Field @(61.8,38.2). Two stealthed Wastewander Rogues travel with him: clear around him first, or catch him out by the towers.'
+    it: '**WANTED: Caliph Scorpidsting**: la testa di Caliph, a Waterspring Field @(61.8,38.2). Con lui viaggiano due Wastewander Rogue in stealth: ripulisci prima intorno, o prendilo da solo vicino alle torri.'
+  - id: tz055
+    k: T
+    en: '**WANTED: Caliph Scorpidsting** to Chief Engineer Bilgewhizzle, in Gadgetzan'
+    it: '**WANTED: Caliph Scorpidsting** a Chief Engineer Bilgewhizzle, a Gadgetzan'
+  - id: tz056
+    k: T
+    en: '**Noxious Lair Investigation** to Alchemist Pestlezugg @(50.9,27.0)'
+    it: '**Noxious Lair Investigation** ad Alchemist Pestlezugg @(50.9,27.0)'
+  - id: tz057
+    k: A
+    en: '**Insect Part Analysis** from Senior Surveyor Fizzledowser @(50.2,27.5)'
+    it: '**Insect Part Analysis** da Senior Surveyor Fizzledowser @(50.2,27.5)'
+  - id: tz058
+    k: T
+    en: '**Insect Part Analysis** to Alchemist Pestlezugg'
+    it: '**Insect Part Analysis** ad Alchemist Pestlezugg'
+  - id: tz059
+    k: A
+    en: 'the next **Insect Part Analysis** from Alchemist Pestlezugg'
+    it: 'il seguito di **Insect Part Analysis** da Alchemist Pestlezugg'
+  - id: tz060
+    k: T
+    en: '**Insect Part Analysis** to Senior Surveyor Fizzledowser'
+    it: '**Insect Part Analysis** a Senior Surveyor Fizzledowser'
+  - id: tz061
+    k: A
+    en: '**Rise of the Silithid** from Senior Surveyor Fizzledowser'
+    it: '**Rise of the Silithid** da Senior Surveyor Fizzledowser'
+- title: 6 · Orgrimmar (48)
+  steps:
+  - id: tz062
+    k: G
+    en: 'fly from Gadgetzan to Orgrimmar, from Bulkrek Ragefist @(51.6,25.4)'
+    it: 'vola da Gadgetzan a Orgrimmar, da Bulkrek Ragefist @(51.6,25.4)'
+  - id: tz063
+    k: T
+    en: '**A Strange Request** to Neeru Fireblade, in the Cleft of Shadow @(49.5,50.6|Orgrimmar)'
+    it: '**A Strange Request** a Neeru Fireblade, nella Cleft of Shadow @(49.5,50.6|Orgrimmar)'
+  - id: tz064
+    k: A
+    en: '**Return to Witch Doctor Uzer''i** from Neeru Fireblade. Keep it: Uzer''i''s next quests are for when you come back to Feralas.'
+    it: '**Return to Witch Doctor Uzer''i** da Neeru Fireblade. Tienila: le prossime missioni di Uzer''i sono per quando tornerai a Feralas.'
+  - id: tz065
+    k: T
+    en: '**The Gordunni Orb** to Uthel''nay, in the Darkbriar Lodge @(39.2,86.3|Orgrimmar)'
+    it: '**The Gordunni Orb** a Uthel''nay, nella Darkbriar Lodge @(39.2,86.3|Orgrimmar)'
+  - id: tz066
+    k: T
+    en: '**Zukk''ash Report** and **Rise of the Silithid** to Zilzibin Drumlore, in the Drag @(56.3,46.7|Orgrimmar)'
+    it: '**Zukk''ash Report** e **Rise of the Silithid** a Zilzibin Drumlore, nel Drag @(56.3,46.7|Orgrimmar)'
+  - id: tz067
+    k: T
+    en: '**A Grim Discovery** to Belgrom Rockmaul, in the Valley of Honor @(75.2,34.2|Orgrimmar)'
+    it: '**A Grim Discovery** a Belgrom Rockmaul, nella Valley of Honor @(75.2,34.2|Orgrimmar)'
+  - id: tz068
+    k: A
+    en: '**Ripple Recovery** from Dran Droffers, in the Valley of Honor @(59.5,36.6|Orgrimmar)'
+    it: '**Ripple Recovery** da Dran Droffers, nella Valley of Honor @(59.5,36.6|Orgrimmar)'
+  - id: tz069
+    k: T
+    en: '**Ripple Recovery** to Malton Droffers, beside him @(59.6,36.9|Orgrimmar)'
+    it: '**Ripple Recovery** a Malton Droffers, accanto a lui @(59.6,36.9|Orgrimmar)'
+  - id: tz070
+    k: A
+    en: 'the next **Ripple Recovery** from Malton Droffers. Keep it: Gilveradin Sunchaser is in the Hinterlands, next.'
+    it: 'il seguito di **Ripple Recovery** da Malton Droffers. Tienila: Gilveradin Sunchaser è nelle Hinterlands, la prossima tappa.'
+  - id: tz071
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 46 and 48 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi dei livelli 46 e 48 dal trainer della tua classe a Orgrimmar'
+  - id: tz072
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+  - id: tz073
+    k: TR
+    race: [tauren]
+    en: 'your level 46 and 48 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi dei livelli 46 e 48 dal trainer della tua classe a Thunder Bluff'
+  - k: N
+    en: 'Next: the Hinterlands, by zeppelin to the Undercity (chapter *The Hinterlands*).'
+    it: 'Prossima tappa: le Hinterlands, in zeppelin fino a Undercity (capitolo *The Hinterlands*).'
