@@ -1,0 +1,253 @@
+# hillsbrad-horde: Hillsbrad Foothills
+# Format: guide/README.md
+
+title: Hillsbrad Foothills
+zone: Hillsbrad Foothills
+levels: 21–24
+provisional: true
+sections:
+- title: {en: 1 · To Hillsbrad through Silverpine (21), it: 1 · Verso Hillsbrad attraverso Silverpine (21)}
+  steps:
+  - id: hh001
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Orgrimmar from Devrak @(51.5,30.3|The Barrens)'
+    it: 'vola a Orgrimmar da Devrak @(51.5,30.3|The Barrens)'
+  - id: hh002
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
+    it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
+  - id: hh003
+    k: G
+    race: [tauren]
+    en: 'north along the road past Far Watch Post, round Orgrimmar to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
+    it: 'a nord lungo la strada oltre Far Watch Post, attorno a Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
+  - id: hh004
+    k: G
+    en: 'take the zeppelin to the Undercity from Frezza''s platform, then get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades)'
+    it: 'prendi lo zeppelin per Undercity dalla piattaforma di Frezza, poi scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades)'
+  - id: hh005
+    k: G
+    en: 'south along the road into Silverpine Forest, to the Sepulcher @(44.0,40.5|Silverpine Forest)'
+    it: 'a sud lungo la strada dentro Silverpine Forest, fino al Sepulcher @(44.0,40.5|Silverpine Forest)'
+  - id: hh006
+    k: D
+    race: [orc, troll, tauren, windshaper]
+    en: 'learn the Sepulcher flight path from Karos Razok @(45.6,42.6|Silverpine Forest)'
+    it: 'impara il flight path del Sepulcher da Karos Razok @(45.6,42.6|Silverpine Forest)'
+  - id: hh007
+    k: A
+    en: '**Journey to Hillsbrad Foothills** from Apothecary Renferrel @(42.8,40.9|Silverpine Forest)'
+    it: '**Journey to Hillsbrad Foothills** da Apothecary Renferrel @(42.8,40.9|Silverpine Forest)'
+  - id: hh008
+    k: G
+    en: 'south along the road past Pyrewood Village, into Hillsbrad to Southpoint Tower @(20.8,47.4)'
+    it: 'a sud lungo la strada oltre Pyrewood Village, dentro Hillsbrad fino a Southpoint Tower @(20.8,47.4)'
+  - id: hh009
+    k: A
+    en: '**Time To Strike** from Deathstalker Lesh, at the foot of the tower @(20.8,47.4)'
+    it: '**Time To Strike** da Deathstalker Lesh, ai piedi della torre @(20.8,47.4)'
+  - id: hh010
+    k: G
+    en: 'east along the road past Hillsbrad Fields, then north at the crossroads to Tarren Mill @(60.1,18.6)'
+    it: 'a est lungo la strada oltre Hillsbrad Fields, poi a nord all''incrocio fino a Tarren Mill @(60.1,18.6)'
+  - k: N
+    en: 'Stay on the road: the yeti cave north of the fields holds yetis of level 30 and more.'
+    it: 'Resta sulla strada: la grotta degli yeti a nord dei campi ha yeti di livello 30 e oltre.'
+- title: 2 · Tarren Mill (21)
+  steps:
+  - id: hh011
+    k: D
+    en: 'learn the Tarren Mill flight path from Zarise @(60.1,18.6)'
+    it: 'impara il flight path di Tarren Mill da Zarise @(60.1,18.6)'
+  - k: N
+    en: 'Keep your hearthstone at Camp Taurajo: you go back there at the end of this chapter.'
+    it: 'Lascia l''hearthstone a Camp Taurajo: ci torni alla fine di questo capitolo.'
+  - id: hh012
+    k: T
+    en: '**Journey to Hillsbrad Foothills** to Apothecary Lydon @(61.4,19.1)'
+    it: '**Journey to Hillsbrad Foothills** ad Apothecary Lydon @(61.4,19.1)'
+  - id: hh013
+    k: T
+    race: [tauren]
+    en: '**Journey to Tarren Mill** to Apothecary Lydon'
+    it: '**Journey to Tarren Mill** ad Apothecary Lydon'
+  - id: hh014
+    k: A
+    race: [tauren]
+    en: '**Blood of Innocents** from Apothecary Lydon'
+    it: '**Blood of Innocents** da Apothecary Lydon'
+  - id: hh015
+    k: A
+    en: '**Elixir of Suffering** and **Elixir of Pain** from Apothecary Lydon'
+    it: '**Elixir of Suffering** e **Elixir of Pain** da Apothecary Lydon'
+  - id: hh016
+    k: T
+    en: '**Time To Strike** to High Executor Darthalia @(62.3,20.4)'
+    it: '**Time To Strike** a High Executor Darthalia @(62.3,20.4)'
+  - id: hh017
+    k: A
+    en: '**Battle of Hillsbrad** from High Executor Darthalia'
+    it: '**Battle of Hillsbrad** da High Executor Darthalia'
+  - id: hh018
+    k: A
+    en: '**WANTED: Syndicate Personnel** from the Wanted poster in the middle of town @(62.6,20.7)'
+    it: '**WANTED: Syndicate Personnel** dal manifesto Wanted al centro del paese @(62.6,20.7)'
+  - id: hh019
+    k: A
+    en: '**The Rescue** from Krusk @(63.2,20.7)'
+    it: '**The Rescue** da Krusk @(63.2,20.7)'
+- title: 3 · Durnholde Keep (21–22)
+  steps:
+  - k: N
+    en: 'Kill the Gray Bears and Forest Moss Creepers you meet on the way: Elixir of Suffering needs 10 Gray Bear Tongues and the Creeper Ichor.'
+    it: 'Uccidi i Gray Bear e i Forest Moss Creeper che incontri per strada: Elixir of Suffering chiede 10 Gray Bear Tongue e il Creeper Ichor.'
+  - id: hh020
+    k: D
+    en: '**WANTED: Syndicate Personnel**: 10 Syndicate Rogues and 10 Syndicate Watchmen, in the camps around Durnholde Keep, east of Tarren Mill @(78.5,43.2)'
+    it: '**WANTED: Syndicate Personnel**: 10 Syndicate Rogue e 10 Syndicate Watchman, negli accampamenti attorno a Durnholde Keep, a est di Tarren Mill @(78.5,43.2)'
+  - id: hh021
+    k: D
+    race: [tauren]
+    en: '**Blood of Innocents**: 5 Vials of Innocent Blood from the Syndicate Shadow Mages @(78.9,43.1)'
+    it: '**Blood of Innocents**: 5 Vial of Innocent Blood dai Syndicate Shadow Mage @(78.9,43.1)'
+  - id: hh022
+    k: D
+    en: '**The Rescue**: kill Jailor Eston for the Dull Iron Key and free the prisoner in the ball and chain beside him @(75.3,41.5)'
+    it: '**The Rescue**: uccidi Jailor Eston per la Dull Iron Key e libera il prigioniero nella palla al piede accanto a lui @(75.3,41.5)'
+  - id: hh023
+    k: D
+    en: '**The Rescue**: kill Jailor Marlgen for the Burnished Gold Key and free the other prisoner @(79.8,39.6)'
+    it: '**The Rescue**: uccidi Jailor Marlgen per la Burnished Gold Key e libera l''altro prigioniero @(79.8,39.6)'
+  - k: N
+    en: 'The Shadow Mages and Rogues come in pairs: pull them to the edge of the camp.'
+    it: 'Gli Shadow Mage e i Rogue arrivano in coppia: tirali al bordo dell''accampamento.'
+  - id: hh024
+    k: T
+    race: [tauren]
+    en: '**Blood of Innocents** to Apothecary Lydon, back in Tarren Mill @(61.4,19.1)'
+    it: '**Blood of Innocents** ad Apothecary Lydon, di nuovo a Tarren Mill @(61.4,19.1)'
+  - id: hh025
+    k: A
+    race: [tauren]
+    en: '**Return to Thunder Bluff** from Apothecary Lydon: keep it for Thunder Bluff'
+    it: '**Return to Thunder Bluff** da Apothecary Lydon: tienila per Thunder Bluff'
+  - id: hh026
+    k: T
+    en: '**WANTED: Syndicate Personnel** to High Executor Darthalia @(62.3,20.4)'
+    it: '**WANTED: Syndicate Personnel** a High Executor Darthalia @(62.3,20.4)'
+  - id: hh027
+    k: T
+    en: '**The Rescue** to Krusk @(63.2,20.7)'
+    it: '**The Rescue** a Krusk @(63.2,20.7)'
+- title: 4 · Hillsbrad Fields (22–24)
+  steps:
+  - id: hh028
+    k: D
+    en: '**Elixir of Pain**: 10 Mountain Lion Blood from the Starving Mountain Lions, on the slopes west of Tarren Mill @(52.5,38.7)'
+    it: '**Elixir of Pain**: 10 Mountain Lion Blood dagli Starving Mountain Lion, sui pendii a ovest di Tarren Mill @(52.5,38.7)'
+  - k: N
+    en: 'The lions to the south-east and in Alterac are level 27 and more: stay with the Starving ones.'
+    it: 'I leoni a sud-est e ad Alterac sono di livello 27 e oltre: resta sugli Starving.'
+  - id: hh029
+    k: D
+    en: '**Battle of Hillsbrad**: 6 Hillsbrad Farmers and 6 Hillsbrad Farmhands in the fields @(33.8,38.6)'
+    it: '**Battle of Hillsbrad**: 6 Hillsbrad Farmer e 6 Hillsbrad Farmhand nei campi @(33.8,38.6)'
+  - id: hh030
+    k: D
+    en: '**Battle of Hillsbrad**: Farmer Getz, in his house, his barn or the field @(35.8,39.4)'
+    it: '**Battle of Hillsbrad**: Farmer Getz, nella sua casa, nel fienile o nel campo @(35.8,39.4)'
+  - id: hh031
+    k: D
+    en: '**Battle of Hillsbrad**: Farmer Ray, under the grapevine or in his house @(33.2,34.8)'
+    it: '**Battle of Hillsbrad**: Farmer Ray, sotto il pergolato o nella sua casa @(33.2,34.8)'
+  - k: N
+    en: 'The farmers can disarm you: pull them one at a time.'
+    it: 'I contadini possono disarmarti: tirali uno alla volta.'
+  - id: hh032
+    k: T
+    en: '**Elixir of Pain** to Apothecary Lydon, back in Tarren Mill @(61.4,19.1)'
+    it: '**Elixir of Pain** ad Apothecary Lydon, di nuovo a Tarren Mill @(61.4,19.1)'
+  - id: hh033
+    k: A
+    en: '**Elixir of Pain** from Apothecary Lydon: it goes to Stanley, at the fields'
+    it: '**Elixir of Pain** da Apothecary Lydon: va a Stanley, nei campi'
+  - id: hh034
+    k: T
+    en: '**Battle of Hillsbrad** to High Executor Darthalia @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** a High Executor Darthalia @(62.3,20.4)'
+  - id: hh035
+    k: A
+    en: '**Battle of Hillsbrad** from High Executor Darthalia'
+    it: '**Battle of Hillsbrad** da High Executor Darthalia'
+  - id: hh036
+    k: A
+    en: '**Souvenirs of Death** from Deathguard Samsa @(62.1,19.7)'
+    it: '**Souvenirs of Death** da Deathguard Samsa @(62.1,19.7)'
+  - id: hh037
+    k: T
+    en: '**Elixir of Pain** to Stanley, in the pen by Farmer Ray''s house @(32.7,35.3)'
+    it: '**Elixir of Pain** a Stanley, nel recinto vicino alla casa di Farmer Ray @(32.7,35.3)'
+  - k: N
+    en: 'Stanley turns into Enraged Stanley and attacks you: be at full health.'
+    it: 'Stanley diventa Enraged Stanley e ti attacca: abbi la vita piena.'
+  - id: hh038
+    k: D
+    en: '**Battle of Hillsbrad**: 15 Hillsbrad Peasants in the fields south of the farms @(34.7,45.4)'
+    it: '**Battle of Hillsbrad**: 15 Hillsbrad Peasant nei campi a sud delle fattorie @(34.7,45.4)'
+  - id: hh039
+    k: D
+    en: '**Souvenirs of Death**: 30 Hillsbrad Human Skulls from the peasants, farmers and farmhands'
+    it: '**Souvenirs of Death**: 30 Hillsbrad Human Skull da peasant, farmer e farmhand'
+  - id: hh040
+    k: D
+    en: '**Elixir of Suffering**: the rest of the Gray Bear Tongues and the Creeper Ichor, on the way back to Tarren Mill @(60.9,33.1)'
+    it: '**Elixir of Suffering**: il resto delle Gray Bear Tongue e il Creeper Ichor, tornando a Tarren Mill @(60.9,33.1)'
+  - k: N
+    en: 'Leave the Elder Gray Bears and Elder Moss Creepers alone: they are level 25 and more.'
+    it: 'Lascia stare gli Elder Gray Bear e gli Elder Moss Creeper: sono di livello 25 e oltre.'
+  - id: hh041
+    k: T
+    en: '**Battle of Hillsbrad** to High Executor Darthalia @(62.3,20.4)'
+    it: '**Battle of Hillsbrad** a High Executor Darthalia @(62.3,20.4)'
+  - id: hh042
+    k: A
+    en: '**Scout Support** from High Executor Darthalia'
+    it: '**Scout Support** da High Executor Darthalia'
+  - k: N
+    en: 'Darthalia''s next Battle of Hillsbrad is for level 26: leave it for later.'
+    it: 'La prossima Battle of Hillsbrad di Darthalia è per il livello 26: lasciala per dopo.'
+  - id: hh043
+    k: T
+    en: '**Souvenirs of Death** to Deathguard Samsa @(62.1,19.7)'
+    it: '**Souvenirs of Death** a Deathguard Samsa @(62.1,19.7)'
+  - id: hh044
+    k: T
+    en: '**Elixir of Suffering** to Apothecary Lydon @(61.4,19.1)'
+    it: '**Elixir of Suffering** ad Apothecary Lydon @(61.4,19.1)'
+  - id: hh045
+    k: A
+    en: '**Elixir of Suffering** from Apothecary Lydon'
+    it: '**Elixir of Suffering** da Apothecary Lydon'
+  - id: hh046
+    k: T
+    en: '**Elixir of Suffering** to Umpi, beside Lydon @(61.5,19.1)'
+    it: '**Elixir of Suffering** a Umpi, accanto a Lydon @(61.5,19.1)'
+- title: {en: 5 · Deathstalker Masoj, then back to the Barrens (24), it: 5 · Deathstalker Masoj, poi ritorno nelle Barrens (24)}
+  steps:
+  - id: hh047
+    k: T
+    en: '**Scout Support** to Deathstalker Masoj, south of Tarren Mill outside Dun Garok @(64.0,53.8)'
+    it: '**Scout Support** a Deathstalker Masoj, a sud di Tarren Mill fuori da Dun Garok @(64.0,53.8)'
+  - k: N
+    en: 'Lions, moss creepers and gnolls of level 26 to 28 roam around Masoj: pull one at a time.'
+    it: 'Leoni, moss creeper e gnoll di livello 26–28 girano attorno a Masoj: tirali uno alla volta.'
+  - id: hh048
+    k: S
+    en: '**Valuable Vantages** from Masoj: one of the three peaks is past Dun Garok, among higher-level mobs, and the sources don''t agree on where the vials go. Skip it.'
+    it: '**Valuable Vantages** da Masoj: una delle tre cime è oltre Dun Garok, tra mob di livello più alto, e le fonti non concordano su dove vanno le fiale. Saltala.'
+  - id: hh049
+    k: H
+    en: 'hearth to Camp Taurajo'
+    it: 'hearth a Camp Taurajo'
