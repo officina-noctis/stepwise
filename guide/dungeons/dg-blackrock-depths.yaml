@@ -272,9 +272,6 @@ sections:
     loc: in
     en: '**Abandoned Hope** from Marshal Windsor'
     it: '**Abandoned Hope** dal Marshal Windsor'
-  - k: N
-    en: 'Some Dark Iron mobs drop A Crumpled Up Note: it starts A Crumpled Up Note, then A Shred of Hope, then Jail Break!, Windsor''s escort out of the Detention Block.'
-    it: 'Alcuni mob Dark Iron lasciano A Crumpled Up Note: avvia A Crumpled Up Note, poi A Shred of Hope, poi Jail Break!, la scorta di Windsor fuori dal Detention Block.'
   - id: xbd049
     k: T
     loc: in
@@ -367,3 +364,45 @@ sections:
     loc: out
     en: '**Hurley Blackbreath** to Ragnar Thunderbrew in Kharanos @(46.8,52.4|Dun Morogh)'
     it: '**Hurley Blackbreath** a Ragnar Thunderbrew a Kharanos @(46.8,52.4|Dun Morogh)'
+- title: {en: '6 · Second run: Windsor''s escape', it: '6 · Seconda run: la fuga di Windsor'}
+  steps:
+  - id: xbd070
+    k: A
+    loc: in
+    en: '**A Crumpled Up Note**: right-click the note that the Dark Iron mobs sometimes drop. It drops only once Abandoned Hope is handed in.'
+    it: '**A Crumpled Up Note**: clicca col destro il biglietto che i mob Dark Iron a volte lasciano. Cade solo dopo aver consegnato Abandoned Hope.'
+  - id: xbd071
+    k: T
+    loc: in
+    en: '**A Crumpled Up Note** to Marshal Windsor, in his cell in the Detention Block'
+    it: '**A Crumpled Up Note** al Marshal Windsor, nella sua cella nel Detention Block'
+  - id: xbd072
+    k: A
+    loc: in
+    en: '**A Shred of Hope** from Marshal Windsor'
+    it: '**A Shred of Hope** dal Marshal Windsor'
+  - id: xbd073
+    k: D
+    loc: in
+    en: '**A Shred of Hope**: Marshal Windsor''s Lost Information, one part from Golem Lord Argelmach and one from General Angerforge'
+    it: '**A Shred of Hope**: le Marshal Windsor''s Lost Information, una parte dal Golem Lord Argelmach e una dal General Angerforge'
+  - id: xbd074
+    k: T
+    loc: in
+    en: '**A Shred of Hope** to Marshal Windsor'
+    it: '**A Shred of Hope** al Marshal Windsor'
+  - id: xbd075
+    k: A
+    loc: in
+    en: '**Jail Break!** from Marshal Windsor'
+    it: '**Jail Break!** dal Marshal Windsor'
+  - id: xbd076
+    k: D
+    loc: in
+    en: '**Jail Break!**: follow Windsor through the Detention Block and the Ring of Law while he takes back his gear and frees his friends. Keep him alive.'
+    it: '**Jail Break!**: segui Windsor nel Detention Block e nel Ring of Law mentre riprende il suo equipaggiamento e libera i suoi amici. Tienilo in vita.'
+  - id: xbd077
+    k: T
+    loc: out
+    en: '**Jail Break!** to Marshal Maxwell @(84.7,69.0|Burning Steppes). His next quest, Stormwind Rendezvous, is in the Upper Blackrock Spire guide.'
+    it: '**Jail Break!** al Marshal Maxwell @(84.7,69.0|Burning Steppes). La sua quest successiva, Stormwind Rendezvous, è nella guida di Upper Blackrock Spire.'

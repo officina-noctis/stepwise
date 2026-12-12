@@ -55,6 +55,11 @@ sections:
     it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
 - title: {en: 2 · Inside, it: 2 · Dentro}
   steps:
+  - id: ylb030
+    k: A
+    loc: in
+    en: '**Seal of Ascension** from Vaelan, the Scarshield Infiltrator near the start, from level 57. It leads to the key of Upper Blackrock Spire.'
+    it: '**Seal of Ascension** da Vaelan, lo Scarshield Infiltrator vicino all''inizio, dal livello 57. Porta alla chiave di Upper Blackrock Spire.'
   - id: ylb010
     k: D
     loc: in
@@ -120,6 +125,21 @@ sections:
     loc: in
     en: '**Warlord''s Command**: kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak, and take the Important Blackrock Documents from the scroll that spawns near one of them; its spot changes'
     it: '**Warlord''s Command**: uccidi War Master Voone, Highlord Omokk e Overlord Wyrmthalak, e prendi gli Important Blackrock Documents dalla pergamena che compare vicino a uno di loro; il punto cambia'
+  - id: ylb031
+    k: D
+    loc: in
+    en: '**Seal of Ascension**: the Gemstone of Spirestone from Highlord Omokk, of Smolderthorn from War Master Voone and of Bloodaxe from Overlord Wyrmthalak, and the Unadorned Seal of Ascension from the Scarshield orcs'
+    it: '**Seal of Ascension**: la Gemstone of Spirestone da Highlord Omokk, quella di Smolderthorn da War Master Voone e quella di Bloodaxe da Overlord Wyrmthalak, e l''Unadorned Seal of Ascension dagli orchi Scarshield'
+  - id: ylb032
+    k: T
+    loc: in
+    en: '**Seal of Ascension** to Vaelan, back near the start'
+    it: '**Seal of Ascension** a Vaelan, di nuovo vicino all''inizio'
+  - id: ylb033
+    k: A
+    loc: in
+    en: 'the next **Seal of Ascension** from Vaelan: it goes on in the Upper Blackrock Spire guide'
+    it: 'la **Seal of Ascension** successiva da Vaelan: continua nella guida di Upper Blackrock Spire'
 - title:
     en: 3 · Flame Crest and Kargath, after the run
     it: 3 · Flame Crest e Kargath, dopo la run
