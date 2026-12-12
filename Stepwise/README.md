@@ -6,27 +6,11 @@ complete and turn in quests.
 
 ## Routes
 
-The guide covers every race and class of both factions: 28 Alliance pairs and 28 Horde pairs. The addon reads your race and class at login and picks the route on its own:
+The guide covers every race and class of both factions, from the starting zone to 60. The addon reads your race and class at login and picks your route on its own: class and race steps only show for the characters they're written for.
 
-| Race | Classes | Starting zone |
-| --- | --- | --- |
-| Human | Warrior, Paladin, Hunter, Rogue, Priest, Mage, Warlock | Elwynn Forest (1-11) |
-| Dwarf | Warrior, Paladin, Hunter, Rogue, Priest, Shaman | Dun Morogh (1-11) |
-| Gnome | Warrior, Rogue, Priest, Mage, Warlock | Dun Morogh (1-11) |
-| Night Elf | Warrior, Hunter, Rogue, Priest, Druid | Teldrassil (1-12) |
-| High Order Skyborne | Warrior, Hunter, Rogue, Mage, Druid | Zephras Isle (1-14) |
-| Orc | Warrior, Hunter, Rogue, Shaman, Warlock, Mage | Durotar (1-12) |
-| Troll | Warrior, Hunter, Rogue, Priest, Shaman, Mage, Warlock | Durotar (1-12) |
-| Tauren | Warrior, Hunter, Druid, Shaman | Mulgore (1-12) |
-| Undead | Warrior, Paladin, Rogue, Priest, Mage, Warlock | Tirisfal Glades (1-13), then Silverpine Forest (13-16) |
-| Windshaper Skyborne | Warrior, Hunter, Rogue, Shaman, Druid | Zephras Isle (1-14) |
+Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
 
-After the starting zone the Alliance routes go on through Loch Modan, Westfall, Wetlands, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60. The Horde routes go through the Barrens, Hillsbrad, Ashenvale, Thousand Needles, Stranglethorn Vale, The Riverglades, Mount Hyjal and more, also up to Silithus. Class and race steps only show for the characters they're written for. Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
-
-A character that already has some levels when the addon is first installed starts at the
-chapter and section of its level (a level 7 dwarf: Dun Morogh, *Brewnall Village and Frostmane
-Hold (7–9)*): the steps before it count as done. Right-click a step to change it, or
-`/sw reset confirm` to place the guide for your level again.
+A character that already has some levels when the addon is first installed starts at the chapter and section of its level: the steps before it count as done. Right-click a step to change it, or `/sw reset confirm` to place the guide for your level again.
 
 ## Overview and talents
 

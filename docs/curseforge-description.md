@@ -4,22 +4,8 @@
 
 ## Why you'll like it
 
-- **1 to 60, start to finish.** From your starting zone all the way to Silithus. The Alliance goes through Loch Modan, Westfall, Wetlands and Stranglethorn Vale, the Horde through the Barrens, Hillsbrad, Ashenvale and Thousand Needles, and both through The Riverglades, Mount Hyjal and everything in between, dungeons included. "Where do I go now?" is no longer a question.
-- **Every race and class, Alliance and Horde.** All 56 race/class pairs. Stepwise reads your race and class at login and picks your route: Humans start in Elwynn Forest, Dwarves and Gnomes in Dun Morogh, Night Elves in Teldrassil, Orcs and Trolls in Durotar, Tauren in Mulgore, the Undead in Tirisfal Glades, and both Skyborne orders on Zephras Isle. Class quests, trainer visits and race-only steps show up only for the characters that need them.
-
-| Race | Classes |
-| --- | --- |
-| Human | Warrior, Paladin, Hunter, Rogue, Priest, Mage, Warlock |
-| Dwarf | Warrior, Paladin, Hunter, Rogue, Priest, Shaman |
-| Gnome | Warrior, Rogue, Priest, Mage, Warlock |
-| Night Elf | Warrior, Hunter, Rogue, Priest, Druid |
-| High Order Skyborne | Warrior, Hunter, Rogue, Mage, Druid |
-| Orc | Warrior, Hunter, Rogue, Shaman, Warlock, Mage |
-| Troll | Warrior, Hunter, Rogue, Priest, Shaman, Mage, Warlock |
-| Tauren | Warrior, Hunter, Druid, Shaman |
-| Undead | Warrior, Paladin, Rogue, Priest, Mage, Warlock |
-| Windshaper Skyborne | Warrior, Hunter, Rogue, Shaman, Druid |
-
+- **1 to 60, start to finish.** From your starting zone all the way to 60, dungeons included. "Where do I go now?" is no longer a question.
+- **Every race and class, Alliance and Horde.** Stepwise reads your race and class at login and picks your route. Class quests, trainer visits and race-only steps show up only for the characters that need them.
 - **It checks itself off.** Accept a quest, finish it, turn it in, grab a flight path, set your hearthstone, walk into a zone or a dungeon, drop a boss: Stepwise notices and moves on. You play, it keeps score.
 - **An arrow with a sense of direction.** It points at the quest giver, the turn-in NPC, or the closest spawn of whatever you still need, and jumps to the next one once you've cleared it. Works with TomTom or with the game's own waypoint.
 - **Your class, sorted.** The book button opens the Overview: leveling talents with your current row marked, training, class quests, rotation, gear, racials, XP bonuses and more. Every time you ding, the chat tells you where the new talent point goes. No more staring at the talent tree wondering.
