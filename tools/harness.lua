@@ -1238,7 +1238,8 @@ do
             and turnin("dg-dire-maul-horde", "ydi030") == 7481 and turnin("dg-lower-blackrock-spire-horde", "ylb029") == 4983
             and turnin("dg-blackmaw-hold-horde", "ybh025") == 92346 and turnin("dg-blackmaw-hold-horde", "ybh045") == 97198
             and turnin("dg-shapers-terrace-horde", "ysh011") == 95928 and turnin("dg-scholomance-horde", "ysc001") == 964
-            and turnin("dg-scholomance-horde", "ysc031") == 5341 and turnin("dg-gnomeregan-horde", "ygn016") == 2841,
+            and turnin("dg-scholomance-horde", "ysc031") == 5341 and turnin("dg-gnomeregan-horde", "ygn016") == 2841
+            and turnin("dg-stratholme-horde", "ysr053") == 6163 and turnin("dg-scarlet-monastery-horde", "ysm023") == 1051,
             "data: the Horde prep guides take the Horde's quests, and Ragefire's Hidden Enemies goes on from Durotar's")
     end
     for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
@@ -1620,6 +1621,10 @@ do
     local hordePrep = #FG.prepOrder > 0
     for _, cid in ipairs(FG.prepOrder) do hordePrep = hordePrep and D.chapters[cid].faction == "horde" end
     check(FG.stepById["dm001"] == nil and hordePrep, "orc warrior: no Alliance chapter, only the Horde's prep guides")
+    local dgText = ""
+    for _, p in ipairs(FG:OverviewPages()) do if p.id:find("^dungeons") then dgText = FG:OverviewText(p) end end
+    check(dgText:find("Ragefire Chasm", 1, true) and not dgText:find("Hall of Thanes", 1, true),
+        "orc warrior: the Overview's dungeon page lists the Horde's dungeons, not Hall of Thanes")
     login("Warlock", "WARLOCK", "Troll")
     check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])
         and not FG:IsVisible(FG.stepById["du186"]), "troll warlock: Tainted Tablet and Ruzan's quests, not the orc-only Creature of the Void")

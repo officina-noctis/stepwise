@@ -72,9 +72,11 @@ sections:
     loc: in
     en: '**Into The Scarlet Monastery**: Scarlet Commander Mograine, at the end of the Cathedral'
     it: '**Into The Scarlet Monastery**: lo Scarlet Commander Mograine, in fondo alla Cathedral'
-  - k: N
-    en: 'Vorrel''s Revenge, from the dying Vorrel Sengutz in the Graveyard, needs a ring from Nancy Vishas in the Alterac Mountains: skip it unless you pass by there.'
-    it: 'Vorrel''s Revenge, dal moribondo Vorrel Sengutz nel Graveyard, richiede un anello da Nancy Vishas nelle Alterac Mountains: saltala a meno che tu non passi di lì.'
+  - id: ysm020
+    k: A
+    loc: in
+    en: '**Vorrel''s Revenge** from the dying Vorrel Sengutz, in the Graveyard'
+    it: '**Vorrel''s Revenge** dal moribondo Vorrel Sengutz, nel Graveyard'
 - title: {en: 3 · After the run, it: 3 · Dopo la run}
   steps:
   - id: ysm013
@@ -107,6 +109,21 @@ sections:
     loc: out
     en: '**Into The Scarlet Monastery** to Varimathras @(56.3,92.2|Undercity)'
     it: '**Into The Scarlet Monastery** a Varimathras @(56.3,92.2|Undercity)'
+  - id: ysm021
+    k: G
+    loc: out
+    en: 'fly from the Undercity to Tarren Mill and ride north-west into the Alterac Mountains'
+    it: 'vola da Undercity a Tarren Mill e cavalca a nord-ovest nelle Alterac Mountains'
+  - id: ysm022
+    k: D
+    loc: out
+    en: '**Vorrel''s Revenge**: kill Nancy Vishas (elite 33), in the house with a jetty on the shore of Lordamere Lake, north-east of Dalaran, for Vorrel''s Wedding Ring @(32.3,32.8|Alterac Mountains)'
+    it: '**Vorrel''s Revenge**: uccidi Nancy Vishas (elite 33), nella casa con il pontile sulla riva del Lordamere Lake, a nord-est di Dalaran, per Vorrel''s Wedding Ring @(32.3,32.8|Alterac Mountains)'
+  - id: ysm023
+    k: T
+    loc: out
+    en: '**Vorrel''s Revenge** to Monika Sengutz, in Tarren Mill @(62.7,18.9|Hillsbrad Foothills)'
+    it: '**Vorrel''s Revenge** a Monika Sengutz, a Tarren Mill @(62.7,18.9|Hillsbrad Foothills)'
   - id: ysm019
     k: T
     race: [orc, troll, tauren, windshaper]
