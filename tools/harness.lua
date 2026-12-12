@@ -1781,14 +1781,14 @@ do
     local joined = true
     for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
         local n = #D.routes[r]
-        joined = joined and D.routes[r][n - 10] == "barrens-horde" and D.routes[r][n - 9] == "barrens-horde-2"
-            and D.routes[r][n - 8] == "hillsbrad-horde" and D.routes[r][n - 7] == "barrens-horde-3"
-            and D.routes[r][n - 6] == "stonetalon-horde" and D.routes[r][n - 5] == "ashenvale-horde"
-            and D.routes[r][n - 4] == "needles-horde" and D.routes[r][n - 3] == "hillsbrad-horde-2"
-            and D.routes[r][n - 2] == "stranglethorn-horde" and D.routes[r][n - 1] == "needles-horde-2"
-            and D.routes[r][n] == "desolace-horde"
+        joined = joined and D.routes[r][n - 11] == "barrens-horde" and D.routes[r][n - 10] == "barrens-horde-2"
+            and D.routes[r][n - 9] == "hillsbrad-horde" and D.routes[r][n - 8] == "barrens-horde-3"
+            and D.routes[r][n - 7] == "stonetalon-horde" and D.routes[r][n - 6] == "ashenvale-horde"
+            and D.routes[r][n - 5] == "needles-horde" and D.routes[r][n - 4] == "hillsbrad-horde-2"
+            and D.routes[r][n - 3] == "stranglethorn-horde" and D.routes[r][n - 2] == "needles-horde-2"
+            and D.routes[r][n - 1] == "desolace-horde" and D.routes[r][n] == "stranglethorn-horde-2"
     end
-    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale, Thousand Needles, Hillsbrad again, Stranglethorn, the Shimmering Flats and Desolace")
+    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale, Thousand Needles, Hillsbrad again, Stranglethorn, the Shimmering Flats, Desolace and Stranglethorn again")
     local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
     login("Shaman", "SHAMAN", "Orc")
     check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
@@ -1836,6 +1836,7 @@ do
         and step_ids({ "hn019", "hn021", "hn030", "hn031", "hn034", "hn039" }) == "529,532,532,539,513,513"
         and step_ids({ "sv005", "sv007", "sv011", "sv015", "sv016" }) == "583,185,186,186,187"
         and step_ids({ "sf004", "sf008", "dh003", "dh005", "dh029", "dh036", "dh037" }) == "5361,1110,5361,1365,1480,1365,1366"
+        and step_ids({ "gg018", "gg022", "gg025", "gg027", "gg030", "gg046", "gg047", "gg049" }) == "192,187,5762,188,188,568,569,569"
         and step_ids({ "sm012", "sm013", "sm020", "sm008" }) == "1090,1092,6421,1095",
         "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
