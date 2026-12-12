@@ -1785,25 +1785,26 @@ do
     local joined = true
     for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
         local n = #D.routes[r]
-        joined = joined and D.routes[r][n - 24] == "barrens-horde" and D.routes[r][n - 23] == "barrens-horde-2"
-            and D.routes[r][n - 22] == "hillsbrad-horde" and D.routes[r][n - 21] == "barrens-horde-3"
-            and D.routes[r][n - 20] == "stonetalon-horde" and D.routes[r][n - 19] == "ashenvale-horde"
-            and D.routes[r][n - 18] == "needles-horde" and D.routes[r][n - 17] == "hillsbrad-horde-2"
-            and D.routes[r][n - 16] == "stranglethorn-horde" and D.routes[r][n - 15] == "needles-horde-2"
-            and D.routes[r][n - 14] == "desolace-horde" and D.routes[r][n - 13] == "stranglethorn-horde-2"
-            and D.routes[r][n - 12] == "alterac-horde" and D.routes[r][n - 11] == "arathi-horde"
-            and D.routes[r][n - 10] == "dustwallow-horde"
-            and D.routes[r][n - 9] == "riverglades-horde"
-            and D.routes[r][n - 8] == "riverglades-horde-2"
-            and D.routes[r][n - 7] == "shendralas" and D.routes[r][n - 6] == "feralas-horde"
-            and D.routes[r][n - 5] == "tanaris-horde"
-            and D.routes[r][n - 4] == "hinterlands-horde"
-            and D.routes[r][n - 3] == "stranglethorn-horde-3"
-            and D.routes[r][n - 2] == "swamp-horde"
-            and D.routes[r][n - 1] == "burning-steppes-horde"
-            and D.routes[r][n] == "ungoro-horde"
+        joined = joined and D.routes[r][n - 25] == "barrens-horde" and D.routes[r][n - 24] == "barrens-horde-2"
+            and D.routes[r][n - 23] == "hillsbrad-horde" and D.routes[r][n - 22] == "barrens-horde-3"
+            and D.routes[r][n - 21] == "stonetalon-horde" and D.routes[r][n - 20] == "ashenvale-horde"
+            and D.routes[r][n - 19] == "needles-horde" and D.routes[r][n - 18] == "hillsbrad-horde-2"
+            and D.routes[r][n - 17] == "stranglethorn-horde" and D.routes[r][n - 16] == "needles-horde-2"
+            and D.routes[r][n - 15] == "desolace-horde" and D.routes[r][n - 14] == "stranglethorn-horde-2"
+            and D.routes[r][n - 13] == "alterac-horde" and D.routes[r][n - 12] == "arathi-horde"
+            and D.routes[r][n - 11] == "dustwallow-horde"
+            and D.routes[r][n - 10] == "riverglades-horde"
+            and D.routes[r][n - 9] == "riverglades-horde-2"
+            and D.routes[r][n - 8] == "shendralas" and D.routes[r][n - 7] == "feralas-horde"
+            and D.routes[r][n - 6] == "tanaris-horde"
+            and D.routes[r][n - 5] == "hinterlands-horde"
+            and D.routes[r][n - 4] == "stranglethorn-horde-3"
+            and D.routes[r][n - 3] == "swamp-horde"
+            and D.routes[r][n - 2] == "burning-steppes-horde"
+            and D.routes[r][n - 1] == "ungoro-horde"
+            and D.routes[r][n] == "azshara-horde"
     end
-    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale, Thousand Needles, Hillsbrad again, Stranglethorn, the Shimmering Flats, Desolace, Stranglethorn again, Alterac, Arathi, Dustwallow, the Riverglades I and II, Shen'dralas, Feralas, Tanaris, the Hinterlands, Stranglethorn III, the Swamp of Sorrows, the Burning Steppes and Un'Goro")
+    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale, Thousand Needles, Hillsbrad again, Stranglethorn, the Shimmering Flats, Desolace, Stranglethorn again, Alterac, Arathi, Dustwallow, the Riverglades I and II, Shen'dralas, Feralas, Tanaris, the Hinterlands, Stranglethorn III, the Swamp of Sorrows, the Burning Steppes, Un'Goro and Azshara")
     local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
     login("Shaman", "SHAMAN", "Orc")
     check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
@@ -1826,6 +1827,7 @@ do
     check(not v("hv001") and v("hv002"), "orc shaman: takes the zeppelin from Orgrimmar to the Undercity")
     check(v("bg055") and not v("bg056") and not v("bg057"), "orc shaman: level 50 and 52 training in Orgrimmar")
     check(v("uh001") and not v("uh002") and not v("bg058") and not v("uh037"), "orc shaman: flies to Ratchet from Orgrimmar, no Un'Goro Soil")
+    check(v("zh053") and not v("zh054") and not v("zh056"), "orc shaman: level 54 training in Orgrimmar")
     login("Shaman", "SHAMAN", "Tauren")
     check(v("cx025") and not v("cx024") and not v("cx004") and v("cx015"), "tauren shaman: Narm's Call of Fire and Journey to the Crossroads")
     check(v("st041") and not v("st001") and v("hh013") and v("hh025") and not v("hh001"),
@@ -1844,6 +1846,7 @@ do
     check(v("hv001") and v("hv002"), "tauren shaman: flies back to Orgrimmar for the zeppelin to the Undercity")
     check(not v("bg055") and v("bg056") and v("bg057"), "tauren shaman: level 50 and 52 training in Thunder Bluff")
     check(not v("uh001") and v("uh002") and v("bg058") and v("uh037"), "tauren shaman: flies to Ratchet from Thunder Bluff and gathers Un'Goro Soil")
+    check(not v("zh053") and v("zh054") and v("zh055") and v("zh056") and v("zh058"), "tauren shaman: level 54 training and Un'Goro Soil in Thunder Bluff")
     login("Warrior", "WARRIOR", "Scourge")
     check(v("cx001") and not v("cx045") and not v("cx072"), "undead warrior: Orgrimmar first, no Path of Defense, no Meats to Orgrimmar")
     check(not v("hn006") and v("hn007"), "undead warrior: already knows the Undercity flight path")
@@ -1883,6 +1886,7 @@ do
         and step_ids({ "ss002", "ss005", "ss012", "ss016", "ss020", "ss021", "ss027" }) == "2784,2621,2623,2801,2581,2601,8424"
         and step_ids({ "bg004", "bg005", "bg011", "bg014", "bg033", "bg038", "bg039", "bg043", "bg049", "bg054" }) == "4296,4726,7727,3441,4449,3821,4061,3822,4808,81"
         and step_ids({ "uh005", "uh008", "uh009", "uh021", "uh023", "uh025", "uh027", "uh032", "uh040", "uh043", "uh044", "uh053" }) == "2605,10,3444,110,113,32,4290,3844,4145,3908,4284,4494"
+        and step_ids({ "zh002", "zh007", "zh008", "zh009", "zh010", "zh013", "zh018", "zh023", "zh027", "zh030", "zh037", "zh039", "zh041", "zh044", "zh057" }) == "91735,3517,3505,91488,91568,91608,86746,91497,91500,5534,3561,91531,91685,3565,3782"
         and step_ids({ "rj004", "rj014", "rj021", "rj024", "rj027", "rj030", "rj090", "rj093", "rj097", "rj110", "rj125" }) == "95424,94668,94670,94739,94962,94964,94965,95063,94745,95278,94974"
         and step_ids({ "sm012", "sm013", "sm020", "sm008" }) == "1090,1092,6421,1095",
         "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
