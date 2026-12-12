@@ -71,8 +71,8 @@ sections:
     en: '**Trollbane** from Nimboya. Keep it: Zengu is at Hammerfall, in the Arathi Highlands, your next stop.'
     it: '**Trollbane** da Nimboya. Tienila: Zengu è a Hammerfall, negli Arathi Highlands, la tua prossima tappa.'
   - k: N
-    en: 'Skip Aggro''gosh''s Report to Rog''mar for now: it''s for the Riverglades.'
-    it: 'Per ora salta Report to Rog''mar di Aggro''gosh: è per le Riverglades.'
+    en: 'Aggro''gosh''s Report to Rog''mar needs level 36: take it when you come back, later in this chapter.'
+    it: 'Report to Rog''mar di Aggro''gosh richiede il livello 36: prendila quando torni, più avanti in questo capitolo.'
   - id: gg016
     k: D
     en: '**Weed Whacked**: 6 Carnivorous Weeds, just south of the camp @(34.1,28.7)'
@@ -224,6 +224,10 @@ sections:
     k: T
     en: '**The Defense of Grom''gol** to Commander Aggro''gosh @(32.2,28.9)'
     it: '**The Defense of Grom''gol** a Commander Aggro''gosh @(32.2,28.9)'
+  - id: gg057
+    k: A
+    en: '**Report to Rog''mar** from Commander Aggro''gosh. Keep it: Krom''rosh is in the Riverglades, at 40.'
+    it: '**Report to Rog''mar** da Commander Aggro''gosh. Tienila: Krom''rosh è nelle Riverglades, al 40.'
 - title: {en: 6 · Booty Bay turn-ins (37), it: 6 · Consegne a Booty Bay (37)}
   steps:
   - id: gg050
