@@ -1781,11 +1781,12 @@ do
     local joined = true
     for _, r in ipairs({ "durotar", "mulgore", "tirisfal", "zephras-horde" }) do
         local n = #D.routes[r]
-        joined = joined and D.routes[r][n - 5] == "barrens-horde" and D.routes[r][n - 4] == "barrens-horde-2"
-            and D.routes[r][n - 3] == "hillsbrad-horde" and D.routes[r][n - 2] == "barrens-horde-3"
-            and D.routes[r][n - 1] == "stonetalon-horde" and D.routes[r][n] == "ashenvale-horde"
+        joined = joined and D.routes[r][n - 6] == "barrens-horde" and D.routes[r][n - 5] == "barrens-horde-2"
+            and D.routes[r][n - 4] == "hillsbrad-horde" and D.routes[r][n - 3] == "barrens-horde-3"
+            and D.routes[r][n - 2] == "stonetalon-horde" and D.routes[r][n - 1] == "ashenvale-horde"
+            and D.routes[r][n] == "needles-horde"
     end
-    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again and Ashenvale")
+    check(joined, "data: every Horde route goes on through the Barrens, Stonetalon, Hillsbrad, the southern Barrens, Stonetalon again, Ashenvale and Thousand Needles")
     local v = function(id) return FG.stepById[id] ~= nil and FG:IsVisible(FG.stepById[id]) end
     login("Shaman", "SHAMAN", "Orc")
     check(v("cx004") and v("cx024") and not v("cx025") and not v("cx001") and not v("cx050"),
@@ -1795,12 +1796,14 @@ do
     check(v("sb007") and not v("sb001") and not v("sm015") and v("sm051"),
         "orc shaman: no Thunder Bluff trips or Zamah's sky port, level 26 training in Orgrimmar")
     check(v("ah001") and not v("ah002"), "orc shaman: flies from Orgrimmar to the Crossroads for Ashenvale")
+    check(v("nd056") and not v("nd036") and not v("nd058"), "orc shaman: level 30 training in Orgrimmar, no Sacred Fire for Thunder Bluff")
     login("Shaman", "SHAMAN", "Tauren")
     check(v("cx025") and not v("cx024") and not v("cx004") and v("cx015"), "tauren shaman: Narm's Call of Fire and Journey to the Crossroads")
     check(v("st041") and not v("st001") and v("hh013") and v("hh025") and not v("hh001"),
         "tauren shaman: Magatha's chain through Zamah to Tarren Mill, and the road to the zeppelin with no Orgrimmar flight")
     check(v("sb002") and v("sm015") and v("sm028") and v("sm054") and not v("sm051"),
         "tauren shaman: Zamah's sky port and Tah's pigments, turned in at Thunder Bluff")
+    check(v("nd036") and v("nd059") and not v("nd056"), "tauren shaman: Sacred Fire to Magatha, training in Thunder Bluff")
     login("Warrior", "WARRIOR", "Scourge")
     check(v("cx001") and not v("cx045") and not v("cx072"), "undead warrior: Orgrimmar first, no Path of Defense, no Meats to Orgrimmar")
     login("Shaman", "SHAMAN", "Skyborne")
@@ -1820,6 +1823,7 @@ do
         and step_ids({ "hh032", "hh033", "hh044", "hh045" }) == "501,502,496,499"
         and step_ids({ "st088", "sb040", "sb027", "sb028" }) == "868,868,846,849"
         and step_ids({ "ah005", "ah006", "ah027", "ah046", "ah057" }) == "6383,6383,6562,824,824"
+        and step_ids({ "nd004", "nd009", "nd010", "nd038", "nd039", "nd055" }) == "5881,4542,4841,4881,4966,1153"
         and step_ids({ "sm012", "sm013", "sm020", "sm008" }) == "1090,1092,6421,1095",
         "same-title quests of different starting zones: each race turns in its own Call of Fire and Journey to the Crossroads")
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
