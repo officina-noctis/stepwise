@@ -1094,6 +1094,13 @@ def main():
                 cands = [(((c == cls) + (r == rc)), list(quests).index(k), k)
                          for (o, c, r), k in open_instance.items() if o == sl and fits(c, r)]
                 key = max(cands)[2] if cands else None
+                # a turn-in goes to the quest still open: two same-title quests can be held at
+                # once, and the later one may be turned in first (The Videre Elixir: Gregan's, then Donova's)
+                if s["k"] == "T" and key in turned_in:
+                    held = [k for k in quests if k not in turned_in and k.split(":", 1)[-1] == sl
+                            and quests[k].get("title") == title and k in key_group and key_group[k] == group]
+                    if held:
+                        key = held[-1]
                 # a new instance: the first time, after a turn-in, or "the next / second ..." on an Accept
                 if key is None or (s["k"] == "A" and (key in turned_in or ordinal)):
                     key = "%s:%s" % (s["id"], sl)
