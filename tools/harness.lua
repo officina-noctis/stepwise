@@ -1627,6 +1627,12 @@ do
     for _, p in ipairs(FG:OverviewPages()) do if p.id:find("^dungeons") then dgText = FG:OverviewText(p) end end
     check(dgText:find("Ragefire Chasm", 1, true) and not dgText:find("Hall of Thanes", 1, true),
         "orc warrior: the Overview's dungeon page lists the Horde's dungeons, not Hall of Thanes")
+    local allText = ""
+    for _, p in ipairs(FG:OverviewPages()) do allText = allText .. FG:OverviewText(p) .. "\n" end
+    check(allText:find("Durotar: Valley of Trials", 1, true) and allText:find("Steamwheedle Port", 1, true)
+        and allText:find("Orc|r: ", 1, true) and not allText:find("Undead|r: ", 1, true) and not allText:find("Gnome|r: ", 1, true)
+        and not allText:find("Loch Modan I:", 1, true) and not allText:find("Stormwind Harbor", 1, true) and not allText:find("Learn Cooking in Kharanos", 1, true),
+        "orc warrior: the Overview shows the Horde route, boat and racials, not the Alliance ones")
     login("Warlock", "WARLOCK", "Troll")
     check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])
         and not FG:IsVisible(FG.stepById["du186"]), "troll warlock: Tainted Tablet and Ruzan's quests, not the orc-only Creature of the Void")
