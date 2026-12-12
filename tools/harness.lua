@@ -1208,7 +1208,7 @@ do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     FG.CDB.prep, FG.CDB.prepDone = nil, {}
     local D = ns.Data
-    check(#D.prep == 42 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "42 prep guides, the how-it-works page left out")
+    check(#D.prep == 50 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "50 prep guides, the how-it-works page left out")
     check(D.chapters["dg-ruins-of-lordaeron-horde"].faction == "horde" and D.chapters["dg-ruins-of-lordaeron"].faction == "alliance",
         "data: each faction has its own Ruins of Lordaeron guide")
     do
@@ -1233,7 +1233,12 @@ do
             and turnin("dg-kroldok-stronghold-horde", "yks016") == 94968 and turnin("dg-uldaman-horde", "yul023") == 2280
             and turnin("dg-uldaman-horde", "yul030") == 2338 and turnin("dg-zulfarrak-horde", "yzf038") == 2936
             and turnin("dg-maraudon-horde", "ymr031") == 7064 and turnin("dg-alcaz-island-prison-horde", "yap029") == 96376
-            and turnin("dg-sunken-temple-horde", "ytt029") == 1445,
+            and turnin("dg-sunken-temple-horde", "ytt029") == 1445 and turnin("dg-blackrock-depths-horde", "ybd047") == 4063
+            and turnin("dg-blackrock-depths-horde", "ybd048") == 4001 and turnin("dg-dire-maul-horde", "ydi029") == 7489
+            and turnin("dg-dire-maul-horde", "ydi030") == 7481 and turnin("dg-lower-blackrock-spire-horde", "ylb029") == 4983
+            and turnin("dg-blackmaw-hold-horde", "ybh025") == 92346 and turnin("dg-blackmaw-hold-horde", "ybh045") == 97198
+            and turnin("dg-shapers-terrace-horde", "ysh011") == 95928 and turnin("dg-scholomance-horde", "ysc001") == 964
+            and turnin("dg-scholomance-horde", "ysc031") == 5341 and turnin("dg-gnomeregan-horde", "ygn016") == 2841,
             "data: the Horde prep guides take the Horde's quests, and Ragefire's Hidden Enemies goes on from Durotar's")
     end
     for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
