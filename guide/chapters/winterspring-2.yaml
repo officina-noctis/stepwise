@@ -34,6 +34,10 @@ sections:
     k: T
     en: '**Cleansed Water Returns to Felwood** to Greta Mosshoof @(51.2,82.1)'
     it: '**Cleansed Water Returns to Felwood** a Greta Mosshoof @(51.2,82.1)'
+  - id: wn054
+    k: A
+    en: '**The Source of the Corruption** from Greta Mosshoof. It sends you to Ketharas on Mount Hyjal: keep it.'
+    it: '**The Source of the Corruption** da Greta Mosshoof. Ti manda da Ketharas sul Mount Hyjal: tienila.'
   - id: wn007
     k: A
     en: '**Dousing the Flames of Protection** from Greta Mosshoof'
