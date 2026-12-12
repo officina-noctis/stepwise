@@ -136,6 +136,10 @@ sections:
     k: T
     en: '**Argent Dawn Commission** to Argent Officer Pureheart. Wear the commission as a trinket: the Scourge drop Scourgestones for small Argent Dawn quests.'
     it: '**Argent Dawn Commission** all''Argent Officer Pureheart. Indossa la commissione come trinket: lo Scourge lascia Scourgestone per piccole quest dell''Argent Dawn.'
+  - id: pl158
+    k: A
+    en: '**A Cousin Abroad** from Argent Officer Pureheart. The cousin waits at the edge of Mount Hyjal, in the next chapter: keep it.'
+    it: '**A Cousin Abroad** dall''Argent Officer Pureheart. Il cugino aspetta al margine del Mount Hyjal, nel prossimo capitolo: tienila.'
   - id: pl017
     k: A
     en: '**A Plague Upon Thee** from Nathaniel Dumah @(43.4,84.8). The termites are in the Plaguewood, at the end of the chapter: keep it.'
