@@ -1211,7 +1211,7 @@ do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     FG.CDB.prep, FG.CDB.prepDone = nil, {}
     local D = ns.Data
-    check(#D.prep == 52 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "52 prep guides, the how-it-works page left out")
+    check(#D.prep == 53 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "53 prep guides, the how-it-works page left out")
     check(D.chapters["dg-ruins-of-lordaeron-horde"].faction == "horde" and D.chapters["dg-ruins-of-lordaeron"].faction == "alliance",
         "data: each faction has its own Ruins of Lordaeron guide")
     do
@@ -2160,6 +2160,14 @@ do
     login("Paladin", "PALADIN", "Human", 20)
     check(FG:TalentTip(23) == "Sanctified Judgement 3/3 (Retribution)" and FG:TalentTip(29) == "Improved Judgement 2/2 (Retribution)",
         "paladin: x3 after x2 is rank 3 of 3")
+    local function hasPrep(cid) for _, c in ipairs(FG.prepOrder) do if c == cid then return true end end return false end
+    check(hasPrep("dg-shadowfang-keep-paladin") and #FG.prepOrder == 28 and ns.Data.chapters["dg-shadowfang-keep-paladin"].class == "paladin"
+        and ns.Data.quests[FG.stepById["xsk020"].q[1]].id == 1806 and ns.Data.quests[FG.stepById["xdm067"].q[1]].id == 1654
+        and FG:IsVisible(FG.stepById["xdm067"]),
+        "human paladin: the Shadowfang Keep guide for Verigan's Fist, 28 Alliance guides")
+    login("Warlock", "WARLOCK", "Gnome", 20)
+    check(not hasPrep("dg-shadowfang-keep-paladin") and #FG.prepOrder == 27 and not FG:IsVisible(FG.stepById["xdm067"]),
+        "gnome warlock: no paladin guide, nor the paladin's lumber in The Deadmines")
     login("Warlock", "WARLOCK", "Gnome", 20)
     check(FG:TalentTip(20) == "Unholy Power 2/5 (Demonology)" and FG:TalentTip(50) == "Suppression 5/5 (Affliction)",
         "warlock: Unholy Power 2/5 at 20, Suppression 5/5 at 50")

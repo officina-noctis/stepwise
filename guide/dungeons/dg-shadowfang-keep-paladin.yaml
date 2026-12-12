@@ -1,0 +1,123 @@
+# dg-shadowfang-keep-paladin: Shadowfang Keep, for the Alliance's paladins (Verigan's Fist)
+# Format: guide/README.md
+
+title: Shadowfang Keep
+zone: Silverpine Forest
+levels: 20–25
+faction: alliance
+class: [paladin]
+sections:
+- title: {en: '1 · Daphne Stilwell (25)', it: '1 · Daphne Stilwell (25)'}
+  steps:
+  - k: N
+    en: 'Verigan''s Fist, a two-handed mace for paladins, needs four materials: Whitestone Oak Lumber from The Deadmines, Bailor''s ore from Loch Modan, the Kor Gem from Blackfathom Deeps and Jordan''s hammer from Shadowfang Keep. The Deadmines and Blackfathom Deeps guides have their steps.'
+    it: 'Verigan''s Fist, una mazza a due mani per paladini, chiede quattro materiali: Whitestone Oak Lumber da The Deadmines, il minerale di Bailor da Loch Modan, la Kor Gem da Blackfathom Deeps e il martello di Jordan da Shadowfang Keep. Le guide di The Deadmines e di Blackfathom Deeps hanno i loro passi.'
+  - k: N
+    en: 'The route takes the Tome of Valor to Daphne Stilwell in *Westfall II*. Her defense of the farm is rated 25: bring a friend, or come back nearer 25.'
+    it: 'Il percorso porta il Tome of Valor a Daphne Stilwell in *Westfall II*. La sua difesa della fattoria è da livello 25: porta un amico, o torna più vicino al 25.'
+  - id: xsk001
+    k: G
+    loc: out
+    en: 'fly to Sentinel Hill and ride south to the coast, by the path beside the Deadmines'' back exit'
+    it: 'vola a Sentinel Hill e cavalca a sud fino alla costa, per il sentiero accanto all''uscita posteriore delle Deadmines'
+  - id: xsk002
+    k: A
+    loc: out
+    en: '**The Tome of Valor** from Daphne Stilwell, at her farmhouse @(41.7,89.3|Westfall)'
+    it: '**The Tome of Valor** da Daphne Stilwell, alla sua fattoria @(41.7,89.3|Westfall)'
+  - id: xsk003
+    k: D
+    loc: out
+    en: '**The Tome of Valor**: three waves of Defias attack the house, each bigger than the last. Keep Daphne alive and don''t die: heal between the waves.'
+    it: '**The Tome of Valor**: tre ondate di Defias attaccano la casa, ognuna più grande della precedente. Tieni in vita Daphne e non morire: curati tra un''ondata e l''altra.'
+  - id: xsk004
+    k: T
+    loc: out
+    en: '**The Tome of Valor** to Daphne Stilwell'
+    it: '**The Tome of Valor** a Daphne Stilwell'
+  - id: xsk005
+    k: A
+    loc: out
+    en: '**The Tome of Valor** from Daphne Stilwell'
+    it: '**The Tome of Valor** da Daphne Stilwell'
+  - id: xsk006
+    k: G
+    loc: out
+    en: 'ride north to Sentinel Hill and fly to Stormwind'
+    it: 'cavalca a nord fino a Sentinel Hill e vola a Stormwind'
+  - id: xsk007
+    k: T
+    loc: out
+    en: '**The Tome of Valor** to Duthorian Rall @(50.5,47.5|Stormwind City)'
+    it: '**The Tome of Valor** a Duthorian Rall @(50.5,47.5|Stormwind City)'
+  - id: xsk008
+    k: A
+    loc: out
+    en: '**The Test of Righteousness** from Duthorian Rall'
+    it: '**The Test of Righteousness** da Duthorian Rall'
+- title: {en: '2 · Jordan Stilwell and Bailor''s ore', it: '2 · Jordan Stilwell e il minerale di Bailor'}
+  steps:
+  - id: xsk009
+    k: G
+    loc: out
+    en: 'take the Deeprun Tram to Ironforge and walk out of the front gate'
+    it: 'prendi il Deeprun Tram per Ironforge ed esci dalla porta principale'
+  - id: xsk010
+    k: T
+    loc: out
+    en: '**The Test of Righteousness** to Jordan Stilwell, outside the gate of Ironforge @(52.5,36.9|Dun Morogh)'
+    it: '**The Test of Righteousness** a Jordan Stilwell, fuori dalla porta di Ironforge @(52.5,36.9|Dun Morogh)'
+  - id: xsk011
+    k: A
+    loc: out
+    en: '**The Test of Righteousness** from Jordan Stilwell: you get Jordan''s Weapon Notes'
+    it: '**The Test of Righteousness** da Jordan Stilwell: ricevi le Jordan''s Weapon Notes'
+  - id: xsk012
+    k: G
+    loc: out
+    en: 'fly from Ironforge to Thelsamar'
+    it: 'vola da Ironforge a Thelsamar'
+  - id: xsk013
+    k: A
+    loc: out
+    en: '**Bailor''s Ore Shipment** from Bailor Stonehand @(35.9,44.9|Loch Modan)'
+    it: '**Bailor''s Ore Shipment** da Bailor Stonehand @(35.9,44.9|Loch Modan)'
+  - id: xsk014
+    k: D
+    loc: out
+    en: '**Bailor''s Ore Shipment**: Jordan''s Ore Shipment, a crate under a tree in Mo''grosh Stronghold, among elite ogres @(71.6,21.6|Loch Modan)'
+    it: '**Bailor''s Ore Shipment**: Jordan''s Ore Shipment, una cassa sotto un albero nella Mo''grosh Stronghold, tra ogre elite @(71.6,21.6|Loch Modan)'
+  - id: xsk015
+    k: T
+    loc: out
+    en: '**Bailor''s Ore Shipment** to Bailor Stonehand: you get Jordan''s Refined Ore Shipment @(35.9,44.9|Loch Modan)'
+    it: '**Bailor''s Ore Shipment** a Bailor Stonehand: ricevi la Jordan''s Refined Ore Shipment @(35.9,44.9|Loch Modan)'
+- title: {en: '3 · Shadowfang Keep', it: '3 · Shadowfang Keep'}
+  steps:
+  - id: xsk016
+    k: G
+    loc: out
+    en: 'from Menethil Harbor ride north over Thandol Span, through Arathi Highlands to Southshore, then west along the road into Silverpine Forest and south to Shadowfang Keep, above Pyrewood Village @(45.0,67.8|Silverpine Forest)'
+    it: 'da Menethil Harbor cavalca a nord sul Thandol Span, attraverso le Arathi Highlands fino a Southshore, poi a ovest lungo la strada nella Silverpine Forest e a sud fino a Shadowfang Keep, sopra Pyrewood Village @(45.0,67.8|Silverpine Forest)'
+  - id: xsk017
+    k: D
+    loc: in
+    en: '**The Test of Righteousness**: Jordan''s Smithing Hammer, on a crate in the stables of the courtyard. Kill Rethilgore in the cells, and Sorcerer Ashcrombe opens the courtyard door.'
+    it: '**The Test of Righteousness**: Jordan''s Smithing Hammer, su una cassa nelle stalle del cortile. Uccidi Rethilgore nelle celle, e Sorcerer Ashcrombe apre la porta del cortile.'
+- title: {en: '4 · Verigan''s Fist', it: '4 · Verigan''s Fist'}
+  steps:
+  - id: xsk018
+    k: T
+    loc: out
+    en: '**The Test of Righteousness** to Jordan Stilwell, with the four materials @(52.5,36.9|Dun Morogh)'
+    it: '**The Test of Righteousness** a Jordan Stilwell, con i quattro materiali @(52.5,36.9|Dun Morogh)'
+  - id: xsk019
+    k: A
+    loc: out
+    en: '**The Test of Righteousness** from Jordan Stilwell'
+    it: '**The Test of Righteousness** da Jordan Stilwell'
+  - id: xsk020
+    k: T
+    loc: out
+    en: '**The Test of Righteousness** to Jordan Stilwell, once he has forged Verigan''s Fist'
+    it: '**The Test of Righteousness** a Jordan Stilwell, quando ha forgiato Verigan''s Fist'

@@ -1059,6 +1059,9 @@ def main():
             factions = {meta["faction"]} if meta.get("faction") else set(FACTIONS)
             if not factions <= set(FACTIONS):
                 problems.append("%s: faction %r isn't alliance or horde" % (cid, meta["faction"]))
+            for c in (filter_value(meta.get("class")) or "").split(","):
+                if c and c not in CLASS_RACES:
+                    problems.append("%s: class %r isn't a class of the guide" % (cid, c))
         else:
             factions = set().union(*(route_factions.get(r, set()) for r in routes_of[cid]))
         scope = scope_of(factions)
@@ -1226,6 +1229,7 @@ def main():
             "steps": steps_out,
             "prep": True if is_prep else None,
             "faction": meta.get("faction") if is_prep else None,
+            "class": filter_value(meta.get("class")) if is_prep else None,
         }
         (prep_out if is_prep else route_out).append(cid)
 
