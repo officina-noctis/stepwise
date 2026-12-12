@@ -1484,7 +1484,10 @@ do
     D.raceRoute, D.raceFaction = rr, rf
     D.mainRoutes = { alliance = D.mainRoute, horde = "h-orc" }
     D.races = {}
-    for c, list in pairs(saved.races) do D.races[c] = list end
+    for c, list in pairs(saved.races) do
+        D.races[c] = {}
+        for _, r in ipairs(list) do if rf[r] == "alliance" then table.insert(D.races[c], r) end end
+    end
     D.races.shaman = { "orc" }
     D.chapters["h-test"] = { title = { en = "Durotar", it = "Durotar" }, zone = "Durotar", levels = "1–10",
         sections = { en = { "1 · Valley of Trials (1–5)" }, it = { "1 · Valley of Trials (1–5)" } },
@@ -1647,6 +1650,49 @@ do
     realprint("ALL OK Mulgore")
 end
 
+-- Tirisfal Glades: the Undead starting zone
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.CDB.prep, FG.CDB.chapter, FG.CDB.route = nil, nil, nil
+    local D = ns.Data
+    local function login(name, token, race)
+        UnitClass = function() return name, token end
+        UnitRace = function() return race, race end
+        UnitFactionGroup = function() return "Horde", "Horde" end
+        level = 1
+        printed = {}
+        fire("PLAYER_LOGIN")
+    end
+    check(D.raceRoute.undead == "tirisfal" and D.raceFaction.undead == "horde", "data: Undead start in Tirisfal Glades")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(FG.routeName == "tirisfal" and FG.CDB.chapter == "tirisfal" and FG:CurrentStep().id == "tf001", "undead warrior: Tirisfal at tf001")
+    check(FG:IsVisible(FG.stepById["tf008"]) and not FG:IsVisible(FG.stepById["tf009"]) and not FG:IsVisible(FG.stepById["tf127"])
+        and FG.stepById["mu001"] == nil, "undead warrior: Simple Scroll, not the rogue's or the warlock's quests, no Mulgore")
+    login("Paladin", "PALADIN", "Scourge")
+    check(FG:IsVisible(FG.stepById["tf013"]) and not FG:IsVisible(FG.stepById["tf008"]) and not FG:IsVisible(FG.stepById["tf119"]),
+        "undead paladin: A Difficult Path, not the warrior's quests")
+    local function ids(keys)
+        local t = {}
+        for _, k in ipairs(keys) do t[#t + 1] = D.quests[k] and D.quests[k].id or 0 end
+        return table.concat(t, ",")
+    end
+    check(ids({ "tf063:at-war-with-the-scarlet-crusade", "tf095:at-war-with-the-scarlet-crusade", "tf165:at-war-with-the-scarlet-crusade",
+        "tf181:at-war-with-the-scarlet-crusade" }) == "427,370,371,372"
+        and ids({ "tf078:a-new-plague", "tf099:a-new-plague", "tf111:a-new-plague", "tf178:a-new-plague" }) == "367,368,369,492"
+        and ids({ "tf055:fields-of-grief", "tf099:fields-of-grief" }) == "365,407",
+        "same-title chains: At War With The Scarlet Crusade, A New Plague, Fields of Grief in order")
+    accept(363, "Rude Awakening")
+    login("Warrior", "WARRIOR", "Scourge")
+    check(FG:IsDone(FG.stepById["tf001"]) and FG:CurrentStep().id == "tf003",
+        "accepting Rude Awakening checks tf001; the warlock's tf002 is skipped")
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.done)
+    UnitFactionGroup = nil
+    FG.factionToken, FG.CDB.chapter = nil, nil
+    login("Priest", "PRIEST", "Gnome")
+    UnitFactionGroup = nil
+    realprint("ALL OK Tirisfal")
+end
+
 -- 0.9.2: Human (Elwynn Forest) and five more classes, 28 race/class pairs
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
@@ -1672,7 +1718,7 @@ do
         end
     end
     check(#D.classes == 9 and pairs_n == 28, "9 classes, 28 Alliance race/class pairs (" .. pairs_n .. ")")
-    check(horde_n == 17, "17 Horde race/class pairs: Orc, Troll and Tauren (" .. horde_n .. ")")
+    check(horde_n == 23, "23 Horde race/class pairs: Orc, Troll, Tauren and Undead (" .. horde_n .. ")")
     -- every pair logs in on its race's route without a warning
     for cls, races in pairs(D.races) do
         for _, race in ipairs(races) do

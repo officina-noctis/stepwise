@@ -15,6 +15,7 @@ races:
   orc: {name: Orc, faction: horde, route: durotar, classes: [warrior, hunter, rogue, shaman, warlock, mage]}
   troll: {name: Troll, faction: horde, route: durotar, classes: [warrior, hunter, rogue, priest, shaman, mage, warlock]}
   tauren: {name: Tauren, faction: horde, route: mulgore, classes: [warrior, hunter, druid, shaman]}
+  undead: {name: Undead, faction: horde, route: tirisfal, classes: [warrior, paladin, rogue, priest, mage, warlock]}
 main: {alliance: ironforge, horde: durotar}
 routes:
   ironforge: [dun-morogh, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
@@ -23,4 +24,5 @@ routes:
   elwynn: [elwynn, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
   durotar: [durotar]
   mulgore: [mulgore]
+  tirisfal: [tirisfal]
 dungeons: [dg-hall-of-thanes, dg-ruins-of-lordaeron, dg-wailing-caverns, dg-deadmines, dg-blackfathom-deeps, dg-stockade, dg-excavation-site, dg-city-of-dalaran, dg-razorfen-kraul, dg-gnomeregan, dg-scarlet-monastery, dg-drowned-city, dg-razorfen-downs, dg-kroldok-stronghold, dg-uldaman, dg-zulfarrak, dg-maraudon, dg-alcaz-island-prison, dg-sunken-temple, dg-blackrock-depths, dg-dire-maul, dg-lower-blackrock-spire, dg-blackmaw-hold, dg-shapers-terrace, dg-stratholme, dg-scholomance]
