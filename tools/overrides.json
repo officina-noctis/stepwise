@@ -67,13 +67,15 @@
   "ar024": "Hillsbrad Foothills"
  },
  "_ids": {
-  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones)",
+  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones); Jarl Needs a Blade (1203 and Forever's 81570 complete together: 1203 has the item)",
   "l2035:contingency-plan": 94819,
   "zi228:taming-the-beast": 94978,
   "zi231:taming-the-beast": 94979,
   "zi234:taming-the-beast": 94013,
   "lm101:the-tome-of-divinity": 1646,
   "wf097:the-tome-of-divinity": 1642,
-  "dm227:the-binding": 1689
+  "dm227:the-binding": 1689,
+  "bw046:jarl-needs-a-blade": 1203,
+  "bw047:jarl-needs-a-blade": 1203
  }
 }
