@@ -1,0 +1,248 @@
+# feralas-horde: Feralas
+# Format: guide/README.md
+
+title: Feralas
+zone: Feralas
+levels: 45–46
+provisional: true
+sections:
+- title: 1 · Camp Mojache (45)
+  steps:
+  - id: fm001
+    k: G
+    en: 'south on the road into Feralas, then east along it past Feral Scar Vale and the Grimtotem camp, to Camp Mojache, the Horde camp in the east @(75.4,44.3)'
+    it: 'a sud lungo la strada fino a Feralas, poi a est oltre Feral Scar Vale e il campo dei Grimtotem, fino a Camp Mojache, il campo dell''Orda a est @(75.4,44.3)'
+  - id: fm002
+    k: D
+    en: 'learn the Camp Mojache flight path from Shyn @(75.4,44.4)'
+    it: 'impara il flight path di Camp Mojache da Shyn @(75.4,44.4)'
+  - id: fm003
+    k: H
+    en: 'set your hearthstone with Innkeeper Greul @(74.8,45.2)'
+    it: 'imposta la pietra del ritorno da Innkeeper Greul @(74.8,45.2)'
+  - id: fm004
+    k: T
+    en: '**On the Other Side** to Witch Doctor Uzer''i @(74.4,43.4)'
+    it: '**On the Other Side** a Witch Doctor Uzer''i @(74.4,43.4)'
+  - id: fm005
+    k: A
+    en: '**A Strange Request** from Witch Doctor Uzer''i. Keep it: Neeru Fireblade is in Orgrimmar, where you go at the end of *Tanaris*.'
+    it: '**A Strange Request** da Witch Doctor Uzer''i. Tienila: Neeru Fireblade è a Orgrimmar, dove vai alla fine di *Tanaris*.'
+  - id: fm006
+    k: A
+    en: '**The Mark of Quality** from Jangdor Swiftstrider @(74.4,42.9)'
+    it: '**The Mark of Quality** da Jangdor Swiftstrider @(74.4,42.9)'
+  - id: fm007
+    k: A
+    en: '**War on the Woodpaw** from Hadoken Swiftstrider @(74.9,42.5)'
+    it: '**War on the Woodpaw** da Hadoken Swiftstrider @(74.9,42.5)'
+  - id: fm008
+    k: A
+    en: '**A New Cloak''s Sheen** from Krueg Skullsplitter @(75.9,42.7)'
+    it: '**A New Cloak''s Sheen** da Krueg Skullsplitter @(75.9,42.7)'
+  - id: fm009
+    k: A
+    en: '**The Ogres of Feralas** from Rok Orhan @(75.8,43.6)'
+    it: '**The Ogres of Feralas** da Rok Orhan @(75.8,43.6)'
+  - id: fm010
+    k: A
+    en: '**Gordunni Cobalt** from Orwin Gizzmick @(75.7,44.3)'
+    it: '**Gordunni Cobalt** da Orwin Gizzmick @(75.7,44.3)'
+  - id: fm011
+    k: A
+    en: '**Lost for Words** from Blaise Montgomery @(74.9,44.0). Namida Grimtotem is an elite (43): do it with your group.'
+    it: '**Lost for Words** da Blaise Montgomery @(74.9,44.0). Namida Grimtotem è un''élite (43): falla con il gruppo.'
+- title: {en: 2 · The Gordunni ogres (45), it: 2 · Gli ogre Gordunni (45)}
+  steps:
+  - id: fm012
+    k: D
+    en: '**The Ogres of Feralas**: 10 Gordunni Ogres, 10 Gordunni Ogre-Magi and 5 Gordunni Brutes in the ogre camp in the hills north of Camp Mojache @(75.2,29.8). The Ogre-Magi keep to its south-east side @(76.1,33.5).'
+    it: '**The Ogres of Feralas**: 10 Gordunni Ogre, 10 Gordunni Ogre-Magi e 5 Gordunni Brute nel campo degli ogre sulle colline a nord di Camp Mojache @(75.2,29.8). Gli Ogre-Magi stanno sul lato sud-est @(76.1,33.5).'
+  - id: fm013
+    k: D
+    en: '**Gordunni Cobalt**: 12 samples from the Gordunni Dirt Mounds around the same camp @(76.5,33.8)'
+    it: '**Gordunni Cobalt**: 12 campioni dai Gordunni Dirt Mound attorno allo stesso campo @(76.5,33.8)'
+  - id: fm014
+    k: A
+    en: '**The Gordunni Scroll** from a Gordunni Scroll, lying on the ground in the camp @(75.1,29.7)'
+    it: '**The Gordunni Scroll** da un Gordunni Scroll, a terra nel campo @(75.1,29.7)'
+  - id: fm015
+    k: G
+    en: 'back south to Camp Mojache'
+    it: 'torna a sud a Camp Mojache'
+  - id: fm016
+    k: T
+    en: '**The Ogres of Feralas** and **The Gordunni Scroll** to Rok Orhan @(75.8,43.6)'
+    it: '**The Ogres of Feralas** e **The Gordunni Scroll** a Rok Orhan @(75.8,43.6)'
+  - id: fm017
+    k: A
+    en: 'the next **The Ogres of Feralas** and **Dark Ceremony** from Rok Orhan'
+    it: 'il seguito di **The Ogres of Feralas** e **Dark Ceremony** da Rok Orhan'
+  - id: fm018
+    k: T
+    en: '**Gordunni Cobalt** to Orwin Gizzmick @(75.7,44.3)'
+    it: '**Gordunni Cobalt** a Orwin Gizzmick @(75.7,44.3)'
+- title: {en: 3 · The gnolls and the sprite darters (45), it: 3 · Gli gnoll e gli sprite darter (45)}
+  steps:
+  - id: fm019
+    k: D
+    en: '**War on the Woodpaw**: 10 Woodpaw Gnoll Manes from the Woodpaw gnolls in the camps south and south-west of Camp Mojache @(72.4,51.0)'
+    it: '**War on the Woodpaw**: 10 Woodpaw Gnoll Mane dagli gnoll Woodpaw nei campi a sud e a sud-ovest di Camp Mojache @(72.4,51.0)'
+  - id: fm020
+    k: D
+    en: '**A New Cloak''s Sheen**: 10 Iridescent Sprite Darter Wings from the Sprite Darters, the small faerie dragons west of the camp, along the road @(68.5,47.9)'
+    it: '**A New Cloak''s Sheen**: 10 Iridescent Sprite Darter Wing dagli Sprite Darter, i piccoli draghi fatati a ovest del campo, lungo la strada @(68.5,47.9)'
+  - id: fm021
+    k: A
+    en: '**The Old Key**, if the Old Crate just south-east of Camp Mojache holds an Old Key @(76.6,48.0)'
+    it: '**The Old Key**, se l''Old Crate appena a sud-est di Camp Mojache contiene una Old Key @(76.6,48.0)'
+  - id: fm022
+    k: T
+    en: '**The Old Key** at the Old Chest, in the water to the east @(79.2,49.4)'
+    it: '**The Old Key** all''Old Chest, nell''acqua più a est @(79.2,49.4)'
+  - id: fm023
+    k: G
+    en: 'back to Camp Mojache'
+    it: 'torna a Camp Mojache'
+  - id: fm024
+    k: T
+    en: '**War on the Woodpaw** to Hadoken Swiftstrider @(74.9,42.5)'
+    it: '**War on the Woodpaw** a Hadoken Swiftstrider @(74.9,42.5)'
+  - id: fm025
+    k: T
+    en: '**A New Cloak''s Sheen** to Krueg Skullsplitter @(75.9,42.7)'
+    it: '**A New Cloak''s Sheen** a Krueg Skullsplitter @(75.9,42.7)'
+  - id: fm026
+    k: A
+    en: '**A Grim Discovery** from Krueg Skullsplitter'
+    it: '**A Grim Discovery** da Krueg Skullsplitter'
+  - id: fm027
+    k: A
+    en: '**Alpha Strike** from Hadoken Swiftstrider. You have one hour: go straight to the Alphas after the Grimtotems.'
+    it: '**Alpha Strike** da Hadoken Swiftstrider. Hai un''ora: vai dritto dagli Alpha dopo i Grimtotem.'
+- title: {en: 4 · The Grimtotem camp and the Woodpaw Alphas (45–46), it: 4 · Il campo dei Grimtotem e gli Alpha Woodpaw (45–46)}
+  steps:
+  - id: fm028
+    k: D
+    en: '**A Grim Discovery**: 20 Grimtotem Horns from the Grimtotem Raiders, Naturalists and Shamans in the camp west of Camp Mojache, north of the road @(67.2,46.3)'
+    it: '**A Grim Discovery**: 20 Grimtotem Horn dai Grimtotem Raider, Naturalist e Shaman nel campo a ovest di Camp Mojache, a nord della strada @(67.2,46.3)'
+  - id: fm029
+    k: D
+    en: '**Lost for Words**: Namida''s Hoof from Namida Grimtotem, an elite (43), at the camp''s north-east edge, with your group @(66.6,38.2). Clear the tauren around her first.'
+    it: '**Lost for Words**: Namida''s Hoof da Namida Grimtotem, un''élite (43), sul margine nord-est del campo, con il gruppo @(66.6,38.2). Prima ripulisci i tauren intorno a lei.'
+  - id: fm030
+    k: D
+    en: '**Alpha Strike**: 5 Woodpaw Alphas in the gnolls'' southern camps @(70.2,55.3)'
+    it: '**Alpha Strike**: 5 Woodpaw Alpha nei campi a sud degli gnoll @(70.2,55.3)'
+  - id: fm031
+    k: G
+    en: 'back to Camp Mojache'
+    it: 'torna a Camp Mojache'
+  - id: fm032
+    k: T
+    en: '**Alpha Strike** to Hadoken Swiftstrider @(74.9,42.5)'
+    it: '**Alpha Strike** a Hadoken Swiftstrider @(74.9,42.5)'
+  - id: fm033
+    k: A
+    en: '**Woodpaw Investigation** from Hadoken Swiftstrider'
+    it: '**Woodpaw Investigation** da Hadoken Swiftstrider'
+  - id: fm034
+    k: T
+    en: '**A Grim Discovery** to Krueg Skullsplitter @(75.9,42.7)'
+    it: '**A Grim Discovery** a Krueg Skullsplitter @(75.9,42.7)'
+  - id: fm035
+    k: A
+    en: 'the next **A Grim Discovery** from Krueg Skullsplitter. Keep it: Belgrom Rockmaul is in Orgrimmar.'
+    it: 'il seguito di **A Grim Discovery** da Krueg Skullsplitter. Tienila: Belgrom Rockmaul è a Orgrimmar.'
+  - id: fm036
+    k: T
+    en: '**Lost for Words** to Blaise Montgomery, if you killed Namida @(74.9,44.0)'
+    it: '**Lost for Words** a Blaise Montgomery, se hai ucciso Namida @(74.9,44.0)'
+- title: {en: '5 · The south-west: ogres and yetis (46)', it: '5 · Il sud-ovest: ogre e yeti (46)'}
+  steps:
+  - id: fm037
+    k: T
+    en: '**Woodpaw Investigation** at the Woodpaw Battle Map, on the ground in the gnolls'' southern camp @(71.6,55.9)'
+    it: '**Woodpaw Investigation** alla Woodpaw Battle Map, a terra nel campo a sud degli gnoll @(71.6,55.9)'
+  - id: fm038
+    k: A
+    en: '**The Battle Plans** from the map'
+    it: '**The Battle Plans** dalla mappa'
+  - id: fm039
+    k: D
+    en: '**The Ogres of Feralas**: 10 Gordunni Shaman, 10 Gordunni Warlocks and 5 Gordunni Maulers in the ogre camp in the hills far to the south-west @(60.8,57.1), and on the slopes south of it @(59.5,64.5)'
+    it: '**The Ogres of Feralas**: 10 Gordunni Shaman, 10 Gordunni Warlock e 5 Gordunni Mauler nel campo degli ogre sulle colline lontano a sud-ovest @(60.8,57.1), e sui pendii a sud @(59.5,64.5)'
+  - id: fm040
+    k: D
+    en: '**Dark Ceremony**: a Gordunni Orb from the Gordunni Mage-Lords at the south end of the slopes @(60.3,69.5)'
+    it: '**Dark Ceremony**: un Gordunni Orb dai Gordunni Mage-Lord all''estremità sud dei pendii @(60.3,69.5)'
+  - id: fm041
+    k: D
+    en: '**The Mark of Quality**: 10 Thick Yeti Hides from the Feral Scar yetis in the valley to the north-west @(52.4,58.1). Bloodroar the Stalker (48) prowls the middle of the valley.'
+    it: '**The Mark of Quality**: 10 Thick Yeti Hide dagli yeti Feral Scar nella valle a nord-ovest @(52.4,58.1). Bloodroar the Stalker (48) gira al centro della valle.'
+  - k: N
+    en: 'If a Feralas mob dropped an OOX-22/FE Distress Beacon, the robot sits in a small cave on the north side of Feral Scar Vale @(53.3,55.7): Find OOX-22/FE! and its escort to the coast''s dock are worth 8,750 XP, with three ambushes on the way. Its last part is turned in at Booty Bay.'
+    it: 'Se un mob di Feralas ti ha lasciato un OOX-22/FE Distress Beacon, il robot è in una piccola grotta sul lato nord di Feral Scar Vale @(53.3,55.7): Find OOX-22/FE! e la sua scorta fino al molo sulla costa valgono 8.750 XP, con tre imboscate lungo la strada. L''ultima parte si consegna a Booty Bay.'
+  - id: fm042
+    k: H
+    en: 'hearth to Camp Mojache'
+    it: 'torna a Camp Mojache con la pietra del ritorno'
+  - id: fm043
+    k: T
+    en: '**The Battle Plans** to Hadoken Swiftstrider @(74.9,42.5)'
+    it: '**The Battle Plans** a Hadoken Swiftstrider @(74.9,42.5)'
+  - id: fm044
+    k: A
+    en: '**Zukk''ash Infestation** and **Stinglasher** from Hadoken Swiftstrider'
+    it: '**Zukk''ash Infestation** e **Stinglasher** da Hadoken Swiftstrider'
+  - id: fm045
+    k: T
+    en: '**The Ogres of Feralas** and **Dark Ceremony** to Rok Orhan @(75.8,43.6)'
+    it: '**The Ogres of Feralas** e **Dark Ceremony** a Rok Orhan @(75.8,43.6)'
+  - id: fm046
+    k: A
+    en: '**The Gordunni Orb** from Rok Orhan. Keep it: Uthel''nay is in Orgrimmar.'
+    it: '**The Gordunni Orb** da Rok Orhan. Tienila: Uthel''nay è a Orgrimmar.'
+  - id: fm047
+    k: T
+    en: '**The Mark of Quality** to Jangdor Swiftstrider @(74.4,42.9)'
+    it: '**The Mark of Quality** a Jangdor Swiftstrider @(74.4,42.9)'
+  - k: N
+    en: 'Jangdor''s next order, Improved Quality, wants Rage Scar hides from yetis of 46–49: skip it.'
+    it: 'Il prossimo ordine di Jangdor, Improved Quality, chiede pelli Rage Scar da yeti di livello 46–49: saltalo.'
+- title: {en: 6 · The Writhing Deep (46), it: 6 · Il Writhing Deep (46)}
+  steps:
+  - id: fm048
+    k: D
+    en: '**Zukk''ash Infestation**: 20 Zukk''ash Carapaces from the silithids in and around the Writhing Deep, the hive south of the gnoll camps @(74.8,60.9)'
+    it: '**Zukk''ash Infestation**: 20 Zukk''ash Carapace dai silitidi dentro e attorno al Writhing Deep, l''alveare a sud dei campi degli gnoll @(74.8,60.9)'
+  - id: fm049
+    k: D
+    en: '**Stinglasher**: Stinglasher''s Glands from Stinglasher (47), inside the hive @(75.6,60.9)'
+    it: '**Stinglasher**: Stinglasher''s Glands da Stinglasher (47), dentro l''alveare @(75.6,60.9)'
+  - id: fm050
+    k: G
+    en: 'back north to Camp Mojache'
+    it: 'torna a nord a Camp Mojache'
+  - id: fm051
+    k: T
+    en: '**Zukk''ash Infestation** and **Stinglasher** to Hadoken Swiftstrider @(74.9,42.5)'
+    it: '**Zukk''ash Infestation** e **Stinglasher** a Hadoken Swiftstrider @(74.9,42.5)'
+  - id: fm052
+    k: A
+    en: '**Zukk''ash Report** from Hadoken Swiftstrider. Keep it: Zilzibin Drumlore is in Orgrimmar.'
+    it: '**Zukk''ash Report** da Hadoken Swiftstrider. Tienila: Zilzibin Drumlore è a Orgrimmar.'
+  - id: fm053
+    k: A
+    en: '**The Sunken Temple** from Witch Doctor Uzer''i, if you''re 46 @(74.4,43.4). It goes to Marvon Rivetseeker in Tanaris: keep it.'
+    it: '**The Sunken Temple** da Witch Doctor Uzer''i, se sei al 46 @(74.4,43.4). Va a Marvon Rivetseeker a Tanaris: tienila.'
+  - k: N
+    en: 'Uzer''i''s Muisek quests and Talo Thornhoof''s are for later, when you come back to Feralas.'
+    it: 'Le missioni Muisek di Uzer''i e quelle di Talo Thornhoof sono per dopo, quando tornerai a Feralas.'
+  - id: fm054
+    k: G
+    en: 'fly from Camp Mojache to Gadgetzan'
+    it: 'vola da Camp Mojache a Gadgetzan'
+  - k: N
+    en: 'Next: Tanaris (chapter *Tanaris*).'
+    it: 'Prossima tappa: Tanaris (capitolo *Tanaris*).'
