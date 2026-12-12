@@ -9,8 +9,35 @@ sections:
   steps:
   - id: fw001
     k: G
-    en: from Talrendis Point ride west along the road past Forest Song, then north-west into Felwood. The Emerald Sanctuary is the druids' camp by the road just past the Ashenvale border @(51.1,81.8)
-    it: da Talrendis Point vai a ovest lungo la strada oltre Forest Song, poi a nord-ovest fino a Felwood. L'Emerald Sanctuary è il campo dei druidi sulla strada appena oltre il confine con Ashenvale @(51.1,81.8)
+    en: from Talrendis Point ride west along the road past Forest Song, then north-west into Felwood. Arathandris Silversky stands in the ruins east of the road, the first quest giver past the Ashenvale border @(54.2,86.8)
+    it: da Talrendis Point vai a ovest lungo la strada oltre Forest Song, poi a nord-ovest fino a Felwood. Arathandris Silversky è tra le rovine a est della strada, il primo quest giver oltre il confine con Ashenvale @(54.2,86.8)
+  - id: fw007
+    k: A
+    en: '**Cleansing Felwood** from Arathandris Silversky, in the ruins @(54.2,86.8)'
+    it: '**Cleansing Felwood** da Arathandris Silversky, tra le rovine @(54.2,86.8)'
+  - id: fw006
+    k: A
+    en: '**Timbermaw Ally** from Grazle, the furbolg by the road, a short way north-west @(50.9,85.0)'
+    it: '**Timbermaw Ally** da Grazle, il furbolg sulla strada, poco più a nord-ovest @(50.9,85.0)'
+  - id: fw008
+    k: D
+    en: '**Timbermaw Ally**: 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners in Deadwood Village, just south-west of Grazle @(48.5,91.4)'
+    it: '**Timbermaw Ally**: 6 Deadwood Warrior, 6 Deadwood Pathfinder e 6 Deadwood Gardener a Deadwood Village, appena a sud-ovest di Grazle @(48.5,91.4)'
+  - id: fw009
+    k: T
+    en: '**Timbermaw Ally** to Grazle @(50.9,85.0)'
+    it: '**Timbermaw Ally** a Grazle @(50.9,85.0)'
+  - id: fw010
+    k: A
+    en: '**Speak to Nafien** from Grazle. Nafien guards Timbermaw Hold, at the north end of Felwood: keep it.'
+    it: '**Speak to Nafien** da Grazle. Nafien sorveglia Timbermaw Hold, all''estremità nord di Felwood: tienila.'
+  - k: N
+    en: 'Keep the Deadwood Headdress Feathers the furbolgs drop: Grazle and Nafien each take five for a small quest (550 XP).'
+    it: 'Tieni le Deadwood Headdress Feather che lasciano i furbolg: Grazle e Nafien ne prendono cinque ciascuno per una piccola quest (550 XP).'
+  - id: fw084
+    k: G
+    en: follow the road north to the Emerald Sanctuary, the druids' camp @(51.1,81.8)
+    it: segui la strada a nord fino all'Emerald Sanctuary, il campo dei druidi @(51.1,81.8)
   - id: fw002
     k: A
     en: '**The Corruption of the Jadefire** from Eridan Bluewind, inside @(51.4,81.5)'
@@ -27,29 +54,6 @@ sections:
     k: A
     en: '**A Sampling of Putrescence** from Kelek Skykeeper @(51.1,81.8)'
     it: '**A Sampling of Putrescence** da Kelek Skykeeper @(51.1,81.8)'
-  - id: fw006
-    k: A
-    en: '**Timbermaw Ally** from Grazle, the furbolg by the road just south of the Sanctuary @(50.9,85.0)'
-    it: '**Timbermaw Ally** da Grazle, il furbolg sulla strada appena a sud del Sanctuary @(50.9,85.0)'
-  - id: fw007
-    k: A
-    en: '**Cleansing Felwood** from Arathandris Silversky, in the ruins just east of Grazle @(54.2,86.8)'
-    it: '**Cleansing Felwood** da Arathandris Silversky, tra le rovine appena a est di Grazle @(54.2,86.8)'
-  - id: fw008
-    k: D
-    en: '**Timbermaw Ally**: 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners in Deadwood Village, just south-west of Grazle @(48.5,91.4)'
-    it: '**Timbermaw Ally**: 6 Deadwood Warrior, 6 Deadwood Pathfinder e 6 Deadwood Gardener a Deadwood Village, appena a sud-ovest di Grazle @(48.5,91.4)'
-  - id: fw009
-    k: T
-    en: '**Timbermaw Ally** to Grazle @(50.9,85.0)'
-    it: '**Timbermaw Ally** a Grazle @(50.9,85.0)'
-  - id: fw010
-    k: A
-    en: '**Speak to Nafien** from Grazle. Nafien guards Timbermaw Hold, at the north end of Felwood: keep it.'
-    it: '**Speak to Nafien** da Grazle. Nafien sorveglia Timbermaw Hold, all''estremità nord di Felwood: tienila.'
-  - k: N
-    en: 'Keep the Deadwood Headdress Feathers the furbolgs drop: Grazle and Nafien each take five for a small quest (550 XP).'
-    it: 'Tieni le Deadwood Headdress Feather che lasciano i furbolg: Grazle e Nafien ne prendono cinque ciascuno per una piccola quest (550 XP).'
 - title: {en: 2 · Jadefire Glen and Jaedenar (52), it: 2 · Jadefire Glen e Jaedenar (52)}
   steps:
   - id: fw011
