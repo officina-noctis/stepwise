@@ -1,0 +1,236 @@
+# stranglethorn-horde-3: Stranglethorn Vale III
+# Format: guide/README.md
+
+title: Stranglethorn Vale III
+zone: Stranglethorn Vale
+levels: 49–50
+provisional: true
+sections:
+- title: 1 · Grom'gol (49)
+  steps:
+  - id: sw001
+    k: G
+    en: 'out of the Undercity to the zeppelin tower, then take the zeppelin to Grom''gol from Hin Denburg''s platform @(61.8,59.2|Tirisfal Glades)'
+    it: 'esci da Undercity fino alla torre degli zeppelin, poi prendi lo zeppelin per Grom''gol dalla piattaforma di Hin Denburg @(61.8,59.2|Tirisfal Glades)'
+  - id: sw002
+    k: H
+    en: 'set your hearthstone with Innkeeper Thulbek @(31.5,29.8)'
+    it: 'imposta la pietra del ritorno da Innkeeper Thulbek @(31.5,29.8)'
+  - id: sw003
+    k: T
+    en: '**The Troll Witchdoctor** to Kin''weelay @(32.3,27.7)'
+    it: '**The Troll Witchdoctor** a Kin''weelay @(32.3,27.7)'
+  - k: N
+    en: 'Its next part, Marg Speaks, goes back to Dustwallow Marsh: skip it.'
+    it: 'La parte successiva, Marg Speaks, torna a Dustwallow Marsh: saltala.'
+- title: {en: '2 · Zul''Kunda and the Bloodscalp chiefs (49)', it: '2 · Zul''Kunda e i capi Bloodscalp (49)'}
+  steps:
+  - id: sw004
+    k: D
+    en: '**Headhunting**: 20 Shrunken Heads from the Bloodscalp Headhunters (36–37) in the troll ruins of Zul''Kunda, north-west of Grom''gol @(23.3,10.2)'
+    it: '**Headhunting**: 20 Shrunken Head dai Bloodscalp Headhunter (36–37) nelle rovine troll di Zul''Kunda, a nord-ovest di Grom''gol @(23.3,10.2)'
+  - id: sw005
+    k: G
+    en: 'back to Grom''gol'
+    it: 'torna a Grom''gol'
+  - id: sw006
+    k: T
+    en: '**Headhunting** to Nimboya @(32.2,27.7)'
+    it: '**Headhunting** a Nimboya @(32.2,27.7)'
+  - id: sw007
+    k: A
+    en: '**Bloodscalp Clan Heads** from Nimboya'
+    it: '**Bloodscalp Clan Heads** da Nimboya'
+  - id: sw008
+    k: D
+    en: '**Bloodscalp Clan Heads**: Gan''zulah''s Head from Gan''zulah (41) @(23.4,8.1) and Nezzliok''s Head from Nezzliok the Dire (40) @(23.5,9.5), at the top of Zul''Kunda'
+    it: '**Bloodscalp Clan Heads**: Gan''zulah''s Head da Gan''zulah (41) @(23.4,8.1) e Nezzliok''s Head da Nezzliok the Dire (40) @(23.5,9.5), in cima a Zul''Kunda'
+  - id: sw009
+    k: G
+    en: 'back to Grom''gol'
+    it: 'torna a Grom''gol'
+  - id: sw010
+    k: T
+    en: '**Bloodscalp Clan Heads** at the Bubbling Cauldron, beside Nimboya @(32.2,27.6)'
+    it: '**Bloodscalp Clan Heads** al Bubbling Cauldron, accanto a Nimboya @(32.2,27.6)'
+  - id: sw011
+    k: A
+    en: '**Speaking with Nezzliok** and **Speaking with Gan''zulah** from the cauldron'
+    it: '**Speaking with Nezzliok** e **Speaking with Gan''zulah** dal calderone'
+- title: {en: 3 · The jungle troll ruins (49), it: 3 · Le rovine troll della giungla (49)}
+  steps:
+  - id: sw012
+    k: D
+    en: '**Speaking with Nezzliok**: the Ziata''jai Trophy from the skulls in the Ziata''jai Ruins east of Grom''gol @(42.2,36.1)'
+    it: '**Speaking with Nezzliok**: il Ziata''jai Trophy dai teschi nelle Ziata''jai Ruins a est di Grom''gol @(42.2,36.1)'
+  - id: sw013
+    k: D
+    en: '**Speaking with Nezzliok**: the Balia''mah Trophy, in the Balia''mah Ruins to the north-east @(46.1,32.3)'
+    it: '**Speaking with Nezzliok**: il Balia''mah Trophy, nelle Balia''mah Ruins a nord-est @(46.1,32.3)'
+  - id: sw014
+    k: D
+    en: '**Speaking with Nezzliok**: the Zul''Mamwe Trophy, in the Zul''Mamwe ruins to the south @(47.6,39.5)'
+    it: '**Speaking with Nezzliok**: lo Zul''Mamwe Trophy, nelle rovine di Zul''Mamwe a sud @(47.6,39.5)'
+  - id: sw015
+    k: D
+    en: '**Speaking with Gan''zulah**: 8 Skullsplitter Hunters, 6 Skullsplitter Headhunters and 4 Skullsplitter Berserkers in the Skullsplitter camp just south of Zul''Mamwe @(45.8,42.4), and the Broken Armor of Ana''thek from Ana''thek the Cruel (45) @(44.3,45.0)'
+    it: '**Speaking with Gan''zulah**: 8 Skullsplitter Hunter, 6 Skullsplitter Headhunter e 4 Skullsplitter Berserker nel campo Skullsplitter appena a sud di Zul''Mamwe @(45.8,42.4), e la Broken Armor of Ana''thek da Ana''thek the Cruel (45) @(44.3,45.0)'
+  - id: sw016
+    k: H
+    en: 'hearth to Grom''gol'
+    it: 'torna a Grom''gol con la pietra del ritorno'
+  - id: sw017
+    k: T
+    en: '**Speaking with Nezzliok** and **Speaking with Gan''zulah** at the Bubbling Cauldron @(32.2,27.6)'
+    it: '**Speaking with Nezzliok** e **Speaking with Gan''zulah** al Bubbling Cauldron @(32.2,27.6)'
+  - id: sw018
+    k: A
+    en: '**The Fate of Yenniku** from the cauldron'
+    it: '**The Fate of Yenniku** dal calderone'
+  - id: sw019
+    k: T
+    en: '**The Fate of Yenniku** to Kin''weelay @(32.3,27.7)'
+    it: '**The Fate of Yenniku** a Kin''weelay @(32.3,27.7)'
+  - id: sw020
+    k: A
+    en: '**The Singing Crystals** from Kin''weelay'
+    it: '**The Singing Crystals** da Kin''weelay'
+  - id: sw021
+    k: A
+    en: '**The Offense of Grom''gol** from Commander Aggro''gosh @(32.2,28.9), only with your group: the Mosh''Ogg ogres are elites (41–44)'
+    it: '**The Offense of Grom''gol** da Commander Aggro''gosh @(32.2,28.9), solo con il gruppo: gli ogre Mosh''Ogg sono élite (41–44)'
+- title: 4 · Yenniku (49–50)
+  steps:
+  - id: sw022
+    k: D
+    en: '**The Singing Crystals**: 3 Pulsing Blue Shards from the Ironjaw Basilisks, south of the Skullsplitter camp @(43.4,47.8)'
+    it: '**The Singing Crystals**: 3 Pulsing Blue Shard dagli Ironjaw Basilisk, a sud del campo Skullsplitter @(43.4,47.8)'
+  - id: sw023
+    k: D
+    en: '**The Offense of Grom''gol**, with your group: the Mosh''Ogg ogres at the Mosh''Ogg Ogre Mound, east of the Balia''mah Ruins @(49.5,28.5)'
+    it: '**The Offense of Grom''gol**, con il gruppo: gli ogre Mosh''Ogg al Mosh''Ogg Ogre Mound, a est delle Balia''mah Ruins @(49.5,28.5)'
+  - id: sw024
+    k: G
+    en: 'back to Grom''gol'
+    it: 'torna a Grom''gol'
+  - id: sw025
+    k: T
+    en: '**The Singing Crystals** to Kin''weelay @(32.3,27.7)'
+    it: '**The Singing Crystals** a Kin''weelay @(32.3,27.7)'
+  - id: sw026
+    k: A
+    en: '**The Mind''s Eye** from Kin''weelay'
+    it: '**The Mind''s Eye** da Kin''weelay'
+  - id: sw027
+    k: T
+    en: '**The Offense of Grom''gol** to Commander Aggro''gosh, if you did it @(32.2,28.9)'
+    it: '**The Offense of Grom''gol** a Commander Aggro''gosh, se l''hai fatta @(32.2,28.9)'
+  - id: sw028
+    k: D
+    en: '**The Mind''s Eye**, with your group: the Mind''s Eye from Mai''Zoth, an elite ogre mage (47) at the top of the Mosh''Ogg Ogre Mound @(52.9,27.6)'
+    it: '**The Mind''s Eye**, con il gruppo: il Mind''s Eye da Mai''Zoth, un ogre mago élite (47) in cima al Mosh''Ogg Ogre Mound @(52.9,27.6)'
+  - id: sw029
+    k: G
+    en: 'back to Grom''gol'
+    it: 'torna a Grom''gol'
+  - id: sw030
+    k: T
+    en: '**The Mind''s Eye** to Kin''weelay, if you got it @(32.3,27.7)'
+    it: '**The Mind''s Eye** a Kin''weelay, se l''hai preso @(32.3,27.7)'
+  - id: sw031
+    k: A
+    en: '**Saving Yenniku** from Kin''weelay. He gives you the Soul Gem.'
+    it: '**Saving Yenniku** da Kin''weelay. Ti dà la Soul Gem.'
+  - id: sw032
+    k: D
+    en: '**Saving Yenniku**: use the Soul Gem on Yenniku, the captive Darkspear troll in the ruins north-east of Booty Bay, on your way south @(39.0,58.4)'
+    it: '**Saving Yenniku**: usa la Soul Gem su Yenniku, il troll Darkspear prigioniero nelle rovine a nord-est di Booty Bay, sulla strada verso sud @(39.0,58.4)'
+- title: 5 · Booty Bay (50)
+  steps:
+  - id: sw033
+    k: G
+    en: 'south to Booty Bay @(27.0,77.0)'
+    it: 'a sud fino a Booty Bay @(27.0,77.0)'
+  - id: sw034
+    k: A
+    en: '**The Bloodsail Buccaneers** from First Mate Crazz, on the docks on your way to the inn @(28.1,76.2)'
+    it: '**The Bloodsail Buccaneers** da First Mate Crazz, sui moli andando verso la inn @(28.1,76.2)'
+  - id: sw035
+    k: A
+    en: '**Stranglethorn Fever** from Fin Fizracket, beside the inn @(27.6,76.7), only with your group'
+    it: '**Stranglethorn Fever** da Fin Fizracket, accanto alla inn @(27.6,76.7), solo con il tuo gruppo'
+  - k: N
+    en: 'Stranglethorn Fever ends with three waves of gorillas and Mokk the Savage at Witch Doctor Unbagwa: in players'' recordings, 12 of 27 who started it died there. Take it only with a friend or two.'
+    it: 'Stranglethorn Fever finisce con tre ondate di gorilla e Mokk the Savage da Witch Doctor Unbagwa: nelle registrazioni dei giocatori, 12 su 27 che l''avevano iniziata sono morti lì. Prendila solo con un amico o due.'
+  - k: N
+    en: 'If you escorted a robot in Feralas or in the Hinterlands, Oglethorpe Obnoticus pays for it here @(28.4,76.4): hand in Rescue OOX-22/FE! or Rescue OOX-09/HL!.'
+    it: 'Se hai scortato un robot a Feralas o nelle Hinterlands, Oglethorpe Obnoticus ti paga qui @(28.4,76.4): consegna Rescue OOX-22/FE! o Rescue OOX-09/HL!.'
+  - k: N
+    en: 'Captain Smotts'' The Captain''s Chest wants a chest from Gorlash, an elite crocolisk (47): skip it.'
+    it: 'The Captain''s Chest del capitano Smotts chiede un baule da Gorlash, un coccodrillo élite (47): saltala.'
+  - id: sw036
+    k: D
+    en: '**The Bloodsail Buccaneers**: the Bloodsail Correspondence on the barrel at the pirate camp just north of Booty Bay @(27.3,69.5)'
+    it: '**The Bloodsail Buccaneers**: la Bloodsail Correspondence sul barile al campo dei pirati subito a nord di Booty Bay @(27.3,69.5)'
+  - id: sw037
+    k: T
+    en: '**The Bloodsail Buccaneers** at the letter'
+    it: '**The Bloodsail Buccaneers** alla lettera'
+  - id: sw038
+    k: A
+    en: 'the next **The Bloodsail Buccaneers** from the letter: back to Booty Bay'
+    it: 'la successiva **The Bloodsail Buccaneers** dalla lettera: torna a Booty Bay'
+  - id: sw039
+    k: T
+    en: '**The Bloodsail Buccaneers** to First Mate Crazz, back in Booty Bay @(28.1,76.2)'
+    it: '**The Bloodsail Buccaneers** a First Mate Crazz, di nuovo a Booty Bay @(28.1,76.2)'
+  - id: sw040
+    k: A
+    en: 'the next **The Bloodsail Buccaneers** from First Mate Crazz, on the docks @(28.1,76.2)'
+    it: 'la successiva **The Bloodsail Buccaneers** da First Mate Crazz, sul molo @(28.1,76.2)'
+  - id: sw041
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn, upstairs @(27.2,77.0)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn, al piano di sopra @(27.2,77.0)'
+  - id: sw042
+    k: A
+    en: 'the next **The Bloodsail Buccaneers** from Fleet Master Seahorn'
+    it: 'la successiva **The Bloodsail Buccaneers** da Fleet Master Seahorn'
+  - id: sw043
+    k: D
+    en: '**The Bloodsail Buccaneers**: 10 Bloodsail Swashbucklers, the Bloodsail Charts and the Bloodsail Orders at the pirate camp on the Wild Shore, just south of Booty Bay @(28.4,82.2). The charts and orders lie in the camp @(27.2,82.7).'
+    it: '**The Bloodsail Buccaneers**: 10 Bloodsail Swashbuckler, le Bloodsail Charts e i Bloodsail Orders al campo dei pirati sulla Wild Shore, appena a sud di Booty Bay @(28.4,82.2). Charts e Orders sono nel campo @(27.2,82.7).'
+  - id: sw044
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn @(27.2,77.0)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn @(27.2,77.0)'
+  - id: sw045
+    k: A
+    en: 'the last **The Bloodsail Buccaneers** from Fleet Master Seahorn'
+    it: 'l''ultima **The Bloodsail Buccaneers** da Fleet Master Seahorn'
+  - id: sw046
+    k: D
+    en: '**The Bloodsail Buccaneers**: the three captains on the ships anchored off the coast south of Booty Bay. Captain Stillwater (45) @(33.1,88.3) and Captain Keelhaul (46) @(29.2,88.4) on the nearer decks, Fleet Master Firallon (48) on the flagship @(30.6,90.6), each with a crew of 42–45 pirates. Swim out and clear each deck from the edge.'
+    it: '**The Bloodsail Buccaneers**: i tre capitani sulle navi ancorate al largo della costa a sud di Booty Bay. Captain Stillwater (45) @(33.1,88.3) e Captain Keelhaul (46) @(29.2,88.4) sui ponti più vicini, Fleet Master Firallon (48) sull''ammiraglia @(30.6,90.6), ognuno con una ciurma di pirati di 42–45. Raggiungile a nuoto e ripulisci ogni ponte partendo dal bordo.'
+  - id: sw047
+    k: T
+    en: '**The Bloodsail Buccaneers** to Fleet Master Seahorn @(27.2,77.0)'
+    it: '**The Bloodsail Buccaneers** a Fleet Master Seahorn @(27.2,77.0)'
+  - id: sw048
+    k: D
+    en: '**Stranglethorn Fever**, with your group: 10 Gorilla Fangs from the Elder Mistvale Gorillas in the hills above Booty Bay, then hand them to Witch Doctor Unbagwa in the Spirit Den @(35.3,60.4) and fight the waves until Mokk the Savage drops his heart'
+    it: '**Stranglethorn Fever**, con il tuo gruppo: 10 Gorilla Fang dagli Elder Mistvale Gorilla sulle colline sopra Booty Bay, poi consegnali a Witch Doctor Unbagwa nella Spirit Den @(35.3,60.4) e combatti le ondate finché Mokk the Savage non lascia il suo cuore'
+  - id: sw049
+    k: T
+    en: '**Stranglethorn Fever** to Fin Fizracket @(27.6,76.7), if you did it'
+    it: '**Stranglethorn Fever** a Fin Fizracket @(27.6,76.7), se l''hai fatta'
+- title: {en: '6 · Back to Grom''gol (50)', it: '6 · Ritorno a Grom''gol (50)'}
+  steps:
+  - id: sw050
+    k: G
+    en: 'fly from Booty Bay to Grom''gol, from Gringer @(26.9,77.1)'
+    it: 'vola da Booty Bay a Grom''gol, da Gringer @(26.9,77.1)'
+  - id: sw051
+    k: T
+    en: '**Saving Yenniku** to Nimboya @(32.2,27.7)'
+    it: '**Saving Yenniku** a Nimboya @(32.2,27.7)'
