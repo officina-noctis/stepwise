@@ -4,6 +4,7 @@
 title: The Shaper's Terrace
 zone: Un'Goro Crater
 levels: 58–60
+faction: alliance
 sections:
 - title: 1 · Ironforge (55+)
   steps:

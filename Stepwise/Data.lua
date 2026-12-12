@@ -5363,6 +5363,7 @@ ns.Data = {
       levels = "13–20",
       sections = {en={"1 · Before the run (13+)","2 · Inside","3 · After the run"},it={"1 · Prima della run (13+)","2 · Dentro","3 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xht001",k="G",sec=1,c={{64.8,58.4,"Dun Morogh"}},loc="out",dest="Gol'Bolar Quarry",en="ride out of Ironforge and east along the road to Gol'Bolar Quarry |cff66ccff(64.8, 58.4 Dun Morogh)|r",it="esci da Ironforge e vai a est lungo la strada fino a Gol'Bolar Quarry |cff66ccff(64.8, 58.4 Dun Morogh)|r"},
         {id="xht002",k="A",sec=1,q={"dm125:farsens-watch"},c={{64.8,58.4,"Dun Morogh"}},loc="out",en="|cffffd100Farsen's Watch|r from Earthseer Farsen, on the hillside above the quarry |cff66ccff(64.8, 58.4 Dun Morogh)|r",it="|cffffd100Farsen's Watch|r da Earthseer Farsen, sul pendio sopra la cava |cff66ccff(64.8, 58.4 Dun Morogh)|r"},
@@ -5394,6 +5395,7 @@ ns.Data = {
       levels = "15–22",
       sections = {en={"1 · Before the run (15+)","2 · Inside","3 · After the run"},it={"1 · Prima della run (15+)","2 · Dentro","3 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xrl001",k="G",sec=1,loc="out",dest="Auberdine",en="take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop",it="prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata"},
         {id="xrl002",k="G",sec=1,loc="out",dest="Silverpine Forest",inst=true,en="from Southshore, follow the road west into Silverpine Forest, then north into Tirisfal Glades, to the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.",it="da Southshore segui la strada verso ovest fino a Silverpine Forest, poi a nord fino a Tirisfal Glades, alla città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.",notes={en={"Hearth to Stormwind or Ironforge before you leave, if you can: the turn-ins are all there and in Darkshire."},it={"Se puoi, imposta la hearthstone a Stormwind o Ironforge prima di partire: le consegne sono tutte lì e a Darkshire."}}},
@@ -5419,6 +5421,7 @@ ns.Data = {
       levels = "15–24",
       sections = {en={"1 · Before the run (15+)","2 · Inside","3 · After the run"},it={"1 · Prima della run (15+)","2 · Dentro","3 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xwc001",k="C",sec=1,c={{63.1,37.2,"The Barrens"}},loc="out",en="learn the Ratchet flight path from Bragok |cff66ccff(63.1, 37.2 The Barrens)|r",it="impara il flight path di Ratchet da Bragok |cff66ccff(63.1, 37.2 The Barrens)|r"},
         {id="xwc002",k="A",sec=1,q={"xwc002:raptor-horns"},c={{62.4,37.6,"The Barrens"}},loc="out",en="|cffffd100Raptor Horns|r from Mebok Mizzyrix |cff66ccff(62.4, 37.6 The Barrens)|r",it="|cffffd100Raptor Horns|r da Mebok Mizzyrix |cff66ccff(62.4, 37.6 The Barrens)|r"},
@@ -5448,6 +5451,7 @@ ns.Data = {
       levels = "17–26",
       sections = {en={"1 · Stormwind (17+)","2 · Westfall: Alba's first quests and Gryan","3 · Lakeshire, Sentinel Hill and Stormwind","4 · Westfall: the end of the chains","5 · Inside","6 · After the run"},it={"1 · Stormwind (17+)","2 · Westfall: le prime quest di Alba e Gryan","3 · Lakeshire, Sentinel Hill e Stormwind","4 · Westfall: la fine delle catene","5 · Dentro","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xdm001",k="A",sec=1,q={"wf066:underground-assault"},c={{62.6,34.1,"Stormwind City"}},loc="out",en="|cffffd100Underground Assault|r from Shoni the Shilent, in the Dwarven District |cff66ccff(62.6, 34.1 Stormwind City)|r",it="|cffffd100Underground Assault|r da Shoni the Shilent, nel Dwarven District |cff66ccff(62.6, 34.1 Stormwind City)|r"},
         {id="xdm002",k="A",sec=1,q={"w2011:collecting-memories","w2011:oh-brother"},c={{70.3,40.9,"Stormwind City"}},loc="out",en="|cffffd100Collecting Memories|r and |cffffd100Oh Brother...|r from Wilder Thistlenettle, in the Dwarven District |cff66ccff(70.3, 40.9 Stormwind City)|r",it="|cffffd100Collecting Memories|r e |cffffd100Oh Brother...|r da Wilder Thistlenettle, nel Dwarven District |cff66ccff(70.3, 40.9 Stormwind City)|r"},
@@ -5523,6 +5527,7 @@ ns.Data = {
       levels = "24–32",
       sections = {en={"1 · Ironforge and Stormwind (20+)","2 · Auberdine and Darnassus","3 · Inside","4 · After the run"},it={"1 · Ironforge e Stormwind (20+)","2 · Auberdine e Darnassus","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xbf001",k="A",sec=1,q={"xbf001:knowledge-in-the-deeps"},c={{50.8,5.6,"Ironforge"}},loc="out",en="|cffffd100Knowledge in the Deeps|r from Gerrig Bonegrip, in the Forlorn Caverns |cff66ccff(50.8, 5.6 Ironforge)|r",it="|cffffd100Knowledge in the Deeps|r da Gerrig Bonegrip, nelle Forlorn Caverns |cff66ccff(50.8, 5.6 Ironforge)|r"},
         {id="xbf002",k="G",sec=1,loc="out",dest="Stormwind",en="take the Deeprun Tram to Stormwind",it="prendi il Deeprun Tram per Stormwind"},
@@ -5557,6 +5562,7 @@ ns.Data = {
       levels = "24–32",
       sections = {en={"1 · Dun Modr (only from Ironforge, 22+)","2 · Lakeshire and Darkshire (22+)","3 · Stormwind","4 · Inside","5 · After the run"},it={"1 · Dun Modr (solo da Ironforge, 22+)","2 · Lakeshire e Darkshire (22+)","3 · Stormwind","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xst001",k="A",sec=1,q={"xst001:the-dark-iron-war"},c={{49.7,18.2,"Wetlands"}},loc="out",en="|cffffd100The Dark Iron War|r from Motley Garmason, at Dun Modr in the north of the Wetlands |cff66ccff(49.7, 18.2 Wetlands)|r",it="|cffffd100The Dark Iron War|r da Motley Garmason, a Dun Modr nel nord delle Wetlands |cff66ccff(49.7, 18.2 Wetlands)|r"},
         {id="xst002",k="C",sec=1,q={"xst001:the-dark-iron-war"},c={{62.3,29.6,"Wetlands",15}},loc="out",en="|cffffd100The Dark Iron War|r: 15 Dark Iron Dwarves, 5 Tunnelers, 5 Saboteurs and 5 Demolitionists around Dun Modr and towards the Thandol Span |cff66ccff(62.3, 29.6 Wetlands)|r",it="|cffffd100The Dark Iron War|r: 15 Dark Iron Dwarf, 5 Tunneler, 5 Saboteur e 5 Demolitionist intorno a Dun Modr e verso il Thandol Span |cff66ccff(62.3, 29.6 Wetlands)|r",ck="xst001:the-dark-iron-war"},
@@ -5594,6 +5600,7 @@ ns.Data = {
       levels = "26–33",
       sections = {en={"1 · Lakeshire (24+)","2 · Menethil Harbor","3 · Rethiel the Greenwarden","4 · Inside","5 · After the run"},it={"1 · Lakeshire (24+)","2 · Menethil Harbor","3 · Rethiel the Greenwarden","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xes001",k="A",sec=1,q={"r2023:songblade-search"},c={{25.6,46.6,"Redridge Mountains"}},loc="out",en="|cffffd100Songblade Search|r from Dorin Songblade, the armorer |cff66ccff(25.6, 46.6 Redridge Mountains)|r",it="|cffffd100Songblade Search|r da Dorin Songblade, l'armaiolo |cff66ccff(25.6, 46.6 Redridge Mountains)|r"},
         {id="xes002",k="G",sec=1,loc="out",dest="Menethil Harbor",en="fly from Lakeshire to Menethil Harbor",it="vola da Lakeshire a Menethil Harbor"},
@@ -5640,6 +5647,7 @@ ns.Data = {
       levels = "28–35",
       sections = {en={"1 · Stormwind (28+)","2 · Southshore and the sewers","3 · Inside","4 · After the run"},it={"1 · Stormwind (28+)","2 · Southshore e le fogne","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xcd001",k="A",sec=1,q={"hb002:power-overwhelming"},c={{48.9,87.7,"Stormwind City"}},loc="out",en="|cffffd100Power Overwhelming|r from High Sorcerer Andromath, at the top of the Wizard's Sanctum |cff66ccff(48.9, 87.7 Stormwind City)|r",it="|cffffd100Power Overwhelming|r dall'High Sorcerer Andromath, in cima al Wizard's Sanctum |cff66ccff(48.9, 87.7 Stormwind City)|r"},
         {id="xcd002",k="A",sec=1,q={"hb003:a-green-sample"},c={{31.4,63.0,"Stormwind City"}},loc="out",en="|cffffd100A Green Sample|r from Shylamiir, the herbalism trainer in Stormwind Park |cff66ccff(31.4, 63.0 Stormwind City)|r",it="|cffffd100A Green Sample|r da Shylamiir, l'istruttrice di Herbalism nello Stormwind Park |cff66ccff(31.4, 63.0 Stormwind City)|r"},
@@ -5665,6 +5673,7 @@ ns.Data = {
       levels = "29–38",
       sections = {en={"1 · Ratchet (25+)","2 · The Great Lift and Thalanaar (29+)","3 · Inside","4 · After the run"},it={"1 · Ratchet (25+)","2 · Il Great Lift e Thalanaar (29+)","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xrk001",k="A",sec=1,q={"xrk001:blueleaf-tubers"},c={{62.4,37.6,"The Barrens"}},loc="out",en="|cffffd100Blueleaf Tubers|r from Mebok Mizzyrix |cff66ccff(62.4, 37.6 The Barrens)|r",it="|cffffd100Blueleaf Tubers|r da Mebok Mizzyrix |cff66ccff(62.4, 37.6 The Barrens)|r"},
         {id="xrk002",k="C",sec=1,q={"xrk001:blueleaf-tubers"},c={{62.3,37.6,"The Barrens",14}},loc="out",en="|cffffd100Blueleaf Tubers|r: take the Crate With Holes, the Snufflenose Owner's Manual and the Snufflenose Command Stick from the crates beside Mebok |cff66ccff(62.3, 37.6 The Barrens)|r",it="|cffffd100Blueleaf Tubers|r: prendi la Crate With Holes, lo Snufflenose Owner's Manual e lo Snufflenose Command Stick dalle casse accanto a Mebok |cff66ccff(62.3, 37.6 The Barrens)|r",obj={["xrk001:blueleaf-tubers"]={2,3,4}},ck="xrk001:blueleaf-tubers"},
@@ -5696,6 +5705,7 @@ ns.Data = {
       levels = "29–38",
       sections = {en={"1 · Stormwind and Ironforge (25+)","2 · Kharanos and the Gnomeregan approach","3 · Inside","4 · After the run"},it={"1 · Stormwind e Ironforge (25+)","2 · Kharanos e l'avvicinamento a Gnomeregan","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xgn001",k="A",sec=1,q={"xgn001:gyrodrillmatic-excavationators"},c={{62.6,34.1,"Stormwind City"}},loc="out",en="|cffffd100Gyrodrillmatic Excavationators|r from Shoni the Shilent, in the Dwarven District |cff66ccff(62.6, 34.1 Stormwind City)|r",it="|cffffd100Gyrodrillmatic Excavationators|r da Shoni the Shilent, nel Dwarven District |cff66ccff(62.6, 34.1 Stormwind City)|r"},
         {id="xgn002",k="A",sec=1,q={"xgn002:tinkmaster-overspark"},c={{51.0,48.4,"Stormwind City"}},loc="out",en="|cffffd100Tinkmaster Overspark|r from Brother Sarno, in the Cathedral |cff66ccff(51.0, 48.4 Stormwind City)|r",it="|cffffd100Tinkmaster Overspark|r dal Brother Sarno, nella Cattedrale |cff66ccff(51.0, 48.4 Stormwind City)|r"},
@@ -5745,6 +5755,7 @@ ns.Data = {
       levels = "30–46",
       sections = {en={"1 · Ironforge and Stormwind (34+)","2 · Desolace","3 · Southshore and Dalaran","4 · Inside","5 · After the run"},it={"1 · Ironforge e Stormwind (34+)","2 · Desolace","3 · Southshore e Dalaran","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xsm001",k="A",sec=1,q={"xsm001:mythology-of-the-titans"},c={{75.0,12.5,"Ironforge"}},loc="out",en="|cffffd100Mythology of the Titans|r from Librarian Mae Paledust, in the Hall of Explorers |cff66ccff(75.0, 12.5 Ironforge)|r",it="|cffffd100Mythology of the Titans|r dalla Librarian Mae Paledust, nella Hall of Explorers |cff66ccff(75.0, 12.5 Ironforge)|r"},
         {id="xsm002",k="G",sec=1,loc="out",dest="Stormwind",en="take the Deeprun Tram to Stormwind",it="prendi il Deeprun Tram per Stormwind"},
@@ -5777,6 +5788,7 @@ ns.Data = {
       levels = "35–42",
       sections = {en={"1 · The Rebel Camp (34+)","2 · Southshore","3 · Dalaran","4 · Booty Bay","5 · Inside","6 · After the run"},it={"1 · Il Rebel Camp (34+)","2 · Southshore","3 · Dalaran","4 · Booty Bay","5 · Dentro","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xdc001",k="G",sec=1,loc="out",dest="Stranglethorn Vale",en="fly to Darkshire and ride south along the road into Stranglethorn Vale, to the Rebel Camp in the north",it="vola a Darkshire e vai a sud lungo la strada fino a Stranglethorn Vale, al Rebel Camp nel nord"},
         {id="xdc002",k="A",sec=1,q={"s1007:the-second-rebellion","s1007:bad-medicine"},c={{38.0,3.3,"Stranglethorn Vale"}},loc="out",en="|cffffd100The Second Rebellion|r and |cffffd100Bad Medicine|r from Sergeant Yohwa |cff66ccff(38.0, 3.3 Stranglethorn Vale)|r",it="|cffffd100The Second Rebellion|r e |cffffd100Bad Medicine|r dal Sergeant Yohwa |cff66ccff(38.0, 3.3 Stranglethorn Vale)|r"},
@@ -5821,6 +5833,7 @@ ns.Data = {
       levels = "37–46",
       sections = {en={"1 · Dalaran (34+)","2 · Stormwind (39+)","3 · Outside the dungeon","4 · Inside","5 · After the run"},it={"1 · Dalaran (34+)","2 · Stormwind (39+)","3 · Fuori dal dungeon","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xrd001",k="A",sec=1,q={"xrd001:the-coldbringers-eye"},c={{15.3,73.9,"Alterac Mountains"}},loc="out",en="|cffffd100The Coldbringer's Eye|r from Archmage Lan'dalock |cff66ccff(15.3, 73.9 Alterac Mountains)|r",it="|cffffd100The Coldbringer's Eye|r dall'Archmage Lan'dalock |cff66ccff(15.3, 73.9 Alterac Mountains)|r"},
         {id="xrd002",k="G",sec=1,loc="out",dest="Stormwind",en="back to Southshore and fly to Stormwind",it="torna a Southshore e vola a Stormwind"},
@@ -5847,6 +5860,7 @@ ns.Data = {
       levels = "40–47",
       sections = {en={"1 · Dalaran and Ironforge (37+)","2 · Farholde Keep and Sunnyglade (40+)","3 · The Western Front (44+)","4 · Inside","5 · After the run"},it={"1 · Dalaran e Ironforge (37+)","2 · Farholde Keep e Sunnyglade (40+)","3 · Il Western Front (44+)","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xks001",k="A",sec=1,q={"s3054:vengeance-of-the-highborne"},c={{17.8,66.0,"Alterac Mountains"}},loc="out",en="|cffffd100Vengeance of the Highborne|r from Ranath Nightstride, in the Dalaran inn |cff66ccff(17.8, 66.0 Alterac Mountains)|r",it="|cffffd100Vengeance of the Highborne|r da Ranath Nightstride, nella locanda di Dalaran |cff66ccff(17.8, 66.0 Alterac Mountains)|r"},
         {id="xks002",k="C",sec=1,loc="out",en="buy 4 Thick Leather and 12 Iron Bar at the Ironforge Auction House. They're for Key Ingredients, after the run; no vendor in the Riverglades sells them.",it="compra 4 Thick Leather e 12 Iron Bar all'Auction House di Ironforge. Servono per Key Ingredients, dopo la run; nessun vendor delle Riverglades li vende."},
@@ -5897,6 +5911,7 @@ ns.Data = {
       levels = "41–51",
       sections = {en={"1 · Ironforge and Loch Modan (38+)","2 · Badlands, first round","3 · Loch Modan and Ironforge","4 · Badlands, second round","5 · Inside","6 · After the run"},it={"1 · Ironforge e Loch Modan (38+)","2 · Badlands, primo giro","3 · Loch Modan e Ironforge","4 · Badlands, secondo giro","5 · Dentro","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xul001",k="A",sec=1,q={"xul001:reclaimed-treasures"},c={{74.2,9.4,"Ironforge"}},loc="out",en="|cffffd100Reclaimed Treasures|r from Krom Stoutarm, in the Hall of Explorers |cff66ccff(74.2, 9.4 Ironforge)|r",it="|cffffd100Reclaimed Treasures|r da Krom Stoutarm, nella Hall of Explorers |cff66ccff(74.2, 9.4 Ironforge)|r"},
         {id="xul002",k="A",sec=1,q={"xul002:the-lost-dwarves","xul002:ironband-wants-you"},c={{74.6,11.7,"Ironforge"}},loc="out",en="|cffffd100The Lost Dwarves|r and |cffffd100Ironband Wants You!|r from Prospector Stormpike, beside him |cff66ccff(74.6, 11.7 Ironforge)|r",it="|cffffd100The Lost Dwarves|r e |cffffd100Ironband Wants You!|r dal Prospector Stormpike, accanto a lui |cff66ccff(74.6, 11.7 Ironforge)|r"},
@@ -5967,6 +5982,7 @@ ns.Data = {
       levels = "44–54",
       sections = {en={"1 · Eastern Kingdoms (40+)","2 · Dustwallow Marsh and Tanaris","3 · Feralas and back","4 · Inside","5 · After the run"},it={"1 · Eastern Kingdoms (40+)","2 · Dustwallow Marsh e Tanaris","3 · Feralas e ritorno","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xzf001",k="A",sec=1,q={"xzf001:the-brassbolts-brothers"},c={{67.9,46.1,"Ironforge"}},loc="out",en="|cffffd100The Brassbolts Brothers|r from Klockmort Spannerspan, in Tinker Town |cff66ccff(67.9, 46.1 Ironforge)|r",it="|cffffd100The Brassbolts Brothers|r da Klockmort Spannerspan, a Tinker Town |cff66ccff(67.9, 46.1 Ironforge)|r"},
         {id="xzf002",k="A",sec=1,q={"xzf002:tabethas-task"},c={{27.2,8.3,"Ironforge"}},loc="out",en="|cffffd100Tabetha's Task|r from Bink, the mage trainer in the Mystic Ward |cff66ccff(27.2, 8.3 Ironforge)|r",it="|cffffd100Tabetha's Task|r da Bink, l'istruttrice dei Mage nel Mystic Ward |cff66ccff(27.2, 8.3 Ironforge)|r"},
@@ -6029,6 +6045,7 @@ ns.Data = {
       levels = "46–55",
       sections = {en={"1 · Theramore and Nijel's Point (41+)","2 · Outside the portal","3 · Inside","4 · After the run"},it={"1 · Theramore e Nijel's Point (41+)","2 · Fuori dal portale","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xmr001",k="A",sec=1,q={"xmr001:shadowshard-fragments"},c={{66.4,49.3,"Dustwallow Marsh"}},loc="out",en="|cffffd100Shadowshard Fragments|r from Archmage Tervosh, in the tower of Theramore |cff66ccff(66.4, 49.3 Dustwallow Marsh)|r",it="|cffffd100Shadowshard Fragments|r dall'Archmage Tervosh, nella torre di Theramore |cff66ccff(66.4, 49.3 Dustwallow Marsh)|r"},
         {id="xmr002",k="G",sec=1,loc="out",dest="Nijel's Point",en="fly from Theramore to Nijel's Point",it="vola da Theramore a Nijel's Point"},
@@ -6066,6 +6083,7 @@ ns.Data = {
       levels = "48–55",
       sections = {en={"1 · Stormwind and Dalaran (48+)","2 · Theramore","3 · Alcaz Island and inside","4 · After the run"},it={"1 · Stormwind e Dalaran (48+)","2 · Theramore","3 · Alcaz Island e dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xap001",k="A",sec=1,q={"xap001:our-man-in-theramore"},c={{78.3,70.7,"Stormwind City"}},loc="out",en="|cffffd100Our Man in Theramore|r from Master Mathias Shaw, in SI:7 in Old Town |cff66ccff(78.3, 70.7 Stormwind City)|r",it="|cffffd100Our Man in Theramore|r da Master Mathias Shaw, nello SI:7 a Old Town |cff66ccff(78.3, 70.7 Stormwind City)|r"},
         {id="xap002",k="A",sec=1,q={"xap002:state-secrets"},c={{78.3,71.2,"Stormwind City"}},loc="out",en="|cffffd100State Secrets|r from Renzik \"The Shiv\", beside him |cff66ccff(78.3, 71.2 Stormwind City)|r",it="|cffffd100State Secrets|r da Renzik \"The Shiv\", accanto a lui |cff66ccff(78.3, 71.2 Stormwind City)|r"},
@@ -6106,6 +6124,7 @@ ns.Data = {
       levels = "50–60",
       sections = {en={"1 · Stormwind and the Swamp of Sorrows (46+)","2 · The Hinterlands","3 · Kalimdor","4 · Back through the Hinterlands and Stormwind","5 · Inside","6 · After the run"},it={"1 · Stormwind e la Swamp of Sorrows (46+)","2 · Le Hinterlands","3 · Kalimdor","4 · Di nuovo per le Hinterlands e Stormwind","5 · Dentro","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xtt001",k="A",sec=1,q={"xtt001:in-search-of-the-temple"},c={{69.5,40.4,"Stormwind City"}},loc="out",en="|cffffd100In Search of The Temple|r from Brohann Caskbelly, in the Dwarven District |cff66ccff(69.5, 40.4 Stormwind City)|r",it="|cffffd100In Search of The Temple|r da Brohann Caskbelly, nel Dwarven District |cff66ccff(69.5, 40.4 Stormwind City)|r",notes={en={"Blood of Morphaz comes from Ogtinc in Azshara once The Ichor of Undeath is handed in (the main route does that chain in Azshara). Take it before you set out."},it={"Blood of Morphaz viene da Ogtinc ad Azshara dopo la consegna di The Ichor of Undeath (il percorso principale fa quella catena in Azshara). Prendila prima di partire."},f={{class="priest"}}}},
         {id="xtt003",k="A",sec=1,q={"xtt003:a-troubled-spirit"},c={{80.5,59.9,"Stormwind City"}},f={class="warrior"},loc="out",en="|cffffd100A Troubled Spirit|r from Wu Shen |cff66ccff(80.5, 59.9 Stormwind City)|r",it="|cffffd100A Troubled Spirit|r da Wu Shen |cff66ccff(80.5, 59.9 Stormwind City)|r"},
@@ -6186,6 +6205,7 @@ ns.Data = {
       levels = "52–60",
       sections = {en={"1 · Ironforge (50+)","2 · Burning Steppes, then the True Masters relay","3 · Blackrock Mountain","4 · Inside","5 · After the run"},it={"1 · Ironforge (50+)","2 · Burning Steppes, poi la staffetta dei True Masters","3 · Blackrock Mountain","4 · Dentro","5 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xbd001",k="A",sec=1,q={"xbd001:the-smoldering-ruins-of-thaurissan"},c={{38.4,55.3,"Ironforge"}},loc="out",en="|cffffd100The Smoldering Ruins of Thaurissan|r from Royal Historian Archesonus, next to King Magni |cff66ccff(38.4, 55.3 Ironforge)|r",it="|cffffd100The Smoldering Ruins of Thaurissan|r dal Royal Historian Archesonus, accanto a King Magni |cff66ccff(38.4, 55.3 Ironforge)|r"},
         {id="xbd002",k="C",sec=1,q={"xbd001:the-smoldering-ruins-of-thaurissan"},loc="out",en="|cffffd100The Smoldering Ruins of Thaurissan|r: listen to his story",it="|cffffd100The Smoldering Ruins of Thaurissan|r: ascolta la sua storia"},
@@ -6264,6 +6284,7 @@ ns.Data = {
       levels = "54–60",
       sections = {en={"1 · Moonglade and Silithus (only if you pass by, 56+)","2 · Feralas (54+)","3 · East","4 · West","5 · North","6 · After the run"},it={"1 · Moonglade e Silithus (solo se passi di lì, 56+)","2 · Feralas (54+)","3 · East","4 · West","5 · North","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xdi001",k="A",sec=1,q={"xdi001:a-reliquary-of-purity"},c={{51.7,45.1,"Moonglade"}},loc="out",en="|cffffd100A Reliquary of Purity|r from Rabine Saturna, in her house in Nighthaven |cff66ccff(51.7, 45.1 Moonglade)|r",it="|cffffd100A Reliquary of Purity|r da Rabine Saturna, nella sua casa a Nighthaven |cff66ccff(51.7, 45.1 Moonglade)|r"},
         {id="xdi002",k="C",sec=1,q={"xdi001:a-reliquary-of-purity"},c={{63.2,55.3,"Silithus"}},loc="out",en="|cffffd100A Reliquary of Purity|r: the Reliquary of Purity, from the Dusty Reliquary in a building in Southwind Village, Silithus |cff66ccff(63.2, 55.3 Silithus)|r",it="|cffffd100A Reliquary of Purity|r: il Reliquary of Purity, dal Dusty Reliquary in un edificio di Southwind Village, a Silithus |cff66ccff(63.2, 55.3 Silithus)|r"},
@@ -6304,6 +6325,7 @@ ns.Data = {
       levels = "55–60",
       sections = {en={"1 · Morgan's Vigil and Flame Crest (55+)","2 · Inside","3 · Morgan's Vigil, in the middle or after the run"},it={"1 · Morgan's Vigil e Flame Crest (55+)","2 · Dentro","3 · Morgan's Vigil, a metà o dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xlb001",k="A",sec=1,q={"xlb001:put-her-down"},c={{85.8,68.9,"Burning Steppes"}},loc="out",en="|cffffd100Put Her Down|r from Helendis Riverhorn |cff66ccff(85.8, 68.9 Burning Steppes)|r",it="|cffffd100Put Her Down|r da Helendis Riverhorn |cff66ccff(85.8, 68.9 Burning Steppes)|r"},
         {id="xlb002",k="G",sec=1,loc="out",dest="Flame Crest",en="west along the road to Flame Crest",it="a ovest lungo la strada fino a Flame Crest"},
@@ -6337,6 +6359,7 @@ ns.Data = {
       levels = "55–60",
       sections = {en={"1 · Dalaran (52+)","2 · Azshara (53+)","3 · Felwood and Darnassus","4 · Back in Azshara","5 · Inside","6 · After the run"},it={"1 · Dalaran (52+)","2 · Azshara (53+)","3 · Felwood e Darnassus","4 · Di nuovo ad Azshara","5 · Dentro","6 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xbh001",k="A",sec=1,q={"xbh001:blackmaw-magic"},c={{15.4,74.1,"Alterac Mountains"}},loc="out",en="|cffffd100Blackmaw Magic|r from Archmage Timear, outside the Violet Hold |cff66ccff(15.4, 74.1 Alterac Mountains)|r",it="|cffffd100Blackmaw Magic|r dall'Archmage Timear, fuori dalla Violet Hold |cff66ccff(15.4, 74.1 Alterac Mountains)|r"},
         {id="xbh002",k="G",sec=2,loc="out",dest="Talrendis Point",en="fly to Talrendis Point, in the south-west corner of Azshara",it="vola a Talrendis Point, nell'angolo sud-ovest di Azshara"},
@@ -6391,6 +6414,7 @@ ns.Data = {
       levels = "58–60",
       sections = {en={"1 · Ironforge (55+)","2 · Un'Goro Crater","3 · Inside","4 · After the run"},it={"1 · Ironforge (55+)","2 · Un'Goro Crater","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xsh001",k="A",sec=1,q={"xsh001:panic-at-the-digsite","xsh001:mapping-the-way-forward"},c={{71.5,15.8,"Ironforge"}},loc="out",en="|cffffd100Panic at the Digsite|r and |cffffd100Mapping the Way Forward|r from Curator Thorius, in the Hall of Explorers |cff66ccff(71.5, 15.8 Ironforge)|r",it="|cffffd100Panic at the Digsite|r e |cffffd100Mapping the Way Forward|r dal Curator Thorius, nella Hall of Explorers |cff66ccff(71.5, 15.8 Ironforge)|r"},
         {id="xsh002",k="G",sec=1,loc="out",dest="Gadgetzan",en="fly to Gadgetzan, ride into Un'Goro Crater and fly or ride to Marshal's Refuge",it="vola a Gadgetzan, entra a Un'Goro Crater e vola o cavalca fino al Marshal's Refuge"},
@@ -6409,6 +6433,7 @@ ns.Data = {
       levels = "58–60",
       sections = {en={"1 · Light's Hope Chapel (55+)","2 · Tirion's chain (only with a group, or on the Scholomance trip)","3 · Main gate (living side)","4 · Between the two runs","5 · Service gate (undead side)","6 · After the runs","7 · Later runs: the Duke's chain"},it={"1 · Light's Hope Chapel (55+)","2 · La catena di Tirion (solo con un gruppo, o nel viaggio per Scholomance)","3 · Cancello principale (lato vivo)","4 · Tra le due run","5 · Cancello di servizio (lato non morto)","6 · Dopo le run","7 · Run successive: la catena del Duke"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xsr001",k="A",sec=1,q={"xsr001:the-archivist"},c={{71.6,50.1,"Eastern Plaguelands"}},loc="out",en="|cffffd100The Archivist|r from Duke Nicholas Zverenhoff |cff66ccff(71.6, 50.1 Eastern Plaguelands)|r",it="|cffffd100The Archivist|r dal Duke Nicholas Zverenhoff |cff66ccff(71.6, 50.1 Eastern Plaguelands)|r"},
         {id="xsr002",k="A",sec=1,q={"xsr002:the-flesh-does-not-lie"},c={{71.7,49.9,"Eastern Plaguelands"}},loc="out",en="|cffffd100The Flesh Does Not Lie|r from Betina Bigglezink |cff66ccff(71.7, 49.9 Eastern Plaguelands)|r",it="|cffffd100The Flesh Does Not Lie|r da Betina Bigglezink |cff66ccff(71.7, 49.9 Eastern Plaguelands)|r"},
@@ -6461,6 +6486,7 @@ ns.Data = {
       levels = "58–60",
       sections = {en={"1 · The Skeleton Key (55+)","2 · The quests (52+)","3 · Inside","4 · After the run"},it={"1 · La Skeleton Key (55+)","2 · Le quest (52+)","3 · Dentro","4 · Dopo la run"}},
       prep = true,
+      faction = "alliance",
       steps = {
         {id="xsc001",k="T",sec=1,q={"pl032:skeletal-fragments"},c={{42.7,83.8,"Western Plaguelands"}},loc="out",en="|cffffd100Skeletal Fragments|r to Alchemist Arbington, at Chillwind Camp, if you haven't yet |cff66ccff(42.7, 83.8 Western Plaguelands)|r",it="|cffffd100Skeletal Fragments|r all'Alchemist Arbington, a Chillwind Camp, se non l'hai già fatto |cff66ccff(42.7, 83.8 Western Plaguelands)|r"},
         {id="xsc002",k="A",sec=1,q={"xsc002:mold-rhymes-with"},loc="out",en="|cffffd100Mold Rhymes With...|r from Alchemist Arbington",it="|cffffd100Mold Rhymes With...|r dall'Alchemist Arbington"},

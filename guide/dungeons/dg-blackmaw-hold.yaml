@@ -4,6 +4,7 @@
 title: Blackmaw Hold
 zone: Azshara
 levels: 55–60
+faction: alliance
 sections:
 - title: 1 · Dalaran (52+)
   steps:

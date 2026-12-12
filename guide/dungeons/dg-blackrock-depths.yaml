@@ -4,6 +4,7 @@
 title: Blackrock Depths
 zone: Burning Steppes
 levels: 52–60
+faction: alliance
 sections:
 - title: 1 · Ironforge (50+)
   steps:
