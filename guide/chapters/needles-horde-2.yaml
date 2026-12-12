@@ -1,0 +1,126 @@
+# needles-horde-2: Thousand Needles II
+# Format: guide/README.md
+
+title: Thousand Needles II · The Shimmering Flats
+zone: Thousand Needles
+levels: 32–33
+provisional: true
+sections:
+- title: {en: 1 · To the Shimmering Flats (32), it: 1 · Verso gli Shimmering Flats (32)}
+  steps:
+  - id: sf001
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Freewind Post from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Freewind Post da Doras @(45.1,63.9|Orgrimmar)'
+  - id: sf002
+    k: G
+    race: [tauren]
+    en: 'fly to Freewind Post from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola a Freewind Post da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: sf003
+    k: H
+    en: 'set your hearthstone with Innkeeper Abeqwa @(46.1,51.5)'
+    it: 'imposta l''hearthstone da Innkeeper Abeqwa @(46.1,51.5)'
+  - id: sf004
+    k: A
+    en: '**Family Tree** from Cliffwatcher Longhorn @(45.7,50.7). Keep it: Nataka Longhorn is at Ghost Walker Post, in Desolace.'
+    it: '**Family Tree** da Cliffwatcher Longhorn @(45.7,50.7). Tienila: Nataka Longhorn è a Ghost Walker Post, in Desolace.'
+  - id: sf005
+    k: G
+    en: 'down the lift and east along the road through the canyon, into the Shimmering Flats to the Mirage Raceway @(78.0,77.1)'
+    it: 'scendi con l''ascensore e vai a est lungo la strada nel canyon, fino agli Shimmering Flats e alla Mirage Raceway @(78.0,77.1)'
+  - id: sf006
+    k: A
+    en: '**Salt Flat Venom** from Fizzle Brassbolts @(78.1,77.1)'
+    it: '**Salt Flat Venom** da Fizzle Brassbolts @(78.1,77.1)'
+  - id: sf007
+    k: A
+    en: '**Hardened Shells** from Wizzle Brassbolts @(78.1,77.1)'
+    it: '**Hardened Shells** da Wizzle Brassbolts @(78.1,77.1)'
+  - id: sf008
+    k: A
+    en: '**Rocket Car Parts** and **Hemet Nesingwary** from Kravel Koalbeard @(77.8,77.3)'
+    it: '**Rocket Car Parts** e **Hemet Nesingwary** da Kravel Koalbeard @(77.8,77.3)'
+  - k: N
+    en: 'Keep Hemet Nesingwary for the next visit to Stranglethorn.'
+    it: 'Tieni Hemet Nesingwary per la prossima visita a Stranglethorn.'
+  - id: sf009
+    k: A
+    en: '**Load Lightening** from Pozzik, in the goblin camp @(80.2,75.9)'
+    it: '**Load Lightening** da Pozzik, nell''accampamento goblin @(80.2,75.9)'
+  - id: sf010
+    k: A
+    en: '**A Bump in the Road** from Trackmaster Zherin @(81.6,78.0)'
+    it: '**A Bump in the Road** da Trackmaster Zherin @(81.6,78.0)'
+- title: {en: 2 · Around the salt flats (32–33), it: 2 · Il giro delle saline (32–33)}
+  steps:
+  - k: N
+    en: 'Pick up every Rocket Car Rubble you pass for **Rocket Car Parts**, and kill every Saltstone Crystalhide on your way for **A Bump in the Road**.'
+    it: 'Raccogli ogni Rocket Car Rubble che incontri per **Rocket Car Parts**, e uccidi ogni Saltstone Crystalhide sulla strada per **A Bump in the Road**.'
+  - id: sf011
+    k: D
+    en: '**A Bump in the Road**: 6 Saltstone Gazers, south of the raceway @(77.8,88.4)'
+    it: '**A Bump in the Road**: 6 Saltstone Gazer, a sud della pista @(77.8,88.4)'
+  - id: sf012
+    k: D
+    en: '**Salt Flat Venom**: Salty Scorpid Venoms from the Scorpid Terrors, east of the raceway @(82.0,75.7)'
+    it: '**Salt Flat Venom**: Salty Scorpid Venom dagli Scorpid Terror, a est della pista @(82.0,75.7)'
+  - id: sf013
+    k: D
+    en: '**Load Lightening**: Hollow Vulture Bones from the Salt Flats Vultures and Scavengers, north along the east side @(84.1,65.1)'
+    it: '**Load Lightening**: Hollow Vulture Bone dai Salt Flats Vulture e Scavenger, verso nord lungo il lato est @(84.1,65.1)'
+  - id: sf014
+    k: D
+    en: '**Hardened Shells**: Hardened Tortoise Shells from the Sparkleshell Snappers there @(82.9,66.3), then the Tortoises to the north-west @(75.2,56.0)'
+    it: '**Hardened Shells**: Hardened Tortoise Shell dagli Sparkleshell Snapper lì @(82.9,66.3), poi dalle Tortoise a nord-ovest @(75.2,56.0)'
+  - id: sf015
+    k: D
+    en: '**A Bump in the Road**: 10 Saltstone Basilisks, in the north-west of the flats @(75.4,59.5)'
+    it: '**A Bump in the Road**: 10 Saltstone Basilisk, a nord-ovest delle saline @(75.4,59.5)'
+  - id: sf016
+    k: D
+    en: '**Salt Flat Venom**: finish with the Scorpid Reavers on the way back south @(76.1,61.3)'
+    it: '**Salt Flat Venom**: finisci con gli Scorpid Reaver tornando a sud @(76.1,61.3)'
+  - id: sf017
+    k: D
+    en: '**A Bump in the Road** and **Rocket Car Parts**: finish the 10 Crystalhides and the 30 parts on the way back to the raceway'
+    it: '**A Bump in the Road** e **Rocket Car Parts**: finisci i 10 Crystalhide e le 30 parti tornando alla pista'
+- title: {en: 3 · The Mirage Raceway (33), it: 3 · La Mirage Raceway (33)}
+  steps:
+  - id: sf018
+    k: T
+    en: '**Rocket Car Parts** to Kravel Koalbeard @(77.8,77.3)'
+    it: '**Rocket Car Parts** a Kravel Koalbeard @(77.8,77.3)'
+  - id: sf019
+    k: T
+    en: '**Salt Flat Venom** to Fizzle Brassbolts @(78.1,77.1)'
+    it: '**Salt Flat Venom** a Fizzle Brassbolts @(78.1,77.1)'
+  - id: sf020
+    k: T
+    en: '**Hardened Shells** to Wizzle Brassbolts @(78.1,77.1)'
+    it: '**Hardened Shells** a Wizzle Brassbolts @(78.1,77.1)'
+  - k: N
+    en: 'The Brassbolts then offer Encrusted Tail Fins and Martek the Exiled: skip both. The tail fins drop from elite murlocs in Stranglethorn, and Martek is in the Badlands.'
+    it: 'I Brassbolt poi offrono Encrusted Tail Fins e Martek the Exiled: saltale entrambe. Le pinne cadono da murloc élite a Stranglethorn, e Martek è nelle Badlands.'
+  - id: sf021
+    k: T
+    en: '**Load Lightening** to Pozzik @(80.2,75.9)'
+    it: '**Load Lightening** a Pozzik @(80.2,75.9)'
+  - k: N
+    en: 'Pozzik then offers Goblin Sponsorship: skip it. It goes through Ratchet and Booty Bay for little XP until the end.'
+    it: 'Pozzik poi offre Goblin Sponsorship: saltala. Passa per Ratchet e Booty Bay e dà poca XP fino alla fine.'
+  - id: sf022
+    k: T
+    en: '**A Bump in the Road** to Trackmaster Zherin @(81.6,78.0)'
+    it: '**A Bump in the Road** a Trackmaster Zherin @(81.6,78.0)'
+- title: {en: 4 · On to Desolace (33), it: 4 · Verso Desolace (33)}
+  steps:
+  - id: sf023
+    k: H
+    en: 'hearth to Freewind Post'
+    it: 'hearth a Freewind Post'
+  - id: sf024
+    k: G
+    en: 'fly to Sun Rock Retreat from Nyse @(45.1,49.1)'
+    it: 'vola a Sun Rock Retreat da Nyse @(45.1,49.1)'
