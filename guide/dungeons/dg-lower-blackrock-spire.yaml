@@ -4,6 +4,7 @@
 title: Lower Blackrock Spire
 zone: Burning Steppes
 levels: 55–60
+faction: alliance
 sections:
 - title: {en: 1 · Morgan's Vigil and Flame Crest (55+), it: 1 · Morgan's Vigil e Flame Crest (55+)}
   steps:

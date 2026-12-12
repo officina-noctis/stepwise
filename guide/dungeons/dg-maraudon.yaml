@@ -4,6 +4,7 @@
 title: Maraudon
 zone: Desolace
 levels: 46–55
+faction: alliance
 sections:
 - title: {en: 1 · Theramore and Nijel's Point (41+), it: 1 · Theramore e Nijel's Point (41+)}
   steps:

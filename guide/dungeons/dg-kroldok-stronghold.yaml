@@ -4,6 +4,7 @@
 title: Krol'dok Stronghold
 zone: The Riverglades
 levels: 40–47
+faction: alliance
 sections:
 - title: {en: 1 · Dalaran and Ironforge (37+), it: 1 · Dalaran e Ironforge (37+)}
   steps:
