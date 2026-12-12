@@ -1,0 +1,92 @@
+name: Release candidate
+
+# Started by hand from any branch (Actions → Release candidate → Run workflow). Tests the addon,
+# builds Stepwise-<next>-rc.<n>.zip and publishes it as a GitHub pre-release, never marked latest.
+# It doesn't touch the changelog, the .toc files in the repo or release-please's version.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version the candidate leads to, like 1.2.0 (empty: worked out from the commits)"
+        required: false
+        default: ""
+      curseforge:
+        description: "Also upload it to CurseForge as a beta file"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-candidate
+  cancel-in-progress: false
+
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: leafo/gh-actions-lua@v10
+        with:
+          luaVersion: "5.1"
+
+      - name: Test
+        run: |
+          for locale in enUS deDE itIT; do
+            lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise "$locale" > "test-$locale.log" \
+              || { tail -n 40 "test-$locale.log"; exit 1; }
+            grep -c '^ALL OK' "test-$locale.log"
+          done
+
+      - name: Pick the version
+        env:
+          NEXT: ${{ inputs.version }}
+        run: |
+          last=$(jq -r '."."' .release-please-manifest.json)
+          log=$(git log "v$last..HEAD" --format='%s%n%b')
+          if [ -z "$NEXT" ]; then
+            IFS=. read -r major minor patch <<< "$last"
+            if grep -qE '^[a-z]+(\([^)]*\))?!:|^BREAKING CHANGE' <<< "$log"; then NEXT="$((major + 1)).0.0"
+            elif grep -qE '^feat(\([^)]*\))?:' <<< "$log"; then NEXT="$major.$((minor + 1)).0"
+            else NEXT="$major.$minor.$((patch + 1))"; fi
+          fi
+          grep -qE '^[0-9]+\.[0-9]+\.[0-9]+$' <<< "$NEXT" || { echo "version $NEXT is not X.Y.Z"; exit 1; }
+          n=$(git tag -l "v$NEXT-rc.*" | sed 's/.*-rc\.//' | sort -n | tail -n 1)
+          VERSION="$NEXT-rc.$(( ${n:-0} + 1 ))"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          { echo "## Stepwise $VERSION"; echo
+            echo "Release candidate of $NEXT, from \`${GITHUB_REF_NAME}\` at ${GITHUB_SHA::7}. Changes since $last:"; echo
+            git log "v$last..HEAD" --format='- %s'; } > rc-notes.md
+          cat rc-notes.md
+
+      - name: Package
+        run: |
+          sed -i "s/^## Version: .*/## Version: ${VERSION}/" Stepwise/*.toc
+          zip -r "Stepwise-${VERSION}.zip" Stepwise -x "Stepwise/.*"
+
+      - name: GitHub pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${VERSION}" "Stepwise-${VERSION}.zip" --target "$GITHUB_SHA" \
+            --prerelease --latest=false --title "Stepwise ${VERSION}" --notes-file rc-notes.md
+
+      - name: CurseForge beta
+        if: ${{ inputs.curseforge }}
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_PROJECT_ID: ${{ vars.CF_PROJECT_ID }}
+          CF_GAME_VERSION: ${{ vars.CF_GAME_VERSION || '1.60.1' }}
+          CF_GAME_VERSION_TYPE: ${{ vars.CF_GAME_VERSION_TYPE }}
+          CF_GAME_VERSION_IDS: ${{ vars.CF_GAME_VERSION_IDS }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ] || [ -z "$CF_PROJECT_ID" ]; then
+            echo "CF_API_TOKEN or CF_PROJECT_ID not set: CurseForge upload skipped"
+            exit 0
+          fi
+          python3 tools/curseforge_upload.py "Stepwise-${VERSION}.zip" --version "$VERSION" --changelog rc-notes.md
