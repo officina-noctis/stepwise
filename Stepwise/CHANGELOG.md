@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/officina-noctis/stepwise/compare/v1.1.3...v1.1.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* take Cleansing Felwood first when entering Felwood ([#21](https://github.com/officina-noctis/stepwise/issues/21)) ([327eaac](https://github.com/officina-noctis/stepwise/commit/327eaacbc339eeba61cfd8d3693de949b6fdb544))
+
 ## [1.1.3](https://github.com/officina-noctis/stepwise/compare/v1.1.2...v1.1.3) (2026-12-12)
 
 
