@@ -1208,7 +1208,9 @@ do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     FG.CDB.prep, FG.CDB.prepDone = nil, {}
     local D = ns.Data
-    check(#D.prep == 26 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "26 prep guides, the how-it-works page left out")
+    check(#D.prep == 30 and D.chapters["dg-deadmines"].prep and not D.chapters["dg-index"], "30 prep guides, the how-it-works page left out")
+    check(D.chapters["dg-ruins-of-lordaeron-horde"].faction == "horde" and D.chapters["dg-ruins-of-lordaeron"].faction == "alliance",
+        "data: each faction has its own Ruins of Lordaeron guide")
     do
         local function turnin(cid, sid)
             for _, st in ipairs(D.chapters[cid].steps) do
@@ -1220,6 +1222,11 @@ do
         check(turnin("winterspring-2", "wn054") == 91952 and turnin("plaguelands", "pl158") == 92842
             and turnin("hyjal", "hj084") == 92842,
             "data: the Alliance takes The Source of the Corruption to Ketharas and A Cousin Abroad to Quintus Wainworth")
+        check(turnin("dg-ruins-of-lordaeron-horde", "yrl009") == 97288 and turnin("dg-ruins-of-lordaeron-horde", "yrl025") == 97292
+            and turnin("dg-ruins-of-lordaeron-horde", "yrl011") == 95204 and turnin("dg-ragefire-chasm", "yrf003") == 5728
+            and turnin("dg-ragefire-chasm", "yrf014") == 5729 and turnin("dg-ragefire-chasm", "yrf008") == 5724
+            and turnin("dg-wailing-caverns-horde", "ywc025") == 914 and turnin("dg-wailing-caverns-horde", "ywc020") == 3369,
+            "data: the Horde prep guides take the Horde's quests, and Ragefire's Hidden Enemies goes on from Durotar's")
     end
     for _, cid in ipairs(D.route) do check(not D.chapters[cid].prep, "route chapter " .. cid .. " is not a prep") end
     -- a quest the route also has: same key, same state
@@ -1313,7 +1320,7 @@ do
     SlashCmdList.STEPWISE("prep")
     local shown = 0
     for _, r in ipairs(StepwisePrepMenu.rows) do if r:IsShown() then shown = shown + 1 end end
-    check(StepwisePrepMenu:IsShown() and shown == 26, "/fg prep opens the list of 26 guides")
+    check(StepwisePrepMenu:IsShown() and shown == 26, "/fg prep opens the list of the 26 Alliance guides")
     StepwisePrepMenu.rows[4]:GetScript("OnClick")(StepwisePrepMenu.rows[4])
     check(FG:Chapter().id == D.prep[4] and not StepwisePrepMenu:IsShown(), "click: opens " .. D.prep[4])
     SlashCmdList.STEPWISE("prep stop")
@@ -1597,7 +1604,9 @@ do
     check(FG.routeName == "durotar" and FG.CDB.chapter == "durotar" and FG:CurrentStep().id == "du001", "orc warrior: Durotar at du001")
     check(FG:IsVisible(FG.stepById["du004"]) and not FG:IsVisible(FG.stepById["du005"]), "orc warrior: Simple Parchment, not the troll's Simple Tablet")
     check(FG:IsVisible(FG.stepById["du034"]) and not FG:IsVisible(FG.stepById["du024"]), "orc warrior: Zureetha's Vile Familiars, not the warlock's")
-    check(FG.stepById["dm001"] == nil and #FG.prepOrder == 0, "orc warrior: no Alliance chapter or prep guide")
+    local hordePrep = #FG.prepOrder > 0
+    for _, cid in ipairs(FG.prepOrder) do hordePrep = hordePrep and D.chapters[cid].faction == "horde" end
+    check(FG.stepById["dm001"] == nil and hordePrep, "orc warrior: no Alliance chapter, only the Horde's prep guides")
     login("Warlock", "WARLOCK", "Troll")
     check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])
         and not FG:IsVisible(FG.stepById["du186"]), "troll warlock: Tainted Tablet and Ruzan's quests, not the orc-only Creature of the Void")
