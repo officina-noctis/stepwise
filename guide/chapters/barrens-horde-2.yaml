@@ -1,0 +1,417 @@
+# barrens-horde-2: The Barrens · Stonetalon
+# Format: guide/README.md
+
+title: The Barrens · Stonetalon
+zone: The Barrens
+levels: 18–21
+provisional: true
+sections:
+- title: {en: 1 · Back to the Crossroads, then west (18), it: 1 · Ritorno alle Crossroads, poi a ovest (18)}
+  steps:
+  - id: st001
+    k: A
+    race: [orc, troll, windshaper, undead]
+    en: '**The Spirits of Stonetalon** from Zor Lonetree, in the Valley of Wisdom @(38.9,38.4|Orgrimmar)'
+    it: '**The Spirits of Stonetalon** da Zor Lonetree, nella Valley of Wisdom @(38.9,38.4|Orgrimmar)'
+  - id: st002
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to the Crossroads from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola alle Crossroads da Doras @(45.1,63.9|Orgrimmar)'
+  - id: st003
+    k: G
+    race: [tauren]
+    en: 'fly to the Crossroads from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'vola alle Crossroads da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: st004
+    k: A
+    en: '**Consumed by Hatred** and **Her Name Is Olgra** from Mankrik @(52.0,31.6)'
+    it: '**Consumed by Hatred** e **Her Name Is Olgra** da Mankrik @(52.0,31.6)'
+  - id: st005
+    k: A
+    en: '**Altered Beings** from Tonga Runetotem @(52.3,31.9)'
+    it: '**Altered Beings** da Tonga Runetotem @(52.3,31.9)'
+  - id: st006
+    k: A
+    en: '**Jorn Skyseer** from Sergra Darkthorn: Jorn is at Camp Taurajo @(52.2,31.0)'
+    it: '**Jorn Skyseer** da Sergra Darkthorn: Jorn è a Camp Taurajo @(52.2,31.0)'
+  - id: st007
+    k: A
+    en: '**Serena Bloodfeather** from Darsok Swiftdagger: keep it for level 20 @(51.6,30.9)'
+    it: '**Serena Bloodfeather** da Darsok Swiftdagger: tienila per il livello 20 @(51.6,30.9)'
+  - id: st008
+    k: S
+    en: '**Report to Kadrak** from Thork: a long walk north to Mor''shan for very little XP. Skip it.'
+    it: '**Report to Kadrak** da Thork: una lunga camminata a nord fino a Mor''shan per pochissima XP. Saltala.'
+  - id: st009
+    k: A
+    en: '**Hezrul Bloodmark** from Regthar Deathgate, west along the road @(45.3,28.4)'
+    it: '**Hezrul Bloodmark** da Regthar Deathgate, a ovest lungo la strada @(45.3,28.4)'
+  - id: st010
+    k: G
+    en: 'west along the road to the edge of Stonetalon, to Seereth Stonebreak''s camp @(35.3,27.9)'
+    it: 'a ovest lungo la strada fino al confine di Stonetalon, all''accampamento di Seereth Stonebreak @(35.3,27.9)'
+  - id: st011
+    k: T
+    race: [orc, troll, windshaper, undead]
+    en: '**The Spirits of Stonetalon** to Seereth Stonebreak @(35.3,27.9)'
+    it: '**The Spirits of Stonetalon** a Seereth Stonebreak @(35.3,27.9)'
+  - id: st012
+    k: A
+    en: '**Goblin Invaders** from Seereth Stonebreak @(35.3,27.9)'
+    it: '**Goblin Invaders** da Seereth Stonebreak @(35.3,27.9)'
+  - id: st013
+    k: A
+    en: '**Avenge My Village** from Makaba Flathoof, beside him @(35.2,27.8)'
+    it: '**Avenge My Village** da Makaba Flathoof, accanto a lui @(35.2,27.8)'
+- title: {en: 2 · The Grimtotems and Kaya (18–19), it: 2 · I Grimtotem e Kaya (18–19)}
+  steps:
+  - id: st014
+    k: D
+    en: '**Avenge My Village**: 8 Grimtotem Ruffians and 6 Grimtotem Mercenaries, at Camp Aparaje just inside Stonetalon @(82.3,87.0|Stonetalon Mountains)'
+    it: '**Avenge My Village**: 8 Grimtotem Ruffian e 6 Grimtotem Mercenary, a Camp Aparaje appena dentro Stonetalon @(82.3,87.0|Stonetalon Mountains)'
+  - id: st015
+    k: T
+    en: '**Avenge My Village** to Makaba Flathoof @(35.2,27.8)'
+    it: '**Avenge My Village** a Makaba Flathoof @(35.2,27.8)'
+  - id: st016
+    k: A
+    en: '**Kill Grundig Darkcloud** from Makaba Flathoof'
+    it: '**Kill Grundig Darkcloud** da Makaba Flathoof'
+  - id: st017
+    k: D
+    en: '**Kill Grundig Darkcloud**: 6 Grimtotem Brutes on the trail up to the bonfire @(77.1,86.2|Stonetalon Mountains)'
+    it: '**Kill Grundig Darkcloud**: 6 Grimtotem Brute sul sentiero che sale al falò @(77.1,86.2|Stonetalon Mountains)'
+  - id: st018
+    k: D
+    en: '**Kill Grundig Darkcloud**: Grundig, in front of the main tent @(73.7,86.1|Stonetalon Mountains)'
+    it: '**Kill Grundig Darkcloud**: Grundig, davanti alla tenda principale @(73.7,86.1|Stonetalon Mountains)'
+  - id: st019
+    k: A
+    en: '**Protect Kaya** from Kaya Flathoof, inside the tent @(73.5,85.6|Stonetalon Mountains)'
+    it: '**Protect Kaya** da Kaya Flathoof, dentro la tenda @(73.5,85.6|Stonetalon Mountains)'
+  - k: N
+    en: 'Kill all six Brutes before you talk to Kaya. If another player is on the escort, Kaya comes back about 5 minutes after they finish.'
+    it: 'Uccidi tutti e sei i Brute prima di parlare con Kaya. Se un altro giocatore sta facendo la scorta, Kaya torna circa 5 minuti dopo che ha finito.'
+  - id: st020
+    k: D
+    en: '**Protect Kaya**: stay beside her down to the bonfire, where three Grimtotems attack @(76.7,90.8|Stonetalon Mountains)'
+    it: '**Protect Kaya**: stalle accanto fino al falò, dove attaccano tre Grimtotem @(76.7,90.8|Stonetalon Mountains)'
+  - id: st021
+    k: T
+    en: '**Kill Grundig Darkcloud** and **Protect Kaya** to Makaba Flathoof @(35.2,27.8)'
+    it: '**Kill Grundig Darkcloud** e **Protect Kaya** a Makaba Flathoof @(35.2,27.8)'
+  - id: st022
+    k: A
+    en: '**Kaya''s Alive** from Makaba Flathoof: Tammra is at Sun Rock Retreat'
+    it: '**Kaya''s Alive** da Makaba Flathoof: Tammra è a Sun Rock Retreat'
+- title: {en: '3 · Malaka''jin, the Webwinder Path and Sun Rock (19)', it: '3 · Malaka''jin, il Webwinder Path e Sun Rock (19)'}
+  steps:
+  - id: st023
+    k: G
+    en: 'into Stonetalon, up the hill to Malaka''jin @(71.2,95.0|Stonetalon Mountains)'
+    it: 'dentro Stonetalon, su per la collina fino a Malaka''jin @(71.2,95.0|Stonetalon Mountains)'
+  - id: st024
+    k: A
+    en: '**Blood Feeders** from Xen''Zilla, inside a hut @(71.2,95.0|Stonetalon Mountains)'
+    it: '**Blood Feeders** da Xen''Zilla, dentro una capanna @(71.2,95.0|Stonetalon Mountains)'
+  - id: st025
+    k: D
+    en: '**Blood Feeders**: 10 Deepmoss Creepers along the Webwinder Path, north of Malaka''jin @(59.1,76.2|Stonetalon Mountains)'
+    it: '**Blood Feeders**: 10 Deepmoss Creeper lungo il Webwinder Path, a nord di Malaka''jin @(59.1,76.2|Stonetalon Mountains)'
+  - id: st026
+    k: D
+    en: '**Deepmoss Spider Eggs**: 15 Deepmoss Eggs from the egg sacs along the path @(61.0,64.1|Stonetalon Mountains)'
+    it: '**Deepmoss Spider Eggs**: 15 Deepmoss Egg dai sacchi di uova lungo il sentiero @(61.0,64.1|Stonetalon Mountains)'
+  - k: N
+    en: 'Deepmoss Hatchlings can call a level 22 Matriarch: kill them fast, at full health.'
+    it: 'I Deepmoss Hatchling possono chiamare una Matriarch di livello 22: uccidili in fretta, con la vita piena.'
+  - id: st027
+    k: T
+    en: '**Ziz Fizziks** to Ziz Fizziks, in a goblin hut behind a hill east of the path @(59.0,62.6|Stonetalon Mountains)'
+    it: '**Ziz Fizziks** a Ziz Fizziks, in una capanna goblin dietro una collina a est del sentiero @(59.0,62.6|Stonetalon Mountains)'
+  - id: st028
+    k: A
+    en: '**Super Reaper 6000** from Ziz Fizziks'
+    it: '**Super Reaper 6000** da Ziz Fizziks'
+  - id: st029
+    k: D
+    en: '**Goblin Invaders**: 15 Venture Co. Loggers in Windshear Crag, east of Ziz @(66.4,52.3|Stonetalon Mountains)'
+    it: '**Goblin Invaders**: 15 Venture Co. Logger a Windshear Crag, a est di Ziz @(66.4,52.3|Stonetalon Mountains)'
+  - id: st030
+    k: D
+    en: '**Super Reaper 6000**: the blueprints from a Venture Co. Operator among the loggers @(68.5,51.9|Stonetalon Mountains)'
+    it: '**Super Reaper 6000**: i progetti da un Venture Co. Operator tra i taglialegna @(68.5,51.9|Stonetalon Mountains)'
+  - k: N
+    en: 'Pull the Operators alone, away from the Loggers.'
+    it: 'Tira gli Operator da soli, lontano dai Logger.'
+  - id: st031
+    k: T
+    en: '**Super Reaper 6000** to Ziz Fizziks @(59.0,62.6|Stonetalon Mountains)'
+    it: '**Super Reaper 6000** a Ziz Fizziks @(59.0,62.6|Stonetalon Mountains)'
+  - id: st032
+    k: A
+    en: '**Further Instructions** from Ziz Fizziks: Sputtervalve is in Ratchet'
+    it: '**Further Instructions** da Ziz Fizziks: Sputtervalve è a Ratchet'
+  - id: st033
+    k: G
+    en: 'west along the path to Sun Rock Retreat @(47.5,62.0|Stonetalon Mountains)'
+    it: 'a ovest lungo il sentiero fino a Sun Rock Retreat @(47.5,62.0|Stonetalon Mountains)'
+  - id: st034
+    k: D
+    en: 'learn the Sun Rock Retreat flight path from Tharm @(45.1,59.8|Stonetalon Mountains)'
+    it: 'impara il flight path di Sun Rock Retreat da Tharm @(45.1,59.8|Stonetalon Mountains)'
+  - id: st035
+    k: T
+    en: '**Kaya''s Alive** to Tammra Windfield @(47.5,58.4|Stonetalon Mountains)'
+    it: '**Kaya''s Alive** a Tammra Windfield @(47.5,58.4|Stonetalon Mountains)'
+  - id: st036
+    k: A
+    en: '**Boulderslide Ravine** from Mor''rogal, on the path up the east side of Sun Rock @(47.2,64.0|Stonetalon Mountains)'
+    it: '**Boulderslide Ravine** da Mor''rogal, sul sentiero che sale dal lato est di Sun Rock @(47.2,64.0|Stonetalon Mountains)'
+  - id: st037
+    k: D
+    en: '**Blood Feeders**: 7 Deepmoss Venomspitters on the way back down the path @(53.4,61.4|Stonetalon Mountains)'
+    it: '**Blood Feeders**: 7 Deepmoss Venomspitter tornando giù per il sentiero @(53.4,61.4|Stonetalon Mountains)'
+  - id: st038
+    k: D
+    en: '**Boulderslide Ravine**: 10 Resonite Crystals, deep in the cave of Boulderslide Ravine, west of Malaka''jin @(59.6,91.0|Stonetalon Mountains)'
+    it: '**Boulderslide Ravine**: 10 Resonite Crystal, in fondo alla grotta di Boulderslide Ravine, a ovest di Malaka''jin @(59.6,91.0|Stonetalon Mountains)'
+  - k: N
+    en: 'The cave''s mobs hit harder than their level and pull together. Kill the Gogger Rock Keepers first: their Earth Shock hurts. Goggeroc, a level 20 elite, waits past the crystals: leave him. Bring a friend if you can.'
+    it: 'I mob della grotta colpiscono più forte del loro livello e arrivano in gruppo. Uccidi prima i Gogger Rock Keeper: il loro Earth Shock fa male. Goggeroc, un elite di livello 20, aspetta oltre i cristalli: lascialo stare. Porta un amico se puoi.'
+  - id: st039
+    k: T
+    en: '**Blood Feeders** to Xen''Zilla @(71.2,95.0|Stonetalon Mountains)'
+    it: '**Blood Feeders** a Xen''Zilla @(71.2,95.0|Stonetalon Mountains)'
+  - id: st040
+    k: T
+    en: '**Goblin Invaders** to Seereth Stonebreak, back at the edge of the Barrens @(35.3,27.9)'
+    it: '**Goblin Invaders** a Seereth Stonebreak, di nuovo al confine delle Barrens @(35.3,27.9)'
+  - id: st041
+    k: A
+    race: [tauren]
+    en: '**The Elder Crone** from Seereth Stonebreak: Magatha is in Thunder Bluff'
+    it: '**The Elder Crone** da Seereth Stonebreak: Magatha è a Thunder Bluff'
+  - k: N
+    en: 'Seereth''s Shredding Machines is for level 23: the next visit to Stonetalon takes it.'
+    it: 'Shredding Machines di Seereth è per il livello 23: la prende la prossima visita a Stonetalon.'
+  - id: st042
+    k: H
+    en: 'hearth to Ratchet'
+    it: 'hearth a Ratchet'
+- title: {en: 4 · Ratchet, Camp Taurajo and the quilboars (19–20), it: 4 · Ratchet, Camp Taurajo e i quilboar (19–20)}
+  steps:
+  - id: st043
+    k: T
+    en: '**Further Instructions** to Sputtervalve @(63.0,37.2)'
+    it: '**Further Instructions** a Sputtervalve @(63.0,37.2)'
+  - k: N
+    en: 'Sputtervalve''s next Further Instructions is for level 27: leave it for later.'
+    it: 'La Further Instructions successiva di Sputtervalve è per il livello 27: lasciala per dopo.'
+  - id: st044
+    k: T
+    en: '**Deepmoss Spider Eggs** and **Raptor Horns** to Mebok Mizzyrix @(62.4,37.6)'
+    it: '**Deepmoss Spider Eggs** e **Raptor Horns** a Mebok Mizzyrix @(62.4,37.6)'
+  - id: st045
+    k: S
+    en: '**Smart Drinks** from Mebok: the essences come from the Wailing Caverns. Take it only if you''ll run the dungeon.'
+    it: '**Smart Drinks** da Mebok: le essenze vengono dalle Wailing Caverns. Prendila solo se farai il dungeon.'
+  - id: st046
+    k: T
+    en: '**Chen''s Empty Keg** to Brewmaster Drohn @(62.3,38.4)'
+    it: '**Chen''s Empty Keg** a Brewmaster Drohn @(62.3,38.4)'
+  - id: st047
+    k: A
+    en: '**Chen''s Empty Keg** from Brewmaster Drohn: its last part is for level 24, keep it'
+    it: '**Chen''s Empty Keg** da Brewmaster Drohn: la sua ultima parte è per il livello 24, tienila'
+  - id: st048
+    k: G
+    en: 'fly to Camp Taurajo from Bragok @(63.1,37.2)'
+    it: 'vola a Camp Taurajo da Bragok @(63.1,37.2)'
+  - id: st049
+    k: H
+    en: 'set your hearthstone with Innkeeper Byula @(45.6,59.0)'
+    it: 'imposta l''hearthstone da Innkeeper Byula @(45.6,59.0)'
+  - id: st050
+    k: T
+    en: '**Jorn Skyseer** to Jorn Skyseer @(44.9,59.1)'
+    it: '**Jorn Skyseer** a Jorn Skyseer @(44.9,59.1)'
+  - id: st051
+    k: A
+    en: '**Ishamuhale** from Jorn Skyseer'
+    it: '**Ishamuhale** da Jorn Skyseer'
+  - id: st052
+    k: A
+    en: '**Tribes at War** from Mangletooth, in the cage @(44.5,59.3)'
+    it: '**Tribes at War** da Mangletooth, nella gabbia @(44.5,59.3)'
+  - id: st053
+    k: D
+    en: '**Tribes at War**: 6 Bristleback Water Seekers, 12 Thornweavers and 12 Geomancers, in the quilboar camps north-east of Camp Taurajo @(50.8,52.2)'
+    it: '**Tribes at War**: 6 Bristleback Water Seeker, 12 Thornweaver e 12 Geomancer, negli accampamenti dei quilboar a nord-est di Camp Taurajo @(50.8,52.2)'
+  - id: st054
+    k: D
+    en: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusks from the same quilboars'
+    it: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusk dagli stessi quilboar'
+  - k: N
+    en: 'Keep every Blood Shard the quilboars drop: Mangletooth trades them for buffs, and his next quest asks for one.'
+    it: 'Tieni ogni Blood Shard che lasciano i quilboar: Mangletooth li scambia con dei buff, e la sua prossima quest ne chiede uno.'
+  - k: N
+    en: 'The Geomancers are the toughest: take them one at a time.'
+    it: 'I Geomancer sono i più duri: affrontali uno alla volta.'
+  - id: st055
+    k: D
+    en: '**Her Name Is Olgra**: 4 of Olgra''s Adornments from the Razormane Raiders at Bramblescar, beside the quilboars @(48.0,53.3)'
+    it: '**Her Name Is Olgra**: 4 Olgra''s Adornments dai Razormane Raider a Bramblescar, accanto ai quilboar @(48.0,53.3)'
+  - k: N
+    en: 'Lakota''mani, a level 22 grey kodo, walks these plains. His hoof starts a quest for Jorn: fight him only at full health.'
+    it: 'Lakota''mani, un kodo grigio di livello 22, gira in queste pianure. Il suo zoccolo inizia una quest per Jorn: combattilo solo con la vita piena.'
+  - id: st056
+    k: G
+    en: 'north along the road to Lushwater Oasis @(47.6,40.2)'
+    it: 'a nord lungo la strada fino a Lushwater Oasis @(47.6,40.2)'
+  - id: st057
+    k: D
+    en: '**Altered Beings**: 8 Altered Snapjaw Shells from the Oasis Snapjaws, in the water and on the shore @(47.6,40.2)'
+    it: '**Altered Beings**: 8 Altered Snapjaw Shell dagli Oasis Snapjaw, in acqua e sulla riva @(47.6,40.2)'
+  - id: st058
+    k: D
+    en: '**Hezrul Bloodmark**: Hezrul''s Head from Hezrul, who walks a loop round the same oasis @(46.0,41.1)'
+    it: '**Hezrul Bloodmark**: la testa di Hezrul, che fa il giro della stessa oasi @(46.0,41.1)'
+  - id: st059
+    k: T
+    en: '**Hezrul Bloodmark** to Regthar Deathgate, north along the road @(45.3,28.4)'
+    it: '**Hezrul Bloodmark** a Regthar Deathgate, a nord lungo la strada @(45.3,28.4)'
+  - id: st060
+    k: S
+    en: '**Counterattack!** from Regthar: Warlord Krom''zar is a level 20 elite who comes with two or more Kolkar. Take it only with a group.'
+    it: '**Counterattack!** da Regthar: Warlord Krom''zar è un elite di livello 20 che arriva con due o più Kolkar. Prendila solo in gruppo.'
+  - id: st061
+    k: T
+    en: '**Consumed by Hatred** and **Her Name Is Olgra** to Mankrik @(52.0,31.6)'
+    it: '**Consumed by Hatred** e **Her Name Is Olgra** a Mankrik @(52.0,31.6)'
+  - id: st062
+    k: T
+    en: '**Altered Beings** to Tonga Runetotem @(52.3,31.9)'
+    it: '**Altered Beings** a Tonga Runetotem @(52.3,31.9)'
+  - id: st063
+    k: D
+    en: '**Ishamuhale**: loot the Fresh Zhevra Carcass by the dead tree east of the Crossroads, and Ishamuhale comes for it. Take his fang @(59.8,30.6)'
+    it: '**Ishamuhale**: raccogli il Fresh Zhevra Carcass vicino all''albero morto a est delle Crossroads, e Ishamuhale arriva. Prendi la sua zanna @(59.8,30.6)'
+  - k: N
+    en: 'The carcass spoils 30 minutes after you loot it.'
+    it: 'La carcassa marcisce 30 minuti dopo che l''hai raccolta.'
+- title: {en: 5 · Orgrimmar or Thunder Bluff (20), it: 5 · Orgrimmar o Thunder Bluff (20)}
+  steps:
+  - id: st064
+    k: G
+    race: [orc, troll, windshaper, undead]
+    en: 'fly to Orgrimmar from Devrak @(51.5,30.3)'
+    it: 'vola a Orgrimmar da Devrak @(51.5,30.3)'
+  - id: st065
+    k: TR
+    race: [orc, troll, windshaper, undead]
+    en: 'your level 20 spells from your class trainer in Orgrimmar'
+    it: 'i tuoi incantesimi del livello 20 dal trainer della tua classe a Orgrimmar'
+  - id: st066
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Devrak @(51.5,30.3)'
+    it: 'vola a Thunder Bluff da Devrak @(51.5,30.3)'
+  - id: st067
+    k: T
+    race: [tauren]
+    en: '**The Elder Crone** to Magatha Grimtotem, on Elder Rise @(69.8,30.9|Thunder Bluff)'
+    it: '**The Elder Crone** a Magatha Grimtotem, su Elder Rise @(69.8,30.9|Thunder Bluff)'
+  - id: st068
+    k: S
+    race: [tauren]
+    en: '**Forsaken Aid** from Magatha: it goes to the Undercity. Skip it.'
+    it: '**Forsaken Aid** da Magatha: va a Undercity. Saltala.'
+  - id: st069
+    k: TR
+    race: [tauren]
+    en: 'your level 20 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 20 dal trainer della tua classe a Thunder Bluff'
+  - id: st070
+    k: H
+    en: 'hearth to Camp Taurajo'
+    it: 'hearth a Camp Taurajo'
+- title: {en: 6 · Camp Taurajo, the thunder lizards and Serena (20–21), it: 6 · Camp Taurajo, le lucertole del tuono e Serena (20–21)}
+  steps:
+  - id: st071
+    k: T
+    en: '**Tribes at War** to Mangletooth @(44.5,59.3)'
+    it: '**Tribes at War** a Mangletooth @(44.5,59.3)'
+  - id: st072
+    k: A
+    en: '**Blood Shards of Agamaggan** from Mangletooth'
+    it: '**Blood Shards of Agamaggan** da Mangletooth'
+  - id: st073
+    k: T
+    en: '**Blood Shards of Agamaggan** to Mangletooth: hand in one of the Blood Shards you kept'
+    it: '**Blood Shards of Agamaggan** a Mangletooth: consegna uno dei Blood Shard che hai tenuto'
+  - k: N
+    en: 'Trade the other Blood Shards with Mangletooth for his buffs.'
+    it: 'Scambia gli altri Blood Shard con Mangletooth per i suoi buff.'
+  - id: st074
+    k: T
+    en: '**Ishamuhale** to Jorn Skyseer @(44.9,59.1)'
+    it: '**Ishamuhale** a Jorn Skyseer @(44.9,59.1)'
+  - id: st075
+    k: A
+    en: '**Enraged Thunder Lizards** from Jorn Skyseer'
+    it: '**Enraged Thunder Lizards** da Jorn Skyseer'
+  - id: st076
+    k: S
+    en: '**The Ashenvale Hunt** from Jorn: it sends you to Ashenvale, which comes later.'
+    it: '**The Ashenvale Hunt** da Jorn: ti manda ad Ashenvale, che viene più avanti.'
+  - id: st077
+    k: D
+    en: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood from the Thunderheads, south-east of Camp Taurajo @(47.1,62.2)'
+    it: '**Enraged Thunder Lizards**: 3 Thunder Lizard Blood dai Thunderhead, a sud-est di Camp Taurajo @(47.1,62.2)'
+  - id: st078
+    k: T
+    en: '**Lakota''mani** to Jorn Skyseer, if you killed him'
+    it: '**Lakota''mani** a Jorn Skyseer, se lo hai ucciso'
+  - id: st079
+    k: T
+    en: '**Enraged Thunder Lizards** to Jorn Skyseer @(44.9,59.1)'
+    it: '**Enraged Thunder Lizards** a Jorn Skyseer @(44.9,59.1)'
+  - id: st080
+    k: A
+    en: '**Cry of the Thunderhawk** from Jorn Skyseer'
+    it: '**Cry of the Thunderhawk** da Jorn Skyseer'
+  - id: st081
+    k: D
+    en: '**Cry of the Thunderhawk**: Thunderhawk Wings from a Thunderhawk Cloudscraper, by the Thunderheads @(47.4,61.9)'
+    it: '**Cry of the Thunderhawk**: le Thunderhawk Wings da un Thunderhawk Cloudscraper, vicino ai Thunderhead @(47.4,61.9)'
+  - id: st082
+    k: T
+    en: '**Cry of the Thunderhawk** to Jorn Skyseer @(44.9,59.1)'
+    it: '**Cry of the Thunderhawk** a Jorn Skyseer @(44.9,59.1)'
+  - k: N
+    en: 'Jorn''s next quest, Mahren Skyseer, is for level 27: leave it for later.'
+    it: 'La prossima quest di Jorn, Mahren Skyseer, è per il livello 27: lasciala per dopo.'
+  - id: st083
+    k: G
+    en: 'fly to the Crossroads'
+    it: 'vola alle Crossroads'
+  - id: st084
+    k: D
+    en: '**Serena Bloodfeather**: her head from Serena, among the Witchwing Slayers at the far north-west of the harpy hills @(39.2,12.2)'
+    it: '**Serena Bloodfeather**: la sua testa da Serena, tra i Witchwing Slayer all''estremità nord-ovest delle colline delle arpie @(39.2,12.2)'
+  - k: N
+    en: 'Clear the harpies around Serena first: the Slayers cast Execute when you are low.'
+    it: 'Pulisci prima le arpie intorno a Serena: gli Slayer lanciano Execute quando hai poca vita.'
+  - id: st085
+    k: T
+    en: '**Serena Bloodfeather** to Darsok Swiftdagger @(51.6,30.9)'
+    it: '**Serena Bloodfeather** a Darsok Swiftdagger @(51.6,30.9)'
+  - id: st086
+    k: A
+    en: '**Letter to Jin''Zil** from Darsok Swiftdagger'
+    it: '**Letter to Jin''Zil** da Darsok Swiftdagger'
+  - k: N
+    en: 'Keep Letter to Jin''Zil and Boulderslide Ravine for your next visit to Stonetalon, at level 23.'
+    it: 'Tieni Letter to Jin''Zil e Boulderslide Ravine per la prossima visita a Stonetalon, al livello 23.'
