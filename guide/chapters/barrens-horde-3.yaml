@@ -1,0 +1,263 @@
+# barrens-horde-3: The Southern Barrens
+# Format: guide/README.md
+
+title: The Southern Barrens
+zone: The Barrens
+levels: 24–26
+provisional: true
+sections:
+- title: {en: 1 · Thunder Bluff for Tauren, then Camp Taurajo (24–25), it: 1 · Thunder Bluff per i Tauren, poi Camp Taurajo (24–25)}
+  steps:
+  - id: sb001
+    k: G
+    race: [tauren]
+    en: 'fly to Thunder Bluff from Omusa Thunderhorn @(44.5,59.1)'
+    it: 'vola a Thunder Bluff da Omusa Thunderhorn @(44.5,59.1)'
+  - id: sb002
+    k: T
+    race: [tauren]
+    en: '**Return to Thunder Bluff** to Apothecary Zamah, in the Pools of Vision @(22.8,20.9|Thunder Bluff)'
+    it: '**Return to Thunder Bluff** ad Apothecary Zamah, nelle Pools of Vision @(22.8,20.9|Thunder Bluff)'
+  - id: sb003
+    k: A
+    race: [tauren]
+    en: '**The Flying Machine Airport** from Apothecary Zamah: the sky port is in Stonetalon, keep it'
+    it: '**The Flying Machine Airport** da Apothecary Zamah: lo sky port è a Stonetalon, tienila'
+  - id: sb004
+    k: A
+    race: [tauren]
+    en: '**Pigments for Paints** from Tah Winterhoof: the pods grow in Stonetalon, keep it @(54.1,47.1|Thunder Bluff)'
+    it: '**Pigments for Paints** da Tah Winterhoof: i baccelli crescono a Stonetalon, tienila @(54.1,47.1|Thunder Bluff)'
+  - id: sb005
+    k: TR
+    race: [tauren]
+    en: 'your level 24 spells from your class trainer in Thunder Bluff'
+    it: 'i tuoi incantesimi del livello 24 dal trainer della tua classe a Thunder Bluff'
+  - id: sb006
+    k: G
+    race: [tauren]
+    en: 'fly back to Camp Taurajo from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'torna in volo a Camp Taurajo da Tal @(47.0,49.8|Thunder Bluff)'
+  - id: sb007
+    k: A
+    en: '**Betrayal from Within** from Mangletooth, in the cage @(44.5,59.3)'
+    it: '**Betrayal from Within** da Mangletooth, nella gabbia @(44.5,59.3)'
+  - id: sb008
+    k: A
+    en: '**Wrongly Blamed, Justly Corrected** from Grunt Logmar, beside the cage @(44.6,59.3)'
+    it: '**Wrongly Blamed, Justly Corrected** da Grunt Logmar, accanto alla gabbia @(44.6,59.3)'
+  - id: sb009
+    k: A
+    en: '**Mahren Skyseer** from Jorn Skyseer: Mahren is near Ratchet, keep it @(44.9,59.1)'
+    it: '**Mahren Skyseer** da Jorn Skyseer: Mahren è vicino a Ratchet, tienila @(44.9,59.1)'
+  - id: sb010
+    k: A
+    en: '**Weapons of Choice** from Tatternack Steelforge @(45.1,57.7)'
+    it: '**Weapons of Choice** da Tatternack Steelforge @(45.1,57.7)'
+  - k: N
+    en: 'Three rare beasts of the southern Barrens drop items that start a quest for Jorn: Owatanka, a blue thunder lizard east of the camp; the Silithid Harvester, in the Field of Giants; and Washte Pawne, a red wind serpent near Gann. Kill any you meet.'
+    it: 'Tre bestie rare delle Barrens del sud lasciano oggetti che iniziano una quest per Jorn: Owatanka, una lucertola del tuono blu a est del campo; il Silithid Harvester, nel Field of Giants; e Washte Pawne, una serpe del vento rossa vicino a Gann. Uccidi quelle che incontri.'
+- title: {en: 2 · The Field of Giants and the Razormane camp (25), it: '2 · Il Field of Giants e l''accampamento Razormane (25)'}
+  steps:
+  - id: sb011
+    k: D
+    en: '**Egg Hunt**: 12 Silithid Eggs from the Silithid Mounds in the Field of Giants, south of Camp Taurajo @(45.3,70.9)'
+    it: '**Egg Hunt**: 12 Silithid Egg dai Silithid Mound nel Field of Giants, a sud di Camp Taurajo @(45.3,70.9)'
+  - k: N
+    en: 'Aean Swiftriver, a level 26 rare elite, can be up among the mounds: keep well clear of him.'
+    it: 'Aean Swiftriver, un elite raro di livello 26, può trovarsi tra i tumuli: stagli ben lontano.'
+  - id: sb012
+    k: D
+    en: '**Chen''s Empty Keg**: a Kodo Liver from the Barrens Kodos by the road @(45.8,67.9)'
+    it: '**Chen''s Empty Keg**: un Kodo Liver dai Barrens Kodo vicino alla strada @(45.8,67.9)'
+  - k: N
+    en: 'Brontus, a level 27 elite kodo, roams here too: take the liver from the plain kodos.'
+    it: 'Anche Brontus, un kodo elite di livello 27, gira qui: prendi il fegato dai kodo normali.'
+  - id: sb013
+    k: A
+    en: '**Field to Clear** from Sulhasa, in the tree south of the field @(47.9,77.6)'
+    it: '**Field to Clear** da Sulhasa, sull''albero a sud del campo @(47.9,77.6)'
+  - id: sb014
+    k: A
+    en: '**Gann''s Reclamation** from Gann Stonespire: he walks the road north and south @(45.9,77.0)'
+    it: '**Gann''s Reclamation** da Gann Stonespire: cammina sulla strada verso nord e verso sud @(45.9,77.0)'
+  - id: sb015
+    k: D
+    en: '**Field to Clear**: 7 Stormhides and 7 Hecklefang Stalkers around the tree @(47.1,76.3)'
+    it: '**Field to Clear**: 7 Stormhide e 7 Hecklefang Stalker attorno all''albero @(47.1,76.3)'
+  - id: sb016
+    k: D
+    en: '**Chen''s Empty Keg**: 5 Lightning Glands from the Stormhides and a Thunderhawk Saliva Gland from a Greater Thunderhawk @(45.2,76.2)'
+    it: '**Chen''s Empty Keg**: 5 Lightning Gland dagli Stormhide e una Thunderhawk Saliva Gland da un Greater Thunderhawk @(45.2,76.2)'
+  - id: sb017
+    k: T
+    en: '**Field to Clear** to Sulhasa @(47.9,77.6)'
+    it: '**Field to Clear** a Sulhasa @(47.9,77.6)'
+  - id: sb018
+    k: D
+    en: '**Betrayal from Within**: Kuz''s Skull from Kuz, at the edge of the Razormane camp west of the road @(45.1,80.1)'
+    it: '**Betrayal from Within**: il Kuz''s Skull da Kuz, al bordo dell''accampamento Razormane a ovest della strada @(45.1,80.1)'
+  - id: sb019
+    k: D
+    en: '**Weapons of Choice**: a Razormane Backstabber from the Pathfinders and Stalkers @(44.2,80.5)'
+    it: '**Weapons of Choice**: un Razormane Backstabber dai Pathfinder e dagli Stalker @(44.2,80.5)'
+  - k: N
+    en: 'The Stalkers move in stealth: watch for them between pulls.'
+    it: 'Gli Stalker si muovono in stealth: tienili d''occhio tra un pull e l''altro.'
+  - id: sb020
+    k: D
+    en: '**Betrayal from Within**: Nak''s Skull from Nak @(43.8,83.3)'
+    it: '**Betrayal from Within**: il Nak''s Skull da Nak @(43.8,83.3)'
+  - id: sb021
+    k: D
+    en: '**Weapons of Choice**: a Charred Razormane Wand from the Seers and a Razormane War Shield from the Warfrenzies @(41.6,80.8)'
+    it: '**Weapons of Choice**: una Charred Razormane Wand dai Seer e un Razormane War Shield dai Warfrenzy @(41.6,80.8)'
+  - id: sb022
+    k: D
+    en: '**Betrayal from Within**: Lok''s Skull from Lok Orcbane, in the building at the top of the ramp @(40.1,80.5)'
+    it: '**Betrayal from Within**: il Lok''s Skull da Lok Orcbane, nell''edificio in cima alla rampa @(40.1,80.5)'
+- title: {en: 3 · Bael Modan and the Dustwallow border (25–26), it: 3 · Bael Modan e il confine di Dustwallow (25–26)}
+  steps:
+  - id: sb023
+    k: D
+    en: '**Gann''s Reclamation**: 15 Bael''dun Excavators and 5 Bael''dun Foremen at the dig site, and Khazgorm''s Journal from Prospector Khazgorm @(47.6,85.3)'
+    it: '**Gann''s Reclamation**: 15 Bael''dun Excavator e 5 Bael''dun Foreman allo scavo, e il Khazgorm''s Journal da Prospector Khazgorm @(47.6,85.3)'
+  - id: sb024
+    k: T
+    en: '**Gann''s Reclamation** to Gann Stonespire @(45.9,77.0)'
+    it: '**Gann''s Reclamation** a Gann Stonespire @(45.9,77.0)'
+  - id: sb025
+    k: A
+    en: '**Revenge of Gann** from Gann Stonespire'
+    it: '**Revenge of Gann** da Gann Stonespire'
+  - id: sb026
+    k: D
+    en: '**Revenge of Gann**: 6 Nitroglycerin, 6 Wood Pulp and 6 Sodium Nitrate from the Bael''dun Soldiers, Riflemen and Officers around Bael''dun Keep @(49.2,84.1)'
+    it: '**Revenge of Gann**: 6 Nitroglycerin, 6 Wood Pulp e 6 Sodium Nitrate dai Bael''dun Soldier, Rifleman e Officer attorno a Bael''dun Keep @(49.2,84.1)'
+  - k: N
+    en: 'Captain Gerogg Hammertoe, a level 27 rare elite, can be up inside the keep: check before each pull. When an Officer takes his defensive stance, wait it out.'
+    it: 'Captain Gerogg Hammertoe, un elite raro di livello 27, può trovarsi dentro la fortezza: controlla prima di ogni pull. Quando un Officer prende la postura difensiva, aspetta che finisca.'
+  - k: N
+    en: 'Feegly the Exiled''s The Tear of the Moons is for level 30: leave it.'
+    it: 'The Tear of the Moons di Feegly the Exiled è per il livello 30: lasciala.'
+  - id: sb027
+    k: T
+    en: '**Revenge of Gann** to Gann Stonespire @(45.9,77.0)'
+    it: '**Revenge of Gann** a Gann Stonespire @(45.9,77.0)'
+  - id: sb028
+    k: A
+    en: '**Revenge of Gann** from Gann Stonespire'
+    it: '**Revenge of Gann** da Gann Stonespire'
+  - id: sb029
+    k: D
+    en: '**Revenge of Gann**: use the Explosive Stick of Gann on the flying machine on its platform, from up to 40 yards @(47.0,85.6)'
+    it: '**Revenge of Gann**: usa l''Explosive Stick of Gann sulla macchina volante sulla sua piattaforma, da massimo 40 yard @(47.0,85.6)'
+  - id: sb030
+    k: T
+    en: '**Revenge of Gann** to Gann Stonespire @(45.9,77.0)'
+    it: '**Revenge of Gann** a Gann Stonespire @(45.9,77.0)'
+  - id: sb031
+    k: D
+    en: '**Wrongly Blamed, Justly Corrected**: the Encroaching Soldiers and the Outraged Pillager, east of the tree at the Dustwallow border @(49.1,77.0)'
+    it: '**Wrongly Blamed, Justly Corrected**: gli Encroaching Soldier e l''Outraged Pillager, a est dell''albero al confine di Dustwallow @(49.1,77.0)'
+  - k: N
+    en: 'The Outraged Pillager is an elite who fights beside the soldiers: kill the soldiers first, let him reset, then take him alone. Slows and stuns work on him.'
+    it: 'L''Outraged Pillager è un elite che combatte accanto ai soldati: uccidi prima i soldati, lascialo resettare, poi affrontalo da solo. Rallentamenti e stordimenti funzionano su di lui.'
+- title: {en: 4 · Camp Taurajo and the Crossroads (26), it: 4 · Camp Taurajo e le Crossroads (26)}
+  steps:
+  - id: sb032
+    k: G
+    en: 'north along the Gold Road to Camp Taurajo @(45.1,57.7)'
+    it: 'a nord lungo la Gold Road fino a Camp Taurajo @(45.1,57.7)'
+  - id: sb033
+    k: T
+    en: '**Weapons of Choice** to Tatternack Steelforge @(45.1,57.7)'
+    it: '**Weapons of Choice** a Tatternack Steelforge @(45.1,57.7)'
+  - id: sb034
+    k: T
+    en: '**Owatanka**, **The Harvester** and **Washte Pawne** to Jorn Skyseer, if you got them @(44.9,59.1)'
+    it: '**Owatanka**, **The Harvester** e **Washte Pawne** a Jorn Skyseer, se le hai @(44.9,59.1)'
+  - id: sb035
+    k: T
+    en: '**Wrongly Blamed, Justly Corrected** to Grunt Logmar @(44.6,59.3)'
+    it: '**Wrongly Blamed, Justly Corrected** a Grunt Logmar @(44.6,59.3)'
+  - id: sb036
+    k: T
+    en: '**Betrayal from Within** to Mangletooth @(44.5,59.3)'
+    it: '**Betrayal from Within** a Mangletooth @(44.5,59.3)'
+  - id: sb037
+    k: A
+    en: '**Betrayal from Within** from Mangletooth: Lok''s Skull goes to Thork'
+    it: '**Betrayal from Within** da Mangletooth: il Lok''s Skull va a Thork'
+  - id: sb038
+    k: G
+    en: 'fly to the Crossroads from Omusa Thunderhorn @(44.5,59.1)'
+    it: 'vola alle Crossroads da Omusa Thunderhorn @(44.5,59.1)'
+  - id: sb039
+    k: T
+    en: '**Betrayal from Within** to Thork @(51.5,30.9)'
+    it: '**Betrayal from Within** a Thork @(51.5,30.9)'
+  - id: sb040
+    k: T
+    en: '**Egg Hunt** to Korran @(51.1,29.6)'
+    it: '**Egg Hunt** a Korran @(51.1,29.6)'
+  - id: sb041
+    k: H
+    en: 'set your hearthstone with Innkeeper Boorand Plainswind @(52.0,29.9)'
+    it: 'imposta l''hearthstone da Innkeeper Boorand Plainswind @(52.0,29.9)'
+- title: 5 · Ratchet (26)
+  steps:
+  - id: sb042
+    k: G
+    en: 'fly to Ratchet from Devrak @(51.5,30.3)'
+    it: 'vola a Ratchet da Devrak @(51.5,30.3)'
+  - id: sb043
+    k: T
+    en: '**Chen''s Empty Keg** to Brewmaster Drohn @(62.3,38.4)'
+    it: '**Chen''s Empty Keg** a Brewmaster Drohn @(62.3,38.4)'
+  - id: sb044
+    k: A
+    en: '**Further Instructions** from Sputtervalve: Ziz is in Stonetalon, keep it @(63.0,37.2)'
+    it: '**Further Instructions** da Sputtervalve: Ziz è a Stonetalon, tienila @(63.0,37.2)'
+  - id: sb045
+    k: A
+    en: '**WANTED: Bruuz** from the Wanted poster by Mebok @(62.6,37.5)'
+    it: '**WANTED: Bruuz** dal manifesto Wanted vicino a Mebok @(62.6,37.5)'
+  - id: sb046
+    k: S
+    en: '**Blueleaf Tubers** from Mebok Mizzyrix: the tubers are inside Razorfen Kraul. Take it only if you''ll run the dungeon.'
+    it: '**Blueleaf Tubers** da Mebok Mizzyrix: i tuberi sono dentro Razorfen Kraul. Prendila solo se farai il dungeon.'
+  - id: sb047
+    k: D
+    en: '**WANTED: Bruuz**: Bruuz''s Dorsal Fin from Bruuz, a level 20 elite shark in the water east of the docks @(65.3,39.2)'
+    it: '**WANTED: Bruuz**: la Bruuz''s Dorsal Fin da Bruuz, uno squalo elite di livello 20 nell''acqua a est del molo @(65.3,39.2)'
+  - k: N
+    en: 'You can lead Bruuz to Ratchet''s guards, but you need to do at least half of his damage for the kill to count.'
+    it: 'Puoi portare Bruuz dalle guardie di Ratchet, ma devi fare almeno metà del suo danno perché l''uccisione conti.'
+  - id: sb048
+    k: T
+    en: '**WANTED: Bruuz** to Gazlowe @(62.7,36.2)'
+    it: '**WANTED: Bruuz** a Gazlowe @(62.7,36.2)'
+  - id: sb049
+    k: T
+    en: '**Mahren Skyseer** to Mahren Skyseer, on the shore south of Ratchet @(65.8,43.9)'
+    it: '**Mahren Skyseer** a Mahren Skyseer, sulla riva a sud di Ratchet @(65.8,43.9)'
+  - id: sb050
+    k: A
+    en: '**Isha Awak** from Mahren Skyseer'
+    it: '**Isha Awak** da Mahren Skyseer'
+  - id: sb051
+    k: D
+    en: '**Isha Awak**: the Heart of Isha Awak from Isha Awak, a level 27 sea monster along the coast to the south @(64.1,50.9)'
+    it: '**Isha Awak**: l''Heart of Isha Awak da Isha Awak, un mostro marino di livello 27 lungo la costa a sud @(64.1,50.9)'
+  - k: N
+    en: 'Isha Awak hits hard: pull her at full health, away from the murlocs on the shore.'
+    it: 'Isha Awak colpisce forte: tirala con la vita piena, lontano dai murloc sulla riva.'
+  - id: sb052
+    k: T
+    en: '**Isha Awak** to Mahren Skyseer @(65.8,43.9)'
+    it: '**Isha Awak** a Mahren Skyseer @(65.8,43.9)'
+  - id: sb053
+    k: G
+    en: 'fly to the Crossroads from Bragok @(63.1,37.2)'
+    it: 'vola alle Crossroads da Bragok @(63.1,37.2)'
