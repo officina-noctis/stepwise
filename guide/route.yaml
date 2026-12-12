@@ -1,6 +1,7 @@
 # The routes of the guide and the dungeon prep guides, in their order.
 # version: shown by the addon as Data.version
-# races: the route each race follows, and the classes the guide is written for
+# races: the route each race follows, its faction (alliance when not said), and the classes the guide is written for
+# main: the route of each faction for a race or class the guide has no route for
 # routes: chapters in guide/chapters, by id (the file name)
 # dungeons: prep guides in guide/dungeons, by id, in the order of the addon's menu
 
@@ -11,6 +12,7 @@ races:
   gnome: {name: Gnome, route: ironforge, classes: [priest, warrior, rogue, mage, warlock]}
   nightelf: {name: Night Elf, route: teldrassil, classes: [hunter, druid, warrior, rogue, priest]}
   skyborne: {name: High Order Skyborne, route: zephras, classes: [rogue, warrior, hunter, mage, druid]}
+main: {alliance: ironforge}
 routes:
   ironforge: [dun-morogh, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]
   teldrassil: [teldrassil, loch-modan, hall-of-thanes, westfall, loch-modan-2, redridge, westfall-2, wetlands, redridge-2, duskwood, wetlands-2, hillsbrad, stranglethorn, barrens, desolace, stranglethorn-2, arathi, dustwallow, stranglethorn-3, riverglades, riverglades-2, shendralas, feralas, tanaris, hinterlands, searing-gorge, ungoro, burning-steppes, azshara, felwood, winterspring, winterspring-2, plaguelands, hyjal, hyjal-2, silithus]

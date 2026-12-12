@@ -4,6 +4,7 @@
 title: City of Dalaran
 zone: Alterac Mountains
 levels: 28–35
+faction: alliance
 sections:
 - title: 1 · Stormwind (28+)
   steps:
