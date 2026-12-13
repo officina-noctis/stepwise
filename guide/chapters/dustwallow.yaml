@@ -11,180 +11,224 @@ sections:
     k: D
     en: learn the Theramore flight path, by the docks
     it: impara il flight path di Theramore, vicino ai moli
+    de: 'lern den Flugpunkt Theramore, bei den Docks'
   - id: dx002
     k: A
     en: '**They Call Him Smiling Jim** near the inn'
     it: '**They Call Him Smiling Jim** vicino alla inn'
+    de: '**They Call Him Smiling Jim** in der Nähe des Gasthauses'
   - id: dx003
     k: A
     en: '**Mudrock Soup and Bugs** from Morgan Stern, in the inn'
     it: '**Mudrock Soup and Bugs** da Morgan Stern, nella inn'
+    de: '**Mudrock Soup and Bugs** von Morgan Stern, im Gasthaus'
   - id: dx042
     k: H
     en: set your hearthstone at the Theramore inn
     it: imposta la hearthstone nella inn di Theramore
+    de: 'setz deinen Ruhestein im Gasthaus von Theramore'
   - id: dx004
     k: T
     en: '**They Call Him Smiling Jim** to Captain Garran Vimes, on the second floor of the keep behind the inn'
     it: '**They Call Him Smiling Jim** a Captain Garran Vimes, al secondo piano della fortezza dietro la inn'
+    de: '**They Call Him Smiling Jim** bei Captain Garran Vimes abgeben, im zweiten Stock der Festung hinter dem Gasthaus'
   - k: N
     en: Buy 3 Soothing Spices from the trade goods vendor in the house to the left of the inn @(66.0,51.0) for Jarl.
     it: Compra 3 Soothing Spices dal venditore di trade goods nella casa a sinistra della inn @(66.0,51.0) per Jarl.
-- title: {en: '2 · North: Jarl and Darkmist Cavern (38)', it: '2 · Nord: Jarl e la Darkmist Cavern (38)'}
+    de: 'Kauf 3 Soothing Spices beim Handwerkswarenhändler im Haus links vom Gasthaus @(66.0,51.0) für Jarl.'
+- title: {en: '2 · North: Jarl and Darkmist Cavern (38)', it: '2 · Nord: Jarl e la Darkmist Cavern (38)', de: '2 · Norden: Jarl und Darkmist Cavern (38)'}
   steps:
   - id: dx005
     k: D
     en: '**Mudrock Soup and Bugs**: Mudrock turtles on the shore, as you leave Theramore to the right'
     it: '**Mudrock Soup and Bugs**: tartarughe Mudrock sulla riva, uscendo da Theramore a destra'
+    de: '**Mudrock Soup and Bugs**: Mudrock-Schildkröten am Ufer, wenn du Theramore nach rechts verlässt'
   - id: dx006
     k: A
     en: '**Soothing Spices** from "Swamp Eye" Jarl at his house @(55.0,26.0), and turn it in right away'
     it: '**Soothing Spices** da "Swamp Eye" Jarl a casa sua @(55.0,26.0), e consegnala subito'
+    de: '**Soothing Spices** von "Swamp Eye" Jarl in seinem Haus @(55.0,26.0), und gib sie sofort ab'
   - id: dx007
     k: T
     en: '**Soothing Spices** to "Swamp Eye" Jarl'
     it: '**Soothing Spices** a "Swamp Eye" Jarl'
+    de: '**Soothing Spices** bei "Swamp Eye" Jarl abgeben'
   - id: dx008
     k: A
     en: '**Jarl Needs Eyes** from "Swamp Eye" Jarl'
     it: '**Jarl Needs Eyes** da "Swamp Eye" Jarl'
+    de: '**Jarl Needs Eyes** von "Swamp Eye" Jarl'
   - id: dx009
     k: A
     en: '**The Orc Report** from the mound of dirt beside the house'
     it: '**The Orc Report** dal cumulo di terra accanto alla casa'
+    de: '**The Orc Report** vom Erdhügel neben dem Haus'
   - id: dx010
     k: D
     en: '**Jarl Needs Eyes**: Darkmist spiders inside and outside Darkmist Cavern @(32.0,23.0)'
     it: '**Jarl Needs Eyes**: ragni Darkmist dentro e fuori la Darkmist Cavern @(32.0,23.0)'
+    de: '**Jarl Needs Eyes**: Darkmist-Spinnen in und vor der Darkmist Cavern @(32.0,23.0)'
   - id: dx011
     k: A
     en: '**Hungry!** from Mudcrush Durtfeet @(35.0,38.0)'
     it: '**Hungry!** da Mudcrush Durtfeet @(35.0,38.0)'
-- title: {en: 3 · The Shady Rest Inn (38), it: 3 · La Shady Rest Inn (38)}
+    de: '**Hungry!** von Mudcrush Durtfeet @(35.0,38.0)'
+- title: {en: 3 · The Shady Rest Inn (38), it: 3 · La Shady Rest Inn (38), de: '3 · Das Shady Rest Inn (38)'}
   steps:
   - id: dx012
     k: A
     en: '**Suspicious Hoofprints** from the hoofprints outside the burned inn @(29.0,47.0)'
     it: '**Suspicious Hoofprints** dalle impronte fuori dalla locanda bruciata @(29.0,47.0)'
+    de: '**Suspicious Hoofprints** von den Hufspuren vor dem abgebrannten Gasthaus @(29.0,47.0)'
   - id: dx013
     k: A
     en: '**Lieutenant Paval Reethe** from the small badge on the floorboards inside'
     it: '**Lieutenant Paval Reethe** dal piccolo distintivo sulle assi del pavimento all''interno'
+    de: '**Lieutenant Paval Reethe** vom kleinen Abzeichen auf den Dielen drinnen'
   - id: dx014
     k: A
     en: '**The Black Shield** from the shield over the fireplace'
     it: '**The Black Shield** dallo scudo sopra il camino'
+    de: '**The Black Shield** vom Schild über dem Kamin'
   - id: dx015
     k: H
     en: hearth to Theramore
     it: hearthstone per Theramore
+    de: 'Ruhestein nach Theramore'
   - id: dx016
     k: T
     en: '**Mudrock Soup and Bugs** to Morgan Stern'
     it: '**Mudrock Soup and Bugs** a Morgan Stern'
+    de: '**Mudrock Soup and Bugs** bei Morgan Stern abgeben'
   - k: N
     en: 'Morgan then offers "...and Bugs": skip it.'
     it: 'Morgan poi offre "...and Bugs": saltala.'
+    de: 'Morgan bietet dann "...and Bugs" an: Überspring sie.'
   - id: dx017
     k: T
     en: '**The Orc Report** to Captain Garran Vimes'
     it: '**The Orc Report** a Captain Garran Vimes'
+    de: '**The Orc Report** bei Captain Garran Vimes abgeben'
   - id: dx018
     k: T
     en: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** and **The Black Shield** in the keep'
     it: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** e **The Black Shield** nella fortezza'
+    de: '**Suspicious Hoofprints**, **Lieutenant Paval Reethe** und **The Black Shield** in der Festung'
   - id: dx019
     k: A
     en: the next **Lieutenant Paval Reethe** and the next **The Black Shield**
     it: la successiva **Lieutenant Paval Reethe** e la successiva **The Black Shield**
+    de: 'das nächste **Lieutenant Paval Reethe** und das nächste **The Black Shield**'
   - id: dx020
     k: T
     en: '**The Black Shield** to the blacksmith'
     it: '**The Black Shield** al fabbro'
+    de: '**The Black Shield** beim Schmied abgeben'
   - id: dx021
     k: A
     en: the last **The Black Shield** from the blacksmith, and bring it back to the keep
     it: l'ultima **The Black Shield** dal fabbro, e riportala alla fortezza
+    de: 'das letzte **The Black Shield** vom Schmied, und bring es zurück in die Festung'
   - id: dx022
     k: T
     en: '**The Black Shield** in the keep'
     it: '**The Black Shield** nella fortezza'
+    de: '**The Black Shield** in der Festung'
   - id: dx023
     k: T
     en: '**Lieutenant Paval Reethe** in the keep'
     it: '**Lieutenant Paval Reethe** nella fortezza'
+    de: '**Lieutenant Paval Reethe** in der Festung'
   - id: dx024
     k: A
     en: '**Daelin''s Men** and turn it in right away'
     it: '**Daelin''s Men** e consegnala subito'
+    de: '**Daelin''s Men** und gib sie sofort ab'
   - id: dx025
     k: T
     en: '**Daelin''s Men** in the keep'
     it: '**Daelin''s Men** nella fortezza'
+    de: '**Daelin''s Men** in der Festung'
   - id: dx026
     k: A
     en: '**The Deserters** in the keep'
     it: '**The Deserters** nella fortezza'
-- title: {en: 4 · The swamp loop (38–39), it: 4 · Il giro della palude (38–39)}
+    de: '**The Deserters** in der Festung'
+- title: {en: 4 · The swamp loop (38–39), it: 4 · Il giro della palude (38–39), de: '4 · Die Sumpfrunde (38–39)'}
   steps:
   - id: dx027
     k: T
     en: '**Jarl Needs Eyes** to "Swamp Eye" Jarl @(55.0,26.0)'
     it: '**Jarl Needs Eyes** a "Swamp Eye" Jarl @(55.0,26.0)'
+    de: '**Jarl Needs Eyes** bei "Swamp Eye" Jarl abgeben @(55.0,26.0)'
   - id: dx028
     k: D
     en: '**Hungry!**: the murlocs just northeast of Jarl''s house'
     it: '**Hungry!**: i murloc subito a nord-est della casa di Jarl'
+    de: '**Hungry!**: die Murlocs gleich nordöstlich von Jarls Haus'
   - id: dx029
     k: A
     en: '**Stinky''s Escape** from "Stinky" Ignatz @(46.0,17.0). Clear the raptors around him first.'
     it: '**Stinky''s Escape** da "Stinky" Ignatz @(46.0,17.0). Prima ripulisci i raptor intorno a lui.'
+    de: '**Stinky''s Escape** von "Stinky" Ignatz @(46.0,17.0). Räum zuerst die Raptoren um ihn herum.'
   - id: dx030
     k: D
     en: '**Stinky''s Escape**: follow him and kill what attacks him'
     it: '**Stinky''s Escape**: seguilo e uccidi chi lo attacca'
+    de: '**Stinky''s Escape**: Folge ihm und töte, was ihn angreift'
   - id: dx031
     k: T
     en: '**Hungry!** to Mudcrush Durtfeet @(35.0,38.0)'
     it: '**Hungry!** a Mudcrush Durtfeet @(35.0,38.0)'
+    de: '**Hungry!** bei Mudcrush Durtfeet abgeben @(35.0,38.0)'
   - id: dx032
     k: D
     en: '**The Deserters**: at the tower to the south, attack Balos Jacken. At a quarter of his health he gives up. @(35.0,53.0)'
     it: '**The Deserters**: alla torre a sud, attacca Balos Jacken. Quando ha un quarto della vita si arrende. @(35.0,53.0)'
+    de: '**The Deserters**: Greif am Turm im Süden Balos Jacken an. Bei einem Viertel seiner Gesundheit gibt er auf. @(35.0,53.0)'
   - id: dx033
     k: T
     en: '**The Deserters** to Balos Jacken'
     it: '**The Deserters** a Balos Jacken'
+    de: '**The Deserters** bei Balos Jacken abgeben'
   - id: dx034
     k: A
     en: the next **The Deserters** from Balos Jacken
     it: la successiva **The Deserters** da Balos Jacken
+    de: 'das nächste **The Deserters** von Balos Jacken'
   - id: dx035
     k: G
     en: walk back to Theramore
     it: torna a piedi a Theramore
+    de: 'lauf zurück nach Theramore'
   - id: dx036
     k: T
     en: '**Stinky''s Escape** in the inn'
     it: '**Stinky''s Escape** nella inn'
+    de: '**Stinky''s Escape** im Gasthaus'
   - id: dx037
     k: T
     en: '**The Deserters** in the keep'
     it: '**The Deserters** nella fortezza'
-- title: {en: 5 · On to Stranglethorn (39), it: 5 · Verso Stranglethorn (39)}
+    de: '**The Deserters** in der Festung'
+- title: {en: 5 · On to Stranglethorn (39), it: 5 · Verso Stranglethorn (39), de: '5 · Weiter nach Stranglethorn (39)'}
   steps:
   - id: dx038
     k: G
     en: fly from Theramore to Ratchet
     it: vola da Theramore a Ratchet
+    de: 'flieg von Theramore nach Ratchet'
   - id: dx039
     k: T
     en: '**Goblin Sponsorship** at the engineers'' hut in Ratchet @(62.0,36.0|The Barrens), if you took it in the Shimmering Flats'
     it: '**Goblin Sponsorship** alla capanna degli ingegneri a Ratchet @(62.0,36.0|The Barrens), se l''hai presa nelle Shimmering Flats'
+    de: '**Goblin Sponsorship** in der Ingenieurshütte in Ratchet @(62.0,36.0|The Barrens), wenn du sie in den Shimmering Flats angenommen hast'
   - k: N
     en: 'The rest of the Goblin Sponsorship chain goes back and forth between Booty Bay and the Shimmering Flats: skip it.'
     it: 'Il resto della catena Goblin Sponsorship va avanti e indietro tra Booty Bay e le Shimmering Flats: saltalo.'
+    de: 'Der Rest der Goblin Sponsorship-Questreihe führt zwischen Booty Bay und den Shimmering Flats hin und her: Überspring ihn.'
   - id: dx041
     k: G
     en: take the boat from Ratchet to Booty Bay
     it: prendi la nave da Ratchet a Booty Bay
+    de: 'nimm das Schiff von Ratchet nach Booty Bay'

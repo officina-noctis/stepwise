@@ -6,109 +6,129 @@ zone: Dun Morogh
 levels: 29–38
 faction: horde
 sections:
-- title: {en: 1 · Orgrimmar and Booty Bay (25+), it: 1 · Orgrimmar e Booty Bay (25+)}
+- title: {en: 1 · Orgrimmar and Booty Bay (25+), it: 1 · Orgrimmar e Booty Bay (25+), de: '1 · Orgrimmar und Booty Bay (25+)'}
   steps:
   - id: ygn001
     k: A
     loc: out
     en: '**Rig Wars** from Nogg, in the Valley of Honor @(76.0,25.4|Orgrimmar)'
     it: '**Rig Wars** da Nogg, nella Valley of Honor @(76.0,25.4|Orgrimmar)'
+    de: '**Rig Wars** von Nogg, im Valley of Honor @(76.0,25.4|Orgrimmar)'
   - id: ygn002
     k: A
     loc: out
     en: '**Chief Engineer Scooty** from Sovik, beside him @(75.5,25.4|Orgrimmar)'
     it: '**Chief Engineer Scooty** da Sovik, accanto a lui @(75.5,25.4|Orgrimmar)'
+    de: '**Chief Engineer Scooty** von Sovik, direkt daneben @(75.5,25.4|Orgrimmar)'
   - id: ygn003
     k: G
     loc: out
     en: take the zeppelin to Grom'gol and ride south along the road to Booty Bay, or fly if you have the flight path
     it: prendi lo zeppelin per Grom'gol e cavalca a sud lungo la strada fino a Booty Bay, o vola se hai il flight path
+    de: 'nimm den Zeppelin nach Grom''gol und reite südlich die Straße nach Booty Bay, oder flieg, wenn du den Flugpunkt hast'
   - id: ygn004
     k: T
     loc: out
     en: '**Chief Engineer Scooty** to Scooty, the goblin engineer by the transporter @(27.6,77.5|Stranglethorn Vale)'
     it: '**Chief Engineer Scooty** a Scooty, l''ingegnere goblin vicino al teletrasporto @(27.6,77.5|Stranglethorn Vale)'
+    de: '**Chief Engineer Scooty** bei Scooty abgeben, dem Goblin-Ingenieur am Transporter @(27.6,77.5|Stranglethorn Vale)'
   - id: ygn005
     k: A
     loc: out
     en: '**Gnomer-gooooone!** from Scooty'
     it: '**Gnomer-gooooone!** da Scooty'
+    de: '**Gnomer-gooooone!** von Scooty'
   - id: ygn006
     k: T
     loc: out
     en: '**Gnomer-gooooone!** to Scooty, once he has calibrated the Goblin Transponder'
     it: '**Gnomer-gooooone!** a Scooty, quando ha calibrato il Goblin Transponder'
+    de: '**Gnomer-gooooone!** bei Scooty abgeben, sobald er den Goblin Transponder kalibriert hat'
   - id: ygn007
     k: G
     loc: out
     en: 'step on the transporter: it sends you to the Gnomeregan approach, in Dun Morogh. Walk west to the portal.'
     it: 'sali sul teletrasporto: ti manda all''avvicinamento di Gnomeregan, a Dun Morogh. Vai a ovest fino al portale.'
-- title: {en: 2 · Inside, it: 2 · Dentro}
+    de: 'tritt auf den Transporter: Er bringt dich zum Gnomeregan-Zugang in Dun Morogh. Lauf nach Westen zum Portal.'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
   steps:
   - id: ygn008
     k: A
     loc: in
     en: '**A Fine Mess** from Kernobee, in the Dormitory'
     it: '**A Fine Mess** da Kernobee, nel Dormitory'
+    de: '**A Fine Mess** von Kernobee, im Dormitory'
   - id: ygn009
     k: D
     loc: in
     en: '**A Fine Mess**: escort Kernobee out of the dungeon. He doesn''t fight and doesn''t respawn if he dies.'
     it: '**A Fine Mess**: scorta Kernobee fuori dal dungeon. Non combatte e se muore non ricompare.'
+    de: '**A Fine Mess**: Eskortiere Kernobee aus dem Dungeon. Er kämpft nicht und respawnt nicht, wenn er stirbt.'
   - id: ygn010
     k: A
     loc: in
     en: '**Grime-Encrusted Ring**: right-click the ring that Dark Iron Agents sometimes drop'
     it: '**Grime-Encrusted Ring**: clic destro sull''anello che a volte lasciano i Dark Iron Agent'
+    de: '**Grime-Encrusted Ring**: Rechtsklick auf den Ring, den Dark Iron Agents manchmal droppen'
   - id: ygn011
     k: T
     loc: in
     en: '**Grime-Encrusted Ring** to the Sparklematic 5200, in the Clean Room near Viscous Fallout'
     it: '**Grime-Encrusted Ring** allo Sparklematic 5200, nella Clean Room vicino a Viscous Fallout'
+    de: '**Grime-Encrusted Ring** beim Sparklematic 5200 abgeben, im Clean Room bei Viscous Fallout'
   - id: ygn012
     k: A
     loc: in
     en: '**Return of the Ring** from the Sparklematic 5200'
     it: '**Return of the Ring** dallo Sparklematic 5200'
+    de: '**Return of the Ring** vom Sparklematic 5200'
   - id: ygn013
     k: D
     loc: in
     en: '**Rig Wars**: kill Mekgineer Thermaplugg, the last boss, for Thermaplugg''s Safe Combination, then open Thermaplugg''s Safe in his room for the Rig Blueprints'
     it: '**Rig Wars**: uccidi Mekgineer Thermaplugg, l''ultimo boss, per la Thermaplugg''s Safe Combination, poi apri la Thermaplugg''s Safe nella sua stanza per i Rig Blueprints'
-- title: {en: 3 · After the run, it: 3 · Dopo la run}
+    de: '**Rig Wars**: Töte Mekgineer Thermaplugg, den letzten Boss, für Thermaplugg''s Safe Combination, und öffne dann Thermaplugg''s Safe in seinem Raum für die Rig Blueprints'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
   steps:
   - id: ygn014
     k: G
     loc: out
     en: hearth, or ride back to the transporter and return to Booty Bay
     it: usa la pietra del ritorno, o torna al teletrasporto per Booty Bay
+    de: 'benutz den Ruhestein oder reite zurück zum Transporter und kehre nach Booty Bay zurück'
   - id: ygn015
     k: T
     loc: out
     en: '**A Fine Mess** to Scooty, on your next visit to Booty Bay @(27.6,77.5|Stranglethorn Vale)'
     it: '**A Fine Mess** a Scooty, alla prossima visita a Booty Bay @(27.6,77.5|Stranglethorn Vale)'
+    de: '**A Fine Mess** bei Scooty abgeben, bei deinem nächsten Besuch in Booty Bay @(27.6,77.5|Stranglethorn Vale)'
   - id: ygn016
     k: T
     loc: out
     en: '**Rig Wars** to Nogg @(76.0,25.4|Orgrimmar)'
     it: '**Rig Wars** a Nogg @(76.0,25.4|Orgrimmar)'
+    de: '**Rig Wars** bei Nogg abgeben @(76.0,25.4|Orgrimmar)'
   - id: ygn017
     k: T
     loc: out
     en: '**Return of the Ring** to Nogg'
     it: '**Return of the Ring** a Nogg'
+    de: '**Return of the Ring** bei Nogg abgeben'
   - id: ygn018
     k: A
     loc: out
     en: '**Nogg''s Ring Redo** from Nogg'
     it: '**Nogg''s Ring Redo** da Nogg'
+    de: '**Nogg''s Ring Redo** von Nogg'
   - id: ygn019
     k: D
     loc: out
     en: '**Nogg''s Ring Redo**: buy a Silver Bar and a Moss Agate at the Auction House, and carry 30 silver'
     it: '**Nogg''s Ring Redo**: compra una Silver Bar e una Moss Agate all''Auction House, e porta 30 argento'
+    de: '**Nogg''s Ring Redo**: Kauf einen Silver Bar und einen Moss Agate im Auktionshaus und nimm 30 Silber mit'
   - id: ygn020
     k: T
     loc: out
     en: '**Nogg''s Ring Redo** to Nogg'
     it: '**Nogg''s Ring Redo** a Nogg'
+    de: '**Nogg''s Ring Redo** bei Nogg abgeben'

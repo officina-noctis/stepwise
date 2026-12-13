@@ -6,238 +6,283 @@ zone: Azshara
 levels: 55–60
 faction: horde
 sections:
-- title: {en: 1 · Azshara (53+), it: 1 · Azshara (53+)}
+- title: {en: 1 · Azshara (53+), it: 1 · Azshara (53+), de: '1 · Azshara (53+)'}
   steps:
   - id: ybh001
     k: G
     loc: out
     en: fly to Valormok, in the west of Azshara
     it: vola a Valormok, nell'ovest di Azshara
+    de: 'flieg nach Valormok, im Westen von Azshara'
   - id: ybh002
     k: A
     loc: out
     en: '**Beneath Nordrassil** from Jediga, if you don''t have it @(22.6,51.4|Azshara)'
     it: '**Beneath Nordrassil** da Jediga, se non ce l''hai @(22.6,51.4|Azshara)'
+    de: '**Beneath Nordrassil** von Jediga, falls du sie nicht hast @(22.6,51.4|Azshara)'
   - id: ybh003
     k: G
     loc: out
     en: east along the road
     it: a est lungo la strada
+    de: 'östlich die Straße entlang'
   - id: ybh004
     k: A
     loc: out
     en: '**Claws That Rend, Tusks That Gore** from Ogtinc, at the Bear''s Head in the hills above the road @(42.4,42.6|Azshara)'
     it: '**Claws That Rend, Tusks That Gore** da Ogtinc, al Bear''s Head sulle colline sopra la strada @(42.4,42.6|Azshara)'
+    de: '**Claws That Rend, Tusks That Gore** von Ogtinc, am Bear''s Head in den Hügeln über der Straße @(42.4,42.6|Azshara)'
   - id: ybh005
     k: A
     loc: out
     en: '**The Legashi Threat** and **Blackmaw Pouches** from Ekkal, by the road north @(42.0,38.9|Azshara)'
     it: '**The Legashi Threat** e **Blackmaw Pouches** da Ekkal, lungo la strada verso nord @(42.0,38.9|Azshara)'
+    de: '**The Legashi Threat** und **Blackmaw Pouches** von Ekkal, an der Straße nach Norden @(42.0,38.9|Azshara)'
   - id: ybh006
     k: D
     loc: out
     en: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues and 5 Legashi Hellcallers around the Legashi Encampment @(57.7,21.6|Azshara)'
     it: '**The Legashi Threat**: 5 Legashi Satyr, 5 Legashi Rogue e 5 Legashi Hellcaller intorno al Legashi Encampment @(57.7,21.6|Azshara)'
+    de: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues und 5 Legashi Hellcallers rund um das Legashi Encampment @(57.7,21.6|Azshara)'
   - id: ybh007
     k: T
     loc: out
     en: '**The Legashi Threat** to Ekkal @(42.0,38.9|Azshara)'
     it: '**The Legashi Threat** a Ekkal @(42.0,38.9|Azshara)'
+    de: '**The Legashi Threat** bei Ekkal abgeben @(42.0,38.9|Azshara)'
   - id: ybh008
     k: A
     loc: out
     en: '**Report to Rageroar** from Ekkal'
     it: '**Report to Rageroar** da Ekkal'
+    de: '**Report to Rageroar** von Ekkal'
   - id: ybh009
     k: T
     loc: out
     en: '**Report to Rageroar** to Gatekeeper Rageroar, at the refugee camp of Ursolan @(42.4,20.2|Azshara)'
     it: '**Report to Rageroar** al Gatekeeper Rageroar, al campo profughi di Ursolan @(42.4,20.2|Azshara)'
+    de: '**Report to Rageroar** bei Gatekeeper Rageroar abgeben, im Flüchtlingslager von Ursolan @(42.4,20.2|Azshara)'
   - id: ybh010
     k: A
     loc: out
     en: '**Missing Blackmaw Scouts** from Gatekeeper Rageroar'
     it: '**Missing Blackmaw Scouts** dal Gatekeeper Rageroar'
+    de: '**Missing Blackmaw Scouts** von Gatekeeper Rageroar'
   - id: ybh011
     k: A
     loc: out
     en: '**The Twin Bears** from Lorekeeper Nok, beside him @(41.4,20.0|Azshara)'
     it: '**The Twin Bears** dal Lorekeeper Nok, accanto a lui @(41.4,20.0|Azshara)'
+    de: '**The Twin Bears** von Lorekeeper Nok, direkt daneben @(41.4,20.0|Azshara)'
   - id: ybh012
     k: T
     loc: out
     en: '**Missing Blackmaw Scouts** to Korsa, near the Legashi camps east of Ursolan @(62.7,23.0|Azshara)'
     it: '**Missing Blackmaw Scouts** a Korsa, vicino ai campi Legashi a est di Ursolan @(62.7,23.0|Azshara)'
+    de: '**Missing Blackmaw Scouts** bei Korsa abgeben, nahe den Legashi-Lagern östlich von Ursolan @(62.7,23.0|Azshara)'
   - id: ybh013
     k: A
     loc: out
     en: '**Thinning Their Forces**, **Master Feardred** and **Later, Satyr** from Korsa'
     it: '**Thinning Their Forces**, **Master Feardred** e **Later, Satyr** da Korsa'
+    de: '**Thinning Their Forces**, **Master Feardred** und **Later, Satyr** von Korsa'
   - id: ybh014
     k: D
     loc: out
     en: '**Thinning Their Forces**: 6 Legashi Hellraisers, 4 Legashi Soulstealers and 2 Legashi Blackguards in the camps @(66.7,23.3|Azshara)'
     it: '**Thinning Their Forces**: 6 Legashi Hellraiser, 4 Legashi Soulstealer e 2 Legashi Blackguard nei campi @(66.7,23.3|Azshara)'
+    de: '**Thinning Their Forces**: 6 Legashi Hellraisers, 4 Legashi Soulstealers und 2 Legashi Blackguards in den Lagern @(66.7,23.3|Azshara)'
   - id: ybh015
     k: D
     loc: out
     en: '**Master Feardred**: kill Master Feardred, in the Legashi camps @(61.3,24.9|Azshara)'
     it: '**Master Feardred**: uccidi Master Feardred, nei campi Legashi @(61.3,24.9|Azshara)'
+    de: '**Master Feardred**: Töte Master Feardred, in den Legashi-Lagern @(61.3,24.9|Azshara)'
   - id: ybh016
     k: D
     loc: out
     en: '**Later, Satyr**: escort Graal out of the Legashi Stronghold'
     it: '**Later, Satyr**: scorta Graal fuori dalla Legashi Stronghold'
+    de: '**Later, Satyr**: Eskortiere Graal aus dem Legashi Stronghold'
   - id: ybh017
     k: T
     loc: out
     en: '**Thinning Their Forces**, **Master Feardred** and **Later, Satyr** to Korsa'
     it: '**Thinning Their Forces**, **Master Feardred** e **Later, Satyr** a Korsa'
+    de: '**Thinning Their Forces**, **Master Feardred** und **Later, Satyr** bei Korsa abgeben'
   - id: ybh018
     k: A
     loc: out
     en: '**Return to Rageroar** from Korsa'
     it: '**Return to Rageroar** da Korsa'
+    de: '**Return to Rageroar** von Korsa'
   - id: ybh019
     k: T
     loc: out
     en: '**Return to Rageroar** to Gatekeeper Rageroar @(42.4,20.2|Azshara)'
     it: '**Return to Rageroar** al Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+    de: '**Return to Rageroar** bei Gatekeeper Rageroar abgeben @(42.4,20.2|Azshara)'
   - id: ybh020
     k: A
     loc: out
     en: '**Timbermaw Reinforcements** from Gatekeeper Rageroar'
     it: '**Timbermaw Reinforcements** dal Gatekeeper Rageroar'
-- title: {en: 2 · Felwood and Thunder Bluff, it: 2 · Felwood e Thunder Bluff}
+    de: '**Timbermaw Reinforcements** von Gatekeeper Rageroar'
+- title: {en: 2 · Felwood and Thunder Bluff, it: 2 · Felwood e Thunder Bluff, de: '2 · Felwood und Thunder Bluff'}
   steps:
   - id: ybh021
     k: G
     loc: out
     en: fly from Valormok to Bloodvenom Post and ride north to Timbermaw Hold
     it: vola da Valormok a Bloodvenom Post e cavalca a nord fino a Timbermaw Hold
+    de: 'flieg von Valormok zum Bloodvenom Post und reite nach Norden zur Timbermaw Hold'
   - id: ybh022
     k: T
     loc: out
     en: '**Timbermaw Reinforcements** to Gorn One Eye, inside Timbermaw Hold'
     it: '**Timbermaw Reinforcements** a Gorn One Eye, dentro Timbermaw Hold'
+    de: '**Timbermaw Reinforcements** bei Gorn One Eye abgeben, in der Timbermaw Hold'
   - id: ybh023
     k: A
     loc: out
     en: '**Blackmaw Counter-Offensive** from Gorn One Eye'
     it: '**Blackmaw Counter-Offensive** da Gorn One Eye'
+    de: '**Blackmaw Counter-Offensive** von Gorn One Eye'
   - id: ybh024
     k: G
     loc: out
     en: back to Bloodvenom Post and fly to Thunder Bluff
     it: torna a Bloodvenom Post e vola a Thunder Bluff
+    de: 'zurück zum Bloodvenom Post und flieg nach Thunder Bluff'
   - id: ybh025
     k: T
     loc: out
     en: '**Beneath Nordrassil** to Nara Wildmane, on Elder Rise @(75.6,31.6|Thunder Bluff)'
     it: '**Beneath Nordrassil** a Nara Wildmane, sull''Elder Rise @(75.6,31.6|Thunder Bluff)'
+    de: '**Beneath Nordrassil** bei Nara Wildmane abgeben, auf Elder Rise @(75.6,31.6|Thunder Bluff)'
   - id: ybh026
     k: A
     loc: out
     en: '**Get to the Roots of It** from Nara Wildmane'
     it: '**Get to the Roots of It** da Nara Wildmane'
+    de: '**Get to the Roots of It** von Nara Wildmane'
   - id: ybh027
     k: A
     loc: out
     en: '**Blackmaw Magic** from Muln Earthfury, on the Skywatcher Plateau just north of Thunder Bluff @(33.4,22.6|Mulgore)'
     it: '**Blackmaw Magic** da Muln Earthfury, sullo Skywatcher Plateau appena a nord di Thunder Bluff @(33.4,22.6|Mulgore)'
+    de: '**Blackmaw Magic** von Muln Earthfury, auf dem Skywatcher Plateau nördlich von Thunder Bluff @(33.4,22.6|Mulgore)'
   - id: ybh028
     k: G
     loc: out
     en: back to Thunder Bluff and fly to Valormok
     it: torna a Thunder Bluff e vola a Valormok
-- title: {en: 3 · Back in Azshara, it: 3 · Di nuovo ad Azshara}
+    de: 'zurück nach Thunder Bluff und flieg nach Valormok'
+- title: {en: 3 · Back in Azshara, it: 3 · Di nuovo ad Azshara, de: '3 · Zurück in Azshara'}
   steps:
   - id: ybh029
     k: D
     loc: out
     en: '**Blackmaw Counter-Offensive**: plant the Timbermaw War Banner in the Legashi Stronghold and kill Prince Halanox'
     it: '**Blackmaw Counter-Offensive**: pianta il Timbermaw War Banner nella Legashi Stronghold e uccidi Prince Halanox'
+    de: '**Blackmaw Counter-Offensive**: Pflanze das Timbermaw War Banner im Legashi Stronghold und töte Prince Halanox'
   - id: ybh030
     k: T
     loc: out
     en: '**Blackmaw Counter-Offensive** to Gatekeeper Rageroar @(42.4,20.2|Azshara)'
     it: '**Blackmaw Counter-Offensive** al Gatekeeper Rageroar @(42.4,20.2|Azshara)'
+    de: '**Blackmaw Counter-Offensive** bei Gatekeeper Rageroar abgeben @(42.4,20.2|Azshara)'
   - id: ybh031
     k: A
     loc: out
     en: '**Blackmaw Reclamation** from Gatekeeper Rageroar'
     it: '**Blackmaw Reclamation** dal Gatekeeper Rageroar'
+    de: '**Blackmaw Reclamation** von Gatekeeper Rageroar'
   - id: ybh032
     k: G
     loc: out
     en: the Furbolg Gate in northern Azshara, which leads into Blackmaw Hold
     it: il Furbolg Gate nel nord di Azshara, che porta a Blackmaw Hold
-- title: {en: 4 · Inside, it: 4 · Dentro}
+    de: 'das Furbolg Gate im Norden von Azshara, das nach Blackmaw Hold führt'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
   steps:
   - id: ybh033
     k: D
     loc: in
     en: '**Get to the Roots of It**: 10 Nordrassil Root Caps'
     it: '**Get to the Roots of It**: 10 Nordrassil Root Cap'
+    de: '**Get to the Roots of It**: 10 Nordrassil Root Caps'
   - id: ybh034
     k: D
     loc: both
     en: '**Blackmaw Pouches**: 5 Blackmaw Pouches from the mobs, inside or just outside'
     it: '**Blackmaw Pouches**: 5 Blackmaw Pouch dai mob, dentro o appena fuori'
+    de: '**Blackmaw Pouches**: 5 Blackmaw Pouches von den Mobs, drinnen oder direkt davor'
   - id: ybh035
     k: D
     loc: in
     en: '**The Twin Bears**: find the Totem of Ursoc and the Totem of Ursol'
     it: '**The Twin Bears**: trova il Totem of Ursoc e il Totem of Ursol'
+    de: '**The Twin Bears**: Finde das Totem of Ursoc und das Totem of Ursol'
   - id: ybh036
     k: D
     loc: in
     en: '**Claws That Rend, Tusks That Gore**: the Claws of the Great Bear from Withermaw and the Tusks of the Unbroken from Bonesnout the Unbroken'
     it: '**Claws That Rend, Tusks That Gore**: i Claws of the Great Bear da Withermaw e le Tusks of the Unbroken da Bonesnout the Unbroken'
+    de: '**Claws That Rend, Tusks That Gore**: die Claws of the Great Bear von Withermaw und die Tusks of the Unbroken von Bonesnout the Unbroken'
   - id: ybh037
     k: D
     loc: in
     en: '**Blackmaw Magic**: the Blackmaw Ritual Totem, from Elder Shaman Bloodmane'
     it: '**Blackmaw Magic**: il Blackmaw Ritual Totem, dall''Elder Shaman Bloodmane'
+    de: '**Blackmaw Magic**: das Blackmaw Ritual Totem, von Elder Shaman Bloodmane'
   - id: ybh038
     k: A
     loc: in
     en: '**A Lost Memento**: right-click the Feathered Charm Necklace that the satyrs and imps sometimes drop'
     it: '**A Lost Memento**: clic destro sul Feathered Charm Necklace che a volte lasciano satiri e imp'
+    de: '**A Lost Memento**: Rechtsklick auf das Feathered Charm Necklace, das die Satyrn und Imps manchmal droppen'
   - id: ybh039
     k: D
     loc: in
     en: '**Blackmaw Reclamation**: kill Varrox Bleakhoof, the last boss, for his head'
     it: '**Blackmaw Reclamation**: uccidi Varrox Bleakhoof, l''ultimo boss, per la sua testa'
-- title: {en: 5 · After the run, it: 5 · Dopo la run}
+    de: '**Blackmaw Reclamation**: Töte Varrox Bleakhoof, den letzten Boss, für seinen Kopf'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
   steps:
   - id: ybh040
     k: T
     loc: out
     en: '**Blackmaw Reclamation** and **The Twin Bears** to Gatekeeper Rageroar and Lorekeeper Nok, at Ursolan @(42.4,20.2|Azshara)'
     it: '**Blackmaw Reclamation** e **The Twin Bears** al Gatekeeper Rageroar e al Lorekeeper Nok, a Ursolan @(42.4,20.2|Azshara)'
+    de: '**Blackmaw Reclamation** und **The Twin Bears** bei Gatekeeper Rageroar und Lorekeeper Nok abgeben, in Ursolan @(42.4,20.2|Azshara)'
   - id: ybh041
     k: T
     loc: out
     en: '**A Lost Memento** to Un''ell, in Azshara'
     it: '**A Lost Memento** a Un''ell, ad Azshara'
+    de: '**A Lost Memento** bei Un''ell abgeben, in Azshara'
   - id: ybh042
     k: T
     loc: out
     en: '**Blackmaw Pouches** to Ekkal @(42.0,38.9|Azshara)'
     it: '**Blackmaw Pouches** a Ekkal @(42.0,38.9|Azshara)'
+    de: '**Blackmaw Pouches** bei Ekkal abgeben @(42.0,38.9|Azshara)'
   - id: ybh043
     k: T
     loc: out
     en: '**Claws That Rend, Tusks That Gore** to Ogtinc @(42.4,42.6|Azshara)'
     it: '**Claws That Rend, Tusks That Gore** a Ogtinc @(42.4,42.6|Azshara)'
+    de: '**Claws That Rend, Tusks That Gore** bei Ogtinc abgeben @(42.4,42.6|Azshara)'
   - id: ybh044
     k: T
     loc: out
     en: '**Get to the Roots of It** to Nara Wildmane, on your next visit to Thunder Bluff @(75.6,31.6|Thunder Bluff)'
     it: '**Get to the Roots of It** a Nara Wildmane, alla prossima visita a Thunder Bluff @(75.6,31.6|Thunder Bluff)'
+    de: '**Get to the Roots of It** bei Nara Wildmane abgeben, bei deinem nächsten Besuch in Thunder Bluff @(75.6,31.6|Thunder Bluff)'
   - id: ybh045
     k: T
     loc: out
     en: '**Blackmaw Magic** to Muln Earthfury, on the same trip @(33.4,22.6|Mulgore)'
     it: '**Blackmaw Magic** a Muln Earthfury, nello stesso viaggio @(33.4,22.6|Mulgore)'
+    de: '**Blackmaw Magic** bei Muln Earthfury abgeben, auf demselben Weg @(33.4,22.6|Mulgore)'

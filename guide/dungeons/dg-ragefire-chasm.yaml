@@ -6,104 +6,123 @@ zone: Orgrimmar
 levels: 13–18
 faction: horde
 sections:
-- title: {en: 1 · Before the run (13+), it: 1 · Prima della run (13+)}
+- title: {en: 1 · Before the run (13+), it: 1 · Prima della run (13+), de: '1 · Vor dem Run (13+)'}
   steps:
   - id: yrf001
     k: A
     loc: out
     en: '**Testing an Enemy''s Strength** and **Searching for the Lost Satchel** from Rahauro, on Elder Rise @(70.1,29.5|Thunder Bluff). Only if you''re in Thunder Bluff anyway.'
     it: '**Testing an Enemy''s Strength** e **Searching for the Lost Satchel** da Rahauro, su Elder Rise @(70.1,29.5|Thunder Bluff). Solo se sei già a Thunder Bluff.'
+    de: '**Testing an Enemy''s Strength** und **Searching for the Lost Satchel** von Rahauro, auf Elder Rise @(70.1,29.5|Thunder Bluff). Nur wenn du sowieso in Thunder Bluff bist.'
   - id: yrf002
     k: A
     loc: out
     en: '**The Power to Destroy...** from Varimathras, in the Royal Quarter @(56.3,92.2|Undercity). Only if you''re in the Undercity anyway.'
     it: '**The Power to Destroy...** da Varimathras, nel Royal Quarter @(56.3,92.2|Undercity). Solo se sei già a Undercity.'
+    de: '**The Power to Destroy...** von Varimathras, im Royal Quarter @(56.3,92.2|Undercity). Nur wenn du sowieso in der Undercity bist.'
   - id: yrf003
     k: A
     loc: out
     en: 'the third **Hidden Enemies** from Thrall @(31.7,37.8|Orgrimmar), if you did its first parts in Durotar'
     it: 'la terza **Hidden Enemies** da Thrall @(31.7,37.8|Orgrimmar), se hai fatto le prime parti a Durotar'
+    de: 'das dritte **Hidden Enemies** von Thrall @(31.7,37.8|Orgrimmar), wenn du die ersten Teile in Durotar gemacht hast'
   - id: yrf004
     k: A
     loc: out
     en: '**Slaying the Beast** from Neeru Fireblade, in the Cleft of Shadow @(49.5,50.6|Orgrimmar)'
     it: '**Slaying the Beast** da Neeru Fireblade, nel Cleft of Shadow @(49.5,50.6|Orgrimmar)'
+    de: '**Slaying the Beast** von Neeru Fireblade, im Cleft of Shadow @(49.5,50.6|Orgrimmar)'
   - id: yrf005
     k: G
     loc: out
     en: the dungeon portal is in the Cleft of Shadow, a short walk from Neeru
     it: il portale del dungeon è nel Cleft of Shadow, a pochi passi da Neeru
-- title: {en: 2 · Inside, it: 2 · Dentro}
+    de: 'das Dungeonportal liegt im Cleft of Shadow, ein kurzes Stück von Neeru entfernt'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
   steps:
   - id: yrf006
     k: D
     loc: in
     en: '**Testing an Enemy''s Strength**: 8 Ragefire Troggs and 8 Ragefire Shamans, in the first caves'
     it: '**Testing an Enemy''s Strength**: 8 Ragefire Trogg e 8 Ragefire Shaman, nelle prime grotte'
+    de: '**Testing an Enemy''s Strength**: 8 Ragefire Troggs und 8 Ragefire Shamans, in den ersten Höhlen'
   - id: yrf007
     k: T
     loc: in
     en: '**Searching for the Lost Satchel** at Maur Grimtotem''s corpse, by the lava past Oggleflint'
     it: '**Searching for the Lost Satchel** al cadavere di Maur Grimtotem, vicino alla lava dopo Oggleflint'
+    de: '**Searching for the Lost Satchel** bei Maur Grimtotems Leiche, an der Lava hinter Oggleflint'
   - id: yrf008
     k: A
     loc: in
     en: '**Returning the Lost Satchel** from Maur Grimtotem''s corpse'
     it: '**Returning the Lost Satchel** dal cadavere di Maur Grimtotem'
+    de: '**Returning the Lost Satchel** von Maur Grimtotems Leiche'
   - id: yrf009
     k: D
     loc: in
     en: '**The Power to Destroy...**: Spells of Shadow and Incantations from the Nether, from the Searing Blade Cultists and Warlocks'
     it: '**The Power to Destroy...**: Spells of Shadow e Incantations from the Nether, dai Searing Blade Cultist e Warlock'
+    de: '**The Power to Destroy...**: Spells of Shadow und Incantations from the Nether, von den Searing Blade Cultists und Warlocks'
   - id: yrf010
     k: D
     loc: in
     en: '**Slaying the Beast**: the Heart of the Hungerer from Taragaman the Hungerer'
     it: '**Slaying the Beast**: lo Heart of the Hungerer da Taragaman the Hungerer'
+    de: '**Slaying the Beast**: das Heart of the Hungerer von Taragaman the Hungerer'
   - id: yrf011
     k: D
     loc: in
     en: '**Hidden Enemies**: kill Jergosh the Invoker and Bazzalan, the last boss'
     it: '**Hidden Enemies**: uccidi Jergosh the Invoker e Bazzalan, l''ultimo boss'
-- title: {en: 3 · After the run, it: 3 · Dopo la run}
+    de: '**Hidden Enemies**: Töte Jergosh the Invoker und Bazzalan, den letzten Boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
   steps:
   - id: yrf012
     k: T
     loc: out
     en: '**Slaying the Beast** to Neeru Fireblade, in the Cleft of Shadow @(49.5,50.6|Orgrimmar)'
     it: '**Slaying the Beast** a Neeru Fireblade, nel Cleft of Shadow @(49.5,50.6|Orgrimmar)'
+    de: '**Slaying the Beast** bei Neeru Fireblade abgeben, im Cleft of Shadow @(49.5,50.6|Orgrimmar)'
   - id: yrf013
     k: T
     loc: out
     en: '**Hidden Enemies** to Thrall @(31.7,37.8|Orgrimmar)'
     it: '**Hidden Enemies** a Thrall @(31.7,37.8|Orgrimmar)'
+    de: '**Hidden Enemies** bei Thrall abgeben @(31.7,37.8|Orgrimmar)'
   - id: yrf014
     k: A
     loc: out
     en: the next **Hidden Enemies** from Thrall
     it: la successiva **Hidden Enemies** da Thrall
+    de: 'das nächste **Hidden Enemies** von Thrall'
   - id: yrf015
     k: T
     loc: out
     en: '**Hidden Enemies** to Neeru Fireblade @(49.5,50.6|Orgrimmar)'
     it: '**Hidden Enemies** a Neeru Fireblade @(49.5,50.6|Orgrimmar)'
+    de: '**Hidden Enemies** bei Neeru Fireblade abgeben @(49.5,50.6|Orgrimmar)'
   - id: yrf016
     k: A
     loc: out
     en: the last **Hidden Enemies** from Neeru Fireblade
     it: l'ultima **Hidden Enemies** da Neeru Fireblade
+    de: 'das letzte **Hidden Enemies** von Neeru Fireblade'
   - id: yrf017
     k: T
     loc: out
     en: '**Hidden Enemies** to Thrall @(31.7,37.8|Orgrimmar)'
     it: '**Hidden Enemies** a Thrall @(31.7,37.8|Orgrimmar)'
+    de: '**Hidden Enemies** bei Thrall abgeben @(31.7,37.8|Orgrimmar)'
   - id: yrf018
     k: T
     loc: out
     en: '**Returning the Lost Satchel** and **Testing an Enemy''s Strength** to Rahauro @(70.1,29.5|Thunder Bluff), on your next visit'
     it: '**Returning the Lost Satchel** e **Testing an Enemy''s Strength** a Rahauro @(70.1,29.5|Thunder Bluff), alla prossima visita'
+    de: '**Returning the Lost Satchel** und **Testing an Enemy''s Strength** bei Rahauro abgeben @(70.1,29.5|Thunder Bluff), bei deinem nächsten Besuch'
   - id: yrf019
     k: T
     loc: out
     en: '**The Power to Destroy...** to Varimathras @(56.3,92.2|Undercity), on your next visit'
     it: '**The Power to Destroy...** a Varimathras @(56.3,92.2|Undercity), alla prossima visita'
+    de: '**The Power to Destroy...** bei Varimathras abgeben @(56.3,92.2|Undercity), bei deinem nächsten Besuch'

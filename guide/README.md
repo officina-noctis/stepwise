@@ -1,8 +1,8 @@
 # The guide
 
 The leveling guide that `tools/build_addon_data.py` turns into `Stepwise/Data.lua`
-(see [`BUILDING.md`](../BUILDING.md)). Every file is YAML, with English (`en`) and Italian
-(`it`) side by side.
+(see [`BUILDING.md`](../BUILDING.md)). Every file is YAML, with English (`en`) and its
+translations side by side: Italian (`it`) and German (`de`).
 
 | Path | What |
 | --- | --- |
@@ -13,7 +13,8 @@ The leveling guide that `tools/build_addon_data.py` turns into `Stepwise/Data.lu
 
 ## Texts
 
-A text is one string when both languages say the same, or `{en: ..., it: ...}`. Inside a
+A text is one string when every language says the same, or `{en: ..., it: ..., de: ...}`.
+A translation keeps quest titles, names and coordinates as the English text has them. Inside a
 text:
 
 - `**Quest Title**` in bold. At the start of an A, T, D or S step the bold titles are the
@@ -21,8 +22,8 @@ text:
   so write them as the game does. Elsewhere bold is only emphasis.
 - `*italics*`, shown as plain text in game.
 - `@(x,y)` coordinates in the chapter's zone, or `@(x,y|Zone)` in another zone. They stay in
-  the text and become the step's waypoints; the Italian text has the same coordinates, in the
-  same order.
+  the text and become the step's waypoints; every translation has the same coordinates, in
+  the same order.
 
 Quote a text (`'...'`, with `''` for an apostrophe) when it starts with `*`, `@`, `[`, `{`,
 `!`, `&`, `%`, `|`, `>` or a quote, or holds `: ` or ` #`; a number written as text (`'10'`)
@@ -81,7 +82,7 @@ A step:
 | `class`, `race` | optional: the step shows only for these classes or races |
 | `faction` | optional: `alliance` or `horde`, the step shows only for the races of that faction |
 | `loc` | prep guides: `in` inside the instance, `out` outside, `both` either |
-| `en`, `it` | the text |
+| `en`, `it`, `de` | the text, in each language |
 
 A note (`N`) is shown under the step before it in the section that shows for the same
 classes and races (or under the next one when there is none).
@@ -96,8 +97,8 @@ pages:                          # general pages, in order
   - quote: ...                  # a grey aside
   - heading: ...                # a heading inside the page
   - list:
-    - text: ...                 # an item the same in both languages
-    - en: ...                   # or in two languages
+    - text: ...                 # an item the same in every language
+    - en: ...                   # or in each language
       it: ...
     - class: [priest]           # an item for some classes or races only
       en: ...

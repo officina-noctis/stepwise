@@ -6,89 +6,105 @@ zone: Ashenvale
 levels: 24–32
 faction: horde
 sections:
-- title: {en: 1 · Zoram'gar Outpost (24+), it: 1 · Zoram'gar Outpost (24+)}
+- title: {en: 1 · Zoram'gar Outpost (24+), it: 1 · Zoram'gar Outpost (24+), de: '1 · Zoram''gar Outpost (24+)'}
   steps:
   - id: ybf001
     k: G
     loc: out
     en: 'get to Zoram''gar Outpost, on the north-west coast of Ashenvale. Fly there if you have the flight path @(12.2,33.8|Ashenvale).'
     it: 'raggiungi Zoram''gar Outpost, sulla costa nord-ovest di Ashenvale. Vola lì se hai il flight path @(12.2,33.8|Ashenvale).'
+    de: 'geh zum Zoram''gar Outpost an der Nordwestküste von Ashenvale. Flieg hin, wenn du den Flugpunkt hast @(12.2,33.8|Ashenvale).'
   - id: ybf002
     k: T
     loc: out
     en: '**Trouble in the Deeps** to Je''neu Sancrea @(11.6,34.3|Ashenvale), if you took it from Tsunaman in Stonetalon'
     it: '**Trouble in the Deeps** a Je''neu Sancrea @(11.6,34.3|Ashenvale), se l''hai presa da Tsunaman a Stonetalon'
+    de: '**Trouble in the Deeps** bei Je''neu Sancrea abgeben @(11.6,34.3|Ashenvale), wenn du sie von Tsunaman in Stonetalon angenommen hast'
   - id: ybf003
     k: A
     loc: out
     en: '**The Essence of Aku''Mai** and **Amongst the Ruins** from Je''neu Sancrea'
     it: '**The Essence of Aku''Mai** e **Amongst the Ruins** da Je''neu Sancrea'
+    de: '**The Essence of Aku''Mai** und **Amongst the Ruins** von Je''neu Sancrea'
   - id: ybf004
     k: G
     loc: out
     en: north along the coast to the Zoram Strand, to the sunken temple in the north-west corner of the zone
     it: a nord lungo la costa fino allo Zoram Strand, al tempio sommerso nell'angolo nord-ovest della zona
+    de: 'nördlich die Küste entlang zum Zoram Strand, zum versunkenen Tempel in der Nordwestecke der Zone'
   - id: ybf005
     k: A
     loc: out
     en: '**Allegiance to the Old Gods** from the Damp Note that the Blackfathom Tide Priestesses drop, in the ruins outside the dungeon'
     it: '**Allegiance to the Old Gods** dalla Damp Note che lasciano le Blackfathom Tide Priestess, nelle rovine fuori dal dungeon'
+    de: '**Allegiance to the Old Gods** von der Damp Note, die die Blackfathom Tide Priestesses droppen, in den Ruinen vor dem Dungeon'
   - id: ybf006
     k: T
     loc: out
     en: '**Allegiance to the Old Gods** to Je''neu Sancrea @(11.6,34.3|Ashenvale): a short ride back south'
     it: '**Allegiance to the Old Gods** a Je''neu Sancrea @(11.6,34.3|Ashenvale): una breve cavalcata indietro verso sud'
+    de: '**Allegiance to the Old Gods** bei Je''neu Sancrea abgeben @(11.6,34.3|Ashenvale): ein kurzer Ritt zurück nach Süden'
   - id: ybf007
     k: A
     loc: out
     en: the next **Allegiance to the Old Gods** from Je'neu Sancrea, then ride back to the temple
     it: la successiva **Allegiance to the Old Gods** da Je'neu Sancrea, poi torna al tempio
-- title: {en: 2 · Inside, it: 2 · Dentro}
+    de: 'das nächste **Allegiance to the Old Gods** von Je''neu Sancrea, dann reite zurück zum Tempel'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
   steps:
   - id: ybf008
     k: D
     loc: in
     en: '**The Essence of Aku''Mai**: 20 Sapphires of Aku''Mai, the blue crystals on the walls of the first tunnels'
     it: '**The Essence of Aku''Mai**: 20 Sapphire of Aku''Mai, i cristalli blu sulle pareti dei primi tunnel'
+    de: '**The Essence of Aku''Mai**: 20 Sapphires of Aku''Mai, die blauen Kristalle an den Wänden der ersten Tunnel'
   - id: ybf009
     k: A
     loc: in
     en: '**Blackfathom Villainy** from Argent Guard Thaelrid, in an alcove of the room where you fight Ghamoo-ra'
     it: '**Blackfathom Villainy** dall''Argent Guard Thaelrid, in una nicchia della stanza dove combatti Ghamoo-ra'
+    de: '**Blackfathom Villainy** von Argent Guard Thaelrid, in einer Nische des Raums, in dem du Ghamoo-ra bekämpfst'
   - id: ybf010
     k: D
     loc: in
     en: '**Amongst the Ruins**: swim down to the Fathom Stone, in the water of the Twilight''s Hammer area, and take the Fathom Core. This calls Baron Aquanis: kill him, then each player takes their own core.'
     it: '**Amongst the Ruins**: nuota fino alla Fathom Stone, nell''acqua della zona del Twilight''s Hammer, e prendi il Fathom Core. Questo evoca il Baron Aquanis: uccidilo, poi ogni giocatore prende il suo nucleo.'
+    de: '**Amongst the Ruins**: Schwimm hinunter zum Fathom Stone, im Wasser des Twilight''s Hammer-Bereichs, und nimm den Fathom Core. Das ruft Baron Aquanis: Töte ihn, dann nimmt jeder Spieler seinen eigenen Core.'
   - id: ybf011
     k: A
     loc: in
     en: '**Baron Aquanis** from the Strange Water Globe he drops'
     it: '**Baron Aquanis** dallo Strange Water Globe che lascia'
+    de: '**Baron Aquanis** vom Strange Water Globe, den er droppt'
   - id: ybf012
     k: D
     loc: in
     en: '**Allegiance to the Old Gods**: kill Lorgus Jett, in a side tunnel just after Gelihast'
     it: '**Allegiance to the Old Gods**: uccidi Lorgus Jett, in un tunnel laterale subito dopo Gelihast'
+    de: '**Allegiance to the Old Gods**: Töte Lorgus Jett, in einem Seitentunnel direkt nach Gelihast'
   - id: ybf013
     k: D
     loc: in
     en: '**Blackfathom Villainy**: the Head of Kelris, from Twilight Lord Kelris'
     it: '**Blackfathom Villainy**: la Head of Kelris, dal Twilight Lord Kelris'
-- title: {en: 3 · After the run, it: 3 · Dopo la run}
+    de: '**Blackfathom Villainy**: der Head of Kelris, von Twilight Lord Kelris'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
   steps:
   - id: ybf014
     k: G
     loc: out
     en: back south along the coast to Zoram'gar Outpost
     it: torna a sud lungo la costa fino a Zoram'gar Outpost
+    de: 'zurück nach Süden die Küste entlang zum Zoram''gar Outpost'
   - id: ybf015
     k: T
     loc: out
     en: '**The Essence of Aku''Mai**, **Allegiance to the Old Gods**, **Amongst the Ruins** and **Baron Aquanis** to Je''neu Sancrea @(11.6,34.3|Ashenvale)'
     it: '**The Essence of Aku''Mai**, **Allegiance to the Old Gods**, **Amongst the Ruins** e **Baron Aquanis** a Je''neu Sancrea @(11.6,34.3|Ashenvale)'
+    de: '**The Essence of Aku''Mai**, **Allegiance to the Old Gods**, **Amongst the Ruins** und **Baron Aquanis** bei Je''neu Sancrea abgeben @(11.6,34.3|Ashenvale)'
   - id: ybf016
     k: T
     loc: out
     en: '**Blackfathom Villainy** to Bashana Runetotem, on Elder Rise @(71.1,34.2|Thunder Bluff), on your next visit to Thunder Bluff'
     it: '**Blackfathom Villainy** a Bashana Runetotem, su Elder Rise @(71.1,34.2|Thunder Bluff), alla prossima visita a Thunder Bluff'
+    de: '**Blackfathom Villainy** bei Bashana Runetotem abgeben, auf Elder Rise @(71.1,34.2|Thunder Bluff), bei deinem nächsten Besuch in Thunder Bluff'

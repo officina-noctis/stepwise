@@ -9,118 +9,142 @@ sections:
 - title:
     en: '1 · The key: Seal of Ascension (57+)'
     it: '1 · La chiave: Seal of Ascension (57+)'
+    de: '1 · Der Schlüssel: Seal of Ascension (57+)'
     _flow: false
   steps:
   - k: N
     en: 'One Seal of Ascension opens the door for the whole group. The first part of the chain is in the Lower Blackrock Spire guide.'
     it: 'Una Seal of Ascension apre la porta a tutto il gruppo. La prima parte della catena è nella guida di Lower Blackrock Spire.'
+    de: 'Ein Seal of Ascension öffnet die Tür für die ganze Gruppe. Der erste Teil der Questreihe steht im Guide für Lower Blackrock Spire.'
   - id: yub001
     k: G
     loc: out
     en: 'fly to Brackenwall Village and ride south to the Wyrmbog'
     it: 'vola a Brackenwall Village e cavalca a sud fino al Wyrmbog'
+    de: 'flieg nach Brackenwall Village und reite südlich zum Wyrmbog'
   - id: yub002
     k: D
     loc: out
     en: '**Seal of Ascension**: in Emberstrife''s Den, beat Emberstrife (elite) down to low health, then use the Unforged Seal of Ascension on him @(56.7,87.7|Dustwallow Marsh)'
     it: '**Seal of Ascension**: nella tana di Emberstrife, porta Emberstrife (elite) a poca vita, poi usa su di lui l''Unforged Seal of Ascension @(56.7,87.7|Dustwallow Marsh)'
+    de: '**Seal of Ascension**: Prügel in Emberstrife''s Den Emberstrife (Elite) auf wenig Gesundheit, dann benutze das Unforged Seal of Ascension an ihm @(56.7,87.7|Dustwallow Marsh)'
 - title:
     en: '2 · Before the run (57+)'
     it: '2 · Prima della run (57+)'
+    de: '2 · Vor dem Run (57+)'
   steps:
   - id: yub003
     k: A
     loc: out
     en: '**Return to Tinkee** from Felnok Steelspring, in Everlook, after Chillwind Horns @(61.6,38.6|Winterspring)'
     it: '**Return to Tinkee** da Felnok Steelspring, a Everlook, dopo Chillwind Horns @(61.6,38.6|Winterspring)'
+    de: '**Return to Tinkee** von Felnok Steelspring, in Everlook, nach Chillwind Horns @(61.6,38.6|Winterspring)'
   - id: yub004
     k: A
     loc: out
     en: '**Lorax''s Tale** from Lorax, in a small shrine in Frost Gorge, in the south-east @(63.8,73.8|Winterspring)'
     it: '**Lorax''s Tale** da Lorax, in un piccolo tempio nella Frost Gorge, a sud-est @(63.8,73.8|Winterspring)'
+    de: '**Lorax''s Tale** von Lorax, in einem kleinen Schrein in Frost Gorge, im Südosten @(63.8,73.8|Winterspring)'
   - id: yub005
     k: T
     loc: out
     en: '**Lorax''s Tale** to Lorax, once he has told it'
     it: '**Lorax''s Tale** a Lorax, quando l''ha raccontata'
+    de: '**Lorax''s Tale** bei Lorax abgeben, sobald er sie erzählt hat'
   - id: yub006
     k: A
     loc: out
     en: '**The Demon Forge** from Lorax'
     it: '**The Demon Forge** da Lorax'
+    de: '**The Demon Forge** von Lorax'
   - id: yub007
     k: G
     loc: out
     en: 'fly from Everlook to Orgrimmar'
     it: 'vola da Everlook a Orgrimmar'
+    de: 'flieg von Everlook nach Orgrimmar'
   - id: yub008
     k: D
     loc: out
     en: '**Eitrigg''s Wisdom**: talk to Eitrigg, in Grommash Hold @(34.3,39.4|Orgrimmar)'
     it: '**Eitrigg''s Wisdom**: parla con Eitrigg, nel Grommash Hold @(34.3,39.4|Orgrimmar)'
+    de: '**Eitrigg''s Wisdom**: Sprich mit Eitrigg, in Grommash Hold @(34.3,39.4|Orgrimmar)'
   - id: yub009
     k: T
     loc: out
     en: '**Eitrigg''s Wisdom** to Thrall @(31.7,37.8|Orgrimmar)'
     it: '**Eitrigg''s Wisdom** a Thrall @(31.7,37.8|Orgrimmar)'
+    de: '**Eitrigg''s Wisdom** bei Thrall abgeben @(31.7,37.8|Orgrimmar)'
   - id: yub010
     k: A
     loc: out
     en: '**For The Horde!** from Thrall'
     it: '**For The Horde!** da Thrall'
+    de: '**For The Horde!** von Thrall'
   - id: yub011
     k: G
     loc: out
     en: 'take the zeppelin to the Undercity'
     it: 'prendi lo zeppelin per Undercity'
+    de: 'nimm den Zeppelin zur Undercity'
   - id: yub012
     k: A
     loc: out
     en: '**Vivian Lagrave and the Darkstone Tablet** from Apothecary Zinge, in the Apothecarium @(50.1,68.0|Undercity)'
     it: '**Vivian Lagrave and the Darkstone Tablet** dall''Apothecary Zinge, nell''Apothecarium @(50.1,68.0|Undercity)'
+    de: '**Vivian Lagrave and the Darkstone Tablet** von Apothecary Zinge, im Apothecarium @(50.1,68.0|Undercity)'
   - id: yub013
     k: G
     loc: out
     en: 'fly from the Undercity to Kargath'
     it: 'vola da Undercity a Kargath'
+    de: 'flieg von der Undercity nach Kargath'
   - id: yub014
     k: T
     loc: out
     en: '**Vivian Lagrave and the Darkstone Tablet** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     it: '**Vivian Lagrave and the Darkstone Tablet** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    de: '**Vivian Lagrave and the Darkstone Tablet** bei Shadowmage Vivian Lagrave abgeben @(2.9,47.8|Badlands)'
   - id: yub015
     k: A
     loc: out
     en: '**The Darkstone Tablet** from Shadowmage Vivian Lagrave'
     it: '**The Darkstone Tablet** dalla Shadowmage Vivian Lagrave'
+    de: '**The Darkstone Tablet** von Shadowmage Vivian Lagrave'
   - id: yub016
     k: G
     loc: out
     en: 'fly from Kargath to Flame Crest'
     it: 'vola da Kargath a Flame Crest'
+    de: 'flieg von Kargath nach Flame Crest'
   - id: yub017
     k: T
     loc: out
     en: '**Return to Tinkee** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Return to Tinkee** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
+    de: '**Return to Tinkee** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
   - id: yub018
     k: A
     loc: out
     en: '**Egg Freezing** from Tinkee Steamboil'
     it: '**Egg Freezing** da Tinkee Steamboil'
+    de: '**Egg Freezing** von Tinkee Steamboil'
   - id: yub019
     k: G
     loc: out
     en: 'west into Blackrock Mountain and up to Blackrock Spire'
     it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire'
+    de: 'westlich in den Blackrock Mountain und hoch zur Blackrock Spire'
   - id: yub020
     k: A
     loc: out
     en: '**Blackhand''s Command**: kill the Scarshield Quartermaster by the spire''s entrance and right-click the letter he drops'
     it: '**Blackhand''s Command**: uccidi lo Scarshield Quartermaster vicino all''ingresso dello spire e clicca col destro la lettera che lascia'
+    de: '**Blackhand''s Command**: Töte den Scarshield Quartermaster am Eingang der Spire und klick mit Rechtsklick den Brief an, den er droppt'
 - title:
     en: '3 · Duke Hydraxis''s chain (56+)'
     it: '3 · La catena del Duke Hydraxis (56+)'
+    de: '3 · Duke Hydraxis'' Questreihe (56+)'
     _flow: false
   steps:
   - id: yub021
@@ -128,29 +152,35 @@ sections:
     loc: out
     en: '**Poisoned Water** and **Stormers and Rumblers** from Duke Hydraxis, on the island off south-east Azshara @(79.3,73.7|Azshara)'
     it: '**Poisoned Water** e **Stormers and Rumblers** dal Duke Hydraxis, sull''isola al largo di Azshara sud-est @(79.3,73.7|Azshara)'
+    de: '**Poisoned Water** und **Stormers and Rumblers** von Duke Hydraxis, auf der Insel vor dem Südosten von Azshara @(79.3,73.7|Azshara)'
   - id: yub022
     k: D
     loc: out
     en: '**Poisoned Water**: use the Aspect of Neptulon on the Plague Ravagers and Blighted Surges by the lake south-west of Light''s Hope Chapel, then kill them: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
     it: '**Poisoned Water**: usa l''Aspect of Neptulon sui Plague Ravager e Blighted Surge vicino al lago a sud-ovest della Light''s Hope Chapel, poi uccidili: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
+    de: '**Poisoned Water**: Benutze den Aspect of Neptulon an den Plague Ravagers und Blighted Surges am See südwestlich von Light''s Hope Chapel, dann töte sie: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
   - id: yub023
     k: D
     loc: out
     en: '**Stormers and Rumblers**: 15 Dust Stormers and 15 Desert Rumblers in the Crystal Vale, north-west Silithus @(21.6,18.0|Silithus)'
     it: '**Stormers and Rumblers**: 15 Dust Stormer e 15 Desert Rumbler nella Crystal Vale, a nord-ovest di Silithus @(21.6,18.0|Silithus)'
+    de: '**Stormers and Rumblers**: 15 Dust Stormers und 15 Desert Rumblers im Crystal Vale, im Nordwesten von Silithus @(21.6,18.0|Silithus)'
   - id: yub024
     k: T
     loc: out
     en: '**Poisoned Water** and **Stormers and Rumblers** to Duke Hydraxis @(79.3,73.7|Azshara)'
     it: '**Poisoned Water** e **Stormers and Rumblers** al Duke Hydraxis @(79.3,73.7|Azshara)'
+    de: '**Poisoned Water** und **Stormers and Rumblers** bei Duke Hydraxis abgeben @(79.3,73.7|Azshara)'
   - id: yub025
     k: A
     loc: out
     en: '**Eye of the Emberseer** from Duke Hydraxis'
     it: '**Eye of the Emberseer** dal Duke Hydraxis'
+    de: '**Eye of the Emberseer** von Duke Hydraxis'
 - title:
     en: '4 · Rexxar''s chain, after For The Horde! (with a group)'
     it: '4 · La catena di Rexxar, dopo For The Horde! (con un gruppo)'
+    de: '4 · Rexxars Questreihe, nach For The Horde! (mit Gruppe)'
     _flow: false
   steps:
   - id: yub026
@@ -158,263 +188,317 @@ sections:
     loc: out
     en: '**What the Wind Carries** from Thrall @(31.7,37.8|Orgrimmar)'
     it: '**What the Wind Carries** da Thrall @(31.7,37.8|Orgrimmar)'
+    de: '**What the Wind Carries** von Thrall @(31.7,37.8|Orgrimmar)'
   - id: yub027
     k: T
     loc: out
     en: '**What the Wind Carries** to Thrall: listen to his story'
     it: '**What the Wind Carries** a Thrall: ascolta il suo racconto'
+    de: '**What the Wind Carries** bei Thrall abgeben: Hör seine Geschichte an'
   - id: yub028
     k: A
     loc: out
     en: '**The Champion of the Horde** from Thrall'
     it: '**The Champion of the Horde** da Thrall'
+    de: '**The Champion of the Horde** von Thrall'
   - id: yub029
     k: T
     loc: out
     en: '**The Champion of the Horde** to Rexxar, who walks the main road of Desolace between Stonetalon and Feralas @(54.0,2.0|Desolace)'
     it: '**The Champion of the Horde** a Rexxar, che percorre la strada principale di Desolace tra Stonetalon e Feralas @(54.0,2.0|Desolace)'
+    de: '**The Champion of the Horde** bei Rexxar abgeben, der auf der Hauptstraße von Desolace zwischen Stonetalon und Feralas wandert @(54.0,2.0|Desolace)'
   - id: yub030
     k: A
     loc: out
     en: '**The Testament of Rexxar** from Rexxar'
     it: '**The Testament of Rexxar** da Rexxar'
+    de: '**The Testament of Rexxar** von Rexxar'
   - id: yub031
     k: T
     loc: out
     en: '**The Testament of Rexxar** to Myranda the Hag @(50.8,77.9|Western Plaguelands)'
     it: '**The Testament of Rexxar** a Myranda the Hag @(50.8,77.9|Western Plaguelands)'
+    de: '**The Testament of Rexxar** bei Myranda the Hag abgeben @(50.8,77.9|Western Plaguelands)'
   - id: yub032
     k: A
     loc: out
     en: '**Oculus Illusions** from Myranda the Hag: its eyes come from the dragonspawn inside'
     it: '**Oculus Illusions** da Myranda the Hag: gli occhi vengono dai dragonspawn dentro'
+    de: '**Oculus Illusions** von Myranda the Hag: Die Augen kommen von den Dragonspawn drinnen'
   - id: yub033
     k: T
     loc: out
     en: '**Oculus Illusions** to Myranda the Hag, after the run'
     it: '**Oculus Illusions** a Myranda the Hag, dopo la run'
+    de: '**Oculus Illusions** bei Myranda the Hag abgeben, nach dem Run'
   - id: yub034
     k: A
     loc: out
     en: '**Emberstrife** from Myranda the Hag'
     it: '**Emberstrife** da Myranda the Hag'
+    de: '**Emberstrife** von Myranda the Hag'
   - id: yub035
     k: T
     loc: out
     en: '**Emberstrife** to Emberstrife: put on the Amulet of Draconic Subversion in his den and talk to him @(56.7,87.7|Dustwallow Marsh)'
     it: '**Emberstrife** a Emberstrife: indossa l''Amulet of Draconic Subversion nella sua tana e parlagli @(56.7,87.7|Dustwallow Marsh)'
+    de: '**Emberstrife** bei Emberstrife abgeben: Leg in seinem Bau das Amulet of Draconic Subversion an und sprich mit ihm @(56.7,87.7|Dustwallow Marsh)'
   - id: yub036
     k: A
     loc: out
     en: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** and **The Test of Skulls, Somnus** from Emberstrife'
     it: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** e **The Test of Skulls, Somnus** da Emberstrife'
+    de: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** und **The Test of Skulls, Somnus** von Emberstrife'
   - id: yub037
     k: D
     loc: out
     en: '**The Test of Skulls, Chronalis**: kill Chronalis (elite), outside the Caverns of Time @(64.2,48.5|Tanaris)'
     it: '**The Test of Skulls, Chronalis**: uccidi Chronalis (elite), fuori dalle Caverns of Time @(64.2,48.5|Tanaris)'
+    de: '**The Test of Skulls, Chronalis**: Töte Chronalis (Elite), vor den Caverns of Time @(64.2,48.5|Tanaris)'
   - id: yub038
     k: D
     loc: out
     en: '**The Test of Skulls, Scryer**: kill Scryer (elite), in the Mazthoril caves @(52.7,55.9|Winterspring)'
     it: '**The Test of Skulls, Scryer**: uccidi Scryer (elite), nelle grotte di Mazthoril @(52.7,55.9|Winterspring)'
+    de: '**The Test of Skulls, Scryer**: Töte Scryer (Elite), in den Mazthoril-Höhlen @(52.7,55.9|Winterspring)'
   - id: yub039
     k: D
     loc: out
     en: '**The Test of Skulls, Somnus**: kill Somnus (elite), in the east of the swamp @(76.0,66.6|Swamp of Sorrows)'
     it: '**The Test of Skulls, Somnus**: uccidi Somnus (elite), nell''est della palude @(76.0,66.6|Swamp of Sorrows)'
+    de: '**The Test of Skulls, Somnus**: Töte Somnus (Elite), im Osten des Sumpfes @(76.0,66.6|Swamp of Sorrows)'
   - id: yub040
     k: T
     loc: out
     en: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** and **The Test of Skulls, Somnus** to Emberstrife @(56.7,87.7|Dustwallow Marsh)'
     it: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** e **The Test of Skulls, Somnus** a Emberstrife @(56.7,87.7|Dustwallow Marsh)'
+    de: '**The Test of Skulls, Chronalis**, **The Test of Skulls, Scryer** und **The Test of Skulls, Somnus** bei Emberstrife abgeben @(56.7,87.7|Dustwallow Marsh)'
   - id: yub041
     k: A
     loc: out
     en: '**The Test of Skulls, Axtroz** from Emberstrife'
     it: '**The Test of Skulls, Axtroz** da Emberstrife'
+    de: '**The Test of Skulls, Axtroz** von Emberstrife'
   - id: yub042
     k: D
     loc: out
     en: '**The Test of Skulls, Axtroz**: kill Axtroz (elite), on the road to Grim Batol @(81.8,48.2|Wetlands)'
     it: '**The Test of Skulls, Axtroz**: uccidi Axtroz (elite), sulla strada per Grim Batol @(81.8,48.2|Wetlands)'
+    de: '**The Test of Skulls, Axtroz**: Töte Axtroz (Elite), an der Straße nach Grim Batol @(81.8,48.2|Wetlands)'
   - id: yub043
     k: T
     loc: out
     en: '**The Test of Skulls, Axtroz** to Emberstrife @(56.7,87.7|Dustwallow Marsh)'
     it: '**The Test of Skulls, Axtroz** a Emberstrife @(56.7,87.7|Dustwallow Marsh)'
+    de: '**The Test of Skulls, Axtroz** bei Emberstrife abgeben @(56.7,87.7|Dustwallow Marsh)'
   - id: yub044
     k: A
     loc: out
     en: '**Ascension...** from Emberstrife'
     it: '**Ascension...** da Emberstrife'
+    de: '**Ascension...** von Emberstrife'
   - id: yub045
     k: T
     loc: out
     en: '**Ascension...** to Rexxar, on the road of Desolace @(54.0,2.0|Desolace)'
     it: '**Ascension...** a Rexxar, sulla strada di Desolace @(54.0,2.0|Desolace)'
+    de: '**Ascension...** bei Rexxar abgeben, auf der Straße von Desolace @(54.0,2.0|Desolace)'
   - id: yub046
     k: A
     loc: out
     en: '**Blood of the Black Dragon Champion** from Rexxar'
     it: '**Blood of the Black Dragon Champion** da Rexxar'
+    de: '**Blood of the Black Dragon Champion** von Rexxar'
 - title:
     en: '5 · Inside'
     it: '5 · Dentro'
+    de: '5 · Drinnen'
   steps:
   - id: yub047
     k: T
     loc: in
     en: '**Seal of Ascension** to Vaelan, near the start of Lower Blackrock Spire: you get the Seal of Ascension, the key to the upper door'
     it: '**Seal of Ascension** a Vaelan, vicino all''inizio di Lower Blackrock Spire: ricevi la Seal of Ascension, la chiave della porta superiore'
+    de: '**Seal of Ascension** bei Vaelan abgeben, nahe dem Anfang von Lower Blackrock Spire: Du bekommst das Seal of Ascension, den Schlüssel zur oberen Tür'
   - id: yub048
     k: D
     loc: in
     en: '**Eye of the Emberseer**: kill Pyroguard Emberseer, in the Hall of Binding past the door, for the Eye of the Emberseer'
     it: '**Eye of the Emberseer**: uccidi Pyroguard Emberseer, nella Hall of Binding oltre la porta, per l''Eye of the Emberseer'
+    de: '**Eye of the Emberseer**: Töte Pyroguard Emberseer, in der Hall of Binding hinter der Tür, für das Eye of the Emberseer'
   - id: yub049
     k: D
     loc: in
     en: '**Egg Freezing**: in the Rookery, use the Eggscilloscope Prototype on a Rookery Egg. Stay back: the eggs hatch when you walk close.'
     it: '**Egg Freezing**: nella Rookery, usa l''Eggscilloscope Prototype su un Rookery Egg. Resta indietro: le uova si schiudono se ti avvicini.'
+    de: '**Egg Freezing**: Benutze in der Rookery den Eggscilloscope Prototype an einem Rookery Egg. Halte Abstand: Die Eier schlüpfen, wenn du nah herangehst.'
   - id: yub050
     k: D
     loc: in
     en: '**The Darkstone Tablet**: the tablet leans against a fallen pillar in the Rookery'
     it: '**The Darkstone Tablet**: la tavoletta è appoggiata a un pilastro caduto nella Rookery'
+    de: '**The Darkstone Tablet**: Die Tafel lehnt an einer umgestürzten Säule in der Rookery'
   - id: yub051
     k: D
     loc: in
     en: '**Oculus Illusions**: 20 Black Dragonspawn Eyes from the Rage Talon dragonspawn'
     it: '**Oculus Illusions**: 20 Black Dragonspawn Eye dai dragonspawn Rage Talon'
+    de: '**Oculus Illusions**: 20 Black Dragonspawn Eyes von den Rage Talon Dragonspawn'
   - id: yub052
     k: D
     loc: in
     en: '**The Demon Forge**: kill Goraluk Anvilcrack, use the Blood Stained Pike on his corpse, and take the Unforged Rune Covered Breastplate in his room'
     it: '**The Demon Forge**: uccidi Goraluk Anvilcrack, usa la Blood Stained Pike sul suo cadavere e prendi l''Unforged Rune Covered Breastplate nella sua stanza'
+    de: '**The Demon Forge**: Töte Goraluk Anvilcrack, benutze die Blood Stained Pike an seiner Leiche und nimm den Unforged Rune Covered Breastplate in seinem Raum'
   - id: yub053
     k: D
     loc: in
     en: '**For The Horde!**: kill Warchief Rend Blackhand in Blackrock Stadium, after Gyth, for his head'
     it: '**For The Horde!**: uccidi il Warchief Rend Blackhand nel Blackrock Stadium, dopo Gyth, per la sua testa'
+    de: '**For The Horde!**: Töte Warchief Rend Blackhand im Blackrock Stadium, nach Gyth, für seinen Kopf'
   - id: yub054
     k: A
     loc: in
     en: '**The Matron Protectorate** from Awbee, a blue whelp lying on a ledge before The Beast''s room'
     it: '**The Matron Protectorate** da Awbee, un cucciolo di drago blu sdraiato su una sporgenza prima della stanza di The Beast'
+    de: '**The Matron Protectorate** von Awbee, einem blauen Welpen, der auf einem Vorsprung vor dem Raum von The Beast liegt'
   - id: yub055
     k: A
     loc: in
     en: '**Pip Quickwit, At Your Service!** from Pip Quickwit: if someone in the group skins The Beast, he comes out of its corpse'
     it: '**Pip Quickwit, At Your Service!** da Pip Quickwit: se qualcuno nel gruppo scuoia The Beast, esce dal suo cadavere'
+    de: '**Pip Quickwit, At Your Service!** von Pip Quickwit: Wenn jemand in der Gruppe The Beast häutet, kommt er aus dessen Leiche'
   - id: yub056
     k: D
     loc: in
     en: '**Blood of the Black Dragon Champion**: kill General Drakkisath, at the end, for his blood'
     it: '**Blood of the Black Dragon Champion**: uccidi il General Drakkisath, alla fine, per il suo sangue'
+    de: '**Blood of the Black Dragon Champion**: Töte General Drakkisath, am Ende, für sein Blut'
   - id: yub057
     k: T
     loc: in
     en: '**Blackhand''s Command** at Drakkisath''s Brand, behind General Drakkisath'
     it: '**Blackhand''s Command** al Drakkisath''s Brand, dietro il General Drakkisath'
+    de: '**Blackhand''s Command** am Drakkisath''s Brand, hinter General Drakkisath'
 - title:
     en: '6 · After the run'
     it: '6 · Dopo la run'
+    de: '6 · Nach dem Run'
   steps:
   - id: yub058
     k: T
     loc: out
     en: '**Egg Freezing** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Egg Freezing** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
+    de: '**Egg Freezing** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
   - id: yub059
     k: A
     loc: out
     en: '**Egg Collection** from Tinkee Steamboil, for the next run'
     it: '**Egg Collection** da Tinkee Steamboil, per la prossima run'
+    de: '**Egg Collection** von Tinkee Steamboil, für den nächsten Run'
   - id: yub060
     k: G
     loc: out
     en: 'fly from Flame Crest to Kargath'
     it: 'vola da Flame Crest a Kargath'
+    de: 'flieg von Flame Crest nach Kargath'
   - id: yub061
     k: T
     loc: out
     en: '**The Darkstone Tablet** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     it: '**The Darkstone Tablet** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    de: '**The Darkstone Tablet** bei Shadowmage Vivian Lagrave abgeben @(2.9,47.8|Badlands)'
   - id: yub062
     k: T
     loc: out
     en: '**For The Horde!** to Thrall, on your next visit to Orgrimmar @(31.7,37.8|Orgrimmar)'
     it: '**For The Horde!** a Thrall, alla prossima visita a Orgrimmar @(31.7,37.8|Orgrimmar)'
+    de: '**For The Horde!** bei Thrall abgeben, bei deinem nächsten Besuch in Orgrimmar @(31.7,37.8|Orgrimmar)'
   - id: yub063
     k: T
     loc: out
     en: '**Blood of the Black Dragon Champion** to Rexxar, on the road of Desolace @(54.0,2.0|Desolace)'
     it: '**Blood of the Black Dragon Champion** a Rexxar, sulla strada di Desolace @(54.0,2.0|Desolace)'
+    de: '**Blood of the Black Dragon Champion** bei Rexxar abgeben, auf der Straße von Desolace @(54.0,2.0|Desolace)'
   - id: yub064
     k: T
     loc: out
     en: '**Eye of the Emberseer** to Duke Hydraxis @(79.3,73.7|Azshara)'
     it: '**Eye of the Emberseer** al Duke Hydraxis @(79.3,73.7|Azshara)'
+    de: '**Eye of the Emberseer** bei Duke Hydraxis abgeben @(79.3,73.7|Azshara)'
   - id: yub065
     k: T
     loc: out
     en: '**The Demon Forge** to Lorax, on your next visit to Winterspring @(63.8,73.8|Winterspring)'
     it: '**The Demon Forge** a Lorax, alla prossima visita a Winterspring @(63.8,73.8|Winterspring)'
+    de: '**The Demon Forge** bei Lorax abgeben, bei deinem nächsten Besuch in Winterspring @(63.8,73.8|Winterspring)'
   - id: yub066
     k: T
     loc: out
     en: '**Pip Quickwit, At Your Service!** to Malyfous Darkhammer, in Everlook @(61.0,38.8|Winterspring)'
     it: '**Pip Quickwit, At Your Service!** a Malyfous Darkhammer, a Everlook @(61.0,38.8|Winterspring)'
+    de: '**Pip Quickwit, At Your Service!** bei Malyfous Darkhammer abgeben, in Everlook @(61.0,38.8|Winterspring)'
   - id: yub067
     k: T
     loc: out
     en: '**The Matron Protectorate** to Haleh, at the top of Mazthoril: the portal rune at the back of the cave takes you up @(54.5,51.2|Winterspring)'
     it: '**The Matron Protectorate** a Haleh, in cima a Mazthoril: la runa a portale in fondo alla grotta ti porta su @(54.5,51.2|Winterspring)'
+    de: '**The Matron Protectorate** bei Haleh abgeben, oben auf dem Mazthoril: Die Portalrune hinten in der Höhle bringt dich hinauf @(54.5,51.2|Winterspring)'
   - id: yub068
     k: A
     loc: out
     en: '**Wrath of the Blue Flight** from Haleh'
     it: '**Wrath of the Blue Flight** da Haleh'
+    de: '**Wrath of the Blue Flight** von Haleh'
   - id: yub069
     k: T
     loc: out
     en: '**Wrath of the Blue Flight** to Haleh, once she has spoken'
     it: '**Wrath of the Blue Flight** a Haleh, quando ha finito di parlare'
+    de: '**Wrath of the Blue Flight** bei Haleh abgeben, sobald sie gesprochen hat'
   - id: yub070
     k: A
     loc: out
     en: 'the next **Wrath of the Blue Flight** from Haleh'
     it: 'la **Wrath of the Blue Flight** successiva da Haleh'
+    de: 'das nächste **Wrath of the Blue Flight** von Haleh'
   - id: yub071
     k: T
     loc: out
     en: '**Wrath of the Blue Flight** to Jeziba, in Andorhal @(39.4,66.8|Western Plaguelands)'
     it: '**Wrath of the Blue Flight** a Jeziba, ad Andorhal @(39.4,66.8|Western Plaguelands)'
+    de: '**Wrath of the Blue Flight** bei Jeziba abgeben, in Andorhal @(39.4,66.8|Western Plaguelands)'
   - k: N
     en: 'Jeziba''s Catalogue of the Wayward leads to armor recipes that need raid materials: stop here.'
     it: 'Il Catalogue of the Wayward di Jeziba porta a ricette di armature che richiedono materiali da raid: fermati qui.'
+    de: 'Jezibas Catalogue of the Wayward führt zu Rüstungsrezepten, die Raid-Materialien brauchen: Hör hier auf.'
 - title:
     en: '7 · Second run: Egg Collection'
     it: '7 · Seconda run: Egg Collection'
+    de: '7 · Zweiter Run: Egg Collection'
   steps:
   - id: yub072
     k: D
     loc: in
     en: '**Egg Collection**: 8 Collected Dragon Eggs, using the Collectronic Module on the eggs of the Rookery'
     it: '**Egg Collection**: 8 Collected Dragon Egg, usando il Collectronic Module sulle uova della Rookery'
+    de: '**Egg Collection**: 8 Collected Dragon Eggs, mit dem Collectronic Module an den Eiern der Rookery'
   - id: yub073
     k: T
     loc: out
     en: '**Egg Collection** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Egg Collection** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
+    de: '**Egg Collection** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
   - id: yub074
     k: A
     loc: out
     en: '**Leonid Barthalomew** from Tinkee Steamboil'
     it: '**Leonid Barthalomew** da Tinkee Steamboil'
+    de: '**Leonid Barthalomew** von Tinkee Steamboil'
   - id: yub075
     k: T
     loc: out
     en: '**Leonid Barthalomew** to Leonid Barthalomew the Revered, at Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'
     it: '**Leonid Barthalomew** a Leonid Barthalomew the Revered, alla Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'
+    de: '**Leonid Barthalomew** bei Leonid Barthalomew the Revered abgeben, in Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'

@@ -6,1111 +6,1349 @@ zone: The Barrens
 levels: 12–18
 provisional: true
 sections:
-- title: {en: 1 · Far Watch Post and Dreadmist Peak (12), it: 1 · Far Watch Post e Dreadmist Peak (12)}
+- title: {en: 1 · Far Watch Post and Dreadmist Peak (12), it: 1 · Far Watch Post e Dreadmist Peak (12), de: '1 · Far Watch Post und Dreadmist Peak (12)'}
   steps:
   - id: cx001
     k: G
     race: [undead]
     en: 'off the zeppelin, into Orgrimmar through the main gate'
     it: 'scendi dallo zeppelin ed entra a Orgrimmar dal cancello principale'
+    de: 'vom Zeppelin runter, durch das Haupttor nach Orgrimmar'
   - id: cx002
     k: D
     race: [undead]
     en: 'learn the Orgrimmar flight path from Doras, on top of the tower @(45.1,63.9|Orgrimmar)'
     it: 'impara il flight path di Orgrimmar da Doras, in cima alla torre @(45.1,63.9|Orgrimmar)'
+    de: 'lern den Flugpunkt Orgrimmar bei Doras, oben auf dem Turm @(45.1,63.9|Orgrimmar)'
   - id: cx003
     k: G
     race: [undead]
     en: 'out through the main gate, west over the bridge into the Barrens, then south-west along the road to the Crossroads @(52.2,31.0)'
     it: 'esci dal cancello principale, a ovest oltre il ponte nelle Barrens, poi a sud-ovest lungo la strada fino alle Crossroads @(52.2,31.0)'
+    de: 'raus durch das Haupttor, westlich über die Brücke in die Barrens, dann südwestlich die Straße entlang zum Crossroads @(52.2,31.0)'
   - id: cx004
     k: T
     race: [orc, troll]
     en: '**Conscript of the Horde** to Kargal Battlescar, at Far Watch Post @(62.3,19.4)'
     it: '**Conscript of the Horde** a Kargal Battlescar, a Far Watch Post @(62.3,19.4)'
+    de: '**Conscript of the Horde** bei Kargal Battlescar abgeben, am Far Watch Post @(62.3,19.4)'
   - id: cx005
     k: A
     race: [orc, troll]
     en: '**Crossroads Conscription** from Kargal Battlescar'
     it: '**Crossroads Conscription** da Kargal Battlescar'
+    de: '**Crossroads Conscription** von Kargal Battlescar'
   - id: cx006
     k: T
     race: [orc, troll]
     en: '**Ak''Zeloth** to Ak''Zeloth, just south of the post @(62.3,20.1)'
     it: '**Ak''Zeloth** ad Ak''Zeloth, appena a sud dell''avamposto @(62.3,20.1)'
+    de: '**Ak''Zeloth** bei Ak''Zeloth abgeben, gleich südlich des Postens @(62.3,20.1)'
   - id: cx007
     k: A
     race: [orc, troll]
     en: '**The Demon Seed** from Ak''Zeloth'
     it: '**The Demon Seed** da Ak''Zeloth'
+    de: '**The Demon Seed** von Ak''Zeloth'
   - id: cx008
     k: A
     race: [orc, troll]
     en: '**Flawed Power Stone** from the stones beside Ak''Zeloth @(62.3,20.0)'
     it: '**Flawed Power Stone** dalle pietre accanto ad Ak''Zeloth @(62.3,20.0)'
+    de: '**Flawed Power Stone** von den Steinen neben Ak''Zeloth @(62.3,20.0)'
   - id: cx009
     k: T
     race: [orc, troll]
     en: '**Flawed Power Stone** at the same stones: it gives you the stone for The Demon Seed'
     it: '**Flawed Power Stone** alle stesse pietre: ti dà la pietra per The Demon Seed'
+    de: '**Flawed Power Stone** an denselben Steinen: Er gibt dir den Stein für The Demon Seed'
   - k: N
     race: [orc, troll]
     en: 'The stone lasts 30 minutes: go straight to Dreadmist Peak.'
     it: 'La pietra dura 30 minuti: vai dritto a Dreadmist Peak.'
+    de: 'Der Stein hält 30 Minuten: Geh direkt zum Dreadmist Peak.'
   - id: cx010
     k: D
     race: [orc, troll]
     en: '**The Demon Seed**: destroy the seed at the Altar of Fire, on top of Dreadmist Peak @(48.0,19.1)'
     it: '**The Demon Seed**: distruggi il seme all''Altar of Fire, in cima a Dreadmist Peak @(48.0,19.1)'
+    de: '**The Demon Seed**: Zerstör den Samen am Altar of Fire, oben auf dem Dreadmist Peak @(48.0,19.1)'
   - k: N
     race: [orc, troll]
     en: 'Burning Blades of level 10 to 14 line the trail and the den: pull them one at a time. Rathorian, a level 15 rare, can be on the peak.'
     it: 'Burning Blade di livello 10–14 occupano il sentiero e la grotta: tirali uno alla volta. Sulla cima può esserci Rathorian, un rare di livello 15.'
+    de: 'Burning Blades von Level 10 bis 14 säumen den Pfad und den Bau: Zieh sie einzeln. Rathorian, ein Seltener auf Level 15, kann auf dem Gipfel sein.'
   - id: cx011
     k: G
     race: [orc, troll]
     en: 'down the peak and south to the Crossroads @(52.2,31.0)'
     it: 'scendi dal picco e vai a sud fino alle Crossroads @(52.2,31.0)'
-- title: {en: 2 · The Crossroads (12), it: 2 · Le Crossroads (12)}
+    de: 'den Gipfel hinunter und südlich zum Crossroads @(52.2,31.0)'
+- title: {en: 2 · The Crossroads (12), it: 2 · Le Crossroads (12), de: '2 · Das Crossroads (12)'}
   steps:
   - id: cx012
     k: T
     race: [orc, troll]
     en: '**Crossroads Conscription** to Sergra Darkthorn @(52.2,31.0)'
     it: '**Crossroads Conscription** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**Crossroads Conscription** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx013
     k: T
     class: [hunter]
     race: [tauren]
     en: '**Sergra Darkthorn** to Sergra Darkthorn @(52.2,31.0)'
     it: '**Sergra Darkthorn** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**Sergra Darkthorn** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx014
     k: A
     en: '**Plainstrider Menace** from Sergra Darkthorn'
     it: '**Plainstrider Menace** da Sergra Darkthorn'
+    de: '**Plainstrider Menace** von Sergra Darkthorn'
   - id: cx015
     k: T
     race: [tauren]
     en: '**Journey to the Crossroads** to Thork, on top of the tower @(51.5,30.9)'
     it: '**Journey to the Crossroads** a Thork, in cima alla torre @(51.5,30.9)'
+    de: '**Journey to the Crossroads** bei Thork abgeben, oben auf dem Turm @(51.5,30.9)'
   - id: cx016
     k: A
     en: '**Disrupt the Attacks** and **Supplies for the Crossroads** from Thork @(51.5,30.9)'
     it: '**Disrupt the Attacks** e **Supplies for the Crossroads** da Thork @(51.5,30.9)'
+    de: '**Disrupt the Attacks** und **Supplies for the Crossroads** von Thork @(51.5,30.9)'
   - id: cx017
     k: A
     en: '**Harpy Raiders** from Darsok Swiftdagger, beside him @(51.6,30.9)'
     it: '**Harpy Raiders** da Darsok Swiftdagger, accanto a lui @(51.6,30.9)'
+    de: '**Harpy Raiders** von Darsok Swiftdagger, neben ihm @(51.6,30.9)'
   - id: cx018
     k: A
     en: '**Raptor Thieves** from Gazrog @(51.9,30.3)'
     it: '**Raptor Thieves** da Gazrog @(51.9,30.3)'
+    de: '**Raptor Thieves** von Gazrog @(51.9,30.3)'
   - id: cx019
     k: T
     race: [undead]
     en: '**Sample for Helbrim** to Apothecary Helbrim @(51.4,30.1)'
     it: '**Sample for Helbrim** ad Apothecary Helbrim @(51.4,30.1)'
+    de: '**Sample for Helbrim** bei Apothecary Helbrim abgeben @(51.4,30.1)'
   - id: cx020
     k: A
     en: '**Wharfmaster Dizzywig** and **Fungal Spores** from Apothecary Helbrim @(51.4,30.1)'
     it: '**Wharfmaster Dizzywig** e **Fungal Spores** da Apothecary Helbrim @(51.4,30.1)'
+    de: '**Wharfmaster Dizzywig** und **Fungal Spores** von Apothecary Helbrim @(51.4,30.1)'
   - id: cx021
     k: A
     en: '**The Forgotten Pools** from Tonga Runetotem @(52.3,31.9)'
     it: '**The Forgotten Pools** da Tonga Runetotem @(52.3,31.9)'
+    de: '**The Forgotten Pools** von Tonga Runetotem @(52.3,31.9)'
   - id: cx022
     k: D
     en: 'learn the Crossroads flight path from Devrak @(51.5,30.3)'
     it: 'impara il flight path delle Crossroads da Devrak @(51.5,30.3)'
-- title: {en: 3 · East of the Crossroads (12–14), it: 3 · A est delle Crossroads (12–14)}
+    de: 'lern den Flugpunkt Crossroads bei Devrak @(51.5,30.3)'
+- title: {en: 3 · East of the Crossroads (12–14), it: 3 · A est delle Crossroads (12–14), de: '3 · Östlich vom Crossroads (12–14)'}
   steps:
   - id: cx023
     k: D
     en: '**Plainstrider Menace**: 7 Plainstrider Beaks from the plainstriders north-east of the Crossroads @(51.3,24.3)'
     it: '**Plainstrider Menace**: 7 Plainstrider Beak dai plainstrider a nord-est delle Crossroads @(51.3,24.3)'
+    de: '**Plainstrider Menace**: 7 Plainstrider Beaks von den Plainstriders nordöstlich des Crossroads @(51.3,24.3)'
   - k: N
     en: 'Raptor Thieves as you go: the Sunscale Screechers all around the Crossroads drop Raptor Heads.'
     it: 'Raptor Thieves strada facendo: i Sunscale Screecher tutto intorno alle Crossroads lasciano le Raptor Head.'
+    de: 'Raptor Thieves nebenbei: Die Sunscale Screechers rund um das Crossroads droppen Raptor Heads.'
   - id: cx024
     k: T
     class: [shaman]
     race: [orc, troll]
     en: '**Call of Fire** to Kranal Fiss @(56.0,19.9)'
     it: '**Call of Fire** a Kranal Fiss @(56.0,19.9)'
+    de: '**Call of Fire** bei Kranal Fiss abgeben @(56.0,19.9)'
   - id: cx025
     k: T
     class: [shaman]
     race: [tauren]
     en: '**Call of Fire** to Kranal Fiss @(56.0,19.9)'
     it: '**Call of Fire** a Kranal Fiss @(56.0,19.9)'
+    de: '**Call of Fire** bei Kranal Fiss abgeben @(56.0,19.9)'
   - id: cx026
     k: A
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** from Kranal Fiss'
     it: '**Call of Fire** da Kranal Fiss'
+    de: '**Call of Fire** von Kranal Fiss'
   - id: cx027
     k: G
     class: [shaman]
     race: [orc, troll, tauren]
     en: 'across the Southfury River into Durotar, then south along the river to Telf Joolam @(38.5,59.0|Durotar)'
     it: 'oltre il Southfury River in Durotar, poi a sud lungo il fiume fino a Telf Joolam @(38.5,59.0|Durotar)'
+    de: 'über den Southfury River nach Durotar, dann südlich am Fluss entlang nach Telf Joolam @(38.5,59.0|Durotar)'
   - id: cx028
     k: T
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** to Telf Joolam @(38.5,59.0|Durotar)'
     it: '**Call of Fire** a Telf Joolam @(38.5,59.0|Durotar)'
+    de: '**Call of Fire** bei Telf Joolam abgeben @(38.5,59.0|Durotar)'
   - id: cx029
     k: A
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** from Telf Joolam: the Fire Tar drops from the Razormanes east of the Crossroads'
     it: '**Call of Fire** da Telf Joolam: la Fire Tar cade dai Razormane a est delle Crossroads'
+    de: '**Call of Fire** von Telf Joolam: Der Fire Tar droppt von den Razormanes östlich des Crossroads'
   - id: cx030
     k: D
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire**: a Reagent Pouch, if you don''t have one from Durotar yet, from the Burning Blade Cultists in their camp just south of Drygulch Ravine @(51.9,25.7|Durotar)'
     it: '**Call of Fire**: una Reagent Pouch, se non ne hai già una da Durotar, dai Burning Blade Cultist nel loro accampamento appena a sud di Drygulch Ravine @(51.9,25.7|Durotar)'
+    de: '**Call of Fire**: ein Reagent Pouch, wenn du noch keins aus Durotar hast, von den Burning Blade Cultists in ihrem Lager gleich südlich der Drygulch Ravine @(51.9,25.7|Durotar)'
   - id: cx031
     k: G
     class: [shaman]
     race: [orc, troll, tauren]
     en: 'back over the river to the Razormane camp east of the Crossroads @(55.0,26.4)'
     it: 'torna oltre il fiume fino all''accampamento Razormane a est delle Crossroads @(55.0,26.4)'
+    de: 'zurück über den Fluss zum Razormane-Lager östlich des Crossroads @(55.0,26.4)'
   - id: cx032
     k: D
     en: '**Disrupt the Attacks**: 8 Razormane Water Seekers, 8 Thornweavers and 3 Hunters, at the Razormane camp @(55.0,26.4)'
     it: '**Disrupt the Attacks**: 8 Razormane Water Seeker, 8 Thornweaver e 3 Hunter, all''accampamento Razormane @(55.0,26.4)'
+    de: '**Disrupt the Attacks**: 8 Razormane Water Seekers, 8 Thornweavers und 3 Hunters, im Razormane-Lager @(55.0,26.4)'
   - id: cx033
     k: D
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire**: Fire Tar from the same Razormanes'
     it: '**Call of Fire**: Fire Tar dagli stessi Razormane'
+    de: '**Call of Fire**: Fire Tar von denselben Razormanes'
   - id: cx034
     k: A
     en: '**Chen''s Empty Keg**: loot the keg if it lies among the Razormane huts @(55.7,27.3)'
     it: '**Chen''s Empty Keg**: raccogli il barile se è tra le capanne dei Razormane @(55.7,27.3)'
+    de: '**Chen''s Empty Keg**: Loote das Fass, wenn es zwischen den Razormane-Hütten liegt @(55.7,27.3)'
   - k: N
     en: 'The keg moves between several spots of the Barrens. If it isn''t here, leave it: you may find it later.'
     it: 'Il barile si sposta tra vari punti delle Barrens. Se non è qui, lascialo stare: potresti trovarlo più avanti.'
+    de: 'Das Fass wandert zwischen mehreren Stellen der Barrens. Wenn es nicht hier ist, lass es: Du findest es vielleicht später.'
   - id: cx035
     k: T
     en: '**Plainstrider Menace** to Sergra Darkthorn @(52.2,31.0)'
     it: '**Plainstrider Menace** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**Plainstrider Menace** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx036
     k: A
     en: '**The Zhevra** from Sergra Darkthorn'
     it: '**The Zhevra** da Sergra Darkthorn'
+    de: '**The Zhevra** von Sergra Darkthorn'
   - id: cx037
     k: T
     en: '**Disrupt the Attacks** to Thork @(51.5,30.9)'
     it: '**Disrupt the Attacks** a Thork @(51.5,30.9)'
+    de: '**Disrupt the Attacks** bei Thork abgeben @(51.5,30.9)'
   - id: cx038
     k: A
     en: '**The Disruption Ends** from Thork'
     it: '**The Disruption Ends** da Thork'
+    de: '**The Disruption Ends** von Thork'
   - id: cx039
     k: D
     en: '**The Zhevra**: 4 Zhevra Hooves from the Zhevra Runners east of the Crossroads @(53.5,28.0)'
     it: '**The Zhevra**: 4 Zhevra Hooves dagli Zhevra Runner a est delle Crossroads @(53.5,28.0)'
+    de: '**The Zhevra**: 4 Zhevra Hooves von den Zhevra Runners östlich des Crossroads @(53.5,28.0)'
   - id: cx040
     k: D
     en: '**The Disruption Ends**: 8 Razormane Geomancers and 8 Defenders, at the camp by the river @(58.5,25.0)'
     it: '**The Disruption Ends**: 8 Razormane Geomancer e 8 Defender, all''accampamento vicino al fiume @(58.5,25.0)'
+    de: '**The Disruption Ends**: 8 Razormane Geomancers und 8 Defenders, im Lager am Fluss @(58.5,25.0)'
   - id: cx041
     k: D
     en: '**The Disruption Ends**: Kreenig Snarlsnout''s Tusk from Kreenig, at the south end of the camp @(58.5,27.0)'
     it: '**The Disruption Ends**: Kreenig Snarlsnout''s Tusk da Kreenig, all''estremità sud dell''accampamento @(58.5,27.0)'
+    de: '**The Disruption Ends**: Kreenig Snarlsnout''s Tusk von Kreenig, am Südende des Lagers @(58.5,27.0)'
   - id: cx042
     k: D
     en: '**Supplies for the Crossroads**: the Crossroads'' Supply Crates lying around the same camp @(59.0,25.4)'
     it: '**Supplies for the Crossroads**: le Crossroads'' Supply Crates sparse nello stesso accampamento @(59.0,25.4)'
+    de: '**Supplies for the Crossroads**: die Crossroads'' Supply Crates, die rund um dasselbe Lager liegen @(59.0,25.4)'
   - id: cx043
     k: T
     race: [orc, troll]
     en: '**The Demon Seed** to Ak''Zeloth, north along the river @(62.3,20.1)'
     it: '**The Demon Seed** ad Ak''Zeloth, a nord lungo il fiume @(62.3,20.1)'
+    de: '**The Demon Seed** bei Ak''Zeloth abgeben, nördlich am Fluss entlang @(62.3,20.1)'
   - id: cx044
     k: T
     class: [warrior]
     race: [tauren]
     en: '**Veteran Uzzek** to Uzzek, at Far Watch Post @(61.4,21.1)'
     it: '**Veteran Uzzek** a Uzzek, a Far Watch Post @(61.4,21.1)'
+    de: '**Veteran Uzzek** bei Uzzek abgeben, am Far Watch Post @(61.4,21.1)'
   - id: cx045
     k: A
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Path of Defense** from Uzzek, at Far Watch Post @(61.4,21.1)'
     it: '**Path of Defense** da Uzzek, a Far Watch Post @(61.4,21.1)'
+    de: '**Path of Defense** von Uzzek, am Far Watch Post @(61.4,21.1)'
   - id: cx046
     k: D
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Path of Defense**: 5 Singed Scales from the Thunder Lizards and Lightning Hides, over the bridge in Durotar @(39.2,29.3|Durotar)'
     it: '**Path of Defense**: 5 Singed Scale dai Thunder Lizard e Lightning Hide, oltre il ponte in Durotar @(39.2,29.3|Durotar)'
+    de: '**Path of Defense**: 5 Singed Scales von den Thunder Lizards und Lightning Hides, über die Brücke in Durotar @(39.2,29.3|Durotar)'
   - id: cx047
     k: T
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Path of Defense** to Uzzek @(61.4,21.1)'
     it: '**Path of Defense** a Uzzek @(61.4,21.1)'
+    de: '**Path of Defense** bei Uzzek abgeben @(61.4,21.1)'
   - id: cx048
     k: A
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Thun''grim Firegaze** from Uzzek'
     it: '**Thun''grim Firegaze** da Uzzek'
+    de: '**Thun''grim Firegaze** von Uzzek'
   - id: cx049
     k: G
     race: [windshaper]
     en: 'east over the bridge into Durotar, then north to Orgrimmar'
     it: 'a est oltre il ponte in Durotar, poi a nord fino a Orgrimmar'
+    de: 'östlich über die Brücke nach Durotar, dann nördlich nach Orgrimmar'
   - id: cx050
     k: T
     race: [windshaper]
     en: '**Welcome to Azeroth** to Thrall, in Grommash Hold @(31.7,37.8|Orgrimmar)'
     it: '**Welcome to Azeroth** a Thrall, nella Grommash Hold @(31.7,37.8|Orgrimmar)'
+    de: '**Welcome to Azeroth** bei Thrall abgeben, in der Grommash Hold @(31.7,37.8|Orgrimmar)'
   - id: cx051
     k: A
     race: [windshaper]
     en: '**Journey to the Crossroads** from Thrall'
     it: '**Journey to the Crossroads** da Thrall'
+    de: '**Journey to the Crossroads** von Thrall'
   - id: cx052
     k: D
     race: [windshaper]
     en: 'learn the Orgrimmar flight path from Doras @(45.1,63.9|Orgrimmar)'
     it: 'impara il flight path di Orgrimmar da Doras @(45.1,63.9|Orgrimmar)'
+    de: 'lern den Flugpunkt Orgrimmar bei Doras @(45.1,63.9|Orgrimmar)'
   - id: cx053
     k: TR
     class: [warrior, hunter, rogue, shaman]
     race: [windshaper]
     en: 'your level 14 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 14 dal trainer della tua classe a Orgrimmar'
+    de: 'deine Zauber von Level 14 bei deinem Lehrer in Orgrimmar'
   - id: cx054
     k: G
     class: [warrior, hunter, rogue, shaman]
     race: [windshaper]
     en: 'fly back to the Crossroads from Doras'
     it: 'torna in volo alle Crossroads da Doras'
+    de: 'flieg mit Doras zurück zum Crossroads'
   - id: cx217
     k: G
     class: [druid]
     race: [windshaper]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+    de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
   - id: cx218
     k: TR
     class: [druid]
     race: [windshaper]
     en: 'your level 14 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 14 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
+    de: 'deine Zauber von Level 14 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: cx219
     k: G
     class: [druid]
     race: [windshaper]
     en: 'fly to the Crossroads from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'vola alle Crossroads da Tal @(47.0,49.8|Thunder Bluff)'
+    de: 'flieg mit Tal zum Crossroads @(47.0,49.8|Thunder Bluff)'
   - id: cx055
     k: G
     class: [shaman]
     race: [orc, troll, tauren]
     en: 'across the river into Durotar again, south to Telf Joolam @(38.5,59.0|Durotar)'
     it: 'di nuovo oltre il fiume in Durotar, a sud fino a Telf Joolam @(38.5,59.0|Durotar)'
+    de: 'wieder über den Fluss nach Durotar, südlich nach Telf Joolam @(38.5,59.0|Durotar)'
   - id: cx056
     k: T
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** to Telf Joolam'
     it: '**Call of Fire** a Telf Joolam'
+    de: '**Call of Fire** bei Telf Joolam abgeben'
   - id: cx057
     k: A
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** from Telf Joolam'
     it: '**Call of Fire** da Telf Joolam'
+    de: '**Call of Fire** von Telf Joolam'
   - id: cx058
     k: D
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire**: a Glowing Ember from the Minor Manifestation of Fire, beside Telf @(38.7,58.3|Durotar)'
     it: '**Call of Fire**: una Glowing Ember dalla Minor Manifestation of Fire, accanto a Telf @(38.7,58.3|Durotar)'
+    de: '**Call of Fire**: eine Glowing Ember von der Minor Manifestation of Fire, neben Telf @(38.7,58.3|Durotar)'
   - id: cx059
     k: T
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** at the Brazier of the Dormant Flame @(39.0,58.2|Durotar)'
     it: '**Call of Fire** al Brazier of the Dormant Flame @(39.0,58.2|Durotar)'
+    de: '**Call of Fire** am Brazier of the Dormant Flame @(39.0,58.2|Durotar)'
   - id: cx060
     k: A
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** from the brazier'
     it: '**Call of Fire** dal braciere'
+    de: '**Call of Fire** vom Brazier'
   - id: cx061
     k: T
     class: [shaman]
     race: [orc, troll, tauren]
     en: '**Call of Fire** to Kranal Fiss, back over the river: you get your Fire Totem @(56.0,19.9)'
     it: '**Call of Fire** a Kranal Fiss, di nuovo oltre il fiume: ricevi il Fire Totem @(56.0,19.9)'
+    de: '**Call of Fire** bei Kranal Fiss abgeben, zurück über den Fluss: Du bekommst dein Fire Totem @(56.0,19.9)'
   - id: cx062
     k: T
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Thun''grim Firegaze** to Thun''grim Firegaze, on the hill east of the Crossroads @(57.2,30.3)'
     it: '**Thun''grim Firegaze** a Thun''grim Firegaze, sulla collina a est delle Crossroads @(57.2,30.3)'
+    de: '**Thun''grim Firegaze** bei Thun''grim Firegaze abgeben, auf dem Hügel östlich des Crossroads @(57.2,30.3)'
   - id: cx063
     k: A
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Forged Steel** from Thun''grim Firegaze'
     it: '**Forged Steel** da Thun''grim Firegaze'
+    de: '**Forged Steel** von Thun''grim Firegaze'
   - id: cx064
     k: D
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Forged Steel**: the Forged Steel Bars from the Stolen Iron Chest in the Razormane camp @(55.0,26.6)'
     it: '**Forged Steel**: le Forged Steel Bars dalla Stolen Iron Chest nell''accampamento Razormane @(55.0,26.6)'
+    de: '**Forged Steel**: die Forged Steel Bars aus der Stolen Iron Chest im Razormane-Lager @(55.0,26.6)'
   - id: cx065
     k: T
     class: [warrior]
     race: [orc, troll, tauren, windshaper]
     en: '**Forged Steel** to Thun''grim Firegaze @(57.2,30.3)'
     it: '**Forged Steel** a Thun''grim Firegaze @(57.2,30.3)'
+    de: '**Forged Steel** bei Thun''grim Firegaze abgeben @(57.2,30.3)'
   - id: cx066
     k: T
     race: [windshaper]
     en: '**Journey to the Crossroads** to Thork @(51.5,30.9)'
     it: '**Journey to the Crossroads** a Thork @(51.5,30.9)'
+    de: '**Journey to the Crossroads** bei Thork abgeben @(51.5,30.9)'
   - id: cx067
     k: T
     en: '**Supplies for the Crossroads** and **The Disruption Ends** to Thork @(51.5,30.9)'
     it: '**Supplies for the Crossroads** e **The Disruption Ends** a Thork @(51.5,30.9)'
+    de: '**Supplies for the Crossroads** und **The Disruption Ends** bei Thork abgeben @(51.5,30.9)'
   - id: cx068
     k: T
     en: '**Raptor Thieves** to Gazrog @(51.9,30.3)'
     it: '**Raptor Thieves** a Gazrog @(51.9,30.3)'
+    de: '**Raptor Thieves** bei Gazrog abgeben @(51.9,30.3)'
   - id: cx069
     k: A
     en: '**Stolen Silver** from Gazrog: the silver is south of Ratchet'
     it: '**Stolen Silver** da Gazrog: l''argento è a sud di Ratchet'
+    de: '**Stolen Silver** von Gazrog: Das Silber liegt südlich von Ratchet'
   - id: cx070
     k: T
     en: '**The Zhevra** to Sergra Darkthorn @(52.2,31.0)'
     it: '**The Zhevra** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**The Zhevra** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx071
     k: A
     en: '**Prowlers of the Barrens** from Sergra Darkthorn'
     it: '**Prowlers of the Barrens** da Sergra Darkthorn'
-- title: {en: 4 · Orgrimmar or Thunder Bluff (14), it: 4 · Orgrimmar o Thunder Bluff (14)}
+    de: '**Prowlers of the Barrens** von Sergra Darkthorn'
+- title: {en: 4 · Orgrimmar or Thunder Bluff (14), it: 4 · Orgrimmar o Thunder Bluff (14), de: '4 · Orgrimmar oder Thunder Bluff (14)'}
   steps:
   - id: cx072
     k: A
     race: [orc, troll]
     en: '**Meats to Orgrimmar** from Zargh, the butcher @(52.6,29.8)'
     it: '**Meats to Orgrimmar** da Zargh, il macellaio @(52.6,29.8)'
+    de: '**Meats to Orgrimmar** von Zargh, dem Metzger @(52.6,29.8)'
   - id: cx073
     k: T
     race: [orc, troll]
     en: '**Meats to Orgrimmar** to Devrak @(51.5,30.3)'
     it: '**Meats to Orgrimmar** a Devrak @(51.5,30.3)'
+    de: '**Meats to Orgrimmar** bei Devrak abgeben @(51.5,30.3)'
   - id: cx074
     k: A
     race: [orc, troll]
     en: '**Ride to Orgrimmar** from Devrak, and fly to Orgrimmar'
     it: '**Ride to Orgrimmar** da Devrak, e vola a Orgrimmar'
+    de: '**Ride to Orgrimmar** von Devrak, und flieg nach Orgrimmar'
   - id: cx075
     k: T
     race: [orc, troll]
     en: '**Ride to Orgrimmar** to Innkeeper Gryshka, in the inn @(54.1,68.4|Orgrimmar)'
     it: '**Ride to Orgrimmar** a Innkeeper Gryshka, nella locanda @(54.1,68.4|Orgrimmar)'
+    de: '**Ride to Orgrimmar** bei Innkeeper Gryshka abgeben, im Gasthaus @(54.1,68.4|Orgrimmar)'
   - id: cx076
     k: A
     race: [orc, troll]
     en: '**Doras the Wind Rider Master** from Innkeeper Gryshka'
     it: '**Doras the Wind Rider Master** da Innkeeper Gryshka'
+    de: '**Doras the Wind Rider Master** von Innkeeper Gryshka'
   - id: cx077
     k: T
     race: [orc, troll]
     en: '**Doras the Wind Rider Master** to Doras @(45.1,63.9|Orgrimmar)'
     it: '**Doras the Wind Rider Master** a Doras @(45.1,63.9|Orgrimmar)'
+    de: '**Doras the Wind Rider Master** bei Doras abgeben @(45.1,63.9|Orgrimmar)'
   - id: cx078
     k: A
     race: [orc, troll]
     en: '**Return to the Crossroads.** from Doras'
     it: '**Return to the Crossroads.** da Doras'
+    de: '**Return to the Crossroads.** von Doras'
   - id: cx079
     k: TR
     race: [orc, troll]
     en: 'your level 14 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 14 dal trainer della tua classe a Orgrimmar'
+    de: 'deine Zauber von Level 14 bei deinem Lehrer in Orgrimmar'
   - id: cx080
     k: G
     race: [orc, troll]
     en: 'fly back to the Crossroads from Doras'
     it: 'torna in volo alle Crossroads da Doras'
+    de: 'flieg mit Doras zurück zum Crossroads'
   - id: cx081
     k: T
     race: [orc, troll]
     en: '**Return to the Crossroads.** to Zargh @(52.6,29.8)'
     it: '**Return to the Crossroads.** a Zargh @(52.6,29.8)'
+    de: '**Return to the Crossroads.** bei Zargh abgeben @(52.6,29.8)'
   - id: cx082
     k: A
     race: [tauren]
     en: '**A Bundle of Hides** from Jahan Hawkwing @(51.2,29.1)'
     it: '**A Bundle of Hides** da Jahan Hawkwing @(51.2,29.1)'
+    de: '**A Bundle of Hides** von Jahan Hawkwing @(51.2,29.1)'
   - id: cx083
     k: T
     race: [tauren]
     en: '**A Bundle of Hides** to Devrak @(51.5,30.3)'
     it: '**A Bundle of Hides** a Devrak @(51.5,30.3)'
+    de: '**A Bundle of Hides** bei Devrak abgeben @(51.5,30.3)'
   - id: cx084
     k: A
     race: [tauren]
     en: '**Ride to Thunder Bluff** from Devrak, and fly to Thunder Bluff'
     it: '**Ride to Thunder Bluff** da Devrak, e vola a Thunder Bluff'
+    de: '**Ride to Thunder Bluff** von Devrak, und flieg nach Thunder Bluff'
   - id: cx085
     k: T
     race: [tauren]
     en: '**Ride to Thunder Bluff** to Ahanu @(45.8,55.8|Thunder Bluff)'
     it: '**Ride to Thunder Bluff** ad Ahanu @(45.8,55.8|Thunder Bluff)'
+    de: '**Ride to Thunder Bluff** bei Ahanu abgeben @(45.8,55.8|Thunder Bluff)'
   - id: cx086
     k: A
     race: [tauren]
     en: '**Tal the Wind Rider Master** from Ahanu'
     it: '**Tal the Wind Rider Master** da Ahanu'
+    de: '**Tal the Wind Rider Master** von Ahanu'
   - id: cx087
     k: T
     race: [tauren]
     en: '**Tal the Wind Rider Master** to Tal @(47.0,49.8|Thunder Bluff)'
     it: '**Tal the Wind Rider Master** a Tal @(47.0,49.8|Thunder Bluff)'
+    de: '**Tal the Wind Rider Master** bei Tal abgeben @(47.0,49.8|Thunder Bluff)'
   - id: cx088
     k: A
     race: [tauren]
     en: '**Return to Jahan** from Tal'
     it: '**Return to Jahan** da Tal'
+    de: '**Return to Jahan** von Tal'
   - id: cx089
     k: T
     race: [tauren]
     en: '**Thunderhorn''s Report** to Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff)'
     it: '**Thunderhorn''s Report** ad Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff)'
+    de: '**Thunderhorn''s Report** bei Arch Druid Hamuul Runetotem abgeben, auf Elder Rise @(78.6,28.6|Thunder Bluff)'
   - id: cx090
     k: A
     race: [tauren]
     en: '**The Barrens Oases** from Hamuul Runetotem'
     it: '**The Barrens Oases** da Hamuul Runetotem'
+    de: '**The Barrens Oases** von Hamuul Runetotem'
   - id: cx091
     k: A
     class: [druid]
     race: [tauren]
     en: '**Lessons Anew** from Turak Runetotem, beside him @(76.5,27.2|Thunder Bluff)'
     it: '**Lessons Anew** da Turak Runetotem, accanto a lui @(76.5,27.2|Thunder Bluff)'
+    de: '**Lessons Anew** von Turak Runetotem, neben ihm @(76.5,27.2|Thunder Bluff)'
   - id: cx092
     k: T
     class: [druid]
     race: [tauren]
     en: '**Lessons Anew** to Dendrite Starblaze, in Nighthaven, with Teleport: Moonglade @(56.2,30.6|Moonglade)'
     it: '**Lessons Anew** a Dendrite Starblaze, a Nighthaven, con Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    de: '**Lessons Anew** bei Dendrite Starblaze abgeben, in Nighthaven, mit Teleport: Moonglade @(56.2,30.6|Moonglade)'
   - id: cx093
     k: A
     class: [druid]
     race: [tauren]
     en: '**The Principal Source** from Dendrite Starblaze'
     it: '**The Principal Source** da Dendrite Starblaze'
+    de: '**The Principal Source** von Dendrite Starblaze'
   - id: cx223
     k: G
     class: [druid]
     race: [tauren]
     en: 'fly back to Thunder Bluff from Bunthen Plainswind @(44.3,45.9|Moonglade): Teleport: Moonglade only goes one way'
     it: 'torna in volo a Thunder Bluff da Bunthen Plainswind @(44.3,45.9|Moonglade): Teleport: Moonglade va solo all''andata'
+    de: 'flieg mit Bunthen Plainswind zurück nach Thunder Bluff @(44.3,45.9|Moonglade): Teleport: Moonglade geht nur in eine Richtung'
   - id: cx094
     k: TR
     race: [tauren]
     en: 'your level 14 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 14 dal trainer della tua classe a Thunder Bluff'
+    de: 'deine Zauber von Level 14 bei deinem Lehrer in Thunder Bluff'
   - id: cx095
     k: G
     race: [tauren]
     en: 'fly back to the Crossroads from Tal'
     it: 'torna in volo alle Crossroads da Tal'
+    de: 'flieg mit Tal zurück zum Crossroads'
   - id: cx096
     k: T
     race: [tauren]
     en: '**Return to Jahan** to Jahan Hawkwing @(51.2,29.1)'
     it: '**Return to Jahan** a Jahan Hawkwing @(51.2,29.1)'
+    de: '**Return to Jahan** bei Jahan Hawkwing abgeben @(51.2,29.1)'
   - id: cx097
     k: T
     race: [tauren]
     en: '**The Barrens Oases** to Tonga Runetotem @(52.3,31.9)'
     it: '**The Barrens Oases** a Tonga Runetotem @(52.3,31.9)'
-- title: {en: 5 · Ratchet and the Southsea camp (14–15), it: '5 · Ratchet e l''accampamento Southsea (14–15)'}
+    de: '**The Barrens Oases** bei Tonga Runetotem abgeben @(52.3,31.9)'
+- title: {en: 5 · Ratchet and the Southsea camp (14–15), it: '5 · Ratchet e l''accampamento Southsea (14–15)', de: '5 · Ratchet und das Southsea-Lager (14–15)'}
   steps:
   - id: cx098
     k: G
     en: 'east along the road, then south to Ratchet, on the coast @(62.5,37.5)'
     it: 'a est lungo la strada, poi a sud fino a Ratchet, sulla costa @(62.5,37.5)'
+    de: 'östlich die Straße entlang, dann südlich nach Ratchet, an der Küste @(62.5,37.5)'
   - id: cx099
     k: D
     en: 'learn the Ratchet flight path from Bragok @(63.1,37.2)'
     it: 'impara il flight path di Ratchet da Bragok @(63.1,37.2)'
+    de: 'lern den Flugpunkt Ratchet bei Bragok @(63.1,37.2)'
   - id: cx100
     k: T
     en: '**Wharfmaster Dizzywig** to Wharfmaster Dizzywig, on the docks @(63.4,38.5)'
     it: '**Wharfmaster Dizzywig** a Wharfmaster Dizzywig, sul molo @(63.4,38.5)'
+    de: '**Wharfmaster Dizzywig** bei Wharfmaster Dizzywig abgeben, an den Docks @(63.4,38.5)'
   - id: cx101
     k: S
     en: '**Miner''s Fortune** from Dizzywig: the Cats Eye Emerald is a rare drop that can take more than 25 kills. Skip it.'
     it: '**Miner''s Fortune** da Dizzywig: il Cats Eye Emerald è un drop raro che può richiedere più di 25 uccisioni. Saltala.'
+    de: '**Miner''s Fortune** von Dizzywig: Der Cats Eye Emerald ist ein seltener Drop, der mehr als 25 Kills brauchen kann. Überspring sie.'
   - id: cx102
     k: A
     en: '**Southsea Freebooters** and **The Missing Shipment** from Gazlowe, on the top floor of his house @(62.7,36.2)'
     it: '**Southsea Freebooters** e **The Missing Shipment** da Gazlowe, all''ultimo piano della sua casa @(62.7,36.2)'
+    de: '**Southsea Freebooters** und **The Missing Shipment** von Gazlowe, im obersten Stock seines Hauses @(62.7,36.2)'
   - id: cx103
     k: T
     en: '**The Missing Shipment** to Wharfmaster Dizzywig @(63.4,38.5)'
     it: '**The Missing Shipment** a Wharfmaster Dizzywig @(63.4,38.5)'
+    de: '**The Missing Shipment** bei Wharfmaster Dizzywig abgeben @(63.4,38.5)'
   - id: cx104
     k: A
     en: '**The Missing Shipment** from Wharfmaster Dizzywig'
     it: '**The Missing Shipment** da Wharfmaster Dizzywig'
+    de: '**The Missing Shipment** von Wharfmaster Dizzywig'
   - id: cx105
     k: T
     en: '**The Missing Shipment** to Gazlowe @(62.7,36.2)'
     it: '**The Missing Shipment** a Gazlowe @(62.7,36.2)'
+    de: '**The Missing Shipment** bei Gazlowe abgeben @(62.7,36.2)'
   - id: cx106
     k: A
     en: '**Stolen Booty** from Gazlowe'
     it: '**Stolen Booty** da Gazlowe'
+    de: '**Stolen Booty** von Gazlowe'
   - id: cx107
     k: A
     en: '**Parts and Pieces** from Wrenix the Wretched, beside the house @(63.1,36.3)'
     it: '**Parts and Pieces** da Wrenix the Wretched, accanto alla casa @(63.1,36.3)'
+    de: '**Parts and Pieces** von Wrenix the Wretched, neben dem Haus @(63.1,36.3)'
   - id: cx108
     k: A
     en: '**Samophlange** from Sputtervalve @(63.0,37.2)'
     it: '**Samophlange** da Sputtervalve @(63.0,37.2)'
+    de: '**Samophlange** von Sputtervalve @(63.0,37.2)'
   - id: cx109
     k: A
     en: '**WANTED: Baron Longshore** from the poster by the bank @(62.6,37.5)'
     it: '**WANTED: Baron Longshore** dal cartello vicino alla banca @(62.6,37.5)'
+    de: '**WANTED: Baron Longshore** vom Steckbrief bei der Bank @(62.6,37.5)'
   - id: cx110
     k: A
     en: '**Raptor Horns** from Mebok Mizzyrix @(62.4,37.6)'
     it: '**Raptor Horns** da Mebok Mizzyrix @(62.4,37.6)'
+    de: '**Raptor Horns** von Mebok Mizzyrix @(62.4,37.6)'
   - id: cx111
     k: T
     en: '**Chen''s Empty Keg** to Brewmaster Drohn @(62.3,38.4)'
     it: '**Chen''s Empty Keg** a Brewmaster Drohn @(62.3,38.4)'
+    de: '**Chen''s Empty Keg** bei Brewmaster Drohn abgeben @(62.3,38.4)'
   - id: cx112
     k: A
     en: '**Chen''s Empty Keg** from Brewmaster Drohn'
     it: '**Chen''s Empty Keg** da Brewmaster Drohn'
+    de: '**Chen''s Empty Keg** von Brewmaster Drohn'
   - id: cx113
     k: H
     en: 'set your hearthstone with Innkeeper Wiley @(62.0,39.4)'
     it: 'imposta l''hearthstone da Innkeeper Wiley @(62.0,39.4)'
+    de: 'setz deinen Ruhestein bei Innkeeper Wiley @(62.0,39.4)'
   - id: cx114
     k: D
     en: '**Southsea Freebooters**: 12 Southsea Brigands and 6 Cannoneers, at the pirate camps south of Ratchet @(63.8,46.2)'
     it: '**Southsea Freebooters**: 12 Southsea Brigand e 6 Cannoneer, negli accampamenti dei pirati a sud di Ratchet @(63.8,46.2)'
+    de: '**Southsea Freebooters**: 12 Southsea Brigands und 6 Cannoneers, in den Piratenlagern südlich von Ratchet @(63.8,46.2)'
   - id: cx115
     k: D
     en: '**Parts and Pieces**: 5 Handfuls of Complicated Parts from the piles in the upper camp @(62.0,46.0)'
     it: '**Parts and Pieces**: 5 Handful of Complicated Parts dai mucchi nell''accampamento in alto @(62.0,46.0)'
+    de: '**Parts and Pieces**: 5 Handfuls of Complicated Parts von den Haufen im oberen Lager @(62.0,46.0)'
   - id: cx116
     k: D
     en: '**WANTED: Baron Longshore**: his head from Baron Longshore, who walks between the camps @(63.3,49.0)'
     it: '**WANTED: Baron Longshore**: la sua testa da Baron Longshore, che si muove tra gli accampamenti @(63.3,49.0)'
+    de: '**WANTED: Baron Longshore**: sein Kopf von Baron Longshore, der zwischen den Lagern läuft @(63.3,49.0)'
   - id: cx117
     k: D
     en: '**Stolen Booty**: the Shipment of Boots @(62.6,49.6) and the Telescopic Lens in the crate marked Fragile @(63.6,49.2)'
     it: '**Stolen Booty**: la Shipment of Boots @(62.6,49.6) e la Telescopic Lens nella cassa con scritto Fragile @(63.6,49.2)'
+    de: '**Stolen Booty**: die Shipment of Boots @(62.6,49.6) und die Telescopic Lens in der Kiste mit der Aufschrift Fragile @(63.6,49.2)'
   - id: cx118
     k: D
     en: '**Stolen Silver**: the Stolen Silver, south-west along the coast @(58.0,53.9)'
     it: '**Stolen Silver**: lo Stolen Silver, a sud-ovest lungo la costa @(58.0,53.9)'
+    de: '**Stolen Silver**: das Stolen Silver, südwestlich an der Küste @(58.0,53.9)'
   - id: cx119
     k: T
     en: '**Southsea Freebooters**, **WANTED: Baron Longshore** and **Stolen Booty** to Gazlowe @(62.7,36.2)'
     it: '**Southsea Freebooters**, **WANTED: Baron Longshore** e **Stolen Booty** a Gazlowe @(62.7,36.2)'
+    de: '**Southsea Freebooters**, **WANTED: Baron Longshore** und **Stolen Booty** bei Gazlowe abgeben @(62.7,36.2)'
   - id: cx120
     k: T
     en: '**Parts and Pieces** to Wrenix the Wretched @(63.1,36.3)'
     it: '**Parts and Pieces** a Wrenix the Wretched @(63.1,36.3)'
+    de: '**Parts and Pieces** bei Wrenix the Wretched abgeben @(63.1,36.3)'
   - id: cx121
     k: G
     en: 'fly to the Crossroads from Bragok @(63.1,37.2)'
     it: 'vola alle Crossroads da Bragok @(63.1,37.2)'
+    de: 'flieg mit Bragok zum Crossroads @(63.1,37.2)'
   - id: cx122
     k: T
     en: '**Stolen Silver** to Gazrog @(51.9,30.3)'
     it: '**Stolen Silver** a Gazrog @(51.9,30.3)'
-- title: {en: 6 · The Forgotten Pools and the north (15–16), it: 6 · Le Forgotten Pools e il nord (15–16)}
+    de: '**Stolen Silver** bei Gazrog abgeben @(51.9,30.3)'
+- title: {en: 6 · The Forgotten Pools and the north (15–16), it: 6 · Le Forgotten Pools e il nord (15–16), de: '6 · Die Forgotten Pools und der Norden (15–16)'}
   steps:
   - id: cx123
     k: G
     en: 'west along the road to Regthar Deathgate @(45.3,28.4)'
     it: 'a ovest lungo la strada fino a Regthar Deathgate @(45.3,28.4)'
+    de: 'westlich die Straße entlang nach Regthar Deathgate @(45.3,28.4)'
   - id: cx124
     k: A
     en: '**Centaur Bracers** and **Kolkar Leaders** from Regthar Deathgate'
     it: '**Centaur Bracers** e **Kolkar Leaders** da Regthar Deathgate'
+    de: '**Centaur Bracers** und **Kolkar Leaders** von Regthar Deathgate'
   - k: N
     en: 'Centaur Bracers as you go: every Kolkar centaur can drop them.'
     it: 'Centaur Bracers strada facendo: ogni centauro Kolkar può lasciarli.'
+    de: 'Centaur Bracers nebenbei: Jeder Kolkar-Zentaur kann sie droppen.'
   - id: cx125
     k: D
     en: '**The Forgotten Pools**: find the Bubbling Fissure, under the water of the pool @(45.1,22.5)'
     it: '**The Forgotten Pools**: trova il Bubbling Fissure, sott''acqua nella pozza @(45.1,22.5)'
+    de: '**The Forgotten Pools**: Finde die Bubbling Fissure, unter Wasser im Teich @(45.1,22.5)'
   - id: cx126
     k: D
     en: '**Fungal Spores**: 4 Fungal Spores from the Laden Mushrooms around the pool @(44.7,22.5)'
     it: '**Fungal Spores**: 4 Fungal Spores dai Laden Mushroom intorno alla pozza @(44.7,22.5)'
+    de: '**Fungal Spores**: 4 Fungal Spores von den Laden Mushrooms rund um den Teich @(44.7,22.5)'
   - id: cx127
     k: D
     en: '**Kolkar Leaders**: Barak''s Head from Barak Kodobane, in the camp west of the pool @(42.8,23.5)'
     it: '**Kolkar Leaders**: Barak''s Head da Barak Kodobane, nell''accampamento a ovest della pozza @(42.8,23.5)'
+    de: '**Kolkar Leaders**: Barak''s Head von Barak Kodobane, im Lager westlich des Teichs @(42.8,23.5)'
   - k: N
     en: 'Barak hits hard, and the Kolkar Wranglers can net you: clear his camp first.'
     it: 'Barak colpisce forte e i Kolkar Wrangler possono immobilizzarti con la rete: pulisci prima il suo accampamento.'
+    de: 'Barak schlägt hart zu, und die Kolkar Wranglers können dich festnetzen: Räum zuerst sein Lager.'
   - id: cx128
     k: D
     en: '**Prowlers of the Barrens**: 7 Prowler Claws from the Savannah Prowlers around the pool @(44.2,24.3)'
     it: '**Prowlers of the Barrens**: 7 Prowler Claws dai Savannah Prowler intorno alla pozza @(44.2,24.3)'
+    de: '**Prowlers of the Barrens**: 7 Prowler Claws von den Savannah Prowlers rund um den Teich @(44.2,24.3)'
   - id: cx129
     k: D
     class: [druid]
     race: [tauren]
     en: '**The Principal Source**: fill the sampler at the pool on top of Dreadmist Peak @(48.4,18.9)'
     it: '**The Principal Source**: riempi il campionatore alla pozza in cima a Dreadmist Peak @(48.4,18.9)'
+    de: '**The Principal Source**: Füll den Sampler am Teich oben auf dem Dreadmist Peak @(48.4,18.9)'
   - id: cx130
     k: D
     en: '**Harpy Raiders**: 8 Witchwing Talons from the harpies north-west of the pool @(40.9,16.8)'
     it: '**Harpy Raiders**: 8 Witchwing Talon dalle arpie a nord-ovest della pozza @(40.9,16.8)'
+    de: '**Harpy Raiders**: 8 Witchwing Talons von den Harpyien nordwestlich des Teichs @(40.9,16.8)'
   - id: cx131
     k: A
     en: '**Bruised Pride and Lion Hides** and **Vrang''s Game** from Vrang Wildgore @(43.8,12.2)'
     it: '**Bruised Pride and Lion Hides** e **Vrang''s Game** da Vrang Wildgore @(43.8,12.2)'
+    de: '**Bruised Pride and Lion Hides** und **Vrang''s Game** von Vrang Wildgore @(43.8,12.2)'
   - id: cx132
     k: D
     en: '**Vrang''s Game**: 8 Trapped Game from the Sprung Traps east of Vrang @(44.8,13.8)'
     it: '**Vrang''s Game**: 8 Trapped Game dalle Sprung Trap a est di Vrang @(44.8,13.8)'
+    de: '**Vrang''s Game**: 8 Trapped Game aus den Sprung Traps östlich von Vrang @(44.8,13.8)'
   - id: cx133
     k: D
     en: '**Bruised Pride and Lion Hides**: 6 Savannah Lion Hides from the Savannah Patriarchs around the traps @(44.5,14.1)'
     it: '**Bruised Pride and Lion Hides**: 6 Savannah Lion Hide dai Savannah Patriarch intorno alle trappole @(44.5,14.1)'
+    de: '**Bruised Pride and Lion Hides**: 6 Savannah Lion Hides von den Savannah Patriarchs rund um die Fallen @(44.5,14.1)'
   - id: cx134
     k: D
     en: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks from the same lions'
     it: '**Chen''s Empty Keg**: 5 Savannah Lion Tusk dagli stessi leoni'
+    de: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks von denselben Löwen'
   - k: N
     en: 'Plainstrider Kidneys for the keg as you go: every plainstrider can drop them.'
     it: 'Plainstrider Kidney per il barile strada facendo: ogni plainstrider può lasciarli.'
+    de: 'Plainstrider Kidneys für das Fass nebenbei: Jeder Plainstrider kann sie droppen.'
   - id: cx135
     k: T
     en: '**Bruised Pride and Lion Hides** and **Vrang''s Game** to Vrang Wildgore @(43.8,12.2)'
     it: '**Bruised Pride and Lion Hides** e **Vrang''s Game** a Vrang Wildgore @(43.8,12.2)'
+    de: '**Bruised Pride and Lion Hides** und **Vrang''s Game** bei Vrang Wildgore abgeben @(43.8,12.2)'
   - id: cx136
     k: A
     en: '**The Hermit Tanner** from Vrang Wildgore: keep it for your next trip north'
     it: '**The Hermit Tanner** da Vrang Wildgore: tienila per il prossimo giro a nord'
+    de: '**The Hermit Tanner** von Vrang Wildgore: Heb sie für deine nächste Reise nach Norden auf'
   - id: cx137
     k: T
     en: '**Samophlange** at the Control Console, east at the Venture Co. site @(52.4,11.7)'
     it: '**Samophlange** alla Control Console, a est nel sito della Venture Co. @(52.4,11.7)'
+    de: '**Samophlange** an der Control Console abgeben, östlich an der Venture Co.-Anlage @(52.4,11.7)'
   - id: cx138
     k: A
     en: '**Samophlange** from the Control Console'
     it: '**Samophlange** dalla Control Console'
+    de: '**Samophlange** von der Control Console'
   - id: cx139
     k: D
     en: '**Samophlange**: close the Fuel Control, Regulator and Main Control Valves around the console @(52.3,11.5)'
     it: '**Samophlange**: chiudi le valvole Fuel Control, Regulator e Main Control intorno alla console @(52.3,11.5)'
+    de: '**Samophlange**: Schließ die Fuel Control, Regulator und Main Control Valves rund um die Konsole @(52.3,11.5)'
   - k: N
     en: 'Two of the valves call Venture Co. guards when you close them: start at full health.'
     it: 'Due valvole richiamano guardie della Venture Co. quando le chiudi: comincia con la vita piena.'
+    de: 'Zwei der Ventile rufen Venture Co.-Wachen, wenn du sie schließt: Fang mit voller Gesundheit an.'
   - id: cx140
     k: T
     en: '**Samophlange** at the Control Console'
     it: '**Samophlange** alla Control Console'
+    de: '**Samophlange** an der Control Console abgeben'
   - id: cx141
     k: A
     en: '**Samophlange** from the Control Console'
     it: '**Samophlange** dalla Control Console'
+    de: '**Samophlange** von der Control Console'
   - id: cx142
     k: D
     en: '**Samophlange**: the Console Key from Tinkerer Sniggles, in the hut by the console @(52.8,10.4)'
     it: '**Samophlange**: la Console Key da Tinkerer Sniggles, nella baracca vicino alla console @(52.8,10.4)'
+    de: '**Samophlange**: der Console Key von Tinkerer Sniggles, in der Hütte bei der Konsole @(52.8,10.4)'
   - id: cx143
     k: T
     en: '**Samophlange** at the Control Console'
     it: '**Samophlange** alla Control Console'
+    de: '**Samophlange** an der Control Console abgeben'
   - id: cx144
     k: A
     en: '**Samophlange** from the Control Console'
     it: '**Samophlange** dalla Control Console'
+    de: '**Samophlange** von der Control Console'
   - id: cx145
     k: H
     en: 'hearth to Ratchet'
     it: 'hearth a Ratchet'
+    de: 'Ruhestein nach Ratchet'
   - id: cx146
     k: T
     en: '**Samophlange** to Sputtervalve @(63.0,37.2)'
     it: '**Samophlange** a Sputtervalve @(63.0,37.2)'
+    de: '**Samophlange** bei Sputtervalve abgeben @(63.0,37.2)'
   - id: cx147
     k: A
     en: '**Wenikee Boltbucket** from Sputtervalve'
     it: '**Wenikee Boltbucket** da Sputtervalve'
+    de: '**Wenikee Boltbucket** von Sputtervalve'
   - id: cx148
     k: G
     en: 'fly to the Crossroads from Bragok @(63.1,37.2)'
     it: 'vola alle Crossroads da Bragok @(63.1,37.2)'
+    de: 'flieg mit Bragok zum Crossroads @(63.1,37.2)'
   - id: cx149
     k: T
     en: '**Harpy Raiders** to Darsok Swiftdagger @(51.6,30.9)'
     it: '**Harpy Raiders** a Darsok Swiftdagger @(51.6,30.9)'
+    de: '**Harpy Raiders** bei Darsok Swiftdagger abgeben @(51.6,30.9)'
   - id: cx150
     k: A
     en: '**Harpy Lieutenants** from Darsok Swiftdagger'
     it: '**Harpy Lieutenants** da Darsok Swiftdagger'
+    de: '**Harpy Lieutenants** von Darsok Swiftdagger'
   - id: cx151
     k: T
     en: '**Prowlers of the Barrens** to Sergra Darkthorn @(52.2,31.0)'
     it: '**Prowlers of the Barrens** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**Prowlers of the Barrens** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx152
     k: A
     en: '**Echeyakee** from Sergra Darkthorn'
     it: '**Echeyakee** da Sergra Darkthorn'
+    de: '**Echeyakee** von Sergra Darkthorn'
   - id: cx153
     k: T
     en: '**The Forgotten Pools** to Tonga Runetotem @(52.3,31.9)'
     it: '**The Forgotten Pools** a Tonga Runetotem @(52.3,31.9)'
+    de: '**The Forgotten Pools** bei Tonga Runetotem abgeben @(52.3,31.9)'
   - id: cx154
     k: A
     en: '**The Stagnant Oasis** from Tonga Runetotem'
     it: '**The Stagnant Oasis** da Tonga Runetotem'
+    de: '**The Stagnant Oasis** von Tonga Runetotem'
   - id: cx155
     k: T
     class: [druid]
     race: [tauren]
     en: '**The Principal Source** to Tonga Runetotem'
     it: '**The Principal Source** a Tonga Runetotem'
+    de: '**The Principal Source** bei Tonga Runetotem abgeben'
   - id: cx156
     k: A
     class: [druid]
     race: [tauren]
     en: '**Gathering the Cure** from Tonga Runetotem'
     it: '**Gathering the Cure** da Tonga Runetotem'
+    de: '**Gathering the Cure** von Tonga Runetotem'
   - id: cx157
     k: T
     en: '**Fungal Spores** to Apothecary Helbrim @(51.4,30.1)'
     it: '**Fungal Spores** ad Apothecary Helbrim @(51.4,30.1)'
+    de: '**Fungal Spores** bei Apothecary Helbrim abgeben @(51.4,30.1)'
   - id: cx158
     k: S
     en: '**Apothecary Zamah** from Helbrim: it is timed, and goes to Thunder Bluff. Take it only on your way to Thunder Bluff.'
     it: '**Apothecary Zamah** da Helbrim: è a tempo e va a Thunder Bluff. Prendila solo quando vai a Thunder Bluff.'
-- title: {en: 7 · Wenikee, the Sludge Fen and the harpies (16–17), it: 7 · Wenikee, la Sludge Fen e le arpie (16–17)}
+    de: '**Apothecary Zamah** von Helbrim: Sie ist zeitlich begrenzt und geht nach Thunder Bluff. Nimm sie nur, wenn du ohnehin nach Thunder Bluff willst.'
+- title: {en: 7 · Wenikee, the Sludge Fen and the harpies (16–17), it: 7 · Wenikee, la Sludge Fen e le arpie (16–17), de: '7 · Wenikee'}
   steps:
   - id: cx159
     k: G
     en: 'north along the road to Wenikee Boltbucket, by the Mor''shan road @(49.0,11.2)'
     it: 'a nord lungo la strada fino a Wenikee Boltbucket, sulla strada di Mor''shan @(49.0,11.2)'
+    de: 'nördlich die Straße entlang zu Wenikee Boltbucket, an der Mor''shan-Straße @(49.0,11.2)'
   - id: cx160
     k: T
     en: '**Wenikee Boltbucket** to Wenikee Boltbucket @(49.0,11.2)'
     it: '**Wenikee Boltbucket** a Wenikee Boltbucket @(49.0,11.2)'
+    de: '**Wenikee Boltbucket** bei Wenikee Boltbucket abgeben @(49.0,11.2)'
   - id: cx161
     k: A
     en: '**Nugget Slugs** from Wenikee Boltbucket'
     it: '**Nugget Slugs** da Wenikee Boltbucket'
+    de: '**Nugget Slugs** von Wenikee Boltbucket'
   - id: cx162
     k: A
     en: '**Ignition** from Wizzlecrank''s Shredder, at the Sludge Fen @(56.5,7.5)'
     it: '**Ignition** dal Wizzlecrank''s Shredder, alla Sludge Fen @(56.5,7.5)'
+    de: '**Ignition** von Wizzlecrank''s Shredder, am Sludge Fen @(56.5,7.5)'
   - id: cx163
     k: D
     en: '**Ignition**: the Ignition Key from Supervisor Lugwizzle, on top of the derrick @(56.3,8.6)'
     it: '**Ignition**: la Ignition Key da Supervisor Lugwizzle, in cima alla torre di trivellazione @(56.3,8.6)'
+    de: '**Ignition**: der Ignition Key von Supervisor Lugwizzle, oben auf dem Bohrturm @(56.3,8.6)'
   - id: cx164
     k: D
     en: '**Nugget Slugs**: 15 Nugget Slugs from the Tool Buckets around the Sludge Fen @(56.3,8.6)'
     it: '**Nugget Slugs**: 15 Nugget Slug dai Tool Bucket intorno alla Sludge Fen @(56.3,8.6)'
+    de: '**Nugget Slugs**: 15 Nugget Slugs aus den Tool Buckets rund um den Sludge Fen @(56.3,8.6)'
   - id: cx165
     k: T
     en: '**Ignition** to Wizzlecrank''s Shredder @(56.5,7.5)'
     it: '**Ignition** al Wizzlecrank''s Shredder @(56.5,7.5)'
+    de: '**Ignition** bei Wizzlecrank''s Shredder abgeben @(56.5,7.5)'
   - id: cx166
     k: A
     en: '**The Escape** from Wizzlecrank''s Shredder: the escort starts at once, so rest first'
     it: '**The Escape** dal Wizzlecrank''s Shredder: la scorta parte subito, quindi riposati prima'
+    de: '**The Escape** von Wizzlecrank''s Shredder: Die Eskorte startet sofort, ruh dich also vorher aus'
   - id: cx167
     k: D
     en: '**The Escape**: protect the shredder from the Venture Co. ambushes until it is safe'
     it: '**The Escape**: proteggi lo shredder dagli agguati della Venture Co. finché è al sicuro'
+    de: '**The Escape**: Beschütze den Shredder vor den Hinterhalten der Venture Co., bis er in Sicherheit ist'
   - id: cx168
     k: D
     en: '**Echeyakee**: blow the Horn of Echeyakee at his lair and take his hide @(55.9,17.2)'
     it: '**Echeyakee**: suona l''Horn of Echeyakee nella sua tana e prendi la sua pelle @(55.9,17.2)'
+    de: '**Echeyakee**: Blas das Horn of Echeyakee an seinem Bau und nimm sein Fell @(55.9,17.2)'
   - id: cx169
     k: D
     class: [druid]
     race: [tauren]
     en: '**Gathering the Cure**: 5 Earthroot from the plants and 5 Kodo Horns from the Lost Barrens Kodos, on the plains as you go'
     it: '**Gathering the Cure**: 5 Earthroot dalle piante e 5 Kodo Horn dai Lost Barrens Kodo, nelle pianure strada facendo'
+    de: '**Gathering the Cure**: 5 Earthroot von den Pflanzen und 5 Kodo Horns von den Lost Barrens Kodos, nebenbei auf den Ebenen'
   - id: cx170
     k: T
     en: '**Nugget Slugs** to Wenikee Boltbucket @(49.0,11.2)'
     it: '**Nugget Slugs** a Wenikee Boltbucket @(49.0,11.2)'
+    de: '**Nugget Slugs** bei Wenikee Boltbucket abgeben @(49.0,11.2)'
   - id: cx171
     k: A
     en: '**Rilli Greasygob** from Wenikee Boltbucket: Rilli is in Orgrimmar, keep it'
     it: '**Rilli Greasygob** da Wenikee Boltbucket: Rilli è a Orgrimmar, tienila'
+    de: '**Rilli Greasygob** von Wenikee Boltbucket: Rilli ist in Orgrimmar, heb sie auf'
   - id: cx172
     k: T
     en: '**The Hermit Tanner** to Walton, on the ridge west of Vrang @(42.0,11.4)'
     it: '**The Hermit Tanner** a Walton, sulla cresta a ovest di Vrang @(42.0,11.4)'
+    de: '**The Hermit Tanner** bei Walton abgeben, auf dem Kamm westlich von Vrang @(42.0,11.4)'
   - id: cx173
     k: A
     en: '**Trouble in the Valley** from Walton'
     it: '**Trouble in the Valley** da Walton'
+    de: '**Trouble in the Valley** von Walton'
   - id: cx174
     k: D
     en: '**Trouble in the Valley**: Benedict''s Orders from Corporal Adamore, at the wrecked caravan @(41.8,15.8)'
     it: '**Trouble in the Valley**: Benedict''s Orders da Corporal Adamore, alla carovana distrutta @(41.8,15.8)'
+    de: '**Trouble in the Valley**: Benedict''s Orders von Corporal Adamore, an der zerstörten Karawane @(41.8,15.8)'
   - k: N
     en: 'The caravan guards come two or three at a time: pull from the edge.'
     it: 'Le guardie della carovana arrivano a due o tre alla volta: tirale dal bordo.'
+    de: 'Die Karawanenwachen kommen zu zweit oder zu dritt: Zieh vom Rand.'
   - id: cx175
     k: T
     en: '**Trouble in the Valley** to Walton @(42.0,11.4)'
     it: '**Trouble in the Valley** a Walton @(42.0,11.4)'
+    de: '**Trouble in the Valley** bei Walton abgeben @(42.0,11.4)'
   - id: cx176
     k: A
     en: '**Unwelcome Guests** from Walton'
     it: '**Unwelcome Guests** da Walton'
+    de: '**Unwelcome Guests** von Walton'
   - id: cx177
     k: D
     en: '**Unwelcome Guests**: kill Terry Longdrink when he and his marines come to the house, after about a minute of talk @(41.9,11.4)'
     it: '**Unwelcome Guests**: uccidi Terry Longdrink quando arriva alla casa con i suoi marines, dopo circa un minuto di dialogo @(41.9,11.4)'
+    de: '**Unwelcome Guests**: Töte Terry Longdrink, wenn er und seine Marines nach etwa einer Minute Gerede zum Haus kommen @(41.9,11.4)'
   - id: cx178
     k: T
     en: '**Unwelcome Guests** to Walton'
     it: '**Unwelcome Guests** a Walton'
+    de: '**Unwelcome Guests** bei Walton abgeben'
   - id: cx179
     k: D
     en: '**Harpy Lieutenants**: 6 Harpy Lieutenant Rings from the Witchwing Slayers, at the north-west end of the harpy hills @(38.8,14.9)'
     it: '**Harpy Lieutenants**: 6 Harpy Lieutenant Ring dai Witchwing Slayer, all''estremità nord-ovest delle colline delle arpie @(38.8,14.9)'
+    de: '**Harpy Lieutenants**: 6 Harpy Lieutenant Rings von den Witchwing Slayers, am Nordwestende der Harpyienhügel @(38.8,14.9)'
   - k: N
     en: 'The Slayers cast Execute when you are below 20% health.'
     it: 'Gli Slayer lanciano Execute quando sei sotto il 20% di vita.'
+    de: 'Die Slayers wirken Execute, wenn du unter 20% Gesundheit bist.'
   - id: cx180
     k: G
     en: 'back to the Crossroads @(52.2,31.0)'
     it: 'torna alle Crossroads @(52.2,31.0)'
+    de: 'zurück zum Crossroads @(52.2,31.0)'
   - id: cx181
     k: T
     en: '**Echeyakee** to Sergra Darkthorn @(52.2,31.0)'
     it: '**Echeyakee** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**Echeyakee** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx182
     k: A
     en: '**The Angry Scytheclaws** from Sergra Darkthorn'
     it: '**The Angry Scytheclaws** da Sergra Darkthorn'
+    de: '**The Angry Scytheclaws** von Sergra Darkthorn'
   - id: cx183
     k: T
     en: '**Harpy Lieutenants** to Darsok Swiftdagger @(51.6,30.9)'
     it: '**Harpy Lieutenants** a Darsok Swiftdagger @(51.6,30.9)'
+    de: '**Harpy Lieutenants** bei Darsok Swiftdagger abgeben @(51.6,30.9)'
   - id: cx184
     k: A
     en: '**Lost in Battle** from Mankrik @(52.0,31.6)'
     it: '**Lost in Battle** da Mankrik @(52.0,31.6)'
+    de: '**Lost in Battle** von Mankrik @(52.0,31.6)'
   - id: cx185
     k: T
     class: [druid]
     race: [tauren]
     en: '**Gathering the Cure** to Tonga Runetotem @(52.3,31.9)'
     it: '**Gathering the Cure** a Tonga Runetotem @(52.3,31.9)'
+    de: '**Gathering the Cure** bei Tonga Runetotem abgeben @(52.3,31.9)'
   - id: cx186
     k: A
     class: [druid]
     race: [tauren]
     en: '**Curing the Sick** from Tonga Runetotem'
     it: '**Curing the Sick** da Tonga Runetotem'
+    de: '**Curing the Sick** von Tonga Runetotem'
   - id: cx187
     k: D
     class: [druid]
     race: [tauren]
     en: '**Curing the Sick**: use the salve on 10 Sickly Gazelles, north of the road west of the Crossroads @(48.8,23.8)'
     it: '**Curing the Sick**: usa l''unguento su 10 Sickly Gazelle, a nord della strada a ovest delle Crossroads @(48.8,23.8)'
-- title: {en: 8 · The Escape, then the south (17–18), it: 8 · The Escape, poi il sud (17–18)}
+    de: '**Curing the Sick**: Benutze die Salbe an 10 Sickly Gazelles, nördlich der Straße westlich des Crossroads @(48.8,23.8)'
+- title: {en: 8 · The Escape, then the south (17–18), it: 8 · The Escape, poi il sud (17–18), de: '8 · The Escape'}
   steps:
   - id: cx188
     k: G
     en: 'fly to Ratchet from Devrak @(51.5,30.3)'
     it: 'vola a Ratchet da Devrak @(51.5,30.3)'
+    de: 'flieg mit Devrak nach Ratchet @(51.5,30.3)'
   - id: cx189
     k: T
     en: '**The Escape** to Sputtervalve @(63.0,37.2)'
     it: '**The Escape** a Sputtervalve @(63.0,37.2)'
+    de: '**The Escape** bei Sputtervalve abgeben @(63.0,37.2)'
   - id: cx190
     k: A
     en: '**Ziz Fizziks** from Sputtervalve: Ziz is in Stonetalon, keep it for the next chapter'
     it: '**Ziz Fizziks** da Sputtervalve: Ziz è a Stonetalon, tienila per il prossimo capitolo'
+    de: '**Ziz Fizziks** von Sputtervalve: Ziz ist in Stonetalon, heb sie für das nächste Kapitel auf'
   - id: cx191
     k: A
     en: '**Deepmoss Spider Eggs** from Mebok Mizzyrix: the eggs are in Stonetalon too @(62.4,37.6)'
     it: '**Deepmoss Spider Eggs** da Mebok Mizzyrix: anche le uova sono a Stonetalon @(62.4,37.6)'
+    de: '**Deepmoss Spider Eggs** von Mebok Mizzyrix: Die Eier sind auch in Stonetalon @(62.4,37.6)'
   - id: cx192
     k: G
     en: 'west into the plains, to the Stagnant Oasis @(55.6,42.8)'
     it: 'a ovest nelle pianure, fino alla Stagnant Oasis @(55.6,42.8)'
+    de: 'westlich in die Ebenen, zur Stagnant Oasis @(55.6,42.8)'
   - id: cx193
     k: D
     en: '**The Stagnant Oasis**: find the Bubbling Fissure, under the water of the oasis @(55.6,42.8)'
     it: '**The Stagnant Oasis**: trova il Bubbling Fissure, sott''acqua nell''oasi @(55.6,42.8)'
+    de: '**The Stagnant Oasis**: Finde die Bubbling Fissure, unter Wasser in der Oase @(55.6,42.8)'
   - id: cx194
     k: D
     en: '**Verog the Dervish**: kill the Kolkar around the oasis until Verog comes out, then take his head @(53.1,41.7)'
     it: '**Verog the Dervish**: uccidi i Kolkar intorno all''oasi finché esce Verog, poi prendi la sua testa @(53.1,41.7)'
+    de: '**Verog the Dervish**: Töte die Kolkar rund um die Oase, bis Verog herauskommt, dann nimm seinen Kopf @(53.1,41.7)'
   - id: cx195
     k: D
     en: '**Centaur Bracers**: finish the 15 bracers on the same Kolkar @(53.5,42.6)'
     it: '**Centaur Bracers**: completa i 15 bracciali sugli stessi Kolkar @(53.5,42.6)'
+    de: '**Centaur Bracers**: Schließ die 15 Bracers an denselben Kolkar ab @(53.5,42.6)'
   - id: cx196
     k: D
     en: '**The Angry Scytheclaws**: kill Sunscale Scytheclaws, then use their feathers on the blue, red and yellow nests @(52.5,46.3)'
     it: '**The Angry Scytheclaws**: uccidi i Sunscale Scytheclaw, poi usa le loro piume sui nidi blu, rosso e giallo @(52.5,46.3)'
+    de: '**The Angry Scytheclaws**: Töte Sunscale Scytheclaws, dann benutze ihre Federn auf den blauen, roten und gelben Nestern @(52.5,46.3)'
   - id: cx197
     k: D
     en: '**Raptor Horns**: 5 Intact Raptor Horns from the same Scytheclaws'
     it: '**Raptor Horns**: 5 Intact Raptor Horn dagli stessi Scytheclaw'
+    de: '**Raptor Horns**: 5 Intact Raptor Horns von denselben Scytheclaws'
   - k: N
     en: 'The Scytheclaws Thrash and hit hard: fight one at a time, at full health.'
     it: 'Gli Scytheclaw usano Thrash e colpiscono forte: combattili uno alla volta, con la vita piena.'
+    de: 'Die Scytheclaws wirken Thrash und schlagen hart zu: Kämpfe einzeln, mit voller Gesundheit.'
   - id: cx198
     k: D
     en: '**Lost in Battle**: find Mankrik''s wife, the Beaten Corpse at the small outpost south-west @(49.3,50.3)'
     it: '**Lost in Battle**: trova la moglie di Mankrik, il Beaten Corpse al piccolo avamposto a sud-ovest @(49.3,50.3)'
+    de: '**Lost in Battle**: Finde Mankriks Frau, den Beaten Corpse am kleinen Außenposten im Südwesten @(49.3,50.3)'
   - id: cx199
     k: D
     en: '**Chen''s Empty Keg**: a Thunder Lizard Horn from the Stormsnouts south of the outpost @(46.8,51.8)'
     it: '**Chen''s Empty Keg**: un Thunder Lizard Horn dagli Stormsnout a sud dell''avamposto @(46.8,51.8)'
+    de: '**Chen''s Empty Keg**: ein Thunder Lizard Horn von den Stormsnouts südlich des Außenpostens @(46.8,51.8)'
   - id: cx200
     k: G
     en: 'south along the road to Camp Taurajo @(44.9,59.0)'
     it: 'a sud lungo la strada fino a Camp Taurajo @(44.9,59.0)'
+    de: 'südlich die Straße entlang nach Camp Taurajo @(44.9,59.0)'
   - id: cx201
     k: D
     en: 'learn the Camp Taurajo flight path from Omusa Thunderhorn @(44.5,59.1)'
     it: 'impara il flight path di Camp Taurajo da Omusa Thunderhorn @(44.5,59.1)'
+    de: 'lern den Flugpunkt Camp Taurajo bei Omusa Thunderhorn @(44.5,59.1)'
   - id: cx202
     k: G
     en: 'fly to the Crossroads'
     it: 'vola alle Crossroads'
+    de: 'flieg zum Crossroads'
   - id: cx203
     k: T
     en: '**Lost in Battle** to Mankrik @(52.0,31.6)'
     it: '**Lost in Battle** a Mankrik @(52.0,31.6)'
+    de: '**Lost in Battle** bei Mankrik abgeben @(52.0,31.6)'
   - id: cx204
     k: T
     en: '**The Stagnant Oasis** to Tonga Runetotem @(52.3,31.9)'
     it: '**The Stagnant Oasis** a Tonga Runetotem @(52.3,31.9)'
+    de: '**The Stagnant Oasis** bei Tonga Runetotem abgeben @(52.3,31.9)'
   - id: cx205
     k: T
     en: '**The Angry Scytheclaws** to Sergra Darkthorn @(52.2,31.0)'
     it: '**The Angry Scytheclaws** a Sergra Darkthorn @(52.2,31.0)'
+    de: '**The Angry Scytheclaws** bei Sergra Darkthorn abgeben @(52.2,31.0)'
   - id: cx206
     k: T
     en: '**Centaur Bracers** and **Verog the Dervish** to Regthar Deathgate, west along the road @(45.3,28.4)'
     it: '**Centaur Bracers** e **Verog the Dervish** a Regthar Deathgate, a ovest lungo la strada @(45.3,28.4)'
+    de: '**Centaur Bracers** und **Verog the Dervish** bei Regthar Deathgate abgeben, westlich die Straße entlang @(45.3,28.4)'
   - k: N
     en: 'Mankrik, Tonga, Sergra and Regthar now offer quests for 19 and 20: the next chapter takes them.'
     it: 'Mankrik, Tonga, Sergra e Regthar ora offrono quest di livello 19 e 20: le prende il prossimo capitolo.'
+    de: 'Mankrik, Tonga, Sergra und Regthar bieten jetzt Quests für 19 und 20 an: Das nächste Kapitel nimmt sie.'
   - k: N
     en: 'Keep Chen''s Empty Keg and Raptor Horns for your next visit to Ratchet.'
     it: 'Tieni Chen''s Empty Keg e Raptor Horns per la prossima visita a Ratchet.'
-- title: {en: 9 · Orgrimmar or Thunder Bluff (18), it: 9 · Orgrimmar o Thunder Bluff (18)}
+    de: 'Heb Chen''s Empty Keg und Raptor Horns für deinen nächsten Besuch in Ratchet auf.'
+- title: {en: 9 · Orgrimmar or Thunder Bluff (18), it: 9 · Orgrimmar o Thunder Bluff (18), de: '9 · Orgrimmar oder Thunder Bluff (18)'}
   steps:
   - id: cx207
     k: G
     race: [orc, troll, windshaper, undead]
     en: 'fly to Orgrimmar from Devrak @(51.5,30.3)'
     it: 'vola a Orgrimmar da Devrak @(51.5,30.3)'
+    de: 'flieg mit Devrak nach Orgrimmar @(51.5,30.3)'
   - id: cx208
     k: T
     race: [orc, troll, windshaper, undead]
     en: '**Rilli Greasygob** to Rilli Greasygob, in the Valley of Honor @(76.5,24.4|Orgrimmar)'
     it: '**Rilli Greasygob** a Rilli Greasygob, nella Valley of Honor @(76.5,24.4|Orgrimmar)'
+    de: '**Rilli Greasygob** bei Rilli Greasygob abgeben, im Valley of Honor @(76.5,24.4|Orgrimmar)'
   - id: cx209
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
     race: [orc, troll, windshaper, undead]
     en: 'your level 16 and 18 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 16 e 18 dal trainer della tua classe a Orgrimmar'
+    de: 'deine Zauber von Level 16 und 18 bei deinem Lehrer in Orgrimmar'
   - id: cx220
     k: G
     class: [druid]
     race: [windshaper]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+    de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
   - id: cx221
     k: TR
     class: [druid]
     race: [windshaper]
     en: 'your level 16 and 18 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 16 e 18 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
+    de: 'deine Zauber von Level 16 und 18 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: cx222
     k: G
     class: [druid]
     race: [windshaper]
     en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
+    de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
   - id: cx210
     k: A
     race: [tauren]
     en: '**Apothecary Zamah** from Apothecary Helbrim: 45 minutes to bring it to Thunder Bluff @(51.4,30.1)'
     it: '**Apothecary Zamah** da Apothecary Helbrim: 45 minuti per portarla a Thunder Bluff @(51.4,30.1)'
+    de: '**Apothecary Zamah** von Apothecary Helbrim: 45 Minuten, um sie nach Thunder Bluff zu bringen @(51.4,30.1)'
   - id: cx211
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Devrak @(51.5,30.3)'
     it: 'vola a Thunder Bluff da Devrak @(51.5,30.3)'
+    de: 'flieg mit Devrak nach Thunder Bluff @(51.5,30.3)'
   - id: cx212
     k: T
     race: [tauren]
     en: '**Apothecary Zamah** to Apothecary Zamah, in the Pools of Vision under Spirit Rise @(22.8,20.9|Thunder Bluff)'
     it: '**Apothecary Zamah** ad Apothecary Zamah, nelle Pools of Vision sotto Spirit Rise @(22.8,20.9|Thunder Bluff)'
+    de: '**Apothecary Zamah** bei Apothecary Zamah abgeben, in den Pools of Vision unter Spirit Rise @(22.8,20.9|Thunder Bluff)'
   - id: cx213
     k: TR
     race: [tauren]
     en: 'your level 16 and 18 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 16 e 18 dal trainer della tua classe a Thunder Bluff'
+    de: 'deine Zauber von Level 16 und 18 bei deinem Lehrer in Thunder Bluff'
   - id: cx214
     k: T
     class: [druid]
     race: [tauren]
     en: '**Curing the Sick** to Dendrite Starblaze in Moonglade, with Teleport: Moonglade @(56.2,30.6|Moonglade)'
     it: '**Curing the Sick** a Dendrite Starblaze a Moonglade, con Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    de: '**Curing the Sick** bei Dendrite Starblaze in Moonglade abgeben, mit Teleport: Moonglade @(56.2,30.6|Moonglade)'
   - id: cx215
     k: A
     class: [druid]
     race: [tauren]
     en: '**Power over Poison** from Dendrite Starblaze'
     it: '**Power over Poison** da Dendrite Starblaze'
+    de: '**Power over Poison** von Dendrite Starblaze'
   - id: cx224
     k: G
     class: [druid]
     race: [tauren]
     en: 'fly back to Thunder Bluff from Bunthen Plainswind @(44.3,45.9|Moonglade): Teleport: Moonglade only goes one way'
     it: 'torna in volo a Thunder Bluff da Bunthen Plainswind @(44.3,45.9|Moonglade): Teleport: Moonglade va solo all''andata'
+    de: 'flieg mit Bunthen Plainswind zurück nach Thunder Bluff @(44.3,45.9|Moonglade): Teleport: Moonglade geht nur in eine Richtung'
   - id: cx216
     k: T
     class: [druid]
     race: [tauren]
     en: '**Power over Poison** to Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: '**Power over Poison** a Turak Runetotem, su Elder Rise @(76.5,27.2|Thunder Bluff)'
+    de: '**Power over Poison** bei Turak Runetotem abgeben, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
   - k: N
     race: [tauren]
     en: 'Keep Rilli Greasygob for your next visit to Orgrimmar.'
     it: 'Tieni Rilli Greasygob per la prossima visita a Orgrimmar.'
+    de: 'Heb Rilli Greasygob für deinen nächsten Besuch in Orgrimmar auf.'

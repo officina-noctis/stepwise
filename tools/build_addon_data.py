@@ -33,7 +33,11 @@ import yaml
 # Do steps are written "D" in the guide; Data.lua keeps the kind "C".
 KIND_ALIAS = {"D": "C"}
 STEP_KINDS = {"A", "T", "D", "G", "H", "TR", "S", "N"}
-STEP_KEYS = {"id", "k", "class", "race", "faction", "loc", "en", "it"}
+# the guide's languages: English, then the translations
+LANGS = ("en", "it", "de")
+TRANSLATIONS = LANGS[1:]
+LANG_NAMES = {"it": "Italian", "de": "German", "fr": "French"}
+STEP_KEYS = {"id", "k", "class", "race", "faction", "loc", *LANGS}
 FACTIONS = ("alliance", "horde")
 # faction -> its races in route.yaml, set by main(): a faction filter is a race filter on them
 FACTION_RACES = {}
@@ -158,7 +162,7 @@ def display(text, ref_titles):
 
 
 def lang_text(v, lang):
-    """A text of the guide: one string for both languages, or {en: ..., it: ...}."""
+    """A text of the guide: one string for every language, or {en: ..., it: ..., de: ...}."""
     if isinstance(v, dict):
         return v.get(lang) or v.get("en") or ""
     return v if v is not None else ""
@@ -178,17 +182,17 @@ def filter_value(v):
 
 
 def load_chapter(path, problems):
-    """guide/chapters/<id>.yaml or guide/dungeons/<id>.yaml -> (doc, {en, it} section titles,
-    English steps, Italian steps). A step: {id, k, text, filters, loc, coords, sec}; a note (N)
-    takes the id "<id of the step before>.n<count>"."""
+    """guide/chapters/<id>.yaml or guide/dungeons/<id>.yaml -> (doc, section titles by language,
+    steps by language). A step: {id, k, text, filters, loc, coords, sec}; a note (N) takes the id
+    "<id of the step before>.n<count>"."""
     doc = load_yaml(path) or {}
     name = path.stem
-    sections = {"en": [], "it": []}
-    steps = {"en": [], "it": []}
+    sections = {lang: [] for lang in LANGS}
+    steps = {lang: [] for lang in LANGS}
     last_id, note_n, seen = None, 0, set()
     for n, sec in enumerate(doc.get("sections") or [], 1):
-        sections["en"].append(lang_text(sec.get("title"), "en"))
-        sections["it"].append(lang_text(sec.get("title"), "it"))
+        for lang in LANGS:
+            sections[lang].append(lang_text(sec.get("title"), lang))
         for st in sec.get("steps") or []:
             where = "%s: %s" % (name, st.get("id") or "a note after %s" % (last_id or "the start"))
             extra = set(st) - STEP_KEYS
@@ -226,18 +230,19 @@ def load_chapter(path, problems):
                 seen.add(sid)
                 last_id = sid
                 note_n = 0
-            texts = {lang: (st.get(lang) or "").strip() for lang in ("en", "it")}
+            texts = {lang: (st.get(lang) or "").strip() for lang in LANGS}
             if not texts["en"]:
                 problems.append("%s: no English text" % where)
                 continue
             coords = {lang: [(float(a), float(b), z) for a, b, z in COORD_RE.findall(t)] for lang, t in texts.items()}
-            if texts["it"] and [c[:2] for c in coords["it"]] != [c[:2] for c in coords["en"]]:
-                problems.append("%s: the Italian text has other coordinates than the English one" % where)
+            for lang in TRANSLATIONS:
+                if texts[lang] and [c[:2] for c in coords[lang]] != [c[:2] for c in coords["en"]]:
+                    problems.append("%s: the %s text has other coordinates than the English one" % (where, LANG_NAMES[lang]))
             for lang, t in texts.items():
                 if t:
                     steps[lang].append({"id": sid, "k": kind, "text": t, "filters": filters, "loc": loc,
                                         "coords": coords[lang], "sec": n})
-    return doc, sections, steps["en"], steps["it"]
+    return doc, sections, steps
 
 
 # ---------------------------------------------------------------------------
@@ -412,14 +417,14 @@ def talent_plan(rows, problems, cls):
 
 
 def load_overview(path, problems):
-    """guide/overview.yaml -> ({en, it} pages for the addon, {en, it} talent plans by class).
+    """guide/overview.yaml -> (pages for the addon, talent plans by class), both by language.
     General pages first, then each class's pages; the addon shows the character's class pages
     first (talents on top), then the racials, then the rest. Lines keep their filters (a page's,
     a block's, a list item's or a table row's class and race), and a table row starting with
     levels carries them (lv)."""
     doc = load_yaml(path) or {}
-    out = {"en": [], "it": []}
-    talents = {"en": {}, "it": {}}
+    out = {lang: [] for lang in LANGS}
+    talents = {lang: {} for lang in LANGS}
 
     def page_filters(o, base=None):
         f = dict(base or {})
@@ -484,7 +489,7 @@ def load_overview(path, problems):
             lines.pop()
         return p
 
-    for lang in ("en", "it"):
+    for lang in LANGS:
         pages = [(render(pg, None, lang), None) for pg in doc.get("pages") or []]
         for cls, cpages in (doc.get("classes") or {}).items():
             pages += [(render(pg, cls, lang), cls) for pg in cpages or []]
@@ -982,14 +987,16 @@ def main():
     # QuestieDB's support/Forever folder, next to the zone table
     quest_xp = load_quest_xp(zones_path.parents[1]) if zones_path else {}
     ov_path = guide / "overview.yaml"
-    ov_pages, ov_plans = load_overview(ov_path, problems) if ov_path.exists() else ({"en": [], "it": []}, {"en": {}, "it": {}})
-    ov_talents, ov_talents_it = ov_plans["en"], ov_plans["it"]
-    # Italian talent points: only where the text differs (a respec, a row told as a whole)
-    talents_it = {}
-    for cls, plan in ov_talents_it.items():
-        diff = {lv: t for lv, t in plan.items() if t != ov_talents.get(cls, {}).get(lv)}
-        if diff:
-            talents_it[cls] = diff
+    ov_pages, ov_plans = load_overview(ov_path, problems) if ov_path.exists() else (
+        {lang: [] for lang in LANGS}, {lang: {} for lang in LANGS})
+    ov_talents = ov_plans["en"]
+    # translated talent points: only where the text differs (a respec, a row told as a whole)
+    talents_lang = {}
+    for lang in TRANSLATIONS:
+        for cls, plan in ov_plans[lang].items():
+            diff = {lv: t for lv, t in plan.items() if t != ov_talents.get(cls, {}).get(lv)}
+            if diff:
+                talents_lang.setdefault(lang, {})[cls] = diff
     # Quest state along each route: {open, turned, base, seq}. Routes share one state until a
     # chapter only some of them have (a starting zone); there they go on with a copy each, and a
     # chapter they have again in common merges their copies. Every faction has its own routes.
@@ -1050,8 +1057,9 @@ def main():
         if not ch_path.exists():
             problems.append("%s: no %s" % (cid, ch_path.relative_to(guide)))
             continue
-        meta, sections, steps_en, steps_it = load_chapter(ch_path, problems)
-        it_by_id = {s["id"]: s for s in steps_it}
+        meta, sections, steps_by_lang = load_chapter(ch_path, problems)
+        steps_en = steps_by_lang["en"]
+        tr_by_id = {lang: {s["id"]: s for s in steps_by_lang[lang]} for lang in TRANSLATIONS}
         zone = meta.get("zone") or ""
         # the factions the chapter is for: a prep guide says it (both when it doesn't), a
         # chapter of the route is its routes'
@@ -1162,10 +1170,12 @@ def main():
                 # Do step with no quest that names a boss: done when it dies
                 "kill": kill_targets(s["text"]) if s["k"] == "C" and not refs else None,
                 "en": display(s["text"], ref_titles),
-                "it": display(it_by_id[s["id"]]["text"], ref_titles) if s["id"] in it_by_id else None,
             }
-            if s["k"] != "N" and s["id"] not in it_by_id:
-                problems.append("no Italian text for %s" % s["id"])
+            for lang in TRANSLATIONS:
+                tr = tr_by_id[lang].get(s["id"])
+                step[lang] = display(tr["text"], ref_titles) if tr else None
+                if s["k"] != "N" and not tr:
+                    problems.append("no %s text for %s" % (LANG_NAMES[lang], s["id"]))
             steps_out.append(step)
 
         # Notes (N:) go inside the step they follow (or the next one, at the start of a section);
@@ -1180,9 +1190,9 @@ def main():
             return True
 
         def add_note(owner, st):
-            notes = owner.setdefault("notes", {"en": [], "it": [], "f": []})
-            notes["en"].append(st["en"])
-            notes["it"].append(st.get("it") or st["en"])
+            notes = owner.setdefault("notes", {**{lang: [] for lang in LANGS}, "f": []})
+            for lang in LANGS:
+                notes[lang].append(st.get(lang) or st["en"])
             notes["f"].append(st.get("f") or False)
 
         merged, pending = [], []
@@ -1215,8 +1225,9 @@ def main():
         steps_out = merged
 
         title = meta["title"]
-        title = dict(title) if isinstance(title, dict) else {"en": title, "it": title}
-        title.setdefault("it", title["en"])
+        title = dict(title) if isinstance(title, dict) else {"en": title}
+        for lang in TRANSLATIONS:
+            title.setdefault(lang, title["en"])
         chapters_out[cid] = {
             "title": title,
             "zone": zone,
@@ -1419,9 +1430,9 @@ def main():
         *(["  raceFaction = %s," % lua_val(race_faction),
            "  mainRoutes = %s," % lua_val(main_routes)] if set(race_faction.values()) != {"alliance"} else []),
         "  prep = %s," % lua_val(prep_out),
-        "  overview = %s," % lua_val({"en": ov_pages["en"], "it": ov_pages["it"] or None}),
+        "  overview = %s," % lua_val({lang: ov_pages[lang] or None for lang in LANGS}),
         "  talents = %s," % lua_val(ov_talents),
-        "  talentsIt = %s," % lua_val(talents_it),
+        "  talentsLang = %s," % lua_val(talents_lang),
         "  questXP = %s," % lua_val(dict(sorted(quest_xp.items()))),
         "  classes = %s," % lua_val(GUIDE_CLASSES),
         "  races = %s," % lua_val(CLASS_RACES),
