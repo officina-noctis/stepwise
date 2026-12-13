@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.5](https://github.com/officina-noctis/stepwise/compare/v1.1.4...v1.1.5) (2026-12-13)
+
+
+### Bug Fixes
+
+* Alliance guide review with fresh QuestieDB data ([#70](https://github.com/officina-noctis/stepwise/issues/70)) ([e864135](https://github.com/officina-noctis/stepwise/commit/e86413530b2ec57a4efacb2f319095bbaba70741))
+* guide review with fresh QuestieDB data, Vindael and Wendel chains ([e864135](https://github.com/officina-noctis/stepwise/commit/e86413530b2ec57a4efacb2f319095bbaba70741))
+* match quest titles only to quests of the character's own guide ([9722293](https://github.com/officina-noctis/stepwise/commit/97222939518bc9d078237f7219c487256abd8a5f))
+* match quest titles only within the character's own guide ([#71](https://github.com/officina-noctis/stepwise/issues/71)) ([9722293](https://github.com/officina-noctis/stepwise/commit/97222939518bc9d078237f7219c487256abd8a5f))
+
 ## [1.1.4](https://github.com/officina-noctis/stepwise/compare/v1.1.3...v1.1.4) (2026-12-12)
 
 
