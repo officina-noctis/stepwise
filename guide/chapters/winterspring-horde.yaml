@@ -28,16 +28,16 @@ sections:
     fr: '**Wild Guardians** : 15 Raging Owlbeasts dans les collines au nord-ouest d''Everlook @(58.7,31.7|Winterspring)'
   - id: wh004
     k: D
-    en: '**Chillwind Horns**: 8 Uncracked Chillwind Horns from the Fledgling Chillwinds along the road west of Everlook, about one in five @(46.4,38.5|Winterspring)'
-    it: '**Chillwind Horns**: 8 Uncracked Chillwind Horn dalle Fledgling Chillwind lungo la strada a ovest di Everlook, circa una su cinque @(46.4,38.5|Winterspring)'
-    de: '**Chillwind Horns**: 8 Uncracked Chillwind Horns von den Fledgling Chillwinds an der Straße westlich von Everlook, etwa jeder fünfte @(46.4,38.5|Winterspring)'
-    fr: '**Chillwind Horns** : 8 Uncracked Chillwind Horns sur les Fledgling Chillwinds le long de la route à l''ouest d''Everlook, environ une sur cinq @(46.4,38.5|Winterspring)'
+    en: '**Chillwind Horns**: 8 Uncracked Chillwind Horns from the Fledgling Chillwinds along the road west of Everlook, about one in five @(46.4,38.5|Winterspring). Felnok Steelspring takes them in Everlook in the next chapter: keep them.'
+    it: '**Chillwind Horns**: 8 Uncracked Chillwind Horn dalle Fledgling Chillwind lungo la strada a ovest di Everlook, circa una su cinque @(46.4,38.5|Winterspring). Felnok Steelspring li prende a Everlook nel prossimo capitolo: tienili.'
+    de: '**Chillwind Horns**: 8 Uncracked Chillwind Horns von den Fledgling Chillwinds an der Straße westlich von Everlook, etwa jeder fünfte @(46.4,38.5|Winterspring). Felnok Steelspring nimmt sie im nächsten Kapitel in Everlook: Behalt sie.'
+    fr: '**Chillwind Horns** : 8 Uncracked Chillwind Horns sur les Fledgling Chillwinds le long de la route à l''ouest d''Everlook, environ une sur cinq @(46.4,38.5|Winterspring). Felnok Steelspring les prend à Everlook au chapitre suivant : garde-les.'
   - id: wh005
     k: D
-    en: '**Are We There, Yeti?**: 10 Thick Yeti Furs from the Rogue Ice Thistles on the same road, about one in three @(39.6,39.7|Winterspring)'
-    it: '**Are We There, Yeti?**: 10 Thick Yeti Fur dai Rogue Ice Thistle sulla stessa strada, circa uno su tre @(39.6,39.7|Winterspring)'
-    de: '**Are We There, Yeti?**: 10 Thick Yeti Furs von den Rogue Ice Thistles an derselben Straße, etwa jeder dritte @(39.6,39.7|Winterspring)'
-    fr: '**Are We There, Yeti?** : 10 Thick Yeti Furs sur les Rogue Ice Thistles de la même route, environ une sur trois @(39.6,39.7|Winterspring)'
+    en: '**Are We There, Yeti?**: 10 Thick Yeti Furs from the Rogue Ice Thistles on the same road, about one in three @(39.6,39.7|Winterspring). Umi takes them in Everlook in the next chapter: keep them.'
+    it: '**Are We There, Yeti?**: 10 Thick Yeti Fur dai Rogue Ice Thistle sulla stessa strada, circa uno su tre @(39.6,39.7|Winterspring). Umi le prende a Everlook nel prossimo capitolo: tienile.'
+    de: '**Are We There, Yeti?**: 10 Thick Yeti Furs von den Rogue Ice Thistles an derselben Straße, etwa jeder dritte @(39.6,39.7|Winterspring). Umi nimmt sie im nächsten Kapitel in Everlook: Behalt sie.'
+    fr: '**Are We There, Yeti?** : 10 Thick Yeti Furs sur les Rogue Ice Thistles de la même route, environ une sur trois @(39.6,39.7|Winterspring). Umi les prend à Everlook au chapitre suivant : garde-les.'
   - id: wh006
     k: D
     en: '**Wild Guardians**: 15 Ragged Owlbeasts along the road further west @(44.3,38.2|Winterspring) and @(32.8,44.1|Winterspring)'
