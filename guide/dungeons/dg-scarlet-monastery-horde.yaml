@@ -6,7 +6,7 @@ zone: Tirisfal Glades
 levels: 30–46
 faction: horde
 sections:
-- title: {en: 1 · Thunder Bluff and the Undercity (33+), it: 1 · Thunder Bluff e Undercity (33+)}
+- title: {en: 1 · Thunder Bluff and the Undercity (33+), it: 1 · Thunder Bluff e Undercity (33+), de: '1 · Thunder Bluff und die Undercity (33+)'}
   steps:
   - id: ysm001
     k: A
@@ -14,119 +14,142 @@ sections:
     loc: out
     en: '**Compendium of the Fallen** from Sage Truthseeker, on Spirit Rise @(34.4,46.9|Thunder Bluff), if you pass through Thunder Bluff. Undead can''t take it.'
     it: '**Compendium of the Fallen** dal Sage Truthseeker, su Spirit Rise @(34.4,46.9|Thunder Bluff), se passi da Thunder Bluff. I non morti non possono prenderla.'
+    de: '**Compendium of the Fallen** von Sage Truthseeker, auf Spirit Rise @(34.4,46.9|Thunder Bluff), wenn du durch Thunder Bluff kommst. Untote können sie nicht annehmen.'
   - id: ysm002
     k: A
     loc: out
     en: '**Into The Scarlet Monastery** from Varimathras, in the Royal Quarter @(56.3,92.2|Undercity)'
     it: '**Into The Scarlet Monastery** da Varimathras, nel Royal Quarter @(56.3,92.2|Undercity)'
+    de: '**Into The Scarlet Monastery** von Varimathras, im Royal Quarter @(56.3,92.2|Undercity)'
   - id: ysm003
     k: A
     loc: out
     en: '**Hearts of Zeal** from Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity), after Going, Going, Guano!'
     it: '**Hearts of Zeal** dal Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity), dopo Going, Going, Guano!'
+    de: '**Hearts of Zeal** von Master Apothecary Faranell, im Apothecarium @(48.8,69.3|Undercity), nach Going, Going, Guano!'
   - id: ysm004
     k: A
     loc: out
     en: '**Test of Lore** from Parqual Fintallas, in the Apothecarium @(57.8,65.4|Undercity), only if you did the Test of Lore chain from Thousand Needles and Stonetalon'
     it: '**Test of Lore** da Parqual Fintallas, nell''Apothecarium @(57.8,65.4|Undercity), solo se hai fatto la chain di Test of Lore da Thousand Needles e Stonetalon'
+    de: '**Test of Lore** von Parqual Fintallas, im Apothecarium @(57.8,65.4|Undercity), nur wenn du die Test of Lore-Questreihe aus Thousand Needles und Stonetalon gemacht hast'
   - id: ysm005
     k: G
     loc: out
     en: out of the Undercity and east along the road through Tirisfal Glades to the Scarlet Monastery, in the north-east corner of the zone
     it: esci da Undercity e vai a est lungo la strada di Tirisfal Glades fino allo Scarlet Monastery, nell'angolo nord-est della zona
-- title: {en: 2 · Inside, it: 2 · Dentro}
+    de: 'aus der Undercity und östlich die Straße durch die Tirisfal Glades zum Scarlet Monastery, in der Nordostecke der Zone'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
   steps:
   - id: ysm006
     k: D
     loc: in
     en: '**Hearts of Zeal**: 20 Hearts of Zeal from the Scarlet humanoids, in every wing'
     it: '**Hearts of Zeal**: 20 Heart of Zeal dagli umanoidi Scarlet, in ogni ala'
+    de: '**Hearts of Zeal**: 20 Hearts of Zeal von den Scarlet-Humanoiden, in jedem Flügel'
   - id: ysm007
     k: D
     loc: in
     en: '**Into The Scarlet Monastery**: Houndmaster Loksey, the first boss of the Library'
     it: '**Into The Scarlet Monastery**: Houndmaster Loksey, il primo boss della Library'
+    de: '**Into The Scarlet Monastery**: Houndmaster Loksey, der erste Boss der Library'
   - id: ysm008
     k: D
     loc: in
     en: '**Test of Lore**: the Beginnings of the Undead Threat, open on a table in the first rooms after Houndmaster Loksey. Read it: Parqual asks about it.'
     it: '**Test of Lore**: il Beginnings of the Undead Threat, aperto su un tavolo nelle prime stanze dopo Houndmaster Loksey. Leggilo: Parqual ti fa una domanda.'
+    de: '**Test of Lore**: die Beginnings of the Undead Threat, aufgeschlagen auf einem Tisch in den ersten Räumen nach Houndmaster Loksey. Lies sie: Parqual fragt danach.'
   - id: ysm009
     k: D
     race: [orc, troll, tauren, windshaper]
     loc: in
     en: '**Compendium of the Fallen**: the black book on a shelf at the start of the last hallway before Arcanist Doan'
     it: '**Compendium of the Fallen**: il libro nero su uno scaffale all''inizio dell''ultimo corridoio prima di Arcanist Doan'
+    de: '**Compendium of the Fallen**: das schwarze Buch auf einem Regal am Anfang des letzten Flurs vor Arcanist Doan'
   - id: ysm010
     k: D
     loc: in
     en: '**Into The Scarlet Monastery**: Arcanist Doan, at the end of the Library'
     it: '**Into The Scarlet Monastery**: Arcanist Doan, in fondo alla Library'
+    de: '**Into The Scarlet Monastery**: Arcanist Doan, am Ende der Library'
   - id: ysm011
     k: D
     loc: in
     en: '**Into The Scarlet Monastery**: Herod, at the end of the Armory'
     it: '**Into The Scarlet Monastery**: Herod, in fondo all''Armory'
+    de: '**Into The Scarlet Monastery**: Herod, am Ende der Armory'
   - id: ysm012
     k: D
     loc: in
     en: '**Into The Scarlet Monastery**: Scarlet Commander Mograine, at the end of the Cathedral'
     it: '**Into The Scarlet Monastery**: lo Scarlet Commander Mograine, in fondo alla Cathedral'
+    de: '**Into The Scarlet Monastery**: Scarlet Commander Mograine, am Ende der Cathedral'
   - id: ysm020
     k: A
     loc: in
     en: '**Vorrel''s Revenge** from the dying Vorrel Sengutz, in the Graveyard'
     it: '**Vorrel''s Revenge** dal moribondo Vorrel Sengutz, nel Graveyard'
-- title: {en: 3 · After the run, it: 3 · Dopo la run}
+    de: '**Vorrel''s Revenge** vom sterbenden Vorrel Sengutz, im Graveyard'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
   steps:
   - id: ysm013
     k: G
     loc: out
     en: back west along the road to the Undercity
     it: torna a ovest lungo la strada fino a Undercity
+    de: 'zurück nach Westen die Straße entlang zur Undercity'
   - id: ysm014
     k: T
     loc: out
     en: '**Hearts of Zeal** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**Hearts of Zeal** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    de: '**Hearts of Zeal** bei Master Apothecary Faranell abgeben @(48.8,69.3|Undercity)'
   - id: ysm015
     k: T
     loc: out
     en: '**Test of Lore** to Parqual Fintallas @(57.8,65.4|Undercity)'
     it: '**Test of Lore** a Parqual Fintallas @(57.8,65.4|Undercity)'
+    de: '**Test of Lore** bei Parqual Fintallas abgeben @(57.8,65.4|Undercity)'
   - id: ysm016
     k: A
     loc: out
     en: the last **Test of Lore** from Parqual Fintallas
     it: l'ultima **Test of Lore** da Parqual Fintallas
+    de: 'das letzte **Test of Lore** von Parqual Fintallas'
   - id: ysm017
     k: T
     loc: out
     en: '**Test of Lore**: answer Parqual''s question about the book'
     it: '**Test of Lore**: rispondi alla domanda di Parqual sul libro'
+    de: '**Test of Lore**: Beantworte Parquals Frage zum Buch'
   - id: ysm018
     k: T
     loc: out
     en: '**Into The Scarlet Monastery** to Varimathras @(56.3,92.2|Undercity)'
     it: '**Into The Scarlet Monastery** a Varimathras @(56.3,92.2|Undercity)'
+    de: '**Into The Scarlet Monastery** bei Varimathras abgeben @(56.3,92.2|Undercity)'
   - id: ysm021
     k: G
     loc: out
     en: 'fly from the Undercity to Tarren Mill and ride north-west into the Alterac Mountains'
     it: 'vola da Undercity a Tarren Mill e cavalca a nord-ovest nelle Alterac Mountains'
+    de: 'flieg von der Undercity nach Tarren Mill und reite nach Nordwesten in die Alterac Mountains'
   - id: ysm022
     k: D
     loc: out
     en: '**Vorrel''s Revenge**: kill Nancy Vishas (elite 33), in the house with a jetty on the shore of Lordamere Lake, north-east of Dalaran, for Vorrel''s Wedding Ring @(32.3,32.8|Alterac Mountains)'
     it: '**Vorrel''s Revenge**: uccidi Nancy Vishas (elite 33), nella casa con il pontile sulla riva del Lordamere Lake, a nord-est di Dalaran, per Vorrel''s Wedding Ring @(32.3,32.8|Alterac Mountains)'
+    de: '**Vorrel''s Revenge**: Töte Nancy Vishas (Elite 33), im Haus mit Steg am Ufer des Lordamere Lake, nordöstlich von Dalaran, für Vorrel''s Wedding Ring @(32.3,32.8|Alterac Mountains)'
   - id: ysm023
     k: T
     loc: out
     en: '**Vorrel''s Revenge** to Monika Sengutz, in Tarren Mill @(62.7,18.9|Hillsbrad Foothills)'
     it: '**Vorrel''s Revenge** a Monika Sengutz, a Tarren Mill @(62.7,18.9|Hillsbrad Foothills)'
+    de: '**Vorrel''s Revenge** bei Monika Sengutz abgeben, in Tarren Mill @(62.7,18.9|Hillsbrad Foothills)'
   - id: ysm019
     k: T
     race: [orc, troll, tauren, windshaper]
     loc: out
     en: '**Compendium of the Fallen** to Sage Truthseeker @(34.4,46.9|Thunder Bluff), on your next visit to Thunder Bluff'
     it: '**Compendium of the Fallen** al Sage Truthseeker @(34.4,46.9|Thunder Bluff), alla prossima visita a Thunder Bluff'
+    de: '**Compendium of the Fallen** bei Sage Truthseeker abgeben @(34.4,46.9|Thunder Bluff), bei deinem nächsten Besuch in Thunder Bluff'

@@ -1600,7 +1600,9 @@ function FG:CreateOptions()
     choice("size", { { "small", "Small" }, { "medium", "Medium" }, { "large", "Large" } },
         function() return not FG.DB.ui.w and FG.DB.ui.size end, function(v) FG:SetWindowSize(v) end)
     label("Guide language")
-    choice("lang", { { "auto", "Game" }, { "en", "English" }, { "it", "Italiano" } },
+    local langs = { { "auto", "Game" } }
+    for _, l in ipairs(FG.LANGS) do langs[#langs + 1] = { l, FG.LANG_NAMES[l] } end
+    choice("lang", langs,
         function() return FG.DB.ui.lang or "auto" end, function(v) FG:SetLang(v) end)
     label("Text size")
     choice("font", { { 0.9, "90%" }, { 1, "100%" }, { 1.15, "115%" }, { 1.3, "130%" } },

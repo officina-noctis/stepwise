@@ -6,187 +6,222 @@ zone: Swamp of Sorrows
 levels: 50–60
 faction: horde
 sections:
-- title: {en: 1 · Ratchet and Tanaris (50+), it: 1 · Ratchet e Tanaris (50+)}
+- title: {en: 1 · Ratchet and Tanaris (50+), it: 1 · Ratchet e Tanaris (50+), de: '1 · Ratchet und Tanaris (50+)'}
   steps:
   - k: N
     class: [priest]
     en: Blood of Morphaz comes from Ogtinc in Azshara once The Ichor of Undeath is handed in (the main route does that chain in *Azshara*). Take it before you set out.
     it: Blood of Morphaz viene da Ogtinc ad Azshara dopo la consegna di The Ichor of Undeath (il percorso principale fa quella catena in *Azshara*). Prendila prima di partire.
+    de: 'Blood of Morphaz bekommst du von Ogtinc in Azshara, sobald The Ichor of Undeath abgegeben ist (die Hauptroute macht diese Questreihe in *Azshara*). Nimm sie an, bevor du aufbrichst.'
   - id: ytt001
     k: A
     loc: out
     en: '**Zapper Fuel** from Liv Rizzlefix, in Ratchet @(62.5,38.7|The Barrens), after Marvon''s Workshop'
     it: '**Zapper Fuel** da Liv Rizzlefix, a Ratchet @(62.5,38.7|The Barrens), dopo Marvon''s Workshop'
+    de: '**Zapper Fuel** von Liv Rizzlefix, in Ratchet @(62.5,38.7|The Barrens), nach Marvon''s Workshop'
   - id: ytt002
     k: G
     loc: out
     en: fly from Ratchet to Gadgetzan
     it: vola da Ratchet a Gadgetzan
+    de: 'flieg von Ratchet nach Gadgetzan'
   - id: ytt003
     k: A
     loc: out
     en: '**Into the Depths** and **Secret of the Circle** from Marvon Rivetseeker, at the Broken Pillar @(52.7,45.9|Tanaris), after The Stone Circle'
     it: '**Into the Depths** e **Secret of the Circle** da Marvon Rivetseeker, al Broken Pillar @(52.7,45.9|Tanaris), dopo The Stone Circle'
+    de: '**Into the Depths** und **Secret of the Circle** von Marvon Rivetseeker, am Broken Pillar @(52.7,45.9|Tanaris), nach The Stone Circle'
   - id: ytt004
     k: A
     loc: out
     en: '**The God Hakkar** from Yeh''kinya in Steamwheedle Port, only if you''ve already handed in The Ancient Egg (Zul''Farrak''s chain) @(67.0,22.4|Tanaris)'
     it: '**The God Hakkar** da Yeh''kinya a Steamwheedle Port, solo se hai già consegnato The Ancient Egg (catena di Zul''Farrak) @(67.0,22.4|Tanaris)'
+    de: '**The God Hakkar** von Yeh''kinya in Steamwheedle Port, nur wenn du The Ancient Egg (Zul''Farraks Questreihe) schon abgegeben hast @(67.0,22.4|Tanaris)'
   - id: ytt005
     k: G
     loc: out
     en: fly to Orgrimmar, take the zeppelin to Grom'gol and fly to Stonard
     it: vola a Orgrimmar, prendi lo zeppelin per Grom'gol e vola a Stonard
-- title: {en: 2 · Stonard and the Hinterlands, it: 2 · Stonard e le Hinterlands}
+    de: 'flieg nach Orgrimmar, nimm den Zeppelin nach Grom''gol und flieg nach Stonard'
+- title: {en: 2 · Stonard and the Hinterlands, it: 2 · Stonard e le Hinterlands, de: '2 · Stonard und die Hinterlands'}
   steps:
   - id: ytt006
     k: A
     loc: out
     en: '**Pool of Tears** from Fel''zerul, in Stonard @(47.9,54.8|Swamp of Sorrows)'
     it: '**Pool of Tears** da Fel''zerul, a Stonard @(47.9,54.8|Swamp of Sorrows)'
+    de: '**Pool of Tears** von Fel''zerul, in Stonard @(47.9,54.8|Swamp of Sorrows)'
   - id: ytt007
     k: A
     loc: out
     en: '**Voodoo Feathers** from the Fallen Hero of the Horde @(34.3,66.1|Swamp of Sorrows), after War on the Shadowsworn'
     it: '**Voodoo Feathers** dal Fallen Hero of the Horde @(34.3,66.1|Swamp of Sorrows), dopo War on the Shadowsworn'
+    de: '**Voodoo Feathers** vom Fallen Hero of the Horde @(34.3,66.1|Swamp of Sorrows), nach War on the Shadowsworn'
   - id: ytt008
     k: D
     loc: out
     en: '**Pool of Tears**: 10 Atal''ai Artifacts, on the bottom of the lake around the sunken temple @(74.6,51.9|Swamp of Sorrows), @(68.0,52.8|Swamp of Sorrows) and @(70.6,56.6|Swamp of Sorrows)'
     it: '**Pool of Tears**: 10 Atal''ai Artifact, sul fondo del lago intorno al tempio sommerso @(74.6,51.9|Swamp of Sorrows), @(68.0,52.8|Swamp of Sorrows) e @(70.6,56.6|Swamp of Sorrows)'
+    de: '**Pool of Tears**: 10 Atal''ai Artifacts, am Grund des Sees rund um den versunkenen Tempel @(74.6,51.9|Swamp of Sorrows), @(68.0,52.8|Swamp of Sorrows) und @(70.6,56.6|Swamp of Sorrows)'
   - id: ytt009
     k: T
     loc: out
     en: '**Pool of Tears** to Fel''zerul @(47.9,54.8|Swamp of Sorrows)'
     it: '**Pool of Tears** a Fel''zerul @(47.9,54.8|Swamp of Sorrows)'
+    de: '**Pool of Tears** bei Fel''zerul abgeben @(47.9,54.8|Swamp of Sorrows)'
   - id: ytt010
     k: A
     loc: out
     en: '**The Atal''ai Exile** from Fel''zerul'
     it: '**The Atal''ai Exile** da Fel''zerul'
+    de: '**The Atal''ai Exile** von Fel''zerul'
   - id: ytt011
     k: G
     loc: out
     en: fly from Stonard to Revantusk Village and ride west to Shadra'Alor
     it: vola da Stonard a Revantusk Village e cavalca a ovest fino a Shadra'Alor
+    de: 'flieg von Stonard nach Revantusk Village und reite nach Westen nach Shadra''Alor'
   - id: ytt012
     k: T
     loc: out
     en: '**The Atal''ai Exile** to the Atal''ai Exile, on a small platform beside the steps of a pyramid in Shadra''Alor @(33.8,75.2|The Hinterlands)'
     it: '**The Atal''ai Exile** all''Atal''ai Exile, su una piccola piattaforma accanto ai gradini di una piramide a Shadra''Alor @(33.8,75.2|The Hinterlands)'
+    de: '**The Atal''ai Exile** beim Atal''ai Exile abgeben, auf einer kleinen Plattform neben den Stufen einer Pyramide in Shadra''Alor @(33.8,75.2|The Hinterlands)'
   - id: ytt013
     k: A
     loc: out
     en: '**Return to Fel''Zerul** and **Jammal''an the Prophet** from the Atal''ai Exile'
     it: '**Return to Fel''Zerul** e **Jammal''an the Prophet** dall''Atal''ai Exile'
+    de: '**Return to Fel''Zerul** und **Jammal''an the Prophet** vom Atal''ai Exile'
   - id: ytt014
     k: G
     loc: out
     en: back east to Revantusk Village and fly to Stonard
     it: torna a est a Revantusk Village e vola a Stonard
+    de: 'zurück nach Osten nach Revantusk Village und flieg nach Stonard'
   - id: ytt015
     k: T
     loc: out
     en: '**Return to Fel''Zerul** to Fel''zerul @(47.9,54.8|Swamp of Sorrows)'
     it: '**Return to Fel''Zerul** a Fel''zerul @(47.9,54.8|Swamp of Sorrows)'
+    de: '**Return to Fel''Zerul** bei Fel''zerul abgeben @(47.9,54.8|Swamp of Sorrows)'
   - id: ytt016
     k: A
     loc: out
     en: '**The Temple of Atal''Hakkar** from Fel''zerul'
     it: '**The Temple of Atal''Hakkar** da Fel''zerul'
+    de: '**The Temple of Atal''Hakkar** von Fel''zerul'
   - id: ytt017
     k: G
     loc: out
     en: east to the lake. The entrance is down in the sunken temple, in the lake in the east of the swamp.
     it: a est fino al lago. L'ingresso è giù nel tempio sommerso, nel lago a est della palude.
+    de: 'nach Osten zum See. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes.'
   - id: ytt018
     k: D
     loc: both
     en: '**The Temple of Atal''Hakkar**: 20 Fetishes of Hakkar from the Atal''ai trolls, in the ruins outside and inside'
     it: '**The Temple of Atal''Hakkar**: 20 Fetish of Hakkar dai troll Atal''ai, nelle rovine fuori e dentro'
-- title: {en: 3 · Inside, it: 3 · Dentro}
+    de: '**The Temple of Atal''Hakkar**: 20 Fetishes of Hakkar von den Atal''ai-Trollen, in den Ruinen draußen und drinnen'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
   steps:
   - id: ytt019
     k: D
     loc: in
     en: '**Zapper Fuel**: 5 Atal''ai Haze from the Deep Lurkers, Murk Worms and Saturated Oozes'
     it: '**Zapper Fuel**: 5 Atal''ai Haze dai Deep Lurker, Murk Worm e Saturated Ooze'
+    de: '**Zapper Fuel**: 5 Atal''ai Haze von den Deep Lurkers, Murk Worms und Saturated Oozes'
   - id: ytt020
     k: D
     loc: in
     en: '**Secret of the Circle**: activate the six Atal''ai Statues on the lower balconies over the Pit of Refuse in this order: south, north, south-west, south-east, north-west, north-east. Kill Atal''alarion and click the Idol of Hakkar behind him.'
     it: '**Secret of the Circle**: attiva le sei Atal''ai Statue sui balconi inferiori sopra il Pit of Refuse in quest''ordine: sud, nord, sud-ovest, sud-est, nord-ovest, nord-est. Uccidi Atal''alarion e clicca l''Idol of Hakkar dietro di lui.'
+    de: '**Secret of the Circle**: Aktiviere die sechs Atal''ai Statues auf den unteren Balkonen über der Pit of Refuse in dieser Reihenfolge: Süd, Nord, Südwest, Südost, Nordwest, Nordost. Töte Atal''alarion und klick das Idol of Hakkar hinter ihm an.'
   - id: ytt021
     k: T
     loc: in
     en: '**Secret of the Circle** at the Idol of Hakkar'
     it: '**Secret of the Circle** all''Idol of Hakkar'
+    de: '**Secret of the Circle** am Idol of Hakkar'
   - id: ytt022
     k: T
     loc: in
     en: '**Into the Depths** at the Altar of Hakkar, at the top of the steps into the central pit'
     it: '**Into the Depths** all''Altar of Hakkar, in cima ai gradini verso la fossa centrale'
+    de: '**Into the Depths** am Altar of Hakkar, oben an den Stufen in die zentrale Grube'
   - id: ytt023
     k: D
     loc: in
     en: '**Jammal''an the Prophet**: kill the six troll minibosses on the upper balconies over the Pit of Sacrifice, then Jammal''an the Prophet for his head'
     it: '**Jammal''an the Prophet**: uccidi i sei miniboss troll sui balconi superiori sopra il Pit of Sacrifice, poi Jammal''an the Prophet per la sua testa'
+    de: '**Jammal''an the Prophet**: Töte die sechs Troll-Minibosse auf den oberen Balkonen über der Pit of Sacrifice, dann Jammal''an the Prophet für seinen Kopf'
   - id: ytt024
     k: D
     loc: in
     en: '**The God Hakkar**: only if you have it, summon and kill the Avatar of Hakkar and fill the egg'
     it: '**The God Hakkar**: solo se ce l''hai, evoca e uccidi l''Avatar of Hakkar e riempi l''uovo'
+    de: '**The God Hakkar**: nur wenn du sie hast, beschwöre und töte den Avatar of Hakkar und fülle das Ei'
   - id: ytt025
     k: D
     class: [priest]
     loc: in
     en: '**Blood of Morphaz**: the Blood of Morphaz, from Morphaz'
     it: '**Blood of Morphaz**: il Blood of Morphaz, da Morphaz'
+    de: '**Blood of Morphaz**: das Blood of Morphaz, von Morphaz'
   - id: ytt026
     k: D
     loc: in
     en: '**Voodoo Feathers**: the Amber, Blue and Green Voodoo Feathers from the troll minibosses'
     it: '**Voodoo Feathers**: le Amber, Blue e Green Voodoo Feather dai miniboss troll'
+    de: '**Voodoo Feathers**: die Amber, Blue und Green Voodoo Feathers von den Troll-Minibossen'
   - id: ytt027
     k: A
     loc: in
     en: '**The Essence of Eranikus**: right-click the Essence of Eranikus that the Shade of Eranikus drops'
     it: '**The Essence of Eranikus**: clic destro sull''Essence of Eranikus che lascia lo Shade of Eranikus'
+    de: '**The Essence of Eranikus**: Rechtsklick auf die Essence of Eranikus, die der Shade of Eranikus droppt'
   - id: ytt028
     k: T
     loc: in
     en: '**The Essence of Eranikus** at the Essence Font, in a back corner of his room'
     it: '**The Essence of Eranikus** all''Essence Font, in un angolo in fondo alla sua stanza'
-- title: {en: 4 · After the run, it: 4 · Dopo la run}
+    de: '**The Essence of Eranikus** am Essence Font, in einer hinteren Ecke seines Raums'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
   steps:
   - id: ytt029
     k: T
     loc: out
     en: '**The Temple of Atal''Hakkar** to Fel''zerul, in Stonard @(47.9,54.8|Swamp of Sorrows)'
     it: '**The Temple of Atal''Hakkar** a Fel''zerul, a Stonard @(47.9,54.8|Swamp of Sorrows)'
+    de: '**The Temple of Atal''Hakkar** bei Fel''zerul abgeben, in Stonard @(47.9,54.8|Swamp of Sorrows)'
   - id: ytt030
     k: T
     loc: out
     en: '**Voodoo Feathers** to the Fallen Hero of the Horde @(34.3,66.1|Swamp of Sorrows)'
     it: '**Voodoo Feathers** al Fallen Hero of the Horde @(34.3,66.1|Swamp of Sorrows)'
+    de: '**Voodoo Feathers** beim Fallen Hero of the Horde abgeben @(34.3,66.1|Swamp of Sorrows)'
   - id: ytt031
     k: T
     loc: out
     en: '**Jammal''an the Prophet** to the Atal''ai Exile @(33.8,75.2|The Hinterlands), on your next trip to the Hinterlands'
     it: '**Jammal''an the Prophet** all''Atal''ai Exile @(33.8,75.2|The Hinterlands), al prossimo viaggio nelle Hinterlands'
+    de: '**Jammal''an the Prophet** beim Atal''ai Exile abgeben @(33.8,75.2|The Hinterlands), bei deinem nächsten Weg in die Hinterlands'
   - id: ytt032
     k: T
     loc: out
     en: '**Zapper Fuel** to Larion, at Marshal''s Refuge @(45.5,8.7|Un''Goro Crater), on your next visit to Un''Goro'
     it: '**Zapper Fuel** a Larion, a Marshal''s Refuge @(45.5,8.7|Un''Goro Crater), alla prossima visita a Un''Goro'
+    de: '**Zapper Fuel** bei Larion abgeben, am Marshal''s Refuge @(45.5,8.7|Un''Goro Crater), bei deinem nächsten Besuch in Un''Goro'
   - id: ytt033
     k: T
     loc: out
     en: '**The God Hakkar** to Yeh''kinya @(67.0,22.4|Tanaris)'
     it: '**The God Hakkar** a Yeh''kinya @(67.0,22.4|Tanaris)'
+    de: '**The God Hakkar** bei Yeh''kinya abgeben @(67.0,22.4|Tanaris)'
   - id: ytt034
     k: T
     class: [priest]
     loc: out
     en: '**Blood of Morphaz** to Greta Mosshoof at the Emerald Sanctuary @(51.2,82.1|Felwood)'
     it: '**Blood of Morphaz** a Greta Mosshoof all''Emerald Sanctuary @(51.2,82.1|Felwood)'
+    de: '**Blood of Morphaz** bei Greta Mosshoof abgeben, am Emerald Sanctuary @(51.2,82.1|Felwood)'

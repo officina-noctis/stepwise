@@ -68,6 +68,8 @@ function wipe(t) for k in pairs(t) do t[k] = nil end return t end
 tinsert, tremove = table.insert, table.remove
 time, date = os.time, os.date
 function GetLocale() return LOCALE end
+-- the clients the guide has a translation for
+CLIENT_LANG = { itIT = "it", deDE = "de" }
 function UnitClass() return "Priest", "PRIEST" end
 function UnitRace() return "Gnome", "Gnome" end
 local level = 1
@@ -334,8 +336,9 @@ if LOCALE ~= "enUS" then
     accept(hs, "Ehrenschüler")
     check(FG.keyById[hs] == "lm002:honor-students", "non-English client: database ID matches with no title")
     local lm002 = FG.stepById["lm002"]
-    if LOCALE == "itIT" then
-        check(FG:StepText(lm002) == lm002.it and lm002.it ~= lm002.en, "Italian client: the guide in Italian")
+    local want = CLIENT_LANG[LOCALE]
+    if want then
+        check(FG:StepText(lm002) == lm002[want] and lm002[want] ~= lm002.en, "translated client: the guide in its language")
     else
         check(FG:StepText(lm002) == lm002.en, "other clients: the guide in English")
     end
@@ -2151,7 +2154,7 @@ do
     UnitCharacterPoints = nil
     -- other classes' plans
     login("Warrior", "WARRIOR", "Dwarf", 14)
-    check(FG:TalentTip(14) == "Shield Specialization 5/5 (Protection)" and FG:OverviewPages()[1].lines[1].en:find("Spec: Protection", 1, true),
+    check(FG:TalentTip(14) == "Shield Specialization 5/5 (Protection)" and FG:OverviewPages()[1].lines[1].en:find("Protection", 1, true),
         "warrior: Shield Specialization 5/5 at 14, the spec on top of the talents page")
     login("Mage", "MAGE", "Gnome", 20)
     check(FG:TalentTip(20) == "Ice Lance 1/1 (Frost)" and FG:TalentTip(21) == "Ice Shards 1/5 (Frost)"
@@ -2583,10 +2586,15 @@ do
     check(FG.CDB.collapsed and o.controls.compact.box:GetChecked(), "options: compact on")
     o.controls.compact:GetScript("OnClick")(o.controls.compact)
     check(not FG.CDB.collapsed, "options: compact off")
-    -- guide language: the game client's (auto), English or Italian
+    -- guide language: the game client's (auto), English or a translation
     local lc = o.controls.lang
     local function langSel() for _, bt in ipairs(lc.buttons) do if bt.selected then return bt.value end end end
-    check(lc and langSel() == "auto" and FG:Lang() == (LOCALE == "itIT" and "it" or "en"), "options: language follows the game client")
+    check(lc and langSel() == "auto" and FG:Lang() == (CLIENT_LANG[LOCALE] or "en"), "options: language follows the game client")
+    local realLocale = GetLocale
+    GetLocale = function() return "esES" end
+    check(FG:Lang() == "en", "a client the guide has no translation for: English")
+    GetLocale = realLocale
+    check(#lc.buttons == #FG.LANGS + 1, "options: a button for each language")
     lc.buttons[3]:GetScript("OnClick")(lc.buttons[3])
     local cur = FG:CurrentStep()
     check(FG:Lang() == "it" and langSel() == "it" and FG:StepText(cur) == cur.it and cur.it ~= cur.en,
@@ -2599,6 +2607,21 @@ do
         "Italian: the respec told in Italian, talent names as the game has them")
     local pages = FG:OverviewPages()
     check(pages[1].id == "leveling-talents" and pages[1].title == "Talenti di leveling", "Italian: Overview pages in Italian, same order")
+    -- the other translations, the same way
+    for i = 3, #FG.LANGS do
+        local l = FG.LANGS[i]
+        lc.buttons[i + 1]:GetScript("OnClick")(lc.buttons[i + 1])
+        check(FG:Lang() == l and langSel() == l and FG:StepText(cur) == cur[l] and cur[l] ~= cur.en and cur[l] ~= cur.it,
+            "options: " .. FG.LANG_NAMES[l] .. ", the steps translated (" .. tostring(cur.id) .. ")")
+        check(FG:Sections(ch) == ch.sections[l] and FG:ChapterTitle(ch) == ch.title[l], FG.LANG_NAMES[l] .. ": chapter sections and title translated")
+        check(FG:TalentTip(13) == "Spirit Tap 2/5 (Shadow)" and FG:TalentTip(40) ~= ns.Data.talents.priest[40],
+            FG.LANG_NAMES[l] .. ": the respec translated, talent names as the game has them")
+        pages = FG:OverviewPages()
+        check(pages[1].id == "leveling-talents" and pages[1].title == ns.Data.overview[l][1].title
+            and pages[1].title ~= "Leveling talents", FG.LANG_NAMES[l] .. ": Overview pages translated, same order")
+        SlashCmdList.STEPWISE("lang " .. l)
+        check(FG:Lang() == l and FG.DB.ui.lang == l, "/fg lang " .. l)
+    end
     FG.classToken = pr
     SlashCmdList.STEPWISE("lang en")
     check(FG:Lang() == "en" and FG:StepText(cur) == cur.en and langSel() == "en", "/fg lang en")

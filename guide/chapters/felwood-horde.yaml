@@ -6,249 +6,309 @@ zone: Felwood
 levels: 54–55
 provisional: true
 sections:
-- title: {en: 1 · Southern Felwood (54), it: 1 · Felwood sud (54)}
+- title: {en: 1 · Southern Felwood (54), it: 1 · Felwood sud (54), de: '1 · Südliches Felwood (54)'}
   steps:
   - id: fh001
     k: G
     en: 'fly from Orgrimmar to Splintertree Post'
     it: 'vola da Orgrimmar a Splintertree Post'
+    de: 'flieg von Orgrimmar nach Splintertree Post'
   - id: fh002
     k: G
     en: 'ride west along the road out of Splintertree Post, then take the road north into Felwood. Grazle, a friendly furbolg, stands by the road just past the border @(50.9,85.0)'
     it: 'cavalca a ovest lungo la strada fuori da Splintertree Post, poi prendi la strada a nord verso Felwood. Grazle, un furbolg amico, è accanto alla strada appena oltre il confine @(50.9,85.0)'
+    de: 'reite westlich die Straße aus Splintertree Post, dann nimm die Straße nach Norden nach Felwood. Grazle, ein freundlicher Furbolg, steht an der Straße direkt hinter der Grenze @(50.9,85.0)'
   - id: fh003
     k: A
     en: '**Timbermaw Ally** from Grazle @(50.9,85.0)'
     it: '**Timbermaw Ally** da Grazle @(50.9,85.0)'
+    de: '**Timbermaw Ally** von Grazle @(50.9,85.0)'
   - id: fh004
     k: D
     en: '**Timbermaw Ally**: 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners in Deadwood Village, just south-west of Grazle @(48.5,91.4)'
     it: '**Timbermaw Ally**: 6 Deadwood Warrior, 6 Deadwood Pathfinder e 6 Deadwood Gardener a Deadwood Village, appena a sud-ovest di Grazle @(48.5,91.4)'
+    de: '**Timbermaw Ally**: 6 Deadwood Warriors, 6 Deadwood Pathfinders und 6 Deadwood Gardeners in Deadwood Village, gleich südwestlich von Grazle @(48.5,91.4)'
   - id: fh005
     k: T
     en: '**Timbermaw Ally** to Grazle @(50.9,85.0)'
     it: '**Timbermaw Ally** a Grazle @(50.9,85.0)'
+    de: '**Timbermaw Ally** bei Grazle abgeben @(50.9,85.0)'
   - id: fh006
     k: A
     en: '**Speak to Nafien** from Grazle. Nafien guards Timbermaw Hold, at the north end of Felwood: keep it.'
     it: '**Speak to Nafien** da Grazle. Nafien sorveglia Timbermaw Hold, all''estremità nord di Felwood: tienila.'
+    de: '**Speak to Nafien** von Grazle. Nafien bewacht Timbermaw Hold, am Nordende von Felwood: Heb sie auf.'
   - k: N
     en: 'Keep the Deadwood Headdress Feathers the furbolgs drop: Grazle and Nafien each take five for a small quest (550 XP).'
     it: 'Tieni le Deadwood Headdress Feather che lasciano i furbolg: Grazle e Nafien ne prendono cinque ciascuno per una piccola quest (550 XP).'
+    de: 'Behalt die Deadwood Headdress Feathers, die die Furbolgs droppen: Grazle und Nafien nehmen je fünf für eine kleine Quest (550 XP).'
   - id: fh007
     k: G
     en: 'follow the road north to the Emerald Sanctuary, the druids'' camp @(51.1,81.8)'
     it: 'segui la strada a nord fino all''Emerald Sanctuary, il campo dei druidi @(51.1,81.8)'
+    de: 'folge der Straße nach Norden zum Emerald Sanctuary, dem Lager der Druiden @(51.1,81.8)'
   - id: fh008
     k: A
     en: '**Verifying the Corruption** from Taronn Redfeather @(50.9,81.6)'
     it: '**Verifying the Corruption** da Taronn Redfeather @(50.9,81.6)'
+    de: '**Verifying the Corruption** von Taronn Redfeather @(50.9,81.6)'
   - id: fh009
     k: A
     en: '**Forces of Jaedenar** from Greta Mosshoof @(51.2,82.1)'
     it: '**Forces of Jaedenar** da Greta Mosshoof @(51.2,82.1)'
+    de: '**Forces of Jaedenar** von Greta Mosshoof @(51.2,82.1)'
   - id: fh010
     k: A
     en: '**A Sampling of Putrescence** from Kelek Skykeeper @(51.1,81.8)'
     it: '**A Sampling of Putrescence** da Kelek Skykeeper @(51.1,81.8)'
+    de: '**A Sampling of Putrescence** von Kelek Skykeeper @(51.1,81.8)'
   - id: fh011
     k: A
     en: '**Cleansing Felwood** from Maybess Riverbreeze, just west of the Sanctuary @(46.8,83.1)'
     it: '**Cleansing Felwood** da Maybess Riverbreeze, appena a ovest del Sanctuary @(46.8,83.1)'
+    de: '**Cleansing Felwood** von Maybess Riverbreeze, gleich westlich des Sanctuary @(46.8,83.1)'
 - title: 2 · Jaedenar (54)
   steps:
   - id: fh012
     k: D
     en: '**A Sampling of Putrescence**: 8 Putrescent Bear Organs and 10 Putrescent Wolf Organs from the Angerclaw bears and Felpaw wolves you meet along the road @(45.3,84.3) and @(50.8,86.4)'
     it: '**A Sampling of Putrescence**: 8 Putrescent Bear Organ e 10 Putrescent Wolf Organ dagli orsi Angerclaw e dai lupi Felpaw che incontri lungo la strada @(45.3,84.3) e @(50.8,86.4)'
+    de: '**A Sampling of Putrescence**: 8 Putrescent Bear Organs und 10 Putrescent Wolf Organs von den Angerclaw-Bären und Felpaw-Wölfen, denen du an der Straße begegnest @(45.3,84.3) und @(50.8,86.4)'
   - id: fh013
     k: D
     en: '**Forces of Jaedenar**: 4 Jaedenar Hounds, 4 Jaedenar Guardians, 6 Jaedenar Adepts and 6 Jaedenar Cultists at Jaedenar, the ruined temple north of the glen @(38.1,60.5). The Spirit of Trey Lightforge (elite, 53) haunts its west end around 35,60.'
     it: '**Forces of Jaedenar**: 4 Jaedenar Hound, 4 Jaedenar Guardian, 6 Jaedenar Adept e 6 Jaedenar Cultist a Jaedenar, il tempio in rovina a nord della valle @(38.1,60.5). Lo Spirit of Trey Lightforge (elite, 53) infesta l''estremità ovest intorno a 35,60.'
+    de: '**Forces of Jaedenar**: 4 Jaedenar Hounds, 4 Jaedenar Guardians, 6 Jaedenar Adepts und 6 Jaedenar Cultists in Jaedenar, dem zerstörten Tempel nördlich des Tals @(38.1,60.5). Der Spirit of Trey Lightforge (Elite, 53) spukt an seinem Westende um 35,60.'
   - id: fh014
     k: G
     en: 'ride back to the Emerald Sanctuary'
     it: 'torna all''Emerald Sanctuary'
+    de: 'reite zurück zum Emerald Sanctuary'
   - id: fh015
     k: T
     en: '**Forces of Jaedenar** to Greta Mosshoof @(51.2,82.1)'
     it: '**Forces of Jaedenar** a Greta Mosshoof @(51.2,82.1)'
+    de: '**Forces of Jaedenar** bei Greta Mosshoof abgeben @(51.2,82.1)'
   - id: fh016
     k: A
     en: '**Collection of the Corrupt Water** from Greta Mosshoof'
     it: '**Collection of the Corrupt Water** da Greta Mosshoof'
+    de: '**Collection of the Corrupt Water** von Greta Mosshoof'
   - id: fh017
     k: T
     en: '**A Sampling of Putrescence** to Kelek Skykeeper @(51.1,81.8)'
     it: '**A Sampling of Putrescence** a Kelek Skykeeper @(51.1,81.8)'
+    de: '**A Sampling of Putrescence** bei Kelek Skykeeper abgeben @(51.1,81.8)'
 - title: 3 · Bloodvenom Post (54)
   steps:
   - id: fh018
     k: D
     en: '**Collection of the Corrupt Water**: use the Empty Canteen at the corrupted moonwell in the middle of Jaedenar @(35.2,59.8), on the road north'
     it: '**Collection of the Corrupt Water**: usa l''Empty Canteen al pozzo lunare corrotto al centro di Jaedenar @(35.2,59.8), sulla strada verso nord'
+    de: '**Collection of the Corrupt Water**: Benutze die Empty Canteen am verderbten Moonwell mitten in Jaedenar @(35.2,59.8), an der Straße nach Norden'
   - id: fh019
     k: G
     en: 'north along the road to Bloodvenom Post, the Horde camp @(34.4,53.0)'
     it: 'a nord lungo la strada fino a Bloodvenom Post, il campo dell''Orda @(34.4,53.0)'
+    de: 'nördlich die Straße entlang zum Bloodvenom Post, dem Horde-Lager @(34.4,53.0)'
   - id: fh020
     k: D
     en: 'learn the Bloodvenom Post flight path from Brakkar @(34.4,54.0)'
     it: 'impara il flight path di Bloodvenom Post da Brakkar @(34.4,54.0)'
+    de: 'lern den Flugpunkt Bloodvenom Post bei Brakkar @(34.4,54.0)'
   - id: fh021
     k: A
     en: '**Well of Corruption** from Winna Hazzard @(34.2,52.3)'
     it: '**Well of Corruption** da Winna Hazzard @(34.2,52.3)'
+    de: '**Well of Corruption** von Winna Hazzard @(34.2,52.3)'
   - id: fh022
     k: A
     en: '**A Husband''s Last Battle** from Dreka''Sur @(34.8,52.7). Overlord Ror is in Deadwood Village, back south: you pass there in the next chapter, keep it.'
     it: '**A Husband''s Last Battle** da Dreka''Sur @(34.8,52.7). Overlord Ror è a Deadwood Village, di nuovo a sud: ci passi nel prossimo capitolo, tienila.'
+    de: '**A Husband''s Last Battle** von Dreka''Sur @(34.8,52.7). Overlord Ror ist in Deadwood Village, zurück im Süden: Du kommst im nächsten Kapitel dort vorbei, heb sie auf.'
   - id: fh023
     k: A
     en: '**Wild Guardians** from Trull Failbane @(34.7,52.8). The owlbeasts are in Winterspring, in the next chapter: keep it.'
     it: '**Wild Guardians** da Trull Failbane @(34.7,52.8). Gli owlbeast sono a Winterspring, nel prossimo capitolo: tienila.'
+    de: '**Wild Guardians** von Trull Failbane @(34.7,52.8). Die Owlbeasts sind in Winterspring, im nächsten Kapitel: Heb sie auf.'
   - id: fh024
     k: D
     en: '**Well of Corruption**: fill the flask at the Jadefire satyrs'' corrupted moonwell, south of Bloodvenom Post @(32.3,66.6). Clear the satyrs around it first.'
     it: '**Well of Corruption**: riempi la fiaschetta al moonwell corrotto dei satiri Jadefire, a sud di Bloodvenom Post @(32.3,66.6). Prima elimina i satiri attorno.'
+    de: '**Well of Corruption**: Füll die Flasche am verderbten Moonwell der Jadefire-Satyrn, südlich des Bloodvenom Post @(32.3,66.6). Räum zuerst die Satyrn drumherum.'
   - id: fh025
     k: T
     en: '**Well of Corruption** to Winna Hazzard @(34.2,52.3)'
     it: '**Well of Corruption** a Winna Hazzard @(34.2,52.3)'
+    de: '**Well of Corruption** bei Winna Hazzard abgeben @(34.2,52.3)'
   - id: fh026
     k: A
     en: '**Corrupted Sabers** from Winna Hazzard. She gives you her kitten.'
     it: '**Corrupted Sabers** da Winna Hazzard. Ti dà il suo gattino.'
+    de: '**Corrupted Sabers** von Winna Hazzard. Sie gibt dir ihr Kätzchen.'
   - id: fh027
     k: D
     en: '**Corrupted Sabers**: release the kitten at the same moonwell, then bring it back to Winna @(32.3,66.6)'
     it: '**Corrupted Sabers**: libera il gattino allo stesso moonwell, poi riportalo da Winna @(32.3,66.6)'
+    de: '**Corrupted Sabers**: Lass das Kätzchen am selben Moonwell frei und bring es dann zu Winna zurück @(32.3,66.6)'
   - id: fh028
     k: T
     en: '**Corrupted Sabers** to Winna Hazzard @(34.2,52.3). Click the cat to release it to her.'
     it: '**Corrupted Sabers** a Winna Hazzard @(34.2,52.3). Clicca il gatto per lasciarlo a lei.'
-- title: {en: 4 · Northern Felwood and Timbermaw Hold (55), it: 4 · Felwood nord e Timbermaw Hold (55)}
+    de: '**Corrupted Sabers** bei Winna Hazzard abgeben @(34.2,52.3). Klick die Katze an, um sie ihr zu übergeben.'
+- title: {en: 4 · Northern Felwood and Timbermaw Hold (55), it: 4 · Felwood nord e Timbermaw Hold (55), de: '4 · Nördliches Felwood und Timbermaw Hold (55)'}
   steps:
   - id: fh029
     k: A
     en: '**Stag Lord''s Bauble** from the Statue of Malorne, by the road north-east of Bloodvenom Post @(42.1,47.3). Winna takes it: keep it for the next time you pass Bloodvenom.'
     it: '**Stag Lord''s Bauble** dalla Statue of Malorne, accanto alla strada a nord-est di Bloodvenom Post @(42.1,47.3). La prende Winna: tienila per la prossima volta che passi da Bloodvenom.'
+    de: '**Stag Lord''s Bauble** von der Statue of Malorne, an der Straße nordöstlich des Bloodvenom Post @(42.1,47.3). Winna nimmt es: Heb es für das nächste Mal auf, wenn du am Bloodvenom vorbeikommst.'
   - id: fh030
     k: D
     en: '**Verifying the Corruption**: follow the road north to Shatter Scar Vale, walk to each crater and kill 2 Entropic Beasts and 2 Entropic Horrors between them @(40.9,41.3). An Infernal Sentry (elite, 53) stands among the craters: walk round it.'
     it: '**Verifying the Corruption**: segui la strada a nord fino alla Shatter Scar Vale, vai a ogni cratere e uccidi 2 Entropic Beast e 2 Entropic Horror tra un cratere e l''altro @(40.9,41.3). Tra i crateri c''è un Infernal Sentry (elite, 53): giragli intorno.'
+    de: '**Verifying the Corruption**: Folge der Straße nach Norden zum Shatter Scar Vale, geh zu jedem Krater und töte zwischen ihnen insgesamt 2 Entropic Beasts und 2 Entropic Horrors @(40.9,41.3). Ein Infernal Sentry (Elite, 53) steht zwischen den Kratern: Geh drum herum.'
   - id: fh031
     k: D
     en: '**Cleansing Felwood**: 15 Blood Amber from the Warpwood treants of Irontree Woods, in the north-east, near the Alliance camp at Talonbranch Glade @(57.2,18.6)'
     it: '**Cleansing Felwood**: 15 Blood Amber dai treant Warpwood degli Irontree Woods, nel nord-est, vicino al campo dell''Alleanza di Talonbranch Glade @(57.2,18.6)'
+    de: '**Cleansing Felwood**: 15 Blood Amber von den Warpwood-Treants in den Irontree Woods, im Nordosten, nahe dem Allianz-Lager am Talonbranch Glade @(57.2,18.6)'
   - id: fh032
     k: G
     en: 'north along the road to the cave mouth of Timbermaw Hold'
     it: 'a nord lungo la strada fino all''ingresso della grotta di Timbermaw Hold'
+    de: 'nördlich die Straße entlang zum Höhleneingang von Timbermaw Hold'
   - id: fh033
     k: T
     en: '**Speak to Nafien** to Nafien, who guards the cave mouth @(64.8,8.2)'
     it: '**Speak to Nafien** a Nafien, che sorveglia l''ingresso della grotta @(64.8,8.2)'
+    de: '**Speak to Nafien** bei Nafien abgeben, der den Höhleneingang bewacht @(64.8,8.2)'
   - id: fh034
     k: A
     en: '**Deadwood of the North** from Nafien'
     it: '**Deadwood of the North** da Nafien'
+    de: '**Deadwood of the North** von Nafien'
   - id: fh035
     k: D
     en: '**Deadwood of the North**: 6 Deadwood Den Watchers, 6 Deadwood Avengers and 6 Deadwood Shamans in Felpaw Village, in the hills west of the cave @(62.5,8.4). Den Watchers are 53–54 and Avengers 54–55; they call friends within 25 yards below half health and run for help below 15%.'
     it: '**Deadwood of the North**: 6 Deadwood Den Watcher, 6 Deadwood Avenger e 6 Deadwood Shaman a Felpaw Village, sulle colline a ovest della grotta @(62.5,8.4). I Den Watcher sono 53–54 e gli Avenger 54–55; sotto metà vita chiamano aiuto entro 25 yard e sotto il 15% scappano a chiamare aiuto.'
+    de: '**Deadwood of the North**: 6 Deadwood Den Watchers, 6 Deadwood Avengers und 6 Deadwood Shamans in Felpaw Village, in den Hügeln westlich der Höhle @(62.5,8.4). Die Den Watchers sind 53–54 und die Avengers 54–55; sie rufen Freunde im Umkreis von 25 Metern unter halber Gesundheit und laufen unter 15% um Hilfe.'
   - id: fh036
     k: T
     en: '**Deadwood of the North** to Nafien @(64.8,8.2)'
     it: '**Deadwood of the North** a Nafien @(64.8,8.2)'
+    de: '**Deadwood of the North** bei Nafien abgeben @(64.8,8.2)'
   - id: fh037
     k: A
     en: '**Speak to Salfa** from Nafien'
     it: '**Speak to Salfa** da Nafien'
+    de: '**Speak to Salfa** von Nafien'
   - k: N
     en: 'Any Deadwood here can drop a Deadwood Ritual Totem: its quest needs Neutral with the Timbermaw, so leave it unless you have it.'
     it: 'Qualsiasi Deadwood qui può lasciare un Deadwood Ritual Totem: la sua quest richiede Neutral con i Timbermaw, quindi lascialo stare se non ce l''hai.'
+    de: 'Jeder Deadwood hier kann ein Deadwood Ritual Totem droppen: Seine Quest braucht Neutral bei den Timbermaw, also lass es liegen, außer du hast es.'
   - k: N
     en: 'Keep Verifying the Corruption, Collection of the Corrupt Water and Cleansing Felwood: the next chapter brings you back to the Emerald Sanctuary.'
     it: 'Tieni Verifying the Corruption, Collection of the Corrupt Water e Cleansing Felwood: il prossimo capitolo ti riporta all''Emerald Sanctuary.'
-- title: {en: 5 · Western Winterspring and Everlook (55), it: 5 · Winterspring ovest ed Everlook (55)}
+    de: 'Behalt Verifying the Corruption, Collection of the Corrupt Water und Cleansing Felwood: Das nächste Kapitel führt dich zurück zum Emerald Sanctuary.'
+- title: {en: 5 · Western Winterspring and Everlook (55), it: 5 · Winterspring ovest ed Everlook (55), de: '5 · Westliches Winterspring und Everlook (55)'}
   steps:
   - id: fh038
     k: G
     en: 'walk through Timbermaw Hold''s tunnel to its Winterspring end'
     it: 'attraversa il tunnel di Timbermaw Hold fino all''uscita su Winterspring'
+    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring'
   - id: fh039
     k: T
     en: '**Speak to Salfa** to Salfa, right at the tunnel''s exit @(27.7,34.5|Winterspring)'
     it: '**Speak to Salfa** a Salfa, proprio all''uscita del tunnel @(27.7,34.5|Winterspring)'
+    de: '**Speak to Salfa** bei Salfa abgeben, direkt am Tunnelausgang @(27.7,34.5|Winterspring)'
   - id: fh040
     k: G
     en: 'ride south to Donova Snowden''s camp beside the hot springs @(31.3,45.2|Winterspring)'
     it: 'vai a sud fino al campo di Donova Snowden accanto alle sorgenti calde @(31.3,45.2|Winterspring)'
+    de: 'reite südlich zu Donova Snowdens Lager neben den heißen Quellen @(31.3,45.2|Winterspring)'
   - id: fh041
     k: T
     en: '**It''s a Secret to Everybody** to Donova Snowden @(31.3,45.2|Winterspring)'
     it: '**It''s a Secret to Everybody** a Donova Snowden @(31.3,45.2|Winterspring)'
+    de: '**It''s a Secret to Everybody** bei Donova Snowden abgeben @(31.3,45.2|Winterspring)'
   - id: fh042
     k: A
     en: '**The Videre Elixir** from Donova Snowden. Gregan, in Feralas at the end of this chapter, brews it: keep it.'
     it: '**The Videre Elixir** da Donova Snowden. Gregan, a Feralas alla fine di questo capitolo, la prepara: tienila.'
+    de: '**The Videre Elixir** von Donova Snowden. Gregan, in Feralas am Ende dieses Kapitels, braut es: Heb sie auf.'
   - id: fh043
     k: G
     en: 'ride east along the road to Everlook @(61.4,38.8|Winterspring)'
     it: 'vai a est lungo la strada fino a Everlook @(61.4,38.8|Winterspring)'
+    de: 'reite östlich die Straße entlang nach Everlook @(61.4,38.8|Winterspring)'
   - id: fh044
     k: D
     en: 'learn the Everlook flight path from Yugrek @(60.5,36.3|Winterspring)'
     it: 'impara il flight path di Everlook da Yugrek @(60.5,36.3|Winterspring)'
+    de: 'lern den Flugpunkt Everlook bei Yugrek @(60.5,36.3|Winterspring)'
   - id: fh045
     k: H
     en: 'set your hearthstone with Innkeeper Vizzie @(61.4,38.8|Winterspring). The next chapter starts in Winterspring.'
     it: 'imposta la hearthstone da Innkeeper Vizzie @(61.4,38.8|Winterspring). Il prossimo capitolo comincia a Winterspring.'
+    de: 'setz deinen Ruhestein bei Innkeeper Vizzie @(61.4,38.8|Winterspring). Das nächste Kapitel beginnt in Winterspring.'
   - id: fh046
     k: T
     en: '**Felnok Steelspring** to Felnok Steelspring @(61.6,38.6|Winterspring)'
     it: '**Felnok Steelspring** a Felnok Steelspring @(61.6,38.6|Winterspring)'
+    de: '**Felnok Steelspring** bei Felnok Steelspring abgeben @(61.6,38.6|Winterspring)'
   - id: fh047
     k: A
     en: '**Chillwind Horns** from Felnok Steelspring. The Chillwind Chimaeras are on Winterspring''s road, in the next chapter: keep it.'
     it: '**Chillwind Horns** da Felnok Steelspring. Le Chillwind Chimaera sono sulla strada di Winterspring, nel prossimo capitolo: tienila.'
+    de: '**Chillwind Horns** von Felnok Steelspring. Die Chillwind Chimaeras sind an der Straße von Winterspring, im nächsten Kapitel: Heb sie auf.'
 - title: 6 · Feralas (55)
   steps:
   - id: fh048
     k: G
     en: 'fly from Everlook to Camp Mojache'
     it: 'vola da Everlook a Camp Mojache'
+    de: 'flieg von Everlook nach Camp Mojache'
   - id: fh049
     k: T
     en: '**Return to Witch Doctor Uzer''i** to Witch Doctor Uzer''i @(74.4,43.4|Feralas)'
     it: '**Return to Witch Doctor Uzer''i** a Witch Doctor Uzer''i @(74.4,43.4|Feralas)'
+    de: '**Return to Witch Doctor Uzer''i** bei Witch Doctor Uzer''i abgeben @(74.4,43.4|Feralas)'
   - k: N
     en: 'Uzer''i''s Muisek quests are 45–50 and send you all over Feralas: skip them.'
     it: 'Le missioni Muisek di Uzer''i sono di livello 45–50 e ti mandano per tutta Feralas: saltale.'
+    de: 'Uzer''is Muisek-Quests sind 45–50 und schicken dich quer durch Feralas: Überspring sie.'
   - id: fh050
     k: G
     en: 'ride west along the road to Gregan''s camp, north of the Twin Colossals @(45.1,25.6|Feralas)'
     it: 'cavalca a ovest lungo la strada fino al campo di Gregan, a nord dei Twin Colossals @(45.1,25.6|Feralas)'
+    de: 'reite westlich die Straße entlang zu Gregans Lager, nördlich der Twin Colossals @(45.1,25.6|Feralas)'
   - id: fh051
     k: A
     en: 'the second **The Videre Elixir** from Gregan Brewspewer @(45.1,25.6|Feralas): he brews it from an Evoroot'
     it: 'la seconda **The Videre Elixir** da Gregan Brewspewer @(45.1,25.6|Feralas): la prepara da un''Evoroot'
+    de: 'das zweite **The Videre Elixir** von Gregan Brewspewer @(45.1,25.6|Feralas): Er braut es aus einer Evoroot'
   - id: fh052
     k: D
     en: '**The Videre Elixir**: the Evoroot grows inside a ruined building north of Rockbiter @(44.5,10.2|Feralas). Climb in through the break in its wall from the ledge beside it, or use the Bait Gregan sells beside Miblon Snarltooth, who guards the front door, to draw him off.'
     it: '**The Videre Elixir**: la Evoroot cresce dentro un edificio in rovina a nord di Rockbiter @(44.5,10.2|Feralas). Entra dalla breccia nel muro dalla cengia accanto, oppure usa la Bait che vende Gregan accanto a Miblon Snarltooth, che sorveglia la porta principale, per allontanarlo.'
+    de: '**The Videre Elixir**: Die Evoroot wächst in einem zerstörten Gebäude nördlich von Rockbiter @(44.5,10.2|Feralas). Klettere durch die Lücke in der Wand vom Sims daneben hinein, oder benutze den Bait, den Gregan verkauft, neben Miblon Snarltooth, der die Vordertür bewacht, um ihn wegzulocken.'
   - id: fh053
     k: T
     en: '**The Videre Elixir** to Gregan Brewspewer @(45.1,25.6|Feralas)'
     it: '**The Videre Elixir** a Gregan Brewspewer @(45.1,25.6|Feralas)'
+    de: '**The Videre Elixir** bei Gregan Brewspewer abgeben @(45.1,25.6|Feralas)'
   - k: N
     en: 'Gregan gives you three Videre Elixirs: keep them. Donova takes one for The Videre Elixir in the next chapter.'
     it: 'Gregan ti dà tre Videre Elixir: tienili. Donova ne prende uno per The Videre Elixir nel prossimo capitolo.'
+    de: 'Gregan gibt dir drei Videre Elixirs: Behalt sie. Donova nimmt eines für The Videre Elixir im nächsten Kapitel.'
   - id: fh054
     k: H
     en: 'hearth to Everlook'
     it: 'torna a Everlook con la pietra del ritorno'
+    de: 'Ruhestein nach Everlook'
   - k: N
     en: 'Next: Winterspring and Un''Goro Crater (chapter *Winterspring · Un''Goro Crater*).'
     it: 'Prossima tappa: Winterspring e Un''Goro Crater (capitolo *Winterspring · Un''Goro Crater*).'
+    de: 'Weiter: Winterspring und Un''Goro Crater (Kapitel *Winterspring · Un''Goro Crater*).'

@@ -5,274 +5,333 @@ title: Dun Morogh II · Hall of Thanes
 zone: Dun Morogh
 levels: 16–17
 sections:
-- title: {en: 1 · Earthseer Farsen's chain (16), it: 1 · La chain di Earthseer Farsen (16)}
+- title: {en: 1 · Earthseer Farsen's chain (16), it: 1 · La chain di Earthseer Farsen (16), de: '1 · Earthseer Farsens Questreihe (16)'}
   steps:
   - id: ht001
     k: G
     en: from Thelsamar, take the road west through South Gate Pass back into Dun Morogh
     it: da Thelsamar prendi la strada verso ovest per South Gate Pass e rientra in Dun Morogh
+    de: 'nimm von Thelsamar die Straße nach Westen durch South Gate Pass zurück nach Dun Morogh'
   - id: ht002
     k: A
     en: '**Farsen''s Watch** and **Nip ''Em in the Bud** from Earthseer Farsen, on the hillside above Gol''Bolar Quarry, if you didn''t take them at 11 @(64.8,58.4)'
     it: '**Farsen''s Watch** e **Nip ''Em in the Bud** da Earthseer Farsen, sulla collina sopra Gol''Bolar Quarry, se non le hai prese all''11 @(64.8,58.4)'
+    de: '**Farsen''s Watch** und **Nip ''Em in the Bud** von Earthseer Farsen, am Hang über Gol''Bolar Quarry, falls du sie nicht mit 11 genommen hast @(64.8,58.4)'
   - id: ht003
     k: D
     en: '**Farsen''s Watch**: ask Farsen for his far sight and watch the Dark Iron camp'
     it: '**Farsen''s Watch**: chiedi a Farsen la sua far sight e osserva il campo Dark Iron'
+    de: '**Farsen''s Watch**: Bitte Farsen um seine Fernsicht und beobachte das Dark Iron-Lager'
   - id: ht004
     k: T
     en: '**Farsen''s Watch** to Earthseer Farsen'
     it: '**Farsen''s Watch** a Earthseer Farsen'
+    de: '**Farsen''s Watch** bei Earthseer Farsen abgeben'
   - id: ht005
     k: D
     en: '**Nip ''Em in the Bud**: 10 Dark Iron Spies around Ironband''s Compound, in southeast Dun Morogh @(76.7,60.7)'
     it: '**Nip ''Em in the Bud**: 10 Dark Iron Spy intorno a Ironband''s Compound, nel sud-est di Dun Morogh @(76.7,60.7)'
+    de: '**Nip ''Em in the Bud**: 10 Dark Iron Spies rund um Ironband''s Compound, im Südosten von Dun Morogh @(76.7,60.7)'
   - id: ht044
     k: D
     class: [paladin]
     race: [dwarf]
     en: '**The Tome of Divinity**: Narm Faulk lies dead on the smallest of three little hills north-east of Ironband''s Compound, between Helm''s Bed Lake and the Dark Iron camp. Target him and use the Symbol of Life @(78.3,58.1)'
     it: '**The Tome of Divinity**: Narm Faulk giace morto sulla più piccola di tre collinette a nord-est dell''Ironband''s Compound, tra Helm''s Bed Lake e il campo Dark Iron. Selezionalo e usa il Symbol of Life @(78.3,58.1)'
+    de: '**The Tome of Divinity**: Narm Faulk liegt tot auf dem kleinsten von drei kleinen Hügeln nordöstlich von Ironband''s Compound, zwischen Helm''s Bed Lake und dem Dark Iron-Lager. Wähl ihn an und benutze das Symbol of Life @(78.3,58.1)'
   - id: ht045
     k: T
     class: [paladin]
     race: [dwarf]
     en: '**The Tome of Divinity** to Narm Faulk'
     it: '**The Tome of Divinity** a Narm Faulk'
+    de: '**The Tome of Divinity** bei Narm Faulk abgeben'
   - id: ht046
     k: A
     class: [paladin]
     race: [dwarf]
     en: 'the next **The Tome of Divinity** from Narm Faulk: the Dark Iron Script'
     it: 'la **The Tome of Divinity** successiva da Narm Faulk: il Dark Iron Script'
+    de: 'das nächste **The Tome of Divinity** von Narm Faulk: das Dark Iron Script'
   - id: ht047
     k: D
     class: [paladin]
     race: [dwarf]
     en: '**The Tome of Divinity**: the Dark Iron Script drops from the same Dark Iron Spies as Nip ''Em in the Bud, about one in two. They run for help at low health. @(77.5,61.2)'
     it: '**The Tome of Divinity**: il Dark Iron Script lo lasciano gli stessi Dark Iron Spy di Nip ''Em in the Bud, circa uno su due. Scappano a chiamare aiuto quando hanno poca vita. @(77.5,61.2)'
+    de: '**The Tome of Divinity**: Das Dark Iron Script droppt von denselben Dark Iron Spies wie Nip ''Em in the Bud, etwa bei jedem zweiten. Sie laufen bei wenig Gesundheit um Hilfe. @(77.5,61.2)'
   - k: N
     en: 'One of the spies drops the **Dark Iron Map**. Players report it after 2 to 10 kills: keep killing spies until you have it, even after the 10 kills.'
     it: 'Uno degli spy droppa la **Dark Iron Map**. Secondo i giocatori arriva dopo 2–10 kill: continua a uccidere spy finché non ce l''hai, anche dopo averne uccisi 10.'
+    de: 'Einer der Spies droppt die **Dark Iron Map**. Spieler berichten sie nach 2 bis 10 Kills: Töte weiter Spies, bis du sie hast, auch nach den 10 Kills.'
   - id: ht032
     k: D
     class: [warrior]
     race: [gnome, dwarf, nightelf, human]
     en: '**Ironband''s Compound**: in the southern building of the compound, go down to the basement past the Dark Iron dwarves and open Ironband''s Strongbox for the Umbral Ore @(78.0,62.2)'
     it: '**Ironband''s Compound**: nell''edificio a sud del compound, scendi nel seminterrato oltre i Dark Iron e apri l''Ironband''s Strongbox per l''Umbral Ore @(78.0,62.2)'
+    de: '**Ironband''s Compound**: Geh im südlichen Gebäude des Compounds an den Dark Iron-Zwergen vorbei in den Keller und öffne Ironband''s Strongbox für das Umbral Ore @(78.0,62.2)'
   - id: ht006
     k: A
     en: '**Underground Map**: right-click the Dark Iron Map in your bags'
     it: '**Underground Map**: clic destro sulla Dark Iron Map nelle borse'
+    de: '**Underground Map**: Rechtsklick auf die Dark Iron Map in deinen Taschen'
   - id: ht007
     k: T
     en: '**Nip ''Em in the Bud** and **Underground Map** to Earthseer Farsen'
     it: '**Nip ''Em in the Bud** e **Underground Map** a Earthseer Farsen'
+    de: '**Nip ''Em in the Bud** und **Underground Map** bei Earthseer Farsen abgeben'
   - id: ht008
     k: A
     en: '**Old Ironforge Incursion** from Earthseer Farsen'
     it: '**Old Ironforge Incursion** da Earthseer Farsen'
+    de: '**Old Ironforge Incursion** von Earthseer Farsen'
   - id: ht009
     k: D
     race: [gnome, dwarf]
     en: '**Protecting the Herd**: if you skipped Vagash at 11, at 16 you can kill him solo at Amberstill Ranch, on your way west. Keep out of melee range when he casts Glacial Roar.'
     it: '**Protecting the Herd**: se all''11 hai saltato Vagash, al 16 puoi ucciderlo in solo all''Amberstill Ranch, sulla strada verso ovest. Stai fuori dalla mischia quando lancia Glacial Roar.'
+    de: '**Protecting the Herd**: Wenn du Vagash mit 11 übersprungen hast, kannst du ihn mit 16 solo am Amberstill Ranch töten, auf deinem Weg nach Westen. Bleib außerhalb der Nahkampfreichweite, wenn er Glacial Roar wirkt.'
   - id: ht010
     k: T
     race: [gnome, dwarf]
     en: '**Protecting the Herd** to Rudra Amberstill'
     it: '**Protecting the Herd** a Rudra Amberstill'
+    de: '**Protecting the Herd** bei Rudra Amberstill abgeben'
   - id: ht011
     k: T
     race: [gnome, dwarf]
     en: the second **Rime's Wrath** to Father Gavin, if you didn't turn it in at 11 @(57.6,44.8)
     it: la seconda **Rime's Wrath** a Father Gavin, se non l'hai consegnata all'11 @(57.6,44.8)
+    de: 'das zweite **Rime''s Wrath** bei Father Gavin abgeben, wenn du es nicht mit 11 abgegeben hast @(57.6,44.8)'
   - id: ht012
     k: G
     en: Ironforge, along the road west and then north
     it: Ironforge, seguendo la strada verso ovest e poi a nord
-- title: {en: '2 · Ironforge: getting ready (16)', it: '2 · Ironforge: preparazione (16)'}
+    de: 'Ironforge, die Straße nach Westen und dann nach Norden'
+- title: {en: '2 · Ironforge: getting ready (16)', it: '2 · Ironforge: preparazione (16)', de: '2 · Ironforge: Vorbereitung (16)'}
   steps:
   - id: ht013
     k: TR
     class: [priest]
     en: Heal at level 16, in the Hall of Mysteries @(24.8,10.0|Ironforge)
     it: Heal al 16, nella Hall of Mysteries @(24.8,10.0|Ironforge)
+    de: 'Heal auf Level 16, in der Hall of Mysteries @(24.8,10.0|Ironforge)'
   - id: ht037
     k: TR
     class: [hunter]
     en: Immolation Trap, Mongoose Bite and Raptor Strike (Rank 3) at level 16 from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge)
     it: Immolation Trap, Mongoose Bite e Raptor Strike (Rank 3) al livello 16 da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge)
+    de: 'Immolation Trap, Mongoose Bite und Raptor Strike (Rank 3) auf Level 16 bei Olmin Burningbeard in der Hall of Arms @(70.9,83.6|Ironforge)'
   - id: ht038
     k: TR
     class: [rogue]
     en: Feint, Pick Lock and Eviscerate (Rank 3) at level 16 from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge)
     it: Feint, Pick Lock ed Eviscerate (Rank 3) al livello 16 da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge)
+    de: 'Feint, Pick Lock und Eviscerate (Rank 3) auf Level 16 bei Fenthwick in der Forlorn Cavern @(51.5,15.3|Ironforge)'
   - id: ht040
     k: TR
     class: [shaman]
     en: Cure Poison at level 16 from Eldrun Stormbreaker in the Forlorn Cavern @(47.1,13.8|Ironforge)
     it: Cure Poison al livello 16 da Eldrun Stormbreaker nella Forlorn Cavern @(47.1,13.8|Ironforge)
+    de: 'Cure Poison auf Level 16 bei Eldrun Stormbreaker in der Forlorn Cavern @(47.1,13.8|Ironforge)'
   - id: ht039
     k: A
     class: [rogue]
     en: '**Kingly Shakedown** from Hulfdan Blackbeard, beside Fenthwick @(52.0,14.8|Ironforge). It goes to Renzik in Stormwind, on your way to Westfall, and opens Alther''s Mill in Redridge (1,550 XP).'
     it: '**Kingly Shakedown** da Hulfdan Blackbeard, accanto a Fenthwick @(52.0,14.8|Ironforge). Va a Renzik a Stormwind, sulla strada per Westfall, e apre Alther''s Mill nelle Redridge (1.550 XP).'
+    de: '**Kingly Shakedown** von Hulfdan Blackbeard, neben Fenthwick @(52.0,14.8|Ironforge). Sie geht an Renzik in Stormwind, auf deinem Weg nach Westfall, und öffnet Alther''s Mill in Redridge (1.550 XP).'
   - id: ht033
     k: TR
     class: [warrior]
     en: Shield Block, Mocking Blow and Heroic Strike (Rank 3) at level 16 from Kelv Sternhammer in the Hall of Arms @(70.3,90.6|Ironforge)
     it: Shield Block, Mocking Blow e Heroic Strike (Rank 3) al livello 16 da Kelv Sternhammer nella Hall of Arms @(70.3,90.6|Ironforge)
+    de: 'Shield Block, Mocking Blow und Heroic Strike (Rank 3) auf Level 16 bei Kelv Sternhammer in der Hall of Arms @(70.3,90.6|Ironforge)'
   - id: ht043
     k: TR
     class: [paladin]
     en: Retribution Aura at 16; plus your other 16 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
     it: Retribution Aura al 16; più gli altri rank del 16, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
+    de: 'Retribution Aura auf 16; dazu deine anderen Ränge von 16, bei Brandur Ironhammer im Mystic Ward @(23.1,6.1|Ironforge)'
   - id: ht048
     k: T
     class: [paladin]
     race: [dwarf]
     en: '**The Tome of Divinity** to Muiredon Battleforge, upstairs in the Hall of Mysteries @(23.5,8.3|Ironforge)'
     it: '**The Tome of Divinity** a Muiredon Battleforge, al piano di sopra della Hall of Mysteries @(23.5,8.3|Ironforge)'
+    de: '**The Tome of Divinity** bei Muiredon Battleforge abgeben, oben in der Hall of Mysteries @(23.5,8.3|Ironforge)'
   - id: ht049
     k: A
     class: [paladin]
     race: [dwarf]
     en: the last **The Tome of Divinity** from Muiredon, back to Tiza
     it: l'ultima **The Tome of Divinity** da Muiredon, di nuovo da Tiza
+    de: 'das letzte **The Tome of Divinity** von Muiredon, zurück zu Tiza'
   - id: ht050
     k: T
     class: [paladin]
     race: [dwarf]
     en: '**The Tome of Divinity** to Tiza Battleforge @(27.6,12.2|Ironforge): you learn Redemption'
     it: '**The Tome of Divinity** a Tiza Battleforge @(27.6,12.2|Ironforge): impari Redemption'
+    de: '**The Tome of Divinity** bei Tiza Battleforge abgeben @(27.6,12.2|Ironforge): Du lernst Redemption'
   - id: ht042
     k: TR
     class: [warlock]
     en: Unending Breath at 16; plus your other 16 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
     it: Unending Breath al 16; più gli altri rank del 16, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
+    de: 'Unending Breath auf 16; dazu deine anderen Ränge von 16, bei Briarthorn in der Forlorn Cavern @(50.3,5.6|Ironforge)'
   - id: ht041
     k: TR
     class: [mage]
     en: Flamestrike at 16; plus your other 16 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
     it: Flamestrike al 16; più gli altri rank del 16, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
+    de: 'Flamestrike auf 16; dazu deine anderen Ränge von 16, bei Juli Stormkettle in der Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: ht034
     k: T
     class: [warrior]
     race: [gnome, dwarf, nightelf, human]
     en: '**Ironband''s Compound** to Tormus Deepforge at the Great Forge @(48.6,42.5|Ironforge)'
     it: '**Ironband''s Compound** a Tormus Deepforge alla Great Forge @(48.6,42.5|Ironforge)'
+    de: '**Ironband''s Compound** bei Tormus Deepforge abgeben, an der Great Forge @(48.6,42.5|Ironforge)'
   - id: ht035
     k: A
     class: [warrior]
     race: [gnome, dwarf, nightelf, human]
     en: '**Grey Iron Weapons** from Tormus Deepforge'
     it: '**Grey Iron Weapons** da Tormus Deepforge'
+    de: '**Grey Iron Weapons** von Tormus Deepforge'
   - id: ht036
     k: T
     class: [warrior]
     race: [gnome, dwarf, nightelf, human]
     en: '**Grey Iron Weapons** to Tormus Deepforge: take the Umbral weapon whose skill you already have (check the Skills tab of your character sheet); another skill costs 10 silver at a weapon master.'
     it: '**Grey Iron Weapons** a Tormus Deepforge: prendi l''arma Umbral di cui hai già la skill (controlla la scheda Skills del personaggio); un''altra skill costa 10 silver da un weapon master.'
+    de: '**Grey Iron Weapons** bei Tormus Deepforge abgeben: Nimm die Umbral-Waffe, deren Fertigkeit du schon hast (sieh im Fertigkeiten-Tab deines Charakterfensters nach); eine andere Fertigkeit kostet 10 Silber bei einem Waffenmeister.'
   - id: ht014
     k: G
     en: 'the dungeon entrance: from the Great Forge, go to the High Seat where King Magni sits, turn left into the web-covered passage and follow it down into Old Ironforge @(43.5,52.0|Ironforge)'
     it: 'l''ingresso del dungeon: dalla Great Forge vai all''High Seat dove siede King Magni, gira a sinistra nel passaggio coperto di ragnatele e seguilo giù fino a Old Ironforge @(43.5,52.0|Ironforge)'
+    de: 'der Dungeoneingang: Geh von der Great Forge zum High Seat, wo King Magni sitzt, biege links in den netzbedeckten Gang ab und folge ihm hinunter nach Old Ironforge @(43.5,52.0|Ironforge)'
   - id: ht015
     k: A
     en: '**The Restless Dead** from Afadra Dunwall, above the gate @(32.8,48.0|Ironforge)'
     it: '**The Restless Dead** da Afadra Dunwall, sopra il cancello @(32.8,48.0|Ironforge)'
+    de: '**The Restless Dead** von Afadra Dunwall, über dem Tor @(32.8,48.0|Ironforge)'
   - id: ht016
     k: A
     en: '**Important Heirlooms** from Thom Filch, on the bridge before the portal @(32.6,44.6|Ironforge)'
     it: '**Important Heirlooms** da Thom Filch, sul ponte prima del portale @(32.6,44.6|Ironforge)'
+    de: '**Important Heirlooms** von Thom Filch, auf der Brücke vor dem Portal @(32.6,44.6|Ironforge)'
   - k: N
     en: Build a group of five here. 14–16 is the smoothest level for a first clear. Repair and bring plenty of water.
     it: Forma qui un gruppo da cinque. Il livello più comodo per il primo clear è 14–16. Ripara l'equip e porta molta acqua.
-- title: {en: 3 · Inside the Hall of Thanes, it: 3 · Dentro la Hall of Thanes}
+    de: 'Stell hier eine Gruppe aus fünf zusammen. Level 14–16 ist am angenehmsten für einen ersten Clear. Repariere und bring reichlich Wasser mit.'
+- title: {en: 3 · Inside the Hall of Thanes, it: 3 · Dentro la Hall of Thanes, de: '3 · Drinnen in der Hall of Thanes'}
   steps:
   - id: ht017
     k: D
     en: '**The Restless Dead**: 15 Enraged Apparitions and 10 Tormented Souls. They fill the first three rooms, so a normal clear completes it.'
     it: '**The Restless Dead**: 15 Enraged Apparition e 10 Tormented Soul. Riempiono le prime tre stanze, quindi un clear normale basta.'
+    de: '**The Restless Dead**: 15 Enraged Apparitions und 10 Tormented Souls. Sie füllen die ersten drei Räume, ein normaler Clear schließt sie also ab.'
   - id: ht018
     k: A
     en: '**An Ancient Grudge** from the Ghostly Attendant, in the west wing right after the first room'
     it: '**An Ancient Grudge** dal Ghostly Attendant, nell''ala ovest subito dopo la prima stanza'
+    de: '**An Ancient Grudge** vom Ghostly Attendant, im Westflügel direkt nach dem ersten Raum'
   - id: ht019
     k: D
     en: '**Important Heirlooms**: 8 Dwarven Heirlooms on walls, chairs and tables. Some are hard to spot, but the vaults behind the last boss hold about two dozen, so you won''t miss out.'
     it: '**Important Heirlooms**: 8 Dwarven Heirloom su muri, sedie e tavoli. Alcuni sono difficili da vedere, ma i forzieri dietro l''ultimo boss ne contengono circa due dozzine, quindi non rischi di restare senza.'
+    de: '**Important Heirlooms**: 8 Dwarven Heirlooms an Wänden, Stühlen und Tischen. Manche sind schwer zu sehen, aber die Vaults hinter dem letzten Boss halten etwa zwei Dutzend, du verpasst also nichts.'
   - id: ht020
     k: D
     en: '**An Ancient Grudge**: defeat **Faldrim Anvilmar**, the first boss, in Anvilmar''s Rest'
     it: '**An Ancient Grudge**: sconfiggi **Faldrim Anvilmar**, il primo boss, in Anvilmar''s Rest'
+    de: '**An Ancient Grudge**: Besiege **Faldrim Anvilmar**, den ersten Boss, in Anvilmar''s Rest'
   - k: N
     en: 'Faldrim: interrupt his shadow blast. **Anvilmar''s Curse** turns a player''s skin to stone for 10 minutes, with 20% slower attacks and casts. It is a curse, so a Priest can''t remove it: if it lands on you, plan for slower heals.'
     it: 'Faldrim: interrompete il suo shadow blast. **Anvilmar''s Curse** trasforma in pietra la pelle di un giocatore per 10 minuti, con attacchi e cast più lenti del 20%. È una curse, quindi un Priest non la può rimuovere: se colpisce te, metti in conto heal più lenti.'
+    de: 'Faldrim: Unterbrich seinen Schattenblitz. **Anvilmar''s Curse** verwandelt die Haut eines Spielers 10 Minuten lang in Stein, mit 20% langsameren Angriffen und Zaubern. Es ist ein Fluch, ein Priester kann ihn also nicht entfernen: Wenn er dich trifft, plan mit langsameren Heilungen.'
   - id: ht021
     k: T
     en: '**An Ancient Grudge** to the Ghostly Attendant'
     it: '**An Ancient Grudge** al Ghostly Attendant'
+    de: '**An Ancient Grudge** beim Ghostly Attendant abgeben'
   - id: ht022
     k: D
     en: defeat **Magmatus** in the Dark Iron dig, east of the central hall
     it: sconfiggi **Magmatus** nello scavo Dark Iron, a est della sala centrale
+    de: 'besiege **Magmatus** im Dark Iron-Grabungsgebiet, östlich der zentralen Halle'
   - k: N
     en: 'Magmatus: kill the **Dark Iron Summoner** first, or a Fiery Assistant keeps joining. The tank turns Magmatus away from the group because his fire pulse hits melee hardest. **Combust** is a 3-second cast that deals 69 Fire damage and leaves a 12-second burn: top up whoever gets it.'
     it: 'Magmatus: uccidete prima il **Dark Iron Summoner**, altrimenti continua ad arrivare un Fiery Assistant. Il tank gira Magmatus lontano dal gruppo, perché il suo pulse di fuoco colpisce soprattutto i melee. **Combust** è un cast di 3 secondi che fa 69 danni Fire e lascia una bruciatura di 12 secondi: cura subito chi la prende.'
+    de: 'Magmatus: Töte zuerst den **Dark Iron Summoner**, sonst kommt immer wieder ein Fiery Assistant dazu. Der Tank dreht Magmatus von der Gruppe weg, weil sein Feuerpuls den Nahkampf am härtesten trifft. **Combust** ist ein Zauber mit 3 Sekunden Wirkzeit, der 69 Feuerschaden macht und ein 12 Sekunden langes Brennen hinterlässt: Heil auf, wen es trifft.'
   - id: ht023
     k: D
     en: defeat **Plunder** in the hall before the last boss
     it: sconfiggi **Plunder** nella sala prima dell'ultimo boss
+    de: 'besiege **Plunder** in der Halle vor dem letzten Boss'
   - k: N
     en: 'Plunder: pull him back into the tunnel so his knockback can''t push anyone into another pack. He charges a random player for a 2-second stun and stacks an armor debuff on the tank, so the tank takes more damage the longer the fight lasts. The healer keeps the tank topped up, and everyone except the tank stands at range.'
     it: 'Plunder: tiratelo indietro nel tunnel, così il knockback non spinge nessuno in un altro pack. Carica un giocatore a caso con uno stun di 2 secondi e accumula un debuff all''armatura sul tank, che quindi prende sempre più danni man mano che il fight dura. L''healer tiene su il tank, e tutti tranne il tank restano a distanza.'
+    de: 'Plunder: Zieh ihn zurück in den Tunnel, damit sein Rückstoß niemanden in eine andere Gruppe schiebt. Er stürmt auf einen zufälligen Spieler zu für 2 Sekunden Betäubung und stapelt einen Rüstungs-Debuff auf den Tank, der Tank bekommt also mehr Schaden, je länger der Kampf dauert. Der Heiler hält den Tank oben, und alle außer dem Tank stehen auf Distanz.'
   - id: ht024
     k: D
     en: '**Old Ironforge Incursion**: defeat **Durgen Dirgehammer** in the Reliquary of Kings and loot **Durgen Dirgehammer''s Head**'
     it: '**Old Ironforge Incursion**: sconfiggi **Durgen Dirgehammer** nel Reliquary of Kings e loota **Durgen Dirgehammer''s Head**'
+    de: '**Old Ironforge Incursion**: Besiege **Durgen Dirgehammer** in der Reliquary of Kings und loote **Durgen Dirgehammer''s Head**'
   - k: N
     en: 'Durgen: he puts a bleed on the tank and, at low health, **fears the whole group**. Before he gets low, the healer tops up the tank (Shield and Renew for a Priest) so he survives while everyone is feared. Two Lesser Stone Golems guard the room: agree with your group whether to kill them first.'
     it: 'Durgen: mette un bleed sul tank e, a vita bassa, **mette in fear tutto il gruppo**. Prima che arrivi a vita bassa, l''healer riempie il tank (shield e Renew per un Priest) perché sopravviva mentre siete tutti in fear. Due Lesser Stone Golem fanno la guardia alla stanza: decidete col gruppo se ucciderli prima.'
+    de: 'Durgen: Er legt einen Blutungs-Effekt auf den Tank und lässt bei wenig Gesundheit **die ganze Gruppe fliehen**. Bevor er niedrig ist, heilt der Heiler den Tank hoch (Shield und Renew für einen Priester), damit er überlebt, während alle in Furcht sind. Zwei Lesser Stone Golems bewachen den Raum: Sprich mit deiner Gruppe ab, ob ihr sie zuerst tötet.'
   - id: ht025
     k: A
     en: '**The Treaty of Understanding**: after the fight, open the vault door in the last room and take the tablet'
     it: '**The Treaty of Understanding**: dopo il fight apri la porta del forziere nell''ultima stanza e prendi la tavoletta'
+    de: '**The Treaty of Understanding**: Öffne nach dem Kampf die Vault-Tür im letzten Raum und nimm die Tafel'
   - id: ht026
     k: D
     en: '**Important Heirlooms**: finish the 8 Dwarven Heirlooms in the vaults'
     it: '**Important Heirlooms**: completa gli 8 Dwarven Heirloom nei forzieri'
+    de: '**Important Heirlooms**: Mach die 8 Dwarven Heirlooms in den Vaults voll'
   - k: N
     en: 'Take the tablet and the heirlooms **before** you pull the lever: it opens the shortcut back to the entrance.'
     it: 'Prendi la tavoletta e gli heirloom **prima** di tirare la leva: apre la scorciatoia verso l''ingresso.'
-- title: {en: 4 · Turn-ins in Ironforge (17), it: 4 · Consegne a Ironforge (17)}
+    de: 'Nimm die Tafel und die Heirlooms, **bevor** du den Hebel ziehst: Er öffnet die Abkürzung zurück zum Eingang.'
+- title: {en: 4 · Turn-ins in Ironforge (17), it: 4 · Consegne a Ironforge (17), de: '4 · Abgaben in Ironforge (17)'}
   steps:
   - id: ht027
     k: T
     en: '**Old Ironforge Incursion** to King Magni Bronzebeard on the High Seat @(39.4,55.6|Ironforge)'
     it: '**Old Ironforge Incursion** a King Magni Bronzebeard sull''High Seat @(39.4,55.6|Ironforge)'
+    de: '**Old Ironforge Incursion** bei King Magni Bronzebeard abgeben, auf dem High Seat @(39.4,55.6|Ironforge)'
   - k: N
     class: [priest]
     en: 'Take **Deepblaze**: a 22–41 Fire damage wand at 1.7 speed, the best wand you can get at this level.'
     it: 'Scegli **Deepblaze**: una wand da 22–41 danni Fire a velocità 1.7, la migliore che puoi avere a questo livello.'
+    de: 'Nimm **Deepblaze**: ein Zauberstab mit 22–41 Feuerschaden und 1,7 Tempo, der beste Stab, den du auf diesem Level bekommst.'
   - k: N
     class: [warrior]
     en: 'Take the **Calibrated Blunderbuss**, a gun to pull with Shoot (Warriors don''t start with Guns in Forever: Buliwyf Stonehand teaches it for 10 silver in the Timberline Arms @(61.5,89.4|Ironforge)). The Ironforge Greathammer is a two-handed mace: take it only if you level as Arms.'
     it: 'Scegli il **Calibrated Blunderbuss**, un fucile per tirare i mob con Shoot (in Forever i Warrior non partono con Guns: la insegna Buliwyf Stonehand per 10 silver nelle Timberline Arms @(61.5,89.4|Ironforge)). L''Ironforge Greathammer è una mazza a due mani: prendila solo se livelli Arms.'
+    de: 'Nimm die **Calibrated Blunderbuss**, ein Gewehr zum Pullen mit Shoot (Krieger starten in Forever nicht mit Gewehren: Buliwyf Stonehand bringt es dir für 10 Silber in den Timberline Arms bei @(61.5,89.4|Ironforge)). Der Ironforge Greathammer ist eine Zweihand-Streitkolbe: Nimm ihn nur, wenn du als Arms levelst.'
   - id: ht028
     k: T
     en: '**The Treaty of Understanding** to King Magni Bronzebeard'
     it: '**The Treaty of Understanding** a King Magni Bronzebeard'
+    de: '**The Treaty of Understanding** bei King Magni Bronzebeard abgeben'
   - id: ht029
     k: T
     en: '**Important Heirlooms** to Thom Filch. Choose the reward with Intellect or Spirit as a Priest, Strength or Stamina as a Warrior.'
     it: '**Important Heirlooms** a Thom Filch. Scegli la reward con Intellect o Spirit da Priest, con Strength o Stamina da Warrior.'
+    de: '**Important Heirlooms** bei Thom Filch abgeben. Wähl als Priester die Belohnung mit Intellect oder Spirit, als Krieger Strength oder Stamina.'
   - id: ht030
     k: T
     en: '**The Restless Dead** to Afadra Dunwall. Choose the reward with Intellect or Spirit as a Priest, Strength or Stamina as a Warrior.'
     it: '**The Restless Dead** ad Afadra Dunwall. Scegli la reward con Intellect o Spirit da Priest, con Strength o Stamina da Warrior.'
+    de: '**The Restless Dead** bei Afadra Dunwall abgeben. Wähl als Priester die Belohnung mit Intellect oder Spirit, als Krieger Strength oder Stamina.'
   - id: ht031
     k: G
     en: Tinker Town, where *Westfall I* starts with the Deeprun Tram to Stormwind
     it: Tinker Town, dove inizia *Westfall I* con il Deeprun Tram per Stormwind
+    de: 'Tinker Town, wo *Westfall I* mit der Deeprun Tram nach Stormwind beginnt'

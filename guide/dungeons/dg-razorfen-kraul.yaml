@@ -13,50 +13,59 @@ sections:
     loc: out
     en: '**Blueleaf Tubers** from Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     it: '**Blueleaf Tubers** da Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    de: '**Blueleaf Tubers** von Mebok Mizzyrix @(62.4,37.6|The Barrens)'
   - id: xrk002
     k: D
     loc: out
     en: '**Blueleaf Tubers**: take the Crate With Holes, the Snufflenose Owner''s Manual and the Snufflenose Command Stick from the crates beside Mebok @(62.3,37.6|The Barrens)'
     it: '**Blueleaf Tubers**: prendi la Crate With Holes, lo Snufflenose Owner''s Manual e lo Snufflenose Command Stick dalle casse accanto a Mebok @(62.3,37.6|The Barrens)'
+    de: '**Blueleaf Tubers**: Nimm die Crate With Holes, das Snufflenose Owner''s Manual und den Snufflenose Command Stick aus den Kisten neben Mebok @(62.3,37.6|The Barrens)'
   - id: xrk003
     k: G
     loc: out
     en: ride south along the Southern Gold Road to the Great Lift, at the bottom of The Barrens
     it: vai a sud lungo la Southern Gold Road fino al Great Lift, in fondo alle Barrens
-- title: {en: 2 · The Great Lift and Thalanaar (29+), it: 2 · Il Great Lift e Thalanaar (29+)}
+    de: 'reite südlich die Southern Gold Road entlang zum Great Lift, am unteren Ende von The Barrens'
+- title: {en: 2 · The Great Lift and Thalanaar (29+), it: 2 · Il Great Lift e Thalanaar (29+), de: '2 · Der Great Lift und Thalanaar (29+)'}
   steps:
   - id: xrk004
     k: A
     loc: out
     en: '**Lonebrow''s Journal**: ride the Great Lift down and take Henrig Lonebrow''s Journal from the dead dwarf at the bottom @(30.7,24.4|Thousand Needles)'
     it: '**Lonebrow''s Journal**: scendi con il Great Lift e prendi l''Henrig Lonebrow''s Journal dal nano morto in fondo @(30.7,24.4|Thousand Needles)'
+    de: '**Lonebrow''s Journal**: Fahr mit dem Great Lift hinunter und nimm Henrig Lonebrow''s Journal vom toten Zwerg unten @(30.7,24.4|Thousand Needles)'
   - id: xrk005
     k: G
     loc: out
     en: ride west through Thousand Needles to Thalanaar, on the border with Feralas
     it: vai a ovest attraverso Thousand Needles fino a Thalanaar, al confine con Feralas
+    de: 'reite westlich durch Thousand Needles nach Thalanaar, an der Grenze zu Feralas'
   - id: xrk006
     k: T
     loc: out
     en: '**Lonebrow''s Journal** to Falfindel Waywarder @(89.6,46.6|Feralas)'
     it: '**Lonebrow''s Journal** a Falfindel Waywarder @(89.6,46.6|Feralas)'
+    de: '**Lonebrow''s Journal** bei Falfindel Waywarder abgeben @(89.6,46.6|Feralas)'
   - id: xrk007
     k: A
     loc: out
     en: '**The Crone of the Kraul** from Falfindel Waywarder'
     it: '**The Crone of the Kraul** da Falfindel Waywarder'
+    de: '**The Crone of the Kraul** von Falfindel Waywarder'
   - id: xrk008
     k: G
     loc: out
     en: back east through Thousand Needles, up the Great Lift, and west along the brambles to the Razorfen Kraul entrance
     it: torna a est attraverso Thousand Needles, risali il Great Lift e vai a ovest lungo i rovi fino all'ingresso di Razorfen Kraul
+    de: 'zurück nach Osten durch Thousand Needles, mit dem Great Lift hoch und westlich an den Dornenranken entlang zum Eingang von Razorfen Kraul'
   - id: xrk009
     k: A
     class: [warrior]
     loc: out
     en: '**Fire Hardened Mail** from Furen Longbeard in Stormwind''s Dwarven District, if you have Furen''s Favor. Besides Roogug''s vial it needs a Galvanized Horn and 12 Charred Horns from the chimaeras of Stonetalon Mountains and 50 Scorched Spider Fangs from the Wetlands spiders: plan those on your way.'
     it: '**Fire Hardened Mail** da Furen Longbeard nel Dwarven District di Stormwind, se hai Furen''s Favor. Oltre alla fiala di Roogug servono un Galvanized Horn e 12 Charred Horn dalle chimere di Stonetalon Mountains e 50 Scorched Spider Fang dai ragni delle Wetlands: organizzali lungo la strada.'
-- title: {en: 3 · Inside, it: 3 · Dentro}
+    de: '**Fire Hardened Mail** von Furen Longbeard im Dwarven District von Stormwind, wenn du Furen''s Favor hast. Außer Roogugs Fläschchen braucht sie ein Galvanized Horn und 12 Charred Horns von den Chimären der Stonetalon Mountains und 50 Scorched Spider Fangs von den Spinnen der Wetlands: Plane das auf deinem Weg ein.'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
   steps:
   - id: xrk010
     k: D
@@ -64,66 +73,79 @@ sections:
     loc: in
     en: '**Fire Hardened Mail**: the Vial of Phlogiston from Roogug, the first boss'
     it: '**Fire Hardened Mail**: la Vial of Phlogiston da Roogug, il primo boss'
+    de: '**Fire Hardened Mail**: das Vial of Phlogiston von Roogug, dem ersten Boss'
   - id: xrk011
     k: D
     loc: in
     en: '**Blueleaf Tubers**: use the Crate With Holes to call a Snufflenose Gopher, then the Command Stick to send it digging. You need 6 Blueleaf Tubers.'
     it: '**Blueleaf Tubers**: usa la Crate With Holes per chiamare uno Snufflenose Gopher, poi il Command Stick per mandarlo a scavare. Ti servono 6 Blueleaf Tuber.'
+    de: '**Blueleaf Tubers**: Benutze die Crate With Holes, um einen Snufflenose Gopher zu rufen, dann den Command Stick, um ihn graben zu schicken. Du brauchst 6 Blueleaf Tubers.'
   - id: xrk013
     k: A
     loc: in
     en: '**Mortality Wanes** from Heralath Fallowbrook, lying near Charlga Razorflank, the last boss'
     it: '**Mortality Wanes** da Heralath Fallowbrook, a terra vicino a Charlga Razorflank, l''ultimo boss'
+    de: '**Mortality Wanes** von Heralath Fallowbrook, der nahe Charlga Razorflank liegt, dem letzten Boss'
   - id: xrk012
     k: D
     loc: in
     en: '**Mortality Wanes**: Treshala''s Pendant, from any quilboar: the ones around Charlga and on your way out'
     it: '**Mortality Wanes**: il Treshala''s Pendant, da qualsiasi quilboar: quelli intorno a Charlga e sulla via d''uscita'
+    de: '**Mortality Wanes**: Treshala''s Pendant, von jedem Quilboar: von denen rund um Charlga und auf deinem Weg nach draußen'
   - id: xrk014
     k: A
     loc: in
     en: '**Willix the Importer** from Willix the Importer, in a tent near Charlga'
     it: '**Willix the Importer** da Willix the Importer, in una tenda vicino a Charlga'
+    de: '**Willix the Importer** von Willix the Importer, in einem Zelt nahe Charlga'
   - id: xrk015
     k: D
     loc: in
     en: '**The Crone of the Kraul**: Razorflank''s Medallion from Charlga Razorflank'
     it: '**The Crone of the Kraul**: il Razorflank''s Medallion da Charlga Razorflank'
+    de: '**The Crone of the Kraul**: Razorflank''s Medallion von Charlga Razorflank'
   - id: xrk016
     k: D
     loc: in
     en: '**Willix the Importer**: escort Willix out of the dungeon. Stay close to him: the quest fails if he gets too far from you.'
     it: '**Willix the Importer**: scorta Willix fuori dal dungeon. Stagli vicino: la quest fallisce se si allontana troppo.'
+    de: '**Willix the Importer**: Eskortiere Willix aus dem Dungeon. Bleib nah bei ihm: Die Quest scheitert, wenn er sich zu weit von dir entfernt.'
   - id: xrk017
     k: T
     loc: out
     en: '**Willix the Importer** to Willix, just outside the portal'
     it: '**Willix the Importer** a Willix, appena fuori dal portale'
-- title: {en: 4 · After the run, it: 4 · Dopo la run}
+    de: '**Willix the Importer** bei Willix abgeben, direkt vor dem Portal'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
   steps:
   - id: xrk018
     k: G
     loc: out
     en: back along the Southern Gold Road to Ratchet
     it: torna lungo la Southern Gold Road fino a Ratchet
+    de: 'zurück die Southern Gold Road entlang nach Ratchet'
   - id: xrk019
     k: T
     loc: out
     en: '**Blueleaf Tubers** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     it: '**Blueleaf Tubers** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    de: '**Blueleaf Tubers** bei Mebok Mizzyrix abgeben @(62.4,37.6|The Barrens)'
   - id: xrk020
     k: T
     loc: out
     en: '**The Crone of the Kraul** to Falfindel Waywarder, on your next trip through Thalanaar @(89.6,46.6|Feralas)'
     it: '**The Crone of the Kraul** a Falfindel Waywarder, al prossimo passaggio da Thalanaar @(89.6,46.6|Feralas)'
+    de: '**The Crone of the Kraul** bei Falfindel Waywarder abgeben, bei deinem nächsten Weg durch Thalanaar @(89.6,46.6|Feralas)'
   - id: xrk021
     k: T
     loc: out
     en: '**Mortality Wanes** to Treshala Fallowbrook, on the Tradesmen''s Terrace of Darnassus @(69.5,67.8|Darnassus)'
     it: '**Mortality Wanes** a Treshala Fallowbrook, sul Tradesmen''s Terrace di Darnassus @(69.5,67.8|Darnassus)'
+    de: '**Mortality Wanes** bei Treshala Fallowbrook abgeben, auf der Tradesmen''s Terrace von Darnassus @(69.5,67.8|Darnassus)'
   - id: xrk022
     k: T
     class: [warrior]
     loc: out
     en: '**Fire Hardened Mail** to Furen Longbeard, once you have all the parts @(64.6,37.2|Stormwind City)'
     it: '**Fire Hardened Mail** a Furen Longbeard, quando hai tutti i pezzi @(64.6,37.2|Stormwind City)'
+    de: '**Fire Hardened Mail** bei Furen Longbeard abgeben, sobald du alle Teile hast @(64.6,37.2|Stormwind City)'

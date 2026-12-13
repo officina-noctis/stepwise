@@ -6,154 +6,183 @@ zone: Tirisfal Glades
 levels: 15–22
 faction: horde
 sections:
-- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+)}
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+), de: '1 · Vor dem Run (15+)'}
   steps:
   - id: yrl001
     k: A
     loc: out
     en: '**A Frightened Request** from Tabitha Heartweaver, at the Sepulcher @(44.5,43.0|Silverpine Forest). Only if you''re in Silverpine anyway: she''s far from the other givers.'
     it: '**A Frightened Request** da Tabitha Heartweaver, al Sepulcher @(44.5,43.0|Silverpine Forest). Solo se sei già a Silverpine: è lontana dagli altri.'
+    de: '**A Frightened Request** von Tabitha Heartweaver, am Sepulcher @(44.5,43.0|Silverpine Forest). Nur wenn du sowieso in Silverpine bist: Sie ist weit von den anderen Questgebern entfernt.'
   - id: yrl002
     k: G
     loc: out
     en: 'get to the Undercity. From Orgrimmar, the zeppelin lands at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades).'
     it: 'raggiungi Undercity. Da Orgrimmar, lo zeppelin arriva alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades).'
+    de: 'geh in die Undercity. Von Orgrimmar landet der Zeppelin am Turm in Tirisfal @(60.7,58.9|Tirisfal Glades).'
   - id: yrl003
     k: A
     loc: out
     en: '**Light''s Justice** from Morbin Lightbane, in the Royal Quarter @(58.1,89.5|Undercity)'
     it: '**Light''s Justice** da Morbin Lightbane, nel Royal Quarter @(58.1,89.5|Undercity)'
+    de: '**Light''s Justice** von Morbin Lightbane, im Royal Quarter @(58.1,89.5|Undercity)'
   - id: yrl004
     k: A
     loc: out
     en: '**The New Plague** from Theodore Griffs, in the Apothecarium @(46.3,71.9|Undercity). Only if you finished all three parts of A Recipe For Death in Silverpine.'
     it: '**The New Plague** da Theodore Griffs, nell''Apothecarium @(46.3,71.9|Undercity). Solo se hai finito tutte e tre le parti di A Recipe For Death a Silverpine.'
+    de: '**The New Plague** von Theodore Griffs, im Apothecarium @(46.3,71.9|Undercity). Nur wenn du alle drei Teile von A Recipe For Death in Silverpine abgeschlossen hast.'
   - id: yrl005
     k: A
     loc: out
     en: '**The Wrath of Rath''mael** from Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Only if you brought Riptear''s Heart to Deathguard Linnea.'
     it: '**The Wrath of Rath''mael** da Deathguard Kristof, a Brill @(65.3,60.2|Tirisfal Glades). Solo se hai portato il Riptear''s Heart a Deathguard Linnea.'
+    de: '**The Wrath of Rath''mael** von Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Nur wenn du Riptear''s Heart bei Deathguard Linnea abgegeben hast.'
   - id: yrl006
     k: G
     loc: out
     en: go up into the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.
     it: sali nella città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.
-- title: {en: 2 · Inside, it: 2 · Dentro}
+    de: 'geh hoch in die zerstörte Stadt über der Undercity. Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
   steps:
   - id: yrl007
     k: D
     loc: in
     en: '**Light''s Justice**: 25 Intact Limbs from the undead, all through the dungeon'
     it: '**Light''s Justice**: 25 Intact Limb dai non morti, in tutto il dungeon'
+    de: '**Light''s Justice**: 25 Intact Limbs von den Untoten, überall im Dungeon'
   - id: yrl008
     k: D
     loc: in
     en: '**The New Plague**: the Highly Toxic Strain from Witherfang, the spider boss'
     it: '**The New Plague**: lo Highly Toxic Strain da Witherfang, il boss ragno'
+    de: '**The New Plague**: der Highly Toxic Strain von Witherfang, dem Spinnenboss'
   - id: yrl009
     k: A
     loc: in
     en: '**Unending Torment** from the Abominable Head that The Baron drops'
     it: '**Unending Torment** dalla Abominable Head che lascia The Baron'
+    de: '**Unending Torment** vom Abominable Head, den The Baron droppt'
   - id: yrl010
     k: D
     loc: in
     en: '**A Frightened Request**: find Edward Heartweaver''s body, in the graveyard area'
     it: '**A Frightened Request**: trova il corpo di Edward Heartweaver, nella zona del cimitero'
+    de: '**A Frightened Request**: Finde Edward Heartweavers Leiche, im Friedhofsbereich'
   - id: yrl011
     k: A
     loc: in
     en: '**Crest of Lordaeron** from the Crest on the walls. It spawns at one of five spots: in the crypt to the right of the fountain (opening the door wakes a Banshee), in the tower to the right of Bjork''s patrol, on the wall behind Bjork, at the top of the tower left of the spiders, or at the top of the tower after The Abandoned.'
     it: '**Crest of Lordaeron** dal Crest sui muri. Compare in uno di cinque punti: nella cripta a destra della fontana (aprendo la porta si sveglia una Banshee), nella torre a destra del giro di Bjork, sul muro dietro Bjork, in cima alla torre a sinistra dei ragni, o in cima alla torre dopo The Abandoned.'
+    de: '**Crest of Lordaeron** vom Crest an den Wänden. Es spawnt an einem von fünf Orten: in der Krypta rechts vom Brunnen (beim Öffnen der Tür wacht eine Banshee auf), im Turm rechts von Bjorks Patrouille, an der Wand hinter Bjork, oben im Turm links von den Spinnen oder oben im Turm nach The Abandoned.'
   - id: yrl012
     k: D
     loc: in
     en: '**The Wrath of Rath''mael**: kill Rath''mael, the last boss'
     it: '**The Wrath of Rath''mael**: uccidi Rath''mael, l''ultimo boss'
-- title: {en: 3 · After the run, it: 3 · Dopo la run}
+    de: '**The Wrath of Rath''mael**: Töte Rath''mael, den letzten Boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
   steps:
   - id: yrl013
     k: G
     loc: out
     en: go down into the Undercity
     it: scendi a Undercity
+    de: 'geh hinunter in die Undercity'
   - id: yrl014
     k: T
     loc: out
     en: '**Unending Torment** to Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity)'
     it: '**Unending Torment** al Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity)'
+    de: '**Unending Torment** bei Master Apothecary Faranell abgeben, im Apothecarium @(48.8,69.3|Undercity)'
   - id: yrl015
     k: A
     loc: out
     en: the next **Unending Torment** from Master Apothecary Faranell
     it: la successiva **Unending Torment** dal Master Apothecary Faranell
+    de: 'das nächste **Unending Torment** von Master Apothecary Faranell'
   - id: yrl016
     k: T
     loc: out
     en: '**Unending Torment** at the Unfinished Abomination, Othmar''s body, just north @(45.9,61.7|Undercity)'
     it: '**Unending Torment** all''Unfinished Abomination, il corpo di Othmar, poco più a nord @(45.9,61.7|Undercity)'
+    de: '**Unending Torment** am Unfinished Abomination, Othmars Leiche, gleich nördlich @(45.9,61.7|Undercity)'
   - id: yrl017
     k: A
     loc: out
     en: the next **Unending Torment** from the Unfinished Abomination
     it: la successiva **Unending Torment** dall'Unfinished Abomination
+    de: 'das nächste **Unending Torment** vom Unfinished Abomination'
   - id: yrl018
     k: T
     loc: out
     en: '**Unending Torment** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**Unending Torment** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    de: '**Unending Torment** bei Master Apothecary Faranell abgeben @(48.8,69.3|Undercity)'
   - id: yrl019
     k: A
     loc: out
     en: the next **Unending Torment** from Master Apothecary Faranell
     it: la successiva **Unending Torment** dal Master Apothecary Faranell
+    de: 'das nächste **Unending Torment** von Master Apothecary Faranell'
   - id: yrl020
     k: T
     loc: out
     en: '**The New Plague** to Theodore Griffs, beside him @(46.3,71.9|Undercity)'
     it: '**The New Plague** a Theodore Griffs, accanto a lui @(46.3,71.9|Undercity)'
+    de: '**The New Plague** bei Theodore Griffs abgeben, direkt daneben @(46.3,71.9|Undercity)'
   - id: yrl021
     k: D
     loc: out
     en: '**Unending Torment**: a Toxic Skullcap from Tawny Grisette, in the Trade Quarter @(65.2,49.8|Undercity), the Blisterweed beside the herbalism trainer @(54.0,49.3|Undercity), and an Essence of Agony bought from Ezekiel Graves, the poison vendor in the Rogues'' Quarter @(75.2,51.2|Undercity)'
     it: '**Unending Torment**: un Toxic Skullcap da Tawny Grisette, nel Trade Quarter @(65.2,49.8|Undercity), la Blisterweed accanto al trainer di erboristeria @(54.0,49.3|Undercity), e una Essence of Agony comprata da Ezekiel Graves, il venditore di veleni nel Rogues'' Quarter @(75.2,51.2|Undercity)'
+    de: '**Unending Torment**: ein Toxic Skullcap von Tawny Grisette, im Trade Quarter @(65.2,49.8|Undercity), das Blisterweed neben dem Kräuterkunde-Lehrer @(54.0,49.3|Undercity) und eine Essence of Agony, die du bei Ezekiel Graves kaufst, dem Giftverkäufer im Rogues'' Quarter @(75.2,51.2|Undercity)'
   - id: yrl022
     k: T
     loc: out
     en: '**Crest of Lordaeron** to Oran Snakewrithe @(73.1,32.9|Undercity)'
     it: '**Crest of Lordaeron** a Oran Snakewrithe @(73.1,32.9|Undercity)'
+    de: '**Crest of Lordaeron** bei Oran Snakewrithe abgeben @(73.1,32.9|Undercity)'
   - id: yrl023
     k: T
     loc: out
     en: '**Light''s Justice** to Morbin Lightbane, in the Royal Quarter @(58.1,89.5|Undercity)'
     it: '**Light''s Justice** a Morbin Lightbane, nel Royal Quarter @(58.1,89.5|Undercity)'
+    de: '**Light''s Justice** bei Morbin Lightbane abgeben, im Royal Quarter @(58.1,89.5|Undercity)'
   - id: yrl024
     k: T
     loc: out
     en: '**Unending Torment** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**Unending Torment** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    de: '**Unending Torment** bei Master Apothecary Faranell abgeben @(48.8,69.3|Undercity)'
   - id: yrl025
     k: A
     loc: out
     en: the last **Unending Torment** from Master Apothecary Faranell
     it: l'ultima **Unending Torment** dal Master Apothecary Faranell
+    de: 'das letzte **Unending Torment** von Master Apothecary Faranell'
   - id: yrl026
     k: D
     loc: out
     en: '**Unending Torment**: inject the Hissing Serum into the system above Othmar''s body @(45.9,61.7|Undercity)'
     it: '**Unending Torment**: inietta l''Hissing Serum nell''impianto sopra il corpo di Othmar @(45.9,61.7|Undercity)'
+    de: '**Unending Torment**: Injiziere das Hissing Serum in die Anlage über Othmars Leiche @(45.9,61.7|Undercity)'
   - id: yrl027
     k: T
     loc: out
     en: '**Unending Torment** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**Unending Torment** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    de: '**Unending Torment** bei Master Apothecary Faranell abgeben @(48.8,69.3|Undercity)'
   - id: yrl028
     k: T
     loc: out
     en: '**The Wrath of Rath''mael** to Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades)'
     it: '**The Wrath of Rath''mael** a Deathguard Kristof, a Brill @(65.3,60.2|Tirisfal Glades)'
+    de: '**The Wrath of Rath''mael** bei Deathguard Kristof abgeben, in Brill @(65.3,60.2|Tirisfal Glades)'
   - id: yrl029
     k: T
     loc: out
     en: '**A Frightened Request** to Tabitha Heartweaver, at the Sepulcher @(44.5,43.0|Silverpine Forest), if you took it'
     it: '**A Frightened Request** a Tabitha Heartweaver, al Sepulcher @(44.5,43.0|Silverpine Forest), se l''hai presa'
+    de: '**A Frightened Request** bei Tabitha Heartweaver abgeben, am Sepulcher @(44.5,43.0|Silverpine Forest), wenn du sie angenommen hast'

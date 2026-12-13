@@ -6,157 +6,196 @@ zone: Swamp of Sorrows
 levels: 50–51
 provisional: true
 sections:
-- title: {en: 1 · To Stonard (50), it: 1 · Verso Stonard (50)}
+- title: {en: 1 · To Stonard (50), it: 1 · Verso Stonard (50), de: '1 · Nach Stonard (50)'}
   steps:
   - id: ss001
     k: G
     en: 'ride north out of Grom''gol on the jungle road into Duskwood, then east along the main road and through Deadwind Pass into the Swamp of Sorrows. Darkshire, on the way, is an Alliance town: go around it.'
     it: 'cavalca a nord fuori da Grom''gol sulla strada della giungla fino a Duskwood, poi a est lungo la strada principale e attraverso Deadwind Pass fino a Swamp of Sorrows. Darkshire, lungo la strada, è una città dell''Alleanza: aggirala.'
+    de: 'reite nördlich aus Grom''gol auf der Dschungelstraße nach Duskwood, dann östlich die Hauptstraße entlang und durch Deadwind Pass in den Swamp of Sorrows. Darkshire auf dem Weg ist eine Allianz-Stadt: Geh drumherum.'
   - id: ss002
     k: A
     en: '**Fall From Grace** from the Fallen Hero of the Horde, beside the road south to the Blasted Lands @(34.3,66.1)'
     it: '**Fall From Grace** dal Fallen Hero of the Horde, accanto alla strada che scende verso le Blasted Lands @(34.3,66.1)'
+    de: '**Fall From Grace** vom Fallen Hero of the Horde, neben der Straße nach Süden zu den Blasted Lands @(34.3,66.1)'
   - id: ss003
     k: D
     en: '**Fall From Grace**: listen to his story'
     it: '**Fall From Grace**: ascolta la sua storia'
+    de: '**Fall From Grace**: Hör dir seine Geschichte an'
   - id: ss004
     k: T
     en: '**Fall From Grace** to the Fallen Hero of the Horde'
     it: '**Fall From Grace** al Fallen Hero of the Horde'
+    de: '**Fall From Grace** beim Fallen Hero of the Horde abgeben'
   - id: ss005
     k: A
     en: '**The Disgraced One** and **Warrior Kinship** from the Fallen Hero of the Horde'
     it: '**The Disgraced One** e **Warrior Kinship** dal Fallen Hero of the Horde'
+    de: '**The Disgraced One** und **Warrior Kinship** vom Fallen Hero of the Horde'
   - id: ss006
     k: G
     en: 'east along the road to Stonard, the Horde town in the middle of the swamp @(47.0,55.0)'
     it: 'a est lungo la strada fino a Stonard, la città dell''Orda al centro della palude @(47.0,55.0)'
+    de: 'östlich die Straße entlang nach Stonard, der Horde-Stadt mitten im Sumpf @(47.0,55.0)'
   - id: ss007
     k: D
     en: 'learn the Stonard flight path from Breyk @(46.1,54.8)'
     it: 'impara il flight path di Stonard da Breyk @(46.1,54.8)'
+    de: 'lern den Flugpunkt Stonard bei Breyk @(46.1,54.8)'
   - id: ss008
     k: H
     en: 'set your hearthstone with Innkeeper Karakul @(45.2,56.7)'
     it: 'imposta la pietra del ritorno da Innkeeper Karakul @(45.2,56.7)'
+    de: 'setz deinen Ruhestein bei Innkeeper Karakul @(45.2,56.7)'
   - id: ss009
     k: T
     en: '**The Disgraced One** to Dispatch Commander Ruag, in the great hall @(47.8,54.9)'
     it: '**The Disgraced One** a Dispatch Commander Ruag, nella sala grande @(47.8,54.9)'
+    de: '**The Disgraced One** bei Dispatch Commander Ruag abgeben, in der großen Halle @(47.8,54.9)'
   - id: ss010
     k: A
     en: '**The Missing Orders** from Dispatch Commander Ruag'
     it: '**The Missing Orders** da Dispatch Commander Ruag'
+    de: '**The Missing Orders** von Dispatch Commander Ruag'
   - id: ss011
     k: T
     en: '**The Missing Orders** to Bengor @(45.0,57.4)'
     it: '**The Missing Orders** a Bengor @(45.0,57.4)'
+    de: '**The Missing Orders** bei Bengor abgeben @(45.0,57.4)'
   - id: ss012
     k: A
     en: '**The Swamp Talker** from Bengor'
     it: '**The Swamp Talker** da Bengor'
-- title: {en: 2 · The Swamp Talker (50), it: 2 · Lo Swamp Talker (50)}
+    de: '**The Swamp Talker** von Bengor'
+- title: {en: 2 · The Swamp Talker (50), it: 2 · Lo Swamp Talker (50), de: '2 · The Swamp Talker (50)'}
   steps:
   - id: ss013
     k: D
     en: '**The Swamp Talker**: the Warchief''s Orders from the Swamp Talker (50), in the south-east of the swamp @(62.6,88.1)'
     it: '**The Swamp Talker**: i Warchief''s Orders dallo Swamp Talker (50), nel sud-est della palude @(62.6,88.1)'
+    de: '**The Swamp Talker**: die Warchief''s Orders vom Swamp Talker (50), im Südosten des Sumpfes @(62.6,88.1)'
   - id: ss014
     k: G
     en: 'back west to the Fallen Hero of the Horde @(34.3,66.1)'
     it: 'torna a ovest dal Fallen Hero of the Horde @(34.3,66.1)'
+    de: 'zurück nach Westen zum Fallen Hero of the Horde @(34.3,66.1)'
   - id: ss015
     k: T
     en: '**The Swamp Talker** to the Fallen Hero of the Horde'
     it: '**The Swamp Talker** al Fallen Hero of the Horde'
+    de: '**The Swamp Talker** beim Fallen Hero of the Horde abgeben'
   - id: ss016
     k: A
     en: '**A Tale of Sorrow** from the Fallen Hero of the Horde'
     it: '**A Tale of Sorrow** dal Fallen Hero of the Horde'
+    de: '**A Tale of Sorrow** vom Fallen Hero of the Horde'
   - id: ss017
     k: D
     en: '**A Tale of Sorrow**: listen to his tale'
     it: '**A Tale of Sorrow**: ascolta la sua storia'
+    de: '**A Tale of Sorrow**: Hör dir seine Geschichte an'
   - id: ss018
     k: T
     en: '**A Tale of Sorrow** to the Fallen Hero of the Horde'
     it: '**A Tale of Sorrow** al Fallen Hero of the Horde'
+    de: '**A Tale of Sorrow** beim Fallen Hero of the Horde abgeben'
   - k: N
     en: 'His next quest, The Stones That Bind Us, sends you to every corner of the Blasted Lands among demons of 53–57: skip it.'
     it: 'La sua missione successiva, The Stones That Bind Us, ti manda in ogni angolo delle Blasted Lands tra demoni di 53–57: saltala.'
-- title: {en: 3 · The Blasted Lands (50–51), it: 3 · Le Blasted Lands (50–51)}
+    de: 'Seine nächste Quest, The Stones That Bind Us, schickt dich in jede Ecke der Blasted Lands zu Dämonen auf Level 53–57: Überspring sie.'
+- title: {en: 3 · The Blasted Lands (50–51), it: 3 · Le Blasted Lands (50–51), de: '3 · Die Blasted Lands (50–51)'}
   steps:
   - id: ss019
     k: G
     en: 'south on the road into the Blasted Lands to the bloodmages'' camp beside it @(50.5,14.2|Blasted Lands)'
     it: 'a sud sulla strada fino alle Blasted Lands e al campo dei bloodmage accanto alla strada @(50.5,14.2|Blasted Lands)'
+    de: 'südlich die Straße entlang in die Blasted Lands zum Lager der Bloodmages daneben @(50.5,14.2|Blasted Lands)'
   - id: ss020
     k: A
     en: '**Snickerfang Jowls**, **A Boar''s Vitality** and **The Decisive Striker** from Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
     it: '**Snickerfang Jowls**, **A Boar''s Vitality** e **The Decisive Striker** da Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
+    de: '**Snickerfang Jowls**, **A Boar''s Vitality** und **The Decisive Striker** von Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
   - id: ss021
     k: A
     en: '**The Basilisk''s Bite** and **Vulture''s Vigor** from Bloodmage Lynnore, beside him @(50.6,14.3|Blasted Lands)'
     it: '**The Basilisk''s Bite** e **Vulture''s Vigor** da Bloodmage Lynnore, accanto a lui @(50.6,14.3|Blasted Lands)'
+    de: '**The Basilisk''s Bite** und **Vulture''s Vigor** von Bloodmage Lynnore, direkt daneben @(50.6,14.3|Blasted Lands)'
   - id: ss022
     k: D
     en: '**Snickerfang Jowls**, **A Boar''s Vitality**, **The Decisive Striker**, **The Basilisk''s Bite** and **Vulture''s Vigor**: the bloodmages'' parts, from the beasts south of their camp. Snickerfang Jowls from the Starving Snickerfangs in the dry hills @(46.4,21.7|Blasted Lands); Blasted Boar Lungs from the Ashmane Boars and Basilisk Brains from the Redstone Basilisks on the slopes south-west of Nethergarde Keep @(56.7,31.5|Blasted Lands); Scorpok Pincers from the Scorpok Stingers across the north; Vulture Gizzards from the Black Slayers that circle over all of it @(49.4,18.1|Blasted Lands).'
     it: '**Snickerfang Jowls**, **A Boar''s Vitality**, **The Decisive Striker**, **The Basilisk''s Bite** e **Vulture''s Vigor**: le parti per i bloodmage, dalle bestie a sud del loro campo. Snickerfang Jowl dagli Starving Snickerfang sulle colline aride @(46.4,21.7|Blasted Lands); Blasted Boar Lung dagli Ashmane Boar e Basilisk Brain dai Redstone Basilisk sui pendii a sud-ovest di Nethergarde Keep @(56.7,31.5|Blasted Lands); Scorpok Pincer dagli Scorpok Stinger in tutto il nord; Vulture Gizzard dai Black Slayer che volano su tutta la zona @(49.4,18.1|Blasted Lands).'
+    de: '**Snickerfang Jowls**, **A Boar''s Vitality**, **The Decisive Striker**, **The Basilisk''s Bite** und **Vulture''s Vigor**: die Teile für die Bloodmages, von den Tieren südlich ihres Lagers. Snickerfang Jowls von den Starving Snickerfangs in den trockenen Hügeln @(46.4,21.7|Blasted Lands); Blasted Boar Lungs von den Ashmane Boars und Basilisk Brains von den Redstone Basilisks an den Hängen südwestlich von Nethergarde Keep @(56.7,31.5|Blasted Lands); Scorpok Pincers von den Scorpok Stingers im ganzen Norden; Vulture Gizzards von den Black Slayers, die über allem kreisen @(49.4,18.1|Blasted Lands).'
   - k: N
     en: 'In all: 5 Snickerfang Jowls, 6 Blasted Boar Lungs, 6 Scorpok Pincers, 11 Basilisk Brains and 14 Vulture Gizzards.'
     it: 'In tutto: 5 Snickerfang Jowl, 6 Blasted Boar Lung, 6 Scorpok Pincer, 11 Basilisk Brain e 14 Vulture Gizzard.'
+    de: 'Insgesamt: 5 Snickerfang Jowls, 6 Blasted Boar Lungs, 6 Scorpok Pincers, 11 Basilisk Brains und 14 Vulture Gizzards.'
   - id: ss023
     k: D
     en: '**Warrior Kinship**: 7 Helboars (52–53), the big boars further south in the middle of the zone @(50.2,38.8|Blasted Lands)'
     it: '**Warrior Kinship**: 7 Helboar (52–53), i cinghiali grandi più a sud, al centro della zona @(50.2,38.8|Blasted Lands)'
+    de: '**Warrior Kinship**: 7 Helboars (52–53), die großen Eber weiter südlich in der Mitte der Zone @(50.2,38.8|Blasted Lands)'
   - k: N
     en: 'Calefactus the Unleashed (elite, 50) roams the middle of the zone around 44,34 and Vek''zol (elite, 55) the ridges around 39,32 and 50,35; Snickerfang Matriarchs (60) roam east of Kum''isha''s hill. When you see one, hunt somewhere else.'
     it: 'Calefactus the Unleashed (elite, 50) gira al centro della zona intorno a 44,34 e Vek''zol (elite, 55) sulle creste intorno a 39,32 e 50,35; gli Snickerfang Matriarch (60) girano a est della collina di Kum''isha. Se ne vedi uno, caccia altrove.'
+    de: 'Calefactus the Unleashed (Elite, 50) streift durch die Mitte der Zone um 44,34 und Vek''zol (Elite, 55) über die Kämme um 39,32 und 50,35; Snickerfang Matriarchs (60) streifen östlich von Kum''ishas Hügel umher. Wenn du einen siehst, jag woanders.'
   - k: N
     en: 'Any mob here can drop an Imperfect Draenethyst Fragment or, rarely, a Flawless Draenethyst Sphere: Kum''isha the Collector, at the Rise of the Defiler @(52.0,35.7|Blasted Lands), pays for them with Everything Counts In Large Amounts (5,650 XP) and To Serve Kum''isha (8,450 XP). Vek''zol stands nearby.'
     it: 'Qualsiasi mob qui può lasciare un Imperfect Draenethyst Fragment o, raramente, una Flawless Draenethyst Sphere: Kum''isha the Collector, sulla Rise of the Defiler @(52.0,35.7|Blasted Lands), li paga con Everything Counts In Large Amounts (5.650 XP) e To Serve Kum''isha (8.450 XP). Vek''zol è lì vicino.'
+    de: 'Jeder Mob hier kann ein Imperfect Draenethyst Fragment oder selten eine Flawless Draenethyst Sphere droppen: Kum''isha the Collector, am Rise of the Defiler @(52.0,35.7|Blasted Lands), bezahlt dafür mit Everything Counts In Large Amounts (5.650 XP) und To Serve Kum''isha (8.450 XP). Vek''zol steht in der Nähe.'
   - id: ss024
     k: T
     en: '**The Basilisk''s Bite** and **Vulture''s Vigor** to Bloodmage Lynnore @(50.6,14.3|Blasted Lands)'
     it: '**The Basilisk''s Bite** e **Vulture''s Vigor** a Bloodmage Lynnore @(50.6,14.3|Blasted Lands)'
+    de: '**The Basilisk''s Bite** und **Vulture''s Vigor** bei Bloodmage Lynnore abgeben @(50.6,14.3|Blasted Lands)'
   - id: ss025
     k: T
     en: '**Snickerfang Jowls**, **A Boar''s Vitality** and **The Decisive Striker** to Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
     it: '**Snickerfang Jowls**, **A Boar''s Vitality** e **The Decisive Striker** a Bloodmage Drazial @(50.5,14.2|Blasted Lands)'
+    de: '**Snickerfang Jowls**, **A Boar''s Vitality** und **The Decisive Striker** bei Bloodmage Drazial abgeben @(50.5,14.2|Blasted Lands)'
   - k: N
     en: 'The bloodmages'' second tier pays for the same parts with a buff item and no XP: skip it.'
     it: 'Il secondo livello dei bloodmage paga le stesse parti con un oggetto di potenziamento e niente XP: saltalo.'
+    de: 'Die zweite Stufe der Bloodmages bezahlt dieselben Teile mit einem Buff-Item und ohne XP: Überspring sie.'
   - id: ss026
     k: T
     en: '**Warrior Kinship** to the Fallen Hero of the Horde, just north on the road @(34.3,66.1)'
     it: '**Warrior Kinship** al Fallen Hero of the Horde, appena a nord sulla strada @(34.3,66.1)'
+    de: '**Warrior Kinship** beim Fallen Hero of the Horde abgeben, gleich nördlich an der Straße @(34.3,66.1)'
   - id: ss027
     k: A
     en: '**War on the Shadowsworn** from the Fallen Hero of the Horde'
     it: '**War on the Shadowsworn** dal Fallen Hero of the Horde'
+    de: '**War on the Shadowsworn** vom Fallen Hero of the Horde'
   - id: ss028
     k: D
     en: '**War on the Shadowsworn**: the Shadowsworn Cultists, Thugs and Adepts (51–53) at the mouth of the Serpent''s Coil caverns, in the east of the Blasted Lands @(64.7,33.5|Blasted Lands). The deeper chambers hold elites: stay near the mouth.'
     it: '**War on the Shadowsworn**: gli Shadowsworn Cultist, Thug e Adept (51–53) all''ingresso delle caverne del Serpent''s Coil, nell''est delle Blasted Lands @(64.7,33.5|Blasted Lands). Le sale più interne hanno élite: resta vicino all''ingresso.'
+    de: '**War on the Shadowsworn**: die Shadowsworn Cultists, Thugs und Adepts (51–53) am Eingang der Serpent''s Coil-Höhlen, im Osten der Blasted Lands @(64.7,33.5|Blasted Lands). Die tieferen Kammern beherbergen Elites: Bleib nahe am Eingang.'
   - k: N
     en: 'Nethergarde Keep, at the end of the road to the north-east, is Alliance: keep clear of it.'
     it: 'Nethergarde Keep, in fondo alla strada a nord-est, è dell''Alleanza: stanne lontano.'
+    de: 'Nethergarde Keep, am Ende der Straße im Nordosten, ist Allianz: Halte dich fern.'
   - id: ss029
     k: G
     en: 'back north-west along the road to the Fallen Hero of the Horde @(34.3,66.1)'
     it: 'torna a nord-ovest lungo la strada dal Fallen Hero of the Horde @(34.3,66.1)'
+    de: 'zurück nach Nordwesten die Straße entlang zum Fallen Hero of the Horde @(34.3,66.1)'
   - id: ss030
     k: T
     en: '**War on the Shadowsworn** to the Fallen Hero of the Horde'
     it: '**War on the Shadowsworn** al Fallen Hero of the Horde'
+    de: '**War on the Shadowsworn** beim Fallen Hero of the Horde abgeben'
   - k: N
     en: 'His last quest, Voodoo Feathers, is for the Sunken Temple: keep it only if you plan to run it.'
     it: 'La sua ultima missione, Voodoo Feathers, è per il Sunken Temple: tienila solo se pensi di farlo.'
+    de: 'Seine letzte Quest, Voodoo Feathers, ist für den Sunken Temple: Behalte sie nur, wenn du ihn laufen willst.'
   - id: ss031
     k: H
     en: 'hearth to Stonard'
     it: 'torna a Stonard con la pietra del ritorno'
+    de: 'Ruhestein nach Stonard'
   - k: N
     en: 'Next: the Burning Steppes and Searing Gorge (chapter *Burning Steppes · Searing Gorge*).'
     it: 'Prossima tappa: Burning Steppes e Searing Gorge (capitolo *Burning Steppes · Searing Gorge*).'
+    de: 'Weiter: die Burning Steppes und die Searing Gorge (Kapitel *Burning Steppes · Searing Gorge*).'

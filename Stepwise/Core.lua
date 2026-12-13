@@ -99,7 +99,7 @@ local DB_DEFAULTS = {
         minimap = { hide = false, angle = 200 },
         talentTips = true,   -- chat message on level-up: where the new talent point goes
         readyXP = true,      -- line in the guide window: quests ready to turn in and their XP
-        lang = nil,          -- guide language: "en" / "it"; nil follows the game client
+        lang = nil,          -- guide language: one of FG.LANGS; nil follows the game client
         xpOpen = { ready = true },   -- XP recap: groups shown open (done, ready, todo)
         fontScale = 1,       -- text size of the addon's windows (0.9 to 1.3)
     },
@@ -897,17 +897,24 @@ function FG:SayStart(cid, step)
     end
 end
 
--- The guide's language: the one set in the options, else the game client's (Italian on an
--- Italian client, English everywhere else).
-FG.LANGS = { "en", "it" }
+-- The guide's language: the one set in the options, else the game client's when the guide
+-- has it, else English.
+FG.LANGS = { "en", "it", "de" }
+FG.LANG_NAMES = { en = "English", it = "Italiano", de = "Deutsch" }
+local CLIENT_LANG = { itIT = "it", deDE = "de" }
+
+function FG:IsLang(l)
+    return l ~= nil and self.LANG_NAMES[l] ~= nil
+end
+
 function FG:Lang()
     local l = self.DB and self.DB.ui and self.DB.ui.lang
-    if l == "en" or l == "it" then return l end
-    return (GetLocale() == "itIT") and "it" or "en"
+    if self:IsLang(l) then return l end
+    return CLIENT_LANG[GetLocale()] or "en"
 end
 
 function FG:SetLang(l)
-    if l ~= "en" and l ~= "it" then l = nil end
+    if not self:IsLang(l) then l = nil end
     self.DB.ui.lang = l
     self.ovPages = nil
     if self.RefreshOptions then self:RefreshOptions() end
@@ -2182,8 +2189,9 @@ end
 -- Where the talent point of a level goes (Leveling talents of the class's notes).
 function FG:TalentTip(level)
     local cls = self.classToken or ""
-    local it = self:Lang() == "it" and Data.talentsIt and Data.talentsIt[cls]
-    if it and level and it[level] then return it[level] end
+    local tr = Data.talentsLang and Data.talentsLang[self:Lang()]
+    tr = tr and tr[cls]
+    if tr and level and tr[level] then return tr[level] end
     local plan = Data.talents and Data.talents[cls]
     return plan and level and plan[level]
 end
@@ -2564,9 +2572,9 @@ SlashCmdList.STEPWISE = function(msg)
         FG:RouteCommand(arg)
     elseif cmd == "lang" or cmd == "language" then
         local a = (arg or ""):lower()
-        if a == "en" or a == "it" or a == "auto" then FG:SetLang(a) end
-        FG:Print("language: %s%s  (/sw lang en | it | auto)", FG:Lang() == "it" and "Italiano" or "English",
-            FG.DB.ui.lang and "" or " (game client)")
+        if a == "auto" or FG:IsLang(a) then FG:SetLang(a) end
+        FG:Print("language: %s%s  (/sw lang %s | auto)", FG.LANG_NAMES[FG:Lang()],
+            FG.DB.ui.lang and "" or " (game client)", table.concat(FG.LANGS, " | "))
     elseif cmd == "font" or cmd == "text" then
         local pct = tonumber((arg or ""):match("(%d+)"))
         if pct and FG.SetFontScale then
