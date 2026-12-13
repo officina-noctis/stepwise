@@ -1,6 +1,6 @@
 # Stepwise: Forever Leveling Guide
 
-A 1-60 leveling guide for World of Warcraft: Forever, inside the game: the route step by step, waypoints, steps that check themselves off, talent points, an XP recap and dungeon prep guides, for every Alliance and Horde race and class, in English, Italian, German and French.
+A 1-60 leveling guide for World of Warcraft: Forever, inside the game: the route step by step, waypoints, steps that check themselves off, mob targeting, talent points, an XP recap and dungeon prep guides, for every Alliance and Horde race and class, in English, Italian, German and French.
 
 - Download: CurseForge, project **Stepwise: Forever Leveling Guide**
 - What it does and how to use it: [`Stepwise/README.md`](Stepwise/README.md)

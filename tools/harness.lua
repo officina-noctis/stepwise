@@ -40,11 +40,18 @@ function CreateFrame(kind, name, parent, template)
     f.SetHeight = function(self, h) self._h = h end
     f.RegisterEvent = function(self, ev) local e = rawget(self, "_events") or {}; rawset(self, "_events", e); e[ev] = true end
     f.RegisterUnitEvent = f.RegisterEvent
+    f.SetAttribute = function(self, k, v) local a = rawget(self, "_attr") or {}; rawset(self, "_attr", a); a[k] = v end
+    f.GetAttribute = function(self, k) local a = rawget(self, "_attr") return a and a[k] end
+    f.GetCenter = function() return 100, 200 end
+    f.GetEffectiveScale = function() return 1 end
     frames[#frames + 1] = f
     if name then _G[name] = f end
     return f
 end
 UIParent = newObj()
+UIParent.GetEffectiveScale = function() return 1 end
+local inCombat = false
+function InCombatLockdown() return inCombat end
 GameTooltip = newObj()
 GameFontNormalSmall, GameFontHighlightSmall, ChatFontNormal = {}, {}, {}
 UISpecialFrames = {}
@@ -145,7 +152,7 @@ local function flush() while #timers > 0 do local t = timers; timers = {}; for _
 
 -- ---- load addon ---------------------------------------------------------------
 local ns = {}
-for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua", "Overview.lua" }) do
+for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua", "Overview.lua", "Target.lua" }) do
     local chunk = assert(loadfile(dir .. "/" .. file))
     chunk("Stepwise", ns)
 end
@@ -947,6 +954,83 @@ do
     C_QuestLog.GetQuestObjectives = nil
     wipe(qlog) wipe(qorder)
     realprint("ALL OK written spots")
+end
+
+-- Target button: the mobs a Do step still needs, in the client's language; in combat it waits
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local gk = "rr014:redridge-goulash"
+    local gq = ns.Data.quests[gk]
+    local gs = FG.stepById["rr025"]           -- snouts and spider meat; the condors are rr034
+    FG:SetChapter(gs.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[gs.chapter].steps) do if s2.index < gs.index then FG.CDB.done[s2.id] = true end end
+    local L = ({ deDE = "de", frFR = "fr" })[LOCALE]
+    local function nm(id) return (L and ns.Data.npcNames[L][id]) or ns.Data.npcNames.en[id] end
+    local BOAR, CONDOR, SPIDER = nm(547), nm(428), nm(442)
+    check(FG:StepTargets(gs) == nil, "quest not in the log: no targets")
+    qlog[gq.id] = { title = gq.title, complete = false }; qorder[#qorder + 1] = gq.id
+    local have = { 0, 0, 0 }
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= gq.id then return nil end
+        local out = {}
+        for i = 1, 3 do out[i] = { text = "x: " .. have[i] .. "/5", type = "item", numFulfilled = have[i], numRequired = 5, finished = have[i] >= 5 } end
+        return out
+    end
+    FG:Refresh()
+    check(FG:CurrentStep() == gs, "current step is rr025")
+    local function has(list, name) for _, n in ipairs(list or {}) do if n == name then return true end end return false end
+    local names = FG:StepTargets(gs)
+    check(names and names[1] == BOAR and has(names, SPIDER) and not has(names, CONDOR),
+        "rr025 targets the boars first, then the spiders, not the condors (" .. LOCALE .. ": " .. tostring(BOAR) .. ")")
+    local row
+    for _, r in ipairs(FG.frame.rows) do if r.step == gs and r:IsShown() then row = r end end
+    check(row and row.tgt:IsShown() and row.tgtNames, "the row of rr025 shows the target mark")
+    -- other rows: a mark only on a Do step of a quest in the log (the condors, rr034, if it is shown)
+    local stray = {}
+    for _, r in ipairs(FG.frame.rows) do
+        if r:IsShown() and r.step ~= gs and r.tgt:IsShown() and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
+            stray[#stray + 1] = r.step.id
+        end
+        if r:IsShown() and r.step == FG.stepById["rr034"] then
+            check(r.tgt:IsShown() and r.tgtNames[1] == CONDOR, "rr034 shown: its mark targets the condors")
+        end
+    end
+    check(#stray == 0, "no target mark on the other steps shown " .. table.concat(stray, ","))
+    local b = StepwiseTarget1
+    local macro = b and b:GetAttribute("macrotext1") or ""
+    check(b and b:IsShown() and b:GetAttribute("type1") == "macro" and macro:find("/targetexact " .. BOAR, 1, true)
+        and macro:find("/targetexact [noexists][dead] " .. SPIDER, 1, true) and macro:find("^/cleartarget\n"),
+        "a secure button over the mark: its macro targets the boars, then the spiders")
+    check(StepwiseTargetCurrent:GetAttribute("macrotext1") == macro, "the key binding targets the current step's mobs")
+    check(_G["BINDING_NAME_CLICK StepwiseTargetCurrent:LeftButton"] ~= nil and BINDING_HEADER_STEPWISE == "Stepwise", "the key binding has a name")
+    have[1] = 5
+    fire("QUEST_LOG_UPDATE")
+    check(not has(FG:StepTargets(gs), BOAR) and not b:GetAttribute("macrotext1"):find(BOAR, 1, true), "snouts done: the boars leave the macro")
+    -- in combat the buttons can't change: they wait for the fight to end
+    inCombat = true
+    local before = b:GetAttribute("macrotext1")
+    have[1] = 0
+    fire("QUEST_LOG_UPDATE")
+    check(b:GetAttribute("macrotext1") == before and FG.targetsDirty, "in combat: the macro waits")
+    inCombat = false
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "PLAYER_REGEN_ENABLED")
+    check(b:GetAttribute("macrotext1"):find(BOAR, 1, true) and not FG.targetsDirty, "after the fight: the macro is updated")
+    -- a name learned from the mob in game wins (another client language, or a name the server changed)
+    local realGUID, realName = UnitGUID, UnitName
+    UnitGUID = function(u) if u == "mouseover" then return "Creature-0-1-2-3-547-0" end end
+    UnitName = function(u) if u == "mouseover" then return "Cinghiale Zannagrossa" end return realName(u) end
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "UPDATE_MOUSEOVER_UNIT")
+    UnitGUID, UnitName = realGUID, realName
+    check(FG:StepTargets(gs)[1] == "Cinghiale Zannagrossa" and b:GetAttribute("macrotext1"):find("Cinghiale Zannagrossa", 1, true),
+        "a name learned on mouseover goes in the macro")
+    StepwiseDB.npcNames = nil
+    -- the quest complete: nothing left to target
+    have = { 5, 5, 5 }
+    complete(gq.id)
+    check(not b:IsShown() and FG:StepTargets(gs) == nil, "quest complete: no target button")
+    C_QuestLog.GetQuestObjectives = nil
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK target button")
 end
 
 -- Wetlands I: the flight path step is not skipped by quests turned in after it; the waypoint

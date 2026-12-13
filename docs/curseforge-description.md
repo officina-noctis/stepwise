@@ -9,6 +9,7 @@ Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Rea
 - **1 to 60, every race and class, Alliance and Horde.** Your route is picked at login, dungeons included. "Where do I go now?" is no longer a question.
 - **It checks itself off.** Quests, flight paths, hearthstone, zones, bosses: you play, it keeps score.
 - **An arrow with a sense of direction.** Always pointing at the next NPC or the closest mob you need. TomTom optional.
+- **One click, right mob.** Each step with mobs to kill gets a target button that picks the nearest one you still need. Bind a key to it for the current step.
 - **Your class, sorted.** Talents, training, class quests and gear in one Overview, plus a chat tip at every ding.
 - **XP recap.** What you've turned in, what's ready and what's left. Few things feel better than a fat stack of turn-ins.
 - **Dungeon prep guides.** Grab the right quests before you walk in, then jump back on the route.
