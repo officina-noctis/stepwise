@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/officina-noctis/stepwise/compare/v1.4.0...v1.4.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* Gregan's The Videre Elixir is repeatable, no accept step before the Evoroot ([#81](https://github.com/officina-noctis/stepwise/issues/81)) ([de35fc2](https://github.com/officina-noctis/stepwise/commit/de35fc2d9c0f1ba00f0903a1d49a1a276ce2d730))
+
 ## [1.4.0](https://github.com/officina-noctis/stepwise/compare/v1.3.0...v1.4.0) (2026-12-13)
 
 
