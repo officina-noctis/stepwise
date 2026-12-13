@@ -225,6 +225,9 @@ check(FG:CurrentStep().id == "dm010", "C step checked when objectives are comple
 -- quest not in the guide
 accept(9999, "Some Random Quest")
 check(FG.DB.log[#FG.DB.log].unmatched == true, "unknown quest logged as unmatched")
+-- same title as quests of the Horde's guide and far chapters of this one: no rebinding
+accept(3785, "Morrowgrain Research")
+check(FG.keyById[3785] == nil and FG.DB.log[#FG.DB.log].unmatched == true, "a title outside the character's reach is not fixed onto another faction's quest")
 
 -- uncheck an auto step by hand, then re-check
 local s9 = FG.stepById["dm009"]
