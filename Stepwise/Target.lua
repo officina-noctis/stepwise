@@ -2,8 +2,9 @@
 -- still needs) shows a target mark in the guide; a click on it targets the nearest of them. A key
 -- binding (Key Bindings > Stepwise) does the same for the current step.
 -- Targeting needs secure buttons: the game lets an addon change them only out of combat. So the
--- buttons sit on UIParent over the marks, placed out of combat; in combat they stay where they were,
--- and a mark whose button no longer lies over it fades until the fight is over.
+-- buttons sit on UIParent over the marks, placed out of combat, and in combat the guide keeps its
+-- rows still. A mark whose button no longer lies over it (the window hidden or collapsed in a
+-- fight) fades until the fight is over.
 local _, ns = ...
 local FG = ns.FG
 local Data = ns.Data
@@ -127,6 +128,16 @@ local function overlay(i)
     return b
 end
 
+-- In combat with target buttons out: the guide keeps its rows still (UI.lua) and can't be
+-- dragged or resized, so every button stays over its step.
+function FG:TargetsLocked()
+    if not InCombatLockdown() then return false end
+    for _, b in ipairs(pool) do
+        if b:IsShown() then return true end
+    end
+    return false
+end
+
 local function near(a, b) return a and b and math.abs(a - b) < 1 end
 
 -- Fade the marks with no button over them (in combat, after the list or the window moved).
@@ -228,7 +239,10 @@ FG.targetEvents = events
 events:SetScript("OnEvent", function(_, event, unit)
     if not FG.ready or not FG.DB then return end
     if event == "PLAYER_REGEN_ENABLED" then
-        if FG.targetsDirty then FG:PlaceTargets() end
+        -- the rows held still during the fight move now, and the buttons follow them
+        if FG.targetsDirty then
+            if FG.RenderUI then FG:RenderUI() else FG:PlaceTargets() end
+        end
     elseif event == "UPDATE_MOUSEOVER_UNIT" then
         learn("mouseover")
     elseif event == "PLAYER_TARGET_CHANGED" then
