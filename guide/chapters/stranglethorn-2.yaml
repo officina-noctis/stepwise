@@ -109,6 +109,10 @@ sections:
     k: T
     en: '**Bookie Herod** at Bookie Herod''s Records, the book on the second floor of the building at the Kurzen camp @(43.7,9.4)'
     it: '**Bookie Herod** ai Bookie Herod''s Records, il libro al secondo piano dell''edificio al campo Kurzen @(43.7,9.4)'
+  - id: s2060
+    k: A
+    en: '**The Cook in the Cage** from Wendel Mathers, locked in a cage in the camp''s tower @(44.3,7.9)'
+    it: '**The Cook in the Cage** da Wendel Mathers, chiuso in una gabbia nella torre del campo @(44.3,7.9)'
   - id: s2024
     k: A
     en: '**The Hidden Key** from Bookie Herod''s Records'
@@ -117,6 +121,10 @@ sections:
     k: D
     en: '**Special Forces**: 6 Kurzen Headhunters and 10 Kurzen Commandos in the cave @(45.0,7.0)'
     it: '**Special Forces**: 6 Kurzen Headhunter e 10 Kurzen Commando nella grotta @(45.0,7.0)'
+  - id: s2061
+    k: D
+    en: '**The Cook in the Cage**: the Compound Cage Key from the Kurzen Elites and Kurzen Subchiefs deeper in the cave @(47.4,6.6) (not elite, 35–37), and the Kurzen Fighter''s Uniform from the Kurzen Supply Crate beside Bookie Herod''s Strongbox @(49.6,7.8)'
+    it: '**The Cook in the Cage**: la Compound Cage Key dai Kurzen Elite e dai Kurzen Subchief più avanti nella grotta @(47.4,6.6) (non elite, 35–37), e la Kurzen Fighter''s Uniform dalla Kurzen Supply Crate accanto al Bookie Herod''s Strongbox @(49.6,7.8)'
   - id: s2026
     k: T
     en: '**The Hidden Key** at Bookie Herod''s Strongbox, down one level in the cave @(49.6,7.6)'
@@ -125,6 +133,14 @@ sections:
     k: A
     en: '**The Spy Revealed!** from Bookie Herod''s Strongbox'
     it: '**The Spy Revealed!** dal Bookie Herod''s Strongbox'
+  - id: s2062
+    k: T
+    en: '**The Cook in the Cage** to Wendel Mathers, back at the tower @(44.3,7.9)'
+    it: '**The Cook in the Cage** a Wendel Mathers, di nuovo alla torre @(44.3,7.9)'
+  - id: s2063
+    k: A
+    en: '**Returning to Port** from Wendel Mathers: keep it for Booty Bay'
+    it: '**Returning to Port** da Wendel Mathers: tienila per Booty Bay'
   - id: s2028
     k: T
     en: '**Special Forces** and **The Spy Revealed!** in the Rebel Camp, to Sergeant Yohwa and Lieutenant Doren'
@@ -148,9 +164,6 @@ sections:
   - k: N
     en: 'Doren then offers Colonel Kurzen: skip it, it''s elite.'
     it: 'Doren poi offre Colonel Kurzen: saltala, è elite.'
-  - k: N
-    en: 'Forever adds Wendel Mathers, locked in a cage in the tower of the Kurzen camp @(44.2,8.0): freeing him takes the Compound Cage Key and a Kurzen Fighter''s Uniform, and his quests The Cook in the Cage and Returning to Port are worth 2,850 XP each. Sources don''t explain the steps yet: try it only if you find the key and the uniform.'
-    it: 'Forever aggiunge Wendel Mathers, chiuso in una gabbia nella torre del campo Kurzen @(44.2,8.0): per liberarlo servono la Compound Cage Key e una Kurzen Fighter''s Uniform, e le sue quest The Cook in the Cage e Returning to Port valgono 2.850 XP l''una. Le fonti non spiegano ancora i passaggi: provaci solo se trovi la chiave e l''uniforme.'
 - title:
     en: 4 · Bloodscalp trolls, basilisks, the haunted island and the troll legends (36–37)
     it: 4 · Troll Bloodscalp, basilischi, l'isola infestata e le leggende dei troll (36–37)
@@ -244,6 +257,10 @@ sections:
     k: T
     en: '**Supply and Demand** to Drizzlik'
     it: '**Supply and Demand** a Drizzlik'
+  - id: s2064
+    k: T
+    en: '**Returning to Port** to Captain Aransas @(27.7,76.7)'
+    it: '**Returning to Port** a Captain Aransas @(27.7,76.7)'
   - id: s2042
     k: A
     en: '**Some Assembly Required** from Drizzlik: keep it for the third visit'

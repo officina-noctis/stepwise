@@ -162,7 +162,7 @@ sections:
     k: D
     en: '**Stones of Binding**: the Thundering Key at the Stone of Outer Binding, on the way north @(52.0,50.7)'
     it: '**Stones of Binding**: la Thundering Key alla Stone of Outer Binding, andando a nord @(52.0,50.7)'
-- title: {en: 6 · Northfold Manor and the binding stones (39), it: 6 · Northfold Manor e le pietre del vincolo (39)}
+- title: {en: '6 · Northfold Manor, the binding stones and Faldir''s Cove (39)', it: '6 · Northfold Manor, le pietre del vincolo e Faldir''s Cove (39)'}
   steps:
   - id: hf036
     k: D
@@ -177,8 +177,47 @@ sections:
     en: '**Stones of Binding** at the Stone of Inner Binding, in the circle south of the road @(36.2,57.4)'
     it: '**Stones of Binding** alla Stone of Inner Binding, nel cerchio a sud della strada @(36.2,57.4)'
   - k: N
-    en: 'The next step, Breaking the Keystone, is level 42: skip it. Keep away from Stromgarde, west of the circle: its Syndicate and ogres are elites.'
-    it: 'Il passo successivo, Breaking the Keystone, è di livello 42: saltalo. Stai lontano da Stromgarde, a ovest del cerchio: Syndicate e ogre lì sono élite.'
+    en: 'The next step, Breaking the Keystone, is level 42: skip it. Keep out of Stromgarde, west of the circle, and of the ogre camp south of it: their Syndicate and ogres are elites.'
+    it: 'Il passo successivo, Breaking the Keystone, è di livello 42: saltalo. Non entrare a Stromgarde, a ovest del cerchio, né nel campo degli ogre a sud: Syndicate e ogre lì sono élite.'
+  - id: hf058
+    k: G
+    en: go southwest behind Stromgarde and follow the path to the cave, then swim to the ship in Faldir's Cove @(21.0,75.0)
+    it: vai a sud-ovest dietro Stromgarde e segui il sentiero fino alla grotta, poi nuota fino alla nave a Faldir's Cove @(21.0,75.0)
+  - id: hf059
+    k: A
+    en: '**Land Ho!** from Lolo the Lookout, and turn it in right away'
+    it: '**Land Ho!** da Lolo the Lookout, e consegnala subito'
+  - id: hf060
+    k: T
+    en: '**Land Ho!** on the ship'
+    it: '**Land Ho!** sulla nave'
+  - id: hf061
+    k: A
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
+  - id: hf062
+    k: D
+    en: '**Sunken Treasure**: escort the gnome through the cave, right behind you'
+    it: '**Sunken Treasure**: scorta lo gnomo attraverso la grotta, subito dietro di te'
+  - id: hf063
+    k: T
+    en: '**Sunken Treasure** at the end of the escort'
+    it: '**Sunken Treasure** alla fine della scorta'
+  - id: hf064
+    k: A
+    en: 'the next **Sunken Treasure**: the goggles show the sunken ships'' loot'
+    it: 'la successiva **Sunken Treasure**: gli occhiali mostrano il carico delle navi affondate'
+  - id: hf065
+    k: D
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure**: the sunken ships to the south (two items per ship) and the Daggerspine naga @(24.0,84.0)'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure**: le navi affondate a sud (due oggetti per nave) e le naga Daggerspine @(24.0,84.0)'
+  - id: hf066
+    k: T
+    en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
+    it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
+  - k: N
+    en: 'The rest of the Sunken Treasure chain goes to Booty Bay: skip it.'
+    it: 'Il resto della catena Sunken Treasure va a Booty Bay: saltalo.'
   - id: hf039
     k: H
     en: 'hearth to Hammerfall'
