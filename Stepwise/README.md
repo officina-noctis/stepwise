@@ -25,6 +25,12 @@ at your level, is not counted as to do. Hover the line for the recap panel, with
 each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
 under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options are the Settings tab of the Overview window, opened by the minimap button or `/sw`.
 
+## Targeting mobs
+
+A step with mobs still to kill, or mobs that drop what it still needs, shows a target mark on its right. Click it to target the nearest of those mobs, alive; when an objective is done its mobs leave the list. Several steps open at once each have their own mark, so you can switch from one quest's mobs to another's. A key can do the same for the current step: Key Bindings, under Stepwise.
+
+The game lets an addon change targeting buttons only out of combat. In a fight the marks keep the mobs they had when it started; a mark that moved, because the list scrolled or the window was dragged, fades and works again when the fight is over. Mob names come in English, German and French; in other client languages the addon learns them from the mobs you see.
+
 ## Install
 
 Copy the `Stepwise` folder into `World of Warcraft\_forever_\Interface\AddOns\`.

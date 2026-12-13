@@ -358,9 +358,15 @@ local function skinRow(row, width)
         color(row.note.ring, "SetColorTexture", t.noteBg)
         color(row.note.label, "SetTextColor", t.muted)
     end
-    row.text:SetWidth(width - row.textX - right)
-    row.tag:SetWidth(width - row.textX - right)
+    row.textW = width - row.textX - right
+    row.text:SetWidth(row.textW)
+    row.tag:SetWidth(row.textW)
+    -- the target mark: where the "i" goes, or left of it when the step has notes too
+    row.tgtX = t.icons and 0 or -17
+    color(row.tgt.ring, "SetColorTexture", t.noteBg)
 end
+
+local TARGET_ICON = "Interface\\Icons\\Ability_Hunter_SniperShot"
 
 local function createRow(parent)
     local row = CreateFrame("Button", nil, parent)
@@ -412,6 +418,19 @@ local function createRow(parent)
         GameTooltip:Hide()
     end)
     row.note:Hide()
+
+    -- target mark: the step has mobs to target. Only a picture: the click goes to a secure
+    -- button laid over it (Target.lua), since a secure button can't be a child of the row
+    row.tgt = CreateFrame("Frame", nil, row)
+    row.tgt:SetSize(16, 16)
+    row.tgt.ring = row.tgt:CreateTexture(nil, "BACKGROUND")
+    row.tgt.ring:SetAllPoints()
+    row.tgt.icon = row.tgt:CreateTexture(nil, "ARTWORK")
+    row.tgt.icon:SetPoint("TOPLEFT", 2, -2)
+    row.tgt.icon:SetPoint("BOTTOMRIGHT", -2, 2)
+    row.tgt.icon:SetTexture(TARGET_ICON)
+    row.tgt.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    row.tgt:Hide()
 
     row:SetScript("OnEnter", rowOnEnter)
     row:SetScript("OnLeave", function() GameTooltip:Hide() end)
@@ -972,7 +991,11 @@ end
 
 function FG:RenderUI()
     local f = self.frame
-    if not f or not f:IsShown() then return end
+    if not f or not f:IsShown() then
+        -- the key binding still follows the current step with the window hidden
+        if self.PlaceTargets then self:PlaceTargets() end
+        return
+    end
     local t = T()
     local w, h = self:WindowSize()
     f:SetHeight(h)                 -- fixed: the content never changes it
@@ -1112,7 +1135,21 @@ function FG:RenderUI()
             row.check:SetChecked(isDone)
             color(row.text, "SetTextColor", t.text)
         end
-        if self:StepNotes(step) then row.note:Show() else row.note:Hide() end
+        local hasNote = self:StepNotes(step) and true or false
+        if hasNote then row.note:Show() else row.note:Hide() end
+        -- the mobs this step still needs: a target mark, left of the "i" when there is one
+        local targets = not isDone and self.StepTargets and self:StepTargets(step) or nil
+        row.tgtNames = targets
+        if targets then
+            row.tgt:ClearAllPoints()
+            row.tgt:SetPoint("TOPRIGHT", row.tgtX - (hasNote and 18 or 0), -1)
+            row.tgt:Show()
+        else
+            row.tgt:Hide()
+        end
+        local tw = row.textW - ((targets and hasNote) and 18 or 0)
+        row.text:SetWidth(tw)
+        row.tag:SetWidth(tw)
         row:SetAlpha(isDone and 0.45 or 1)
         if isCur then
             color(row.bg, "SetColorTexture", t.current)
@@ -1125,7 +1162,7 @@ function FG:RenderUI()
         -- a fixed window: a step that doesn't fit isn't shown (the first one always is)
         if shown > 0 and y - rh < bottom then
             row:Hide()
-            row.step = nil
+            row.step, row.tgtNames = nil, nil
             break
         end
         row:SetHeight(rh)
@@ -1137,7 +1174,7 @@ function FG:RenderUI()
     end
     for k = shown + 1, #f.rows do
         f.rows[k]:Hide()
-        f.rows[k].step = nil
+        f.rows[k].step, f.rows[k].tgtNames = nil, nil
     end
     self.rowsShown = shown
     if compact then
@@ -1148,6 +1185,7 @@ function FG:RenderUI()
     f.contentBottom = -y
     self.sbState = { mode = "steps", base = base, n = #vis, shown = shown }
     self:PlaceScrollBar(rowsTop, -(h - PAD), first - 1, math.max(0, #vis - shown), shown, #vis)
+    if self.PlaceTargets then self:PlaceTargets() end
 end
 
 -- The scroll bar beside the steps or the Overview text: pos out of max, view out of total.
