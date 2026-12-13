@@ -8,7 +8,7 @@ complete and turn in quests.
 
 The guide covers every race and class of both factions, from the starting zone to 60. The addon reads your race and class at login and picks your route on its own: class and race steps only show for the characters they're written for.
 
-Each faction has its own dungeon prep guides, 27 for the Alliance, plus one for paladins, and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
+Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
 
 A character that already has some levels when the addon is first installed starts at the chapter and section of its level: the steps before it count as done. Right-click a step to change it, or `/sw reset confirm` to place the guide for your level again.
 
