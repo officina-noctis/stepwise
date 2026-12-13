@@ -73,8 +73,8 @@ sections:
   - id: xdm013
     k: D
     loc: out
-    en: '**The State of the Mines**: 4 Kobold Diggers in Jangolode Mine @(45.3,20.0|Westfall)'
-    it: '**The State of the Mines**: 4 Kobold Digger nella Jangolode Mine @(45.3,20.0|Westfall)'
+    en: '**The State of the Mines**: 4 kills at Jangolode Mine. The Defias Smugglers and Defias Trappers at the entrance count as well as the Kobold Diggers inside @(44.5,25.2|Westfall)'
+    it: '**The State of the Mines**: 4 uccisioni alla Jangolode Mine. Valgono i Defias Smuggler e i Defias Trapper all''ingresso oltre ai Kobold Digger dentro @(44.5,25.2|Westfall)'
   - id: xdm014
     k: T
     loc: out
