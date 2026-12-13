@@ -92,7 +92,7 @@ FG.THEMES = {
         current = { 0.09, 0.11, 0.16, 1 }, currentEdge = { 0.18, 0.29, 0.45, 1 },
         bar = WHITE, barColor = { 0.31, 0.63, 1 }, barBg = { 0.11, 0.13, 0.16, 1 }, barH = 2,
         titleY = -9, subY = -29, barY = -44, top = -52,
-        icons = false, blizzardBoxes = false, rowIcon = "right",
+        icons = false, blizzardBoxes = false, rowIcon = "under",
         boxBorder = { 0.32, 0.36, 0.44, 1 }, boxBg = { 0.08, 0.09, 0.12, 1 }, boxMark = { 0.30, 0.85, 0.40 },
         btnBg = { 0.12, 0.14, 0.18, 1 }, btnHover = { 0.17, 0.20, 0.26, 1 }, btnSel = { 0.18, 0.32, 0.55, 1 },
         btnEdge = { 0.20, 0.23, 0.29, 1 }, btnText = { 0.85, 0.87, 0.90 }, btnSelText = { 1, 1, 1 },
@@ -349,8 +349,8 @@ local function skinRow(row, width)
         row.check:Skin(12)
         row.check:SetPoint("TOPLEFT", 9, -4)
         row.textX = 27
-        -- the step kind's icon in its own column on the right, the "i" just left of it
-        -- (row.icon is placed in RenderUI: below the tag of the current step)
+        -- the step kind's icon under the check box (placed in RenderUI); on the right, the
+        -- target mark in the last column and the "i" just left of it
         row.icon:SetSize(13, 13)
         row.note:SetPoint("TOPRIGHT", -17, -1)
         right = 38
@@ -361,8 +361,10 @@ local function skinRow(row, width)
     row.textW = width - row.textX - right
     row.text:SetWidth(row.textW)
     row.tag:SetWidth(row.textW)
-    -- the target mark: where the "i" goes, or left of it when the step has notes too
-    row.tgtX = t.icons and 0 or -17
+    -- the target mark: classic, where the "i" goes or left of it when the step has notes too;
+    -- modern, a column of its own on the right
+    row.tgtX = 0
+    row.tgtShift = t.icons and 18 or 0
     color(row.tgt.ring, "SetColorTexture", t.noteBg)
 end
 
@@ -1123,9 +1125,16 @@ function FG:RenderUI()
         end
         row.text:ClearAllPoints()
         row.text:SetPoint("TOPLEFT", row.textX, -4 - tagH)
-        if t.rowIcon == "right" then
+        local iconH = 0
+        if t.rowIcon == "under" then
+            -- under the check box; a note has no check box: the icon takes its place
             row.icon:ClearAllPoints()
-            row.icon:SetPoint("TOPRIGHT", -1, -3 - tagH)
+            if step.k == "N" then
+                row.icon:SetPoint("TOPLEFT", 8, -3)
+            else
+                row.icon:SetPoint("TOP", row.check, "BOTTOM", 0, -3)
+                iconH = tex and 34 or 0
+            end
         end
         if step.k == "N" then
             row.check:Hide()
@@ -1137,17 +1146,17 @@ function FG:RenderUI()
         end
         local hasNote = self:StepNotes(step) and true or false
         if hasNote then row.note:Show() else row.note:Hide() end
-        -- the mobs this step still needs: a target mark, left of the "i" when there is one
+        -- the mobs this step still needs: a target mark on the right
         local targets = not isDone and self.StepTargets and self:StepTargets(step) or nil
         row.tgtNames = targets
         if targets then
             row.tgt:ClearAllPoints()
-            row.tgt:SetPoint("TOPRIGHT", row.tgtX - (hasNote and 18 or 0), -1)
+            row.tgt:SetPoint("TOPRIGHT", row.tgtX - (hasNote and row.tgtShift or 0), -1)
             row.tgt:Show()
         else
             row.tgt:Hide()
         end
-        local tw = row.textW - ((targets and hasNote) and 18 or 0)
+        local tw = row.textW - ((targets and hasNote) and row.tgtShift or 0)
         row.text:SetWidth(tw)
         row.tag:SetWidth(tw)
         row:SetAlpha(isDone and 0.45 or 1)
@@ -1158,7 +1167,7 @@ function FG:RenderUI()
             row.bg:Hide()
         end
         local th = math.min(row.text:GetStringHeight() or 12, maxText)
-        local rh = math.max(20, tagH + th + 8)
+        local rh = math.max(20, iconH, tagH + th + 8)
         -- a fixed window: a step that doesn't fit isn't shown (the first one always is)
         if shown > 0 and y - rh < bottom then
             row:Hide()
