@@ -69,7 +69,7 @@ tinsert, tremove = table.insert, table.remove
 time, date = os.time, os.date
 function GetLocale() return LOCALE end
 -- the clients the guide has a translation for
-CLIENT_LANG = { itIT = "it", deDE = "de" }
+CLIENT_LANG = { itIT = "it", deDE = "de", frFR = "fr" }
 function UnitClass() return "Priest", "PRIEST" end
 function UnitRace() return "Gnome", "Gnome" end
 local level = 1
@@ -1635,9 +1635,10 @@ do
         "orc warrior: the Overview's dungeon page lists the Horde's dungeons, not Hall of Thanes")
     local allText = ""
     for _, p in ipairs(FG:OverviewPages()) do allText = allText .. FG:OverviewText(p) .. "\n" end
-    check(allText:find("Durotar: Valley of Trials", 1, true) and allText:find("Steamwheedle Port", 1, true)
-        and allText:find("Orc|r: ", 1, true) and not allText:find("Undead|r: ", 1, true) and not allText:find("Gnome|r: ", 1, true)
-        and not allText:find("Loch Modan I:", 1, true) and not allText:find("Stormwind Harbor", 1, true) and not allText:find("Learn Cooking in Kharanos", 1, true),
+    -- French puts a space before the colon
+    check(allText:find("Durotar ?: Valley of Trials") and allText:find("Steamwheedle Port", 1, true)
+        and allText:find("Orc|r ?: ") and not allText:find("Undead|r ?: ") and not allText:find("Gnome|r ?: ")
+        and not allText:find("Loch Modan I ?:") and not allText:find("Stormwind Harbor", 1, true) and not allText:find("Learn Cooking in Kharanos", 1, true),
         "orc warrior: the Overview shows the Horde route, boat and racials, not the Alliance ones")
     login("Warlock", "WARLOCK", "Troll")
     check(FG:IsVisible(FG.stepById["du016"]) and FG:IsVisible(FG.stepById["du024"]) and not FG:IsVisible(FG.stepById["du034"])

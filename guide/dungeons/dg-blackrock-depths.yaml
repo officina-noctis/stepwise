@@ -14,34 +14,40 @@ sections:
     en: '**The Smoldering Ruins of Thaurissan** from Royal Historian Archesonus, next to King Magni @(38.4,55.3|Ironforge)'
     it: '**The Smoldering Ruins of Thaurissan** dal Royal Historian Archesonus, accanto a King Magni @(38.4,55.3|Ironforge)'
     de: '**The Smoldering Ruins of Thaurissan** von Royal Historian Archesonus, neben King Magni @(38.4,55.3|Ironforge)'
+    fr: '**The Smoldering Ruins of Thaurissan** auprès de Royal Historian Archesonus, à côté de King Magni @(38.4,55.3|Ironforge)'
   - id: xbd002
     k: D
     loc: out
     en: '**The Smoldering Ruins of Thaurissan**: listen to his story'
     it: '**The Smoldering Ruins of Thaurissan**: ascolta la sua storia'
     de: '**The Smoldering Ruins of Thaurissan**: Hör dir seine Geschichte an'
+    fr: '**The Smoldering Ruins of Thaurissan** : écoute son histoire'
   - id: xbd003
     k: T
     loc: out
     en: '**The Smoldering Ruins of Thaurissan** to Royal Historian Archesonus'
     it: '**The Smoldering Ruins of Thaurissan** al Royal Historian Archesonus'
     de: '**The Smoldering Ruins of Thaurissan** bei Royal Historian Archesonus abgeben'
+    fr: '**The Smoldering Ruins of Thaurissan** à Royal Historian Archesonus'
   - id: xbd004
     k: A
     loc: out
     en: the next **The Smoldering Ruins of Thaurissan** from Royal Historian Archesonus
     it: la **The Smoldering Ruins of Thaurissan** successiva dal Royal Historian Archesonus
     de: 'das nächste **The Smoldering Ruins of Thaurissan** von Royal Historian Archesonus'
+    fr: 'le **The Smoldering Ruins of Thaurissan** suivant auprès de Royal Historian Archesonus'
   - id: xbd007
     k: G
     loc: out
     en: fly from Ironforge to Morgan's Vigil
     it: vola da Ironforge a Morgan's Vigil
     de: 'flieg von Ironforge nach Morgan''s Vigil'
+    fr: 'vole d''Ironforge jusqu''à Morgan''s Vigil'
 - title:
     en: 2 · Burning Steppes, then the True Masters relay
     it: 2 · Burning Steppes, poi la staffetta dei True Masters
     de: '2 · Burning Steppes, dann die Staffette True Masters'
+    fr: '2 · Burning Steppes, puis le relais des True Masters'
     _flow: false
   steps:
   - id: xbd008
@@ -50,198 +56,231 @@ sections:
     en: '**The Good Stuff** from Oralius @(84.6,68.7|Burning Steppes)'
     it: '**The Good Stuff** da Oralius @(84.6,68.7|Burning Steppes)'
     de: '**The Good Stuff** von Oralius @(84.6,68.7|Burning Steppes)'
+    fr: '**The Good Stuff** auprès d''Oralius @(84.6,68.7|Burning Steppes)'
   - id: xbd009
     k: A
     loc: out
     en: '**Overmaster Pyron** from Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     it: '**Overmaster Pyron** da Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     de: '**Overmaster Pyron** von Jalinda Sprig @(85.4,70.1|Burning Steppes)'
+    fr: '**Overmaster Pyron** auprès de Jalinda Sprig @(85.4,70.1|Burning Steppes)'
   - id: xbd010
     k: A
     loc: out
     en: '**Dragonkin Menace** from Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     it: '**Dragonkin Menace** da Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     de: '**Dragonkin Menace** von Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    fr: '**Dragonkin Menace** auprès de Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
   - id: xbd011
     k: D
     loc: out
     en: '**Dragonkin Menace**: 15 Black Broodlings, 10 Black Dragonspawn, 4 Black Wyrmkin and a Black Drake, on the slopes north of Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
     it: '**Dragonkin Menace**: 15 Black Broodling, 10 Black Dragonspawn, 4 Black Wyrmkin e un Black Drake, sui pendii a nord di Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
     de: '**Dragonkin Menace**: 15 Black Broodlings, 10 Black Dragonspawn, 4 Black Wyrmkin und ein Black Drake, an den Hängen nördlich von Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
+    fr: '**Dragonkin Menace** : 15 Black Broodlings, 10 Black Dragonspawn, 4 Black Wyrmkin et un Black Drake, sur les pentes au nord de Morgan''s Vigil @(89.5,43.9|Burning Steppes)'
   - id: xbd032
     k: D
     loc: out
     en: '**The Smoldering Ruins of Thaurissan**: 12 Thaurissan Relics in the Ruins of Thaurissan, among mobs of 53–57: bring your group @(61.9,39.0|Burning Steppes)'
     it: '**The Smoldering Ruins of Thaurissan**: 12 Thaurissan Relic nelle Ruins of Thaurissan, tra mob di 53–57: porta il gruppo @(61.9,39.0|Burning Steppes)'
     de: '**The Smoldering Ruins of Thaurissan**: 12 Thaurissan Relics in den Ruins of Thaurissan, zwischen Mobs von Level 53–57: Bring deine Gruppe mit @(61.9,39.0|Burning Steppes)'
+    fr: '**The Smoldering Ruins of Thaurissan** : 12 Thaurissan Relics dans les Ruins of Thaurissan, parmi des mobs de niveau 53–57 : amène ton groupe @(61.9,39.0|Burning Steppes)'
   - id: xbd012
     k: T
     loc: out
     en: '**Dragonkin Menace** to Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     it: '**Dragonkin Menace** a Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     de: '**Dragonkin Menace** bei Helendis Riverhorn abgeben @(85.8,68.9|Burning Steppes)'
+    fr: '**Dragonkin Menace** à Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
   - id: xbd013
     k: A
     loc: out
     en: '**The True Masters** from Helendis Riverhorn'
     it: '**The True Masters** da Helendis Riverhorn'
     de: '**The True Masters** von Helendis Riverhorn'
+    fr: '**The True Masters** auprès de Helendis Riverhorn'
   - id: xbd014
     k: G
     loc: out
     en: fly from Morgan's Vigil to Lakeshire
     it: vola da Morgan's Vigil a Lakeshire
     de: 'flieg von Morgan''s Vigil nach Lakeshire'
+    fr: 'vole de Morgan''s Vigil jusqu''à Lakeshire'
   - id: xbd015
     k: T
     loc: out
     en: '**The True Masters** to Magistrate Solomon, in the town hall @(24.9,44.4|Redridge Mountains)'
     it: '**The True Masters** al Magistrate Solomon, nel municipio @(24.9,44.4|Redridge Mountains)'
     de: '**The True Masters** bei Magistrate Solomon abgeben, im Rathaus @(24.9,44.4|Redridge Mountains)'
+    fr: '**The True Masters** à Magistrate Solomon, dans l''hôtel de ville @(24.9,44.4|Redridge Mountains)'
   - id: xbd016
     k: A
     loc: out
     en: the next **The True Masters** from Magistrate Solomon
     it: la **The True Masters** successiva dal Magistrate Solomon
     de: 'das nächste **The True Masters** von Magistrate Solomon'
+    fr: 'le **The True Masters** suivant auprès de Magistrate Solomon'
   - id: xbd017
     k: G
     loc: out
     en: fly from Lakeshire to Stormwind
     it: vola da Lakeshire a Stormwind
     de: 'flieg von Lakeshire nach Stormwind'
+    fr: 'vole de Lakeshire jusqu''à Stormwind'
   - id: xbd018
     k: T
     loc: out
     en: '**The True Masters** to Highlord Bolvar Fordragon, in Stormwind Keep @(80.2,38.3|Stormwind City)'
     it: '**The True Masters** all''Highlord Bolvar Fordragon, a Stormwind Keep @(80.2,38.3|Stormwind City)'
     de: '**The True Masters** bei Highlord Bolvar Fordragon abgeben, in Stormwind Keep @(80.2,38.3|Stormwind City)'
+    fr: '**The True Masters** à Highlord Bolvar Fordragon, dans Stormwind Keep @(80.2,38.3|Stormwind City)'
   - id: xbd019
     k: A
     loc: out
     en: the next **The True Masters** from Highlord Bolvar Fordragon
     it: la **The True Masters** successiva dall'Highlord Bolvar Fordragon
     de: 'das nächste **The True Masters** von Highlord Bolvar Fordragon'
+    fr: 'le **The True Masters** suivant auprès de Highlord Bolvar Fordragon'
   - id: xbd020
     k: D
     loc: out
     en: '**The True Masters**: listen to Bolvar'
     it: '**The True Masters**: ascolta Bolvar'
     de: '**The True Masters**: Hör Bolvar zu'
+    fr: '**The True Masters** : écoute Bolvar'
   - id: xbd021
     k: T
     loc: out
     en: '**The True Masters** to Highlord Bolvar Fordragon'
     it: '**The True Masters** all''Highlord Bolvar Fordragon'
     de: '**The True Masters** bei Highlord Bolvar Fordragon abgeben'
+    fr: '**The True Masters** à Highlord Bolvar Fordragon'
   - id: xbd022
     k: A
     loc: out
     en: the next **The True Masters** from Highlord Bolvar Fordragon
     it: la **The True Masters** successiva dall'Highlord Bolvar Fordragon
     de: 'das nächste **The True Masters** von Highlord Bolvar Fordragon'
+    fr: 'le **The True Masters** suivant auprès de Highlord Bolvar Fordragon'
   - id: xbd065
     k: G
     loc: out
     en: take the Deeprun Tram to Ironforge
     it: prendi il Deeprun Tram per Ironforge
     de: 'nimm die Deeprun Tram nach Ironforge'
+    fr: 'prends le Deeprun Tram jusqu''à Ironforge'
   - id: xbd066
     k: T
     loc: out
     en: '**The Smoldering Ruins of Thaurissan** to Royal Historian Archesonus @(38.4,55.3|Ironforge)'
     it: '**The Smoldering Ruins of Thaurissan** al Royal Historian Archesonus @(38.4,55.3|Ironforge)'
     de: '**The Smoldering Ruins of Thaurissan** bei Royal Historian Archesonus abgeben @(38.4,55.3|Ironforge)'
+    fr: '**The Smoldering Ruins of Thaurissan** à Royal Historian Archesonus @(38.4,55.3|Ironforge)'
   - id: xbd067
     k: A
     loc: out
     en: '**Kharan Mighthammer** from King Magni Bronzebeard, beside him @(39.1,56.2|Ironforge)'
     it: '**Kharan Mighthammer** da King Magni Bronzebeard, accanto a lui @(39.1,56.2|Ironforge)'
     de: '**Kharan Mighthammer** von King Magni Bronzebeard, direkt daneben @(39.1,56.2|Ironforge)'
+    fr: '**Kharan Mighthammer** auprès de King Magni Bronzebeard, à côté de lui @(39.1,56.2|Ironforge)'
   - id: xbd005
     k: G
     loc: out
     en: ride out to Kharanos
     it: esci a cavallo fino a Kharanos
     de: 'reite hinaus nach Kharanos'
+    fr: 'va jusqu''à Kharanos'
   - id: xbd006
     k: A
     loc: out
     en: '**Hurley Blackbreath** from Ragnar Thunderbrew, in the Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
     it: '**Hurley Blackbreath** da Ragnar Thunderbrew, nella Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
     de: '**Hurley Blackbreath** von Ragnar Thunderbrew, in der Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
+    fr: '**Hurley Blackbreath** auprès de Ragnar Thunderbrew, à la Thunderbrew Distillery @(46.8,52.4|Dun Morogh)'
   - id: xbd023
     k: G
     loc: out
     en: back to Ironforge and fly to Lakeshire
     it: torna a Ironforge e vola a Lakeshire
     de: 'zurück nach Ironforge und flieg nach Lakeshire'
+    fr: 'retourne à Ironforge et vole jusqu''à Lakeshire'
   - id: xbd024
     k: T
     loc: out
     en: '**The True Masters** to Magistrate Solomon @(24.9,44.4|Redridge Mountains)'
     it: '**The True Masters** al Magistrate Solomon @(24.9,44.4|Redridge Mountains)'
     de: '**The True Masters** bei Magistrate Solomon abgeben @(24.9,44.4|Redridge Mountains)'
+    fr: '**The True Masters** à Magistrate Solomon @(24.9,44.4|Redridge Mountains)'
   - id: xbd025
     k: A
     loc: out
     en: the next **The True Masters** from Magistrate Solomon
     it: la **The True Masters** successiva dal Magistrate Solomon
     de: 'das nächste **The True Masters** von Magistrate Solomon'
+    fr: 'le **The True Masters** suivant auprès de Magistrate Solomon'
   - id: xbd026
     k: G
     loc: out
     en: fly from Lakeshire to Morgan's Vigil
     it: vola da Lakeshire a Morgan's Vigil
     de: 'flieg von Lakeshire nach Morgan''s Vigil'
+    fr: 'vole de Lakeshire jusqu''à Morgan''s Vigil'
   - id: xbd027
     k: T
     loc: out
     en: '**The True Masters** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**The True Masters** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**The True Masters** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes)'
+    fr: '**The True Masters** à Marshal Maxwell @(84.7,69.0|Burning Steppes)'
   - id: xbd028
     k: A
     loc: out
     en: the last **The True Masters** from Marshal Maxwell
     it: l'ultima **The True Masters** dal Marshal Maxwell
     de: 'das letzte **The True Masters** von Marshal Maxwell'
+    fr: 'le dernier **The True Masters** auprès de Marshal Maxwell'
   - id: xbd029
     k: D
     loc: out
     en: '**The True Masters**: listen to Maxwell'
     it: '**The True Masters**: ascolta Maxwell'
     de: '**The True Masters**: Hör Maxwell zu'
+    fr: '**The True Masters** : écoute Maxwell'
   - id: xbd030
     k: T
     loc: out
     en: '**The True Masters** to Marshal Maxwell'
     it: '**The True Masters** al Marshal Maxwell'
     de: '**The True Masters** bei Marshal Maxwell abgeben'
+    fr: '**The True Masters** à Marshal Maxwell'
   - id: xbd031
     k: A
     loc: out
     en: '**Marshal Windsor** from Marshal Maxwell'
     it: '**Marshal Windsor** dal Marshal Maxwell'
     de: '**Marshal Windsor** von Marshal Maxwell'
+    fr: '**Marshal Windsor** auprès de Marshal Maxwell'
   - id: xbd033
     k: G
     loc: out
     en: west along the road to Flame Crest
     it: a ovest lungo la strada fino a Flame Crest
     de: 'westlich die Straße entlang nach Flame Crest'
+    fr: 'va vers l''ouest par la route jusqu''à Flame Crest'
   - id: xbd034
     k: A
     loc: out
     en: '**The Heart of the Mountain** from Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
     it: '**The Heart of the Mountain** da Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
     de: '**The Heart of the Mountain** von Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+    fr: '**The Heart of the Mountain** auprès de Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
   - id: xbd035
     k: A
     loc: out
     en: '**Ribbly Screwspigot** from Yuka Screwspigot, beside him @(66.0,22.0|Burning Steppes)'
     it: '**Ribbly Screwspigot** da Yuka Screwspigot, accanto a lui @(66.0,22.0|Burning Steppes)'
     de: '**Ribbly Screwspigot** von Yuka Screwspigot, direkt daneben @(66.0,22.0|Burning Steppes)'
+    fr: '**Ribbly Screwspigot** auprès de Yuka Screwspigot, à côté de lui @(66.0,22.0|Burning Steppes)'
 - title: 3 · Blackrock Mountain
   steps:
   - id: xbd036
@@ -250,55 +289,64 @@ sections:
     en: west into Blackrock Mountain
     it: a ovest dentro Blackrock Mountain
     de: 'westlich in den Blackrock Mountain'
+    fr: 'va vers l''ouest dans Blackrock Mountain'
   - id: xbd037
     k: A
     loc: out
     en: '**Dark Iron Legacy** from Franclorn Forgewright: he''s a ghost and you only see him while you''re dead. Die near his statue, in the middle of the mountain, and talk to him before you resurrect. @(29.0,28.9|Burning Steppes)'
     it: '**Dark Iron Legacy** da Franclorn Forgewright: è un fantasma e lo vedi solo da morto. Muori vicino alla sua statua, al centro della montagna, e parlagli prima di resuscitare. @(29.0,28.9|Burning Steppes)'
     de: '**Dark Iron Legacy** von Franclorn Forgewright: Er ist ein Geist und du siehst ihn nur, wenn du tot bist. Stirb in der Nähe seiner Statue, mitten im Berg, und sprich mit ihm, bevor du wiederbelebt wirst. @(29.0,28.9|Burning Steppes)'
+    fr: '**Dark Iron Legacy** auprès de Franclorn Forgewright : c''est un fantôme et tu ne le vois que quand tu es mort. Meurs près de sa statue, au milieu de la montagne, et parle-lui avant de ressusciter. @(29.0,28.9|Burning Steppes)'
   - id: xbd038
     k: T
     loc: out
     en: '**Dark Iron Legacy** to Franclorn Forgewright'
     it: '**Dark Iron Legacy** a Franclorn Forgewright'
     de: '**Dark Iron Legacy** bei Franclorn Forgewright abgeben'
+    fr: '**Dark Iron Legacy** à Franclorn Forgewright'
   - id: xbd039
     k: A
     loc: out
     en: the next **Dark Iron Legacy** from Franclorn Forgewright
     it: la **Dark Iron Legacy** successiva da Franclorn Forgewright
     de: 'das nächste **Dark Iron Legacy** von Franclorn Forgewright'
+    fr: 'le **Dark Iron Legacy** suivant auprès de Franclorn Forgewright'
   - id: xbd040
     k: D
     loc: out
     en: '**Overmaster Pyron**: kill Overmaster Pyron, an elite (52) at the gate of Blackrock Depths, just before the portal'
     it: '**Overmaster Pyron**: uccidi l''Overmaster Pyron, un elite (52) al cancello di Blackrock Depths, appena prima del portale'
     de: '**Overmaster Pyron**: Töte Overmaster Pyron, einen Elite (52) am Tor von Blackrock Depths, direkt vor dem Portal'
+    fr: '**Overmaster Pyron** : tue Overmaster Pyron, une élite (52) à la porte de Blackrock Depths, juste avant le portail'
   - id: xbd041
     k: G
     loc: out
     en: 'back to Morgan''s Vigil, about four minutes: Incendius! is a dungeon quest'
     it: 'torna a Morgan''s Vigil, circa quattro minuti: Incendius! è una quest del dungeon'
     de: 'zurück nach Morgan''s Vigil, etwa vier Minuten: Incendius! ist eine Dungeon-Quest'
+    fr: 'retourne à Morgan''s Vigil, environ quatre minutes : Incendius! est une quête de donjon'
   - id: xbd042
     k: T
     loc: out
     en: '**Overmaster Pyron** to Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     it: '**Overmaster Pyron** a Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     de: '**Overmaster Pyron** bei Jalinda Sprig abgeben @(85.4,70.1|Burning Steppes)'
+    fr: '**Overmaster Pyron** à Jalinda Sprig @(85.4,70.1|Burning Steppes)'
   - id: xbd043
     k: A
     loc: out
     en: '**Incendius!** from Jalinda Sprig'
     it: '**Incendius!** da Jalinda Sprig'
     de: '**Incendius!** von Jalinda Sprig'
+    fr: '**Incendius!** auprès de Jalinda Sprig'
   - id: xbd044
     k: G
     loc: out
     en: back to Blackrock Mountain and through the portal
     it: di nuovo a Blackrock Mountain e dentro il portale
     de: 'zurück zum Blackrock Mountain und durch das Portal'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: 'retourne à Blackrock Mountain et passe le portail'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xbd045
     k: D
@@ -306,79 +354,92 @@ sections:
     en: '**The Good Stuff**: 20 Dark Iron Fanny Packs from the Dark Iron dwarves'
     it: '**The Good Stuff**: 20 Dark Iron Fanny Pack dai nani Dark Iron'
     de: '**The Good Stuff**: 20 Dark Iron Fanny Packs von den Dark Iron-Zwergen'
+    fr: '**The Good Stuff** : 20 Dark Iron Fanny Packs sur les nains Dark Iron'
   - id: xbd046
     k: D
     loc: in
     en: '**Marshal Windsor**: find Marshal Windsor in the Detention Block'
     it: '**Marshal Windsor**: trova il Marshal Windsor nel Detention Block'
     de: '**Marshal Windsor**: Finde Marshal Windsor im Detention Block'
+    fr: '**Marshal Windsor** : trouve Marshal Windsor dans le Detention Block'
   - id: xbd047
     k: T
     loc: in
     en: '**Marshal Windsor** to Marshal Windsor'
     it: '**Marshal Windsor** al Marshal Windsor'
     de: '**Marshal Windsor** bei Marshal Windsor abgeben'
+    fr: '**Marshal Windsor** à Marshal Windsor'
   - id: xbd048
     k: A
     loc: in
     en: '**Abandoned Hope** from Marshal Windsor'
     it: '**Abandoned Hope** dal Marshal Windsor'
     de: '**Abandoned Hope** von Marshal Windsor'
+    fr: '**Abandoned Hope** auprès de Marshal Windsor'
   - id: xbd049
     k: T
     loc: in
     en: '**Kharan Mighthammer** to Kharan Mighthammer: loot the Prison Cell Key from High Interrogator Gerstahn to open his cell'
     it: '**Kharan Mighthammer** a Kharan Mighthammer: prendi la Prison Cell Key dall''High Interrogator Gerstahn per aprire la sua cella'
     de: '**Kharan Mighthammer** bei Kharan Mighthammer abgeben: Loote den Prison Cell Key von High Interrogator Gerstahn, um seine Zelle zu öffnen'
+    fr: '**Kharan Mighthammer** à Kharan Mighthammer : loote la Prison Cell Key sur High Interrogator Gerstahn pour ouvrir sa cellule'
   - id: xbd050
     k: A
     loc: in
     en: '**Kharan''s Tale** from Kharan Mighthammer'
     it: '**Kharan''s Tale** da Kharan Mighthammer'
     de: '**Kharan''s Tale** von Kharan Mighthammer'
+    fr: '**Kharan''s Tale** auprès de Kharan Mighthammer'
   - id: xbd068
     k: T
     loc: in
     en: '**Kharan''s Tale** to Kharan Mighthammer, once he has told it'
     it: '**Kharan''s Tale** a Kharan Mighthammer, quando ha finito di raccontare'
     de: '**Kharan''s Tale** bei Kharan Mighthammer abgeben, sobald er sie erzählt hat'
+    fr: '**Kharan''s Tale** à Kharan Mighthammer, quand il a fini de la raconter'
   - id: xbd069
     k: A
     loc: in
     en: '**The Bearer of Bad News** from Kharan Mighthammer'
     it: '**The Bearer of Bad News** da Kharan Mighthammer'
     de: '**The Bearer of Bad News** von Kharan Mighthammer'
+    fr: '**The Bearer of Bad News** auprès de Kharan Mighthammer'
   - id: xbd051
     k: D
     loc: in
     en: '**Incendius!**: kill Lord Incendius'
     it: '**Incendius!**: uccidi Lord Incendius'
     de: '**Incendius!**: Töte Lord Incendius'
+    fr: '**Incendius!** : tue Lord Incendius'
   - id: xbd052
     k: D
     loc: in
     en: '**Dark Iron Legacy**: take Ironfel from Fineous Darkvire and place it at the Monument of Franclorn Forgewright, behind Pyromancer Loregrain. You get the Shadowforge Key.'
     it: '**Dark Iron Legacy**: prendi Ironfel da Fineous Darkvire e mettilo al Monument of Franclorn Forgewright, dietro il Pyromancer Loregrain. Ricevi la Shadowforge Key.'
     de: '**Dark Iron Legacy**: Nimm Ironfel von Fineous Darkvire und leg es am Monument of Franclorn Forgewright ab, hinter Pyromancer Loregrain. Du bekommst den Shadowforge Key.'
+    fr: '**Dark Iron Legacy** : prends Ironfel sur Fineous Darkvire et place-le au Monument of Franclorn Forgewright, derrière Pyromancer Loregrain. Tu reçois la Shadowforge Key.'
   - id: xbd053
     k: D
     loc: in
     en: '**Hurley Blackbreath**: break the three Thunderbrew Lager Kegs in the Grim Guzzler''s storage to call Hurley, then take the Lost Thunderbrew Recipe'
     it: '**Hurley Blackbreath**: rompi i tre Thunderbrew Lager Keg nel magazzino del Grim Guzzler per chiamare Hurley, poi prendi la Lost Thunderbrew Recipe'
     de: '**Hurley Blackbreath**: Zerschlag die drei Thunderbrew Lager Kegs im Lager des Grim Guzzler, um Hurley zu rufen, und nimm dann das Lost Thunderbrew Recipe'
+    fr: '**Hurley Blackbreath** : brise les trois Thunderbrew Lager Kegs dans la réserve du Grim Guzzler pour appeler Hurley, puis prends la Lost Thunderbrew Recipe'
   - id: xbd054
     k: D
     loc: in
     en: '**Ribbly Screwspigot**: talk to Ribbly in the Grim Guzzler until he''s attackable and take his head'
     it: '**Ribbly Screwspigot**: parla con Ribbly nel Grim Guzzler finché non diventa attaccabile e prendi la sua testa'
     de: '**Ribbly Screwspigot**: Sprich im Grim Guzzler mit Ribbly, bis er angreifbar ist, und nimm seinen Kopf'
+    fr: '**Ribbly Screwspigot** : parle à Ribbly dans le Grim Guzzler jusqu''à ce qu''il soit attaquable et prends sa tête'
   - id: xbd055
     k: D
     loc: in
     en: '**The Heart of the Mountain**: 12 Relic Coffer Keys from the Dark Iron mobs, open the coffers in the Black Vault, then kill Watchman Doomgrip and the golems for the red gem'
     it: '**The Heart of the Mountain**: 12 Relic Coffer Key dai mob Dark Iron, apri i forzieri nel Black Vault, poi uccidi il Watchman Doomgrip e i golem per la gemma rossa'
     de: '**The Heart of the Mountain**: 12 Relic Coffer Keys von den Dark Iron-Mobs, öffne die Coffers in der Black Vault, dann töte Watchman Doomgrip und die Golems für den roten Edelstein'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**The Heart of the Mountain** : 12 Relic Coffer Keys sur les mobs Dark Iron, ouvre les coffres dans la Black Vault, puis tue Watchman Doomgrip et les golems pour la gemme rouge'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: xbd056
     k: T
@@ -386,55 +447,64 @@ sections:
     en: '**The Good Stuff** to Oralius @(84.6,68.7|Burning Steppes)'
     it: '**The Good Stuff** a Oralius @(84.6,68.7|Burning Steppes)'
     de: '**The Good Stuff** bei Oralius abgeben @(84.6,68.7|Burning Steppes)'
+    fr: '**The Good Stuff** à Oralius @(84.6,68.7|Burning Steppes)'
   - id: xbd057
     k: T
     loc: out
     en: '**Incendius!** to Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     it: '**Incendius!** a Jalinda Sprig @(85.4,70.1|Burning Steppes)'
     de: '**Incendius!** bei Jalinda Sprig abgeben @(85.4,70.1|Burning Steppes)'
+    fr: '**Incendius!** à Jalinda Sprig @(85.4,70.1|Burning Steppes)'
   - id: xbd058
     k: T
     loc: out
     en: '**Abandoned Hope** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**Abandoned Hope** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**Abandoned Hope** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes)'
+    fr: '**Abandoned Hope** à Marshal Maxwell @(84.7,69.0|Burning Steppes)'
   - id: xbd059
     k: T
     loc: out
     en: '**The Heart of the Mountain** to Maxwort Uberglint, at Flame Crest @(65.1,23.9|Burning Steppes)'
     it: '**The Heart of the Mountain** a Maxwort Uberglint, a Flame Crest @(65.1,23.9|Burning Steppes)'
     de: '**The Heart of the Mountain** bei Maxwort Uberglint abgeben, am Flame Crest @(65.1,23.9|Burning Steppes)'
+    fr: '**The Heart of the Mountain** à Maxwort Uberglint, à Flame Crest @(65.1,23.9|Burning Steppes)'
   - id: xbd060
     k: T
     loc: out
     en: '**Ribbly Screwspigot** to Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
     it: '**Ribbly Screwspigot** a Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
     de: '**Ribbly Screwspigot** bei Yuka Screwspigot abgeben @(66.0,22.0|Burning Steppes)'
+    fr: '**Ribbly Screwspigot** à Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
   - id: xbd061
     k: G
     loc: out
     en: fly from Morgan's Vigil to Ironforge
     it: vola da Morgan's Vigil a Ironforge
     de: 'flieg von Morgan''s Vigil nach Ironforge'
+    fr: 'vole de Morgan''s Vigil jusqu''à Ironforge'
   - id: xbd062
     k: T
     loc: out
     en: '**The Bearer of Bad News** to King Magni Bronzebeard @(39.1,56.2|Ironforge)'
     it: '**The Bearer of Bad News** a King Magni Bronzebeard @(39.1,56.2|Ironforge)'
     de: '**The Bearer of Bad News** bei King Magni Bronzebeard abgeben @(39.1,56.2|Ironforge)'
+    fr: '**The Bearer of Bad News** à King Magni Bronzebeard @(39.1,56.2|Ironforge)'
   - id: xbd063
     k: A
     loc: out
     en: '**The Fate of the Kingdom** from King Magni Bronzebeard, for your second run: kill Emperor Dagran Thaurissan without killing Princess Moira'
     it: '**The Fate of the Kingdom** da King Magni Bronzebeard, per la seconda run: uccidi l''Emperor Dagran Thaurissan senza uccidere Princess Moira'
     de: '**The Fate of the Kingdom** von King Magni Bronzebeard, für deinen zweiten Run: Töte Emperor Dagran Thaurissan, ohne Princess Moira zu töten'
+    fr: '**The Fate of the Kingdom** auprès de King Magni Bronzebeard, pour ton deuxième passage : tue Emperor Dagran Thaurissan sans tuer Princess Moira'
   - id: xbd064
     k: T
     loc: out
     en: '**Hurley Blackbreath** to Ragnar Thunderbrew in Kharanos @(46.8,52.4|Dun Morogh)'
     it: '**Hurley Blackbreath** a Ragnar Thunderbrew a Kharanos @(46.8,52.4|Dun Morogh)'
     de: '**Hurley Blackbreath** bei Ragnar Thunderbrew in Kharanos abgeben @(46.8,52.4|Dun Morogh)'
-- title: {en: '6 · Second run: Windsor''s escape', it: '6 · Seconda run: la fuga di Windsor', de: '6 · Zweiter Run: Windsors Flucht'}
+    fr: '**Hurley Blackbreath** à Ragnar Thunderbrew à Kharanos @(46.8,52.4|Dun Morogh)'
+- title: {en: '6 · Second run: Windsor''s escape', it: '6 · Seconda run: la fuga di Windsor', de: '6 · Zweiter Run: Windsors Flucht', fr: '6 · Deuxième passage : l''évasion de Windsor'}
   steps:
   - id: xbd070
     k: A
@@ -442,45 +512,53 @@ sections:
     en: '**A Crumpled Up Note**: right-click the note that the Dark Iron mobs sometimes drop. It drops only once Abandoned Hope is handed in.'
     it: '**A Crumpled Up Note**: clicca col destro il biglietto che i mob Dark Iron a volte lasciano. Cade solo dopo aver consegnato Abandoned Hope.'
     de: '**A Crumpled Up Note**: Rechtsklick auf die Notiz, die die Dark Iron-Mobs manchmal droppen. Sie droppt erst, wenn Abandoned Hope abgegeben ist.'
+    fr: '**A Crumpled Up Note** : clic droit sur la note que lâchent parfois les mobs Dark Iron. Elle ne tombe qu''une fois Abandoned Hope rendue.'
   - id: xbd071
     k: T
     loc: in
     en: '**A Crumpled Up Note** to Marshal Windsor, in his cell in the Detention Block'
     it: '**A Crumpled Up Note** al Marshal Windsor, nella sua cella nel Detention Block'
     de: '**A Crumpled Up Note** bei Marshal Windsor abgeben, in seiner Zelle im Detention Block'
+    fr: '**A Crumpled Up Note** à Marshal Windsor, dans sa cellule du Detention Block'
   - id: xbd072
     k: A
     loc: in
     en: '**A Shred of Hope** from Marshal Windsor'
     it: '**A Shred of Hope** dal Marshal Windsor'
     de: '**A Shred of Hope** von Marshal Windsor'
+    fr: '**A Shred of Hope** auprès de Marshal Windsor'
   - id: xbd073
     k: D
     loc: in
     en: '**A Shred of Hope**: Marshal Windsor''s Lost Information, one part from Golem Lord Argelmach and one from General Angerforge'
     it: '**A Shred of Hope**: le Marshal Windsor''s Lost Information, una parte dal Golem Lord Argelmach e una dal General Angerforge'
     de: '**A Shred of Hope**: Marshal Windsor''s Lost Information, ein Teil von Golem Lord Argelmach und einer von General Angerforge'
+    fr: '**A Shred of Hope** : les Marshal Windsor''s Lost Information, une partie sur Golem Lord Argelmach et une sur General Angerforge'
   - id: xbd074
     k: T
     loc: in
     en: '**A Shred of Hope** to Marshal Windsor'
     it: '**A Shred of Hope** al Marshal Windsor'
     de: '**A Shred of Hope** bei Marshal Windsor abgeben'
+    fr: '**A Shred of Hope** à Marshal Windsor'
   - id: xbd075
     k: A
     loc: in
     en: '**Jail Break!** from Marshal Windsor'
     it: '**Jail Break!** dal Marshal Windsor'
     de: '**Jail Break!** von Marshal Windsor'
+    fr: '**Jail Break!** auprès de Marshal Windsor'
   - id: xbd076
     k: D
     loc: in
     en: '**Jail Break!**: follow Windsor through the Detention Block and the Ring of Law while he takes back his gear and frees his friends. Keep him alive.'
     it: '**Jail Break!**: segui Windsor nel Detention Block e nel Ring of Law mentre riprende il suo equipaggiamento e libera i suoi amici. Tienilo in vita.'
     de: '**Jail Break!**: Folge Windsor durch den Detention Block und den Ring of Law, während er sich seine Ausrüstung zurückholt und seine Freunde befreit. Halte ihn am Leben.'
+    fr: '**Jail Break!** : suis Windsor à travers le Detention Block et le Ring of Law pendant qu''il reprend son équipement et libère ses amis. Garde-le en vie.'
   - id: xbd077
     k: T
     loc: out
     en: '**Jail Break!** to Marshal Maxwell @(84.7,69.0|Burning Steppes). His next quest, Stormwind Rendezvous, is in the Upper Blackrock Spire guide.'
     it: '**Jail Break!** al Marshal Maxwell @(84.7,69.0|Burning Steppes). La sua quest successiva, Stormwind Rendezvous, è nella guida di Upper Blackrock Spire.'
     de: '**Jail Break!** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes). Seine nächste Quest, Stormwind Rendezvous, steht im Guide für Upper Blackrock Spire.'
+    fr: '**Jail Break!** à Marshal Maxwell @(84.7,69.0|Burning Steppes). Sa quête suivante, Stormwind Rendezvous, est dans le guide d''Upper Blackrock Spire.'

@@ -6,27 +6,31 @@ zone: Arathi Highlands
 levels: 38–39
 provisional: true
 sections:
-- title: {en: 1 · Into the Arathi Highlands (38), it: 1 · Negli Arathi Highlands (38), de: '1 · In die Arathi Highlands (38)'}
+- title: {en: 1 · Into the Arathi Highlands (38), it: 1 · Negli Arathi Highlands (38), de: '1 · In die Arathi Highlands (38)', fr: '1 · Direction les Arathi Highlands (38)'}
   steps:
   - id: hf001
     k: G
     en: 'east along the road from Tarren Mill, through the gate in Thoradin''s Wall into the Arathi Highlands'
     it: 'a est lungo la strada da Tarren Mill, attraverso la porta nel Thoradin''s Wall fino agli Arathi Highlands'
     de: 'östlich die Straße aus Tarren Mill, durch das Tor in Thoradin''s Wall in die Arathi Highlands'
+    fr: 'va vers l''est par la route depuis Tarren Mill, par la porte de Thoradin''s Wall, jusqu''aux Arathi Highlands'
   - id: hf002
     k: D
     en: '**The Hammer May Fall**: 8 Boulderfist Ogres and 10 Boulderfist Enforcers at Boulder''gor, south of the road @(34.6,45.3)'
     it: '**The Hammer May Fall**: 8 Boulderfist Ogre e 10 Boulderfist Enforcer a Boulder''gor, a sud della strada @(34.6,45.3)'
     de: '**The Hammer May Fall**: 8 Boulderfist Ogres und 10 Boulderfist Enforcers bei Boulder''gor, südlich der Straße @(34.6,45.3)'
+    fr: '**The Hammer May Fall** : 8 Boulderfist Ogres et 10 Boulderfist Enforcers à Boulder''gor, au sud de la route @(34.6,45.3)'
   - k: N
     en: 'From now on in Arathi, kill the Highland Striders and Thrashers you pass, and the Plains Creepers: their raptor eyes and spider silk are for quests you get in Hammerfall.'
     it: 'Da ora in poi ad Arathi uccidi gli Highland Strider e Thrasher che incontri, e i Plains Creeper: occhi di raptor e seta di ragno servono per missioni che prendi a Hammerfall.'
     de: 'Töte ab jetzt in Arathi die Highland Striders und Thrashers, an denen du vorbeikommst, und die Plains Creepers: Ihre Raptoraugen und die Spinnenseide brauchst du für Quests, die du in Hammerfall bekommst.'
+    fr: 'Dès maintenant à Arathi, tue les Highland Striders et Thrashers que tu croises, et les Plains Creepers : leurs yeux de raptor et leur soie d''araignée servent aux quêtes que tu prends à Hammerfall.'
   - id: hf003
     k: G
     en: 'east along the road to Hammerfall, in the north-east @(73.1,32.6)'
     it: 'a est lungo la strada fino a Hammerfall, a nord-est @(73.1,32.6)'
     de: 'östlich die Straße entlang nach Hammerfall, im Nordosten @(73.1,32.6)'
+    fr: 'va vers l''est par la route jusqu''à Hammerfall, au nord-est @(73.1,32.6)'
 - title: 2 · Hammerfall (38)
   steps:
   - id: hf004
@@ -34,50 +38,60 @@ sections:
     en: 'learn the Hammerfall flight path from Urda @(73.0,32.7)'
     it: 'impara il flight path di Hammerfall da Urda @(73.0,32.7)'
     de: 'lern den Flugpunkt Hammerfall bei Urda @(73.0,32.7)'
+    fr: 'apprends le point de vol de Hammerfall auprès d''Urda @(73.0,32.7)'
   - id: hf005
     k: H
     en: 'set your hearthstone with Innkeeper Adegwa @(73.8,32.5)'
     it: 'imposta l''hearthstone da Innkeeper Adegwa @(73.8,32.5)'
     de: 'setz deinen Ruhestein bei Innkeeper Adegwa @(73.8,32.5)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Adegwa @(73.8,32.5)'
   - id: hf006
     k: T
     en: '**The Hammer May Fall** to Drum Fel @(74.2,33.9)'
     it: '**The Hammer May Fall** a Drum Fel @(74.2,33.9)'
     de: '**The Hammer May Fall** bei Drum Fel abgeben @(74.2,33.9)'
+    fr: '**The Hammer May Fall** à Drum Fel @(74.2,33.9)'
   - id: hf007
     k: A
     en: '**Call to Arms** from Drum Fel'
     it: '**Call to Arms** da Drum Fel'
     de: '**Call to Arms** von Drum Fel'
+    fr: '**Call to Arms** auprès de Drum Fel'
   - id: hf008
     k: T
     en: '**Trollbane** to Zengu @(73.8,34.0)'
     it: '**Trollbane** a Zengu @(73.8,34.0)'
     de: '**Trollbane** bei Zengu abgeben @(73.8,34.0)'
+    fr: '**Trollbane** à Zengu @(73.8,34.0)'
   - k: N
     en: 'Skip Zengu''s Sigil of Strom: the Syndicate in Stromgarde are elites.'
     it: 'Salta Sigil of Strom di Zengu: la Syndicate a Stromgarde è élite.'
     de: 'Überspring Zengus Sigil of Strom: Das Syndicate in Stromgarde sind Elites.'
+    fr: 'Ignore Sigil of Strom de Zengu : les Syndicate de Stromgarde sont élites.'
   - id: hf009
     k: A
     en: '**Hammerfall** from Gor''mul @(72.6,33.9)'
     it: '**Hammerfall** da Gor''mul @(72.6,33.9)'
     de: '**Hammerfall** von Gor''mul @(72.6,33.9)'
+    fr: '**Hammerfall** auprès de Gor''mul @(72.6,33.9)'
   - id: hf010
     k: T
     en: '**Hammerfall** to Tor''gan @(74.7,36.3)'
     it: '**Hammerfall** a Tor''gan @(74.7,36.3)'
     de: '**Hammerfall** bei Tor''gan abgeben @(74.7,36.3)'
+    fr: '**Hammerfall** à Tor''gan @(74.7,36.3)'
   - id: hf011
     k: A
     en: '**Raising Spirits** and **Foul Magics** from Tor''gan'
     it: '**Raising Spirits** e **Foul Magics** da Tor''gan'
     de: '**Raising Spirits** und **Foul Magics** von Tor''gan'
+    fr: '**Raising Spirits** et **Foul Magics** auprès de Tor''gan'
   - id: hf012
     k: A
     en: '**Silky Sutures** from Doctor Gregory Victor @(73.4,36.9)'
     it: '**Silky Sutures** da Doctor Gregory Victor @(73.4,36.9)'
     de: '**Silky Sutures** von Doctor Gregory Victor @(73.4,36.9)'
+    fr: '**Silky Sutures** auprès de Doctor Gregory Victor @(73.4,36.9)'
 - title: 3 · Drywhisker Gorge (38)
   steps:
   - id: hf013
@@ -85,26 +99,31 @@ sections:
     en: '**The Princess Trapped** from the Shards of Myzrael, the crystal on the hill west of Hammerfall @(62.5,33.7)'
     it: '**The Princess Trapped** dagli Shards of Myzrael, il cristallo sulla collina a ovest di Hammerfall @(62.5,33.7)'
     de: '**The Princess Trapped** von den Shards of Myzrael, dem Kristall auf dem Hügel westlich von Hammerfall @(62.5,33.7)'
+    fr: '**The Princess Trapped** avec les Shards of Myzrael, le cristal sur la colline à l''ouest de Hammerfall @(62.5,33.7)'
   - id: hf014
     k: D
     en: '**The Princess Trapped**: 12 Motes of Myzrael from the Drywhisker kobolds in the gorge east of Hammerfall @(78.5,37.8)'
     it: '**The Princess Trapped**: 12 Mote of Myzrael dai kobold Drywhisker nella gola a est di Hammerfall @(78.5,37.8)'
     de: '**The Princess Trapped**: 12 Motes of Myzrael von den Drywhisker-Kobolden in der Schlucht östlich von Hammerfall @(78.5,37.8)'
+    fr: '**The Princess Trapped** : 12 Motes of Myzrael sur les kobolds Drywhisker dans la gorge à l''est de Hammerfall @(78.5,37.8)'
   - id: hf015
     k: T
     en: '**The Princess Trapped** at the Iridescent Shards, at the far end of the gorge @(84.3,31.0)'
     it: '**The Princess Trapped** agli Iridescent Shards, in fondo alla gola @(84.3,31.0)'
     de: '**The Princess Trapped** an den Iridescent Shards, am anderen Ende der Schlucht @(84.3,31.0)'
+    fr: '**The Princess Trapped** aux Iridescent Shards, au fond de la gorge @(84.3,31.0)'
   - id: hf016
     k: A
     en: '**Stones of Binding** from the Iridescent Shards'
     it: '**Stones of Binding** dagli Iridescent Shards'
     de: '**Stones of Binding** von den Iridescent Shards'
+    fr: '**Stones of Binding** avec les Iridescent Shards'
   - id: hf017
     k: D
     en: '**Stones of Binding**: the Cresting Key at the Stone of East Binding @(66.7,29.7)'
     it: '**Stones of Binding**: la Cresting Key alla Stone of East Binding @(66.7,29.7)'
     de: '**Stones of Binding**: der Cresting Key am Stone of East Binding @(66.7,29.7)'
+    fr: '**Stones of Binding** : la Cresting Key à la Stone of East Binding @(66.7,29.7)'
 - title: 4 · Witherbark Village (38)
   steps:
   - id: hf018
@@ -112,273 +131,328 @@ sections:
     en: '**Call to Arms**: 10 Witherbark Axe Throwers, 10 Headhunters and 8 Witch Doctors, around Witherbark Village in the south-east @(68.0,69.0)'
     it: '**Call to Arms**: 10 Witherbark Axe Thrower, 10 Headhunter e 8 Witch Doctor, attorno a Witherbark Village a sud-est @(68.0,69.0)'
     de: '**Call to Arms**: 10 Witherbark Axe Throwers, 10 Headhunters und 8 Witch Doctors, rund um Witherbark Village im Südosten @(68.0,69.0)'
+    fr: '**Call to Arms** : 10 Witherbark Axe Throwers, 10 Headhunters et 8 Witch Doctors, autour de Witherbark Village au sud-est @(68.0,69.0)'
   - id: hf019
     k: A
     en: '**The Giant in the Den** from the Goliath''s Wristguards, if you kill the Witherbark Goliath south of the village @(69.6,81.6)'
     it: '**The Giant in the Den** dai Goliath''s Wristguards, se uccidi il Witherbark Goliath a sud del villaggio @(69.6,81.6)'
     de: '**The Giant in the Den** von den Goliath''s Wristguards, wenn du den Witherbark Goliath südlich des Dorfes tötest @(69.6,81.6)'
+    fr: '**The Giant in the Den** avec les Goliath''s Wristguards, si tu tues le Witherbark Goliath au sud du village @(69.6,81.6)'
   - id: hf020
     k: D
     en: '**Raising Spirits** and **Silky Sutures**: finish the 10 raptor eyes and the 12 spider silks on the way back north'
     it: '**Raising Spirits** e **Silky Sutures**: finisci i 10 occhi di raptor e le 12 sete di ragno tornando a nord'
     de: '**Raising Spirits** und **Silky Sutures**: Mach die 10 Raptoraugen und die 12 Spinnenseiden auf dem Rückweg nach Norden voll'
+    fr: '**Raising Spirits** et **Silky Sutures** : finis les 10 yeux de raptor et les 12 soies d''araignée en remontant vers le nord'
   - id: hf021
     k: T
     en: '**Call to Arms** to Drum Fel, back in Hammerfall @(74.2,33.9)'
     it: '**Call to Arms** a Drum Fel, di nuovo a Hammerfall @(74.2,33.9)'
     de: '**Call to Arms** bei Drum Fel abgeben, zurück in Hammerfall @(74.2,33.9)'
+    fr: '**Call to Arms** à Drum Fel, de retour à Hammerfall @(74.2,33.9)'
   - id: hf022
     k: A
     en: '**Call to Arms** from Drum Fel'
     it: '**Call to Arms** da Drum Fel'
     de: '**Call to Arms** von Drum Fel'
+    fr: '**Call to Arms** auprès de Drum Fel'
   - id: hf023
     k: T
     en: '**The Giant in the Den** to Drum Fel, if you have it'
     it: '**The Giant in the Den** a Drum Fel, se ce l''hai'
     de: '**The Giant in the Den** bei Drum Fel abgeben, wenn du sie hast'
+    fr: '**The Giant in the Den** à Drum Fel, si tu l''as'
   - id: hf024
     k: T
     en: '**Raising Spirits** to Tor''gan @(74.7,36.3)'
     it: '**Raising Spirits** a Tor''gan @(74.7,36.3)'
     de: '**Raising Spirits** bei Tor''gan abgeben @(74.7,36.3)'
+    fr: '**Raising Spirits** à Tor''gan @(74.7,36.3)'
   - id: hf025
     k: A
     en: '**Raising Spirits** from Tor''gan: the amulet goes to Gor''mul'
     it: '**Raising Spirits** da Tor''gan: l''amuleto va a Gor''mul'
     de: '**Raising Spirits** von Tor''gan: Das Amulett geht an Gor''mul'
+    fr: '**Raising Spirits** auprès de Tor''gan : l''amulette va à Gor''mul'
   - id: hf026
     k: T
     en: '**Raising Spirits** to Gor''mul @(72.6,33.9)'
     it: '**Raising Spirits** a Gor''mul @(72.6,33.9)'
     de: '**Raising Spirits** bei Gor''mul abgeben @(72.6,33.9)'
+    fr: '**Raising Spirits** à Gor''mul @(72.6,33.9)'
   - id: hf027
     k: A
     en: '**Raising Spirits** from Gor''mul'
     it: '**Raising Spirits** da Gor''mul'
     de: '**Raising Spirits** von Gor''mul'
+    fr: '**Raising Spirits** auprès de Gor''mul'
   - id: hf028
     k: T
     en: '**Raising Spirits** to Tor''gan @(74.7,36.3)'
     it: '**Raising Spirits** a Tor''gan @(74.7,36.3)'
     de: '**Raising Spirits** bei Tor''gan abgeben @(74.7,36.3)'
+    fr: '**Raising Spirits** à Tor''gan @(74.7,36.3)'
   - id: hf029
     k: A
     en: '**Guile of the Raptor** from Tor''gan'
     it: '**Guile of the Raptor** da Tor''gan'
     de: '**Guile of the Raptor** von Tor''gan'
+    fr: '**Guile of the Raptor** auprès de Tor''gan'
   - id: hf030
     k: T
     en: '**Silky Sutures** to Doctor Gregory Victor @(73.4,36.9)'
     it: '**Silky Sutures** a Doctor Gregory Victor @(73.4,36.9)'
     de: '**Silky Sutures** bei Doctor Gregory Victor abgeben @(73.4,36.9)'
+    fr: '**Silky Sutures** à Doctor Gregory Victor @(73.4,36.9)'
   - id: hf031
     k: A
     en: '**Ward Restocking** from Doctor Gregory Victor'
     it: '**Ward Restocking** da Doctor Gregory Victor'
     de: '**Ward Restocking** von Doctor Gregory Victor'
-- title: {en: '5 · Go''shek Farm and Boulderfist Hall (38–39)', it: '5 · Go''shek Farm e Boulderfist Hall (38–39)', de: '5 · Go''shek Farm und Boulderfist Hall (38–39)'}
+    fr: '**Ward Restocking** auprès de Doctor Gregory Victor'
+- title: {en: '5 · Go''shek Farm and Boulderfist Hall (38–39)', it: '5 · Go''shek Farm e Boulderfist Hall (38–39)', de: '5 · Go''shek Farm und Boulderfist Hall (38–39)', fr: '5 · Go''shek Farm et Boulderfist Hall (38–39)'}
   steps:
   - id: hf032
     k: D
     en: '**Ward Restocking**: the Packaged Tonics in Jorell''s lab at Go''shek Farm, south-west of Hammerfall @(60.2,58.9)'
     it: '**Ward Restocking**: i Packaged Tonics nel laboratorio di Jorell a Go''shek Farm, a sud-ovest di Hammerfall @(60.2,58.9)'
     de: '**Ward Restocking**: die Packaged Tonics in Jorells Labor auf Go''shek Farm, südwestlich von Hammerfall @(60.2,58.9)'
+    fr: '**Ward Restocking** : les Packaged Tonics dans le labo de Jorell à Go''shek Farm, au sud-ouest de Hammerfall @(60.2,58.9)'
   - id: hf033
     k: D
     en: '**Guile of the Raptor**: 12 Raptor Hearts from the Highland Fleshstalkers south of the farm @(50.2,68.8)'
     it: '**Guile of the Raptor**: 12 Raptor Heart dagli Highland Fleshstalker a sud della fattoria @(50.2,68.8)'
     de: '**Guile of the Raptor**: 12 Raptor Hearts von den Highland Fleshstalkers südlich der Farm @(50.2,68.8)'
+    fr: '**Guile of the Raptor** : 12 Raptor Hearts sur les Highland Fleshstalkers au sud de la ferme @(50.2,68.8)'
   - id: hf034
     k: D
     en: '**Call to Arms**: 10 Boulderfist Brutes and 4 Boulderfist Magi, at Boulderfist Hall @(53.1,75.6)'
     it: '**Call to Arms**: 10 Boulderfist Brute e 4 Boulderfist Magus, a Boulderfist Hall @(53.1,75.6)'
     de: '**Call to Arms**: 10 Boulderfist Brutes und 4 Boulderfist Magi, in der Boulderfist Hall @(53.1,75.6)'
+    fr: '**Call to Arms** : 10 Boulderfist Brutes et 4 Boulderfist Magi, à Boulderfist Hall @(53.1,75.6)'
   - id: hf035
     k: D
     en: '**Stones of Binding**: the Thundering Key at the Stone of Outer Binding, on the way north @(52.0,50.7)'
     it: '**Stones of Binding**: la Thundering Key alla Stone of Outer Binding, andando a nord @(52.0,50.7)'
     de: '**Stones of Binding**: der Thundering Key am Stone of Outer Binding, auf dem Weg nach Norden @(52.0,50.7)'
-- title: {en: '6 · Northfold Manor, the binding stones and Faldir''s Cove (39)', it: '6 · Northfold Manor, le pietre del vincolo e Faldir''s Cove (39)', de: '6 · Northfold Manor, die Binding Stones und Faldir''s Cove (39)'}
+    fr: '**Stones of Binding** : la Thundering Key à la Stone of Outer Binding, en remontant vers le nord @(52.0,50.7)'
+- title: {en: '6 · Northfold Manor, the binding stones and Faldir''s Cove (39)', it: '6 · Northfold Manor, le pietre del vincolo e Faldir''s Cove (39)', de: '6 · Northfold Manor, die Binding Stones und Faldir''s Cove (39)', fr: '6 · Northfold Manor, les pierres de lien et Faldir''s Cove (39)'}
   steps:
   - id: hf036
     k: D
     en: '**Foul Magics**: 10 Bloodstone Amulets from the Syndicate at Northfold Manor, in the north-west @(32.2,28.9)'
     it: '**Foul Magics**: 10 Bloodstone Amulet dalla Syndicate a Northfold Manor, a nord-ovest @(32.2,28.9)'
     de: '**Foul Magics**: 10 Bloodstone Amulets vom Syndicate in Northfold Manor, im Nordwesten @(32.2,28.9)'
+    fr: '**Foul Magics** : 10 Bloodstone Amulets sur les Syndicate de Northfold Manor, au nord-ouest @(32.2,28.9)'
   - id: hf037
     k: D
     en: '**Stones of Binding**: the Burning Key at the Stone of West Binding @(25.5,30.1)'
     it: '**Stones of Binding**: la Burning Key alla Stone of West Binding @(25.5,30.1)'
     de: '**Stones of Binding**: der Burning Key am Stone of West Binding @(25.5,30.1)'
+    fr: '**Stones of Binding** : la Burning Key à la Stone of West Binding @(25.5,30.1)'
   - id: hf038
     k: T
     en: '**Stones of Binding** at the Stone of Inner Binding, in the circle south of the road @(36.2,57.4)'
     it: '**Stones of Binding** alla Stone of Inner Binding, nel cerchio a sud della strada @(36.2,57.4)'
     de: '**Stones of Binding** am Stone of Inner Binding, im Kreis südlich der Straße @(36.2,57.4)'
+    fr: '**Stones of Binding** à la Stone of Inner Binding, dans le cercle au sud de la route @(36.2,57.4)'
   - k: N
     en: 'The next step, Breaking the Keystone, is level 42: skip it. Keep out of Stromgarde, west of the circle, and of the ogre camp south of it: their Syndicate and ogres are elites.'
     it: 'Il passo successivo, Breaking the Keystone, è di livello 42: saltalo. Non entrare a Stromgarde, a ovest del cerchio, né nel campo degli ogre a sud: Syndicate e ogre lì sono élite.'
     de: 'Der nächste Schritt, Breaking the Keystone, ist Level 42: Überspring ihn. Bleib aus Stromgarde westlich des Kreises und aus dem Ogerlager südlich davon heraus: Ihr Syndicate und die Oger sind Elites.'
+    fr: 'L''étape suivante, Breaking the Keystone, est niveau 42 : ignore-la. Reste hors de Stromgarde, à l''ouest du cercle, et du camp d''ogres au sud : leurs Syndicate et ogres sont élites.'
   - id: hf058
     k: G
     en: go southwest behind Stromgarde and follow the path to the cave, then swim to the ship in Faldir's Cove @(21.0,75.0)
     it: vai a sud-ovest dietro Stromgarde e segui il sentiero fino alla grotta, poi nuota fino alla nave a Faldir's Cove @(21.0,75.0)
     de: 'geh südwestlich hinter Stromgarde und folge dem Pfad zur Höhle, dann schwimm zum Schiff in Faldir''s Cove @(21.0,75.0)'
+    fr: 'va vers le sud-ouest derrière Stromgarde et suis le sentier jusqu''à la grotte, puis nage jusqu''au navire de Faldir''s Cove @(21.0,75.0)'
   - id: hf059
     k: A
     en: '**Land Ho!** from Lolo the Lookout, and turn it in right away'
     it: '**Land Ho!** da Lolo the Lookout, e consegnala subito'
     de: '**Land Ho!** von Lolo the Lookout, und gib sie sofort ab'
+    fr: '**Land Ho!** auprès de Lolo the Lookout, et rends-la tout de suite'
   - id: hf060
     k: T
     en: '**Land Ho!** on the ship'
     it: '**Land Ho!** sulla nave'
     de: '**Land Ho!** auf dem Schiff'
+    fr: '**Land Ho!** sur le navire'
   - id: hf061
     k: A
     en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
     it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
     de: '**Deep Sea Salvage**, **Drowned Sorrows** und **Sunken Treasure** in Faldir''s Cove'
+    fr: '**Deep Sea Salvage**, **Drowned Sorrows** et **Sunken Treasure** à Faldir''s Cove'
   - id: hf062
     k: D
     en: '**Sunken Treasure**: escort the gnome through the cave, right behind you'
     it: '**Sunken Treasure**: scorta lo gnomo attraverso la grotta, subito dietro di te'
     de: '**Sunken Treasure**: Eskortiere den Gnom durch die Höhle, direkt hinter dir'
+    fr: '**Sunken Treasure** : escorte le gnome à travers la grotte, juste derrière toi'
   - id: hf063
     k: T
     en: '**Sunken Treasure** at the end of the escort'
     it: '**Sunken Treasure** alla fine della scorta'
     de: '**Sunken Treasure** am Ende der Eskorte'
+    fr: '**Sunken Treasure** à la fin de l''escorte'
   - id: hf064
     k: A
     en: 'the next **Sunken Treasure**: the goggles show the sunken ships'' loot'
     it: 'la successiva **Sunken Treasure**: gli occhiali mostrano il carico delle navi affondate'
     de: 'das nächste **Sunken Treasure**: Die Brille zeigt die Beute der gesunkenen Schiffe'
+    fr: 'le **Sunken Treasure** suivant : les lunettes montrent le butin des navires coulés'
   - id: hf065
     k: D
     en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure**: the sunken ships to the south (two items per ship) and the Daggerspine naga @(24.0,84.0)'
     it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure**: le navi affondate a sud (due oggetti per nave) e le naga Daggerspine @(24.0,84.0)'
     de: '**Deep Sea Salvage**, **Drowned Sorrows** und **Sunken Treasure**: die gesunkenen Schiffe im Süden (zwei Items pro Schiff) und die Daggerspine-Naga @(24.0,84.0)'
+    fr: '**Deep Sea Salvage**, **Drowned Sorrows** et **Sunken Treasure** : les navires coulés au sud (deux objets par navire) et les nagas Daggerspine @(24.0,84.0)'
   - id: hf066
     k: T
     en: '**Deep Sea Salvage**, **Drowned Sorrows** and **Sunken Treasure** in Faldir''s Cove'
     it: '**Deep Sea Salvage**, **Drowned Sorrows** e **Sunken Treasure** a Faldir''s Cove'
     de: '**Deep Sea Salvage**, **Drowned Sorrows** und **Sunken Treasure** in Faldir''s Cove'
+    fr: '**Deep Sea Salvage**, **Drowned Sorrows** et **Sunken Treasure** à Faldir''s Cove'
   - k: N
     en: 'The rest of the Sunken Treasure chain goes to Booty Bay: skip it.'
     it: 'Il resto della catena Sunken Treasure va a Booty Bay: saltalo.'
     de: 'Der Rest der Sunken Treasure-Questreihe geht nach Booty Bay: Überspring ihn.'
+    fr: 'Le reste de la chaîne Sunken Treasure va à Booty Bay : ignore-le.'
   - id: hf039
     k: H
     en: 'hearth to Hammerfall'
     it: 'hearth a Hammerfall'
     de: 'Ruhestein nach Hammerfall'
+    fr: 'utilise ta pierre de foyer pour Hammerfall'
   - id: hf040
     k: T
     en: '**Foul Magics** and **Guile of the Raptor** to Tor''gan @(74.7,36.3)'
     it: '**Foul Magics** e **Guile of the Raptor** a Tor''gan @(74.7,36.3)'
     de: '**Foul Magics** und **Guile of the Raptor** bei Tor''gan abgeben @(74.7,36.3)'
+    fr: '**Foul Magics** et **Guile of the Raptor** à Tor''gan @(74.7,36.3)'
   - id: hf041
     k: A
     en: '**Guile of the Raptor** from Tor''gan: the orb goes to Gor''mul'
     it: '**Guile of the Raptor** da Tor''gan: la sfera va a Gor''mul'
     de: '**Guile of the Raptor** von Tor''gan: Die Kugel geht an Gor''mul'
+    fr: '**Guile of the Raptor** auprès de Tor''gan : l''orbe va à Gor''mul'
   - id: hf042
     k: T
     en: '**Guile of the Raptor** to Gor''mul @(72.6,33.9)'
     it: '**Guile of the Raptor** a Gor''mul @(72.6,33.9)'
     de: '**Guile of the Raptor** bei Gor''mul abgeben @(72.6,33.9)'
+    fr: '**Guile of the Raptor** à Gor''mul @(72.6,33.9)'
   - id: hf043
     k: A
     en: '**Guile of the Raptor** from Gor''mul'
     it: '**Guile of the Raptor** da Gor''mul'
     de: '**Guile of the Raptor** von Gor''mul'
+    fr: '**Guile of the Raptor** auprès de Gor''mul'
   - id: hf044
     k: T
     en: '**Guile of the Raptor** to Tor''gan @(74.7,36.3)'
     it: '**Guile of the Raptor** a Tor''gan @(74.7,36.3)'
     de: '**Guile of the Raptor** bei Tor''gan abgeben @(74.7,36.3)'
+    fr: '**Guile of the Raptor** à Tor''gan @(74.7,36.3)'
   - id: hf047
     k: A
     en: '**Finding Tan''jani** from Tor''gan. Keep it: Tan''jani is in Rog''mar, in the Riverglades, at 40.'
     it: '**Finding Tan''jani** da Tor''gan. Tienila: Tan''jani è a Rog''mar, nelle Riverglades, al 40.'
     de: '**Finding Tan''jani** von Tor''gan. Heb sie auf: Tan''jani ist in Rog''mar, in den Riverglades, mit Level 40.'
+    fr: '**Finding Tan''jani** auprès de Tor''gan. Garde-la : Tan''jani est à Rog''mar, dans les Riverglades, au niveau 40.'
   - id: hf045
     k: T
     en: '**Call to Arms** to Drum Fel @(74.2,33.9)'
     it: '**Call to Arms** a Drum Fel @(74.2,33.9)'
     de: '**Call to Arms** bei Drum Fel abgeben @(74.2,33.9)'
+    fr: '**Call to Arms** à Drum Fel @(74.2,33.9)'
   - id: hf046
     k: T
     en: '**Ward Restocking** to Doctor Gregory Victor @(73.4,36.9)'
     it: '**Ward Restocking** a Doctor Gregory Victor @(73.4,36.9)'
     de: '**Ward Restocking** bei Doctor Gregory Victor abgeben @(73.4,36.9)'
+    fr: '**Ward Restocking** à Doctor Gregory Victor @(73.4,36.9)'
   - k: N
     en: 'Tor''gan''s and Drum Fel''s next quests are level 40: skip them for now.'
     it: 'Le missioni successive di Tor''gan e Drum Fel sono di livello 40: per ora saltale.'
     de: 'Tor''gans und Drum Fels nächste Quests sind Level 40: Überspring sie vorerst.'
-- title: {en: '7 · The Loch Modan dam and Thoradin''s Wall: the Cozy Sleeping Bag (39)', it: '7 · La diga di Loch Modan e Thoradin''s Wall: la Cozy Sleeping Bag (39)', de: '7 · Der Damm von Loch Modan und Thoradin''s Wall: der Cozy Sleeping Bag (39)'}
+    fr: 'Les quêtes suivantes de Tor''gan et Drum Fel sont niveau 40 : ignore-les pour l''instant.'
+- title: {en: '7 · The Loch Modan dam and Thoradin''s Wall: the Cozy Sleeping Bag (39)', it: '7 · La diga di Loch Modan e Thoradin''s Wall: la Cozy Sleeping Bag (39)', de: '7 · Der Damm von Loch Modan und Thoradin''s Wall: der Cozy Sleeping Bag (39)', fr: '7 · Le barrage de Loch Modan et Thoradin''s Wall : le Cozy Sleeping Bag (39)'}
   steps:
   - k: N
     en: 'The last two steps of the chain take a long ride, about 30 minutes on foot, through the Wetlands and back. The bag then gives up to +3% XP for the rest of the climb.'
     it: 'Gli ultimi due passi della chain richiedono una lunga cavalcata, circa 30 minuti a piedi, nelle Wetlands e ritorno. Poi il sacco dà fino a +3% di XP per il resto della salita.'
     de: 'Die letzten zwei Schritte der Questreihe brauchen einen langen Ritt, etwa 30 Minuten zu Fuß, durch die Wetlands und zurück. Der Schlafsack gibt dir dann bis zu +3% XP für den Rest der Skillung.'
+    fr: 'Les deux dernières étapes de la chaîne demandent un long trajet, environ 30 minutes à pied, à travers les Wetlands et retour. Le sac donne ensuite jusqu''à +3 % d''XP pour le reste de la montée.'
   - id: hf048
     k: G
     en: 'south across Arathi to the Thandol Span, the great bridge into the Wetlands, and over it'
     it: 'a sud attraverso Arathi fino al Thandol Span, il grande ponte verso le Wetlands, e attraversalo'
     de: 'südlich über Arathi zur Thandol Span, der großen Brücke in die Wetlands, und hinüber'
+    fr: 'va vers le sud à travers Arathi jusqu''au Thandol Span, le grand pont vers les Wetlands, et traverse-le'
   - id: hf049
     k: G
     en: 'south along the road through the Wetlands, east through Dun Algaz into Loch Modan, then north-east along the road to the northern end of Stonewrought Dam'
     it: 'a sud lungo la strada attraverso le Wetlands, a est attraverso Dun Algaz fino a Loch Modan, poi a nord-est lungo la strada fino all''estremità nord della Stonewrought Dam'
     de: 'südlich die Straße durch die Wetlands, östlich durch Dun Algaz nach Loch Modan, dann nordöstlich die Straße entlang zum Nordende des Stonewrought Dam'
+    fr: 'va vers le sud par la route à travers les Wetlands, vers l''est par Dun Algaz jusqu''à Loch Modan, puis vers le nord-est par la route jusqu''à l''extrémité nord de Stonewrought Dam'
   - k: N
     en: 'The Mountaineers (30) at Algaz Station and on the dam are Alliance guards: pass Algaz Station without stopping, and don''t linger on the dam.'
     it: 'I Mountaineer (30) ad Algaz Station e sulla diga sono guardie dell''Alleanza: passa Algaz Station senza fermarti, e non restare sulla diga.'
     de: 'Die Mountaineers (30) an der Algaz Station und auf dem Damm sind Allianz-Wachen: Reite ohne Halt an der Algaz Station vorbei und verweile nicht auf dem Damm.'
+    fr: 'Les Mountaineers (30) d''Algaz Station et du barrage sont des gardes de l''Alliance : passe Algaz Station sans t''arrêter, et ne traîne pas sur le barrage.'
   - id: hf050
     k: T
     en: '**Wet Job** at the Carved Figurine, a small eagle on one of the three carved dwarven heads on the north side of the dam, facing the Wetlands: drop down onto the heads from the top of the dam. Players say it''s on the easternmost head and that map markers are a little off. @(49.4,12.9|Loch Modan)'
     it: '**Wet Job** alla Carved Figurine, una piccola aquila su una delle tre teste di nano scolpite sul lato nord della diga, verso le Wetlands: scendi sulle teste dalla cima della diga. I giocatori dicono che è sulla testa più a est e che i segnalini della mappa sono un po'' spostati. @(49.4,12.9|Loch Modan)'
     de: '**Wet Job** an der Carved Figurine, einem kleinen Adler auf einem der drei geschnitzten Zwergenköpfe an der Nordseite des Damms, zu den Wetlands gewandt: Spring von der Dammkrone auf die Köpfe hinunter. Spieler sagen, sie liegt auf dem östlichsten Kopf und die Kartenmarkierungen sind etwas ungenau. @(49.4,12.9|Loch Modan)'
+    fr: '**Wet Job** à la Carved Figurine, un petit aigle sur l''une des trois têtes de nains sculptées du côté nord du barrage, face aux Wetlands : saute sur les têtes depuis le haut du barrage. Les joueurs disent qu''elle est sur la tête la plus à l''est et que les marqueurs de la carte sont un peu décalés. @(49.4,12.9|Loch Modan)'
   - id: hf051
     k: A
     en: '**Eagle''s Fist** from the same spot'
     it: '**Eagle''s Fist** dallo stesso punto'
     de: '**Eagle''s Fist** von derselben Stelle'
+    fr: '**Eagle''s Fist** au même endroit'
   - id: hf052
     k: G
     en: 'back the way you came: west through Dun Algaz, north through the Wetlands and over the Thandol Span, then north-west across Arathi to the gate in Thoradin''s Wall, on the road to Tarren Mill'
     it: 'torna da dove sei venuto: a ovest attraverso Dun Algaz, a nord attraverso le Wetlands e oltre il Thandol Span, poi a nord-ovest attraverso Arathi fino al cancello di Thoradin''s Wall, sulla strada per Tarren Mill'
     de: 'zurück, wie du gekommen bist: westlich durch Dun Algaz, nördlich durch die Wetlands und über die Thandol Span, dann nordwestlich über Arathi zum Tor in Thoradin''s Wall, an der Straße nach Tarren Mill'
+    fr: 'retourne par le même chemin : vers l''ouest par Dun Algaz, vers le nord par les Wetlands et le Thandol Span, puis vers le nord-ouest à travers Arathi jusqu''à la porte de Thoradin''s Wall, sur la route de Tarren Mill'
   - id: hf053
     k: G
     en: 'through the gate into Hillsbrad, turn left and follow Thoradin''s Wall south to a broken cart beside a damaged section. Use the cart to jump onto the wall. @(87.4,49.6|Hillsbrad Foothills)'
     it: 'attraversa il cancello verso Hillsbrad, gira a sinistra e segui Thoradin''s Wall a sud fino a un carro rotto accanto a un tratto danneggiato. Usa il carro per saltare sul muro. @(87.4,49.6|Hillsbrad Foothills)'
     de: 'durch das Tor nach Hillsbrad, links abbiegen und Thoradin''s Wall nach Süden folgen bis zu einem kaputten Karren neben einem beschädigten Abschnitt. Spring mit dem Karren auf die Mauer. @(87.4,49.6|Hillsbrad Foothills)'
+    fr: 'passe la porte jusqu''à Hillsbrad, tourne à gauche et suis Thoradin''s Wall vers le sud jusqu''à une charrette brisée à côté d''une section endommagée. Utilise la charrette pour sauter sur le mur. @(87.4,49.6|Hillsbrad Foothills)'
   - id: hf054
     k: T
     en: '**Eagle''s Fist** at the Messenger Bag: from the cart, climb into the wall, walk through the small room and look outside on the right, where the bag hangs'
     it: '**Eagle''s Fist** alla Messenger Bag: dal carro, entra nel muro, attraversa la stanzetta e guarda fuori a destra, dove è appesa la borsa'
     de: '**Eagle''s Fist** an der Messenger Bag: Klettere vom Karren in die Mauer, geh durch den kleinen Raum und schau draußen nach rechts, wo die Tasche hängt'
+    fr: '**Eagle''s Fist** au Messenger Bag : depuis la charrette, monte dans le mur, traverse la petite salle et regarde dehors sur la droite, là où le sac est accroché'
   - id: hf055
     k: A
     en: '**This Must Be the Place** from the Messenger Bag'
     it: '**This Must Be the Place** dalla Messenger Bag'
     de: '**This Must Be the Place** von der Messenger Bag'
+    fr: '**This Must Be the Place** avec le Messenger Bag'
   - id: hf056
     k: T
     en: '**This Must Be the Place** at the Hastily Rolled-Up Satchel, just below the Messenger Bag: you get the **Cozy Sleeping Bag**'
     it: '**This Must Be the Place** all''Hastily Rolled-Up Satchel, subito sotto la Messenger Bag: ricevi la **Cozy Sleeping Bag**'
     de: '**This Must Be the Place** am Hastily Rolled-Up Satchel, direkt unter der Messenger Bag: Du bekommst den **Cozy Sleeping Bag**'
+    fr: '**This Must Be the Place** au Hastily Rolled-Up Satchel, juste sous le Messenger Bag : tu obtiens le **Cozy Sleeping Bag**'
   - k: N
     en: 'From now on, lie in the bag for 3 minutes during the breaks you take anyway, and at the end of every session: up to +3% XP for an hour, and it counts as a rested area. You can''t use it while mounted.'
     it: 'Da ora in poi, sdraiati nel sacco per 3 minuti nelle pause che fai comunque, e alla fine di ogni sessione: fino a +3% di XP per un''ora, e conta come area rested. Non puoi usarlo in sella.'
     de: 'Leg dich ab jetzt in den Schlafsack, 3 Minuten lang, in den Pausen, die du sowieso machst, und am Ende jeder Session: bis zu +3% XP für eine Stunde, und er zählt als Rastgebiet. Du kannst ihn nicht benutzen, während du reitest.'
+    fr: 'Dès maintenant, allonge-toi dans le sac pendant 3 minutes lors des pauses que tu fais de toute façon, et à la fin de chaque session : jusqu''à +3 % d''XP pendant une heure, et il compte comme une zone de repos. Tu ne peux pas l''utiliser en monture.'
   - id: hf057
     k: G
     en: 'north-west to Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'
     it: 'a nord-ovest fino a Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'
     de: 'nordwestlich nach Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'
+    fr: 'va vers le nord-ouest jusqu''à Tarren Mill @(60.1,18.6|Hillsbrad Foothills)'

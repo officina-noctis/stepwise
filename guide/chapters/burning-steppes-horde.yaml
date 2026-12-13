@@ -6,205 +6,244 @@ zone: Burning Steppes
 levels: 51–52
 provisional: true
 sections:
-- title: {en: 1 · Into the Burning Steppes (51), it: 1 · Verso Burning Steppes (51), de: '1 · In die Burning Steppes (51)'}
+- title: {en: 1 · Into the Burning Steppes (51), it: 1 · Verso Burning Steppes (51), de: '1 · In die Burning Steppes (51)', fr: '1 · Direction les Burning Steppes (51)'}
   steps:
   - id: bg001
     k: G
     en: 'ride west out of Stonard through Deadwind Pass into Duskwood, then north from Darkshire on the road into Redridge Mountains. Follow the road east along the lake, around Lakeshire, and up the pass north-east into the Burning Steppes. Lakeshire, and Morgan''s Vigil at the top of the pass @(84.6,68.7), are Alliance: ride past them.'
     it: 'cavalca a ovest fuori da Stonard attraverso Deadwind Pass fino a Duskwood, poi a nord da Darkshire sulla strada per Redridge Mountains. Segui la strada a est lungo il lago, aggira Lakeshire e sali per il passo a nord-est fino a Burning Steppes. Lakeshire e Morgan''s Vigil, in cima al passo @(84.6,68.7), sono dell''Alleanza: passa oltre.'
     de: 'reite westlich aus Stonard durch Deadwind Pass nach Duskwood, dann nördlich von Darkshire die Straße nach Redridge Mountains. Folge der Straße östlich am See entlang, um Lakeshire herum und den Pass nach Nordosten hinauf in die Burning Steppes. Lakeshire und Morgan''s Vigil oben am Pass @(84.6,68.7) sind Allianz: Reite an ihnen vorbei.'
+    fr: 'va vers l''ouest hors de Stonard par Deadwind Pass jusqu''à Duskwood, puis vers le nord depuis Darkshire par la route jusqu''à Redridge Mountains. Suis la route vers l''est le long du lac, autour de Lakeshire, et monte le col vers le nord-est jusqu''aux Burning Steppes. Lakeshire, et Morgan''s Vigil en haut du col @(84.6,68.7), sont de l''Alliance : passe devant sans t''arrêter.'
   - id: bg002
     k: G
     en: 'north-west across the Steppes and up to Flame Crest, the Horde and goblin camp on the northern ridge @(65.2,24.0)'
     it: 'a nord-ovest attraverso le Steppes e su fino a Flame Crest, il campo dell''Orda e dei goblin sulla cresta nord @(65.2,24.0)'
     de: 'nordwestlich über die Steppes und hoch nach Flame Crest, dem Horde- und Goblin-Lager auf dem nördlichen Kamm @(65.2,24.0)'
+    fr: 'va vers le nord-ouest à travers les Steppes et monte jusqu''à Flame Crest, le camp de la Horde et des gobelins sur la crête nord @(65.2,24.0)'
   - id: bg003
     k: D
     en: 'learn the Flame Crest flight path from Vahgruk @(65.7,24.2)'
     it: 'impara il flight path di Flame Crest da Vahgruk @(65.7,24.2)'
     de: 'lern den Flugpunkt Flame Crest bei Vahgruk @(65.7,24.2)'
+    fr: 'apprends le point de vol de Flame Crest auprès de Vahgruk @(65.7,24.2)'
   - id: bg004
     k: A
     en: '**Tablet of the Seven** from Maxwort Uberglint @(65.2,23.9)'
     it: '**Tablet of the Seven** da Maxwort Uberglint @(65.2,23.9)'
     de: '**Tablet of the Seven** von Maxwort Uberglint @(65.2,23.9)'
+    fr: '**Tablet of the Seven** auprès de Maxwort Uberglint @(65.2,23.9)'
   - id: bg005
     k: A
     en: '**Broodling Essence** from Tinkee Steamboil @(65.2,24.0)'
     it: '**Broodling Essence** da Tinkee Steamboil @(65.2,24.0)'
     de: '**Broodling Essence** von Tinkee Steamboil @(65.2,24.0)'
+    fr: '**Broodling Essence** auprès de Tinkee Steamboil @(65.2,24.0)'
   - id: bg006
     k: D
     en: '**Tablet of the Seven**: copy the Tablet of the Seven, south-west of Flame Crest @(54.1,40.8). Thaurissan Spies and Agents (53–55) lurk in stealth around it.'
     it: '**Tablet of the Seven**: copia la Tablet of the Seven, a sud-ovest di Flame Crest @(54.1,40.8). Thaurissan Spy e Agent (53–55) si nascondono invisibili lì attorno.'
     de: '**Tablet of the Seven**: Kopiere das Tablet of the Seven, südwestlich von Flame Crest @(54.1,40.8). Thaurissan Spies und Agents (53–55) lauern getarnt rundherum.'
-- title: {en: 2 · Through Blackrock Mountain (51), it: 2 · Attraverso Blackrock Mountain (51), de: '2 · Durch den Blackrock Mountain (51)'}
+    fr: '**Tablet of the Seven** : copie la Tablet of the Seven, au sud-ouest de Flame Crest @(54.1,40.8). Des Thaurissan Spies et Agents (53–55) rôdent furtivement autour.'
+- title: {en: 2 · Through Blackrock Mountain (51), it: 2 · Attraverso Blackrock Mountain (51), de: '2 · Durch den Blackrock Mountain (51)', fr: '2 · À travers Blackrock Mountain (51)'}
   steps:
   - id: bg007
     k: G
     en: 'west along the northern edge of the Steppes to Blackrock Mountain. Cross the chain bridge inside and leave by the northern exit into Searing Gorge. The mountain''s halls are mostly empty: keep to the main path.'
     it: 'a ovest lungo il bordo nord delle Steppes fino a Blackrock Mountain. Attraversa il ponte di catene all''interno ed esci dall''uscita nord verso Searing Gorge. I corridoi della montagna sono quasi vuoti: resta sul percorso principale.'
     de: 'westlich am Nordrand der Steppes entlang zum Blackrock Mountain. Überquere die Kettenbrücke drinnen und verlasse den Berg durch den Nordausgang in die Searing Gorge. Die Hallen des Berges sind meist leer: Bleib auf dem Hauptpfad.'
+    fr: 'va vers l''ouest le long du bord nord des Steppes jusqu''à Blackrock Mountain. Traverse le pont de chaînes à l''intérieur et sors par la sortie nord vers Searing Gorge. Les salles de la montagne sont presque vides : reste sur le chemin principal.'
   - id: bg008
     k: G
     en: 'north through the Gorge to Thorium Point, the scaffolded camp on the north-west rim @(38.6,28.4|Searing Gorge)'
     it: 'a nord attraverso la Gorge fino a Thorium Point, il campo con le impalcature sul bordo nord-ovest @(38.6,28.4|Searing Gorge)'
     de: 'nördlich durch die Gorge nach Thorium Point, dem Gerüstlager am Nordwestrand @(38.6,28.4|Searing Gorge)'
+    fr: 'va vers le nord à travers la Gorge jusqu''à Thorium Point, le camp sur échafaudages au bord nord-ouest @(38.6,28.4|Searing Gorge)'
   - id: bg009
     k: D
     en: 'learn the Thorium Point flight path from Grisha @(34.8,30.9|Searing Gorge)'
     it: 'impara il flight path di Thorium Point da Grisha @(34.8,30.9|Searing Gorge)'
     de: 'lern den Flugpunkt Thorium Point bei Grisha @(34.8,30.9|Searing Gorge)'
+    fr: 'apprends le point de vol de Thorium Point auprès de Grisha @(34.8,30.9|Searing Gorge)'
   - id: bg010
     k: A
     en: '**What the Flux?** from Master Smith Burninate @(38.8,28.5|Searing Gorge)'
     it: '**What the Flux?** da Master Smith Burninate @(38.8,28.5|Searing Gorge)'
     de: '**What the Flux?** von Master Smith Burninate @(38.8,28.5|Searing Gorge)'
+    fr: '**What the Flux?** auprès de Master Smith Burninate @(38.8,28.5|Searing Gorge)'
   - id: bg011
     k: A
     en: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** and **Curse These Fat Fingers** from Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
     it: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** e **Curse These Fat Fingers** da Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
     de: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** und **Curse These Fat Fingers** von Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
+    fr: '**Incendosaurs? Whateverosaur is More Like It**, **Fiery Menace!** et **Curse These Fat Fingers** auprès de Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
   - id: bg012
     k: A
     en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** from the Wanted/Missing/Lost & Found board @(37.7,26.5|Searing Gorge)'
     it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** dalla bacheca Wanted/Missing/Lost & Found @(37.7,26.5|Searing Gorge)'
     de: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** vom Wanted/Missing/Lost & Found-Brett @(37.7,26.5|Searing Gorge)'
+    fr: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** sur le tableau Wanted/Missing/Lost & Found @(37.7,26.5|Searing Gorge)'
   - k: N
     en: 'The board also offers Culling the Competition: take it only with a group.'
     it: 'La bacheca offre anche Culling the Competition: prendila solo in gruppo.'
     de: 'Das Brett bietet auch Culling the Competition an: Nimm sie nur mit einer Gruppe.'
-- title: {en: 3 · Velarok and the Cauldron (51), it: 3 · Velarok e il Cauldron (51), de: '3 · Velarok und der Cauldron (51)'}
+    fr: 'Le tableau propose aussi Culling the Competition : ne la prends qu''en groupe.'
+- title: {en: 3 · Velarok and the Cauldron (51), it: 3 · Velarok e il Cauldron (51), de: '3 · Velarok und der Cauldron (51)', fr: '3 · Velarok et le Cauldron (51)'}
   steps:
   - id: bg013
     k: D
     en: '**Fiery Menace!**: 20 Searing Lava Spiders on the plateaus south of Thorium Point @(37.1,34.8|Searing Gorge) and on the western plateaus @(28.7,53.3|Searing Gorge). Keep south of the Twilight camp at Firewatch Ridge, west of Thorium Point: its cultists are elites.'
     it: '**Fiery Menace!**: 20 Searing Lava Spider sugli altopiani a sud di Thorium Point @(37.1,34.8|Searing Gorge) e su quelli a ovest @(28.7,53.3|Searing Gorge). Resta a sud del campo Twilight di Firewatch Ridge, a ovest di Thorium Point: i suoi cultisti sono elite.'
     de: '**Fiery Menace!**: 20 Searing Lava Spiders auf den Plateaus südlich von Thorium Point @(37.1,34.8|Searing Gorge) und auf den westlichen Plateaus @(28.7,53.3|Searing Gorge). Bleib südlich des Twilight-Lagers am Firewatch Ridge, westlich von Thorium Point: Seine Kultisten sind Elites.'
+    fr: '**Fiery Menace!** : 20 Searing Lava Spiders sur les plateaux au sud de Thorium Point @(37.1,34.8|Searing Gorge) et sur les plateaux de l''ouest @(28.7,53.3|Searing Gorge). Reste au sud du camp du Twilight à Firewatch Ridge, à l''ouest de Thorium Point : ses cultistes sont des élites.'
   - id: bg014
     k: A
     en: '**Divine Retribution** from Velarok Windblade, on the rim of the Cauldron south of Thorium Point @(39.1,39.0|Searing Gorge)'
     it: '**Divine Retribution** da Velarok Windblade, sul bordo del Cauldron a sud di Thorium Point @(39.1,39.0|Searing Gorge)'
     de: '**Divine Retribution** von Velarok Windblade, am Rand des Cauldron südlich von Thorium Point @(39.1,39.0|Searing Gorge)'
+    fr: '**Divine Retribution** auprès de Velarok Windblade, sur le bord du Cauldron au sud de Thorium Point @(39.1,39.0|Searing Gorge)'
   - id: bg015
     k: D
     en: '**Divine Retribution**: listen to Velarok''s story'
     it: '**Divine Retribution**: ascolta la storia di Velarok'
     de: '**Divine Retribution**: Hör Velaroks Geschichte an'
+    fr: '**Divine Retribution** : écoute l''histoire de Velarok'
   - id: bg016
     k: T
     en: '**Divine Retribution** to Velarok Windblade'
     it: '**Divine Retribution** a Velarok Windblade'
     de: '**Divine Retribution** bei Velarok Windblade abgeben'
+    fr: '**Divine Retribution** à Velarok Windblade'
   - id: bg017
     k: A
     en: '**The Flawless Flame** from Velarok Windblade'
     it: '**The Flawless Flame** da Velarok Windblade'
     de: '**The Flawless Flame** von Velarok Windblade'
+    fr: '**The Flawless Flame** auprès de Velarok Windblade'
   - id: bg018
     k: D
     en: '**The Flawless Flame**: 4 Hearts of Flame from the Magma Elementals and 4 Golem Oil from the Heavy War Golems and elementals on the floor of the Cauldron below Velarok @(42.4,39.1|Searing Gorge)'
     it: '**The Flawless Flame**: 4 Heart of Flame dai Magma Elemental e 4 Golem Oil dagli Heavy War Golem e dagli elementali sul fondo del Cauldron sotto Velarok @(42.4,39.1|Searing Gorge)'
     de: '**The Flawless Flame**: 4 Hearts of Flame von den Magma Elementals und 4 Golem Oil von den Heavy War Golems und Elementaren auf dem Boden des Cauldron unter Velarok @(42.4,39.1|Searing Gorge)'
+    fr: '**The Flawless Flame** : 4 Hearts of Flame sur les Magma Elementals et 4 Golem Oil sur les Heavy War Golems et les élémentaires au fond du Cauldron sous Velarok @(42.4,39.1|Searing Gorge)'
   - id: bg019
     k: D
     en: '**Curse These Fat Fingers**: 20 Heavy War Golems on the same floor @(40.0,42.7|Searing Gorge)'
     it: '**Curse These Fat Fingers**: 20 Heavy War Golem sullo stesso fondo @(40.0,42.7|Searing Gorge)'
     de: '**Curse These Fat Fingers**: 20 Heavy War Golems auf demselben Boden @(40.0,42.7|Searing Gorge)'
+    fr: '**Curse These Fat Fingers** : 20 Heavy War Golems sur le même fond @(40.0,42.7|Searing Gorge)'
   - id: bg020
     k: T
     en: '**The Flawless Flame** to Velarok Windblade'
     it: '**The Flawless Flame** a Velarok Windblade'
     de: '**The Flawless Flame** bei Velarok Windblade abgeben'
+    fr: '**The Flawless Flame** à Velarok Windblade'
   - id: bg021
     k: A
     en: '**Forging the Shaft** from Velarok Windblade'
     it: '**Forging the Shaft** da Velarok Windblade'
     de: '**Forging the Shaft** von Velarok Windblade'
+    fr: '**Forging the Shaft** auprès de Velarok Windblade'
   - id: bg022
     k: D
     en: '**Forging the Shaft**: 8 Thorium Plated Daggers from the Dark Iron Steamsmiths at the surface furnaces in the Cauldron @(41.4,41.2|Searing Gorge) and further south @(41.7,53.4|Searing Gorge). Pull them from the outside of the camp.'
     it: '**Forging the Shaft**: 8 Thorium Plated Dagger dai Dark Iron Steamsmith alle fornaci in superficie nel Cauldron @(41.4,41.2|Searing Gorge) e più a sud @(41.7,53.4|Searing Gorge). Tirali dall''esterno del campo.'
     de: '**Forging the Shaft**: 8 Thorium Plated Daggers von den Dark Iron Steamsmiths an den Öfen an der Oberfläche im Cauldron @(41.4,41.2|Searing Gorge) und weiter südlich @(41.7,53.4|Searing Gorge). Zieh sie vom Rand des Lagers aus.'
+    fr: '**Forging the Shaft** : 8 Thorium Plated Daggers sur les Dark Iron Steamsmiths aux fourneaux de surface dans le Cauldron @(41.4,41.2|Searing Gorge) et plus au sud @(41.7,53.4|Searing Gorge). Pull-les depuis l''extérieur du camp.'
   - id: bg023
     k: D
     en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass**: the Smithing Tuyere from a Steamsmith at the furnaces @(39.9,50.0|Searing Gorge); the Lookout''s Spyglass from a Dark Iron Lookout on the southern ridges @(37.0,61.0|Searing Gorge)'
     it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass**: lo Smithing Tuyere da uno Steamsmith alle fornaci @(39.9,50.0|Searing Gorge); il Lookout''s Spyglass da un Dark Iron Lookout sulle creste a sud @(37.0,61.0|Searing Gorge)'
     de: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass**: die Smithing Tuyere von einem Steamsmith an den Öfen @(39.9,50.0|Searing Gorge); das Lookout''s Spyglass von einem Dark Iron Lookout auf den südlichen Kämmen @(37.0,61.0|Searing Gorge)'
+    fr: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** : la Smithing Tuyere sur un Steamsmith aux fourneaux @(39.9,50.0|Searing Gorge) ; la Lookout''s Spyglass sur un Dark Iron Lookout sur les crêtes du sud @(37.0,61.0|Searing Gorge)'
   - k: N
     en: 'If a dwarf drops the Grimesilt Outhouse Key, accept The Key to Freedom from it and take it to the outhouse at the dig site (5,250 XP): worth it only if you pass that way.'
     it: 'Se un nano ti lascia la Grimesilt Outhouse Key, prendi da lì The Key to Freedom e portala all''outhouse del sito di scavo (5.250 XP): conviene solo se passi da quella parte.'
     de: 'Wenn ein Zwerg den Grimesilt Outhouse Key droppt, nimm The Key to Freedom davon an und bring sie zum Plumpsklo an der Grabungsstätte (5.250 XP): Lohnt sich nur, wenn du dort vorbeikommst.'
+    fr: 'Si un nain lâche la Grimesilt Outhouse Key, prends The Key to Freedom avec elle et apporte-la aux latrines du dig site (5 250 XP) : ça ne vaut le coup que si tu passes par là.'
   - id: bg024
     k: T
     en: '**Forging the Shaft** to Velarok Windblade @(39.1,39.0|Searing Gorge)'
     it: '**Forging the Shaft** a Velarok Windblade @(39.1,39.0|Searing Gorge)'
     de: '**Forging the Shaft** bei Velarok Windblade abgeben @(39.1,39.0|Searing Gorge)'
+    fr: '**Forging the Shaft** à Velarok Windblade @(39.1,39.0|Searing Gorge)'
   - k: N
     en: 'Velarok then offers The Flame''s Casing: skip it.'
     it: 'Velarok poi offre The Flame''s Casing: saltala.'
     de: 'Velarok bietet dann The Flame''s Casing an: Überspring sie.'
-- title: {en: 4 · The Slag Pit and the dig site (52), it: 4 · Lo Slag Pit e lo scavo (52), de: '4 · Die Slag Pit und die Grabungsstätte (52)'}
+    fr: 'Velarok te propose ensuite The Flame''s Casing : ignore-la.'
+- title: {en: 4 · The Slag Pit and the dig site (52), it: 4 · Lo Slag Pit e lo scavo (52), de: '4 · Die Slag Pit und die Grabungsstätte (52)', fr: '4 · La Slag Pit et le dig site (52)'}
   steps:
   - id: bg025
     k: G
     en: 'ride back up to Thorium Point'
     it: 'torna su a Thorium Point'
     de: 'reite zurück hinauf nach Thorium Point'
+    fr: 'remonte jusqu''à Thorium Point'
   - id: bg026
     k: T
     en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** to Taskmaster Scrange @(39.0,27.5|Searing Gorge)'
     it: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** a Taskmaster Scrange @(39.0,27.5|Searing Gorge)'
     de: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** bei Taskmaster Scrange abgeben @(39.0,27.5|Searing Gorge)'
+    fr: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** à Taskmaster Scrange @(39.0,27.5|Searing Gorge)'
   - id: bg027
     k: T
     en: '**Fiery Menace!** and **Curse These Fat Fingers** to Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
     it: '**Fiery Menace!** e **Curse These Fat Fingers** a Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
     de: '**Fiery Menace!** und **Curse These Fat Fingers** bei Hansel Heavyhands abgeben @(38.6,27.8|Searing Gorge)'
+    fr: '**Fiery Menace!** et **Curse These Fat Fingers** à Hansel Heavyhands @(38.6,27.8|Searing Gorge)'
   - id: bg028
     k: D
     en: '**What the Flux?**: the Secret Plans: Fiery Flux on the upper ledge of the Slag Pit, which opens in the north of the Cauldron @(40.6,35.7|Searing Gorge). Overseer Maltorius (elite, 50) and his elite guards hold the depths: don''t follow the tunnels in.'
     it: '**What the Flux?**: i Secret Plans: Fiery Flux sulla cengia alta dello Slag Pit, che si apre nel nord del Cauldron @(40.6,35.7|Searing Gorge). Overseer Maltorius (elite, 50) e le sue guardie elite stanno in fondo: non seguire i tunnel.'
     de: '**What the Flux?**: die Secret Plans: Fiery Flux auf dem oberen Sims der Slag Pit, die sich im Norden des Cauldron öffnet @(40.6,35.7|Searing Gorge). Overseer Maltorius (Elite, 50) und seine Elite-Wachen halten die Tiefe: Folge den Tunneln nicht hinein.'
+    fr: '**What the Flux?** : le Secret Plans: Fiery Flux sur le rebord supérieur de la Slag Pit, qui s''ouvre dans le nord du Cauldron @(40.6,35.7|Searing Gorge). Overseer Maltorius (élite, 50) et ses gardes élites tiennent les profondeurs : ne suis pas les tunnels.'
   - id: bg029
     k: D
     en: '**Incendosaurs? Whateverosaur is More Like It**: 20 Incendosaurs in the lava pools of the Slag Pit @(49.0,26.1|Searing Gorge). Pull them to the edge.'
     it: '**Incendosaurs? Whateverosaur is More Like It**: 20 Incendosaur nelle pozze di lava dello Slag Pit @(49.0,26.1|Searing Gorge). Tirali verso il bordo.'
     de: '**Incendosaurs? Whateverosaur is More Like It**: 20 Incendosaurs in den Lavabecken der Slag Pit @(49.0,26.1|Searing Gorge). Zieh sie an den Rand.'
+    fr: '**Incendosaurs? Whateverosaur is More Like It** : 20 Incendosaurs dans les bassins de lave de la Slag Pit @(49.0,26.1|Searing Gorge). Pull-les jusqu''au bord.'
   - id: bg030
     k: T
     en: '**Incendosaurs? Whateverosaur is More Like It** to Hansel Heavyhands, at Thorium Point'
     it: '**Incendosaurs? Whateverosaur is More Like It** a Hansel Heavyhands, a Thorium Point'
     de: '**Incendosaurs? Whateverosaur is More Like It** bei Hansel Heavyhands abgeben, in Thorium Point'
+    fr: '**Incendosaurs? Whateverosaur is More Like It** à Hansel Heavyhands, à Thorium Point'
   - id: bg031
     k: T
     en: '**What the Flux?** to Master Smith Burninate @(38.8,28.5|Searing Gorge)'
     it: '**What the Flux?** a Master Smith Burninate @(38.8,28.5|Searing Gorge)'
     de: '**What the Flux?** bei Master Smith Burninate abgeben @(38.8,28.5|Searing Gorge)'
+    fr: '**What the Flux?** à Master Smith Burninate @(38.8,28.5|Searing Gorge)'
   - id: bg032
     k: G
     en: 'east across the Gorge to the Grimesilt Dig Site, in the south-east @(65.6,62.2|Searing Gorge)'
     it: 'a est attraverso la Gorge fino al Grimesilt Dig Site, nel sud-est @(65.6,62.2|Searing Gorge)'
     de: 'östlich quer durch die Gorge zur Grimesilt Dig Site, im Südosten @(65.6,62.2|Searing Gorge)'
+    fr: 'va vers l''est à travers la Gorge jusqu''au Grimesilt Dig Site, au sud-est @(65.6,62.2|Searing Gorge)'
   - id: bg033
     k: A
     en: '**Caught!** from the Wooden Outhouse at the dig site @(65.6,62.2|Searing Gorge)'
     it: '**Caught!** dal Wooden Outhouse del sito di scavo @(65.6,62.2|Searing Gorge)'
     de: '**Caught!** vom Wooden Outhouse an der Grabungsstätte @(65.6,62.2|Searing Gorge)'
+    fr: '**Caught!** au Wooden Outhouse du dig site @(65.6,62.2|Searing Gorge)'
   - id: bg034
     k: D
     en: '**Caught!**: 8 Dark Iron Geologists around the dig site @(62.9,60.8|Searing Gorge)'
     it: '**Caught!**: 8 Dark Iron Geologist intorno al sito di scavo @(62.9,60.8|Searing Gorge)'
     de: '**Caught!**: 8 Dark Iron Geologists rund um die Grabungsstätte @(62.9,60.8|Searing Gorge)'
+    fr: '**Caught!** : 8 Dark Iron Geologists autour du dig site @(62.9,60.8|Searing Gorge)'
   - id: bg035
     k: T
     en: '**Caught!** at the Wooden Outhouse'
     it: '**Caught!** al Wooden Outhouse'
     de: '**Caught!** am Wooden Outhouse abgeben'
+    fr: '**Caught!** au Wooden Outhouse'
   - k: N
     en: 'The prisoner then offers Ledger from Tanaris: skip it.'
     it: 'Il prigioniero poi offre Ledger from Tanaris: saltala.'
     de: 'Der Gefangene bietet dann Ledger from Tanaris an: Überspring sie.'
+    fr: 'Le prisonnier te propose ensuite Ledger from Tanaris : ignore-la.'
 - title: 5 · Kargath (52)
   steps:
   - id: bg036
@@ -212,100 +251,120 @@ sections:
     en: 'out of the Gorge by the trail beside the dig site and down into the Badlands. Kargath, the Horde town, is at the foot of the trail @(3.4,47.0|Badlands)'
     it: 'esci dalla Gorge per il sentiero accanto allo scavo e scendi nelle Badlands. Kargath, la città dell''Orda, è ai piedi del sentiero @(3.4,47.0|Badlands)'
     de: 'raus aus der Gorge auf dem Pfad neben der Grabungsstätte und hinunter in die Badlands. Kargath, die Horde-Stadt, liegt am Fuß des Pfades @(3.4,47.0|Badlands)'
+    fr: 'sors de la Gorge par le sentier à côté du dig site et descends dans les Badlands. Kargath, la ville de la Horde, est au pied du sentier @(3.4,47.0|Badlands)'
   - id: bg037
     k: D
     en: 'learn the Kargath flight path from Gorrik @(4.0,44.8|Badlands)'
     it: 'impara il flight path di Kargath da Gorrik @(4.0,44.8|Badlands)'
     de: 'lern den Flugpunkt Kargath bei Gorrik @(4.0,44.8|Badlands)'
+    fr: 'apprends le point de vol de Kargath auprès de Gorrik @(4.0,44.8|Badlands)'
   - id: bg038
     k: A
     en: '**Dreadmaul Rock** from Thal''trak Proudtusk @(3.4,48.1|Badlands)'
     it: '**Dreadmaul Rock** da Thal''trak Proudtusk @(3.4,48.1|Badlands)'
     de: '**Dreadmaul Rock** von Thal''trak Proudtusk @(3.4,48.1|Badlands)'
+    fr: '**Dreadmaul Rock** auprès de Thal''trak Proudtusk @(3.4,48.1|Badlands)'
   - id: bg039
     k: A
     en: '**The Rise of the Machines** from Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
     it: '**The Rise of the Machines** da Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
     de: '**The Rise of the Machines** von Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
+    fr: '**The Rise of the Machines** auprès de Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
   - k: N
     en: 'Kargath''s other quests at this level are for Blackrock Depths: take them only if you plan to run it.'
     it: 'Le altre missioni di Kargath a questo livello sono per Blackrock Depths: prendile solo se pensi di farlo.'
     de: 'Kargaths andere Quests auf diesem Level sind für Blackrock Depths: Nimm sie nur, wenn du den Dungeon laufen willst.'
+    fr: 'Les autres quêtes de Kargath à ce niveau sont pour Blackrock Depths : ne les prends que si tu comptes le faire.'
   - id: bg040
     k: G
     en: 'fly from Kargath to Flame Crest'
     it: 'vola da Kargath a Flame Crest'
     de: 'flieg von Kargath nach Flame Crest'
-- title: {en: 6 · Dreadmaul Rock and the broodlings (52), it: 6 · Dreadmaul Rock e i broodling (52), de: '6 · Dreadmaul Rock und die Broodlings (52)'}
+    fr: 'vole de Kargath jusqu''à Flame Crest'
+- title: {en: 6 · Dreadmaul Rock and the broodlings (52), it: 6 · Dreadmaul Rock e i broodling (52), de: '6 · Dreadmaul Rock und die Broodlings (52)', fr: '6 · Dreadmaul Rock et les broodlings (52)'}
   steps:
   - id: bg041
     k: D
     en: '**The Rise of the Machines**: 10 Fractured Elemental Shards from the War Reavers (53–55), the golems on the slopes south-east of Flame Crest @(61.1,35.4) and @(64.5,41.7)'
     it: '**The Rise of the Machines**: 10 Fractured Elemental Shard dai War Reaver (53–55), i golem sui pendii a sud-est di Flame Crest @(61.1,35.4) e @(64.5,41.7)'
     de: '**The Rise of the Machines**: 10 Fractured Elemental Shards von den War Reavers (53–55), den Golems an den Hängen südöstlich von Flame Crest @(61.1,35.4) und @(64.5,41.7)'
+    fr: '**The Rise of the Machines** : 10 Fractured Elemental Shards sur les War Reavers (53–55), les golems sur les pentes au sud-est de Flame Crest @(61.1,35.4) et @(64.5,41.7)'
   - id: bg042
     k: T
     en: '**Dreadmaul Rock** to Sha''ni Proudtusk, at the remains of her camp west of Dreadmaul Rock @(80.0,45.4)'
     it: '**Dreadmaul Rock** a Sha''ni Proudtusk, ai resti del suo campo a ovest di Dreadmaul Rock @(80.0,45.4)'
     de: '**Dreadmaul Rock** bei Sha''ni Proudtusk abgeben, an den Überresten ihres Lagers westlich von Dreadmaul Rock @(80.0,45.4)'
+    fr: '**Dreadmaul Rock** à Sha''ni Proudtusk, aux restes de son camp à l''ouest de Dreadmaul Rock @(80.0,45.4)'
   - id: bg043
     k: A
     en: '**Krom''Grul** from Sha''ni Proudtusk'
     it: '**Krom''Grul** da Sha''ni Proudtusk'
     de: '**Krom''Grul** von Sha''ni Proudtusk'
+    fr: '**Krom''Grul** auprès de Sha''ni Proudtusk'
   - id: bg044
     k: D
     en: '**Krom''Grul**: Sha''ni''s Nose-Ring from Krom''Grul (54), in the caves of Dreadmaul Rock @(79.7,47.4). Firegut ogres (50–52) fill the rock: clear your way in.'
     it: '**Krom''Grul**: Sha''ni''s Nose-Ring da Krom''Grul (54), nelle grotte di Dreadmaul Rock @(79.7,47.4). Gli ogre Firegut (50–52) riempiono la rocca: fatti strada.'
     de: '**Krom''Grul**: Sha''ni''s Nose-Ring von Krom''Grul (54), in den Höhlen von Dreadmaul Rock @(79.7,47.4). Firegut-Oger (50–52) füllen den Felsen: Kämpf dir den Weg hinein.'
+    fr: '**Krom''Grul** : le Sha''ni''s Nose-Ring sur Krom''Grul (54), dans les grottes de Dreadmaul Rock @(79.7,47.4). Des ogres Firegut (50–52) remplissent le rocher : dégage ton chemin.'
   - k: N
     en: 'Escaped Core Hounds (60) roam the slopes west and south of Dreadmaul Rock: look around before each pull.'
     it: 'Gli Escaped Core Hound (60) girano sui pendii a ovest e a sud di Dreadmaul Rock: guarda intorno prima di ogni pull.'
     de: 'Escaped Core Hounds (60) streifen über die Hänge westlich und südlich von Dreadmaul Rock: Sieh dich vor jedem Pull um.'
+    fr: 'Des Escaped Core Hounds (60) rôdent sur les pentes à l''ouest et au sud de Dreadmaul Rock : regarde autour de toi avant chaque pull.'
   - id: bg045
     k: D
     en: '**Broodling Essence**: use the Draco-Incarcinatrix 900 on a Black Broodling just before it dies, then loot the essence it leaves; 8 of them, on the slopes east of Flame Crest @(80.2,29.0) and further east @(89.2,32.3). Black Dragonspawn and Wyrmkin there are elite, and Volchan (60) roams the hills: take broodlings at the edge.'
     it: '**Broodling Essence**: usa il Draco-Incarcinatrix 900 su un Black Broodling poco prima che muoia, poi raccogli l''essenza che lascia; 8 in tutto, sui pendii a est di Flame Crest @(80.2,29.0) e più a est @(89.2,32.3). I Black Dragonspawn e Wyrmkin lì sono elite, e Volchan (60) gira per le colline: prendi i broodling ai margini.'
     de: '**Broodling Essence**: Benutze das Draco-Incarcinatrix 900 an einem Black Broodling kurz vor seinem Tod und loote dann die Essence, die er hinterlässt; 8 davon, an den Hängen östlich von Flame Crest @(80.2,29.0) und weiter östlich @(89.2,32.3). Black Dragonspawn und Wyrmkin dort sind Elites, und Volchan (60) streift durch die Hügel: Nimm Broodlings am Rand.'
+    fr: '**Broodling Essence** : utilise le Draco-Incarcinatrix 900 sur un Black Broodling juste avant sa mort, puis loote l''essence qu''il laisse ; 8 en tout, sur les pentes à l''est de Flame Crest @(80.2,29.0) et plus à l''est @(89.2,32.3). Les Black Dragonspawn et Wyrmkin y sont élites, et Volchan (60) rôde dans les collines : prends les broodlings en bordure.'
   - id: bg046
     k: G
     en: 'back west to Flame Crest'
     it: 'torna a ovest a Flame Crest'
     de: 'zurück nach Westen nach Flame Crest'
+    fr: 'retourne vers l''ouest jusqu''à Flame Crest'
   - id: bg047
     k: T
     en: '**Broodling Essence** to Tinkee Steamboil @(65.2,24.0)'
     it: '**Broodling Essence** a Tinkee Steamboil @(65.2,24.0)'
     de: '**Broodling Essence** bei Tinkee Steamboil abgeben @(65.2,24.0)'
+    fr: '**Broodling Essence** à Tinkee Steamboil @(65.2,24.0)'
   - id: bg048
     k: T
     en: '**Tablet of the Seven** to Maxwort Uberglint @(65.2,23.9)'
     it: '**Tablet of the Seven** a Maxwort Uberglint @(65.2,23.9)'
     de: '**Tablet of the Seven** bei Maxwort Uberglint abgeben @(65.2,23.9)'
+    fr: '**Tablet of the Seven** à Maxwort Uberglint @(65.2,23.9)'
   - id: bg049
     k: A
     en: '**Felnok Steelspring** from Tinkee Steamboil. Felnok is in Everlook, in Winterspring: keep it.'
     it: '**Felnok Steelspring** da Tinkee Steamboil. Felnok è a Everlook, a Winterspring: tienila.'
     de: '**Felnok Steelspring** von Tinkee Steamboil. Felnok ist in Everlook, in Winterspring: Heb sie auf.'
+    fr: '**Felnok Steelspring** auprès de Tinkee Steamboil. Felnok est à Everlook, à Winterspring : garde-la.'
   - id: bg050
     k: G
     en: 'fly from Flame Crest to Kargath'
     it: 'vola da Flame Crest a Kargath'
     de: 'flieg von Flame Crest nach Kargath'
+    fr: 'vole de Flame Crest jusqu''à Kargath'
   - id: bg051
     k: T
     en: '**Krom''Grul** to Thal''trak Proudtusk @(3.4,48.1|Badlands)'
     it: '**Krom''Grul** a Thal''trak Proudtusk @(3.4,48.1|Badlands)'
     de: '**Krom''Grul** bei Thal''trak Proudtusk abgeben @(3.4,48.1|Badlands)'
+    fr: '**Krom''Grul** à Thal''trak Proudtusk @(3.4,48.1|Badlands)'
   - id: bg052
     k: T
     en: '**The Rise of the Machines** to Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
     it: '**The Rise of the Machines** a Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
     de: '**The Rise of the Machines** bei Hierophant Theodora Mulvadania abgeben @(3.0,47.8|Badlands)'
+    fr: '**The Rise of the Machines** à Hierophant Theodora Mulvadania @(3.0,47.8|Badlands)'
   - k: N
     en: 'Her next part takes a sample to Lotwil Veriatus and leads into Blackrock Depths: skip it.'
     it: 'La parte successiva porta un campione a Lotwil Veriatus e conduce a Blackrock Depths: saltala.'
     de: 'Ihr nächster Teil bringt eine Probe zu Lotwil Veriatus und führt in Blackrock Depths: Überspring ihn.'
+    fr: 'Sa partie suivante apporte un échantillon à Lotwil Veriatus et mène à Blackrock Depths : ignore-la.'
 - title: 7 · Orgrimmar (52)
   steps:
   - id: bg053
@@ -313,11 +372,13 @@ sections:
     en: 'fly from Kargath to Grom''gol, then take the zeppelin to Orgrimmar'
     it: 'vola da Kargath a Grom''gol, poi prendi lo zeppelin per Orgrimmar'
     de: 'flieg von Kargath nach Grom''gol, dann nimm den Zeppelin nach Orgrimmar'
+    fr: 'vole de Kargath jusqu''à Grom''gol, puis prends le zeppelin pour Orgrimmar'
   - id: bg054
     k: T
     en: '**Ripple Delivery** to Dran Droffers, in the Valley of Honor @(59.5,36.6|Orgrimmar)'
     it: '**Ripple Delivery** a Dran Droffers, nella Valley of Honor @(59.5,36.6|Orgrimmar)'
     de: '**Ripple Delivery** bei Dran Droffers abgeben, im Valley of Honor @(59.5,36.6|Orgrimmar)'
+    fr: '**Ripple Delivery** à Dran Droffers, dans la Valley of Honor @(59.5,36.6|Orgrimmar)'
   - id: bg055
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -325,6 +386,7 @@ sections:
     en: 'your level 50 and 52 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi dei livelli 50 e 52 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 50 und 52 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 50 et 52 auprès de ton maître de classe à Orgrimmar'
   - id: bg059
     k: G
     class: [druid, paladin]
@@ -332,6 +394,7 @@ sections:
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: bg060
     k: TR
     class: [druid]
@@ -339,6 +402,7 @@ sections:
     en: 'your level 50 and 52 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi dei livelli 50 e 52 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 50 und 52 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 50 et 52 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: bg061
     k: TR
     class: [paladin]
@@ -346,6 +410,7 @@ sections:
     en: 'your level 50 and 52 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     it: 'i tuoi incantesimi dei livelli 50 e 52 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     de: 'deine Zauber von Level 50 und 52 bei Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    fr: 'tes sorts de niveau 50 et 52 auprès d''Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: bg062
     k: G
     class: [druid, paladin]
@@ -353,25 +418,30 @@ sections:
     en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
+    fr: 'retourne à Orgrimmar en volant avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: bg056
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: bg057
     k: TR
     race: [tauren]
     en: 'your level 50 and 52 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi dei livelli 50 e 52 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 50 und 52 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 50 et 52 auprès de ton maître de classe à Thunder Bluff'
   - id: bg058
     k: A
     race: [tauren]
     en: '**Un''Goro Soil** from Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff). The soil is in Un''Goro, in the next chapter: keep it.'
     it: '**Un''Goro Soil** da Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff). Il terreno è a Un''Goro, nel prossimo capitolo: tienila.'
     de: '**Un''Goro Soil** von Arch Druid Hamuul Runetotem, auf Elder Rise @(78.6,28.6|Thunder Bluff). Die Soil liegt in Un''Goro, im nächsten Kapitel: Heb sie auf.'
+    fr: '**Un''Goro Soil** auprès d''Arch Druid Hamuul Runetotem, sur Elder Rise @(78.6,28.6|Thunder Bluff). La terre est à Un''Goro, au chapitre suivant : garde-la.'
   - k: N
     en: 'Next: Un''Goro Crater, by way of Ratchet and Gadgetzan (chapter *Un''Goro Crater*).'
     it: 'Prossima tappa: Un''Goro Crater, passando da Ratchet e Gadgetzan (capitolo *Un''Goro Crater*).'
     de: 'Weiter: Un''Goro Crater, über Ratchet und Gadgetzan (Kapitel *Un''Goro Crater*).'
+    fr: 'Ensuite : Un''Goro Crater, en passant par Ratchet et Gadgetzan (chapitre *Un''Goro Crater*).'

@@ -13,16 +13,19 @@ sections:
     en: '**Your Place In The World** from Kaltunk @(43.3,68.5)'
     it: '**Your Place In The World** da Kaltunk @(43.3,68.5)'
     de: '**Your Place In The World** von Kaltunk @(43.3,68.5)'
+    fr: '**Your Place In The World** auprès de Kaltunk @(43.3,68.5)'
   - id: du002
     k: T
     en: '**Your Place In The World** to Gornek, inside the Den @(42.1,68.3)'
     it: '**Your Place In The World** a Gornek, dentro la Den @(42.1,68.3)'
     de: '**Your Place In The World** bei Gornek abgeben, im Den @(42.1,68.3)'
+    fr: '**Your Place In The World** à Gornek, dans le Den @(42.1,68.3)'
   - id: du003
     k: A
     en: '**Cutting Teeth** and **Wayward Weapons** from Gornek'
     it: '**Cutting Teeth** e **Wayward Weapons** da Gornek'
     de: '**Cutting Teeth** und **Wayward Weapons** von Gornek'
+    fr: '**Cutting Teeth** et **Wayward Weapons** auprès de Gornek'
   - id: du004
     k: A
     class: [warrior]
@@ -30,6 +33,7 @@ sections:
     en: '**Simple Parchment** from Gornek'
     it: '**Simple Parchment** da Gornek'
     de: '**Simple Parchment** von Gornek'
+    fr: '**Simple Parchment** auprès de Gornek'
   - id: du005
     k: A
     class: [warrior]
@@ -37,6 +41,7 @@ sections:
     en: '**Simple Tablet** from Gornek'
     it: '**Simple Tablet** da Gornek'
     de: '**Simple Tablet** von Gornek'
+    fr: '**Simple Tablet** auprès de Gornek'
   - id: du006
     k: A
     class: [hunter]
@@ -44,6 +49,7 @@ sections:
     en: '**Etched Parchment** from Gornek'
     it: '**Etched Parchment** da Gornek'
     de: '**Etched Parchment** von Gornek'
+    fr: '**Etched Parchment** auprès de Gornek'
   - id: du007
     k: A
     class: [hunter]
@@ -51,6 +57,7 @@ sections:
     en: '**Etched Tablet** from Gornek'
     it: '**Etched Tablet** da Gornek'
     de: '**Etched Tablet** von Gornek'
+    fr: '**Etched Tablet** auprès de Gornek'
   - id: du008
     k: A
     class: [rogue]
@@ -58,6 +65,7 @@ sections:
     en: '**Encrypted Parchment** from Gornek'
     it: '**Encrypted Parchment** da Gornek'
     de: '**Encrypted Parchment** von Gornek'
+    fr: '**Encrypted Parchment** auprès de Gornek'
   - id: du009
     k: A
     class: [rogue]
@@ -65,6 +73,7 @@ sections:
     en: '**Encrypted Tablet** from Gornek'
     it: '**Encrypted Tablet** da Gornek'
     de: '**Encrypted Tablet** von Gornek'
+    fr: '**Encrypted Tablet** auprès de Gornek'
   - id: du010
     k: A
     class: [shaman]
@@ -72,6 +81,7 @@ sections:
     en: '**Rune-Inscribed Parchment** from Gornek'
     it: '**Rune-Inscribed Parchment** da Gornek'
     de: '**Rune-Inscribed Parchment** von Gornek'
+    fr: '**Rune-Inscribed Parchment** auprès de Gornek'
   - id: du011
     k: A
     class: [shaman]
@@ -79,6 +89,7 @@ sections:
     en: '**Rune-Inscribed Tablet** from Gornek'
     it: '**Rune-Inscribed Tablet** da Gornek'
     de: '**Rune-Inscribed Tablet** von Gornek'
+    fr: '**Rune-Inscribed Tablet** auprès de Gornek'
   - id: du012
     k: A
     class: [priest]
@@ -86,6 +97,7 @@ sections:
     en: '**Hallowed Tablet** from Gornek'
     it: '**Hallowed Tablet** da Gornek'
     de: '**Hallowed Tablet** von Gornek'
+    fr: '**Hallowed Tablet** auprès de Gornek'
   - id: du013
     k: A
     class: [mage]
@@ -93,6 +105,7 @@ sections:
     en: '**Glyphic Parchment** from Gornek'
     it: '**Glyphic Parchment** da Gornek'
     de: '**Glyphic Parchment** von Gornek'
+    fr: '**Glyphic Parchment** auprès de Gornek'
   - id: du014
     k: A
     class: [mage]
@@ -100,6 +113,7 @@ sections:
     en: '**Glyphic Tablet** from Gornek'
     it: '**Glyphic Tablet** da Gornek'
     de: '**Glyphic Tablet** von Gornek'
+    fr: '**Glyphic Tablet** auprès de Gornek'
   - id: du015
     k: A
     class: [warlock]
@@ -107,6 +121,7 @@ sections:
     en: '**Tainted Parchment** from Gornek'
     it: '**Tainted Parchment** da Gornek'
     de: '**Tainted Parchment** von Gornek'
+    fr: '**Tainted Parchment** auprès de Gornek'
   - id: du016
     k: A
     class: [warlock]
@@ -114,688 +129,820 @@ sections:
     en: '**Tainted Tablet** from Gornek'
     it: '**Tainted Tablet** da Gornek'
     de: '**Tainted Tablet** von Gornek'
+    fr: '**Tainted Tablet** auprès de Gornek'
   - id: du017
     k: T
     class: [warlock]
     en: '**Tainted Parchment** and **Tainted Tablet** to Nartok, at the back of the Den @(40.6,68.5)'
     it: '**Tainted Parchment** e **Tainted Tablet** a Nartok, in fondo alla Den @(40.6,68.5)'
     de: '**Tainted Parchment** und **Tainted Tablet** bei Nartok abgeben, hinten im Den @(40.6,68.5)'
+    fr: '**Tainted Parchment** et **Tainted Tablet** à Nartok, au fond du Den @(40.6,68.5)'
   - id: du018
     k: T
     class: [rogue]
     en: '**Encrypted Parchment** and **Encrypted Tablet** to Rwag, inside the Den @(41.3,68.0)'
     it: '**Encrypted Parchment** e **Encrypted Tablet** a Rwag, dentro la Den @(41.3,68.0)'
     de: '**Encrypted Parchment** und **Encrypted Tablet** bei Rwag abgeben, im Den @(41.3,68.0)'
+    fr: '**Encrypted Parchment** et **Encrypted Tablet** à Rwag, dans le Den @(41.3,68.0)'
   - id: du019
     k: T
     class: [priest]
     en: '**Hallowed Tablet** to Ken''jai, outside the Den @(42.4,68.8)'
     it: '**Hallowed Tablet** a Ken''jai, fuori dalla Den @(42.4,68.8)'
     de: '**Hallowed Tablet** bei Ken''jai abgeben, vor dem Den @(42.4,68.8)'
+    fr: '**Hallowed Tablet** à Ken''jai, devant le Den @(42.4,68.8)'
   - id: du020
     k: T
     class: [shaman]
     en: '**Rune-Inscribed Parchment** and **Rune-Inscribed Tablet** to Shikrik, outside the Den @(42.4,69.0)'
     it: '**Rune-Inscribed Parchment** e **Rune-Inscribed Tablet** a Shikrik, fuori dalla Den @(42.4,69.0)'
     de: '**Rune-Inscribed Parchment** und **Rune-Inscribed Tablet** bei Shikrik abgeben, vor dem Den @(42.4,69.0)'
+    fr: '**Rune-Inscribed Parchment** et **Rune-Inscribed Tablet** à Shikrik, devant le Den @(42.4,69.0)'
   - id: du021
     k: T
     class: [mage]
     en: '**Glyphic Parchment** and **Glyphic Tablet** to Mai''ah, at the entrance of the Den @(42.5,69.0)'
     it: '**Glyphic Parchment** e **Glyphic Tablet** a Mai''ah, all''ingresso della Den @(42.5,69.0)'
     de: '**Glyphic Parchment** und **Glyphic Tablet** bei Mai''ah abgeben, am Eingang des Den @(42.5,69.0)'
+    fr: '**Glyphic Parchment** et **Glyphic Tablet** à Mai''ah, à l''entrée du Den @(42.5,69.0)'
   - id: du022
     k: T
     class: [hunter]
     en: '**Etched Parchment** and **Etched Tablet** to Jen''shan, outside the Den @(42.8,69.3)'
     it: '**Etched Parchment** e **Etched Tablet** a Jen''shan, fuori dalla Den @(42.8,69.3)'
     de: '**Etched Parchment** und **Etched Tablet** bei Jen''shan abgeben, vor dem Den @(42.8,69.3)'
+    fr: '**Etched Parchment** et **Etched Tablet** à Jen''shan, devant le Den @(42.8,69.3)'
   - id: du023
     k: T
     class: [warrior]
     en: '**Simple Parchment** and **Simple Tablet** to Frang, outside the Den @(42.9,69.4)'
     it: '**Simple Parchment** e **Simple Tablet** a Frang, fuori dalla Den @(42.9,69.4)'
     de: '**Simple Parchment** und **Simple Tablet** bei Frang abgeben, vor dem Den @(42.9,69.4)'
+    fr: '**Simple Parchment** et **Simple Tablet** à Frang, devant le Den @(42.9,69.4)'
   - id: du024
     k: A
     class: [warlock]
     en: '**Vile Familiars** from Ruzan, outside the Den @(42.6,69.0)'
     it: '**Vile Familiars** da Ruzan, fuori dalla Den @(42.6,69.0)'
     de: '**Vile Familiars** von Ruzan, vor dem Den @(42.6,69.0)'
+    fr: '**Vile Familiars** auprès de Ruzan, devant le Den @(42.6,69.0)'
   - id: du025
     k: D
     en: '**Cutting Teeth** and **Wayward Weapons**: 10 Mottled Boars, and the Abandoned Training Weapons on the ground, east of the Den @(44.2,64.8)'
     it: '**Cutting Teeth** e **Wayward Weapons**: 10 Mottled Boar, e le Abandoned Training Weapon a terra, a est della Den @(44.2,64.8)'
     de: '**Cutting Teeth** und **Wayward Weapons**: 10 Mottled Boars, und die Abandoned Training Weapons auf dem Boden, östlich des Den @(44.2,64.8)'
+    fr: '**Cutting Teeth** et **Wayward Weapons** : 10 Mottled Boars, et les Abandoned Training Weapons par terre, à l''est du Den @(44.2,64.8)'
   - id: du026
     k: A
     en: '**Sarkoth** from Hana''zua, on the hill north-west of the Den @(40.6,62.6)'
     it: '**Sarkoth** da Hana''zua, sulla collina a nord-ovest della Den @(40.6,62.6)'
     de: '**Sarkoth** von Hana''zua, auf dem Hügel nordwestlich des Den @(40.6,62.6)'
+    fr: '**Sarkoth** auprès de Hana''zua, sur la colline au nord-ouest du Den @(40.6,62.6)'
   - id: du027
     k: D
     en: '**Sarkoth**: Sarkoth''s Mangled Claw from Sarkoth, a big scorpid south of Hana''zua @(40.5,66.8)'
     it: '**Sarkoth**: Sarkoth''s Mangled Claw da Sarkoth, uno scorpide grosso a sud di Hana''zua @(40.5,66.8)'
     de: '**Sarkoth**: Sarkoth''s Mangled Claw von Sarkoth, einem großen Skorpid südlich von Hana''zua @(40.5,66.8)'
+    fr: '**Sarkoth** : la Sarkoth''s Mangled Claw sur Sarkoth, un gros scorpide au sud de Hana''zua @(40.5,66.8)'
   - id: du028
     k: T
     en: '**Sarkoth** to Hana''zua'
     it: '**Sarkoth** a Hana''zua'
     de: '**Sarkoth** bei Hana''zua abgeben'
+    fr: '**Sarkoth** à Hana''zua'
   - id: du029
     k: A
     en: '**Sarkoth** from Hana''zua: tell Gornek'
     it: '**Sarkoth** da Hana''zua: avvisa Gornek'
     de: '**Sarkoth** von Hana''zua: Sag es Gornek'
+    fr: '**Sarkoth** auprès de Hana''zua : préviens Gornek'
   - id: du030
     k: T
     en: '**Cutting Teeth** and **Sarkoth** to Gornek'
     it: '**Cutting Teeth** e **Sarkoth** a Gornek'
     de: '**Cutting Teeth** und **Sarkoth** bei Gornek abgeben'
+    fr: '**Cutting Teeth** et **Sarkoth** à Gornek'
   - id: du031
     k: A
     en: '**Sting of the Scorpid** from Gornek'
     it: '**Sting of the Scorpid** da Gornek'
     de: '**Sting of the Scorpid** von Gornek'
+    fr: '**Sting of the Scorpid** auprès de Gornek'
   - id: du032
     k: T
     en: '**Wayward Weapons** to Kzan Thornslash, inside the Den @(40.5,68.0)'
     it: '**Wayward Weapons** a Kzan Thornslash, dentro la Den @(40.5,68.0)'
     de: '**Wayward Weapons** bei Kzan Thornslash abgeben, im Den @(40.5,68.0)'
+    fr: '**Wayward Weapons** à Kzan Thornslash, dans le Den @(40.5,68.0)'
   - id: du033
     k: A
     en: '**Galgar''s Cactus Apple Surprise** from Galgar, outside the Den @(42.7,67.2)'
     it: '**Galgar''s Cactus Apple Surprise** da Galgar, fuori dalla Den @(42.7,67.2)'
     de: '**Galgar''s Cactus Apple Surprise** von Galgar, vor dem Den @(42.7,67.2)'
+    fr: '**Galgar''s Cactus Apple Surprise** auprès de Galgar, devant le Den @(42.7,67.2)'
   - id: du034
     k: A
     class: [warrior, hunter, rogue, priest, shaman, mage]
     en: '**Vile Familiars** from Zureetha Fargaze @(42.9,69.2)'
     it: '**Vile Familiars** da Zureetha Fargaze @(42.9,69.2)'
     de: '**Vile Familiars** von Zureetha Fargaze @(42.9,69.2)'
+    fr: '**Vile Familiars** auprès de Zureetha Fargaze @(42.9,69.2)'
   - id: du035
     k: A
     en: '**Lazy Peons** from Foreman Thazz''ril, at level 3 @(44.6,68.7)'
     it: '**Lazy Peons** da Foreman Thazz''ril, al livello 3 @(44.6,68.7)'
     de: '**Lazy Peons** von Foreman Thazz''ril, mit Level 3 @(44.6,68.7)'
+    fr: '**Lazy Peons** auprès de Foreman Thazz''ril, au niveau 3 @(44.6,68.7)'
   - id: du036
     k: D
     en: '**Sting of the Scorpid** and **Galgar''s Cactus Apple Surprise**: 10 Scorpid Worker Tails from the scorpids, and 10 Cactus Apples from the cactuses, going north through the valley @(41.5,62.9)'
     it: '**Sting of the Scorpid** e **Galgar''s Cactus Apple Surprise**: 10 Scorpid Worker Tail dagli scorpidi, e 10 Cactus Apple dai cactus, salendo verso nord nella valle @(41.5,62.9)'
     de: '**Sting of the Scorpid** und **Galgar''s Cactus Apple Surprise**: 10 Scorpid Worker Tails von den Skorpiden und 10 Cactus Apples von den Kakteen, auf dem Weg nach Norden durch das Tal @(41.5,62.9)'
+    fr: '**Sting of the Scorpid** et **Galgar''s Cactus Apple Surprise** : 10 Scorpid Worker Tails sur les scorpides, et 10 Cactus Apples sur les cactus, en remontant la vallée vers le nord @(41.5,62.9)'
   - id: du037
     k: D
     en: '**Lazy Peons**: use the Foreman''s Blackjack on 5 sleeping Lazy Peons, by the lumber piles of the valley @(43.9,57.8)'
     it: '**Lazy Peons**: usa il Foreman''s Blackjack su 5 Lazy Peon addormentati, vicino alle cataste di legna della valle @(43.9,57.8)'
     de: '**Lazy Peons**: Benutze den Foreman''s Blackjack an 5 schlafenden Lazy Peons, bei den Holzstapeln im Tal @(43.9,57.8)'
+    fr: '**Lazy Peons** : utilise le Foreman''s Blackjack sur 5 Lazy Peons endormis, près des tas de bois de la vallée @(43.9,57.8)'
   - id: du038
     k: D
     class: [warrior, hunter, rogue, priest, shaman, mage]
     en: '**Vile Familiars**: 12 Vile Familiars at the north end of the valley @(44.2,55.5)'
     it: '**Vile Familiars**: 12 Vile Familiar in fondo alla valle, a nord @(44.2,55.5)'
     de: '**Vile Familiars**: 12 Vile Familiars am Nordende des Tals @(44.2,55.5)'
+    fr: '**Vile Familiars** : 12 Vile Familiars à l''extrémité nord de la vallée @(44.2,55.5)'
   - id: du039
     k: D
     class: [warlock]
     en: '**Vile Familiars**: 6 Vile Familiar Heads from the Vile Familiars at the north end of the valley @(44.2,55.5)'
     it: '**Vile Familiars**: 6 Vile Familiar Head dai Vile Familiar in fondo alla valle, a nord @(44.2,55.5)'
     de: '**Vile Familiars**: 6 Vile Familiar Heads von den Vile Familiars am Nordende des Tals @(44.2,55.5)'
+    fr: '**Vile Familiars** : 6 Vile Familiar Heads sur les Vile Familiars à l''extrémité nord de la vallée @(44.2,55.5)'
   - id: du040
     k: T
     en: '**Sting of the Scorpid** to Gornek'
     it: '**Sting of the Scorpid** a Gornek'
     de: '**Sting of the Scorpid** bei Gornek abgeben'
+    fr: '**Sting of the Scorpid** à Gornek'
   - id: du041
     k: T
     en: '**Galgar''s Cactus Apple Surprise** to Galgar'
     it: '**Galgar''s Cactus Apple Surprise** a Galgar'
     de: '**Galgar''s Cactus Apple Surprise** bei Galgar abgeben'
+    fr: '**Galgar''s Cactus Apple Surprise** à Galgar'
   - id: du042
     k: T
     class: [warlock]
     en: '**Vile Familiars** to Ruzan'
     it: '**Vile Familiars** a Ruzan'
     de: '**Vile Familiars** bei Ruzan abgeben'
+    fr: '**Vile Familiars** à Ruzan'
   - id: du043
     k: A
     class: [warlock]
     en: '**Vile Familiars** from Ruzan: talk to Zureetha Fargaze'
     it: '**Vile Familiars** da Ruzan: parla con Zureetha Fargaze'
     de: '**Vile Familiars** von Ruzan: Sprich mit Zureetha Fargaze'
+    fr: '**Vile Familiars** auprès de Ruzan : parle à Zureetha Fargaze'
   - id: du044
     k: T
     class: [warrior, hunter, rogue, priest, shaman, mage]
     en: '**Vile Familiars** to Zureetha Fargaze'
     it: '**Vile Familiars** a Zureetha Fargaze'
     de: '**Vile Familiars** bei Zureetha Fargaze abgeben'
+    fr: '**Vile Familiars** à Zureetha Fargaze'
   - id: du207
     k: T
     class: [warlock]
     en: '**Vile Familiars** to Zureetha Fargaze'
     it: '**Vile Familiars** a Zureetha Fargaze'
     de: '**Vile Familiars** bei Zureetha Fargaze abgeben'
+    fr: '**Vile Familiars** à Zureetha Fargaze'
   - id: du045
     k: A
     en: '**Burning Blade Medallion** from Zureetha Fargaze'
     it: '**Burning Blade Medallion** da Zureetha Fargaze'
     de: '**Burning Blade Medallion** von Zureetha Fargaze'
+    fr: '**Burning Blade Medallion** auprès de Zureetha Fargaze'
   - id: du046
     k: T
     en: '**Lazy Peons** to Foreman Thazz''ril'
     it: '**Lazy Peons** a Foreman Thazz''ril'
     de: '**Lazy Peons** bei Foreman Thazz''ril abgeben'
+    fr: '**Lazy Peons** à Foreman Thazz''ril'
   - id: du047
     k: A
     en: '**Thazz''ril''s Pick** from Foreman Thazz''ril'
     it: '**Thazz''ril''s Pick** da Foreman Thazz''ril'
     de: '**Thazz''ril''s Pick** von Foreman Thazz''ril'
+    fr: '**Thazz''ril''s Pick** auprès de Foreman Thazz''ril'
   - id: du048
     k: TR
     en: your level 4 spells at your class trainer, around the Den
     it: gli spell del livello 4 dal trainer della tua classe, intorno alla Den
     de: 'deine Zauber von Level 4 bei deinem Lehrer, rund um den Den'
+    fr: 'tes sorts de niveau 4 auprès de ton maître de classe, autour du Den'
   - id: du049
     k: A
     class: [shaman]
     en: '**Call of Earth** from Canaga Earthcaller, outside the Den @(42.4,69.2)'
     it: '**Call of Earth** da Canaga Earthcaller, fuori dalla Den @(42.4,69.2)'
     de: '**Call of Earth** von Canaga Earthcaller, vor dem Den @(42.4,69.2)'
+    fr: '**Call of Earth** auprès de Canaga Earthcaller, devant le Den @(42.4,69.2)'
   - id: du050
     k: G
     en: the Burning Blade Coven, the cave at the north end of the valley @(43.7,53.8)
     it: la Burning Blade Coven, la grotta in fondo alla valle, a nord @(43.7,53.8)
     de: 'der Burning Blade Coven, die Höhle am Nordende des Tals @(43.7,53.8)'
+    fr: 'le Burning Blade Coven, la grotte à l''extrémité nord de la vallée @(43.7,53.8)'
   - id: du051
     k: D
     en: '**Thazz''ril''s Pick**: the pick lies on the ground inside the cave @(43.7,53.8)'
     it: '**Thazz''ril''s Pick**: il piccone è a terra dentro la grotta @(43.7,53.8)'
     de: '**Thazz''ril''s Pick**: Die Spitzhacke liegt in der Höhle auf dem Boden @(43.7,53.8)'
+    fr: '**Thazz''ril''s Pick** : le pic est par terre dans la grotte @(43.7,53.8)'
   - id: du052
     k: D
     en: '**Burning Blade Medallion**: the medallion from Yarrog Baneshadow, at the back of the cave @(42.7,53.0)'
     it: '**Burning Blade Medallion**: il medaglione da Yarrog Baneshadow, in fondo alla grotta @(42.7,53.0)'
     de: '**Burning Blade Medallion**: das Medaillon von Yarrog Baneshadow, hinten in der Höhle @(42.7,53.0)'
+    fr: '**Burning Blade Medallion** : le médaillon sur Yarrog Baneshadow, au fond de la grotte @(42.7,53.0)'
   - k: N
     en: Yarrog is level 5 and casts Shadow Bolt. Clear the Vile Familiars around him first and pull him with full health and mana.
     it: Yarrog è di livello 5 e lancia Shadow Bolt. Prima pulisci i Vile Familiar intorno a lui e tiralo con vita e mana pieni.
     de: 'Yarrog ist Level 5 und wirkt Shadow Bolt. Räum zuerst die Vile Familiars um ihn und zieh ihn mit voller Gesundheit und vollem Mana.'
+    fr: 'Yarrog est niveau 5 et lance Shadow Bolt. Nettoie d''abord les Vile Familiars autour de lui et pull-le avec toute ta vie et ton mana.'
   - id: du053
     k: D
     class: [shaman]
     en: '**Call of Earth**: 2 Felstalker Hooves from the Felstalkers in and around the cave @(44.2,54.0)'
     it: '**Call of Earth**: 2 Felstalker Hoof dai Felstalker dentro e intorno alla grotta @(44.2,54.0)'
     de: '**Call of Earth**: 2 Felstalker Hooves von den Felstalkers in und um die Höhle @(44.2,54.0)'
+    fr: '**Call of Earth** : 2 Felstalker Hooves sur les Felstalkers dans et autour de la grotte @(44.2,54.0)'
   - id: du054
     k: H
     en: hearth to the Valley of Trials
     it: hearth alla Valley of Trials
     de: 'Ruhestein zum Valley of Trials'
+    fr: 'utilise ta pierre de foyer pour la Valley of Trials'
   - id: du055
     k: T
     en: '**Burning Blade Medallion** to Zureetha Fargaze'
     it: '**Burning Blade Medallion** a Zureetha Fargaze'
     de: '**Burning Blade Medallion** bei Zureetha Fargaze abgeben'
+    fr: '**Burning Blade Medallion** à Zureetha Fargaze'
   - id: du056
     k: A
     en: '**Report to Sen''jin Village** from Zureetha Fargaze'
     it: '**Report to Sen''jin Village** da Zureetha Fargaze'
     de: '**Report to Sen''jin Village** von Zureetha Fargaze'
+    fr: '**Report to Sen''jin Village** auprès de Zureetha Fargaze'
   - id: du057
     k: A
     en: '**The Adventurer**: click the Lost Journal on the barrel beside Zureetha @(42.8,69.1)'
     it: '**The Adventurer**: clicca il Lost Journal sul barile accanto a Zureetha @(42.8,69.1)'
     de: '**The Adventurer**: Klick das Lost Journal auf dem Fass neben Zureetha an @(42.8,69.1)'
+    fr: '**The Adventurer** : clique sur le Lost Journal sur le tonneau à côté de Zureetha @(42.8,69.1)'
   - id: du058
     k: T
     en: '**Thazz''ril''s Pick** to Foreman Thazz''ril'
     it: '**Thazz''ril''s Pick** a Foreman Thazz''ril'
     de: '**Thazz''ril''s Pick** bei Foreman Thazz''ril abgeben'
+    fr: '**Thazz''ril''s Pick** à Foreman Thazz''ril'
   - id: du059
     k: A
     class: [priest]
     en: '**In Favor of Spirituality** from Ken''jai, at level 5'
     it: '**In Favor of Spirituality** da Ken''jai, al livello 5'
     de: '**In Favor of Spirituality** von Ken''jai, mit Level 5'
+    fr: '**In Favor of Spirituality** auprès de Ken''jai, au niveau 5'
   - id: du060
     k: TR
     en: your level 4 and 5 spells at your class trainer, if you skipped them
     it: gli spell dei livelli 4 e 5 dal trainer della tua classe, se li hai saltati
     de: 'deine Zauber von Level 4 und 5 bei deinem Lehrer, wenn du sie ausgelassen hast'
+    fr: 'tes sorts de niveau 4 et 5 auprès de ton maître de classe, si tu les as ignorés'
   - id: du061
     k: T
     class: [shaman]
     en: '**Call of Earth** to Canaga Earthcaller'
     it: '**Call of Earth** a Canaga Earthcaller'
     de: '**Call of Earth** bei Canaga Earthcaller abgeben'
+    fr: '**Call of Earth** à Canaga Earthcaller'
   - id: du062
     k: A
     class: [shaman]
     en: '**Call of Earth** from Canaga Earthcaller: drink the Earth Sapta at Spirit Rock'
     it: '**Call of Earth** da Canaga Earthcaller: bevi la Earth Sapta a Spirit Rock'
     de: '**Call of Earth** von Canaga Earthcaller: Trink den Earth Sapta am Spirit Rock'
+    fr: '**Call of Earth** auprès de Canaga Earthcaller : bois l''Earth Sapta au Spirit Rock'
   - id: du063
     k: D
     class: [shaman]
     en: '**Call of Earth**: leave the valley to the south and drink the Earth Sapta at Spirit Rock, by the Minor Manifestation of Earth @(44.0,76.2)'
     it: '**Call of Earth**: esci dalla valle verso sud e bevi la Earth Sapta a Spirit Rock, vicino alla Minor Manifestation of Earth @(44.0,76.2)'
     de: '**Call of Earth**: Verlass das Tal nach Süden und trink den Earth Sapta am Spirit Rock, bei der Minor Manifestation of Earth @(44.0,76.2)'
+    fr: '**Call of Earth** : quitte la vallée par le sud et bois l''Earth Sapta au Spirit Rock, près de la Minor Manifestation of Earth @(44.0,76.2)'
   - id: du064
     k: T
     class: [shaman]
     en: '**Call of Earth** to the Minor Manifestation of Earth'
     it: '**Call of Earth** alla Minor Manifestation of Earth'
     de: '**Call of Earth** bei der Minor Manifestation of Earth abgeben'
+    fr: '**Call of Earth** à la Minor Manifestation of Earth'
   - id: du065
     k: A
     class: [shaman]
     en: '**Call of Earth** from the Minor Manifestation of Earth: back to Canaga'
     it: '**Call of Earth** dalla Minor Manifestation of Earth: torna da Canaga'
     de: '**Call of Earth** von der Minor Manifestation of Earth: zurück zu Canaga'
+    fr: '**Call of Earth** auprès de la Minor Manifestation of Earth : retourne voir Canaga'
   - id: du066
     k: T
     class: [shaman]
     en: '**Call of Earth** to Canaga Earthcaller. You learn Stoneskin Totem.'
     it: '**Call of Earth** a Canaga Earthcaller. Impari Stoneskin Totem.'
     de: '**Call of Earth** bei Canaga Earthcaller abgeben. Du lernst Stoneskin Totem.'
-- title: {en: 2 · Sen'jin Village and Razor Hill (5–7), it: 2 · Sen'jin Village e Razor Hill (5–7), de: '2 · Sen''jin Village und Razor Hill (5–7)'}
+    fr: '**Call of Earth** à Canaga Earthcaller. Tu apprends Stoneskin Totem.'
+- title: {en: 2 · Sen'jin Village and Razor Hill (5–7), it: 2 · Sen'jin Village e Razor Hill (5–7), de: '2 · Sen''jin Village und Razor Hill (5–7)', fr: '2 · Sen''jin Village et Razor Hill (5–7)'}
   steps:
   - id: du067
     k: A
     en: '**A Peon''s Burden** from Ukor, on the road east of the valley @(52.1,68.3)'
     it: '**A Peon''s Burden** da Ukor, sulla strada a est della valle @(52.1,68.3)'
     de: '**A Peon''s Burden** von Ukor, an der Straße östlich des Tals @(52.1,68.3)'
+    fr: '**A Peon''s Burden** auprès d''Ukor, sur la route à l''est de la vallée @(52.1,68.3)'
   - id: du068
     k: G
     en: Sen'jin Village, south-east along the road @(55.9,74.4)
     it: Sen'jin Village, a sud-est lungo la strada @(55.9,74.4)
     de: 'Sen''jin Village, südöstlich die Straße entlang @(55.9,74.4)'
+    fr: 'Sen''jin Village, vers le sud-est par la route @(55.9,74.4)'
   - id: du069
     k: A
     en: '**Thwarting Kolkar Aggression** from Lar Prowltusk, on the hill west of the village @(54.4,74.3)'
     it: '**Thwarting Kolkar Aggression** da Lar Prowltusk, sulla collina a ovest del villaggio @(54.4,74.3)'
     de: '**Thwarting Kolkar Aggression** von Lar Prowltusk, auf dem Hügel westlich des Dorfes @(54.4,74.3)'
+    fr: '**Thwarting Kolkar Aggression** auprès de Lar Prowltusk, sur la colline à l''ouest du village @(54.4,74.3)'
   - id: du070
     k: A
     en: '**Bloodtalon Matriarch** from Xar''Ti @(55.3,75.5)'
     it: '**Bloodtalon Matriarch** da Xar''Ti @(55.3,75.5)'
     de: '**Bloodtalon Matriarch** von Xar''Ti @(55.3,75.5)'
+    fr: '**Bloodtalon Matriarch** auprès de Xar''Ti @(55.3,75.5)'
   - id: du071
     k: A
     en: '**Practical Prey** and **Legging It** from Vel''rin Fang, in the hut north of Master Gadrin @(56.0,73.9)'
     it: '**Practical Prey** e **Legging It** da Vel''rin Fang, nella capanna a nord di Master Gadrin @(56.0,73.9)'
     de: '**Practical Prey** und **Legging It** von Vel''rin Fang, in der Hütte nördlich von Master Gadrin @(56.0,73.9)'
+    fr: '**Practical Prey** et **Legging It** auprès de Vel''rin Fang, dans la hutte au nord de Master Gadrin @(56.0,73.9)'
   - id: du072
     k: A
     en: '**A Solvent Spirit** and **Forgotten Loa Idols** from Master Vornal @(55.9,74.4)'
     it: '**A Solvent Spirit** e **Forgotten Loa Idols** da Master Vornal @(55.9,74.4)'
     de: '**A Solvent Spirit** und **Forgotten Loa Idols** von Master Vornal @(55.9,74.4)'
+    fr: '**A Solvent Spirit** et **Forgotten Loa Idols** auprès de Master Vornal @(55.9,74.4)'
   - id: du073
     k: T
     en: '**Report to Sen''jin Village** to Master Gadrin @(56.0,74.7)'
     it: '**Report to Sen''jin Village** a Master Gadrin @(56.0,74.7)'
     de: '**Report to Sen''jin Village** bei Master Gadrin abgeben @(56.0,74.7)'
+    fr: '**Report to Sen''jin Village** à Master Gadrin @(56.0,74.7)'
   - id: du074
     k: A
     en: '**Report to Orgnil**, **Minshina''s Skull** and **Zalazane** from Master Gadrin'
     it: '**Report to Orgnil**, **Minshina''s Skull** e **Zalazane** da Master Gadrin'
     de: '**Report to Orgnil**, **Minshina''s Skull** und **Zalazane** von Master Gadrin'
+    fr: '**Report to Orgnil**, **Minshina''s Skull** et **Zalazane** auprès de Master Gadrin'
   - k: N
     en: These quests are for later, at level 8 and 9, when you come back south. For now head north to Razor Hill.
     it: Queste quest sono per dopo, ai livelli 8 e 9, quando torni a sud. Per ora vai a nord, verso Razor Hill.
     de: 'Diese Quests sind für später, mit Level 8 und 9, wenn du nach Süden zurückkommst. Geh jetzt nach Norden zum Razor Hill.'
+    fr: 'Ces quêtes sont pour plus tard, aux niveaux 8 et 9, quand tu reviens vers le sud. Pour l''instant va vers le nord jusqu''à Razor Hill.'
   - id: du075
     k: D
     en: '**Legging It**: 6 Ridgeshade Creepers and 6 Ridgeshade Lurkers, the spiders in the ridges along the road north @(51.8,57.0)'
     it: '**Legging It**: 6 Ridgeshade Creeper e 6 Ridgeshade Lurker, i ragni sulle alture lungo la strada verso nord @(51.8,57.0)'
     de: '**Legging It**: 6 Ridgeshade Creepers und 6 Ridgeshade Lurkers, die Spinnen in den Bergrücken an der Straße nach Norden @(51.8,57.0)'
+    fr: '**Legging It** : 6 Ridgeshade Creepers et 6 Ridgeshade Lurkers, les araignées dans les crêtes le long de la route vers le nord @(51.8,57.0)'
   - id: du076
     k: S
     en: '**Ukor''s Lost Pack**: Ukorsbane, a level 8 elite spider in the same ridges, drops the pack. Take it only with a group.'
     it: '**Ukor''s Lost Pack**: Ukorsbane, un ragno elite di livello 8 sulle stesse alture, droppa lo zaino. Prendila solo in gruppo.'
     de: '**Ukor''s Lost Pack**: Ukorsbane, eine Elite-Spinne auf Level 8 in denselben Bergrücken, droppt das Pack. Nimm sie nur mit einer Gruppe.'
+    fr: '**Ukor''s Lost Pack** : Ukorsbane, une araignée élite de niveau 8 dans les mêmes crêtes, lâche le sac. Ne la prends qu''avec un groupe.'
   - id: du077
     k: T
     en: '**The Adventurer** to Brakk, at his camp south of Razor Hill @(52.0,47.3)'
     it: '**The Adventurer** a Brakk, al suo accampamento a sud di Razor Hill @(52.0,47.3)'
     de: '**The Adventurer** bei Brakk abgeben, in seinem Lager südlich von Razor Hill @(52.0,47.3)'
+    fr: '**The Adventurer** à Brakk, à son camp au sud de Razor Hill @(52.0,47.3)'
   - id: du078
     k: A
     en: '**The Great Outdoors** from Brakk'
     it: '**The Great Outdoors** da Brakk'
     de: '**The Great Outdoors** von Brakk'
+    fr: '**The Great Outdoors** auprès de Brakk'
   - id: du079
     k: D
     en: '**The Great Outdoors**: sit by Brakk''s Basic Campfire until you get Boosted Rest'
     it: '**The Great Outdoors**: siediti accanto al Basic Campfire di Brakk finché non ricevi Boosted Rest'
     de: '**The Great Outdoors**: Sitz an Brakk''s Basic Campfire, bis du Boosted Rest bekommst'
+    fr: '**The Great Outdoors** : assieds-toi près du Brakk''s Basic Campfire jusqu''à avoir Boosted Rest'
   - k: N
     en: If the quest doesn't complete, abandon it, take it again and sit down again.
     it: Se la quest non si completa, abbandonala, riprendila e siediti di nuovo.
     de: 'Wenn die Quest sich nicht abschließt, brich sie ab, nimm sie noch einmal an und setz dich wieder hin.'
+    fr: 'Si la quête ne se termine pas, abandonne-la, reprends-la et rassieds-toi.'
   - id: du080
     k: T
     en: '**The Great Outdoors** to Brakk'
     it: '**The Great Outdoors** a Brakk'
     de: '**The Great Outdoors** bei Brakk abgeben'
+    fr: '**The Great Outdoors** à Brakk'
   - id: du081
     k: A
     en: '**Camping 101: Cooking** from Brakk'
     it: '**Camping 101: Cooking** da Brakk'
     de: '**Camping 101: Cooking** von Brakk'
+    fr: '**Camping 101: Cooking** auprès de Brakk'
   - id: du082
     k: T
     en: '**A Peon''s Burden** to Innkeeper Grosk, in the Razor Hill inn @(51.5,41.6)'
     it: '**A Peon''s Burden** a Innkeeper Grosk, nella locanda di Razor Hill @(51.5,41.6)'
     de: '**A Peon''s Burden** bei Innkeeper Grosk abgeben, im Gasthaus von Razor Hill @(51.5,41.6)'
+    fr: '**A Peon''s Burden** à Innkeeper Grosk, dans l''auberge de Razor Hill @(51.5,41.6)'
   - id: du083
     k: H
     en: set your hearthstone with Innkeeper Grosk
     it: imposta l'hearthstone da Innkeeper Grosk
     de: 'setz deinen Ruhestein bei Innkeeper Grosk'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Grosk'
   - id: du084
     k: T
     en: '**Legging It** to Gar''Thok, inside the bunker @(52.0,43.5)'
     it: '**Legging It** a Gar''Thok, dentro il bunker @(52.0,43.5)'
     de: '**Legging It** bei Gar''Thok abgeben, im Bunker @(52.0,43.5)'
+    fr: '**Legging It** à Gar''Thok, dans le bunker @(52.0,43.5)'
   - id: du085
     k: A
     en: '**Vanquish the Betrayers** from Gar''Thok'
     it: '**Vanquish the Betrayers** da Gar''Thok'
     de: '**Vanquish the Betrayers** von Gar''Thok'
+    fr: '**Vanquish the Betrayers** auprès de Gar''Thok'
   - id: du086
     k: T
     en: '**Report to Orgnil** to Orgnil Soulscar, beside the bunker @(52.2,43.1)'
     it: '**Report to Orgnil** a Orgnil Soulscar, accanto al bunker @(52.2,43.1)'
     de: '**Report to Orgnil** bei Orgnil Soulscar abgeben, neben dem Bunker @(52.2,43.1)'
+    fr: '**Report to Orgnil** à Orgnil Soulscar, à côté du bunker @(52.2,43.1)'
   - id: du087
     k: T
     en: '**Camping 101: Cooking** to Cook Torka @(51.1,42.5)'
     it: '**Camping 101: Cooking** a Cook Torka @(51.1,42.5)'
     de: '**Camping 101: Cooking** bei Cook Torka abgeben @(51.1,42.5)'
+    fr: '**Camping 101: Cooking** à Cook Torka @(51.1,42.5)'
   - id: du088
     k: A
     en: '**This Fruit Could Bite Back** from Cook Torka'
     it: '**This Fruit Could Bite Back** da Cook Torka'
     de: '**This Fruit Could Bite Back** von Cook Torka'
+    fr: '**This Fruit Could Bite Back** auprès de Cook Torka'
   - id: du089
     k: A
     en: '**For Honor** from Turroc @(54.0,42.6)'
     it: '**For Honor** da Turroc @(54.0,42.6)'
     de: '**For Honor** von Turroc @(54.0,42.6)'
+    fr: '**For Honor** auprès de Turroc @(54.0,42.6)'
   - id: du090
     k: A
     en: '**Carry Your Weight** from Furl Scornbrow, at the top of the watchtower @(49.9,40.4)'
     it: '**Carry Your Weight** da Furl Scornbrow, in cima alla torre di guardia @(49.9,40.4)'
     de: '**Carry Your Weight** von Furl Scornbrow, oben im Wachturm @(49.9,40.4)'
+    fr: '**Carry Your Weight** auprès de Furl Scornbrow, en haut de la tour de guet @(49.9,40.4)'
   - id: du091
     k: T
     class: [priest]
     en: '**In Favor of Spirituality** to Tai''jin @(54.3,42.9)'
     it: '**In Favor of Spirituality** a Tai''jin @(54.3,42.9)'
     de: '**In Favor of Spirituality** bei Tai''jin abgeben @(54.3,42.9)'
+    fr: '**In Favor of Spirituality** à Tai''jin @(54.3,42.9)'
   - id: du092
     k: A
     class: [priest]
     en: '**Garments of Spirituality** from Tai''jin'
     it: '**Garments of Spirituality** da Tai''jin'
     de: '**Garments of Spirituality** von Tai''jin'
+    fr: '**Garments of Spirituality** auprès de Tai''jin'
   - id: du093
     k: D
     class: [priest]
     en: '**Garments of Spirituality**: heal Grunt Kor''ja with Lesser Heal (Rank 2), then give her Power Word: Fortitude @(53.1,46.5)'
     it: '**Garments of Spirituality**: cura Grunt Kor''ja con Lesser Heal (Rank 2), poi dalle Power Word: Fortitude @(53.1,46.5)'
     de: '**Garments of Spirituality**: Heil Grunt Kor''ja mit Lesser Heal (Rank 2), dann gib ihr Power Word: Fortitude @(53.1,46.5)'
+    fr: '**Garments of Spirituality** : soigne Grunt Kor''ja avec Lesser Heal (Rank 2), puis donne-lui Power Word: Fortitude @(53.1,46.5)'
   - id: du094
     k: T
     class: [priest]
     en: '**Garments of Spirituality** to Tai''jin'
     it: '**Garments of Spirituality** a Tai''jin'
     de: '**Garments of Spirituality** bei Tai''jin abgeben'
+    fr: '**Garments of Spirituality** à Tai''jin'
   - id: du095
     k: TR
     en: 'your level 6 spells: the Razor Hill trainers stand around the bunker'
     it: 'gli spell del livello 6: i trainer di Razor Hill sono intorno al bunker'
     de: 'deine Zauber von Level 6: Die Lehrer von Razor Hill stehen rund um den Bunker'
-- title: {en: 3 · Tiragarde Keep (7–8), it: 3 · Tiragarde Keep (7–8), de: '3 · Tiragarde Keep (7–8)'}
+    fr: 'tes sorts de niveau 6 : les maîtres de Razor Hill se tiennent autour du bunker'
+- title: {en: 3 · Tiragarde Keep (7–8), it: 3 · Tiragarde Keep (7–8), de: '3 · Tiragarde Keep (7–8)', fr: '3 · Tiragarde Keep (7–8)'}
   steps:
   - id: du096
     k: G
     en: Tiragarde Keep, the human fort south-east of Razor Hill @(57.4,56.4)
     it: Tiragarde Keep, il forte umano a sud-est di Razor Hill @(57.4,56.4)
     de: 'Tiragarde Keep, das Menschenfort südöstlich von Razor Hill @(57.4,56.4)'
+    fr: 'Tiragarde Keep, le fort humain au sud-est de Razor Hill @(57.4,56.4)'
   - id: du097
     k: D
     en: '**For Honor**: the Raider''s Shield by the watchtower north of the keep @(56.5,53.0), the Raider''s Battleaxe in the middle of the keep @(57.4,56.4) and the Raider''s Bow on its south-west side @(59.4,56.4)'
     it: '**For Honor**: il Raider''s Shield vicino alla torre di guardia a nord del forte @(56.5,53.0), il Raider''s Battleaxe al centro del forte @(57.4,56.4) e il Raider''s Bow sul lato sud-ovest @(59.4,56.4)'
     de: '**For Honor**: der Raider''s Shield beim Wachturm nördlich der Festung @(56.5,53.0), die Raider''s Battleaxe mitten in der Festung @(57.4,56.4) und der Raider''s Bow an ihrer Südwestseite @(59.4,56.4)'
+    fr: '**For Honor** : le Raider''s Shield près de la tour de guet au nord du fort @(56.5,53.0), la Raider''s Battleaxe au milieu du fort @(57.4,56.4) et le Raider''s Bow sur son côté sud-ouest @(59.4,56.4)'
   - id: du098
     k: D
     en: '**Vanquish the Betrayers** and **Carry Your Weight**: 10 Kul Tiras Sailors and 8 Kul Tiras Marines, and 8 Canvas Scraps from them @(59.4,56.7)'
     it: '**Vanquish the Betrayers** e **Carry Your Weight**: 10 Kul Tiras Sailor e 8 Kul Tiras Marine, e 8 Canvas Scraps da loro @(59.4,56.7)'
     de: '**Vanquish the Betrayers** und **Carry Your Weight**: 10 Kul Tiras Sailors und 8 Kul Tiras Marines, und 8 Canvas Scraps von ihnen @(59.4,56.7)'
+    fr: '**Vanquish the Betrayers** et **Carry Your Weight** : 10 Kul Tiras Sailors et 8 Kul Tiras Marines, et 8 Canvas Scraps sur eux @(59.4,56.7)'
   - id: du099
     k: D
     en: '**Vanquish the Betrayers**: kill **Lieutenant Benedict** upstairs in the keep @(59.7,58.3)'
     it: '**Vanquish the Betrayers**: uccidi **Lieutenant Benedict** al piano di sopra del forte @(59.7,58.3)'
     de: '**Vanquish the Betrayers**: Töte **Lieutenant Benedict** oben in der Festung @(59.7,58.3)'
+    fr: '**Vanquish the Betrayers** : tue **Lieutenant Benedict** à l''étage du fort @(59.7,58.3)'
   - id: du100
     k: A
     en: '**The Admiral''s Orders**: open Benedict''s Chest, one floor up, with his key and right-click the Aged Envelope inside @(59.3,57.6)'
     it: '**The Admiral''s Orders**: apri il Benedict''s Chest, un piano più su, con la sua chiave e clicca col destro l''Aged Envelope che c''è dentro @(59.3,57.6)'
     de: '**The Admiral''s Orders**: Öffne Benedict''s Chest, ein Stockwerk höher, mit seinem Schlüssel und klick den Aged Envelope darin mit Rechtsklick an @(59.3,57.6)'
+    fr: '**The Admiral''s Orders** : ouvre le Benedict''s Chest, un étage plus haut, avec sa clé et fais un clic droit sur l''Aged Envelope à l''intérieur @(59.3,57.6)'
   - k: N
     en: Watch Commander Zalaphil, a level 9 rare, can walk the keep. Leave him if he comes with friends.
     it: Nel forte può girare Watch Commander Zalaphil, un rare di livello 9. Lascialo stare se arriva con altri.
     de: 'Watch Commander Zalaphil, ein Seltener auf Level 9, kann durch die Festung laufen. Lass ihn, wenn er mit Freunden kommt.'
+    fr: 'Watch Commander Zalaphil, un rare de niveau 9, peut marcher dans le fort. Laisse-le s''il vient avec des amis.'
   - id: du101
     k: T
     en: '**Vanquish the Betrayers** and **The Admiral''s Orders** to Gar''Thok, back in Razor Hill'
     it: '**Vanquish the Betrayers** e **The Admiral''s Orders** a Gar''Thok, di nuovo a Razor Hill'
     de: '**Vanquish the Betrayers** und **The Admiral''s Orders** bei Gar''Thok abgeben, zurück in Razor Hill'
+    fr: '**Vanquish the Betrayers** et **The Admiral''s Orders** à Gar''Thok, de retour à Razor Hill'
   - id: du102
     k: A
     en: '**The Admiral''s Orders**, **From The Wreckage....** and **Encroachment** from Gar''Thok'
     it: '**The Admiral''s Orders**, **From The Wreckage....** e **Encroachment** da Gar''Thok'
     de: '**The Admiral''s Orders**, **From The Wreckage....** und **Encroachment** von Gar''Thok'
+    fr: '**The Admiral''s Orders**, **From The Wreckage....** et **Encroachment** auprès de Gar''Thok'
   - k: N
     en: Keep the second Admiral's Orders for your first visit to Orgrimmar, at level 11.
     it: Tieni la seconda Admiral's Orders per la prima visita a Orgrimmar, al livello 11.
     de: 'Heb die zweite Admiral''s Orders für deinen ersten Besuch in Orgrimmar auf, mit Level 11.'
+    fr: 'Garde le deuxième Admiral''s Orders pour ta première visite à Orgrimmar, au niveau 11.'
   - id: du103
     k: T
     en: '**For Honor** to Turroc'
     it: '**For Honor** a Turroc'
     de: '**For Honor** bei Turroc abgeben'
+    fr: '**For Honor** à Turroc'
   - id: du104
     k: T
     en: '**Carry Your Weight** to Furl Scornbrow'
     it: '**Carry Your Weight** a Furl Scornbrow'
     de: '**Carry Your Weight** bei Furl Scornbrow abgeben'
+    fr: '**Carry Your Weight** à Furl Scornbrow'
   - id: du105
     k: A
     en: '**Break a Few Eggs** from Cook Torka'
     it: '**Break a Few Eggs** da Cook Torka'
     de: '**Break a Few Eggs** von Cook Torka'
+    fr: '**Break a Few Eggs** auprès de Cook Torka'
   - id: du106
     k: A
     en: '**A Missing Hand** and **Dark Storms** from Orgnil Soulscar, at level 8'
     it: '**A Missing Hand** e **Dark Storms** da Orgnil Soulscar, al livello 8'
     de: '**A Missing Hand** und **Dark Storms** von Orgnil Soulscar, mit Level 8'
+    fr: '**A Missing Hand** et **Dark Storms** auprès d''Orgnil Soulscar, au niveau 8'
   - id: du107
     k: TR
     en: your level 8 spells
     it: gli spell del livello 8
     de: 'deine Zauber von Level 8'
-- title: {en: 4 · The coast and the Echo Isles (8–10), it: 4 · La costa e le Echo Isles (8–10), de: '4 · Die Küste und die Echo Isles (8–10)'}
+    fr: 'tes sorts de niveau 8'
+- title: {en: 4 · The coast and the Echo Isles (8–10), it: 4 · La costa e le Echo Isles (8–10), de: '4 · Die Küste und die Echo Isles (8–10)', fr: '4 · La côte et les Echo Isles (8–10)'}
   steps:
   - id: du108
     k: T
     en: '**A Missing Hand** to Heglan Shadeeye, north of Tiragarde Keep @(58.6,45.6)'
     it: '**A Missing Hand** a Heglan Shadeeye, a nord di Tiragarde Keep @(58.6,45.6)'
     de: '**A Missing Hand** bei Heglan Shadeeye abgeben, nördlich von Tiragarde Keep @(58.6,45.6)'
+    fr: '**A Missing Hand** à Heglan Shadeeye, au nord de Tiragarde Keep @(58.6,45.6)'
   - id: du109
     k: A
     en: '**Threat from Below** from Heglan Shadeeye'
     it: '**Threat from Below** da Heglan Shadeeye'
     de: '**Threat from Below** von Heglan Shadeeye'
+    fr: '**Threat from Below** auprès de Heglan Shadeeye'
   - id: du110
     k: D
     en: '**Threat from Below**: the Abandoned Dagger @(58.9,44.4), the Weapon Piece @(60.1,44.8) and the Strange Debris @(60.1,42.5), on the shore around Heglan'
     it: '**Threat from Below**: l''Abandoned Dagger @(58.9,44.4), il Weapon Piece @(60.1,44.8) e lo Strange Debris @(60.1,42.5), sulla riva intorno a Heglan'
     de: '**Threat from Below**: das Abandoned Dagger @(58.9,44.4), das Weapon Piece @(60.1,44.8) und das Strange Debris @(60.1,42.5), am Ufer rund um Heglan'
+    fr: '**Threat from Below** : la Abandoned Dagger @(58.9,44.4), la Weapon Piece @(60.1,44.8) et les Strange Debris @(60.1,42.5), sur le rivage autour de Heglan'
   - id: du111
     k: D
     en: '**From The Wreckage....**: 3 Gnomish Tools from the Gnomish Toolboxes in and around the wrecks off the coast, going south @(62.4,53.5)'
     it: '**From The Wreckage....**: 3 Gnomish Tools dai Gnomish Toolbox dentro e intorno ai relitti al largo, scendendo verso sud @(62.4,53.5)'
     de: '**From The Wreckage....**: 3 Gnomish Tools aus den Gnomish Toolboxes in und um die Wracks vor der Küste, auf dem Weg nach Süden @(62.4,53.5)'
+    fr: '**From The Wreckage....** : 3 Gnomish Tools dans les Gnomish Toolboxes dans et autour des épaves au large de la côte, en allant vers le sud @(62.4,53.5)'
   - id: du112
     k: D
     en: '**Bloodtalon Matriarch**: her eggs from the Bloodtalon Matriarch (9), on the small isle off the coast: swim over @(68.8,71.8)'
     it: '**Bloodtalon Matriarch**: le uova dalla Bloodtalon Matriarch (9), sull''isolotto al largo: raggiungilo a nuoto @(68.8,71.8)'
     de: '**Bloodtalon Matriarch**: ihre Eier von der Bloodtalon Matriarch (9), auf der kleinen Insel vor der Küste: Schwimm hinüber @(68.8,71.8)'
+    fr: '**Bloodtalon Matriarch** : ses œufs sur la Bloodtalon Matriarch (9), sur le petit îlot au large de la côte : nage jusque là @(68.8,71.8)'
   - k: N
     en: Shal'ma, a level 9 tiger, can be next to her. Pull them one at a time.
     it: Accanto a lei può esserci Shal'ma, una tigre di livello 9. Tirali uno alla volta.
     de: 'Shal''ma, ein Tiger auf Level 9, kann neben ihr stehen. Zieh sie einzeln.'
+    fr: 'Shal''ma, un tigre de niveau 9, peut être à côté d''elle. Pull-les un par un.'
   - id: du113
     k: D
     en: '**Break a Few Eggs**: 3 Taillasher Eggs along the south coast. A Bloodtalon Taillasher stands by most of them: kill it before you loot @(64.9,78.8)'
     it: '**Break a Few Eggs**: 3 Taillasher Egg lungo la costa sud. Vicino a quasi ogni uovo c''è un Bloodtalon Taillasher: uccidilo prima di raccogliere @(64.9,78.8)'
     de: '**Break a Few Eggs**: 3 Taillasher Eggs an der Südküste. Bei den meisten steht ein Bloodtalon Taillasher: Töte ihn, bevor du lootest @(64.9,78.8)'
+    fr: '**Break a Few Eggs** : 3 Taillasher Eggs le long de la côte sud. Un Bloodtalon Taillasher se tient près de la plupart : tue-le avant de loot @(64.9,78.8)'
   - id: du114
     k: G
     en: swim to the main Echo Isle @(67.0,84.1)
     it: raggiungi a nuoto l'isola principale delle Echo Isles @(67.0,84.1)
     de: 'schwimm zur Hauptinsel der Echo Isles @(67.0,84.1)'
+    fr: 'nage jusqu''à l''Echo Isle principale @(67.0,84.1)'
   - id: du115
     k: D
     en: '**Zalazane**, **Forgotten Loa Idols** and **A Solvent Spirit**: 8 Hexed Trolls and 8 Voodoo Trolls, 8 Forgotten Loa Idols along the stone walls, and 4 Intact Makrura Eyes and 8 Crawler Mucus from the makrura and the crawlers on the beaches @(67.0,84.1)'
     it: '**Zalazane**, **Forgotten Loa Idols** e **A Solvent Spirit**: 8 Hexed Troll e 8 Voodoo Troll, 8 Forgotten Loa Idol lungo i muri di pietra, e 4 Intact Makrura Eye e 8 Crawler Mucus dai makrura e dai crawler sulle spiagge @(67.0,84.1)'
     de: '**Zalazane**, **Forgotten Loa Idols** und **A Solvent Spirit**: 8 Hexed Trolls und 8 Voodoo Trolls, 8 Forgotten Loa Idols an den Steinmauern, und 4 Intact Makrura Eyes und 8 Crawler Mucus von den Makrura und den Crawlern an den Stränden @(67.0,84.1)'
+    fr: '**Zalazane**, **Forgotten Loa Idols** et **A Solvent Spirit** : 8 Hexed Trolls et 8 Voodoo Trolls, 8 Forgotten Loa Idols le long des murs de pierre, et 4 Intact Makrura Eyes et 8 Crawler Mucus sur les makrura et les crabes des plages @(67.0,84.1)'
   - id: du116
     k: D
     en: '**Zalazane**: Zalazane''s Head from Zalazane, in his circle at the south end of the isle @(67.5,87.8)'
     it: '**Zalazane**: Zalazane''s Head da Zalazane, nel suo cerchio in fondo all''isola, a sud @(67.5,87.8)'
     de: '**Zalazane**: Zalazane''s Head von Zalazane, in seinem Kreis am Südende der Insel @(67.5,87.8)'
+    fr: '**Zalazane** : la Zalazane''s Head sur Zalazane, dans son cercle à l''extrémité sud de l''île @(67.5,87.8)'
   - k: N
     en: Zalazane heals himself with Healing Wave. Interrupt it (Earth Shock, Kick, Pummel...) and clear the trolls around him first.
     it: Zalazane si cura con Healing Wave. Interrompila (Earth Shock, Kick, Pummel...) e prima pulisci i troll intorno a lui.
     de: 'Zalazane heilt sich mit Healing Wave. Unterbrich es (Earth Shock, Kick, Pummel...) und räum zuerst die Trolle um ihn.'
+    fr: 'Zalazane se soigne avec Healing Wave. Interromps-le (Earth Shock, Kick, Pummel...) et nettoie d''abord les trolls autour de lui.'
   - id: du117
     k: D
     en: '**Minshina''s Skull**: loot the skull from the Imprisoned Darkspear in the same circle'
     it: '**Minshina''s Skull**: raccogli il teschio dall''Imprisoned Darkspear nello stesso cerchio'
     de: '**Minshina''s Skull**: Loote den Schädel vom Imprisoned Darkspear im selben Kreis'
+    fr: '**Minshina''s Skull** : loot le crâne sur l''Imprisoned Darkspear dans le même cercle'
   - id: du118
     k: D
     en: '**Practical Prey**: 4 Durotar Tiger Furs from the Durotar Tigers on the isles and on the shore @(64.4,84.8)'
     it: '**Practical Prey**: 4 Durotar Tiger Fur dai Durotar Tiger sulle isole e sulla riva @(64.4,84.8)'
     de: '**Practical Prey**: 4 Durotar Tiger Furs von den Durotar Tigers auf den Inseln und am Ufer @(64.4,84.8)'
+    fr: '**Practical Prey** : 4 Durotar Tiger Furs sur les Durotar Tigers des îles et du rivage @(64.4,84.8)'
   - id: du119
     k: T
     en: '**Zalazane**, **Minshina''s Skull** and **Forgotten Loa Idols** to Master Gadrin, back in Sen''jin Village'
     it: '**Zalazane**, **Minshina''s Skull** e **Forgotten Loa Idols** a Master Gadrin, di nuovo a Sen''jin Village'
     de: '**Zalazane**, **Minshina''s Skull** und **Forgotten Loa Idols** bei Master Gadrin abgeben, zurück in Sen''jin Village'
+    fr: '**Zalazane**, **Minshina''s Skull** et **Forgotten Loa Idols** à Master Gadrin, de retour à Sen''jin Village'
   - id: du120
     k: T
     en: '**A Solvent Spirit** to Master Vornal'
     it: '**A Solvent Spirit** a Master Vornal'
     de: '**A Solvent Spirit** bei Master Vornal abgeben'
+    fr: '**A Solvent Spirit** à Master Vornal'
   - id: du121
     k: T
     en: '**Practical Prey** to Vel''rin Fang'
     it: '**Practical Prey** a Vel''rin Fang'
     de: '**Practical Prey** bei Vel''rin Fang abgeben'
+    fr: '**Practical Prey** à Vel''rin Fang'
   - id: du122
     k: T
     en: '**Bloodtalon Matriarch** to Xar''Ti'
     it: '**Bloodtalon Matriarch** a Xar''Ti'
     de: '**Bloodtalon Matriarch** bei Xar''Ti abgeben'
+    fr: '**Bloodtalon Matriarch** à Xar''Ti'
   - id: du123
     k: G
     en: Kolkar Crag, the centaur camp west of Sen'jin @(48.0,79.0)
     it: Kolkar Crag, l'accampamento dei centauri a ovest di Sen'jin @(48.0,79.0)
     de: 'Kolkar Crag, das Zentaurenlager westlich von Sen''jin @(48.0,79.0)'
+    fr: 'Kolkar Crag, le camp des centaures à l''ouest de Sen''jin @(48.0,79.0)'
   - id: du124
     k: D
     en: '**Thwarting Kolkar Aggression**: the three Attack Plans, Sen''jin Village @(47.7,77.3), Orgrimmar @(46.2,78.9) and Valley of Trials, on the floor of the tent to the south-east @(49.8,81.3)'
     it: '**Thwarting Kolkar Aggression**: i tre Attack Plan, Sen''jin Village @(47.7,77.3), Orgrimmar @(46.2,78.9) e Valley of Trials, a terra nella tenda a sud-est @(49.8,81.3)'
     de: '**Thwarting Kolkar Aggression**: die drei Attack Plans, Sen''jin Village @(47.7,77.3), Orgrimmar @(46.2,78.9) und Valley of Trials, auf dem Boden des Zelts im Südosten @(49.8,81.3)'
+    fr: '**Thwarting Kolkar Aggression** : les trois Attack Plans, Sen''jin Village @(47.7,77.3), Orgrimmar @(46.2,78.9) et Valley of Trials, par terre dans la tente au sud-est @(49.8,81.3)'
   - id: du125
     k: A
     en: '**Lost in the Shadows** from Pal''juh, at the west end of the camp @(46.3,78.6)'
     it: '**Lost in the Shadows** da Pal''juh, in fondo all''accampamento, a ovest @(46.3,78.6)'
     de: '**Lost in the Shadows** von Pal''juh, am Westende des Lagers @(46.3,78.6)'
+    fr: '**Lost in the Shadows** auprès de Pal''juh, à l''extrémité ouest du camp @(46.3,78.6)'
   - id: du126
     k: D
     en: '**Lost in the Shadows**: follow Pal''juh out of the camp and keep the centaurs off him'
     it: '**Lost in the Shadows**: segui Pal''juh fuori dall''accampamento e tieni lontani i centauri'
     de: '**Lost in the Shadows**: Folge Pal''juh aus dem Lager und halte die Zentauren von ihm fern'
+    fr: '**Lost in the Shadows** : suis Pal''juh hors du camp et garde les centaures loin de lui'
   - k: N
     en: If someone else is escorting him, wait for Pal'juh to come back. Warlord Kolkanis, a level 9 rare, can be in the camp.
     it: Se qualcun altro lo sta già scortando, aspetta che Pal'juh torni. Nell'accampamento può esserci Warlord Kolkanis, un rare di livello 9.
     de: 'Wenn jemand anderes ihn eskortiert, warte, bis Pal''juh zurückkommt. Warlord Kolkanis, ein Seltener auf Level 9, kann im Lager sein.'
+    fr: 'Si quelqu''un d''autre l''escorte, attends que Pal''juh revienne. Warlord Kolkanis, un rare de niveau 9, peut être dans le camp.'
   - id: du127
     k: T
     en: '**Thwarting Kolkar Aggression** to Lar Prowltusk'
     it: '**Thwarting Kolkar Aggression** a Lar Prowltusk'
     de: '**Thwarting Kolkar Aggression** bei Lar Prowltusk abgeben'
+    fr: '**Thwarting Kolkar Aggression** à Lar Prowltusk'
   - id: du128
     k: T
     en: '**Lost in the Shadows** to Master Vornal'
     it: '**Lost in the Shadows** a Master Vornal'
     de: '**Lost in the Shadows** bei Master Vornal abgeben'
+    fr: '**Lost in the Shadows** à Master Vornal'
   - id: du129
     k: A
     class: [mage]
     en: '**Ju-Ju Heaps** from Un''Thuwa, at level 10: destroy 4 Ju-Ju Heaps on the Echo Isles @(56.3,75.1)'
     it: '**Ju-Ju Heaps** da Un''Thuwa, al livello 10: distruggi 4 Ju-Ju Heap sulle Echo Isles @(56.3,75.1)'
     de: '**Ju-Ju Heaps** von Un''Thuwa, mit Level 10: Zerstör 4 Ju-Ju Heaps auf den Echo Isles @(56.3,75.1)'
+    fr: '**Ju-Ju Heaps** auprès d''Un''Thuwa, au niveau 10 : détruis 4 Ju-Ju Heaps sur les Echo Isles @(56.3,75.1)'
   - k: N
     class: [mage]
     en: Take it only if you are already level 10 here, then swim back to the isles. Otherwise skip it.
     it: Prendila solo se qui sei già al livello 10, poi torna a nuoto sulle isole. Altrimenti saltala.
     de: 'Nimm sie nur, wenn du hier schon Level 10 bist, dann schwimm zurück zu den Inseln. Sonst überspring sie.'
+    fr: 'Ne la prends que si tu es déjà niveau 10 ici, puis nage de retour aux îles. Sinon ignore-la.'
   - id: du130
     k: H
     en: hearth to Razor Hill
     it: hearth a Razor Hill
     de: 'Ruhestein nach Razor Hill'
+    fr: 'utilise ta pierre de foyer pour Razor Hill'
   - id: du131
     k: T
     en: '**From The Wreckage....** to Gar''Thok'
     it: '**From The Wreckage....** a Gar''Thok'
     de: '**From The Wreckage....** bei Gar''Thok abgeben'
+    fr: '**From The Wreckage....** à Gar''Thok'
   - id: du132
     k: T
     en: '**Break a Few Eggs** to Cook Torka'
     it: '**Break a Few Eggs** a Cook Torka'
     de: '**Break a Few Eggs** bei Cook Torka abgeben'
+    fr: '**Break a Few Eggs** à Cook Torka'
   - id: du133
     k: T
     en: '**Threat from Below** to Orgnil Soulscar'
     it: '**Threat from Below** a Orgnil Soulscar'
     de: '**Threat from Below** bei Orgnil Soulscar abgeben'
+    fr: '**Threat from Below** à Orgnil Soulscar'
   - id: du134
     k: A
     en: '**Threat from Below** from Orgnil Soulscar: 9 Naga Spinefins'
     it: '**Threat from Below** da Orgnil Soulscar: 9 Naga Spinefin'
     de: '**Threat from Below** von Orgnil Soulscar: 9 Naga Spinefins'
+    fr: '**Threat from Below** auprès d''Orgnil Soulscar : 9 Naga Spinefins'
   - id: du135
     k: A
     en: '**Conscript of the Horde** from Takrin Pathseeker, at level 10 @(50.8,43.6)'
     it: '**Conscript of the Horde** da Takrin Pathseeker, al livello 10 @(50.8,43.6)'
     de: '**Conscript of the Horde** von Takrin Pathseeker, mit Level 10 @(50.8,43.6)'
+    fr: '**Conscript of the Horde** auprès de Takrin Pathseeker, au niveau 10 @(50.8,43.6)'
   - k: N
     en: Keep it for when you leave Durotar.
     it: Tienila per quando lasci Durotar.
     de: 'Heb sie auf, bis du Durotar verlässt.'
+    fr: 'Garde-la pour quand tu quittes Durotar.'
   - id: du136
     k: A
     class: [hunter]
     en: '**Taming the Beast** from Thotar, inside the bunker, at level 10 @(51.9,43.5)'
     it: '**Taming the Beast** da Thotar, dentro il bunker, al livello 10 @(51.9,43.5)'
     de: '**Taming the Beast** von Thotar, im Bunker, mit Level 10 @(51.9,43.5)'
+    fr: '**Taming the Beast** auprès de Thotar, dans le bunker, au niveau 10 @(51.9,43.5)'
   - id: du137
     k: A
     class: [rogue]
@@ -803,12 +950,14 @@ sections:
     en: '**Therzok** from Kaplak, inside the bunker, at level 10 @(52.0,43.7)'
     it: '**Therzok** da Kaplak, dentro il bunker, al livello 10 @(52.0,43.7)'
     de: '**Therzok** von Kaplak, im Bunker, mit Level 10 @(52.0,43.7)'
+    fr: '**Therzok** auprès de Kaplak, dans le bunker, au niveau 10 @(52.0,43.7)'
   - id: du138
     k: A
     class: [priest]
     en: '**Hex of Weakness** from Tai''jin, at level 10'
     it: '**Hex of Weakness** da Tai''jin, al livello 10'
     de: '**Hex of Weakness** von Tai''jin, mit Level 10'
+    fr: '**Hex of Weakness** auprès de Tai''jin, au niveau 10'
   - id: du139
     k: A
     class: [shaman]
@@ -816,292 +965,348 @@ sections:
     en: '**Call of Fire** from Swart, at level 10 @(54.4,42.6)'
     it: '**Call of Fire** da Swart, al livello 10 @(54.4,42.6)'
     de: '**Call of Fire** von Swart, mit Level 10 @(54.4,42.6)'
+    fr: '**Call of Fire** auprès de Swart, au niveau 10 @(54.4,42.6)'
   - id: du140
     k: A
     class: [warlock]
     en: '**Gan''rul''s Summons** from Ophek, at level 10 @(54.4,41.3)'
     it: '**Gan''rul''s Summons** da Ophek, al livello 10 @(54.4,41.3)'
     de: '**Gan''rul''s Summons** von Ophek, mit Level 10 @(54.4,41.3)'
+    fr: '**Gan''rul''s Summons** auprès d''Ophek, au niveau 10 @(54.4,41.3)'
   - id: du141
     k: TR
     en: your level 10 spells
     it: gli spell del livello 10
     de: 'deine Zauber von Level 10'
+    fr: 'tes sorts de niveau 10'
   - id: du142
     k: D
     class: [hunter]
     en: '**Taming the Beast**: use the Taming Rod on a Dire Mottled Boar just outside Razor Hill, from as far as you can @(51.2,44.9)'
     it: '**Taming the Beast**: usa la Taming Rod su un Dire Mottled Boar appena fuori Razor Hill, dalla distanza più lunga che puoi @(51.2,44.9)'
     de: '**Taming the Beast**: Benutze die Taming Rod an einem Dire Mottled Boar direkt vor Razor Hill, aus möglichst großer Entfernung @(51.2,44.9)'
+    fr: '**Taming the Beast** : utilise la Taming Rod sur un Dire Mottled Boar juste à l''extérieur de Razor Hill, d''aussi loin que possible @(51.2,44.9)'
   - id: du143
     k: T
     class: [hunter]
     en: '**Taming the Beast** to Thotar'
     it: '**Taming the Beast** a Thotar'
     de: '**Taming the Beast** bei Thotar abgeben'
+    fr: '**Taming the Beast** à Thotar'
   - id: du144
     k: A
     class: [hunter]
     en: '**Taming the Beast** from Thotar: a Surf Crawler, on the north coast later'
     it: '**Taming the Beast** da Thotar: un Surf Crawler, più avanti sulla costa nord'
     de: '**Taming the Beast** von Thotar: ein Surf Crawler, später an der Nordküste'
-- title: {en: 5 · Razormane Grounds and Thunder Ridge (10–11), it: 5 · Razormane Grounds e Thunder Ridge (10–11), de: '5 · Razormane Grounds und Thunder Ridge (10–11)'}
+    fr: '**Taming the Beast** auprès de Thotar : un Surf Crawler, sur la côte nord plus tard'
+- title: {en: 5 · Razormane Grounds and Thunder Ridge (10–11), it: 5 · Razormane Grounds e Thunder Ridge (10–11), de: '5 · Razormane Grounds und Thunder Ridge (10–11)', fr: '5 · Razormane Grounds et Thunder Ridge (10–11)'}
   steps:
   - id: du145
     k: D
     en: '**This Fruit Could Bite Back** and **Encroachment**: 8 Prickly Pear Fruit, 4 Razormane Quilboars and 4 Razormane Scouts in the Razormane Grounds, west of Razor Hill @(47.1,49.5)'
     it: '**This Fruit Could Bite Back** e **Encroachment**: 8 Prickly Pear Fruit, 4 Razormane Quilboar e 4 Razormane Scout nei Razormane Grounds, a ovest di Razor Hill @(47.1,49.5)'
     de: '**This Fruit Could Bite Back** und **Encroachment**: 8 Prickly Pear Fruit, 4 Razormane Quilboars und 4 Razormane Scouts in den Razormane Grounds, westlich von Razor Hill @(47.1,49.5)'
+    fr: '**This Fruit Could Bite Back** et **Encroachment** : 8 Prickly Pear Fruit, 4 Razormane Quilboars et 4 Razormane Scouts dans les Razormane Grounds, à l''ouest de Razor Hill @(47.1,49.5)'
   - id: du146
     k: D
     en: '**Encroachment**: 4 Razormane Dustrunners and 4 Razormane Battleguards in the hills further north-west @(42.4,40.0)'
     it: '**Encroachment**: 4 Razormane Dustrunner e 4 Razormane Battleguard sulle colline più a nord-ovest @(42.4,40.0)'
     de: '**Encroachment**: 4 Razormane Dustrunners und 4 Razormane Battleguards in den Hügeln weiter nordwestlich @(42.4,40.0)'
+    fr: '**Encroachment** : 4 Razormane Dustrunners et 4 Razormane Battleguards dans les collines plus au nord-ouest @(42.4,40.0)'
   - k: N
     en: The Dustrunners and Battleguards are level 9-10 and stand in groups. Pull them one at a time.
     it: Dustrunner e Battleguard sono di livello 9-10 e stanno in gruppo. Tirali uno alla volta.
     de: 'Die Dustrunners und Battleguards sind Level 9-10 und stehen in Gruppen. Zieh sie einzeln.'
+    fr: 'Les Dustrunners et Battleguards sont niveau 9-10 et se tiennent en groupes. Pull-les un par un.'
   - id: du147
     k: A
     en: '**Lost But Not Forgotten** from Misha Tor''kren, at the farmstead to the north @(43.1,30.2)'
     it: '**Lost But Not Forgotten** da Misha Tor''kren, alla fattoria a nord @(43.1,30.2)'
     de: '**Lost But Not Forgotten** von Misha Tor''kren, auf dem Gehöft im Norden @(43.1,30.2)'
+    fr: '**Lost But Not Forgotten** auprès de Misha Tor''kren, à la ferme au nord @(43.1,30.2)'
   - id: du148
     k: D
     en: '**Dark Storms**: Fizzle''s Claw from Fizzle Darkstorm (12), in the Burning Blade camp of Thunder Ridge @(42.1,26.7)'
     it: '**Dark Storms**: Fizzle''s Claw da Fizzle Darkstorm (12), nell''accampamento della Burning Blade a Thunder Ridge @(42.1,26.7)'
     de: '**Dark Storms**: Fizzle''s Claw von Fizzle Darkstorm (12), im Burning Blade-Lager auf Thunder Ridge @(42.1,26.7)'
+    fr: '**Dark Storms** : la Fizzle''s Claw sur Fizzle Darkstorm (12), dans le camp Burning Blade de Thunder Ridge @(42.1,26.7)'
   - k: N
     en: Fizzle is level 12 and has an imp. Kill the imp first, go in at full health, and interrupt his Soul Siphon if you can.
     it: Fizzle è di livello 12 e ha un imp. Uccidi prima l'imp, entra con la vita piena e, se puoi, interrompi il suo Soul Siphon.
     de: 'Fizzle ist Level 12 und hat einen Imp. Töte zuerst den Imp, geh mit voller Gesundheit hinein und unterbrich seinen Soul Siphon, wenn du kannst.'
+    fr: 'Fizzle est niveau 12 et a un diablotin. Tue d''abord le diablotin, entre à pleine vie, et interromps son Soul Siphon si tu peux.'
   - id: du149
     k: A
     en: '**Winds in the Desert** from Rezlak, north-east of Thunder Ridge @(46.4,22.9)'
     it: '**Winds in the Desert** da Rezlak, a nord-est di Thunder Ridge @(46.4,22.9)'
     de: '**Winds in the Desert** von Rezlak, nordöstlich von Thunder Ridge @(46.4,22.9)'
+    fr: '**Winds in the Desert** auprès de Rezlak, au nord-est de Thunder Ridge @(46.4,22.9)'
   - id: du150
     k: D
     en: '**Winds in the Desert**: 5 Sacks of Supplies, the Stolen Supply Sacks on the ground south-east of Rezlak @(49.5,28.7)'
     it: '**Winds in the Desert**: 5 Sacks of Supplies, gli Stolen Supply Sack a terra a sud-est di Rezlak @(49.5,28.7)'
     de: '**Winds in the Desert**: 5 Sacks of Supplies, die Stolen Supply Sacks auf dem Boden südöstlich von Rezlak @(49.5,28.7)'
+    fr: '**Winds in the Desert** : 5 Sacks of Supplies, les Stolen Supply Sacks par terre au sud-est de Rezlak @(49.5,28.7)'
   - id: du151
     k: T
     en: '**Winds in the Desert** to Rezlak'
     it: '**Winds in the Desert** a Rezlak'
     de: '**Winds in the Desert** bei Rezlak abgeben'
+    fr: '**Winds in the Desert** à Rezlak'
   - id: du152
     k: A
     en: '**Securing the Lines** from Rezlak'
     it: '**Securing the Lines** da Rezlak'
     de: '**Securing the Lines** von Rezlak'
+    fr: '**Securing the Lines** auprès de Rezlak'
   - id: du154
     k: D
     en: '**Lost But Not Forgotten**: Kron''s Amulet from the Dreadmaw Crocolisks along the river west of Thunder Ridge @(37.6,24.6)'
     it: '**Lost But Not Forgotten**: Kron''s Amulet dai Dreadmaw Crocolisk lungo il fiume a ovest di Thunder Ridge @(37.6,24.6)'
     de: '**Lost But Not Forgotten**: Kron''s Amulet von den Dreadmaw Crocolisks am Fluss westlich von Thunder Ridge @(37.6,24.6)'
+    fr: '**Lost But Not Forgotten** : le Kron''s Amulet sur les Dreadmaw Crocolisks le long de la rivière à l''ouest de Thunder Ridge @(37.6,24.6)'
   - k: N
     en: 'The amulet drops rarely. Don''t farm for it: kill the crocolisks you meet and turn it in later if it drops.'
     it: 'L''amuleto droppa di rado. Non farmarlo: uccidi i crocolisk che incontri e consegnalo dopo, se droppa.'
     de: 'Das Amulett droppt selten. Farm nicht dafür: Töte die Crocolisks, denen du begegnest, und gib es später ab, wenn es droppt.'
+    fr: 'L''amulette tombe rarement. Ne la farme pas : tue les crocolisks que tu croises et rends-la plus tard si elle tombe.'
   - id: du155
     k: D
     en: '**Securing the Lines**: 12 Dustwind Savages and 8 Dustwind Storm Witches in Drygulch Ravine, east of Rezlak @(53.7,23.9)'
     it: '**Securing the Lines**: 12 Dustwind Savage e 8 Dustwind Storm Witch nella Drygulch Ravine, a est di Rezlak @(53.7,23.9)'
     de: '**Securing the Lines**: 12 Dustwind Savages und 8 Dustwind Storm Witches in der Drygulch Ravine, östlich von Rezlak @(53.7,23.9)'
+    fr: '**Securing the Lines** : 12 Dustwind Savages et 8 Dustwind Storm Witches à Drygulch Ravine, à l''est de Rezlak @(53.7,23.9)'
   - k: N
     en: The harpies run when hurt and can come back with a friend. Finish them before they flee.
     it: Le arpie scappano quando sono ferite e possono tornare con un'altra. Finiscile prima che fuggano.
     de: 'Die Harpyien rennen weg, wenn sie verletzt sind, und können mit einem Freund zurückkommen. Mach sie fertig, bevor sie fliehen.'
+    fr: 'Les harpies fuient quand elles sont blessées et peuvent revenir avec une amie. Finis-les avant qu''elles fuient.'
   - id: du156
     k: A
     en: '**A Simmering Storm**: right-click the Dull Storm Orb a Dustwind Storm Witch drops'
     it: '**A Simmering Storm**: clic destro sulla Dull Storm Orb che droppa una Dustwind Storm Witch'
     de: '**A Simmering Storm**: Rechtsklick auf den Dull Storm Orb, den eine Dustwind Storm Witch droppt'
+    fr: '**A Simmering Storm** : fais un clic droit sur le Dull Storm Orb que lâche une Dustwind Storm Witch'
   - id: du157
     k: D
     class: [hunter]
     en: '**Taming the Beast**: tame a Surf Crawler on the north coast, east of the ravine. Dismiss your boar first @(58.9,28.3)'
     it: '**Taming the Beast**: addomestica un Surf Crawler sulla costa nord, a est della ravine. Prima congeda il cinghiale @(58.9,28.3)'
     de: '**Taming the Beast**: Zähm einen Surf Crawler an der Nordküste, östlich der Schlucht. Entlass zuerst deinen Eber @(58.9,28.3)'
+    fr: '**Taming the Beast** : apprivoise un Surf Crawler sur la côte nord, à l''est du ravin. Renvoie d''abord ton sanglier @(58.9,28.3)'
   - id: du158
     k: D
     en: '**Threat from Below**: 9 Naga Spinefins from the Spitelash Scouts and Attendants of the naga camp on the north coast @(58.8,26.1)'
     it: '**Threat from Below**: 9 Naga Spinefin dagli Spitelash Scout e Attendant dell''accampamento naga sulla costa nord @(58.8,26.1)'
     de: '**Threat from Below**: 9 Naga Spinefins von den Spitelash Scouts und Attendants im Naga-Lager an der Nordküste @(58.8,26.1)'
+    fr: '**Threat from Below** : 9 Naga Spinefins sur les Spitelash Scouts et Attendants du camp naga sur la côte nord @(58.8,26.1)'
   - k: N
     en: The camp is crowded. Pull from its edge.
     it: L'accampamento è affollato. Tira dai bordi.
     de: 'Das Lager ist voll. Zieh vom Rand.'
+    fr: 'Le camp est bondé. Pull depuis le bord.'
   - id: du159
     k: T
     en: '**Securing the Lines** and **A Simmering Storm** to Rezlak'
     it: '**Securing the Lines** e **A Simmering Storm** a Rezlak'
     de: '**Securing the Lines** und **A Simmering Storm** bei Rezlak abgeben'
+    fr: '**Securing the Lines** et **A Simmering Storm** à Rezlak'
   - id: du160
     k: A
     en: '**Stormy Potential** from Rezlak'
     it: '**Stormy Potential** da Rezlak'
     de: '**Stormy Potential** von Rezlak'
+    fr: '**Stormy Potential** auprès de Rezlak'
   - id: du161
     k: D
     en: '**Stormy Potential**: 5 Charged Thunder Lizard Organs from the Lightning Hides and Thunder Lizards of Thunder Ridge @(41.4,24.4)'
     it: '**Stormy Potential**: 5 Charged Thunder Lizard Organ dai Lightning Hide e dai Thunder Lizard di Thunder Ridge @(41.4,24.4)'
     de: '**Stormy Potential**: 5 Charged Thunder Lizard Organs von den Lightning Hides und Thunder Lizards auf Thunder Ridge @(41.4,24.4)'
+    fr: '**Stormy Potential** : 5 Charged Thunder Lizard Organs sur les Lightning Hides et Thunder Lizards de Thunder Ridge @(41.4,24.4)'
   - id: du162
     k: T
     en: '**Stormy Potential** to Rezlak'
     it: '**Stormy Potential** a Rezlak'
     de: '**Stormy Potential** bei Rezlak abgeben'
+    fr: '**Stormy Potential** à Rezlak'
   - id: du163
     k: H
     en: hearth to Razor Hill
     it: hearth a Razor Hill
     de: 'Ruhestein nach Razor Hill'
+    fr: 'utilise ta pierre de foyer pour Razor Hill'
   - id: du164
     k: T
     en: '**This Fruit Could Bite Back** to Cook Torka'
     it: '**This Fruit Could Bite Back** a Cook Torka'
     de: '**This Fruit Could Bite Back** bei Cook Torka abgeben'
+    fr: '**This Fruit Could Bite Back** à Cook Torka'
   - id: du165
     k: T
     en: '**Encroachment** to Gar''Thok'
     it: '**Encroachment** a Gar''Thok'
     de: '**Encroachment** bei Gar''Thok abgeben'
+    fr: '**Encroachment** à Gar''Thok'
   - id: du166
     k: T
     en: '**Dark Storms** and **Threat from Below** to Orgnil Soulscar'
     it: '**Dark Storms** e **Threat from Below** a Orgnil Soulscar'
     de: '**Dark Storms** und **Threat from Below** bei Orgnil Soulscar abgeben'
+    fr: '**Dark Storms** et **Threat from Below** à Orgnil Soulscar'
   - id: du167
     k: A
     en: '**Margoz** from Orgnil Soulscar'
     it: '**Margoz** da Orgnil Soulscar'
     de: '**Margoz** von Orgnil Soulscar'
+    fr: '**Margoz** auprès d''Orgnil Soulscar'
   - id: du168
     k: S
     en: '**Threat from Below**: the last part sends you after Aggor the Young, a level 11 elite sea giant on the north coast. Take it only with a group of three.'
     it: '**Threat from Below**: l''ultima parte ti manda contro Aggor the Young, un gigante marino elite di livello 11 sulla costa nord. Prendila solo in un gruppo di tre.'
     de: '**Threat from Below**: Der letzte Teil schickt dich zu Aggor the Young, einem Elite-Meeresriesen auf Level 11 an der Nordküste. Nimm ihn nur mit einer Gruppe von drei.'
+    fr: '**Threat from Below** : la dernière partie t''envoie chercher Aggor the Young, un géant des mers élite de niveau 11 sur la côte nord. Ne la prends qu''avec un groupe de trois.'
   - id: du169
     k: T
     class: [hunter]
     en: '**Taming the Beast** to Thotar'
     it: '**Taming the Beast** a Thotar'
     de: '**Taming the Beast** bei Thotar abgeben'
+    fr: '**Taming the Beast** à Thotar'
   - id: du170
     k: A
     class: [hunter]
     en: '**Taming the Beast** from Thotar: an Armored Scorpid'
     it: '**Taming the Beast** da Thotar: un Armored Scorpid'
     de: '**Taming the Beast** von Thotar: ein Armored Scorpid'
+    fr: '**Taming the Beast** auprès de Thotar : un Armored Scorpid'
   - id: du171
     k: D
     class: [hunter]
     en: '**Taming the Beast**: tame an Armored Scorpid in the hills just north of Razor Hill. Dismiss the crawler first @(51.0,37.7)'
     it: '**Taming the Beast**: addomestica un Armored Scorpid sulle colline appena a nord di Razor Hill. Prima congeda il crawler @(51.0,37.7)'
     de: '**Taming the Beast**: Zähm einen Armored Scorpid in den Hügeln gleich nördlich von Razor Hill. Entlass zuerst den Crawler @(51.0,37.7)'
+    fr: '**Taming the Beast** : apprivoise un Armored Scorpid dans les collines juste au nord de Razor Hill. Renvoie d''abord le crawler @(51.0,37.7)'
   - id: du200
     k: T
     class: [hunter]
     en: '**Taming the Beast** to Thotar'
     it: '**Taming the Beast** a Thotar'
     de: '**Taming the Beast** bei Thotar abgeben'
+    fr: '**Taming the Beast** à Thotar'
   - id: du201
     k: A
     class: [hunter]
     en: '**Training the Beast** from Thotar: Ormak Grimshot, in Orgrimmar'
     it: '**Training the Beast** da Thotar: Ormak Grimshot, a Orgrimmar'
     de: '**Training the Beast** von Thotar: Ormak Grimshot, in Orgrimmar'
+    fr: '**Training the Beast** auprès de Thotar : Ormak Grimshot, à Orgrimmar'
   - k: N
     class: [hunter]
     en: 'Now tame your own pet: a Venomtail Scorpid or an Armored Scorpid is tough, a Dire Mottled Boar charges. You keep the pet when the quests are done.'
     it: 'Ora addomestica il tuo pet: un Venomtail Scorpid o un Armored Scorpid è resistente, un Dire Mottled Boar fa Charge. Il pet resta con te finite le quest.'
     de: 'Zähm jetzt dein eigenes Pet: Ein Venomtail Scorpid oder ein Armored Scorpid ist zäh, ein Dire Mottled Boar stürmt an. Du behältst das Pet, wenn die Quests erledigt sind.'
+    fr: 'Apprivoise maintenant ton propre familier : un Venomtail Scorpid ou un Armored Scorpid est solide, un Dire Mottled Boar charge. Tu gardes le familier quand les quêtes sont finies.'
   - id: du172
     k: TR
     en: your level 11 spells, if you have them
     it: gli spell dell'11, se li hai
     de: 'deine Zauber von Level 11, wenn du sie hast'
-- title: {en: 6 · Skull Rock and Orgrimmar (11–12), it: 6 · Skull Rock e Orgrimmar (11–12), de: '6 · Skull Rock und Orgrimmar (11–12)'}
+    fr: 'tes sorts de niveau 11, si tu les as'
+- title: {en: 6 · Skull Rock and Orgrimmar (11–12), it: 6 · Skull Rock e Orgrimmar (11–12), de: '6 · Skull Rock und Orgrimmar (11–12)', fr: '6 · Skull Rock et Orgrimmar (11–12)'}
   steps:
   - id: du173
     k: T
     en: '**Margoz** to Margoz, at his camp on the north coast @(56.4,20.0)'
     it: '**Margoz** a Margoz, al suo accampamento sulla costa nord @(56.4,20.0)'
     de: '**Margoz** bei Margoz abgeben, in seinem Lager an der Nordküste @(56.4,20.0)'
+    fr: '**Margoz** à Margoz, à son camp sur la côte nord @(56.4,20.0)'
   - id: du174
     k: A
     en: '**Skull Rock** from Margoz'
     it: '**Skull Rock** da Margoz'
     de: '**Skull Rock** von Margoz'
+    fr: '**Skull Rock** auprès de Margoz'
   - id: du175
     k: D
     en: '**Skull Rock**: Searing Collars from the Burning Blade Thugs and Neophytes, in their camp just south of Drygulch Ravine @(52.9,28.5)'
     it: '**Skull Rock**: Searing Collar dai Burning Blade Thug e Neophyte, nel loro accampamento appena a sud della Drygulch Ravine @(52.9,28.5)'
     de: '**Skull Rock**: Searing Collars von den Burning Blade Thugs und Neophytes, in ihrem Lager gleich südlich der Drygulch Ravine @(52.9,28.5)'
+    fr: '**Skull Rock** : les Searing Collars sur les Burning Blade Thugs et Neophytes, dans leur camp juste au sud de Drygulch Ravine @(52.9,28.5)'
   - id: du176
     k: D
     class: [shaman]
     en: 'Call of Fire, for later: a Reagent Pouch from the Burning Blade Cultists of the same camp @(52.4,25.4)'
     it: 'Call of Fire, per dopo: una Reagent Pouch dai Burning Blade Cultist dello stesso accampamento @(52.4,25.4)'
     de: 'Call of Fire, für später: ein Reagent Pouch von den Burning Blade Cultists im selben Lager @(52.4,25.4)'
+    fr: 'Call of Fire, pour plus tard : une Reagent Pouch sur les Burning Blade Cultists du même camp @(52.4,25.4)'
   - id: du177
     k: T
     en: '**Skull Rock** to Margoz'
     it: '**Skull Rock** a Margoz'
     de: '**Skull Rock** bei Margoz abgeben'
+    fr: '**Skull Rock** à Margoz'
   - id: du178
     k: A
     en: '**Neeru Fireblade** from Margoz'
     it: '**Neeru Fireblade** da Margoz'
     de: '**Neeru Fireblade** von Margoz'
+    fr: '**Neeru Fireblade** auprès de Margoz'
   - id: du153
     k: A
     en: '**Need for a Cure** from Rhinag, by the road to Orgrimmar @(41.5,18.6)'
     it: '**Need for a Cure** da Rhinag, lungo la strada per Orgrimmar @(41.5,18.6)'
     de: '**Need for a Cure** von Rhinag, an der Straße nach Orgrimmar @(41.5,18.6)'
+    fr: '**Need for a Cure** auprès de Rhinag, près de la route vers Orgrimmar @(41.5,18.6)'
   - k: N
     en: It has a 45-minute timer, and Kor'ghan offers Finding the Antidote only while it is in your log. If it runs out, abandon it and take it again from Rhinag when you bring the antidote.
     it: Ha un timer di 45 minuti, e Kor'ghan offre Finding the Antidote solo se ce l'hai nel log. Se scade, abbandonala e riprendila da Rhinag quando porti l'antidoto.
     de: 'Sie hat einen 45-Minuten-Timer, und Kor''ghan bietet Finding the Antidote nur an, solange sie in deinem Log ist. Wenn er abläuft, brich sie ab und nimm sie bei Rhinag noch einmal an, wenn du das Gegengift bringst.'
+    fr: 'Elle a un chrono de 45 minutes, et Kor''ghan ne propose Finding the Antidote que tant qu''elle est dans ton journal. Si elle expire, abandonne-la et reprends-la auprès de Rhinag quand tu apportes l''antidote.'
   - id: du179
     k: G
     en: Orgrimmar, through the main gate to the north
     it: Orgrimmar, dal portone principale a nord
     de: 'Orgrimmar, durch das Haupttor im Norden'
+    fr: 'Orgrimmar, par la porte principale au nord'
   - id: du180
     k: D
     en: learn the Orgrimmar flight path from Doras, on top of the tower @(45.1,63.9|Orgrimmar)
     it: impara il flight path di Orgrimmar da Doras, in cima alla torre @(45.1,63.9|Orgrimmar)
     de: 'lern den Flugpunkt Orgrimmar bei Doras, oben auf dem Turm @(45.1,63.9|Orgrimmar)'
+    fr: 'apprends le point de vol d''Orgrimmar auprès de Doras, en haut de la tour @(45.1,63.9|Orgrimmar)'
   - id: du181
     k: T
     en: '**Neeru Fireblade** to Neeru Fireblade, in the Cleft of Shadow @(49.5,50.6|Orgrimmar)'
     it: '**Neeru Fireblade** a Neeru Fireblade, nel Cleft of Shadow @(49.5,50.6|Orgrimmar)'
     de: '**Neeru Fireblade** bei Neeru Fireblade abgeben, in der Cleft of Shadow @(49.5,50.6|Orgrimmar)'
+    fr: '**Neeru Fireblade** à Neeru Fireblade, dans la Cleft of Shadow @(49.5,50.6|Orgrimmar)'
   - id: du182
     k: A
     en: '**Ak''Zeloth** from Neeru Fireblade'
     it: '**Ak''Zeloth** da Neeru Fireblade'
     de: '**Ak''Zeloth** von Neeru Fireblade'
+    fr: '**Ak''Zeloth** auprès de Neeru Fireblade'
   - id: du183
     k: A
     en: '**Finding the Antidote** from Kor''ghan, in the Cleft of Shadow @(47.2,53.6|Orgrimmar)'
     it: '**Finding the Antidote** da Kor''ghan, nel Cleft of Shadow @(47.2,53.6|Orgrimmar)'
     de: '**Finding the Antidote** von Kor''ghan, in der Cleft of Shadow @(47.2,53.6|Orgrimmar)'
+    fr: '**Finding the Antidote** auprès de Kor''ghan, dans la Cleft of Shadow @(47.2,53.6|Orgrimmar)'
   - id: du184
     k: T
     class: [rogue]
     en: '**Therzok** to Therzok, in the Cleft of Shadow @(42.7,53.5|Orgrimmar)'
     it: '**Therzok** a Therzok, nel Cleft of Shadow @(42.7,53.5|Orgrimmar)'
     de: '**Therzok** bei Therzok abgeben, in der Cleft of Shadow @(42.7,53.5|Orgrimmar)'
+    fr: '**Therzok** à Therzok, dans la Cleft of Shadow @(42.7,53.5|Orgrimmar)'
   - id: du185
     k: T
     class: [warlock]
     en: '**Gan''rul''s Summons** to Gan''rul Bloodeye, in the Cleft of Shadow @(48.2,45.3|Orgrimmar)'
     it: '**Gan''rul''s Summons** a Gan''rul Bloodeye, nel Cleft of Shadow @(48.2,45.3|Orgrimmar)'
     de: '**Gan''rul''s Summons** bei Gan''rul Bloodeye abgeben, in der Cleft of Shadow @(48.2,45.3|Orgrimmar)'
+    fr: '**Gan''rul''s Summons** à Gan''rul Bloodeye, dans la Cleft of Shadow @(48.2,45.3|Orgrimmar)'
   - id: du186
     k: A
     class: [warlock]
@@ -1109,43 +1314,51 @@ sections:
     en: '**Creature of the Void** from Gan''rul Bloodeye'
     it: '**Creature of the Void** da Gan''rul Bloodeye'
     de: '**Creature of the Void** von Gan''rul Bloodeye'
+    fr: '**Creature of the Void** auprès de Gan''rul Bloodeye'
   - id: du187
     k: T
     class: [priest]
     en: '**Hex of Weakness** to Ur''kyo, in the Valley of Spirits @(35.6,87.8|Orgrimmar)'
     it: '**Hex of Weakness** a Ur''kyo, nella Valley of Spirits @(35.6,87.8|Orgrimmar)'
     de: '**Hex of Weakness** bei Ur''kyo abgeben, im Valley of Spirits @(35.6,87.8|Orgrimmar)'
+    fr: '**Hex of Weakness** à Ur''kyo, dans la Valley of Spirits @(35.6,87.8|Orgrimmar)'
   - id: du188
     k: T
     en: '**The Admiral''s Orders** to Nazgrel, in Thrall''s chamber in the Valley of Wisdom @(32.3,35.8|Orgrimmar)'
     it: '**The Admiral''s Orders** a Nazgrel, nella sala di Thrall nella Valley of Wisdom @(32.3,35.8|Orgrimmar)'
     de: '**The Admiral''s Orders** bei Nazgrel abgeben, in Thralls Kammer im Valley of Wisdom @(32.3,35.8|Orgrimmar)'
+    fr: '**The Admiral''s Orders** à Nazgrel, dans la salle de Thrall dans la Valley of Wisdom @(32.3,35.8|Orgrimmar)'
   - id: du189
     k: A
     en: '**Hidden Enemies** from Thrall @(31.7,37.8|Orgrimmar)'
     it: '**Hidden Enemies** da Thrall @(31.7,37.8|Orgrimmar)'
     de: '**Hidden Enemies** von Thrall @(31.7,37.8|Orgrimmar)'
+    fr: '**Hidden Enemies** auprès de Thrall @(31.7,37.8|Orgrimmar)'
   - id: du202
     k: T
     class: [hunter]
     en: '**Training the Beast** to Ormak Grimshot, in the Valley of Honor @(66.0,18.5|Orgrimmar)'
     it: '**Training the Beast** a Ormak Grimshot, nella Valley of Honor @(66.0,18.5|Orgrimmar)'
     de: '**Training the Beast** bei Ormak Grimshot abgeben, im Valley of Honor @(66.0,18.5|Orgrimmar)'
+    fr: '**Training the Beast** à Ormak Grimshot, dans la Valley of Honor @(66.0,18.5|Orgrimmar)'
   - id: du190
     k: G
     en: back to Durotar through the main gate
     it: torna a Durotar dal portone principale
     de: 'zurück nach Durotar durch das Haupttor'
+    fr: 'retourne à Durotar par la porte principale'
   - id: du191
     k: D
     en: '**Finding the Antidote**: 4 Venomtail Poison Sacs from the Venomtail Scorpids around Rhinag @(39.6,20.3)'
     it: '**Finding the Antidote**: 4 Venomtail Poison Sac dai Venomtail Scorpid intorno a Rhinag @(39.6,20.3)'
     de: '**Finding the Antidote**: 4 Venomtail Poison Sacs von den Venomtail Scorpids rund um Rhinag @(39.6,20.3)'
+    fr: '**Finding the Antidote** : 4 Venomtail Poison Sacs sur les Venomtail Scorpids autour de Rhinag @(39.6,20.3)'
   - id: du206
     k: D
     en: '**Hidden Enemies**: a Lieutenant''s Insignia from the Burning Blade Fanatics and Apprentices in Skull Rock, the cave east of the Orgrimmar gate @(52.5,9.4)'
     it: '**Hidden Enemies**: una Lieutenant''s Insignia dai Burning Blade Fanatic e Apprentice a Skull Rock, la grotta a est del portone di Orgrimmar @(52.5,9.4)'
     de: '**Hidden Enemies**: ein Lieutenant''s Insignia von den Burning Blade Fanatics und Apprentices im Skull Rock, der Höhle östlich des Orgrimmar-Tores @(52.5,9.4)'
+    fr: '**Hidden Enemies** : une Lieutenant''s Insignia sur les Burning Blade Fanatics et Apprentices à Skull Rock, la grotte à l''est de la porte d''Orgrimmar @(52.5,9.4)'
   - id: du192
     k: D
     class: [warlock]
@@ -1153,35 +1366,42 @@ sections:
     en: '**Creature of the Void**: the Tablet of Verga from the Burning Blade Stash, at the end of the right-hand tunnel of the cave @(51.6,9.8)'
     it: '**Creature of the Void**: la Tablet of Verga dal Burning Blade Stash, in fondo al tunnel di destra della grotta @(51.6,9.8)'
     de: '**Creature of the Void**: die Tablet of Verga aus dem Burning Blade Stash, am Ende des rechten Tunnels der Höhle @(51.6,9.8)'
+    fr: '**Creature of the Void** : la Tablet of Verga dans la Burning Blade Stash, au bout du tunnel de droite de la grotte @(51.6,9.8)'
   - k: N
     en: Gazz'uz, a level 14 warlock with a Voidwalker, guards the back of the cave. He drops the Eye of Burning Shadow, which starts Burning Shadows for Neeru. Leave him unless you can handle both.
     it: In fondo alla grotta c'è Gazz'uz, un warlock di livello 14 con un Voidwalker. Droppa l'Eye of Burning Shadow, che fa partire Burning Shadows per Neeru. Lascialo stare se non riesci a gestire entrambi.
     de: 'Gazz''uz, ein Hexenmeister auf Level 14 mit einem Voidwalker, bewacht den hinteren Teil der Höhle. Er droppt das Eye of Burning Shadow, das Burning Shadows für Neeru startet. Lass ihn, außer du schaffst beide.'
+    fr: 'Gazz''uz, un démoniste de niveau 14 avec un Voidwalker, garde le fond de la grotte. Il lâche l''Eye of Burning Shadow, qui lance Burning Shadows pour Neeru. Laisse-le sauf si tu peux gérer les deux.'
   - id: du193
     k: G
     en: back to Orgrimmar
     it: torna a Orgrimmar
     de: 'zurück nach Orgrimmar'
+    fr: 'retourne à Orgrimmar'
   - id: du194
     k: T
     en: '**Hidden Enemies** to Thrall'
     it: '**Hidden Enemies** a Thrall'
     de: '**Hidden Enemies** bei Thrall abgeben'
+    fr: '**Hidden Enemies** à Thrall'
   - id: du195
     k: A
     en: '**Hidden Enemies** from Thrall: show the insignia to Neeru Fireblade'
     it: '**Hidden Enemies** da Thrall: mostra l''insegna a Neeru Fireblade'
     de: '**Hidden Enemies** von Thrall: Zeig das Insignia Neeru Fireblade'
+    fr: '**Hidden Enemies** auprès de Thrall : montre l''insigne à Neeru Fireblade'
   - id: du196
     k: D
     en: '**Hidden Enemies**: talk to Neeru Fireblade'
     it: '**Hidden Enemies**: parla con Neeru Fireblade'
     de: '**Hidden Enemies**: Sprich mit Neeru Fireblade'
+    fr: '**Hidden Enemies** : parle à Neeru Fireblade'
   - id: du197
     k: T
     en: '**Finding the Antidote** to Kor''ghan'
     it: '**Finding the Antidote** a Kor''ghan'
     de: '**Finding the Antidote** bei Kor''ghan abgeben'
+    fr: '**Finding the Antidote** à Kor''ghan'
   - id: du198
     k: T
     class: [warlock]
@@ -1189,27 +1409,33 @@ sections:
     en: '**Creature of the Void** to Gan''rul Bloodeye'
     it: '**Creature of the Void** a Gan''rul Bloodeye'
     de: '**Creature of the Void** bei Gan''rul Bloodeye abgeben'
+    fr: '**Creature of the Void** à Gan''rul Bloodeye'
   - id: du199
     k: T
     en: '**Hidden Enemies** to Thrall'
     it: '**Hidden Enemies** a Thrall'
     de: '**Hidden Enemies** bei Thrall abgeben'
+    fr: '**Hidden Enemies** à Thrall'
   - k: N
     en: Thrall's next quest sends you into Ragefire Chasm at level 15. Take it if you'll run the dungeon.
     it: La quest successiva di Thrall ti manda a Ragefire Chasm al livello 15. Prendila se farai il dungeon.
     de: 'Thralls nächste Quest schickt dich mit Level 15 in den Ragefire Chasm. Nimm sie, wenn du den Dungeon läufst.'
+    fr: 'La quête suivante de Thrall t''envoie dans Ragefire Chasm au niveau 15. Prends-la si tu comptes faire le donjon.'
   - id: du203
     k: T
     en: '**Need for a Cure** to Rhinag, by the road out of Orgrimmar'
     it: '**Need for a Cure** a Rhinag, lungo la strada che esce da Orgrimmar'
     de: '**Need for a Cure** bei Rhinag abgeben, an der Straße aus Orgrimmar'
+    fr: '**Need for a Cure** à Rhinag, près de la route hors d''Orgrimmar'
   - id: du204
     k: T
     en: '**Lost But Not Forgotten** to Misha Tor''kren, if the amulet dropped'
     it: '**Lost But Not Forgotten** a Misha Tor''kren, se l''amuleto è droppato'
     de: '**Lost But Not Forgotten** bei Misha Tor''kren abgeben, wenn das Amulett gedroppt ist'
+    fr: '**Lost But Not Forgotten** à Misha Tor''kren, si l''amulette est tombée'
   - id: du205
     k: G
     en: 'west over the bridge into the Barrens, to Far Watch Post: **Conscript of the Horde** goes there'
     it: 'a ovest oltre il ponte nelle Barrens, fino a Far Watch Post: **Conscript of the Horde** va lì'
     de: 'westlich über die Brücke in die Barrens, zum Far Watch Post: **Conscript of the Horde** geht dorthin'
+    fr: 'va vers l''ouest sur le pont jusqu''aux Barrens, à Far Watch Post : **Conscript of the Horde** va là-bas'

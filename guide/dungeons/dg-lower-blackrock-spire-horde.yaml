@@ -6,7 +6,7 @@ zone: Burning Steppes
 levels: 55–60
 faction: horde
 sections:
-- title: {en: 1 · Kargath (55+), it: 1 · Kargath (55+), de: '1 · Kargath (55+)'}
+- title: {en: 1 · Kargath (55+), it: 1 · Kargath (55+), de: '1 · Kargath (55+)', fr: '1 · Kargath (55+)'}
   steps:
   - id: ylb001
     k: A
@@ -14,55 +14,64 @@ sections:
     en: '**Blood and Thunder** from Warlord Goretooth, in the tower of Kargath @(5.8,47.5|Badlands)'
     it: '**Blood and Thunder** dal Warlord Goretooth, nella torre di Kargath @(5.8,47.5|Badlands)'
     de: '**Blood and Thunder** von Warlord Goretooth, im Turm von Kargath @(5.8,47.5|Badlands)'
+    fr: '**Blood and Thunder** auprès de Warlord Goretooth, dans la tour de Kargath @(5.8,47.5|Badlands)'
   - id: ylb002
     k: T
     loc: out
     en: '**Blood and Thunder** to Warlord Goretooth: he gives you his orders'
     it: '**Blood and Thunder** al Warlord Goretooth: ti dà i suoi ordini'
     de: '**Blood and Thunder** bei Warlord Goretooth abgeben: Er gibt dir seine Befehle'
+    fr: '**Blood and Thunder** à Warlord Goretooth : il te donne ses ordres'
   - id: ylb003
     k: A
     loc: out
     en: '**Warlord''s Command**: right-click Warlord Goretooth''s Command, the letter he gives you'
     it: '**Warlord''s Command**: clicca col destro Warlord Goretooth''s Command, la lettera che ti dà'
     de: '**Warlord''s Command**: Rechtsklick auf Warlord Goretooth''s Command, den Brief, den er dir gibt'
+    fr: '**Warlord''s Command** : clic droit sur Warlord Goretooth''s Command, la lettre qu''il te donne'
   - id: ylb004
     k: A
     loc: out
     en: '**The Pack Mistress** from Galamav the Marksman, beside him @(6.0,47.7|Badlands)'
     it: '**The Pack Mistress** da Galamav the Marksman, accanto a lui @(6.0,47.7|Badlands)'
     de: '**The Pack Mistress** von Galamav the Marksman, direkt neben ihm @(6.0,47.7|Badlands)'
+    fr: '**The Pack Mistress** auprès de Galamav the Marksman, à côté de lui @(6.0,47.7|Badlands)'
   - id: ylb005
     k: A
     loc: out
     en: '**Operative Bijou** from Grandmaster Lexlort @(5.9,47.6|Badlands)'
     it: '**Operative Bijou** dal Grandmaster Lexlort @(5.9,47.6|Badlands)'
     de: '**Operative Bijou** von Grandmaster Lexlort @(5.9,47.6|Badlands)'
+    fr: '**Operative Bijou** auprès de Grandmaster Lexlort @(5.9,47.6|Badlands)'
   - id: ylb006
     k: G
     loc: out
     en: fly from Kargath to Flame Crest
     it: vola da Kargath a Flame Crest
     de: 'flieg von Kargath nach Flame Crest'
+    fr: 'vole de Kargath jusqu''à Flame Crest'
   - id: ylb007
     k: A
     loc: out
     en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** from Kibler, in the Flame Crest cave @(65.9,21.9|Burning Steppes)'
     it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** da Kibler, nella grotta di Flame Crest @(65.9,21.9|Burning Steppes)'
     de: '**Kibler''s Exotic Pets** und **En-Ay-Es-Tee-Why** von Kibler, in der Höhle von Flame Crest @(65.9,21.9|Burning Steppes)'
+    fr: '**Kibler''s Exotic Pets** et **En-Ay-Es-Tee-Why** auprès de Kibler, dans la grotte de Flame Crest @(65.9,21.9|Burning Steppes)'
   - id: ylb008
     k: A
     loc: out
     en: '**Mother''s Milk** from Ragged John, just outside the cave @(65.0,23.8|Burning Steppes)'
     it: '**Mother''s Milk** da Ragged John, appena fuori dalla grotta @(65.0,23.8|Burning Steppes)'
     de: '**Mother''s Milk** von Ragged John, direkt vor der Höhle @(65.0,23.8|Burning Steppes)'
+    fr: '**Mother''s Milk** auprès de Ragged John, juste devant la grotte @(65.0,23.8|Burning Steppes)'
   - id: ylb009
     k: G
     loc: out
     en: west into Blackrock Mountain and up to Lower Blackrock Spire
     it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
     de: 'westlich in den Blackrock Mountain und hoch nach Lower Blackrock Spire'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Lower Blackrock Spire'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: ylb030
     k: A
@@ -70,106 +79,124 @@ sections:
     en: '**Seal of Ascension** from Vaelan, the Scarshield Infiltrator near the start, from level 57. It leads to the key of Upper Blackrock Spire.'
     it: '**Seal of Ascension** da Vaelan, lo Scarshield Infiltrator vicino all''inizio, dal livello 57. Porta alla chiave di Upper Blackrock Spire.'
     de: '**Seal of Ascension** von Vaelan, dem Scarshield Infiltrator nahe dem Start, ab Level 57. Sie führt zum Schlüssel für Upper Blackrock Spire.'
+    fr: '**Seal of Ascension** auprès de Vaelan, le Scarshield Infiltrator près du début, à partir du niveau 57. Elle mène à la clé d''Upper Blackrock Spire.'
   - id: ylb010
     k: D
     loc: in
     en: '**Kibler''s Exotic Pets**: cage a Bloodaxe Worg Pup with Kibler''s cage'
     it: '**Kibler''s Exotic Pets**: metti in gabbia un Bloodaxe Worg Pup con la gabbia di Kibler'
     de: '**Kibler''s Exotic Pets**: Fang einen Bloodaxe Worg Pup mit Kiblers Käfig'
+    fr: '**Kibler''s Exotic Pets** : mets un Bloodaxe Worg Pup en cage avec la cage de Kibler'
   - id: ylb011
     k: D
     loc: in
     en: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs from the egg sacs in the Skitterweb Tunnels'
     it: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Egg dalle sacche di uova negli Skitterweb Tunnels'
     de: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs aus den Eiersäcken in den Skitterweb Tunnels'
+    fr: '**En-Ay-Es-Tee-Why** : 15 Spire Spider Eggs sur les sacs d''œufs dans les Skitterweb Tunnels'
   - id: ylb012
     k: D
     loc: in
     en: '**Mother''s Milk**: let Mother Smolderweb poison you, then keep the debuff until you reach Ragged John'
     it: '**Mother''s Milk**: fatti avvelenare da Mother Smolderweb, poi tieni il debuff fino a Ragged John'
     de: '**Mother''s Milk**: Lass dich von Mother Smolderweb vergiften und behalte dann den Debuff, bis du Ragged John erreichst'
+    fr: '**Mother''s Milk** : laisse Mother Smolderweb t''empoisonner, puis garde le debuff jusqu''à Ragged John'
   - id: ylb013
     k: A
     loc: in
     en: '**Urok Doomhowl** from Warosh, in Hordemar City'
     it: '**Urok Doomhowl** da Warosh, a Hordemar City'
     de: '**Urok Doomhowl** von Warosh, in Hordemar City'
+    fr: '**Urok Doomhowl** auprès de Warosh, à Hordemar City'
   - id: ylb014
     k: D
     loc: in
     en: '**Urok Doomhowl**: a Roughshod Pike and Omokk''s Head; use the head at Urok''s Tribute Pile past the Skitterweb Tunnels and kill Urok for Warosh''s Mojo'
     it: '**Urok Doomhowl**: una Roughshod Pike e la testa di Omokk; usa la testa all''Urok''s Tribute Pile oltre gli Skitterweb Tunnels e uccidi Urok per il Warosh''s Mojo'
     de: '**Urok Doomhowl**: eine Roughshod Pike und Omokk''s Head; benutze den Kopf an Uroks Tribute Pile hinter den Skitterweb Tunnels und töte Urok für Warosh''s Mojo'
+    fr: '**Urok Doomhowl** : une Roughshod Pike et la Omokk''s Head ; utilise la tête au Urok''s Tribute Pile après les Skitterweb Tunnels et tue Urok pour le Warosh''s Mojo'
   - id: ylb015
     k: T
     loc: in
     en: '**Urok Doomhowl** to Warosh'
     it: '**Urok Doomhowl** a Warosh'
     de: '**Urok Doomhowl** bei Warosh abgeben'
+    fr: '**Urok Doomhowl** à Warosh'
   - id: ylb016
     k: T
     loc: in
     en: '**Operative Bijou** to Bijou, on a ledge over Hordemar City, up the ramp from Tazz''Alaor'
     it: '**Operative Bijou** a Bijou, su una sporgenza sopra Hordemar City, su per la rampa da Tazz''Alaor'
     de: '**Operative Bijou** bei Bijou abgeben, auf einem Vorsprung über Hordemar City, die Rampe hoch von Tazz''Alaor'
+    fr: '**Operative Bijou** à Bijou, sur un rebord au-dessus de Hordemar City, en haut de la rampe depuis Tazz''Alaor'
   - id: ylb017
     k: A
     loc: in
     en: '**Bijou''s Belongings** from Bijou'
     it: '**Bijou''s Belongings** da Bijou'
     de: '**Bijou''s Belongings** von Bijou'
+    fr: '**Bijou''s Belongings** auprès de Bijou'
   - id: ylb018
     k: D
     loc: in
     en: '**Bijou''s Belongings**: the treasure box in a corner of Hordemar City; its spot changes'
     it: '**Bijou''s Belongings**: la cassa del tesoro in un angolo di Hordemar City; il punto cambia'
     de: '**Bijou''s Belongings**: die Schatztruhe in einer Ecke von Hordemar City; ihr Platz ändert sich'
+    fr: '**Bijou''s Belongings** : le coffre au trésor dans un coin de Hordemar City ; son emplacement change'
   - id: ylb019
     k: T
     loc: in
     en: '**Bijou''s Belongings** to Bijou'
     it: '**Bijou''s Belongings** a Bijou'
     de: '**Bijou''s Belongings** bei Bijou abgeben'
+    fr: '**Bijou''s Belongings** à Bijou'
   - id: ylb020
     k: A
     loc: in
     en: '**Bijou''s Reconnaissance Report** from Bijou'
     it: '**Bijou''s Reconnaissance Report** da Bijou'
     de: '**Bijou''s Reconnaissance Report** von Bijou'
+    fr: '**Bijou''s Reconnaissance Report** auprès de Bijou'
   - id: ylb021
     k: D
     loc: in
     en: '**The Pack Mistress**: kill Halycon'
     it: '**The Pack Mistress**: uccidi Halycon'
     de: '**The Pack Mistress**: Töte Halycon'
+    fr: '**The Pack Mistress** : tue Halycon'
   - id: ylb022
     k: D
     loc: in
     en: '**Warlord''s Command**: kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak, and take the Important Blackrock Documents from the scroll that spawns near one of them; its spot changes'
     it: '**Warlord''s Command**: uccidi War Master Voone, Highlord Omokk e Overlord Wyrmthalak, e prendi gli Important Blackrock Documents dalla pergamena che compare vicino a uno di loro; il punto cambia'
     de: '**Warlord''s Command**: Töte War Master Voone, Highlord Omokk und Overlord Wyrmthalak und nimm die Important Blackrock Documents von der Schriftrolle, die nahe einem von ihnen spawnt; ihr Platz ändert sich'
+    fr: '**Warlord''s Command** : tue War Master Voone, Highlord Omokk et Overlord Wyrmthalak, et prends les Important Blackrock Documents sur le parchemin qui apparaît près de l''un d''eux ; son emplacement change'
   - id: ylb031
     k: D
     loc: in
     en: '**Seal of Ascension**: the Gemstone of Spirestone from Highlord Omokk, of Smolderthorn from War Master Voone and of Bloodaxe from Overlord Wyrmthalak, and the Unadorned Seal of Ascension from the Scarshield orcs'
     it: '**Seal of Ascension**: la Gemstone of Spirestone da Highlord Omokk, quella di Smolderthorn da War Master Voone e quella di Bloodaxe da Overlord Wyrmthalak, e l''Unadorned Seal of Ascension dagli orchi Scarshield'
     de: '**Seal of Ascension**: der Gemstone of Spirestone von Highlord Omokk, der von Smolderthorn von War Master Voone und der von Bloodaxe von Overlord Wyrmthalak, und das Unadorned Seal of Ascension von den Scarshield-Orcs'
+    fr: '**Seal of Ascension** : la Gemstone of Spirestone sur Highlord Omokk, celle de Smolderthorn sur War Master Voone et celle de Bloodaxe sur Overlord Wyrmthalak, et le Unadorned Seal of Ascension sur les orcs Scarshield'
   - id: ylb032
     k: T
     loc: in
     en: '**Seal of Ascension** to Vaelan, back near the start'
     it: '**Seal of Ascension** a Vaelan, di nuovo vicino all''inizio'
     de: '**Seal of Ascension** bei Vaelan abgeben, wieder nahe dem Start'
+    fr: '**Seal of Ascension** à Vaelan, de retour près du début'
   - id: ylb033
     k: A
     loc: in
     en: 'the next **Seal of Ascension** from Vaelan: it goes on in the Upper Blackrock Spire guide'
     it: 'la **Seal of Ascension** successiva da Vaelan: continua nella guida di Upper Blackrock Spire'
     de: 'das nächste **Seal of Ascension** von Vaelan: Es geht im Guide für Upper Blackrock Spire weiter'
+    fr: 'le **Seal of Ascension** suivant auprès de Vaelan : il continue dans le guide d''Upper Blackrock Spire'
 - title:
     en: 3 · Flame Crest and Kargath, after the run
     it: 3 · Flame Crest e Kargath, dopo la run
     de: '3 · Flame Crest und Kargath, nach dem Run'
+    fr: '3 · Flame Crest et Kargath, après le donjon'
   steps:
   - id: ylb023
     k: T
@@ -177,39 +204,46 @@ sections:
     en: '**Mother''s Milk** to Ragged John, still poisoned @(65.0,23.8|Burning Steppes)'
     it: '**Mother''s Milk** a Ragged John, ancora avvelenato @(65.0,23.8|Burning Steppes)'
     de: '**Mother''s Milk** bei Ragged John abgeben, noch vergiftet @(65.0,23.8|Burning Steppes)'
+    fr: '**Mother''s Milk** à Ragged John, toujours empoisonné @(65.0,23.8|Burning Steppes)'
   - id: ylb024
     k: T
     loc: out
     en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** to Kibler @(65.9,21.9|Burning Steppes)'
     it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** a Kibler @(65.9,21.9|Burning Steppes)'
     de: '**Kibler''s Exotic Pets** und **En-Ay-Es-Tee-Why** bei Kibler abgeben @(65.9,21.9|Burning Steppes)'
+    fr: '**Kibler''s Exotic Pets** et **En-Ay-Es-Tee-Why** à Kibler @(65.9,21.9|Burning Steppes)'
   - id: ylb025
     k: G
     loc: out
     en: fly from Flame Crest to Kargath
     it: vola da Flame Crest a Kargath
     de: 'flieg von Flame Crest nach Kargath'
+    fr: 'vole de Flame Crest jusqu''à Kargath'
   - id: ylb026
     k: T
     loc: out
     en: '**Warlord''s Command** to Warlord Goretooth @(5.8,47.5|Badlands)'
     it: '**Warlord''s Command** al Warlord Goretooth @(5.8,47.5|Badlands)'
     de: '**Warlord''s Command** bei Warlord Goretooth abgeben @(5.8,47.5|Badlands)'
+    fr: '**Warlord''s Command** à Warlord Goretooth @(5.8,47.5|Badlands)'
   - id: ylb027
     k: A
     loc: out
     en: '**Eitrigg''s Wisdom** from Warlord Goretooth. It goes to Eitrigg and Thrall in Orgrimmar, and leads to Upper Blackrock Spire.'
     it: '**Eitrigg''s Wisdom** dal Warlord Goretooth. Porta da Eitrigg e Thrall a Orgrimmar, e poi a Upper Blackrock Spire.'
     de: '**Eitrigg''s Wisdom** von Warlord Goretooth. Sie geht an Eitrigg und Thrall in Orgrimmar und führt nach Upper Blackrock Spire.'
+    fr: '**Eitrigg''s Wisdom** auprès de Warlord Goretooth. Elle va à Eitrigg et Thrall à Orgrimmar, et mène à Upper Blackrock Spire.'
   - id: ylb028
     k: T
     loc: out
     en: '**The Pack Mistress** to Galamav the Marksman @(6.0,47.7|Badlands)'
     it: '**The Pack Mistress** a Galamav the Marksman @(6.0,47.7|Badlands)'
     de: '**The Pack Mistress** bei Galamav the Marksman abgeben @(6.0,47.7|Badlands)'
+    fr: '**The Pack Mistress** à Galamav the Marksman @(6.0,47.7|Badlands)'
   - id: ylb029
     k: T
     loc: out
     en: '**Bijou''s Reconnaissance Report** to Grandmaster Lexlort @(5.9,47.6|Badlands)'
     it: '**Bijou''s Reconnaissance Report** al Grandmaster Lexlort @(5.9,47.6|Badlands)'
     de: '**Bijou''s Reconnaissance Report** bei Grandmaster Lexlort abgeben @(5.9,47.6|Badlands)'
+    fr: '**Bijou''s Reconnaissance Report** à Grandmaster Lexlort @(5.9,47.6|Badlands)'

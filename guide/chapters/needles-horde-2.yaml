@@ -6,7 +6,7 @@ zone: Thousand Needles
 levels: 32–33
 provisional: true
 sections:
-- title: {en: 1 · To the Shimmering Flats (32), it: 1 · Verso gli Shimmering Flats (32), de: '1 · Zu den Shimmering Flats (32)'}
+- title: {en: 1 · To the Shimmering Flats (32), it: 1 · Verso gli Shimmering Flats (32), de: '1 · Zu den Shimmering Flats (32)', fr: '1 · Vers les Shimmering Flats (32)'}
   steps:
   - id: sf001
     k: G
@@ -14,141 +14,169 @@ sections:
     en: 'fly to Freewind Post from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Freewind Post da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Freewind Post @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Freewind Post avec Doras @(45.1,63.9|Orgrimmar)'
   - id: sf002
     k: G
     race: [tauren]
     en: 'fly to Freewind Post from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'vola a Freewind Post da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal nach Freewind Post @(47.0,49.8|Thunder Bluff)'
+    fr: 'vole jusqu''à Freewind Post avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: sf003
     k: H
     en: 'set your hearthstone with Innkeeper Abeqwa @(46.1,51.5)'
     it: 'imposta l''hearthstone da Innkeeper Abeqwa @(46.1,51.5)'
     de: 'setz deinen Ruhestein bei Innkeeper Abeqwa @(46.1,51.5)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Abeqwa @(46.1,51.5)'
   - id: sf004
     k: A
     en: '**Family Tree** from Cliffwatcher Longhorn @(45.7,50.7). Keep it: Nataka Longhorn is at Ghost Walker Post, in Desolace.'
     it: '**Family Tree** da Cliffwatcher Longhorn @(45.7,50.7). Tienila: Nataka Longhorn è a Ghost Walker Post, in Desolace.'
     de: '**Family Tree** von Cliffwatcher Longhorn @(45.7,50.7). Heb sie auf: Nataka Longhorn ist am Ghost Walker Post in Desolace.'
+    fr: '**Family Tree** auprès de Cliffwatcher Longhorn @(45.7,50.7). Garde-la : Nataka Longhorn est à Ghost Walker Post, à Desolace.'
   - id: sf005
     k: G
     en: 'down the lift and east along the road through the canyon, into the Shimmering Flats to the Mirage Raceway @(78.0,77.1)'
     it: 'scendi con l''ascensore e vai a est lungo la strada nel canyon, fino agli Shimmering Flats e alla Mirage Raceway @(78.0,77.1)'
     de: 'den Lift hinunter und östlich die Straße durch den Canyon in die Shimmering Flats zum Mirage Raceway @(78.0,77.1)'
+    fr: 'descends l''ascenseur et va vers l''est par la route à travers le canyon, dans les Shimmering Flats jusqu''au Mirage Raceway @(78.0,77.1)'
   - id: sf006
     k: A
     en: '**Salt Flat Venom** from Fizzle Brassbolts @(78.1,77.1)'
     it: '**Salt Flat Venom** da Fizzle Brassbolts @(78.1,77.1)'
     de: '**Salt Flat Venom** von Fizzle Brassbolts @(78.1,77.1)'
+    fr: '**Salt Flat Venom** auprès de Fizzle Brassbolts @(78.1,77.1)'
   - id: sf007
     k: A
     en: '**Hardened Shells** from Wizzle Brassbolts @(78.1,77.1)'
     it: '**Hardened Shells** da Wizzle Brassbolts @(78.1,77.1)'
     de: '**Hardened Shells** von Wizzle Brassbolts @(78.1,77.1)'
+    fr: '**Hardened Shells** auprès de Wizzle Brassbolts @(78.1,77.1)'
   - id: sf008
     k: A
     en: '**Rocket Car Parts** and **Hemet Nesingwary** from Kravel Koalbeard @(77.8,77.3)'
     it: '**Rocket Car Parts** e **Hemet Nesingwary** da Kravel Koalbeard @(77.8,77.3)'
     de: '**Rocket Car Parts** und **Hemet Nesingwary** von Kravel Koalbeard @(77.8,77.3)'
+    fr: '**Rocket Car Parts** et **Hemet Nesingwary** auprès de Kravel Koalbeard @(77.8,77.3)'
   - k: N
     en: 'Keep Hemet Nesingwary for the next visit to Stranglethorn.'
     it: 'Tieni Hemet Nesingwary per la prossima visita a Stranglethorn.'
     de: 'Heb Hemet Nesingwary für den nächsten Besuch in Stranglethorn auf.'
+    fr: 'Garde Hemet Nesingwary pour ta prochaine visite à Stranglethorn.'
   - id: sf009
     k: A
     en: '**Load Lightening** from Pozzik, in the goblin camp @(80.2,75.9)'
     it: '**Load Lightening** da Pozzik, nell''accampamento goblin @(80.2,75.9)'
     de: '**Load Lightening** von Pozzik, im Goblin-Lager @(80.2,75.9)'
+    fr: '**Load Lightening** auprès de Pozzik, dans le camp gobelin @(80.2,75.9)'
   - id: sf010
     k: A
     en: '**A Bump in the Road** from Trackmaster Zherin @(81.6,78.0)'
     it: '**A Bump in the Road** da Trackmaster Zherin @(81.6,78.0)'
     de: '**A Bump in the Road** von Trackmaster Zherin @(81.6,78.0)'
-- title: {en: 2 · Around the salt flats (32–33), it: 2 · Il giro delle saline (32–33), de: '2 · Rund um die Salt Flats (32–33)'}
+    fr: '**A Bump in the Road** auprès de Trackmaster Zherin @(81.6,78.0)'
+- title: {en: 2 · Around the salt flats (32–33), it: 2 · Il giro delle saline (32–33), de: '2 · Rund um die Salt Flats (32–33)', fr: '2 · Autour des salt flats (32–33)'}
   steps:
   - k: N
     en: 'Pick up every Rocket Car Rubble you pass for **Rocket Car Parts**, and kill every Saltstone Crystalhide on your way for **A Bump in the Road**.'
     it: 'Raccogli ogni Rocket Car Rubble che incontri per **Rocket Car Parts**, e uccidi ogni Saltstone Crystalhide sulla strada per **A Bump in the Road**.'
     de: 'Sammle jedes Rocket Car Rubble auf, an dem du vorbeikommst, für **Rocket Car Parts**, und töte jeden Saltstone Crystalhide auf deinem Weg für **A Bump in the Road**.'
+    fr: 'Ramasse chaque Rocket Car Rubble que tu croises pour **Rocket Car Parts**, et tue chaque Saltstone Crystalhide sur ton chemin pour **A Bump in the Road**.'
   - id: sf011
     k: D
     en: '**A Bump in the Road**: 6 Saltstone Gazers, south of the raceway @(77.8,88.4)'
     it: '**A Bump in the Road**: 6 Saltstone Gazer, a sud della pista @(77.8,88.4)'
     de: '**A Bump in the Road**: 6 Saltstone Gazers, südlich der Rennstrecke @(77.8,88.4)'
+    fr: '**A Bump in the Road** : 6 Saltstone Gazers, au sud du raceway @(77.8,88.4)'
   - id: sf012
     k: D
     en: '**Salt Flat Venom**: Salty Scorpid Venoms from the Scorpid Terrors, east of the raceway @(82.0,75.7)'
     it: '**Salt Flat Venom**: Salty Scorpid Venom dagli Scorpid Terror, a est della pista @(82.0,75.7)'
     de: '**Salt Flat Venom**: Salty Scorpid Venoms von den Scorpid Terrors, östlich der Rennstrecke @(82.0,75.7)'
+    fr: '**Salt Flat Venom** : des Salty Scorpid Venoms sur les Scorpid Terrors, à l''est du raceway @(82.0,75.7)'
   - id: sf013
     k: D
     en: '**Load Lightening**: Hollow Vulture Bones from the Salt Flats Vultures and Scavengers, north along the east side @(84.1,65.1)'
     it: '**Load Lightening**: Hollow Vulture Bone dai Salt Flats Vulture e Scavenger, verso nord lungo il lato est @(84.1,65.1)'
     de: '**Load Lightening**: Hollow Vulture Bones von den Salt Flats Vultures und Scavengers, nördlich an der Ostseite entlang @(84.1,65.1)'
+    fr: '**Load Lightening** : des Hollow Vulture Bones sur les Salt Flats Vultures et Scavengers, vers le nord le long du côté est @(84.1,65.1)'
   - id: sf014
     k: D
     en: '**Hardened Shells**: Hardened Tortoise Shells from the Sparkleshell Snappers there @(82.9,66.3), then the Tortoises to the north-west @(75.2,56.0)'
     it: '**Hardened Shells**: Hardened Tortoise Shell dagli Sparkleshell Snapper lì @(82.9,66.3), poi dalle Tortoise a nord-ovest @(75.2,56.0)'
     de: '**Hardened Shells**: Hardened Tortoise Shells von den Sparkleshell Snappers dort @(82.9,66.3), dann von den Tortoises im Nordwesten @(75.2,56.0)'
+    fr: '**Hardened Shells** : des Hardened Tortoise Shells sur les Sparkleshell Snappers là-bas @(82.9,66.3), puis sur les Tortoises au nord-ouest @(75.2,56.0)'
   - id: sf015
     k: D
     en: '**A Bump in the Road**: 10 Saltstone Basilisks, in the north-west of the flats @(75.4,59.5)'
     it: '**A Bump in the Road**: 10 Saltstone Basilisk, a nord-ovest delle saline @(75.4,59.5)'
     de: '**A Bump in the Road**: 10 Saltstone Basilisks, im Nordwesten der Flats @(75.4,59.5)'
+    fr: '**A Bump in the Road** : 10 Saltstone Basilisks, dans le nord-ouest des flats @(75.4,59.5)'
   - id: sf016
     k: D
     en: '**Salt Flat Venom**: finish with the Scorpid Reavers on the way back south @(76.1,61.3)'
     it: '**Salt Flat Venom**: finisci con gli Scorpid Reaver tornando a sud @(76.1,61.3)'
     de: '**Salt Flat Venom**: Mach den Rest bei den Scorpid Reavers auf dem Rückweg nach Süden @(76.1,61.3)'
+    fr: '**Salt Flat Venom** : termine avec les Scorpid Reavers sur le chemin du retour vers le sud @(76.1,61.3)'
   - id: sf017
     k: D
     en: '**A Bump in the Road** and **Rocket Car Parts**: finish the 10 Crystalhides and the 30 parts on the way back to the raceway'
     it: '**A Bump in the Road** e **Rocket Car Parts**: finisci i 10 Crystalhide e le 30 parti tornando alla pista'
     de: '**A Bump in the Road** und **Rocket Car Parts**: Mach die 10 Crystalhides und die 30 Teile auf dem Rückweg zur Rennstrecke fertig'
-- title: {en: 3 · The Mirage Raceway (33), it: 3 · La Mirage Raceway (33), de: '3 · Der Mirage Raceway (33)'}
+    fr: '**A Bump in the Road** et **Rocket Car Parts** : termine les 10 Crystalhides et les 30 pièces sur le chemin du retour vers le raceway'
+- title: {en: 3 · The Mirage Raceway (33), it: 3 · La Mirage Raceway (33), de: '3 · Der Mirage Raceway (33)', fr: '3 · Le Mirage Raceway (33)'}
   steps:
   - id: sf018
     k: T
     en: '**Rocket Car Parts** to Kravel Koalbeard @(77.8,77.3)'
     it: '**Rocket Car Parts** a Kravel Koalbeard @(77.8,77.3)'
     de: '**Rocket Car Parts** bei Kravel Koalbeard abgeben @(77.8,77.3)'
+    fr: '**Rocket Car Parts** à Kravel Koalbeard @(77.8,77.3)'
   - id: sf019
     k: T
     en: '**Salt Flat Venom** to Fizzle Brassbolts @(78.1,77.1)'
     it: '**Salt Flat Venom** a Fizzle Brassbolts @(78.1,77.1)'
     de: '**Salt Flat Venom** bei Fizzle Brassbolts abgeben @(78.1,77.1)'
+    fr: '**Salt Flat Venom** à Fizzle Brassbolts @(78.1,77.1)'
   - id: sf020
     k: T
     en: '**Hardened Shells** to Wizzle Brassbolts @(78.1,77.1)'
     it: '**Hardened Shells** a Wizzle Brassbolts @(78.1,77.1)'
     de: '**Hardened Shells** bei Wizzle Brassbolts abgeben @(78.1,77.1)'
+    fr: '**Hardened Shells** à Wizzle Brassbolts @(78.1,77.1)'
   - k: N
     en: 'The Brassbolts then offer Encrusted Tail Fins and Martek the Exiled: skip both. The tail fins drop from elite murlocs in Stranglethorn, and Martek is in the Badlands.'
     it: 'I Brassbolt poi offrono Encrusted Tail Fins e Martek the Exiled: saltale entrambe. Le pinne cadono da murloc élite a Stranglethorn, e Martek è nelle Badlands.'
     de: 'Die Brassbolts bieten dann Encrusted Tail Fins und Martek the Exiled an: Überspring beide. Die Tail Fins droppen von Elite-Murlocs in Stranglethorn, und Martek ist in den Badlands.'
+    fr: 'Les Brassbolts te proposent ensuite Encrusted Tail Fins et Martek the Exiled : ignore les deux. Les tail fins sont lâchées par des murlocs élites à Stranglethorn, et Martek est dans les Badlands.'
   - id: sf021
     k: T
     en: '**Load Lightening** to Pozzik @(80.2,75.9)'
     it: '**Load Lightening** a Pozzik @(80.2,75.9)'
     de: '**Load Lightening** bei Pozzik abgeben @(80.2,75.9)'
+    fr: '**Load Lightening** à Pozzik @(80.2,75.9)'
   - k: N
     en: 'Pozzik then offers Goblin Sponsorship: skip it. It goes through Ratchet and Booty Bay for little XP until the end.'
     it: 'Pozzik poi offre Goblin Sponsorship: saltala. Passa per Ratchet e Booty Bay e dà poca XP fino alla fine.'
     de: 'Pozzik bietet dann Goblin Sponsorship an: Überspring sie. Sie führt über Ratchet und Booty Bay für wenig XP bis zum Ende.'
+    fr: 'Pozzik te propose ensuite Goblin Sponsorship : ignore-la. Elle passe par Ratchet et Booty Bay pour peu d''XP jusqu''à la fin.'
   - id: sf022
     k: T
     en: '**A Bump in the Road** to Trackmaster Zherin @(81.6,78.0)'
     it: '**A Bump in the Road** a Trackmaster Zherin @(81.6,78.0)'
     de: '**A Bump in the Road** bei Trackmaster Zherin abgeben @(81.6,78.0)'
-- title: {en: 4 · On to Desolace (33), it: 4 · Verso Desolace (33), de: '4 · Weiter nach Desolace (33)'}
+    fr: '**A Bump in the Road** à Trackmaster Zherin @(81.6,78.0)'
+- title: {en: 4 · On to Desolace (33), it: 4 · Verso Desolace (33), de: '4 · Weiter nach Desolace (33)', fr: '4 · Direction Desolace (33)'}
   steps:
   - id: sf023
     k: H
     en: 'hearth to Freewind Post'
     it: 'hearth a Freewind Post'
     de: 'Ruhestein nach Freewind Post'
+    fr: 'utilise ta pierre de foyer pour Freewind Post'
   - id: sf024
     k: G
     en: 'fly to Sun Rock Retreat from Nyse @(45.1,49.1)'
     it: 'vola a Sun Rock Retreat da Nyse @(45.1,49.1)'
     de: 'flieg mit Nyse nach Sun Rock Retreat @(45.1,49.1)'
+    fr: 'vole jusqu''à Sun Rock Retreat avec Nyse @(45.1,49.1)'

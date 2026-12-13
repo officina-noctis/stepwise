@@ -6,7 +6,7 @@ zone: Burning Steppes
 levels: 55–60
 faction: alliance
 sections:
-- title: {en: 1 · Morgan's Vigil and Flame Crest (55+), it: 1 · Morgan's Vigil e Flame Crest (55+), de: '1 · Morgan''s Vigil und Flame Crest (55+)'}
+- title: {en: 1 · Morgan's Vigil and Flame Crest (55+), it: 1 · Morgan's Vigil e Flame Crest (55+), de: '1 · Morgan''s Vigil und Flame Crest (55+)', fr: '1 · Morgan''s Vigil et Flame Crest (55+)'}
   steps:
   - id: xlb001
     k: A
@@ -14,31 +14,36 @@ sections:
     en: '**Put Her Down** from Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     it: '**Put Her Down** da Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     de: '**Put Her Down** von Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
+    fr: '**Put Her Down** auprès de Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
   - id: xlb002
     k: G
     loc: out
     en: west along the road to Flame Crest
     it: a ovest lungo la strada fino a Flame Crest
     de: 'westlich die Straße entlang nach Flame Crest'
+    fr: 'va vers l''ouest par la route jusqu''à Flame Crest'
   - id: xlb003
     k: A
     loc: out
     en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** from Kibler, in the Flame Crest cave @(65.9,21.9|Burning Steppes)'
     it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** da Kibler, nella grotta di Flame Crest @(65.9,21.9|Burning Steppes)'
     de: '**Kibler''s Exotic Pets** und **En-Ay-Es-Tee-Why** von Kibler, in der Höhle von Flame Crest @(65.9,21.9|Burning Steppes)'
+    fr: '**Kibler''s Exotic Pets** et **En-Ay-Es-Tee-Why** auprès de Kibler, dans la grotte de Flame Crest @(65.9,21.9|Burning Steppes)'
   - id: xlb004
     k: A
     loc: out
     en: '**Mother''s Milk** from Ragged John, just outside the cave @(65.0,23.8|Burning Steppes)'
     it: '**Mother''s Milk** da Ragged John, appena fuori dalla grotta @(65.0,23.8|Burning Steppes)'
     de: '**Mother''s Milk** von Ragged John, direkt vor der Höhle @(65.0,23.8|Burning Steppes)'
+    fr: '**Mother''s Milk** auprès de Ragged John, juste devant la grotte @(65.0,23.8|Burning Steppes)'
   - id: xlb005
     k: G
     loc: out
     en: west into Blackrock Mountain and up to Lower Blackrock Spire
     it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
     de: 'westlich in den Blackrock Mountain und hoch nach Lower Blackrock Spire'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Lower Blackrock Spire'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: xlb025
     k: A
@@ -46,110 +51,129 @@ sections:
     en: '**Seal of Ascension** from Vaelan, the Scarshield Infiltrator near the start, from level 57. It leads to the key of Upper Blackrock Spire.'
     it: '**Seal of Ascension** da Vaelan, lo Scarshield Infiltrator vicino all''inizio, dal livello 57. Porta alla chiave di Upper Blackrock Spire.'
     de: '**Seal of Ascension** von Vaelan, dem Scarshield Infiltrator nahe dem Start, ab Level 57. Sie führt zum Schlüssel für Upper Blackrock Spire.'
+    fr: '**Seal of Ascension** auprès de Vaelan, le Scarshield Infiltrator près du début, à partir du niveau 57. Elle mène à la clé d''Upper Blackrock Spire.'
   - id: xlb006
     k: D
     loc: in
     en: '**Kibler''s Exotic Pets**: cage a Bloodaxe Worg Pup with Kibler''s cage'
     it: '**Kibler''s Exotic Pets**: metti in gabbia un Bloodaxe Worg Pup con la gabbia di Kibler'
     de: '**Kibler''s Exotic Pets**: Fang einen Bloodaxe Worg Pup mit Kiblers Käfig'
+    fr: '**Kibler''s Exotic Pets** : mets un Bloodaxe Worg Pup en cage avec la cage de Kibler'
   - id: xlb007
     k: D
     loc: in
     en: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs from the egg sacs in the Skitterweb Tunnels'
     it: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Egg dalle sacche di uova negli Skitterweb Tunnels'
     de: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs aus den Eiersäcken in den Skitterweb Tunnels'
+    fr: '**En-Ay-Es-Tee-Why** : 15 Spire Spider Eggs sur les sacs d''œufs dans les Skitterweb Tunnels'
   - id: xlb008
     k: D
     loc: in
     en: '**Mother''s Milk**: let Mother Smolderweb poison you, then keep the debuff until you reach Ragged John'
     it: '**Mother''s Milk**: fatti avvelenare da Mother Smolderweb, poi tieni il debuff fino a Ragged John'
     de: '**Mother''s Milk**: Lass dich von Mother Smolderweb vergiften und behalte dann den Debuff, bis du Ragged John erreichst'
+    fr: '**Mother''s Milk** : laisse Mother Smolderweb t''empoisonner, puis garde le debuff jusqu''à Ragged John'
   - id: xlb009
     k: A
     loc: in
     en: '**Urok Doomhowl** from Warosh, in Hordemar City'
     it: '**Urok Doomhowl** da Warosh, a Hordemar City'
     de: '**Urok Doomhowl** von Warosh, in Hordemar City'
+    fr: '**Urok Doomhowl** auprès de Warosh, à Hordemar City'
   - id: xlb010
     k: D
     loc: in
     en: '**Urok Doomhowl**: a Roughshod Pike and Omokk''s Head; use the head at Urok''s Tribute Pile past the Skitterweb Tunnels and kill Urok for Warosh''s Mojo'
     it: '**Urok Doomhowl**: una Roughshod Pike e la testa di Omokk; usa la testa all''Urok''s Tribute Pile oltre gli Skitterweb Tunnels e uccidi Urok per il Warosh''s Mojo'
     de: '**Urok Doomhowl**: eine Roughshod Pike und Omokk''s Head; benutze den Kopf an Uroks Tribute Pile hinter den Skitterweb Tunnels und töte Urok für Warosh''s Mojo'
+    fr: '**Urok Doomhowl** : une Roughshod Pike et la Omokk''s Head ; utilise la tête au Urok''s Tribute Pile après les Skitterweb Tunnels et tue Urok pour le Warosh''s Mojo'
   - id: xlb011
     k: T
     loc: in
     en: '**Urok Doomhowl** to Warosh'
     it: '**Urok Doomhowl** a Warosh'
     de: '**Urok Doomhowl** bei Warosh abgeben'
+    fr: '**Urok Doomhowl** à Warosh'
   - id: xlb012
     k: A
     loc: in
     en: '**Bijou''s Belongings** from Bijou, on a ledge over Hordemar City, up the ramp from Tazz''Alaor'
     it: '**Bijou''s Belongings** da Bijou, su una sporgenza sopra Hordemar City, su per la rampa da Tazz''Alaor'
     de: '**Bijou''s Belongings** von Bijou, auf einem Vorsprung über Hordemar City, die Rampe hoch von Tazz''Alaor'
+    fr: '**Bijou''s Belongings** auprès de Bijou, sur un rebord au-dessus de Hordemar City, en haut de la rampe depuis Tazz''Alaor'
   - id: xlb013
     k: D
     loc: in
     en: '**Bijou''s Belongings**: the treasure box in a corner of Hordemar City; its spot changes'
     it: '**Bijou''s Belongings**: la cassa del tesoro in un angolo di Hordemar City; il punto cambia'
     de: '**Bijou''s Belongings**: die Schatztruhe in einer Ecke von Hordemar City; ihr Platz ändert sich'
+    fr: '**Bijou''s Belongings** : le coffre au trésor dans un coin de Hordemar City ; son emplacement change'
   - id: xlb014
     k: T
     loc: in
     en: '**Bijou''s Belongings** to Bijou'
     it: '**Bijou''s Belongings** a Bijou'
     de: '**Bijou''s Belongings** bei Bijou abgeben'
+    fr: '**Bijou''s Belongings** à Bijou'
   - id: xlb015
     k: A
     loc: in
     en: '**Message to Maxwell** from Bijou'
     it: '**Message to Maxwell** da Bijou'
     de: '**Message to Maxwell** von Bijou'
+    fr: '**Message to Maxwell** auprès de Bijou'
   - k: N
     en: 'For Maxwell''s Mission in the same run, leave before you kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak: run to Maxwell at Morgan''s Vigil (about four minutes), then come back. Otherwise take it for a second run.'
     it: 'Per Maxwell''s Mission nella stessa run, esci prima di uccidere War Master Voone, Highlord Omokk e Overlord Wyrmthalak: corri da Maxwell a Morgan''s Vigil (circa quattro minuti), poi torna. Altrimenti tienila per una seconda run.'
     de: 'Für Maxwell''s Mission im selben Run musst du gehen, bevor du War Master Voone, Highlord Omokk und Overlord Wyrmthalak tötest: Lauf zu Maxwell in Morgan''s Vigil (etwa vier Minuten) und komm dann zurück. Sonst nimm sie für einen zweiten Run.'
+    fr: 'Pour Maxwell''s Mission dans le même passage, pars avant de tuer War Master Voone, Highlord Omokk et Overlord Wyrmthalak : cours jusqu''à Maxwell à Morgan''s Vigil (environ quatre minutes), puis reviens. Sinon, prends-la pour un deuxième passage.'
   - id: xlb016
     k: D
     loc: in
     en: '**Put Her Down**: kill Halycon'
     it: '**Put Her Down**: uccidi Halycon'
     de: '**Put Her Down**: Töte Halycon'
+    fr: '**Put Her Down** : tue Halycon'
   - id: xlb017
     k: D
     loc: in
     en: '**Maxwell''s Mission**: kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak'
     it: '**Maxwell''s Mission**: uccidi War Master Voone, Highlord Omokk e Overlord Wyrmthalak'
     de: '**Maxwell''s Mission**: Töte War Master Voone, Highlord Omokk und Overlord Wyrmthalak'
+    fr: '**Maxwell''s Mission** : tue War Master Voone, Highlord Omokk et Overlord Wyrmthalak'
   - id: xlb018
     k: A
     loc: in
     en: '**General Drakkisath''s Command**: right-click the order that Overlord Wyrmthalak drops. It goes to Maxwell, and leads to Upper Blackrock Spire.'
     it: '**General Drakkisath''s Command**: clic destro sull''ordine che lascia Overlord Wyrmthalak. Va a Maxwell e porta a Upper Blackrock Spire.'
     de: '**General Drakkisath''s Command**: Rechtsklick auf den Befehl, den Overlord Wyrmthalak droppt. Er geht an Maxwell und führt nach Upper Blackrock Spire.'
+    fr: '**General Drakkisath''s Command** : clic droit sur l''ordre que lâche Overlord Wyrmthalak. Il va à Maxwell et mène à Upper Blackrock Spire.'
   - id: xlb026
     k: D
     loc: in
     en: '**Seal of Ascension**: the Gemstone of Spirestone from Highlord Omokk, of Smolderthorn from War Master Voone and of Bloodaxe from Overlord Wyrmthalak, and the Unadorned Seal of Ascension from the Scarshield orcs'
     it: '**Seal of Ascension**: la Gemstone of Spirestone da Highlord Omokk, quella di Smolderthorn da War Master Voone e quella di Bloodaxe da Overlord Wyrmthalak, e l''Unadorned Seal of Ascension dagli orchi Scarshield'
     de: '**Seal of Ascension**: der Gemstone of Spirestone von Highlord Omokk, der von Smolderthorn von War Master Voone und der von Bloodaxe von Overlord Wyrmthalak, und das Unadorned Seal of Ascension von den Scarshield-Orcs'
+    fr: '**Seal of Ascension** : la Gemstone of Spirestone sur Highlord Omokk, celle de Smolderthorn sur War Master Voone et celle de Bloodaxe sur Overlord Wyrmthalak, et le Unadorned Seal of Ascension sur les orcs Scarshield'
   - id: xlb027
     k: T
     loc: in
     en: '**Seal of Ascension** to Vaelan, back near the start'
     it: '**Seal of Ascension** a Vaelan, di nuovo vicino all''inizio'
     de: '**Seal of Ascension** bei Vaelan abgeben, wieder nahe dem Start'
+    fr: '**Seal of Ascension** à Vaelan, de retour près du début'
   - id: xlb028
     k: A
     loc: in
     en: 'the next **Seal of Ascension** from Vaelan: it goes on in the Upper Blackrock Spire guide'
     it: 'la **Seal of Ascension** successiva da Vaelan: continua nella guida di Upper Blackrock Spire'
     de: 'das nächste **Seal of Ascension** von Vaelan: Es geht im Guide für Upper Blackrock Spire weiter'
+    fr: 'le **Seal of Ascension** suivant auprès de Vaelan : il continue dans le guide d''Upper Blackrock Spire'
 - title:
     en: 3 · Morgan's Vigil, in the middle or after the run
     it: 3 · Morgan's Vigil, a metà o dopo la run
     de: '3 · Morgan''s Vigil, mittendrin oder nach dem Run'
+    fr: '3 · Morgan''s Vigil, au milieu ou après le donjon'
     _flow: false
   steps:
   - id: xlb019
@@ -158,33 +182,39 @@ sections:
     en: '**Message to Maxwell** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**Message to Maxwell** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**Message to Maxwell** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes)'
+    fr: '**Message to Maxwell** à Marshal Maxwell @(84.7,69.0|Burning Steppes)'
   - id: xlb020
     k: A
     loc: out
     en: '**Maxwell''s Mission** from Marshal Maxwell'
     it: '**Maxwell''s Mission** dal Marshal Maxwell'
     de: '**Maxwell''s Mission** von Marshal Maxwell'
+    fr: '**Maxwell''s Mission** auprès de Marshal Maxwell'
   - id: xlb021
     k: T
     loc: out
     en: '**Mother''s Milk** to Ragged John, still poisoned @(65.0,23.8|Burning Steppes)'
     it: '**Mother''s Milk** a Ragged John, ancora avvelenato @(65.0,23.8|Burning Steppes)'
     de: '**Mother''s Milk** bei Ragged John abgeben, noch vergiftet @(65.0,23.8|Burning Steppes)'
+    fr: '**Mother''s Milk** à Ragged John, toujours empoisonné @(65.0,23.8|Burning Steppes)'
   - id: xlb022
     k: T
     loc: out
     en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** to Kibler @(65.9,21.9|Burning Steppes)'
     it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** a Kibler @(65.9,21.9|Burning Steppes)'
     de: '**Kibler''s Exotic Pets** und **En-Ay-Es-Tee-Why** bei Kibler abgeben @(65.9,21.9|Burning Steppes)'
+    fr: '**Kibler''s Exotic Pets** et **En-Ay-Es-Tee-Why** à Kibler @(65.9,21.9|Burning Steppes)'
   - id: xlb023
     k: T
     loc: out
     en: '**Put Her Down** to Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     it: '**Put Her Down** a Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
     de: '**Put Her Down** bei Helendis Riverhorn abgeben @(85.8,68.9|Burning Steppes)'
+    fr: '**Put Her Down** à Helendis Riverhorn @(85.8,68.9|Burning Steppes)'
   - id: xlb024
     k: T
     loc: out
     en: '**Maxwell''s Mission** and **General Drakkisath''s Command** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**Maxwell''s Mission** e **General Drakkisath''s Command** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**Maxwell''s Mission** und **General Drakkisath''s Command** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes)'
+    fr: '**Maxwell''s Mission** et **General Drakkisath''s Command** à Marshal Maxwell @(84.7,69.0|Burning Steppes)'

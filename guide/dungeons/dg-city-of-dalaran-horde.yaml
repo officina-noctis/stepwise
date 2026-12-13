@@ -6,7 +6,7 @@ zone: Alterac Mountains
 levels: 30–35
 faction: horde
 sections:
-- title: {en: 1 · Undercity and Tarren Mill (30+), it: 1 · Undercity e Tarren Mill (30+), de: '1 · Undercity und Tarren Mill (30+)'}
+- title: {en: 1 · Undercity and Tarren Mill (30+), it: 1 · Undercity e Tarren Mill (30+), de: '1 · Undercity und Tarren Mill (30+)', fr: '1 · Undercity et Tarren Mill (30+)'}
   steps:
   - id: ycd001
     k: A
@@ -14,73 +14,85 @@ sections:
     en: '**Source of Power** from Doctor Martin Felben, in the Apothecarium @(46.6,74.1|Undercity)'
     it: '**Source of Power** dal Doctor Martin Felben, nell''Apothecarium @(46.6,74.1|Undercity)'
     de: '**Source of Power** von Doctor Martin Felben, im Apothecarium @(46.6,74.1|Undercity)'
+    fr: '**Source of Power** auprès de Doctor Martin Felben, dans l''Apothecarium @(46.6,74.1|Undercity)'
   - id: ycd002
     k: G
     loc: out
     en: fly from the Undercity to Tarren Mill
     it: vola da Undercity a Tarren Mill
     de: 'flieg von der Undercity nach Tarren Mill'
+    fr: 'vole de l''Undercity jusqu''à Tarren Mill'
   - id: ycd003
     k: A
     loc: out
     en: '**Dalaran Patrols** from Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills), after Prison Break In and Key to the City'
     it: '**Dalaran Patrols** dal Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills), dopo Prison Break In e Key to the City'
     de: '**Dalaran Patrols** von Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills), nach Prison Break In und Key to the City'
+    fr: '**Dalaran Patrols** auprès de Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills), après Prison Break In et Key to the City'
   - id: ycd004
     k: A
     loc: out
     en: '**The Grave Knight** from Melisara, next to Voidglare @(62.6,20.7|Hillsbrad Foothills)'
     it: '**The Grave Knight** da Melisara, vicino a Voidglare @(62.6,20.7|Hillsbrad Foothills)'
     de: '**The Grave Knight** von Melisara, neben Voidglare @(62.6,20.7|Hillsbrad Foothills)'
+    fr: '**The Grave Knight** auprès de Melisara, à côté de Voidglare @(62.6,20.7|Hillsbrad Foothills)'
   - id: ycd005
     k: G
     loc: out
     en: ride north-west into the Alterac Mountains, to the ruins outside the east wall of Dalaran
     it: cavalca a nord-ovest nelle Alterac Mountains, fino alle rovine fuori dal muro est di Dalaran
     de: 'reite nach Nordwesten in die Alterac Mountains, zu den Ruinen vor der Ostmauer von Dalaran'
+    fr: 'va vers le nord-ouest dans les Alterac Mountains, jusqu''aux ruines devant le mur est de Dalaran'
   - id: ycd006
     k: D
     loc: out
     en: '**Dalaran Patrols**: 6 Dalaran Summoners and the Elemental Slaves in the ruins @(24.6,57.9|Alterac Mountains)'
     it: '**Dalaran Patrols**: 6 Dalaran Summoner e gli Elemental Slave nelle rovine @(24.6,57.9|Alterac Mountains)'
     de: '**Dalaran Patrols**: 6 Dalaran Summoners und die Elemental Slaves in den Ruinen @(24.6,57.9|Alterac Mountains)'
+    fr: '**Dalaran Patrols** : 6 Dalaran Summoners et les Elemental Slaves dans les ruines @(24.6,57.9|Alterac Mountains)'
   - id: ycd007
     k: G
     loc: out
     en: back to Tarren Mill
     it: torna a Tarren Mill
     de: 'zurück nach Tarren Mill'
+    fr: 'retourne à Tarren Mill'
   - id: ycd008
     k: T
     loc: out
     en: '**Dalaran Patrols** to Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
     it: '**Dalaran Patrols** al Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
     de: '**Dalaran Patrols** bei Magus Wordeen Voidglare abgeben @(61.6,20.9|Hillsbrad Foothills)'
+    fr: '**Dalaran Patrols** à Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
   - id: ycd009
     k: A
     loc: out
     en: '**Blood in the Streets** from Magus Wordeen Voidglare'
     it: '**Blood in the Streets** dal Magus Wordeen Voidglare'
     de: '**Blood in the Streets** von Magus Wordeen Voidglare'
+    fr: '**Blood in the Streets** auprès de Magus Wordeen Voidglare'
   - id: ycd010
     k: G
     loc: out
     en: ride west to Lordamere Lake and follow its shore round to the Dalaran sewer entrance, below the walls on the west shore
     it: cavalca a ovest fino al Lordamere Lake e seguine la riva fino all'ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest
     de: 'reite nach Westen zum Lordamere Lake und folge seinem Ufer bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer'
+    fr: 'va vers l''ouest jusqu''à Lordamere Lake et suis sa rive jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest'
   - id: ycd011
     k: T
     loc: out
     en: '**Blood in the Streets** to the Image of Archmage Modera, outside the sewers @(68.6,45.1|Silverpine Forest)'
     it: '**Blood in the Streets** all''Image of Archmage Modera, fuori dalle fogne @(68.6,45.1|Silverpine Forest)'
     de: '**Blood in the Streets** beim Image of Archmage Modera abgeben, vor der Kanalisation @(68.6,45.1|Silverpine Forest)'
+    fr: '**Blood in the Streets** à l''Image of Archmage Modera, devant les égouts @(68.6,45.1|Silverpine Forest)'
   - id: ycd012
     k: A
     loc: out
     en: '**Heart of Disruption** from the Image of Archmage Modera. She also gives the Dalaran Sewer Key: one player in the group needs it to open the dungeon.'
     it: '**Heart of Disruption** dall''Image of Archmage Modera. Ti dà anche la Dalaran Sewer Key: a un giocatore del gruppo serve per aprire il dungeon.'
     de: '**Heart of Disruption** vom Image of Archmage Modera. Sie gibt dir auch den Dalaran Sewer Key: Ein Spieler in der Gruppe braucht ihn, um den Dungeon zu öffnen.'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: '**Heart of Disruption** auprès de l''Image of Archmage Modera. Elle donne aussi la Dalaran Sewer Key : un joueur du groupe en a besoin pour ouvrir le donjon.'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: ycd013
     k: A
@@ -88,37 +100,43 @@ sections:
     en: '**Opportunistic Education** from Rexxie Copperclutch: turn right just after you enter, she''s digging through treasure'
     it: '**Opportunistic Education** da Rexxie Copperclutch: gira a destra appena entri, sta frugando in un tesoro'
     de: '**Opportunistic Education** von Rexxie Copperclutch: Geh gleich nach dem Eingang rechts, sie wühlt in Schätzen'
+    fr: '**Opportunistic Education** auprès de Rexxie Copperclutch : tourne à droite juste après l''entrée, elle fouille dans un trésor'
   - id: ycd014
     k: D
     loc: in
     en: '**The Grave Knight**: kill Atrexis the Grave Knight, the first boss, in the summoning circle in the middle of the sewers'
     it: '**The Grave Knight**: uccidi Atrexis the Grave Knight, il primo boss, nel cerchio di evocazione al centro delle fogne'
     de: '**The Grave Knight**: Töte Atrexis the Grave Knight, den ersten Boss, im Beschwörungskreis mitten in der Kanalisation'
+    fr: '**The Grave Knight** : tue Atrexis the Grave Knight, le premier boss, dans le cercle d''invocation au milieu des égouts'
   - id: ycd015
     k: D
     loc: in
     en: '**Source of Power**: 6 Cracked Sentry Cores from the Fragmented Sentry golems on the streets. Some lie already broken: click them. One run often isn''t enough: finish what you can.'
     it: '**Source of Power**: 6 Cracked Sentry Core dai golem Fragmented Sentry nelle strade. Alcuni sono già rotti a terra: cliccali. Spesso una run non basta: fai quello che puoi.'
     de: '**Source of Power**: 6 Cracked Sentry Cores von den Fragmented Sentry-Golems auf den Straßen. Einige liegen schon kaputt da: Klick sie an. Ein Run reicht oft nicht: Mach fertig, was du kannst.'
+    fr: '**Source of Power** : 6 Cracked Sentry Cores sur les golems Fragmented Sentry dans les rues. Certains sont déjà cassés : clique dessus. Un seul passage ne suffit souvent pas : finis ce que tu peux.'
   - id: ycd016
     k: D
     loc: in
     en: '**Opportunistic Education**: The Founding of Dalaran. Go through the Silver Enclave to the Atrium of Fortune, clear the Angry Tomes, and click the book that sticks out of the shelves at the far end.'
     it: '**Opportunistic Education**: The Founding of Dalaran. Attraversa il Silver Enclave fino all''Atrium of Fortune, ripulisci gli Angry Tome e clicca il libro che sporge dagli scaffali in fondo.'
     de: '**Opportunistic Education**: The Founding of Dalaran. Geh durch die Silver Enclave zum Atrium of Fortune, räum die Angry Tomes und klick das Buch, das am hinteren Ende aus den Regalen ragt.'
+    fr: '**Opportunistic Education** : The Founding of Dalaran. Traverse la Silver Enclave jusqu''à l''Atrium of Fortune, nettoie les Angry Tomes et clique sur le livre qui dépasse des étagères tout au fond.'
   - id: ycd017
     k: D
     loc: in
     en: '**Heart of Disruption**: the Arcane Mote from the Shade of the Archmage, the last boss, in the Violet Chamber. Archmage Modera opens the portal on the steps of the Violet Citadel.'
     it: '**Heart of Disruption**: l''Arcane Mote dallo Shade of the Archmage, l''ultimo boss, nella Violet Chamber. L''Archmage Modera apre il portale sui gradini della Violet Citadel.'
     de: '**Heart of Disruption**: das Arcane Mote vom Shade of the Archmage, dem letzten Boss, in der Violet Chamber. Archmage Modera öffnet das Portal auf den Stufen der Violet Citadel.'
+    fr: '**Heart of Disruption** : l''Arcane Mote sur le Shade of the Archmage, le dernier boss, dans la Violet Chamber. Archmage Modera ouvre le portail sur les marches de la Violet Citadel.'
   - id: ycd018
     k: T
     loc: in
     en: '**Opportunistic Education** to Rexxie Copperclutch, on your way out'
     it: '**Opportunistic Education** a Rexxie Copperclutch, mentre esci'
     de: '**Opportunistic Education** bei Rexxie Copperclutch abgeben, auf dem Weg nach draußen'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: '**Opportunistic Education** à Rexxie Copperclutch, en sortant'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: ycd019
     k: G
@@ -126,37 +144,44 @@ sections:
     en: back east to Tarren Mill
     it: torna a est verso Tarren Mill
     de: 'zurück nach Osten nach Tarren Mill'
+    fr: 'retourne vers l''est jusqu''à Tarren Mill'
   - id: ycd020
     k: T
     loc: out
     en: '**Heart of Disruption** to Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
     it: '**Heart of Disruption** al Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
     de: '**Heart of Disruption** bei Magus Wordeen Voidglare abgeben @(61.6,20.9|Hillsbrad Foothills)'
+    fr: '**Heart of Disruption** à Magus Wordeen Voidglare @(61.6,20.9|Hillsbrad Foothills)'
   - id: ycd021
     k: T
     loc: out
     en: '**The Grave Knight** to Melisara @(62.6,20.7|Hillsbrad Foothills)'
     it: '**The Grave Knight** a Melisara @(62.6,20.7|Hillsbrad Foothills)'
     de: '**The Grave Knight** bei Melisara abgeben @(62.6,20.7|Hillsbrad Foothills)'
+    fr: '**The Grave Knight** à Melisara @(62.6,20.7|Hillsbrad Foothills)'
   - id: ycd022
     k: A
     loc: out
     en: '**Shrewd Negotiations** from Magus Wordeen Voidglare. It only asks you to talk to the Image of Archmage Modera by the sewers: keep it for your next run.'
     it: '**Shrewd Negotiations** dal Magus Wordeen Voidglare. Chiede solo di parlare con l''Image of Archmage Modera vicino alle fogne: tienila per la prossima run.'
     de: '**Shrewd Negotiations** von Magus Wordeen Voidglare. Sie verlangt nur, dass du mit dem Image of Archmage Modera an der Kanalisation sprichst: Heb sie für deinen nächsten Run auf.'
+    fr: '**Shrewd Negotiations** auprès de Magus Wordeen Voidglare. Elle te demande seulement de parler à l''Image of Archmage Modera près des égouts : garde-la pour ton prochain passage.'
   - id: ycd023
     k: T
     loc: out
     en: '**Source of Power** to Doctor Martin Felben @(46.6,74.1|Undercity), on your next visit to the Undercity'
     it: '**Source of Power** al Doctor Martin Felben @(46.6,74.1|Undercity), alla prossima visita a Undercity'
     de: '**Source of Power** bei Doctor Martin Felben abgeben @(46.6,74.1|Undercity), bei deinem nächsten Besuch in der Undercity'
+    fr: '**Source of Power** à Doctor Martin Felben @(46.6,74.1|Undercity), à ta prochaine visite à l''Undercity'
   - id: ycd024
     k: T
     loc: out
     en: '**Shrewd Negotiations** to the Image of Archmage Modera @(68.6,45.1|Silverpine Forest), the next time you pass by the sewers'
     it: '**Shrewd Negotiations** all''Image of Archmage Modera @(68.6,45.1|Silverpine Forest), la prossima volta che passi dalle fogne'
     de: '**Shrewd Negotiations** beim Image of Archmage Modera abgeben @(68.6,45.1|Silverpine Forest), wenn du das nächste Mal an der Kanalisation vorbeikommst'
+    fr: '**Shrewd Negotiations** à l''Image of Archmage Modera @(68.6,45.1|Silverpine Forest), la prochaine fois que tu passes près des égouts'
   - k: N
     en: 'The city above the sewers is hostile to the Horde: hand everything in at Tarren Mill and at the Image of Modera, not inside Dalaran.'
     it: 'La città sopra le fogne è ostile all''Orda: consegna tutto a Tarren Mill e all''Image of Modera, non dentro Dalaran.'
     de: 'Die Stadt über der Kanalisation ist der Horde feindlich gesinnt: Gib alles in Tarren Mill und beim Image of Modera ab, nicht in Dalaran.'
+    fr: 'La ville au-dessus des égouts est hostile à la Horde : rends tout à Tarren Mill et à l''Image of Modera, pas dans Dalaran.'

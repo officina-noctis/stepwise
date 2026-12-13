@@ -6,7 +6,7 @@ zone: Burning Steppes
 levels: 52–60
 faction: horde
 sections:
-- title: {en: 1 · The Undercity and Mulgore (50+), it: 1 · Undercity e Mulgore (50+), de: '1 · Die Undercity und Mulgore (50+)'}
+- title: {en: 1 · The Undercity and Mulgore (50+), it: 1 · Undercity e Mulgore (50+), de: '1 · Die Undercity und Mulgore (50+)', fr: '1 · L''Undercity et Mulgore (50+)'}
   steps:
   - id: ybd001
     k: A
@@ -14,19 +14,22 @@ sections:
     en: '**Vivian Lagrave** from Apothecary Zinge, in the Apothecarium @(50.1,68.0|Undercity)'
     it: '**Vivian Lagrave** dall''Apothecary Zinge, nell''Apothecarium @(50.1,68.0|Undercity)'
     de: '**Vivian Lagrave** von Apothecary Zinge, im Apothecarium @(50.1,68.0|Undercity)'
+    fr: '**Vivian Lagrave** auprès d''Apothecary Zinge, dans l''Apothecarium @(50.1,68.0|Undercity)'
   - id: ybd002
     k: A
     loc: out
     en: '**Fragment of the Firelands** from Alaana Stormwalker, on the Skywatcher Plateau just north of Thunder Bluff @(33.4,22.5|Mulgore), if you pass by'
     it: '**Fragment of the Firelands** da Alaana Stormwalker, sullo Skywatcher Plateau appena a nord di Thunder Bluff @(33.4,22.5|Mulgore), se passi di lì'
     de: '**Fragment of the Firelands** von Alaana Stormwalker, auf dem Skywatcher Plateau nördlich von Thunder Bluff @(33.4,22.5|Mulgore), wenn du vorbeikommst'
+    fr: '**Fragment of the Firelands** auprès d''Alaana Stormwalker, sur le Skywatcher Plateau juste au nord de Thunder Bluff @(33.4,22.5|Mulgore), si tu passes par là'
   - id: ybd003
     k: G
     loc: out
     en: fly to Kargath, in the Badlands
     it: vola a Kargath, nelle Badlands
     de: 'flieg nach Kargath, in den Badlands'
-- title: {en: 2 · Kargath and Lotwil, it: 2 · Kargath e Lotwil, de: '2 · Kargath und Lotwil'}
+    fr: 'vole jusqu''à Kargath, dans les Badlands'
+- title: {en: 2 · Kargath and Lotwil, it: 2 · Kargath e Lotwil, de: '2 · Kargath und Lotwil', fr: '2 · Kargath et Lotwil'}
   steps:
   - id: ybd004
     k: T
@@ -34,67 +37,78 @@ sections:
     en: '**Vivian Lagrave** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     it: '**Vivian Lagrave** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     de: '**Vivian Lagrave** bei Shadowmage Vivian Lagrave abgeben @(2.9,47.8|Badlands)'
+    fr: '**Vivian Lagrave** à Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
   - id: ybd005
     k: A
     loc: out
     en: '**Lost Thunderbrew Recipe** from Shadowmage Vivian Lagrave'
     it: '**Lost Thunderbrew Recipe** dalla Shadowmage Vivian Lagrave'
     de: '**Lost Thunderbrew Recipe** von Shadowmage Vivian Lagrave'
+    fr: '**Lost Thunderbrew Recipe** auprès de Shadowmage Vivian Lagrave'
   - id: ybd006
     k: A
     loc: out
     en: '**Disharmony of Flame** from Thunderheart @(3.3,48.3|Badlands)'
     it: '**Disharmony of Flame** da Thunderheart @(3.3,48.3|Badlands)'
     de: '**Disharmony of Flame** von Thunderheart @(3.3,48.3|Badlands)'
+    fr: '**Disharmony of Flame** auprès de Thunderheart @(3.3,48.3|Badlands)'
   - id: ybd007
     k: A
     loc: out
     en: '**KILL ON SIGHT: Dark Iron Dwarves** from the WANTED poster by Warlord Goretooth @(5.8,47.5|Badlands)'
     it: '**KILL ON SIGHT: Dark Iron Dwarves** dal manifesto WANTED vicino al Warlord Goretooth @(5.8,47.5|Badlands)'
     de: '**KILL ON SIGHT: Dark Iron Dwarves** vom WANTED-Aushang bei Warlord Goretooth @(5.8,47.5|Badlands)'
+    fr: '**KILL ON SIGHT: Dark Iron Dwarves** sur l''affiche WANTED près de Warlord Goretooth @(5.8,47.5|Badlands)'
   - id: ybd008
     k: A
     loc: out
     en: 'the next **The Rise of the Machines** from Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), after its first part'
     it: 'la successiva **The Rise of the Machines** dalla Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), dopo la prima parte'
     de: 'das nächste **The Rise of the Machines** von Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), nach dem ersten Teil'
+    fr: 'le **The Rise of the Machines** suivant auprès de Hierophant Theodora Mulvadania @(3.0,47.8|Badlands), après sa première partie'
   - id: ybd009
     k: G
     loc: out
     en: east along the road to Lotwil Veriatus's camp
     it: a est lungo la strada fino all'accampamento di Lotwil Veriatus
     de: 'östlich die Straße entlang zu Lotwil Veriatus'' Lager'
+    fr: 'va vers l''est par la route jusqu''au camp de Lotwil Veriatus'
   - id: ybd010
     k: T
     loc: out
     en: '**The Rise of the Machines** to Lotwil Veriatus @(26.0,44.9|Badlands)'
     it: '**The Rise of the Machines** a Lotwil Veriatus @(26.0,44.9|Badlands)'
     de: '**The Rise of the Machines** bei Lotwil Veriatus abgeben @(26.0,44.9|Badlands)'
+    fr: '**The Rise of the Machines** à Lotwil Veriatus @(26.0,44.9|Badlands)'
   - id: ybd011
     k: A
     loc: out
     en: 'the next **The Rise of the Machines** from Lotwil Veriatus'
     it: 'la successiva **The Rise of the Machines** da Lotwil Veriatus'
     de: 'das nächste **The Rise of the Machines** von Lotwil Veriatus'
+    fr: 'le **The Rise of the Machines** suivant auprès de Lotwil Veriatus'
   - id: ybd012
     k: G
     loc: out
     en: back west to Kargath and fly to Flame Crest
     it: torna a ovest a Kargath e vola a Flame Crest
     de: 'zurück nach Westen nach Kargath und flieg nach Flame Crest'
+    fr: 'retourne vers l''ouest jusqu''à Kargath et vole jusqu''à Flame Crest'
   - id: ybd013
     k: A
     loc: out
     en: '**The Heart of the Mountain** from Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
     it: '**The Heart of the Mountain** da Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
     de: '**The Heart of the Mountain** von Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
+    fr: '**The Heart of the Mountain** auprès de Maxwort Uberglint @(65.1,23.9|Burning Steppes)'
   - id: ybd014
     k: A
     loc: out
     en: '**Ribbly Screwspigot** from Yuka Screwspigot, beside him @(66.0,22.0|Burning Steppes)'
     it: '**Ribbly Screwspigot** da Yuka Screwspigot, accanto a lui @(66.0,22.0|Burning Steppes)'
     de: '**Ribbly Screwspigot** von Yuka Screwspigot, direkt daneben @(66.0,22.0|Burning Steppes)'
-- title: {en: 3 · Blackrock Mountain, it: 3 · Blackrock Mountain, de: '3 · Blackrock Mountain'}
+    fr: '**Ribbly Screwspigot** auprès de Yuka Screwspigot, à côté de lui @(66.0,22.0|Burning Steppes)'
+- title: {en: 3 · Blackrock Mountain, it: 3 · Blackrock Mountain, de: '3 · Blackrock Mountain', fr: '3 · Blackrock Mountain'}
   steps:
   - id: ybd015
     k: G
@@ -102,67 +116,78 @@ sections:
     en: west into Blackrock Mountain
     it: a ovest dentro Blackrock Mountain
     de: 'westlich in den Blackrock Mountain'
+    fr: 'va vers l''ouest dans Blackrock Mountain'
   - id: ybd016
     k: A
     loc: out
     en: '**Dark Iron Legacy** from Franclorn Forgewright: he''s a ghost and you only see him while you''re dead. Die near his statue, in the middle of the mountain, and talk to him before you resurrect. @(29.0,28.9|Burning Steppes)'
     it: '**Dark Iron Legacy** da Franclorn Forgewright: è un fantasma e lo vedi solo da morto. Muori vicino alla sua statua, al centro della montagna, e parlagli prima di resuscitare. @(29.0,28.9|Burning Steppes)'
     de: '**Dark Iron Legacy** von Franclorn Forgewright: Er ist ein Geist und du siehst ihn nur, wenn du tot bist. Stirb in der Nähe seiner Statue, mitten im Berg, und sprich mit ihm, bevor du wiederbelebt wirst. @(29.0,28.9|Burning Steppes)'
+    fr: '**Dark Iron Legacy** auprès de Franclorn Forgewright : c''est un fantôme et tu ne le vois que quand tu es mort. Meurs près de sa statue, au milieu de la montagne, et parle-lui avant de ressusciter. @(29.0,28.9|Burning Steppes)'
   - id: ybd017
     k: T
     loc: out
     en: '**Dark Iron Legacy** to Franclorn Forgewright'
     it: '**Dark Iron Legacy** a Franclorn Forgewright'
     de: '**Dark Iron Legacy** bei Franclorn Forgewright abgeben'
+    fr: '**Dark Iron Legacy** à Franclorn Forgewright'
   - id: ybd018
     k: A
     loc: out
     en: the next **Dark Iron Legacy** from Franclorn Forgewright
     it: la **Dark Iron Legacy** successiva da Franclorn Forgewright
     de: 'das nächste **Dark Iron Legacy** von Franclorn Forgewright'
+    fr: 'le **Dark Iron Legacy** suivant auprès de Franclorn Forgewright'
   - id: ybd019
     k: D
     loc: out
     en: '**Disharmony of Flame**: kill Overmaster Pyron, an elite (52) at the gate of Blackrock Depths, just before the portal'
     it: '**Disharmony of Flame**: uccidi Overmaster Pyron, un elite (52) al cancello di Blackrock Depths, poco prima del portale'
     de: '**Disharmony of Flame**: Töte Overmaster Pyron, einen Elite (52) am Tor von Blackrock Depths, direkt vor dem Portal'
+    fr: '**Disharmony of Flame** : tue Overmaster Pyron, une élite (52) à la porte de Blackrock Depths, juste avant le portail'
   - id: ybd020
     k: G
     loc: out
     en: 'back east to Flame Crest and fly to Kargath: Disharmony of Fire and Commander Gor''shak are dungeon quests'
     it: 'torna a est a Flame Crest e vola a Kargath: Disharmony of Fire e Commander Gor''shak sono quest del dungeon'
     de: 'zurück nach Osten nach Flame Crest und flieg nach Kargath: Disharmony of Fire und Commander Gor''shak sind Dungeon-Quests'
+    fr: 'retourne vers l''est jusqu''à Flame Crest et vole jusqu''à Kargath : Disharmony of Fire et Commander Gor''shak sont des quêtes de donjon'
   - id: ybd021
     k: T
     loc: out
     en: '**Disharmony of Flame** to Thunderheart @(3.3,48.3|Badlands)'
     it: '**Disharmony of Flame** a Thunderheart @(3.3,48.3|Badlands)'
     de: '**Disharmony of Flame** bei Thunderheart abgeben @(3.3,48.3|Badlands)'
+    fr: '**Disharmony of Flame** à Thunderheart @(3.3,48.3|Badlands)'
   - id: ybd022
     k: A
     loc: out
     en: '**Disharmony of Fire** from Thunderheart'
     it: '**Disharmony of Fire** da Thunderheart'
     de: '**Disharmony of Fire** von Thunderheart'
+    fr: '**Disharmony of Fire** auprès de Thunderheart'
   - id: ybd023
     k: A
     loc: out
     en: '**Commander Gor''shak** from Galamav the Marksman @(6.0,47.7|Badlands)'
     it: '**Commander Gor''shak** da Galamav the Marksman @(6.0,47.7|Badlands)'
     de: '**Commander Gor''shak** von Galamav the Marksman @(6.0,47.7|Badlands)'
+    fr: '**Commander Gor''shak** auprès de Galamav the Marksman @(6.0,47.7|Badlands)'
   - id: ybd024
     k: A
     loc: out
     en: '**The Last Element** from Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     it: '**The Last Element** dalla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     de: '**The Last Element** von Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
+    fr: '**The Last Element** auprès de Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
   - id: ybd025
     k: G
     loc: out
     en: fly to Flame Crest, then west into Blackrock Mountain and through the portal
     it: vola a Flame Crest, poi a ovest in Blackrock Mountain e attraverso il portale
     de: 'flieg nach Flame Crest, dann westlich in den Blackrock Mountain und durch das Portal'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: 'vole jusqu''à Flame Crest, puis va vers l''ouest dans Blackrock Mountain et passe le portail'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: ybd026
     k: D
@@ -170,91 +195,106 @@ sections:
     en: '**KILL ON SIGHT: Dark Iron Dwarves**: 15 Anvilrage Guardsmen, 10 Anvilrage Wardens and 5 Anvilrage Footmen'
     it: '**KILL ON SIGHT: Dark Iron Dwarves**: 15 Anvilrage Guardsman, 10 Anvilrage Warden e 5 Anvilrage Footman'
     de: '**KILL ON SIGHT: Dark Iron Dwarves**: 15 Anvilrage Guardsmen, 10 Anvilrage Wardens und 5 Anvilrage Footmen'
+    fr: '**KILL ON SIGHT: Dark Iron Dwarves** : 15 Anvilrage Guardsmen, 10 Anvilrage Wardens et 5 Anvilrage Footmen'
   - id: ybd027
     k: D
     loc: in
     en: '**The Last Element**: 10 Essence of the Elements from the golems and the fire elementals'
     it: '**The Last Element**: 10 Essence of the Elements dai golem e dagli elementali del fuoco'
     de: '**The Last Element**: 10 Essence of the Elements von den Golems und den Feuerelementaren'
+    fr: '**The Last Element** : 10 Essence of the Elements sur les golems et les élémentaires de feu'
   - id: ybd028
     k: T
     loc: in
     en: '**Commander Gor''shak** to Commander Gor''shak, in a cell of the Detention Block: loot the Prison Cell Key from High Interrogator Gerstahn to open it'
     it: '**Commander Gor''shak** al Commander Gor''shak, in una cella del Detention Block: prendi la Prison Cell Key dall''High Interrogator Gerstahn per aprirla'
     de: '**Commander Gor''shak** bei Commander Gor''shak abgeben, in einer Zelle im Detention Block: Loote den Prison Cell Key von High Interrogator Gerstahn, um sie zu öffnen'
+    fr: '**Commander Gor''shak** à Commander Gor''shak, dans une cellule du Detention Block : loote la Prison Cell Key sur High Interrogator Gerstahn pour l''ouvrir'
   - id: ybd029
     k: A
     loc: in
     en: '**What Is Going On?** from Commander Gor''shak'
     it: '**What Is Going On?** dal Commander Gor''shak'
     de: '**What Is Going On?** von Commander Gor''shak'
+    fr: '**What Is Going On?** auprès de Commander Gor''shak'
   - id: ybd030
     k: D
     loc: in
     en: '**What Is Going On?**: defend Gor''shak from the waves of guards'
     it: '**What Is Going On?**: difendi Gor''shak dalle ondate di guardie'
     de: '**What Is Going On?**: Verteidige Gor''shak gegen die Wellen von Wachen'
+    fr: '**What Is Going On?** : défends Gor''shak contre les vagues de gardes'
   - id: ybd031
     k: T
     loc: in
     en: '**What Is Going On?** to Commander Gor''shak'
     it: '**What Is Going On?** al Commander Gor''shak'
     de: '**What Is Going On?** bei Commander Gor''shak abgeben'
+    fr: '**What Is Going On?** à Commander Gor''shak'
   - id: ybd032
     k: A
     loc: in
     en: 'the next **What Is Going On?** from Commander Gor''shak'
     it: 'la successiva **What Is Going On?** dal Commander Gor''shak'
     de: 'das nächste **What Is Going On?** von Commander Gor''shak'
+    fr: 'le **What Is Going On?** suivant auprès de Commander Gor''shak'
   - id: ybd033
     k: D
     loc: in
     en: '**What Is Going On?**: talk to Kharan Mighthammer, in a cell nearby'
     it: '**What Is Going On?**: parla con Kharan Mighthammer, in una cella vicina'
     de: '**What Is Going On?**: Sprich mit Kharan Mighthammer, in einer Zelle in der Nähe'
+    fr: '**What Is Going On?** : parle à Kharan Mighthammer, dans une cellule à côté'
   - id: ybd034
     k: D
     loc: in
     en: '**Disharmony of Fire**: kill Lord Incendius and take the Tablet of Kurniya'
     it: '**Disharmony of Fire**: uccidi Lord Incendius e prendi la Tablet of Kurniya'
     de: '**Disharmony of Fire**: Töte Lord Incendius und nimm die Tablet of Kurniya'
+    fr: '**Disharmony of Fire** : tue Lord Incendius et prends la Tablet of Kurniya'
   - id: ybd035
     k: D
     loc: in
     en: '**Dark Iron Legacy**: take Ironfel from Fineous Darkvire and place it at the Monument of Franclorn Forgewright, behind Pyromancer Loregrain. You get the Shadowforge Key.'
     it: '**Dark Iron Legacy**: prendi Ironfel da Fineous Darkvire e mettilo al Monument of Franclorn Forgewright, dietro il Pyromancer Loregrain. Ricevi la Shadowforge Key.'
     de: '**Dark Iron Legacy**: Nimm Ironfel von Fineous Darkvire und leg es am Monument of Franclorn Forgewright ab, hinter Pyromancer Loregrain. Du bekommst den Shadowforge Key.'
+    fr: '**Dark Iron Legacy** : prends Ironfel sur Fineous Darkvire et place-le au Monument of Franclorn Forgewright, derrière Pyromancer Loregrain. Tu reçois la Shadowforge Key.'
   - id: ybd036
     k: D
     loc: in
     en: '**The Rise of the Machines**: Golem Lord Argelmach''s head, and 10 Intact Elemental Cores from the Ragereaver Golems and Warbringer Constructs around him'
     it: '**The Rise of the Machines**: la testa del Golem Lord Argelmach, e 10 Intact Elemental Core dai Ragereaver Golem e Warbringer Construct intorno a lui'
     de: '**The Rise of the Machines**: Golem Lord Argelmachs Kopf und 10 Intact Elemental Cores von den Ragereaver Golems und Warbringer Constructs um ihn herum'
+    fr: '**The Rise of the Machines** : la tête de Golem Lord Argelmach, et 10 Intact Elemental Cores sur les Ragereaver Golems et Warbringer Constructs autour de lui'
   - id: ybd037
     k: D
     loc: in
     en: '**Lost Thunderbrew Recipe**: break the three Thunderbrew Lager Kegs in the Grim Guzzler''s storage to call Hurley Blackbreath, then take the Lost Thunderbrew Recipe'
     it: '**Lost Thunderbrew Recipe**: rompi i tre Thunderbrew Lager Keg nel magazzino del Grim Guzzler per chiamare Hurley Blackbreath, poi prendi la Lost Thunderbrew Recipe'
     de: '**Lost Thunderbrew Recipe**: Zerschlag die drei Thunderbrew Lager Kegs im Lager des Grim Guzzler, um Hurley Blackbreath zu rufen, und nimm dann das Lost Thunderbrew Recipe'
+    fr: '**Lost Thunderbrew Recipe** : brise les trois Thunderbrew Lager Kegs dans la réserve du Grim Guzzler pour appeler Hurley Blackbreath, puis prends la Lost Thunderbrew Recipe'
   - id: ybd038
     k: D
     loc: in
     en: '**Ribbly Screwspigot**: talk to Ribbly in the Grim Guzzler until he''s attackable and take his head'
     it: '**Ribbly Screwspigot**: parla con Ribbly nel Grim Guzzler finché non diventa attaccabile e prendi la sua testa'
     de: '**Ribbly Screwspigot**: Sprich im Grim Guzzler mit Ribbly, bis er angreifbar ist, und nimm seinen Kopf'
+    fr: '**Ribbly Screwspigot** : parle à Ribbly dans le Grim Guzzler jusqu''à ce qu''il soit attaquable et prends sa tête'
   - id: ybd039
     k: D
     loc: in
     en: '**The Heart of the Mountain**: 12 Relic Coffer Keys from the Dark Iron mobs, open the coffers in the Black Vault, then kill Watchman Doomgrip and the golems for the red gem'
     it: '**The Heart of the Mountain**: 12 Relic Coffer Key dai mob Dark Iron, apri i forzieri nel Black Vault, poi uccidi il Watchman Doomgrip e i golem per la gemma rossa'
     de: '**The Heart of the Mountain**: 12 Relic Coffer Keys von den Dark Iron-Mobs, öffne die Coffers in der Black Vault, dann töte Watchman Doomgrip und die Golems für den roten Edelstein'
+    fr: '**The Heart of the Mountain** : 12 Relic Coffer Keys sur les mobs Dark Iron, ouvre les coffres dans la Black Vault, puis tue Watchman Doomgrip et les golems pour la gemme rouge'
   - id: ybd040
     k: D
     loc: in
     en: '**Fragment of the Firelands**: the Fragment of the Firelands from Magmus, at the gate of the Emperor''s throne room'
     it: '**Fragment of the Firelands**: il Fragment of the Firelands da Magmus, al cancello della sala del trono dell''Imperatore'
     de: '**Fragment of the Firelands**: das Fragment of the Firelands von Magmus, am Tor zum Thronsaal des Emperor'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**Fragment of the Firelands** : le Fragment of the Firelands sur Magmus, à la porte de la salle du trône de l''Emperor'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: ybd041
     k: T
@@ -262,69 +302,81 @@ sections:
     en: '**The Heart of the Mountain** to Maxwort Uberglint, at Flame Crest @(65.1,23.9|Burning Steppes)'
     it: '**The Heart of the Mountain** a Maxwort Uberglint, a Flame Crest @(65.1,23.9|Burning Steppes)'
     de: '**The Heart of the Mountain** bei Maxwort Uberglint abgeben, am Flame Crest @(65.1,23.9|Burning Steppes)'
+    fr: '**The Heart of the Mountain** à Maxwort Uberglint, à Flame Crest @(65.1,23.9|Burning Steppes)'
   - id: ybd042
     k: T
     loc: out
     en: '**Ribbly Screwspigot** to Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
     it: '**Ribbly Screwspigot** a Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
     de: '**Ribbly Screwspigot** bei Yuka Screwspigot abgeben @(66.0,22.0|Burning Steppes)'
+    fr: '**Ribbly Screwspigot** à Yuka Screwspigot @(66.0,22.0|Burning Steppes)'
   - id: ybd043
     k: G
     loc: out
     en: fly from Flame Crest to Kargath
     it: vola da Flame Crest a Kargath
     de: 'flieg von Flame Crest nach Kargath'
+    fr: 'vole de Flame Crest jusqu''à Kargath'
   - id: ybd044
     k: T
     loc: out
     en: '**KILL ON SIGHT: Dark Iron Dwarves** to Warlord Goretooth @(5.8,47.5|Badlands)'
     it: '**KILL ON SIGHT: Dark Iron Dwarves** al Warlord Goretooth @(5.8,47.5|Badlands)'
     de: '**KILL ON SIGHT: Dark Iron Dwarves** bei Warlord Goretooth abgeben @(5.8,47.5|Badlands)'
+    fr: '**KILL ON SIGHT: Dark Iron Dwarves** à Warlord Goretooth @(5.8,47.5|Badlands)'
   - id: ybd045
     k: T
     loc: out
     en: '**Disharmony of Fire** to Thunderheart @(3.3,48.3|Badlands)'
     it: '**Disharmony of Fire** a Thunderheart @(3.3,48.3|Badlands)'
     de: '**Disharmony of Fire** bei Thunderheart abgeben @(3.3,48.3|Badlands)'
+    fr: '**Disharmony of Fire** à Thunderheart @(3.3,48.3|Badlands)'
   - id: ybd046
     k: T
     loc: out
     en: '**Lost Thunderbrew Recipe** and **The Last Element** to Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     it: '**Lost Thunderbrew Recipe** e **The Last Element** alla Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
     de: '**Lost Thunderbrew Recipe** und **The Last Element** bei Shadowmage Vivian Lagrave abgeben @(2.9,47.8|Badlands)'
+    fr: '**Lost Thunderbrew Recipe** et **The Last Element** à Shadowmage Vivian Lagrave @(2.9,47.8|Badlands)'
   - id: ybd047
     k: T
     loc: out
     en: '**The Rise of the Machines** to Lotwil Veriatus, east along the road @(26.0,44.9|Badlands)'
     it: '**The Rise of the Machines** a Lotwil Veriatus, a est lungo la strada @(26.0,44.9|Badlands)'
     de: '**The Rise of the Machines** bei Lotwil Veriatus abgeben, östlich die Straße entlang @(26.0,44.9|Badlands)'
+    fr: '**The Rise of the Machines** à Lotwil Veriatus, vers l''est par la route @(26.0,44.9|Badlands)'
   - id: ybd048
     k: T
     loc: out
     en: '**What Is Going On?** to Thrall @(31.7,37.8|Orgrimmar), on your next visit to Orgrimmar'
     it: '**What Is Going On?** a Thrall @(31.7,37.8|Orgrimmar), alla prossima visita a Orgrimmar'
     de: '**What Is Going On?** bei Thrall abgeben @(31.7,37.8|Orgrimmar), bei deinem nächsten Besuch in Orgrimmar'
+    fr: '**What Is Going On?** à Thrall @(31.7,37.8|Orgrimmar), à ta prochaine visite à Orgrimmar'
   - id: ybd049
     k: A
     loc: out
     en: '**The Eastern Kingdoms** from Thrall'
     it: '**The Eastern Kingdoms** da Thrall'
     de: '**The Eastern Kingdoms** von Thrall'
+    fr: '**The Eastern Kingdoms** auprès de Thrall'
   - id: ybd050
     k: T
     loc: out
     en: '**The Eastern Kingdoms** to Thrall: hear his plan'
     it: '**The Eastern Kingdoms** a Thrall: ascolta il suo piano'
     de: '**The Eastern Kingdoms** bei Thrall abgeben: Hör dir seinen Plan an'
+    fr: '**The Eastern Kingdoms** à Thrall : écoute son plan'
   - id: ybd051
     k: A
     loc: out
     en: '**The Royal Rescue** from Thrall, for your second run: kill Emperor Dagran Thaurissan without killing Princess Moira'
     it: '**The Royal Rescue** da Thrall, per la seconda run: uccidi l''Emperor Dagran Thaurissan senza uccidere la Princess Moira'
     de: '**The Royal Rescue** von Thrall, für deinen zweiten Run: Töte Emperor Dagran Thaurissan, ohne Princess Moira zu töten'
+    fr: '**The Royal Rescue** auprès de Thrall, pour ton deuxième passage : tue Emperor Dagran Thaurissan sans tuer Princess Moira'
   - id: ybd052
     k: T
     loc: out
     en: '**Fragment of the Firelands** to Alaana Stormwalker @(33.4,22.5|Mulgore), on your next visit to Thunder Bluff'
     it: '**Fragment of the Firelands** ad Alaana Stormwalker @(33.4,22.5|Mulgore), alla prossima visita a Thunder Bluff'
     de: '**Fragment of the Firelands** bei Alaana Stormwalker abgeben @(33.4,22.5|Mulgore), bei deinem nächsten Besuch in Thunder Bluff'
+    fr: '**Fragment of the Firelands** à Alaana Stormwalker @(33.4,22.5|Mulgore), à ta prochaine visite à Thunder Bluff'

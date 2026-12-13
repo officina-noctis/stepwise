@@ -6,7 +6,7 @@ zone: Dustwallow Marsh
 levels: 48–55
 faction: horde
 sections:
-- title: {en: 1 · Orgrimmar and Dustwallow Marsh (48+), it: 1 · Orgrimmar e Dustwallow Marsh (48+), de: '1 · Orgrimmar und Dustwallow Marsh (48+)'}
+- title: {en: 1 · Orgrimmar and Dustwallow Marsh (48+), it: 1 · Orgrimmar e Dustwallow Marsh (48+), de: '1 · Orgrimmar und Dustwallow Marsh (48+)', fr: '1 · Orgrimmar et Dustwallow Marsh (48+)'}
   steps:
   - id: yap001
     k: A
@@ -14,55 +14,64 @@ sections:
     en: '**State Secrets** from Nazgrel, in Grommash Hold @(32.3,35.8|Orgrimmar)'
     it: '**State Secrets** da Nazgrel, nella Grommash Hold @(32.3,35.8|Orgrimmar)'
     de: '**State Secrets** von Nazgrel, in Grommash Hold @(32.3,35.8|Orgrimmar)'
+    fr: '**State Secrets** auprès de Nazgrel, dans Grommash Hold @(32.3,35.8|Orgrimmar)'
   - id: yap002
     k: G
     loc: out
     en: fly from Orgrimmar to Brackenwall Village
     it: vola da Orgrimmar a Brackenwall Village
     de: 'flieg von Orgrimmar nach Brackenwall Village'
+    fr: 'vole d''Orgrimmar jusqu''à Brackenwall Village'
   - id: yap003
     k: A
     loc: out
     en: '**The Elite of the Elite** from Nazeer Bloodpike @(35.2,30.7|Dustwallow Marsh)'
     it: '**The Elite of the Elite** da Nazeer Bloodpike @(35.2,30.7|Dustwallow Marsh)'
     de: '**The Elite of the Elite** von Nazeer Bloodpike @(35.2,30.7|Dustwallow Marsh)'
+    fr: '**The Elite of the Elite** auprès de Nazeer Bloodpike @(35.2,30.7|Dustwallow Marsh)'
   - id: yap004
     k: G
     loc: out
     en: east to the north-east tip of Dustwallow, to Sergeant Ulka's camp facing Alcaz Island
     it: a est fino alla punta nord-est di Dustwallow, all'accampamento del Sergeant Ulka davanti ad Alcaz Island
     de: 'östlich zur Nordostspitze von Dustwallow, zum Lager von Sergeant Ulka gegenüber von Alcaz Island'
+    fr: 'va vers l''est jusqu''à la pointe nord-est de Dustwallow, au camp de Sergeant Ulka face à Alcaz Island'
   - id: yap005
     k: T
     loc: out
     en: '**The Elite of the Elite** to Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
     it: '**The Elite of the Elite** al Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
     de: '**The Elite of the Elite** bei Sergeant Ulka abgeben @(70.3,18.9|Dustwallow Marsh)'
+    fr: '**The Elite of the Elite** à Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
   - id: yap006
     k: A
     loc: out
     en: '**Right Place, Wrong Time** from Sergeant Ulka'
     it: '**Right Place, Wrong Time** dal Sergeant Ulka'
     de: '**Right Place, Wrong Time** von Sergeant Ulka'
+    fr: '**Right Place, Wrong Time** auprès de Sergeant Ulka'
   - id: yap007
     k: T
     loc: out
     en: '**Right Place, Wrong Time** to Sergeant Ulka: hear him out'
     it: '**Right Place, Wrong Time** al Sergeant Ulka: ascolta il suo racconto'
     de: '**Right Place, Wrong Time** bei Sergeant Ulka abgeben: Hör ihn dir an'
+    fr: '**Right Place, Wrong Time** à Sergeant Ulka : écoute-le jusqu''au bout'
   - id: yap008
     k: A
     loc: out
     en: '**No Orc Left Behind**, **A Little Payback** and **Blood Red Bandanas** from Sergeant Ulka'
     it: '**No Orc Left Behind**, **A Little Payback** e **Blood Red Bandanas** dal Sergeant Ulka'
     de: '**No Orc Left Behind**, **A Little Payback** und **Blood Red Bandanas** von Sergeant Ulka'
+    fr: '**No Orc Left Behind**, **A Little Payback** et **Blood Red Bandanas** auprès de Sergeant Ulka'
   - id: yap009
     k: G
     loc: out
     en: swim across to Alcaz Island
     it: nuota fino ad Alcaz Island
     de: 'schwimm hinüber nach Alcaz Island'
-- title: {en: 2 · Alcaz Island and inside, it: 2 · Alcaz Island e dentro, de: '2 · Alcaz Island und drinnen'}
+    fr: 'traverse à la nage jusqu''à Alcaz Island'
+- title: {en: 2 · Alcaz Island and inside, it: 2 · Alcaz Island e dentro, de: '2 · Alcaz Island und drinnen', fr: '2 · Alcaz Island et l''intérieur'}
   steps:
   - id: yap010
     k: D
@@ -70,91 +79,106 @@ sections:
     en: '**A Little Payback**: 15 Strashaz Soldiers and 8 Strashaz Enchantresses, the naga of Alcaz Island and its shore'
     it: '**A Little Payback**: 15 Strashaz Soldier e 8 Strashaz Enchantress, i naga di Alcaz Island e della sua riva'
     de: '**A Little Payback**: 15 Strashaz Soldiers und 8 Strashaz Enchantresses, die Naga von Alcaz Island und seinem Ufer'
+    fr: '**A Little Payback** : 15 Strashaz Soldiers et 8 Strashaz Enchantresses, les nagas d''Alcaz Island et de sa rive'
   - id: yap011
     k: G
     loc: out
     en: 'follow the road from the docks to the north of the island and enter the keep: the portal is at the end of the basement corridor @(75.3,14.1|Dustwallow Marsh)'
     it: 'segui la strada dal molo fino al nord dell''isola ed entra nella fortezza: il portale è in fondo al corridoio del sotterraneo @(75.3,14.1|Dustwallow Marsh)'
     de: 'folge der Straße von den Docks in den Norden der Insel und betritt die Festung: Das Portal liegt am Ende des Kellergangs @(75.3,14.1|Dustwallow Marsh)'
+    fr: 'suis la route depuis les quais jusqu''au nord de l''île et entre dans le fort : le portail est au bout du couloir du sous-sol @(75.3,14.1|Dustwallow Marsh)'
   - id: yap012
     k: D
     loc: in
     en: '**Blood Red Bandanas**: 8 Blood Red Bandanas from the human guards inside'
     it: '**Blood Red Bandanas**: 8 Blood Red Bandana dalle guardie umane dentro'
     de: '**Blood Red Bandanas**: 8 Blood Red Bandanas von den menschlichen Wachen drinnen'
+    fr: '**Blood Red Bandanas** : 8 Blood Red Bandanas sur les gardes humains à l''intérieur'
   - id: yap013
     k: T
     loc: in
     en: '**No Orc Left Behind** to Commander Folkar, a prisoner inside'
     it: '**No Orc Left Behind** al Commander Folkar, un prigioniero dentro'
     de: '**No Orc Left Behind** bei Commander Folkar abgeben, einem Gefangenen drinnen'
+    fr: '**No Orc Left Behind** à Commander Folkar, un prisonnier à l''intérieur'
   - id: yap014
     k: A
     loc: in
     en: '**The Honor of the Kor''kron** from Commander Folkar'
     it: '**The Honor of the Kor''kron** dal Commander Folkar'
     de: '**The Honor of the Kor''kron** von Commander Folkar'
+    fr: '**The Honor of the Kor''kron** auprès de Commander Folkar'
   - id: yap015
     k: D
     loc: in
     en: '**A Little Payback**: Ca''zass''s Head, from Tidemistress Ca''zass'
     it: '**A Little Payback**: la Ca''zass''s Head, dalla Tidemistress Ca''zass'
     de: '**A Little Payback**: Ca''zass''s Head, von Tidemistress Ca''zass'
+    fr: '**A Little Payback** : la Ca''zass''s Head, sur Tidemistress Ca''zass'
   - id: yap016
     k: D
     loc: in
     en: '**State Secrets**: the Document Box Renzik is after'
     it: '**State Secrets**: la Document Box che cerca Renzik'
     de: '**State Secrets**: die Document Box, hinter der Renzik her ist'
+    fr: '**State Secrets** : la Document Box que cherche Renzik'
   - id: yap017
     k: A
     loc: in
     en: '**The Man in the Iron Chains** from Mason Connery, a prisoner inside'
     it: '**The Man in the Iron Chains** da Mason Connery, un prigioniero dentro'
     de: '**The Man in the Iron Chains** von Mason Connery, einem Gefangenen drinnen'
+    fr: '**The Man in the Iron Chains** auprès de Mason Connery, un prisonnier à l''intérieur'
   - id: yap018
     k: D
     loc: in
     en: '**The Man in the Iron Chains**: the Ornate Shackle Key'
     it: '**The Man in the Iron Chains**: la Ornate Shackle Key'
     de: '**The Man in the Iron Chains**: der Ornate Shackle Key'
+    fr: '**The Man in the Iron Chains** : l''Ornate Shackle Key'
   - id: yap019
     k: T
     loc: in
     en: '**The Man in the Iron Chains** to Mason Connery'
     it: '**The Man in the Iron Chains** a Mason Connery'
     de: '**The Man in the Iron Chains** bei Mason Connery abgeben'
+    fr: '**The Man in the Iron Chains** à Mason Connery'
   - id: yap020
     k: T
     loc: in
     en: '**The Honor of the Kor''kron** at the Perfumed Note, after Blazeroar, the last boss'
     it: '**The Honor of the Kor''kron** al Perfumed Note, dopo Blazeroar, l''ultimo boss'
     de: '**The Honor of the Kor''kron** an der Perfumed Note, nach Blazeroar, dem letzten Boss'
+    fr: '**The Honor of the Kor''kron** sur la Perfumed Note, après Blazeroar, le dernier boss'
   - id: yap021
     k: A
     loc: in
     en: '**Bad News for Folkar** from the Perfumed Note'
     it: '**Bad News for Folkar** dal Perfumed Note'
     de: '**Bad News for Folkar** von der Perfumed Note'
+    fr: '**Bad News for Folkar** avec la Perfumed Note'
   - id: yap022
     k: A
     loc: in
     en: '**More Valuable Than Gold** from Mason Connery'
     it: '**More Valuable Than Gold** da Mason Connery'
     de: '**More Valuable Than Gold** von Mason Connery'
+    fr: '**More Valuable Than Gold** auprès de Mason Connery'
   - id: yap023
     k: T
     loc: in
     en: '**Bad News for Folkar** to Commander Folkar'
     it: '**Bad News for Folkar** al Commander Folkar'
     de: '**Bad News for Folkar** bei Commander Folkar abgeben'
+    fr: '**Bad News for Folkar** à Commander Folkar'
   - id: yap024
     k: A
     loc: in
     en: '**Thrall Needs to Know** from Commander Folkar'
     it: '**Thrall Needs to Know** dal Commander Folkar'
     de: '**Thrall Needs to Know** von Commander Folkar'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: '**Thrall Needs to Know** auprès de Commander Folkar'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: yap025
     k: T
@@ -162,33 +186,39 @@ sections:
     en: '**A Little Payback** to Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
     it: '**A Little Payback** al Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
     de: '**A Little Payback** bei Sergeant Ulka abgeben @(70.3,18.9|Dustwallow Marsh)'
+    fr: '**A Little Payback** à Sergeant Ulka @(70.3,18.9|Dustwallow Marsh)'
   - id: yap026
     k: G
     loc: out
     en: back west to Brackenwall Village and fly to Orgrimmar
     it: torna a ovest a Brackenwall Village e vola a Orgrimmar
     de: 'zurück nach Westen zum Brackenwall Village und flieg nach Orgrimmar'
+    fr: 'retourne vers l''ouest jusqu''à Brackenwall Village et vole jusqu''à Orgrimmar'
   - id: yap027
     k: T
     loc: out
     en: '**Blood Red Bandanas** to Eitrigg, in Grommash Hold @(34.3,39.4|Orgrimmar)'
     it: '**Blood Red Bandanas** a Eitrigg, nella Grommash Hold @(34.3,39.4|Orgrimmar)'
     de: '**Blood Red Bandanas** bei Eitrigg abgeben, in Grommash Hold @(34.3,39.4|Orgrimmar)'
+    fr: '**Blood Red Bandanas** à Eitrigg, dans Grommash Hold @(34.3,39.4|Orgrimmar)'
   - id: yap028
     k: T
     loc: out
     en: '**Thrall Needs to Know** to Thrall @(31.7,37.8|Orgrimmar)'
     it: '**Thrall Needs to Know** a Thrall @(31.7,37.8|Orgrimmar)'
     de: '**Thrall Needs to Know** bei Thrall abgeben @(31.7,37.8|Orgrimmar)'
+    fr: '**Thrall Needs to Know** à Thrall @(31.7,37.8|Orgrimmar)'
   - id: yap029
     k: T
     loc: out
     en: '**State Secrets** to Nazgrel @(32.3,35.8|Orgrimmar)'
     it: '**State Secrets** a Nazgrel @(32.3,35.8|Orgrimmar)'
     de: '**State Secrets** bei Nazgrel abgeben @(32.3,35.8|Orgrimmar)'
+    fr: '**State Secrets** à Nazgrel @(32.3,35.8|Orgrimmar)'
   - id: yap030
     k: T
     loc: out
     en: '**More Valuable Than Gold** at Connery''s Trunk, in Moonbrook @(43.4,67.9|Westfall), only if you pass through Westfall: it''s Alliance land'
     it: '**More Valuable Than Gold** al Connery''s Trunk, a Moonbrook @(43.4,67.9|Westfall), solo se passi da Westfall: è terra dell''Alleanza'
     de: '**More Valuable Than Gold** an Connery''s Trunk, in Moonbrook @(43.4,67.9|Westfall), nur wenn du durch Westfall kommst: Das ist Allianz-Gebiet'
+    fr: '**More Valuable Than Gold** à Connery''s Trunk, à Moonbrook @(43.4,67.9|Westfall), seulement si tu passes par Westfall : c''est une terre de l''Alliance'

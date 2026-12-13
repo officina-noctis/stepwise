@@ -2,7 +2,7 @@
 
 The leveling guide that `tools/build_addon_data.py` turns into `Stepwise/Data.lua`
 (see [`BUILDING.md`](../BUILDING.md)). Every file is YAML, with English (`en`) and its
-translations side by side: Italian (`it`) and German (`de`).
+translations side by side: Italian (`it`), German (`de`) and French (`fr`).
 
 | Path | What |
 | --- | --- |
@@ -13,7 +13,7 @@ translations side by side: Italian (`it`) and German (`de`).
 
 ## Texts
 
-A text is one string when every language says the same, or `{en: ..., it: ..., de: ...}`.
+A text is one string when every language says the same, or `{en: ..., it: ..., de: ..., fr: ...}`.
 A translation keeps quest titles, names and coordinates as the English text has them. Inside a
 text:
 
@@ -82,7 +82,7 @@ A step:
 | `class`, `race` | optional: the step shows only for these classes or races |
 | `faction` | optional: `alliance` or `horde`, the step shows only for the races of that faction |
 | `loc` | prep guides: `in` inside the instance, `out` outside, `both` either |
-| `en`, `it`, `de` | the text, in each language |
+| `en`, `it`, `de`, `fr` | the text, in each language |
 
 A note (`N`) is shown under the step before it in the section that shows for the same
 classes and races (or under the next one when there is none).

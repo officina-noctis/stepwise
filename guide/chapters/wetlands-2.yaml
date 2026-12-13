@@ -12,66 +12,79 @@ sections:
     en: hearth to Menethil Harbor (from *Duskwood*)
     it: usa l'hearthstone per Menethil Harbor (da *Duskwood*)
     de: 'Ruhestein nach Menethil Harbor (aus *Duskwood*)'
+    fr: 'utilise ta pierre de foyer pour Menethil Harbor (depuis *Duskwood*)'
   - id: wt002
     k: A
     en: '**Digging Through the Ooze** from Sida @(11.8,58.0)'
     it: '**Digging Through the Ooze** da Sida @(11.8,58.0)'
     de: '**Digging Through the Ooze** von Sida @(11.8,58.0)'
+    fr: '**Digging Through the Ooze** auprès de Sida @(11.8,58.0)'
   - id: wt003
     k: A
     en: '**Report to Captain Stoutfist** from Valstag Ironjaw @(10.1,56.9)'
     it: '**Report to Captain Stoutfist** da Valstag Ironjaw @(10.1,56.9)'
     de: '**Report to Captain Stoutfist** von Valstag Ironjaw @(10.1,56.9)'
+    fr: '**Report to Captain Stoutfist** auprès de Valstag Ironjaw @(10.1,56.9)'
   - id: wt004
     k: T
     en: '**Report to Captain Stoutfist** to Captain Stoutfist, on the top floor of Menethil Keep @(9.9,57.5)'
     it: '**Report to Captain Stoutfist** a Captain Stoutfist, all''ultimo piano del Menethil Keep @(9.9,57.5)'
     de: '**Report to Captain Stoutfist** bei Captain Stoutfist abgeben, im obersten Stock von Menethil Keep @(9.9,57.5)'
+    fr: '**Report to Captain Stoutfist** à Captain Stoutfist, à l''étage supérieur de Menethil Keep @(9.9,57.5)'
   - id: wt005
     k: A
     en: '**War Banners** and **From the Ashes** from Captain Stoutfist. From the Ashes is new in Forever.'
     it: '**War Banners** e **From the Ashes** da Captain Stoutfist. From the Ashes è nuova di Forever.'
     de: '**War Banners** und **From the Ashes** von Captain Stoutfist. From the Ashes ist neu in Forever.'
+    fr: '**War Banners** et **From the Ashes** auprès de Captain Stoutfist. From the Ashes est nouvelle dans Forever.'
   - id: wt006
     k: S
     en: '**Crocs of the Sky**: James Halloran only offers it after you hand in Apprentice''s Duties, which you finish in the north. Coming back to Menethil for it costs about 5 minutes on foot, about what its 2,200 XP is worth, so skip it.'
     it: '**Crocs of the Sky**: James Halloran la offre solo dopo che hai consegnato Apprentice''s Duties, che finisci a nord. Tornare a Menethil per prenderla costa circa 5 minuti a piedi, più o meno quanto valgono i suoi 2.200 XP, quindi saltala.'
     de: '**Crocs of the Sky**: James Halloran bietet sie erst an, wenn du Apprentice''s Duties abgegeben hast, die du im Norden beendest. Der Rückweg nach Menethil dafür kostet etwa 5 Minuten zu Fuß, ungefähr so viel, wie ihre 2.200 XP wert sind: Überspring sie.'
+    fr: '**Crocs of the Sky** : James Halloran ne la propose qu''après que tu as rendu Apprentice''s Duties, que tu finis dans le nord. Revenir à Menethil pour elle coûte environ 5 minutes à pied, à peu près ce que valent ses 2 200 XP, donc ignore-la.'
   - id: wt007
     k: A
     en: '**Highland Hides** from James Halloran, for the Excavation Site'
     it: '**Highland Hides** da James Halloran, per l''Excavation Site'
     de: '**Highland Hides** von James Halloran, für die Excavation Site'
+    fr: '**Highland Hides** auprès de James Halloran, pour l''Excavation Site'
   - id: wt008
     k: A
     en: '**Lost in the Thicket Things** from Caitlin Grassman, for the Excavation Site @(11.9,58.8)'
     it: '**Lost in the Thicket Things** da Caitlin Grassman, per l''Excavation Site @(11.9,58.8)'
     de: '**Lost in the Thicket Things** von Caitlin Grassman, für die Excavation Site @(11.9,58.8)'
+    fr: '**Lost in the Thicket Things** auprès de Caitlin Grassman, pour l''Excavation Site @(11.9,58.8)'
   - k: N
     en: Keep your hearthstone here. If you stop, log out in the Menethil inn.
     it: Tieni l'hearthstone qui. Se ti fermi, disconnettiti nella inn di Menethil.
     de: 'Behalt deinen Ruhestein hier. Wenn du aufhörst, log dich im Gasthaus von Menethil aus.'
-- title: {en: '2 · The north: crocolisks, gnolls and oozes (28)', it: '2 · Il nord: crocolisk, gnoll e ooze (28)', de: '2 · Der Norden: Krokodile, Gnolle und Oozes (28)'}
+    fr: 'Garde ta pierre de foyer ici. Si tu t''arrêtes, déconnecte-toi dans l''auberge de Menethil.'
+- title: {en: '2 · The north: crocolisks, gnolls and oozes (28)', it: '2 · Il nord: crocolisk, gnoll e ooze (28)', de: '2 · Der Norden: Krokodile, Gnolle und Oozes (28)', fr: '2 · Le nord : crocolisks, gnolls et oozes (28)'}
   steps:
   - id: wt009
     k: D
     en: '**Apprentice''s Duties**: 6 Giant Crocolisk Skins from the Giant Wetlands Crocolisks (25–26) on the coast north of Menethil @(22.8,21.8)'
     it: '**Apprentice''s Duties**: 6 Giant Crocolisk Skin dai Giant Wetlands Crocolisk (25–26) sulla costa a nord di Menethil @(22.8,21.8)'
     de: '**Apprentice''s Duties**: 6 Giant Crocolisk Skins von den Giant Wetlands Crocolisks (25–26) an der Küste nördlich von Menethil @(22.8,21.8)'
+    fr: '**Apprentice''s Duties** : 6 Giant Crocolisk Skins sur les Giant Wetlands Crocolisks (25–26) sur la côte au nord de Menethil @(22.8,21.8)'
   - id: wt010
     k: D
     en: '**Fire Taboo**: 9 Crude Flints from the Mosshide gnolls (Brutes, Trappers, Fenrunners, Mistweavers and the Alpha) in the camps of the middle north @(37.8,29.6). The drop rate is low: kill every gnoll on the way.'
     it: '**Fire Taboo**: 9 Crude Flint dagli gnoll Mosshide (Brute, Trapper, Fenrunner, Mistweaver e l''Alpha) nei campi del nord, al centro della zona @(37.8,29.6). Il drop rate è basso: uccidi ogni gnoll che incontri.'
     de: '**Fire Taboo**: 9 Crude Flints von den Mosshide-Gnollen (Brutes, Trappers, Fenrunners, Mistweavers und dem Alpha) in den Lagern im mittleren Norden @(37.8,29.6). Die Droprate ist niedrig: Töte jeden Gnoll auf dem Weg.'
+    fr: '**Fire Taboo** : 9 Crude Flints sur les gnolls Mosshide (Brutes, Trappers, Fenrunners, Mistweavers et l''Alpha) dans les camps du milieu nord @(37.8,29.6). Le taux de drop est faible : tue chaque gnoll sur ton chemin.'
   - id: wt011
     k: D
     en: '**Digging Through the Ooze**: Sida''s Bag from the Black and Crimson Oozes, which gather around Ironbeard''s Tomb @(44.2,25.6). It''s a rare drop: kill every ooze you see, and don''t stay for it if it doesn''t come.'
     it: '**Digging Through the Ooze**: la Sida''s Bag dalle Black e Crimson Ooze, che si radunano intorno all''Ironbeard''s Tomb @(44.2,25.6). È un drop raro: uccidi ogni ooze che vedi, e non fermarti ad aspettarla se non cade.'
     de: '**Digging Through the Ooze**: Sida''s Bag von den Black und Crimson Oozes, die sich um Ironbeard''s Tomb sammeln @(44.2,25.6). Sie ist ein seltener Drop: Töte jeden Ooze, den du siehst, und bleib nicht dafür, wenn sie nicht kommt.'
+    fr: '**Digging Through the Ooze** : le Sida''s Bag sur les Black et Crimson Oozes, qui se rassemblent autour d''Ironbeard''s Tomb @(44.2,25.6). C''est un drop rare : tue chaque ooze que tu vois, et ne reste pas s''il ne tombe pas.'
 - title:
     en: 3 · Whelgar's Excavation Site and Angerfang (28–29)
     it: 3 · Whelgar's Excavation Site e Angerfang (28–29)
     de: '3 · Whelgar''s Excavation Site und Angerfang (28–29)'
+    fr: '3 · Whelgar''s Excavation Site et Angerfang (28–29)'
     _flow: false
   steps:
   - id: wt012
@@ -79,145 +92,173 @@ sections:
     en: the second **Ormer's Revenge** from Ormer Ironbraid, at the top of the dig @(38.2,50.9)
     it: la seconda **Ormer's Revenge** da Ormer Ironbraid, in cima allo scavo @(38.2,50.9)
     de: 'das zweite **Ormer''s Revenge** von Ormer Ironbraid, oben an der Grabung @(38.2,50.9)'
+    fr: 'le deuxième **Ormer''s Revenge** auprès d''Ormer Ironbraid, en haut de la fouille @(38.2,50.9)'
   - id: wt013
     k: A
     en: '**Uncovering the Past** from Prospector Whelgar @(38.8,52.4)'
     it: '**Uncovering the Past** da Prospector Whelgar @(38.8,52.4)'
     de: '**Uncovering the Past** von Prospector Whelgar @(38.8,52.4)'
+    fr: '**Uncovering the Past** auprès de Prospector Whelgar @(38.8,52.4)'
   - id: wt014
     k: D
     en: '**Ormer''s Revenge**: 10 Mottled Scytheclaws (green) and 10 Mottled Razormaws (blue) in the dig below @(30.1,48.7)'
     it: '**Ormer''s Revenge**: 10 Mottled Scytheclaw (verdi) e 10 Mottled Razormaw (blu) nello scavo sotto @(30.1,48.7)'
     de: '**Ormer''s Revenge**: 10 Mottled Scytheclaws (grün) und 10 Mottled Razormaws (blau) in der Grabung unten @(30.1,48.7)'
+    fr: '**Ormer''s Revenge** : 10 Mottled Scytheclaws (verts) et 10 Mottled Razormaws (bleus) dans la fouille en contrebas @(30.1,48.7)'
   - id: wt015
     k: D
     en: '**Uncovering the Past**: the Ados, Modr and Golm Fragments from the Ancient Relics and the Neru Fragment from the Loose Soil, on the ground of the same dig'
     it: '**Uncovering the Past**: l''Ados, il Modr e il Golm Fragment dagli Ancient Relic e il Neru Fragment dal Loose Soil, a terra nello stesso scavo'
     de: '**Uncovering the Past**: die Ados-, Modr- und Golm-Fragmente von den Ancient Relics und das Neru-Fragment aus dem Loose Soil, am Boden derselben Grabung'
+    fr: '**Uncovering the Past** : les Ados, Modr et Golm Fragments sur les Ancient Relics et le Neru Fragment dans la Loose Soil, au sol de la même fouille'
   - id: wt016
     k: T
     en: '**Ormer''s Revenge** to Ormer Ironbraid'
     it: '**Ormer''s Revenge** a Ormer Ironbraid'
     de: '**Ormer''s Revenge** bei Ormer Ironbraid abgeben'
+    fr: '**Ormer''s Revenge** à Ormer Ironbraid'
   - id: wt017
     k: A
     en: the third **Ormer's Revenge** from Ormer Ironbraid
     it: la terza **Ormer's Revenge** da Ormer Ironbraid
     de: 'das dritte **Ormer''s Revenge** von Ormer Ironbraid'
+    fr: 'le troisième **Ormer''s Revenge** auprès d''Ormer Ironbraid'
   - id: wt018
     k: D
     en: '**Ormer''s Revenge**: kill Sarltooth (29) and take his talon. He stands on a ledge above the south wall of the dig: take the path up from the southwest corner.'
     it: '**Ormer''s Revenge**: uccidi Sarltooth (29) e prendi il suo artiglio. Sta su una sporgenza sopra la parete sud dello scavo: sali dal sentiero nell''angolo sud-ovest.'
     de: '**Ormer''s Revenge**: Töte Sarltooth (29) und nimm seine Kralle. Er steht auf einem Vorsprung über der Südwand der Grabung: Nimm den Pfad hinauf von der Südwestecke.'
+    fr: '**Ormer''s Revenge** : tue Sarltooth (29) et prends sa griffe. Il est sur un rebord au-dessus du mur sud de la fouille : prends le chemin qui monte depuis le coin sud-ouest.'
   - id: wt019
     k: T
     en: '**Ormer''s Revenge** to Ormer Ironbraid'
     it: '**Ormer''s Revenge** a Ormer Ironbraid'
     de: '**Ormer''s Revenge** bei Ormer Ironbraid abgeben'
+    fr: '**Ormer''s Revenge** à Ormer Ironbraid'
   - k: N
     class: [priest]
     en: 'The Excavation Rod is a wand: compare it with yours.'
     it: 'L''Excavation Rod è una wand: confrontala con la tua.'
     de: 'Die Excavation Rod ist ein Zauberstab: Vergleich ihn mit deinem.'
+    fr: 'L''Excavation Rod est une baguette : compare-la avec la tienne.'
   - id: wt020
     k: T
     en: '**Uncovering the Past** to Prospector Whelgar. Take the Silk Mantle of Gamn.'
     it: '**Uncovering the Past** a Prospector Whelgar. Prendi la Silk Mantle of Gamn.'
     de: '**Uncovering the Past** bei Prospector Whelgar abgeben. Nimm den Silk Mantle of Gamn.'
+    fr: '**Uncovering the Past** à Prospector Whelgar. Prends le Silk Mantle of Gamn.'
   - k: N
     en: 'Whelgar then offers Understanding Our Present: it is elite, skip it.'
     it: 'Whelgar poi offre Understanding Our Present: è elite, saltala.'
     de: 'Whelgar bietet dann Understanding Our Present an: Sie ist Elite, überspring sie.'
+    fr: 'Whelgar te propose ensuite Understanding Our Present : elle est élite, ignore-la.'
   - id: wt021
     k: D
     en: '**War Banners**: 8 Dragonmaw War Banners from the Bonewarders, Shadowwarders and Centurions of the Angerfang Encampment, just east of the dig. Enter from the west @(43.0,43.0).'
     it: '**War Banners**: 8 Dragonmaw War Banner da Bonewarder, Shadowwarder e Centurion dell''Angerfang Encampment, subito a est dello scavo. Entra da ovest @(43.0,43.0).'
     de: '**War Banners**: 8 Dragonmaw War Banners von den Bonewarders, Shadowwarders und Centurions des Angerfang Encampment, gleich östlich der Grabung. Geh von Westen hinein @(43.0,43.0).'
+    fr: '**War Banners** : 8 Dragonmaw War Banners sur les Bonewarders, Shadowwarders et Centurions de l''Angerfang Encampment, juste à l''est de la fouille. Entre par l''ouest @(43.0,43.0).'
   - id: wt022
     k: D
     en: '**From the Ashes**: destroy the 4 sets of Attack Plans in the same camp @(45.7,45.4)'
     it: '**From the Ashes**: distruggi i 4 set di Attack Plans nello stesso campo @(45.7,45.4)'
     de: '**From the Ashes**: Zerstöre die 4 Sets Attack Plans im selben Lager @(45.7,45.4)'
+    fr: '**From the Ashes** : détruis les 4 Attack Plans dans le même camp @(45.7,45.4)'
   - id: wt057
     k: G
     class: [shaman]
     en: south-east to Hervdana Saegrund's cave beneath the southern falls, at the Wetlands end of Dun Algaz @(65.8,76.5)
     it: a sud-est fino alla grotta di Hervdana Saegrund sotto le cascate meridionali, all'uscita di Dun Algaz @(65.8,76.5)
     de: 'südöstlich zu Hervdana Saegrunds Höhle unter den südlichen Fällen, am Wetlands-Ende von Dun Algaz @(65.8,76.5)'
+    fr: 'va vers le sud-est jusqu''à la grotte d''Hervdana Saegrund sous les chutes du sud, du côté Wetlands de Dun Algaz @(65.8,76.5)'
   - id: wt058
     k: T
     class: [shaman]
     en: '**Call of Water** to Hervdana Saegrund, with the red waterskin'
     it: '**Call of Water** a Hervdana Saegrund, con l''otre rosso'
     de: '**Call of Water** bei Hervdana Saegrund abgeben, mit dem roten Wasserschlauch'
+    fr: '**Call of Water** à Hervdana Saegrund, avec la gourde rouge'
   - id: wt059
     k: A
     class: [shaman]
     en: 'the next **Call of Water** from Hervdana: the blue waterskin, in Ashenvale. You go there by boat at the end of the chapter.'
     it: 'la **Call of Water** successiva da Hervdana: l''otre blu, ad Ashenvale. Ci vai in nave alla fine del capitolo.'
     de: 'das nächste **Call of Water** von Hervdana: der blaue Wasserschlauch, in Ashenvale. Du fährst am Ende des Kapitels per Boot dorthin.'
+    fr: 'le **Call of Water** suivant auprès d''Hervdana : la gourde bleue, à Ashenvale. Tu y vas en bateau à la fin du chapitre.'
   - id: wt060
     k: G
     class: [shaman]
     en: back north to the chapter, at Howin Kindfeather
     it: torna a nord nel capitolo, da Howin Kindfeather
     de: 'zurück nach Norden zum Kapitel, bei Howin Kindfeather'
-- title: {en: 4 · Green Belt and Raptor Ridge (29), it: 4 · Green Belt e Raptor Ridge (29), de: '4 · Green Belt und Raptor Ridge (29)'}
+    fr: 'retourne vers le nord jusqu''au chapitre, chez Howin Kindfeather'
+- title: {en: 4 · Green Belt and Raptor Ridge (29), it: 4 · Green Belt e Raptor Ridge (29), de: '4 · Green Belt und Raptor Ridge (29)', fr: '4 · Green Belt et Raptor Ridge (29)'}
   steps:
   - id: wt023
     k: G
     en: go to Howin Kindfeather, off the road east of the dig @(49.4,42.1). His two quests don't need This Land Was Their Land.
     it: vai da Howin Kindfeather, a lato della strada a est dello scavo @(49.4,42.1). Le sue due quest non richiedono This Land Was Their Land.
     de: 'geh zu Howin Kindfeather, abseits der Straße östlich der Grabung @(49.4,42.1). Seine zwei Quests brauchen This Land Was Their Land nicht.'
+    fr: 'va voir Howin Kindfeather, à l''écart de la route à l''est de la fouille @(49.4,42.1). Ses deux quêtes ne demandent pas This Land Was Their Land.'
   - id: wt024
     k: A
     en: '**Razormaw Needling** and **Trying Times** from Howin Kindfeather. Both are new in Forever.'
     it: '**Razormaw Needling** e **Trying Times** da Howin Kindfeather. Sono entrambe nuove di Forever.'
     de: '**Razormaw Needling** und **Trying Times** von Howin Kindfeather. Beide sind neu in Forever.'
+    fr: '**Razormaw Needling** et **Trying Times** auprès de Howin Kindfeather. Les deux sont nouvelles dans Forever.'
   - id: wt025
     k: T
     en: '**Fire Taboo** to Rethiel the Greenwarden @(56.3,40.4)'
     it: '**Fire Taboo** a Rethiel the Greenwarden @(56.3,40.4)'
     de: '**Fire Taboo** bei Rethiel the Greenwarden abgeben @(56.3,40.4)'
+    fr: '**Fire Taboo** à Rethiel the Greenwarden @(56.3,40.4)'
   - id: wt026
     k: A
     en: '**Blisters on the Land** from Rethiel the Greenwarden'
     it: '**Blisters on the Land** da Rethiel the Greenwarden'
     de: '**Blisters on the Land** von Rethiel the Greenwarden'
+    fr: '**Blisters on the Land** auprès de Rethiel the Greenwarden'
   - id: wt028
     k: D
     en: '**Blisters on the Land**: 12 Fen Creepers. They are stealthed and stay in the streams and pools of the Green Belt: walk through the water to find them.'
     it: '**Blisters on the Land**: 12 Fen Creeper. Sono in stealth e stanno nei torrenti e nelle pozze della Green Belt: cammina nell''acqua per trovarli.'
     de: '**Blisters on the Land**: 12 Fen Creepers. Sie sind getarnt und bleiben in den Bächen und Teichen des Green Belt: Geh durchs Wasser, um sie zu finden.'
+    fr: '**Blisters on the Land** : 12 Fen Creepers. Ils sont furtifs et restent dans les ruisseaux et mares du Green Belt : marche dans l''eau pour les trouver.'
   - id: wt029
     k: D
     en: '**Razormaw Needling**: Razormaw Incisors from the Highland Razormaws (27–28) and Elder Razormaws (29) on Raptor Ridge @(67.4,30.8)'
     it: '**Razormaw Needling**: i Razormaw Incisor dagli Highland Razormaw (27–28) e dagli Elder Razormaw (29) su Raptor Ridge @(67.4,30.8)'
     de: '**Razormaw Needling**: Razormaw Incisors von den Highland Razormaws (27–28) und Elder Razormaws (29) auf Raptor Ridge @(67.4,30.8)'
+    fr: '**Razormaw Needling** : Razormaw Incisors sur les Highland Razormaws (27–28) et Elder Razormaws (29) à Raptor Ridge @(67.4,30.8)'
   - id: wt030
     k: D
     en: '**Trying Times**: a Perfect Razormaw Egg on Raptor Ridge @(68.3,33.0)'
     it: '**Trying Times**: un Perfect Razormaw Egg su Raptor Ridge @(68.3,33.0)'
     de: '**Trying Times**: ein Perfect Razormaw Egg auf Raptor Ridge @(68.3,33.0)'
+    fr: '**Trying Times** : un Perfect Razormaw Egg à Raptor Ridge @(68.3,33.0)'
   - k: N
     en: The Razormaw Matriarch (31) is a rare on the ridge. Pull the raptors one at a time.
     it: La Razormaw Matriarch (31) è un rare sulla cresta. Pulla i raptor uno alla volta.
     de: 'Die Razormaw Matriarch (31) ist ein Seltener auf dem Kamm. Zieh die Raptoren einzeln.'
+    fr: 'La Razormaw Matriarch (31) est un rare sur la crête. Pull les raptors un par un.'
   - id: wt031
     k: T
     en: '**Razormaw Needling** and **Trying Times** to Howin Kindfeather'
     it: '**Razormaw Needling** e **Trying Times** a Howin Kindfeather'
     de: '**Razormaw Needling** und **Trying Times** bei Howin Kindfeather abgeben'
+    fr: '**Razormaw Needling** et **Trying Times** à Howin Kindfeather'
   - id: wt032
     k: T
     en: '**Blisters on the Land** to Rethiel the Greenwarden'
     it: '**Blisters on the Land** a Rethiel the Greenwarden'
     de: '**Blisters on the Land** bei Rethiel the Greenwarden abgeben'
+    fr: '**Blisters on the Land** à Rethiel the Greenwarden'
   - id: wt033
     k: A
     en: '**Horrors in the Highland** from Rethiel the Greenwarden, for the Excavation Site'
     it: '**Horrors in the Highland** da Rethiel the Greenwarden, per l''Excavation Site'
     de: '**Horrors in the Highland** von Rethiel the Greenwarden, für die Excavation Site'
+    fr: '**Horrors in the Highland** auprès de Rethiel the Greenwarden, pour l''Excavation Site'
 - title: 5 · Excavation Site (29–30)
   steps:
   - id: wt034
@@ -225,227 +266,269 @@ sections:
     en: 'with your group, follow the path up to the Excavation Site entrance. A Highland Lurker (29, elite) stands just outside: pull it with the group.'
     it: 'con il tuo gruppo, segui il sentiero fino all''ingresso dell''Excavation Site. Appena fuori c''è un Highland Lurker (29, elite): pullalo con il gruppo.'
     de: 'folge mit deiner Gruppe dem Pfad hinauf zum Eingang der Excavation Site. Ein Highland Lurker (29, Elite) steht direkt davor: Zieh ihn mit der Gruppe.'
+    fr: 'avec ton groupe, suis le chemin jusqu''à l''entrée de l''Excavation Site. Un Highland Lurker (29, élite) se tient juste devant : pull-le avec le groupe.'
   - id: wt035
     k: D
     en: '**Highland Hides**: 4 Thicket Raptor Hides from the Thicket raptors in Stalker''s Thicket, around Shadetooth'
     it: '**Highland Hides**: 4 Thicket Raptor Hide dai raptor Thicket nello Stalker''s Thicket, intorno a Shadetooth'
     de: '**Highland Hides**: 4 Thicket Raptor Hides von den Thicket-Raptoren in Stalker''s Thicket, rund um Shadetooth'
+    fr: '**Highland Hides** : 4 Thicket Raptor Hides sur les raptors Thicket dans Stalker''s Thicket, autour de Shadetooth'
   - id: wt053
     k: T
     en: '**Songblade Search** at Daewyn Songblade''s body, in a tent in the Dragonmaw camp just after Shadetooth'
     it: '**Songblade Search** al corpo di Daewyn Songblade, in una tenda del campo Dragonmaw subito dopo Shadetooth'
     de: '**Songblade Search** an Daewyn Songblades Leiche, in einem Zelt im Dragonmaw-Lager direkt nach Shadetooth'
+    fr: '**Songblade Search** sur le corps de Daewyn Songblade, dans une tente du camp Dragonmaw juste après Shadetooth'
   - id: wt054
     k: A
     en: '**Fallen in the Fen** from Daewyn''s body. Keep it: Dorin is in Lakeshire, and you pass through there at 30.'
     it: '**Fallen in the Fen** dal corpo di Daewyn. Tienila: Dorin è a Lakeshire, e ci passi al 30.'
     de: '**Fallen in the Fen** von Daewyns Leiche. Heb sie auf: Dorin ist in Lakeshire, und du kommst dort mit 30 vorbei.'
+    fr: '**Fallen in the Fen** sur le corps de Daewyn. Garde-la : Dorin est à Lakeshire, et tu y passes au niveau 30.'
   - id: wt036
     k: D
     en: '**Lost in the Thicket Things**: find Ardin Grassman, on a wooden structure near the last boss''s arena'
     it: '**Lost in the Thicket Things**: trova Ardin Grassman, su una struttura di legno vicino all''arena dell''ultimo boss'
     de: '**Lost in the Thicket Things**: Finde Ardin Grassman, auf einem Holzgerüst nahe der Arena des letzten Bosses'
+    fr: '**Lost in the Thicket Things** : trouve Ardin Grassman, sur une structure en bois près de l''arène du dernier boss'
   - id: wt037
     k: T
     en: '**Lost in the Thicket Things** to Ardin Grassman'
     it: '**Lost in the Thicket Things** ad Ardin Grassman'
     de: '**Lost in the Thicket Things** bei Ardin Grassman abgeben'
+    fr: '**Lost in the Thicket Things** à Ardin Grassman'
   - id: wt038
     k: A
     en: '**Heartwoven** from Ardin Grassman'
     it: '**Heartwoven** da Ardin Grassman'
     de: '**Heartwoven** von Ardin Grassman'
+    fr: '**Heartwoven** auprès d''Ardin Grassman'
   - id: wt039
     k: D
     en: '**Horrors in the Highland**: kill the Highland Horror, the third boss, and loot the Horrible Rootcore'
     it: '**Horrors in the Highland**: uccidi l''Highland Horror, il terzo boss, e prendi l''Horrible Rootcore'
     de: '**Horrors in the Highland**: Töte den Highland Horror, den dritten Boss, und loote das Horrible Rootcore'
+    fr: '**Horrors in the Highland** : tue le Highland Horror, le troisième boss, et loote le Horrible Rootcore'
   - id: wt040
     k: A
     en: '**Lost Relic Carry** from the Titan Relic that the Relic Guardian, the last boss, drops'
     it: '**Lost Relic Carry** dal Titan Relic che droppa il Relic Guardian, l''ultimo boss'
     de: '**Lost Relic Carry** vom Titan Relic, das der Relic Guardian, der letzte Boss, droppt'
-- title: {en: 6 · Back west and to Ironforge (30), it: 6 · Ritorno a ovest e Ironforge (30), de: '6 · Zurück nach Westen und nach Ironforge (30)'}
+    fr: '**Lost Relic Carry** avec le Titan Relic que lâche le Relic Guardian, le dernier boss'
+- title: {en: 6 · Back west and to Ironforge (30), it: 6 · Ritorno a ovest e Ironforge (30), de: '6 · Zurück nach Westen und nach Ironforge (30)', fr: '6 · Retour vers l''ouest et Ironforge (30)'}
   steps:
   - id: wt041
     k: T
     en: '**Horrors in the Highland** to Rethiel the Greenwarden, if you ran the dungeon'
     it: '**Horrors in the Highland** a Rethiel the Greenwarden, se hai fatto il dungeon'
     de: '**Horrors in the Highland** bei Rethiel the Greenwarden abgeben, wenn du den Dungeon gelaufen bist'
+    fr: '**Horrors in the Highland** à Rethiel the Greenwarden, si tu as fait le donjon'
   - id: wt042
     k: T
     en: '**Lost Relic Carry** to Prospector Whelgar at the dig, on your way west'
     it: '**Lost Relic Carry** a Prospector Whelgar allo scavo, mentre torni a ovest'
     de: '**Lost Relic Carry** bei Prospector Whelgar an der Grabung abgeben, auf deinem Weg nach Westen'
+    fr: '**Lost Relic Carry** à Prospector Whelgar à la fouille, en allant vers l''ouest'
   - id: wt043
     k: A
     en: '**Prehistoric Prism** from Prospector Whelgar, for Ironforge'
     it: '**Prehistoric Prism** da Prospector Whelgar, per Ironforge'
     de: '**Prehistoric Prism** von Prospector Whelgar, für Ironforge'
+    fr: '**Prehistoric Prism** auprès de Prospector Whelgar, pour Ironforge'
   - id: wt044
     k: H
     en: hearth to Menethil Harbor
     it: usa l'hearthstone per Menethil Harbor
     de: 'Ruhestein nach Menethil Harbor'
+    fr: 'utilise ta pierre de foyer pour Menethil Harbor'
   - id: wt045
     k: T
     en: '**Digging Through the Ooze** to Sida, if the bag dropped'
     it: '**Digging Through the Ooze** a Sida, se la borsa è caduta'
     de: '**Digging Through the Ooze** bei Sida abgeben, wenn die Bag gedroppt ist'
+    fr: '**Digging Through the Ooze** à Sida, si le sac est tombé'
   - id: wt046
     k: T
     en: '**Apprentice''s Duties** and **Highland Hides** to James Halloran'
     it: '**Apprentice''s Duties** e **Highland Hides** a James Halloran'
     de: '**Apprentice''s Duties** und **Highland Hides** bei James Halloran abgeben'
+    fr: '**Apprentice''s Duties** et **Highland Hides** à James Halloran'
   - k: N
     en: 'James then offers Crocs of the Sky: skip it, the whelps are in the east and you are leaving.'
     it: 'James poi offre Crocs of the Sky: saltala, i whelp sono a est e stai partendo.'
     de: 'James bietet dann Crocs of the Sky an: Überspring sie, die Welpen sind im Osten und du gehst weg.'
+    fr: 'James te propose ensuite Crocs of the Sky : ignore-la, les whelps sont à l''est et tu pars.'
   - id: wt047
     k: T
     en: '**Heartwoven** to Caitlin Grassman'
     it: '**Heartwoven** a Caitlin Grassman'
     de: '**Heartwoven** bei Caitlin Grassman abgeben'
+    fr: '**Heartwoven** à Caitlin Grassman'
   - id: wt048
     k: T
     en: '**War Banners** and **From the Ashes** to Captain Stoutfist'
     it: '**War Banners** e **From the Ashes** a Captain Stoutfist'
     de: '**War Banners** und **From the Ashes** bei Captain Stoutfist abgeben'
+    fr: '**War Banners** et **From the Ashes** à Captain Stoutfist'
   - k: N
     en: 'Stoutfist then offers Nek''rosh''s Gambit: skip it, it leads to an elite.'
     it: 'Stoutfist poi offre Nek''rosh''s Gambit: saltala, porta a un elite.'
     de: 'Stoutfist bietet dann Nek''rosh''s Gambit an: Überspring sie, sie führt zu einem Elite.'
+    fr: 'Stoutfist te propose ensuite Nek''rosh''s Gambit : ignore-la, elle mène à un élite.'
   - k: N
     class: [shaman]
     en: 'Now the Ashenvale part of Call of Water, about 40 minutes: by boat to Auberdine, south to Astranaar, back by boat, then Hervdana and Norric on your way to Ironforge through Dun Algaz.'
     it: 'Ora la parte di Call of Water ad Ashenvale, circa 40 minuti: in nave fino ad Auberdine, a sud fino ad Astranaar, ritorno in nave, poi Hervdana e Norric andando a Ironforge attraverso Dun Algaz.'
     de: 'Jetzt der Ashenvale-Teil von Call of Water, etwa 40 Minuten: per Boot nach Auberdine, südlich nach Astranaar, per Boot zurück, dann Hervdana und Norric auf deinem Weg nach Ironforge durch Dun Algaz.'
+    fr: 'Maintenant la partie Ashenvale de Call of Water, environ 40 minutes : en bateau jusqu''à Auberdine, vers le sud jusqu''à Astranaar, retour en bateau, puis Hervdana et Norric sur ta route vers Ironforge par Dun Algaz.'
   - id: wt061
     k: G
     class: [shaman]
     en: take the boat from Menethil Harbor to Auberdine, then follow the road south through Darkshore into Ashenvale and east to Astranaar
     it: prendi la nave da Menethil Harbor per Auberdine, poi segui la strada a sud attraverso Darkshore fino ad Ashenvale e a est fino ad Astranaar
     de: 'nimm das Boot von Menethil Harbor nach Auberdine, dann folge der Straße südlich durch Darkshore nach Ashenvale und östlich nach Astranaar'
+    fr: 'prends le bateau de Menethil Harbor à Auberdine, puis suis la route vers le sud à travers Darkshore jusqu''à Ashenvale et vers l''est jusqu''à Astranaar'
   - id: wt062
     k: D
     class: [shaman]
     en: learn the Astranaar flight path, then fill the Unfilled Blue Waterskin at the lake just west of the town @(34.5,48.0|Ashenvale)
     it: impara il flight path di Astranaar, poi riempi l'Unfilled Blue Waterskin al lago appena a ovest della città @(34.5,48.0|Ashenvale)
     de: 'lern den Flugpunkt Astranaar, dann füll den Unfilled Blue Waterskin am See gleich westlich der Stadt @(34.5,48.0|Ashenvale)'
+    fr: 'apprends le point de vol d''Astranaar, puis remplis la Unfilled Blue Waterskin au lac juste à l''ouest de la ville @(34.5,48.0|Ashenvale)'
   - id: wt063
     k: G
     class: [shaman]
     en: fly from Astranaar to Auberdine and take the boat back to Menethil Harbor
     it: vola da Astranaar ad Auberdine e riprendi la nave per Menethil Harbor
     de: 'flieg von Astranaar nach Auberdine und nimm das Boot zurück nach Menethil Harbor'
+    fr: 'vole d''Astranaar jusqu''à Auberdine et reprends le bateau jusqu''à Menethil Harbor'
   - id: wt064
     k: G
     class: [shaman]
     en: east along the road to Hervdana's cave at the Wetlands end of Dun Algaz @(65.8,76.5)
     it: a est lungo la strada fino alla grotta di Hervdana, all'uscita di Dun Algaz @(65.8,76.5)
     de: 'östlich die Straße entlang zu Hervdanas Höhle am Wetlands-Ende von Dun Algaz @(65.8,76.5)'
+    fr: 'va vers l''est par la route jusqu''à la grotte d''Hervdana, du côté Wetlands de Dun Algaz @(65.8,76.5)'
   - id: wt065
     k: T
     class: [shaman]
     en: '**Call of Water** to Hervdana Saegrund'
     it: '**Call of Water** a Hervdana Saegrund'
     de: '**Call of Water** bei Hervdana Saegrund abgeben'
+    fr: '**Call of Water** à Hervdana Saegrund'
   - id: wt066
     k: A
     class: [shaman]
     en: 'the next **Call of Water** from Hervdana: the Vial of Purest Water, for Norric'
     it: 'la **Call of Water** successiva da Hervdana: la Vial of Purest Water, per Norric'
     de: 'das nächste **Call of Water** von Hervdana: das Vial of Purest Water, für Norric'
+    fr: 'le **Call of Water** suivant auprès d''Hervdana : la Vial of Purest Water, pour Norric'
   - id: wt067
     k: G
     class: [shaman]
     en: through Dun Algaz into Loch Modan and on to Norric's hut below Stonewrought Dam @(41.8,19.1|Loch Modan)
     it: attraverso Dun Algaz fino a Loch Modan e alla tana di Norric sotto la Stonewrought Dam @(41.8,19.1|Loch Modan)
     de: 'durch Dun Algaz nach Loch Modan und weiter zu Norrics Hütte unter dem Stonewrought Dam @(41.8,19.1|Loch Modan)'
+    fr: 'traverse Dun Algaz jusqu''à Loch Modan et va jusqu''à la hutte de Norric sous Stonewrought Dam @(41.8,19.1|Loch Modan)'
   - id: wt068
     k: T
     class: [shaman]
     en: '**Call of Water** to Norric Lochthane: the Water Sapta'
     it: '**Call of Water** a Norric Lochthane: la Water Sapta'
     de: '**Call of Water** bei Norric Lochthane abgeben: das Water Sapta'
+    fr: '**Call of Water** à Norric Lochthane : le Water Sapta'
   - id: wt069
     k: A
     class: [shaman]
     en: 'the next **Call of Water** from Norric: the Forgotten Shrine in Westfall, at the start of *Hillsbrad*. Keep the Water Sapta and the Remaining Drops of Purest Water.'
     it: 'la **Call of Water** successiva da Norric: il Forgotten Shrine a Westfall, all''inizio di *Hillsbrad*. Tieni la Water Sapta e le Remaining Drops of Purest Water.'
     de: 'das nächste **Call of Water** von Norric: der Forgotten Shrine in Westfall, am Anfang von *Hillsbrad*. Behalt das Water Sapta und die Remaining Drops of Purest Water.'
+    fr: 'le **Call of Water** suivant auprès de Norric : le Forgotten Shrine à Westfall, au début de *Hillsbrad*. Garde le Water Sapta et les Remaining Drops of Purest Water.'
   - id: wt070
     k: G
     class: [shaman]
     en: fly from Thelsamar to Ironforge
     it: vola da Thelsamar a Ironforge
     de: 'flieg von Thelsamar nach Ironforge'
+    fr: 'vole de Thelsamar jusqu''à Ironforge'
   - id: wt049
     k: G
     class: [priest, warrior, hunter, rogue, druid, mage, warlock, paladin]
     en: fly from Menethil Harbor to Ironforge
     it: vola da Menethil Harbor a Ironforge
     de: 'flieg von Menethil Harbor nach Ironforge'
+    fr: 'vole de Menethil Harbor jusqu''à Ironforge'
   - id: wt050
     k: TR
     class: [priest]
     en: train your 28 and 30 ranks with High Priestess Mims @(24.8,10.0|Ironforge). As in the other chapters, skip the spells you don't need for leveling.
     it: allena i rank del 28 e del 30 da High Priestess Mims @(24.8,10.0|Ironforge). Come negli altri capitoli, salta le spell che non servono per livellare.
     de: 'lern deine Ränge von 28 und 30 bei High Priestess Mims @(24.8,10.0|Ironforge). Überspring wie in den anderen Kapiteln die Zauber, die du zum Leveln nicht brauchst.'
+    fr: 'apprends tes rangs de niveau 28 et 30 auprès de High Priestess Mims @(24.8,10.0|Ironforge). Comme dans les autres chapitres, ignore les sorts dont tu n''as pas besoin pour monter en niveau.'
   - id: wt052
     k: TR
     class: [warrior]
     en: 'Shield Wall, Overpower (Rank 2) and Thunder Clap (Rank 3) at 28 if you didn''t train them in Stormwind, and Intercept, Berserker Rage, Cleave (Rank 2), Rend (Rank 4) and Slam (Rank 2) at 30, from Kelv Sternhammer @(70.3,90.6|Ironforge). At 30 Kelv also offers The Islander, the Berserker Stance chain: you can take it now or at 32 (*Hillsbrad* chapter), and it''s done on Fray Island at 33.'
     it: 'Shield Wall, Overpower (Rank 2) e Thunder Clap (Rank 3) al 28 se non li hai presi a Stormwind, e Intercept, Berserker Rage, Cleave (Rank 2), Rend (Rank 4) e Slam (Rank 2) al 30, da Kelv Sternhammer @(70.3,90.6|Ironforge). Al 30 Kelv offre anche The Islander, la chain della Berserker Stance: puoi prenderla ora o al 32 (capitolo *Hillsbrad*), e si fa a Fray Island al 33.'
     de: 'Shield Wall, Overpower (Rank 2) und Thunder Clap (Rank 3) auf 28, falls du sie nicht in Stormwind gelernt hast, und Intercept, Berserker Rage, Cleave (Rank 2), Rend (Rank 4) und Slam (Rank 2) auf 30, bei Kelv Sternhammer @(70.3,90.6|Ironforge). Auf 30 bietet Kelv auch The Islander an, die Questreihe für Berserker Stance: Du kannst sie jetzt oder mit 32 nehmen (Kapitel *Hillsbrad*), und sie wird mit 33 auf Fray Island erledigt.'
+    fr: 'Shield Wall, Overpower (Rank 2) et Thunder Clap (Rank 3) au niveau 28 si tu ne les as pas appris à Stormwind, et Intercept, Berserker Rage, Cleave (Rank 2), Rend (Rank 4) et Slam (Rank 2) au niveau 30, auprès de Kelv Sternhammer @(70.3,90.6|Ironforge). Au niveau 30 Kelv propose aussi The Islander, la chaîne de la Berserker Stance : tu peux la prendre maintenant ou au niveau 32 (chapitre *Hillsbrad*), et elle se fait à Fray Island au niveau 33.'
   - id: wt055
     k: TR
     class: [hunter]
     en: 'the 28 ranks if you didn''t train them in Stormwind, and at 30 Feign Death, Aspect of the Beast, Multi-Shot (Rank 2), Mongoose Bite (Rank 2), Distracting Shot (Rank 2) and Scare Beast (Rank 2), from Olmin Burningbeard in the Hall of Arms @(70.9,83.6|Ironforge). Feign Death is the one that matters: it drops a pull that went wrong.'
     it: 'i rank del 28 se non li hai presi a Stormwind, e al 30 Feign Death, Aspect of the Beast, Multi-Shot (Rank 2), Mongoose Bite (Rank 2), Distracting Shot (Rank 2) e Scare Beast (Rank 2), da Olmin Burningbeard nella Hall of Arms @(70.9,83.6|Ironforge). Quello che conta è Feign Death: ti toglie da un pull andato male.'
     de: 'die Ränge von 28, falls du sie nicht in Stormwind gelernt hast, und auf 30 Feign Death, Aspect of the Beast, Multi-Shot (Rank 2), Mongoose Bite (Rank 2), Distracting Shot (Rank 2) und Scare Beast (Rank 2), bei Olmin Burningbeard in der Hall of Arms @(70.9,83.6|Ironforge). Feign Death ist der wichtige: Er bricht einen schiefgelaufenen Pull ab.'
+    fr: 'les rangs de niveau 28 si tu ne les as pas appris à Stormwind, et au niveau 30 Feign Death, Aspect of the Beast, Multi-Shot (Rank 2), Mongoose Bite (Rank 2), Distracting Shot (Rank 2) et Scare Beast (Rank 2), auprès d''Olmin Burningbeard dans la Hall of Arms @(70.9,83.6|Ironforge). Feign Death est celui qui compte : il annule un pull qui tourne mal.'
   - id: wt056
     k: TR
     class: [rogue]
     en: the 28 ranks if you didn't train them in Stormwind, and at 30 Kidney Shot, Disarm Trap, Deadly Poison, Sinister Strike (Rank 5) and Garrote (Rank 3), from Fenthwick in the Forlorn Cavern @(51.5,15.3|Ironforge)
     it: i rank del 28 se non li hai presi a Stormwind, e al 30 Kidney Shot, Disarm Trap, Deadly Poison, Sinister Strike (Rank 5) e Garrote (Rank 3), da Fenthwick nella Forlorn Cavern @(51.5,15.3|Ironforge)
     de: 'die Ränge von 28, falls du sie nicht in Stormwind gelernt hast, und auf 30 Kidney Shot, Disarm Trap, Deadly Poison, Sinister Strike (Rank 5) und Garrote (Rank 3), bei Fenthwick in der Forlorn Cavern @(51.5,15.3|Ironforge)'
+    fr: 'les rangs de niveau 28 si tu ne les as pas appris à Stormwind, et au niveau 30 Kidney Shot, Disarm Trap, Deadly Poison, Sinister Strike (Rank 5) et Garrote (Rank 3), auprès de Fenthwick dans la Forlorn Cavern @(51.5,15.3|Ironforge)'
   - id: wt071
     k: TR
     class: [shaman]
     en: the 28 spells if you didn't train them after Duskwood, and at 30 Windfury Weapon, Grounding Totem, Nature Resistance Totem, Reincarnation, Astral Recall and Call of the Ancestors, from Eldrun Stormbreaker @(47.1,13.8|Ironforge)
     it: le spell del 28 se non le hai prese dopo Duskwood, e al 30 Windfury Weapon, Grounding Totem, Nature Resistance Totem, Reincarnation, Astral Recall e Call of the Ancestors, da Eldrun Stormbreaker @(47.1,13.8|Ironforge)
     de: 'die Zauber von 28, falls du sie nicht nach Duskwood gelernt hast, und auf 30 Windfury Weapon, Grounding Totem, Nature Resistance Totem, Reincarnation, Astral Recall und Call of the Ancestors, bei Eldrun Stormbreaker @(47.1,13.8|Ironforge)'
+    fr: 'les sorts de niveau 28 si tu ne les as pas appris après Duskwood, et au niveau 30 Windfury Weapon, Grounding Totem, Nature Resistance Totem, Reincarnation, Astral Recall et Call of the Ancestors, auprès d''Eldrun Stormbreaker @(47.1,13.8|Ironforge)'
   - id: wt075
     k: TR
     class: [paladin]
     en: Shadow Resistance Aura at 28; Seal of Light and Divine Intervention at 30; plus your other 28 and 30 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
     it: Shadow Resistance Aura al 28; Seal of Light e Divine Intervention al 30; più gli altri rank del 28 e 30, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
     de: 'Shadow Resistance Aura auf 28; Seal of Light und Divine Intervention auf 30; dazu deine anderen Ränge von 28 und 30, bei Brandur Ironhammer im Mystic Ward @(23.1,6.1|Ironforge)'
+    fr: 'Shadow Resistance Aura au niveau 28 ; Seal of Light et Divine Intervention au niveau 30 ; plus tes autres rangs de niveau 28 et 30, auprès de Brandur Ironhammer dans le Mystic Ward @(23.1,6.1|Ironforge)'
   - id: wt074
     k: TR
     class: [warlock]
     en: Banish and Create Firestone at 28; Subjugate Demon and Hellfire at 30; plus your other 28 and 30 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
     it: Banish e Create Firestone al 28; Subjugate Demon e Hellfire al 30; più gli altri rank del 28 e 30, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
     de: 'Banish und Create Firestone auf 28; Subjugate Demon und Hellfire auf 30; dazu deine anderen Ränge von 28 und 30, bei Briarthorn in der Forlorn Cavern @(50.3,5.6|Ironforge)'
+    fr: 'Banish et Create Firestone au niveau 28 ; Subjugate Demon et Hellfire au niveau 30 ; plus tes autres rangs de niveau 28 et 30, auprès de Briarthorn dans la Forlorn Cavern @(50.3,5.6|Ironforge)'
   - id: wt073
     k: TR
     class: [mage]
     en: Conjure Mana Agate at 28; Ice Armor at 30; plus your other 28 and 30 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
     it: Conjure Mana Agate al 28; Ice Armor al 30; più gli altri rank del 28 e 30, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
     de: 'Conjure Mana Agate auf 28; Ice Armor auf 30; dazu deine anderen Ränge von 28 und 30, bei Juli Stormkettle in der Hall of Mysteries @(26.3,6.8|Ironforge)'
+    fr: 'Conjure Mana Agate au niveau 28 ; Ice Armor au niveau 30 ; plus tes autres rangs de niveau 28 et 30, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: wt072
     k: A
     class: [shaman]
     en: '**Call of Air** from Eldrun Stormbreaker: Veyric Thunderhame takes it, in Arathi Highlands. Keep it for *Alterac · Arathi Highlands* at 37: the air totems wait until then.'
     it: '**Call of Air** da Eldrun Stormbreaker: la prende Veyric Thunderhame, nelle Arathi Highlands. Tienila per *Alterac · Arathi Highlands* al 37: i totem dell''aria aspettano fino ad allora.'
     de: '**Call of Air** von Eldrun Stormbreaker: Veyric Thunderhame nimmt sie an, in den Arathi Highlands. Heb sie für *Alterac · Arathi Highlands* mit 37 auf: Die Luft-Totems warten bis dahin.'
+    fr: '**Call of Air** auprès d''Eldrun Stormbreaker : Veyric Thunderhame la prend, à Arathi Highlands. Garde-la pour *Alterac · Arathi Highlands* au niveau 37 : les totems d''air attendent jusque-là.'
   - id: wt051
     k: T
     en: '**Prehistoric Prism** to High Explorer Magellas in the Hall of Explorers @(69.4,19.1|Ironforge)'
     it: '**Prehistoric Prism** a High Explorer Magellas nella Hall of Explorers @(69.4,19.1|Ironforge)'
     de: '**Prehistoric Prism** bei High Explorer Magellas abgeben, in der Hall of Explorers @(69.4,19.1|Ironforge)'
+    fr: '**Prehistoric Prism** à High Explorer Magellas dans le Hall of Explorers @(69.4,19.1|Ironforge)'
   - k: N
     en: 'Level 30: the route goes on with *Hillsbrad · Alterac · City of Dalaran*. Don''t hearth: you start with the tram to Stormwind.'
     it: 'Livello 30: il percorso prosegue con *Hillsbrad · Alterac · City of Dalaran*. Non usare la hearthstone: si parte con il tram per Stormwind.'
     de: 'Level 30: Die Route geht weiter mit *Hillsbrad · Alterac · City of Dalaran*. Nimm nicht den Ruhestein: Du beginnst mit der Tram nach Stormwind.'
+    fr: 'Niveau 30 : la route continue avec *Hillsbrad · Alterac · City of Dalaran*. N''utilise pas ta pierre de foyer : tu commences avec le tram jusqu''à Stormwind.'

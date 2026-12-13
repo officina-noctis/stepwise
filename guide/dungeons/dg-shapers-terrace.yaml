@@ -14,12 +14,14 @@ sections:
     en: '**Panic at the Digsite** and **Mapping the Way Forward** from Curator Thorius, in the Hall of Explorers @(71.5,15.8|Ironforge)'
     it: '**Panic at the Digsite** e **Mapping the Way Forward** dal Curator Thorius, nella Hall of Explorers @(71.5,15.8|Ironforge)'
     de: '**Panic at the Digsite** und **Mapping the Way Forward** von Curator Thorius, in der Hall of Explorers @(71.5,15.8|Ironforge)'
+    fr: '**Panic at the Digsite** et **Mapping the Way Forward** auprès de Curator Thorius, dans le Hall of Explorers @(71.5,15.8|Ironforge)'
   - id: xsh002
     k: G
     loc: out
     en: fly to Gadgetzan, ride into Un'Goro Crater and fly or ride to Marshal's Refuge
     it: vola a Gadgetzan, entra a Un'Goro Crater e vola o cavalca fino al Marshal's Refuge
     de: 'flieg nach Gadgetzan, reite in den Un''Goro Crater und flieg oder reite zum Marshal''s Refuge'
+    fr: 'vole jusqu''à Gadgetzan, va à Un''Goro Crater et vole ou va à pied jusqu''à Marshal''s Refuge'
 - title: 2 · Un'Goro Crater
   steps:
   - id: xsh003
@@ -28,13 +30,15 @@ sections:
     en: 'gather your share of the 60 Power Crystals from the crystal clusters of the crater: red, blue, green and yellow'
     it: 'raccogli la tua parte dei 60 Power Crystal dai gruppi di cristalli del cratere: rossi, blu, verdi e gialli'
     de: 'sammle deinen Anteil der 60 Power Crystals aus den Kristallclustern des Kraters: rot, blau, grün und gelb'
+    fr: 'récupère ta part des 60 Power Crystals sur les amas de cristaux du cratère : rouges, bleus, verts et jaunes'
   - id: xsh004
     k: G
     loc: out
     en: the portal is on the hill above Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
     it: il portale è sulla collina sopra il Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
     de: 'das Portal liegt auf dem Hügel über dem Marshal''s Refuge @(48.1,6.1|Un''Goro Crater)'
-- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
+    fr: 'le portail est sur la colline au-dessus de Marshal''s Refuge @(48.1,6.1|Un''Goro Crater)'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xsh005
     k: A
@@ -42,29 +46,34 @@ sections:
     en: '**Digestible Research** from the Partially Digested Journal, at the abandoned camp in the pond where you drop in'
     it: '**Digestible Research** dal Partially Digested Journal, all''accampamento abbandonato nello stagno dove cadi entrando'
     de: '**Digestible Research** vom Partially Digested Journal, im verlassenen Lager im Teich, wo du reinspringst'
+    fr: '**Digestible Research** sur le Partially Digested Journal, au camp abandonné dans l''étang où tu tombes'
   - id: xsh006
     k: D
     loc: in
     en: '**Digestible Research**: 15 Partially Digested Journal Pages'
     it: '**Digestible Research**: 15 Partially Digested Journal Page'
     de: '**Digestible Research**: 15 Partially Digested Journal Pages'
+    fr: '**Digestible Research** : 15 Partially Digested Journal Pages'
   - id: xsh007
     k: D
     loc: in
     en: '**Mapping the Way Forward**: fill in the explorer''s map at five landmarks: the Pillar of Assimilation, the Achromatic Crystal, the Western Gates, the Regrowth Vestibule and the Unearthed Stone Watcher'
     it: '**Mapping the Way Forward**: completa la mappa dell''esploratore in cinque punti: il Pillar of Assimilation, l''Achromatic Crystal, i Western Gates, il Regrowth Vestibule e l''Unearthed Stone Watcher'
     de: '**Mapping the Way Forward**: Trag die Karte des Forschers an fünf Orientierungspunkten aus: Pillar of Assimilation, Achromatic Crystal, Western Gates, Regrowth Vestibule und Unearthed Stone Watcher'
+    fr: '**Mapping the Way Forward** : remplis la carte de l''explorateur à cinq repères : the Pillar of Assimilation, the Achromatic Crystal, the Western Gates, the Regrowth Vestibule et the Unearthed Stone Watcher'
   - id: xsh008
     k: D
     loc: in
     en: '**Panic at the Digsite**: 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge, the raptor south of the Achromatic Crystal'
     it: '**Panic at the Digsite**: 6 Ravasaur Matriarch, 9 Ironhide Ravasaur e Venomridge, il raptor a sud dell''Achromatic Crystal'
     de: '**Panic at the Digsite**: 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs und Venomridge, der Raptor südlich des Achromatic Crystal'
+    fr: '**Panic at the Digsite** : 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs et Venomridge, le raptor au sud de the Achromatic Crystal'
   - k: N
     en: 'To leave you don''t have to walk back: jump off the edge of the terrace and the game moves you outside.'
     it: 'Per uscire non serve tornare a piedi: salta giù dal bordo della terrazza e il gioco ti porta fuori.'
     de: 'Zum Verlassen musst du nicht zurücklaufen: Spring vom Rand der Terrasse und das Spiel bringt dich nach draußen.'
-- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
+    fr: 'Pour sortir, pas besoin de revenir à pied : saute du bord de la terrasse et le jeu te téléporte dehors.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run', fr: '4 · Après le donjon'}
   steps:
   - id: xsh009
     k: T
@@ -72,3 +81,4 @@ sections:
     en: '**Panic at the Digsite**, **Mapping the Way Forward** and **Digestible Research** to Curator Thorius @(71.5,15.8|Ironforge)'
     it: '**Panic at the Digsite**, **Mapping the Way Forward** e **Digestible Research** al Curator Thorius @(71.5,15.8|Ironforge)'
     de: '**Panic at the Digsite**, **Mapping the Way Forward** und **Digestible Research** bei Curator Thorius abgeben @(71.5,15.8|Ironforge)'
+    fr: '**Panic at the Digsite**, **Mapping the Way Forward** et **Digestible Research** à Curator Thorius @(71.5,15.8|Ironforge)'

@@ -6,7 +6,7 @@ zone: Swamp of Sorrows
 levels: 50–60
 faction: alliance
 sections:
-- title: {en: 1 · Stormwind and the Swamp of Sorrows (46+), it: 1 · Stormwind e la Swamp of Sorrows (46+), de: '1 · Stormwind und der Swamp of Sorrows (46+)'}
+- title: {en: 1 · Stormwind and the Swamp of Sorrows (46+), it: 1 · Stormwind e la Swamp of Sorrows (46+), de: '1 · Stormwind und der Swamp of Sorrows (46+)', fr: '1 · Stormwind et le Swamp of Sorrows (46+)'}
   steps:
   - id: xtt001
     k: A
@@ -14,11 +14,13 @@ sections:
     en: '**In Search of The Temple** from Brohann Caskbelly, in the Dwarven District @(69.5,40.4|Stormwind City)'
     it: '**In Search of The Temple** da Brohann Caskbelly, nel Dwarven District @(69.5,40.4|Stormwind City)'
     de: '**In Search of The Temple** von Brohann Caskbelly, im Dwarven District @(69.5,40.4|Stormwind City)'
+    fr: '**In Search of The Temple** auprès de Brohann Caskbelly, dans le Dwarven District @(69.5,40.4|Stormwind City)'
   - k: N
     class: [priest]
     en: Blood of Morphaz comes from Ogtinc in Azshara once The Ichor of Undeath is handed in (the main route does that chain in *Azshara*). Take it before you set out.
     it: Blood of Morphaz viene da Ogtinc ad Azshara dopo la consegna di The Ichor of Undeath (il percorso principale fa quella catena in *Azshara*). Prendila prima di partire.
     de: 'Blood of Morphaz bekommst du von Ogtinc in Azshara, sobald The Ichor of Undeath abgegeben ist (die Hauptroute macht diese Questreihe in *Azshara*). Nimm sie an, bevor du aufbrichst.'
+    fr: 'Blood of Morphaz vient d''Ogtinc à Azshara une fois The Ichor of Undeath rendue (la route principale fait cette chaîne dans *Azshara*). Prends-la avant de partir.'
   - id: xtt003
     k: A
     class: [warrior]
@@ -26,18 +28,21 @@ sections:
     en: '**A Troubled Spirit** from Wu Shen @(80.5,59.9|Stormwind City)'
     it: '**A Troubled Spirit** da Wu Shen @(80.5,59.9|Stormwind City)'
     de: '**A Troubled Spirit** von Wu Shen @(80.5,59.9|Stormwind City)'
+    fr: '**A Troubled Spirit** auprès de Wu Shen @(80.5,59.9|Stormwind City)'
   - id: xtt004
     k: G
     loc: out
     en: fly to Darkshire and ride east through Deadwind Pass into the Swamp of Sorrows
     it: vola a Darkshire e vai a est attraverso il Deadwind Pass fino alla Swamp of Sorrows
     de: 'flieg nach Darkshire und reite östlich durch Deadwind Pass in den Swamp of Sorrows'
+    fr: 'vole jusqu''à Darkshire et va vers l''est par Deadwind Pass jusqu''au Swamp of Sorrows'
   - id: xtt005
     k: D
     loc: out
     en: '**In Search of The Temple**: find the Temple of Atal''Hakkar, the sunken ruins in the lake in the east of the swamp. @(76.7,51.3|Swamp of Sorrows)'
     it: '**In Search of The Temple**: trova il Temple of Atal''Hakkar, le rovine sommerse nel lago a est della palude. @(76.7,51.3|Swamp of Sorrows)'
     de: '**In Search of The Temple**: Finde den Temple of Atal''Hakkar, die versunkenen Ruinen im See im Osten des Sumpfes. @(76.7,51.3|Swamp of Sorrows)'
+    fr: '**In Search of The Temple** : trouve le Temple of Atal''Hakkar, les ruines englouties dans le lac à l''est du marais. @(76.7,51.3|Swamp of Sorrows)'
   - id: xtt006
     k: T
     class: [warrior]
@@ -45,6 +50,7 @@ sections:
     en: '**A Troubled Spirit** to the Fallen Hero of the Horde, at the southern edge of the swamp @(52.8,2.9|Blasted Lands)'
     it: '**A Troubled Spirit** al Fallen Hero of the Horde, al bordo sud della palude @(52.8,2.9|Blasted Lands)'
     de: '**A Troubled Spirit** beim Fallen Hero of the Horde abgeben, am Südrand des Sumpfes @(52.8,2.9|Blasted Lands)'
+    fr: '**A Troubled Spirit** au Fallen Hero of the Horde, au bord sud du marais @(52.8,2.9|Blasted Lands)'
   - id: xtt007
     k: A
     class: [warrior]
@@ -52,6 +58,7 @@ sections:
     en: '**Warrior Kinship** from the Fallen Hero of the Horde'
     it: '**Warrior Kinship** dal Fallen Hero of the Horde'
     de: '**Warrior Kinship** vom Fallen Hero of the Horde'
+    fr: '**Warrior Kinship** auprès du Fallen Hero of the Horde'
   - id: xtt067
     k: D
     class: [warrior]
@@ -59,6 +66,7 @@ sections:
     en: '**Warrior Kinship**: 7 Helboars in the Blasted Lands, south of the pass @(51.2,57.6|Blasted Lands)'
     it: '**Warrior Kinship**: 7 Helboar nelle Blasted Lands, a sud del passo @(51.2,57.6|Blasted Lands)'
     de: '**Warrior Kinship**: 7 Helboars in den Blasted Lands, südlich des Passes @(51.2,57.6|Blasted Lands)'
+    fr: '**Warrior Kinship** : 7 Helboars dans les Blasted Lands, au sud du col @(51.2,57.6|Blasted Lands)'
   - id: xtt068
     k: T
     class: [warrior]
@@ -66,6 +74,7 @@ sections:
     en: '**Warrior Kinship** to the Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
     it: '**Warrior Kinship** al Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
     de: '**Warrior Kinship** beim Fallen Hero of the Horde abgeben @(52.8,2.9|Blasted Lands)'
+    fr: '**Warrior Kinship** au Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
   - id: xtt069
     k: A
     class: [warrior]
@@ -73,6 +82,7 @@ sections:
     en: '**War on the Shadowsworn** from the Fallen Hero of the Horde'
     it: '**War on the Shadowsworn** dal Fallen Hero of the Horde'
     de: '**War on the Shadowsworn** vom Fallen Hero of the Horde'
+    fr: '**War on the Shadowsworn** auprès du Fallen Hero of the Horde'
   - id: xtt070
     k: D
     class: [warrior]
@@ -80,6 +90,7 @@ sections:
     en: '**War on the Shadowsworn**: 20 Shadowsworn Adepts, 10 Shadowsworn Cultists and 20 Shadowsworn Thugs at their camp in the east of the Blasted Lands @(64.1,47.3|Blasted Lands)'
     it: '**War on the Shadowsworn**: 20 Shadowsworn Adept, 10 Shadowsworn Cultist e 20 Shadowsworn Thug nel loro campo a est delle Blasted Lands @(64.1,47.3|Blasted Lands)'
     de: '**War on the Shadowsworn**: 20 Shadowsworn Adepts, 10 Shadowsworn Cultists und 20 Shadowsworn Thugs in ihrem Lager im Osten der Blasted Lands @(64.1,47.3|Blasted Lands)'
+    fr: '**War on the Shadowsworn** : 20 Shadowsworn Adepts, 10 Shadowsworn Cultists et 20 Shadowsworn Thugs à leur camp dans l''est des Blasted Lands @(64.1,47.3|Blasted Lands)'
   - id: xtt071
     k: T
     class: [warrior]
@@ -87,6 +98,7 @@ sections:
     en: '**War on the Shadowsworn** to the Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
     it: '**War on the Shadowsworn** al Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
     de: '**War on the Shadowsworn** beim Fallen Hero of the Horde abgeben @(52.8,2.9|Blasted Lands)'
+    fr: '**War on the Shadowsworn** au Fallen Hero of the Horde @(52.8,2.9|Blasted Lands)'
   - id: xtt072
     k: A
     class: [warrior]
@@ -94,25 +106,29 @@ sections:
     en: '**Voodoo Feathers** from the Fallen Hero of the Horde'
     it: '**Voodoo Feathers** dal Fallen Hero of the Horde'
     de: '**Voodoo Feathers** vom Fallen Hero of the Horde'
+    fr: '**Voodoo Feathers** auprès du Fallen Hero of the Horde'
   - id: xtt008
     k: G
     loc: out
     en: back to Darkshire and fly to Stormwind
     it: torna a Darkshire e vola a Stormwind
     de: 'zurück nach Darkshire und flieg nach Stormwind'
+    fr: 'retourne à Darkshire et vole jusqu''à Stormwind'
   - id: xtt009
     k: T
     loc: out
     en: '**In Search of The Temple** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     it: '**In Search of The Temple** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     de: '**In Search of The Temple** bei Brohann Caskbelly abgeben @(69.5,40.4|Stormwind City)'
+    fr: '**In Search of The Temple** à Brohann Caskbelly @(69.5,40.4|Stormwind City)'
   - id: xtt010
     k: A
     loc: out
     en: '**To The Hinterlands** from Brohann Caskbelly'
     it: '**To The Hinterlands** da Brohann Caskbelly'
     de: '**To The Hinterlands** von Brohann Caskbelly'
-- title: {en: 2 · The Hinterlands, it: 2 · Le Hinterlands, de: '2 · Die Hinterlands'}
+    fr: '**To The Hinterlands** auprès de Brohann Caskbelly'
+- title: {en: 2 · The Hinterlands, it: 2 · Le Hinterlands, de: '2 · Die Hinterlands', fr: '2 · Les Hinterlands'}
   steps:
   - id: xtt011
     k: G
@@ -120,54 +136,63 @@ sections:
     en: fly from Stormwind to Aerie Peak
     it: vola da Stormwind ad Aerie Peak
     de: 'flieg von Stormwind nach Aerie Peak'
+    fr: 'vole de Stormwind jusqu''à Aerie Peak'
   - id: xtt012
     k: T
     loc: out
     en: '**To The Hinterlands** to Falstad Wildhammer, in the keep @(11.8,46.8|The Hinterlands)'
     it: '**To The Hinterlands** a Falstad Wildhammer, nella fortezza @(11.8,46.8|The Hinterlands)'
     de: '**To The Hinterlands** bei Falstad Wildhammer abgeben, in der Festung @(11.8,46.8|The Hinterlands)'
+    fr: '**To The Hinterlands** à Falstad Wildhammer, dans le fort @(11.8,46.8|The Hinterlands)'
   - id: xtt013
     k: A
     loc: out
     en: '**Gryphon Master Talonaxe** from Falstad Wildhammer'
     it: '**Gryphon Master Talonaxe** da Falstad Wildhammer'
     de: '**Gryphon Master Talonaxe** von Falstad Wildhammer'
+    fr: '**Gryphon Master Talonaxe** auprès de Falstad Wildhammer'
   - id: xtt014
     k: T
     loc: out
     en: '**Gryphon Master Talonaxe** to Gryphon Master Talonaxe, by the aviary @(9.8,44.5|The Hinterlands)'
     it: '**Gryphon Master Talonaxe** al Gryphon Master Talonaxe, vicino all''aviario @(9.8,44.5|The Hinterlands)'
     de: '**Gryphon Master Talonaxe** bei Gryphon Master Talonaxe abgeben, an der Voliere @(9.8,44.5|The Hinterlands)'
+    fr: '**Gryphon Master Talonaxe** à Gryphon Master Talonaxe, près de la volière @(9.8,44.5|The Hinterlands)'
   - id: xtt015
     k: A
     loc: out
     en: '**Rhapsody Shindigger** from Gryphon Master Talonaxe'
     it: '**Rhapsody Shindigger** dal Gryphon Master Talonaxe'
     de: '**Rhapsody Shindigger** von Gryphon Master Talonaxe'
+    fr: '**Rhapsody Shindigger** auprès de Gryphon Master Talonaxe'
   - id: xtt016
     k: T
     loc: out
     en: '**Rhapsody Shindigger** to Rhapsody Shindigger, at his camp east of Aerie Peak @(26.9,48.6|The Hinterlands)'
     it: '**Rhapsody Shindigger** a Rhapsody Shindigger, al suo campo a est di Aerie Peak @(26.9,48.6|The Hinterlands)'
     de: '**Rhapsody Shindigger** bei Rhapsody Shindigger abgeben, in seinem Lager östlich von Aerie Peak @(26.9,48.6|The Hinterlands)'
+    fr: '**Rhapsody Shindigger** à Rhapsody Shindigger, à son camp à l''est d''Aerie Peak @(26.9,48.6|The Hinterlands)'
   - id: xtt017
     k: A
     loc: out
     en: '**Rhapsody''s Kalimdor Kocktail** from Rhapsody Shindigger'
     it: '**Rhapsody''s Kalimdor Kocktail** da Rhapsody Shindigger'
     de: '**Rhapsody''s Kalimdor Kocktail** von Rhapsody Shindigger'
+    fr: '**Rhapsody''s Kalimdor Kocktail** auprès de Rhapsody Shindigger'
   - id: xtt018
     k: A
     loc: out
     en: '**Jammal''an the Prophet** from the Atal''ai Exile, on a small platform beside the steps of a pyramid in Shadra''Alor @(33.8,75.2|The Hinterlands)'
     it: '**Jammal''an the Prophet** dall''Atal''ai Exile, su una piccola piattaforma accanto ai gradini di una piramide a Shadra''Alor @(33.8,75.2|The Hinterlands)'
     de: '**Jammal''an the Prophet** vom Atal''ai Exile, auf einer kleinen Plattform neben den Stufen einer Pyramide in Shadra''Alor @(33.8,75.2|The Hinterlands)'
+    fr: '**Jammal''an the Prophet** auprès de l''Atal''ai Exile, sur une petite plateforme à côté des marches d''une pyramide à Shadra''Alor @(33.8,75.2|The Hinterlands)'
   - id: xtt019
     k: G
     loc: out
     en: fly from Aerie Peak to Menethil Harbor and take the boat to Theramore
     it: vola da Aerie Peak a Menethil Harbor e prendi la nave per Theramore
     de: 'flieg von Aerie Peak nach Menethil Harbor und nimm das Schiff nach Theramore'
+    fr: 'vole d''Aerie Peak jusqu''à Menethil Harbor et prends le bateau jusqu''à Theramore'
 - title: 3 · Kalimdor
   steps:
   - id: xtt020
@@ -176,133 +201,155 @@ sections:
     en: fly from Theramore to Gadgetzan and ride south-west into Un'Goro Crater, to Marshal's Refuge
     it: vola da Theramore a Gadgetzan e vai a sud-ovest fino a Un'Goro Crater, al Marshal's Refuge
     de: 'flieg von Theramore nach Gadgetzan und reite südwestlich in den Un''Goro Crater, zum Marshal''s Refuge'
+    fr: 'vole de Theramore jusqu''à Gadgetzan et va vers le sud-ouest jusqu''à Un''Goro Crater, à Marshal''s Refuge'
   - id: xtt021
     k: A
     loc: out
     en: '**Muigin and Larion** from Muigin @(42.9,9.6|Un''Goro Crater)'
     it: '**Muigin and Larion** da Muigin @(42.9,9.6|Un''Goro Crater)'
     de: '**Muigin and Larion** von Muigin @(42.9,9.6|Un''Goro Crater)'
+    fr: '**Muigin and Larion** auprès de Muigin @(42.9,9.6|Un''Goro Crater)'
   - id: xtt022
     k: D
     loc: out
     en: '**Muigin and Larion**: 15 Bloodpetals from the Bloodpetal plants of the crater @(73.5,69.8|Un''Goro Crater)'
     it: '**Muigin and Larion**: 15 Bloodpetal dalle piante Bloodpetal del cratere @(73.5,69.8|Un''Goro Crater)'
     de: '**Muigin and Larion**: 15 Bloodpetals von den Bloodpetal-Pflanzen des Kraters @(73.5,69.8|Un''Goro Crater)'
+    fr: '**Muigin and Larion** : 15 Bloodpetals sur les plantes Bloodpetal du cratère @(73.5,69.8|Un''Goro Crater)'
   - id: xtt023
     k: T
     loc: out
     en: '**Muigin and Larion** to Muigin @(42.9,9.6|Un''Goro Crater)'
     it: '**Muigin and Larion** a Muigin @(42.9,9.6|Un''Goro Crater)'
     de: '**Muigin and Larion** bei Muigin abgeben @(42.9,9.6|Un''Goro Crater)'
+    fr: '**Muigin and Larion** à Muigin @(42.9,9.6|Un''Goro Crater)'
   - id: xtt024
     k: A
     loc: out
     en: '**A Visit to Gregan** from Muigin'
     it: '**A Visit to Gregan** da Muigin'
     de: '**A Visit to Gregan** von Muigin'
+    fr: '**A Visit to Gregan** auprès de Muigin'
   - id: xtt025
     k: G
     loc: out
     en: fly from Marshal's Refuge to Feathermoon Stronghold
     it: vola dal Marshal's Refuge a Feathermoon Stronghold
     de: 'flieg vom Marshal''s Refuge nach Feathermoon Stronghold'
+    fr: 'vole de Marshal''s Refuge jusqu''à Feathermoon Stronghold'
   - id: xtt026
     k: A
     loc: out
     en: '**The Sunken Temple** from Angelas Moonbreeze @(31.8,45.6|Feralas)'
     it: '**The Sunken Temple** da Angelas Moonbreeze @(31.8,45.6|Feralas)'
     de: '**The Sunken Temple** von Angelas Moonbreeze @(31.8,45.6|Feralas)'
+    fr: '**The Sunken Temple** auprès d''Angelas Moonbreeze @(31.8,45.6|Feralas)'
   - id: xtt027
     k: G
     loc: out
     en: take the boat to the mainland and ride north to the Twin Colossals
     it: prendi la barca per la terraferma e vai a nord fino ai Twin Colossals
     de: 'nimm das Boot zum Festland und reite nördlich zu den Twin Colossals'
+    fr: 'prends le bateau jusqu''au continent et va vers le nord jusqu''aux Twin Colossals'
   - id: xtt028
     k: T
     loc: out
     en: '**A Visit to Gregan** to Gregan Brewspewer @(45.1,25.6|Feralas)'
     it: '**A Visit to Gregan** a Gregan Brewspewer @(45.1,25.6|Feralas)'
     de: '**A Visit to Gregan** bei Gregan Brewspewer abgeben @(45.1,25.6|Feralas)'
+    fr: '**A Visit to Gregan** à Gregan Brewspewer @(45.1,25.6|Feralas)'
   - id: xtt029
     k: A
     loc: out
     en: '**Haze of Evil** from Gregan Brewspewer'
     it: '**Haze of Evil** da Gregan Brewspewer'
     de: '**Haze of Evil** von Gregan Brewspewer'
+    fr: '**Haze of Evil** auprès de Gregan Brewspewer'
   - id: xtt030
     k: D
     loc: out
     en: '**Rhapsody''s Kalimdor Kocktail**: 3 Ironfur Livers from the Ironfur Patriarchs and 3 Groddoc Livers from the Groddoc Thunderers, in the hills just east of Gregan @(49.6,33.5|Feralas)'
     it: '**Rhapsody''s Kalimdor Kocktail**: 3 Ironfur Liver dagli Ironfur Patriarch e 3 Groddoc Liver dai Groddoc Thunderer, sulle colline appena a est di Gregan @(49.6,33.5|Feralas)'
     de: '**Rhapsody''s Kalimdor Kocktail**: 3 Ironfur Livers von den Ironfur Patriarchs und 3 Groddoc Livers von den Groddoc Thunderers, in den Hügeln gleich östlich von Gregan @(49.6,33.5|Feralas)'
+    fr: '**Rhapsody''s Kalimdor Kocktail** : 3 Ironfur Livers sur les Ironfur Patriarchs et 3 Groddoc Livers sur les Groddoc Thunderers, dans les collines juste à l''est de Gregan @(49.6,33.5|Feralas)'
   - id: xtt031
     k: G
     loc: out
     en: fly from Feathermoon to Gadgetzan
     it: vola da Feathermoon a Gadgetzan
     de: 'flieg von Feathermoon nach Gadgetzan'
+    fr: 'vole de Feathermoon jusqu''à Gadgetzan'
   - id: xtt032
     k: D
     loc: out
     en: '**Rhapsody''s Kalimdor Kocktail**: 3 Roc Gizzards from the Rocs, in the hills south-west of Gadgetzan @(49.2,37.1|Tanaris)'
     it: '**Rhapsody''s Kalimdor Kocktail**: 3 Roc Gizzard dai Roc, sulle colline a sud-ovest di Gadgetzan @(49.2,37.1|Tanaris)'
     de: '**Rhapsody''s Kalimdor Kocktail**: 3 Roc Gizzards von den Rocs, in den Hügeln südwestlich von Gadgetzan @(49.2,37.1|Tanaris)'
+    fr: '**Rhapsody''s Kalimdor Kocktail** : 3 Roc Gizzards sur les Rocs, dans les collines au sud-ouest de Gadgetzan @(49.2,37.1|Tanaris)'
   - id: xtt033
     k: T
     loc: out
     en: '**The Sunken Temple** to Marvon Rivetseeker, at the Broken Pillar @(52.7,45.9|Tanaris)'
     it: '**The Sunken Temple** a Marvon Rivetseeker, al Broken Pillar @(52.7,45.9|Tanaris)'
     de: '**The Sunken Temple** bei Marvon Rivetseeker abgeben, am Broken Pillar @(52.7,45.9|Tanaris)'
+    fr: '**The Sunken Temple** à Marvon Rivetseeker, au Broken Pillar @(52.7,45.9|Tanaris)'
   - id: xtt034
     k: A
     loc: out
     en: '**The Stone Circle** from Marvon Rivetseeker'
     it: '**The Stone Circle** da Marvon Rivetseeker'
     de: '**The Stone Circle** von Marvon Rivetseeker'
+    fr: '**The Stone Circle** auprès de Marvon Rivetseeker'
   - id: xtt073
     k: A
     loc: out
     en: '**The God Hakkar** from Yeh''kinya in Steamwheedle Port, only if you''ve already handed in The Ancient Egg (Zul''Farrak''s chain) @(67.0,22.4|Tanaris)'
     it: '**The God Hakkar** da Yeh''kinya a Steamwheedle Port, solo se hai già consegnato The Ancient Egg (catena di Zul''Farrak) @(67.0,22.4|Tanaris)'
     de: '**The God Hakkar** von Yeh''kinya in Steamwheedle Port, nur wenn du The Ancient Egg (Zul''Farraks Questreihe) schon abgegeben hast @(67.0,22.4|Tanaris)'
+    fr: '**The God Hakkar** auprès de Yeh''kinya à Steamwheedle Port, seulement si tu as déjà rendu The Ancient Egg (la chaîne de Zul''Farrak) @(67.0,22.4|Tanaris)'
   - id: xtt035
     k: G
     loc: out
     en: fly from Gadgetzan to Ratchet
     it: vola da Gadgetzan a Ratchet
     de: 'flieg von Gadgetzan nach Ratchet'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet'
   - id: xtt036
     k: D
     loc: out
     en: '**The Stone Circle**: take the Stone Circle from Marvon''s Chest, the gold box outside a goblin house in Ratchet @(62.5,38.5|The Barrens)'
     it: '**The Stone Circle**: prendi la Stone Circle dal Marvon''s Chest, la cassa dorata fuori da una casa goblin a Ratchet @(62.5,38.5|The Barrens)'
     de: '**The Stone Circle**: Nimm den Stone Circle aus Marvon''s Chest, der goldenen Kiste vor einem Goblin-Haus in Ratchet @(62.5,38.5|The Barrens)'
+    fr: '**The Stone Circle** : prends le Stone Circle dans Marvon''s Chest, le coffret doré devant une maison gobeline de Ratchet @(62.5,38.5|The Barrens)'
   - id: xtt037
     k: G
     loc: out
     en: fly from Ratchet to Gadgetzan
     it: vola da Ratchet a Gadgetzan
     de: 'flieg von Ratchet nach Gadgetzan'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan'
   - id: xtt038
     k: T
     loc: out
     en: '**The Stone Circle** to Marvon Rivetseeker @(52.7,45.9|Tanaris)'
     it: '**The Stone Circle** a Marvon Rivetseeker @(52.7,45.9|Tanaris)'
     de: '**The Stone Circle** bei Marvon Rivetseeker abgeben @(52.7,45.9|Tanaris)'
+    fr: '**The Stone Circle** à Marvon Rivetseeker @(52.7,45.9|Tanaris)'
   - id: xtt039
     k: A
     loc: out
     en: '**Into the Depths** and **Secret of the Circle** from Marvon Rivetseeker'
     it: '**Into the Depths** e **Secret of the Circle** da Marvon Rivetseeker'
     de: '**Into the Depths** und **Secret of the Circle** von Marvon Rivetseeker'
+    fr: '**Into the Depths** et **Secret of the Circle** auprès de Marvon Rivetseeker'
   - id: xtt040
     k: G
     loc: out
     en: fly from Gadgetzan to Theramore and take the boat to Menethil Harbor
     it: vola da Gadgetzan a Theramore e prendi la nave per Menethil Harbor
     de: 'flieg von Gadgetzan nach Theramore und nimm das Schiff nach Menethil Harbor'
-- title: {en: 4 · Back through the Hinterlands and Stormwind, it: 4 · Di nuovo per le Hinterlands e Stormwind, de: '4 · Zurück durch die Hinterlands und Stormwind'}
+    fr: 'vole de Gadgetzan jusqu''à Theramore et prends le bateau jusqu''à Menethil Harbor'
+- title: {en: 4 · Back through the Hinterlands and Stormwind, it: 4 · Di nuovo per le Hinterlands e Stormwind, de: '4 · Zurück durch die Hinterlands und Stormwind', fr: '4 · Retour par les Hinterlands et Stormwind'}
   steps:
   - id: xtt041
     k: G
@@ -310,49 +357,57 @@ sections:
     en: fly from Menethil Harbor to Aerie Peak
     it: vola da Menethil Harbor ad Aerie Peak
     de: 'flieg von Menethil Harbor nach Aerie Peak'
+    fr: 'vole de Menethil Harbor jusqu''à Aerie Peak'
   - id: xtt042
     k: T
     loc: out
     en: '**Rhapsody''s Kalimdor Kocktail** to Rhapsody Shindigger @(26.9,48.6|The Hinterlands)'
     it: '**Rhapsody''s Kalimdor Kocktail** a Rhapsody Shindigger @(26.9,48.6|The Hinterlands)'
     de: '**Rhapsody''s Kalimdor Kocktail** bei Rhapsody Shindigger abgeben @(26.9,48.6|The Hinterlands)'
+    fr: '**Rhapsody''s Kalimdor Kocktail** à Rhapsody Shindigger @(26.9,48.6|The Hinterlands)'
   - id: xtt043
     k: A
     loc: out
     en: '**Rhapsody''s Tale** from Rhapsody Shindigger'
     it: '**Rhapsody''s Tale** da Rhapsody Shindigger'
     de: '**Rhapsody''s Tale** von Rhapsody Shindigger'
+    fr: '**Rhapsody''s Tale** auprès de Rhapsody Shindigger'
   - id: xtt045
     k: G
     loc: out
     en: fly from Aerie Peak to Stormwind
     it: vola da Aerie Peak a Stormwind
     de: 'flieg von Aerie Peak nach Stormwind'
+    fr: 'vole d''Aerie Peak jusqu''à Stormwind'
   - id: xtt046
     k: T
     loc: out
     en: '**Rhapsody''s Tale** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     it: '**Rhapsody''s Tale** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     de: '**Rhapsody''s Tale** bei Brohann Caskbelly abgeben @(69.5,40.4|Stormwind City)'
+    fr: '**Rhapsody''s Tale** à Brohann Caskbelly @(69.5,40.4|Stormwind City)'
   - id: xtt047
     k: A
     loc: out
     en: '**Into The Temple of Atal''Hakkar** from Brohann Caskbelly'
     it: '**Into The Temple of Atal''Hakkar** da Brohann Caskbelly'
     de: '**Into The Temple of Atal''Hakkar** von Brohann Caskbelly'
+    fr: '**Into The Temple of Atal''Hakkar** auprès de Brohann Caskbelly'
   - id: xtt048
     k: G
     loc: out
     en: fly to Darkshire and ride east into the Swamp of Sorrows. The entrance is down in the sunken temple, in the lake in the east of the swamp.
     it: vola a Darkshire e vai a est fino alla Swamp of Sorrows. L'ingresso è giù nel tempio sommerso, nel lago a est della palude.
     de: 'flieg nach Darkshire und reite östlich in den Swamp of Sorrows. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes.'
+    fr: 'vole jusqu''à Darkshire et va vers l''est jusqu''au Swamp of Sorrows. L''entrée est en bas, dans le temple englouti, dans le lac à l''est du marais.'
   - id: xtt049
     k: D
     loc: out
     en: '**Into The Temple of Atal''Hakkar**: the Atal''ai Tablets around the sunken ruins outside, before you go in @(76.7,51.3|Swamp of Sorrows)'
     it: '**Into The Temple of Atal''Hakkar**: le Atal''ai Tablet intorno alle rovine sommerse fuori, prima di entrare @(76.7,51.3|Swamp of Sorrows)'
     de: '**Into The Temple of Atal''Hakkar**: die Atal''ai Tablets rund um die versunkenen Ruinen draußen, bevor du hineingehst @(76.7,51.3|Swamp of Sorrows)'
-- title: {en: 5 · Inside, it: 5 · Dentro, de: '5 · Drinnen'}
+    fr: '**Into The Temple of Atal''Hakkar** : les Atal''ai Tablets autour des ruines englouties dehors, avant d''entrer @(76.7,51.3|Swamp of Sorrows)'
+- title: {en: 5 · Inside, it: 5 · Dentro, de: '5 · Drinnen', fr: '5 · À l''intérieur'}
   steps:
   - id: xtt050
     k: D
@@ -360,42 +415,49 @@ sections:
     en: '**Into The Temple of Atal''Hakkar**: the rest of the 10 Atal''ai Tablets. Three are in the Broken Hall, which has no mobs; one of them is underwater.'
     it: '**Into The Temple of Atal''Hakkar**: il resto delle 10 Atal''ai Tablet. Tre sono nella Broken Hall, che non ha mob; una è sott''acqua.'
     de: '**Into The Temple of Atal''Hakkar**: der Rest der 10 Atal''ai Tablets. Drei liegen in der Broken Hall, die keine Mobs hat; eines davon ist unter Wasser.'
+    fr: '**Into The Temple of Atal''Hakkar** : le reste des 10 Atal''ai Tablets. Trois sont dans la Broken Hall, qui n''a pas de mobs ; l''une d''elles est sous l''eau.'
   - id: xtt051
     k: D
     loc: in
     en: '**Haze of Evil**: 5 Atal''ai Haze from the Deep Lurkers, Murk Worms and Saturated Oozes'
     it: '**Haze of Evil**: 5 Atal''ai Haze dai Deep Lurker, Murk Worm e Saturated Ooze'
     de: '**Haze of Evil**: 5 Atal''ai Haze von den Deep Lurkers, Murk Worms und Saturated Oozes'
+    fr: '**Haze of Evil** : 5 Atal''ai Haze sur les Deep Lurkers, Murk Worms et Saturated Oozes'
   - id: xtt052
     k: D
     loc: in
     en: '**Secret of the Circle**: activate the six Atal''ai Statues on the lower balconies over the Pit of Refuse in this order: south, north, south-west, south-east, north-west, north-east. Kill Atal''alarion and click the Idol of Hakkar behind him.'
     it: '**Secret of the Circle**: attiva le sei Atal''ai Statue sui balconi inferiori sopra il Pit of Refuse in quest''ordine: sud, nord, sud-ovest, sud-est, nord-ovest, nord-est. Uccidi Atal''alarion e clicca l''Idol of Hakkar dietro di lui.'
     de: '**Secret of the Circle**: Aktiviere die sechs Atal''ai Statues auf den unteren Balkonen über der Pit of Refuse in dieser Reihenfolge: Süd, Nord, Südwest, Südost, Nordwest, Nordost. Töte Atal''alarion und klick das Idol of Hakkar hinter ihm an.'
+    fr: '**Secret of the Circle** : active les six Atal''ai Statues sur les balcons du bas au-dessus de la Pit of Refuse dans cet ordre : sud, nord, sud-ouest, sud-est, nord-ouest, nord-est. Tue Atal''alarion et clique sur l''Idol of Hakkar derrière lui.'
   - id: xtt053
     k: T
     loc: in
     en: '**Secret of the Circle** at the Idol of Hakkar'
     it: '**Secret of the Circle** all''Idol of Hakkar'
     de: '**Secret of the Circle** am Idol of Hakkar'
+    fr: '**Secret of the Circle** à l''Idol of Hakkar'
   - id: xtt054
     k: T
     loc: in
     en: '**Into the Depths** at the Altar of Hakkar, at the top of the steps into the central pit'
     it: '**Into the Depths** all''Altar of Hakkar, in cima ai gradini verso la fossa centrale'
     de: '**Into the Depths** am Altar of Hakkar, oben an den Stufen in die zentrale Grube'
+    fr: '**Into the Depths** à l''Altar of Hakkar, en haut des marches vers la fosse centrale'
   - id: xtt055
     k: D
     loc: in
     en: '**Jammal''an the Prophet**: kill the six troll minibosses on the upper balconies over the Pit of Sacrifice, then Jammal''an the Prophet for his head'
     it: '**Jammal''an the Prophet**: uccidi i sei miniboss troll sui balconi superiori sopra il Pit of Sacrifice, poi Jammal''an the Prophet per la sua testa'
     de: '**Jammal''an the Prophet**: Töte die sechs Troll-Minibosse auf den oberen Balkonen über der Pit of Sacrifice, dann Jammal''an the Prophet für seinen Kopf'
+    fr: '**Jammal''an the Prophet** : tue les six mini-boss trolls sur les balcons du haut au-dessus de la Pit of Sacrifice, puis Jammal''an the Prophet pour sa tête'
   - id: xtt056
     k: D
     loc: in
     en: '**The God Hakkar**: only if you have it, summon and kill the Avatar of Hakkar and fill the egg'
     it: '**The God Hakkar**: solo se ce l''hai, evoca e uccidi l''Avatar of Hakkar e riempi l''uovo'
     de: '**The God Hakkar**: nur wenn du sie hast, beschwöre und töte den Avatar of Hakkar und fülle das Ei'
+    fr: '**The God Hakkar** : seulement si tu l''as, invoque et tue l''Avatar of Hakkar et remplis l''œuf'
   - id: xtt057
     k: D
     class: [priest]
@@ -403,6 +465,7 @@ sections:
     en: '**Blood of Morphaz**: the Blood of Morphaz, from Morphaz'
     it: '**Blood of Morphaz**: il Blood of Morphaz, da Morphaz'
     de: '**Blood of Morphaz**: das Blood of Morphaz, von Morphaz'
+    fr: '**Blood of Morphaz** : le Blood of Morphaz, sur Morphaz'
   - id: xtt058
     k: D
     class: [warrior]
@@ -410,19 +473,22 @@ sections:
     en: '**Voodoo Feathers**: the Amber, Blue and Green Voodoo Feathers from the troll minibosses'
     it: '**Voodoo Feathers**: le Amber, Blue e Green Voodoo Feather dai miniboss troll'
     de: '**Voodoo Feathers**: die Amber, Blue und Green Voodoo Feathers von den Troll-Minibossen'
+    fr: '**Voodoo Feathers** : les Amber, Blue et Green Voodoo Feathers sur les mini-boss trolls'
   - id: xtt059
     k: A
     loc: in
     en: '**The Essence of Eranikus**: right-click the Essence of Eranikus that the Shade of Eranikus drops'
     it: '**The Essence of Eranikus**: clic destro sull''Essence of Eranikus che lascia lo Shade of Eranikus'
     de: '**The Essence of Eranikus**: Rechtsklick auf die Essence of Eranikus, die der Shade of Eranikus droppt'
+    fr: '**The Essence of Eranikus** : clic droit sur l''Essence of Eranikus que lâche le Shade of Eranikus'
   - id: xtt060
     k: T
     loc: in
     en: '**The Essence of Eranikus** at the Essence Font, in a back corner of his room'
     it: '**The Essence of Eranikus** all''Essence Font, in un angolo in fondo alla sua stanza'
     de: '**The Essence of Eranikus** am Essence Font, in einer hinteren Ecke seines Raums'
-- title: {en: 6 · After the run, it: 6 · Dopo la run, de: '6 · Nach dem Run'}
+    fr: '**The Essence of Eranikus** à l''Essence Font, dans un coin au fond de sa salle'
+- title: {en: 6 · After the run, it: 6 · Dopo la run, de: '6 · Nach dem Run', fr: '6 · Après le donjon'}
   steps:
   - id: xtt061
     k: T
@@ -430,6 +496,7 @@ sections:
     en: '**Into The Temple of Atal''Hakkar** to Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     it: '**Into The Temple of Atal''Hakkar** a Brohann Caskbelly @(69.5,40.4|Stormwind City)'
     de: '**Into The Temple of Atal''Hakkar** bei Brohann Caskbelly abgeben @(69.5,40.4|Stormwind City)'
+    fr: '**Into The Temple of Atal''Hakkar** à Brohann Caskbelly @(69.5,40.4|Stormwind City)'
   - id: xtt062
     k: T
     class: [warrior]
@@ -437,24 +504,28 @@ sections:
     en: '**Voodoo Feathers** to the Fallen Hero of the Horde, on your way out of the swamp @(52.8,2.9|Blasted Lands)'
     it: '**Voodoo Feathers** al Fallen Hero of the Horde, uscendo dalla palude @(52.8,2.9|Blasted Lands)'
     de: '**Voodoo Feathers** beim Fallen Hero of the Horde abgeben, auf dem Weg aus dem Sumpf @(52.8,2.9|Blasted Lands)'
+    fr: '**Voodoo Feathers** au Fallen Hero of the Horde, en quittant le marais @(52.8,2.9|Blasted Lands)'
   - id: xtt063
     k: T
     loc: out
     en: '**Jammal''an the Prophet** to the Atal''ai Exile @(33.8,75.2|The Hinterlands)'
     it: '**Jammal''an the Prophet** all''Atal''ai Exile @(33.8,75.2|The Hinterlands)'
     de: '**Jammal''an the Prophet** beim Atal''ai Exile abgeben @(33.8,75.2|The Hinterlands)'
+    fr: '**Jammal''an the Prophet** à l''Atal''ai Exile @(33.8,75.2|The Hinterlands)'
   - id: xtt064
     k: T
     loc: out
     en: '**Haze of Evil** to Muigin, on your next visit to Un''Goro @(42.9,9.6|Un''Goro Crater)'
     it: '**Haze of Evil** a Muigin, alla prossima visita a Un''Goro @(42.9,9.6|Un''Goro Crater)'
     de: '**Haze of Evil** bei Muigin abgeben, bei deinem nächsten Besuch in Un''Goro @(42.9,9.6|Un''Goro Crater)'
+    fr: '**Haze of Evil** à Muigin, à ta prochaine visite à Un''Goro @(42.9,9.6|Un''Goro Crater)'
   - id: xtt065
     k: T
     loc: out
     en: '**The God Hakkar** to Yeh''kinya @(67.0,22.4|Tanaris)'
     it: '**The God Hakkar** a Yeh''kinya @(67.0,22.4|Tanaris)'
     de: '**The God Hakkar** bei Yeh''kinya abgeben @(67.0,22.4|Tanaris)'
+    fr: '**The God Hakkar** à Yeh''kinya @(67.0,22.4|Tanaris)'
   - id: xtt066
     k: T
     class: [priest]
@@ -462,3 +533,4 @@ sections:
     en: '**Blood of Morphaz** to Greta Mosshoof at the Emerald Sanctuary @(51.2,82.1|Felwood)'
     it: '**Blood of Morphaz** a Greta Mosshoof all''Emerald Sanctuary @(51.2,82.1|Felwood)'
     de: '**Blood of Morphaz** bei Greta Mosshoof am Emerald Sanctuary abgeben @(51.2,82.1|Felwood)'
+    fr: '**Blood of Morphaz** à Greta Mosshoof à l''Emerald Sanctuary @(51.2,82.1|Felwood)'

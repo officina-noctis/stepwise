@@ -6,619 +6,738 @@ zone: Un'Goro Crater
 levels: 55–56
 provisional: true
 sections:
-- title: {en: 1 · Everlook and Donova (55), it: 1 · Everlook e Donova (55), de: '1 · Everlook und Donova (55)'}
+- title: {en: 1 · Everlook and Donova (55), it: 1 · Everlook e Donova (55), de: '1 · Everlook und Donova (55)', fr: '1 · Everlook et Donova (55)'}
   steps:
   - id: wh001
     k: A
     en: '**Trouble in Winterspring!** from Meggi Peppinrocker, who walks around Everlook @(60.7,38.2|Winterspring)'
     it: '**Trouble in Winterspring!** da Meggi Peppinrocker, che gira per Everlook @(60.7,38.2|Winterspring)'
     de: '**Trouble in Winterspring!** von Meggi Peppinrocker, die um Everlook läuft @(60.7,38.2|Winterspring)'
+    fr: '**Trouble in Winterspring!** auprès de Meggi Peppinrocker, qui se promène dans Everlook @(60.7,38.2|Winterspring)'
   - id: wh002
     k: A
     en: '**Are We There, Yeti?** from Umi Rumplesnicker @(60.9,37.6|Winterspring)'
     it: '**Are We There, Yeti?** da Umi Rumplesnicker @(60.9,37.6|Winterspring)'
     de: '**Are We There, Yeti?** von Umi Rumplesnicker @(60.9,37.6|Winterspring)'
+    fr: '**Are We There, Yeti?** auprès d''Umi Rumplesnicker @(60.9,37.6|Winterspring)'
   - id: wh003
     k: D
     en: '**Wild Guardians**: 15 Raging Owlbeasts in the hills north-west of Everlook @(58.7,31.7|Winterspring)'
     it: '**Wild Guardians**: 15 Raging Owlbeast sulle colline a nord-ovest di Everlook @(58.7,31.7|Winterspring)'
     de: '**Wild Guardians**: 15 Raging Owlbeasts in den Hügeln nordwestlich von Everlook @(58.7,31.7|Winterspring)'
+    fr: '**Wild Guardians** : 15 Raging Owlbeasts dans les collines au nord-ouest d''Everlook @(58.7,31.7|Winterspring)'
   - id: wh004
     k: D
     en: '**Chillwind Horns**: 8 Uncracked Chillwind Horns from the Fledgling Chillwinds along the road west of Everlook, about one in five @(46.4,38.5|Winterspring)'
     it: '**Chillwind Horns**: 8 Uncracked Chillwind Horn dalle Fledgling Chillwind lungo la strada a ovest di Everlook, circa una su cinque @(46.4,38.5|Winterspring)'
     de: '**Chillwind Horns**: 8 Uncracked Chillwind Horns von den Fledgling Chillwinds an der Straße westlich von Everlook, etwa jeder fünfte @(46.4,38.5|Winterspring)'
+    fr: '**Chillwind Horns** : 8 Uncracked Chillwind Horns sur les Fledgling Chillwinds le long de la route à l''ouest d''Everlook, environ une sur cinq @(46.4,38.5|Winterspring)'
   - id: wh005
     k: D
     en: '**Are We There, Yeti?**: 10 Thick Yeti Furs from the Rogue Ice Thistles on the same road, about one in three @(39.6,39.7|Winterspring)'
     it: '**Are We There, Yeti?**: 10 Thick Yeti Fur dai Rogue Ice Thistle sulla stessa strada, circa uno su tre @(39.6,39.7|Winterspring)'
     de: '**Are We There, Yeti?**: 10 Thick Yeti Furs von den Rogue Ice Thistles an derselben Straße, etwa jeder dritte @(39.6,39.7|Winterspring)'
+    fr: '**Are We There, Yeti?** : 10 Thick Yeti Furs sur les Rogue Ice Thistles de la même route, environ une sur trois @(39.6,39.7|Winterspring)'
   - id: wh006
     k: D
     en: '**Wild Guardians**: 15 Ragged Owlbeasts along the road further west @(44.3,38.2|Winterspring) and @(32.8,44.1|Winterspring)'
     it: '**Wild Guardians**: 15 Ragged Owlbeast lungo la strada più a ovest @(44.3,38.2|Winterspring) e @(32.8,44.1|Winterspring)'
     de: '**Wild Guardians**: 15 Ragged Owlbeasts weiter westlich an der Straße @(44.3,38.2|Winterspring) und @(32.8,44.1|Winterspring)'
+    fr: '**Wild Guardians** : 15 Ragged Owlbeasts le long de la route plus à l''ouest @(44.3,38.2|Winterspring) et @(32.8,44.1|Winterspring)'
   - k: N
     en: 'The Ice Thistles, Chillwinds and owlbeasts are 53–56: pull the lower ones, one at a time.'
     it: 'Ice Thistle, Chillwind e owlbeast sono 53–56: prendi quelli più bassi, uno alla volta.'
     de: 'Die Ice Thistles, Chillwinds und Owlbeasts sind 53–56: Zieh die niedrigeren, einzeln.'
+    fr: 'Les Ice Thistles, Chillwinds et hiboux-bêtes sont niveau 53–56 : pull les plus bas, un par un.'
   - id: wh007
     k: T
     en: '**The Videre Elixir** to Donova Snowden, beside the hot springs at the western end of the road @(31.3,45.2|Winterspring)'
     it: '**The Videre Elixir** a Donova Snowden, accanto alle sorgenti calde in fondo alla strada verso ovest @(31.3,45.2|Winterspring)'
     de: '**The Videre Elixir** bei Donova Snowden abgeben, neben den heißen Quellen am Westende der Straße @(31.3,45.2|Winterspring)'
+    fr: '**The Videre Elixir** à Donova Snowden, à côté des sources chaudes au bout ouest de la route @(31.3,45.2|Winterspring)'
   - id: wh008
     k: A
     en: '**Meet at the Grave** from Donova Snowden. Gaeriyan haunts Gadgetzan''s graveyard: keep it for section 3.'
     it: '**Meet at the Grave** da Donova Snowden. Gaeriyan infesta il cimitero di Gadgetzan: tienila per la sezione 3.'
     de: '**Meet at the Grave** von Donova Snowden. Gaeriyan spukt auf dem Friedhof von Gadgetzan: Heb sie für Abschnitt 3 auf.'
+    fr: '**Meet at the Grave** auprès de Donova Snowden. Gaeriyan hante le cimetière de Gadgetzan : garde-la pour la section 3.'
   - id: wh009
     k: T
     en: '**Trouble in Winterspring!** to Donova Snowden'
     it: '**Trouble in Winterspring!** a Donova Snowden'
     de: '**Trouble in Winterspring!** bei Donova Snowden abgeben'
+    fr: '**Trouble in Winterspring!** à Donova Snowden'
   - id: wh010
     k: A
     en: '**Threat of the Winterfall** from Donova Snowden'
     it: '**Threat of the Winterfall** da Donova Snowden'
     de: '**Threat of the Winterfall** von Donova Snowden'
+    fr: '**Threat of the Winterfall** auprès de Donova Snowden'
   - id: wh011
     k: D
     en: '**Threat of the Winterfall**: 8 Winterfall Pathfinders, 8 Winterfall Den Watchers and 8 Winterfall Totemics at the Winterfall camp in the hills between Donova and the tunnel @(31.8,36.7|Winterspring). The Pathfinders are 53, the Totemics 54 and the Den Watchers 55: take the camp from its edge.'
     it: '**Threat of the Winterfall**: 8 Winterfall Pathfinder, 8 Winterfall Den Watcher e 8 Winterfall Totemic al campo Winterfall sulle colline tra Donova e il tunnel @(31.8,36.7|Winterspring). I Pathfinder sono 53, i Totemic 54 e i Den Watcher 55: prendi il campo dal margine.'
     de: '**Threat of the Winterfall**: 8 Winterfall Pathfinders, 8 Winterfall Den Watchers und 8 Winterfall Totemics im Winterfall-Lager in den Hügeln zwischen Donova und dem Tunnel @(31.8,36.7|Winterspring). Die Pathfinders sind 53, die Totemics 54 und die Den Watchers 55: Nimm das Lager vom Rand.'
+    fr: '**Threat of the Winterfall** : 8 Winterfall Pathfinders, 8 Winterfall Den Watchers et 8 Winterfall Totemics au camp Winterfall dans les collines entre Donova et le tunnel @(31.8,36.7|Winterspring). Les Pathfinders sont niveau 53, les Totemics 54 et les Den Watchers 55 : prends le camp depuis son bord.'
   - id: wh012
     k: A
     en: '**Winterfall Firewater** from the Empty Firewater Flask a furbolg drops, about one in ten'
     it: '**Winterfall Firewater** dall''Empty Firewater Flask che lascia un furbolg, circa uno su dieci'
     de: '**Winterfall Firewater** vom Empty Firewater Flask, das ein Furbolg droppt, etwa jeder zehnte'
+    fr: '**Winterfall Firewater** avec la Empty Firewater Flask qu''un furbolg lâche, environ une sur dix'
   - id: wh013
     k: T
     en: '**Threat of the Winterfall** and **Winterfall Firewater** to Donova Snowden @(31.3,45.2|Winterspring)'
     it: '**Threat of the Winterfall** e **Winterfall Firewater** a Donova Snowden @(31.3,45.2|Winterspring)'
     de: '**Threat of the Winterfall** und **Winterfall Firewater** bei Donova Snowden abgeben @(31.3,45.2|Winterspring)'
+    fr: '**Threat of the Winterfall** et **Winterfall Firewater** à Donova Snowden @(31.3,45.2|Winterspring)'
   - id: wh014
     k: A
     en: '**Falling to Corruption** from Donova Snowden'
     it: '**Falling to Corruption** da Donova Snowden'
     de: '**Falling to Corruption** von Donova Snowden'
+    fr: '**Falling to Corruption** auprès de Donova Snowden'
   - id: wh015
     k: G
     en: 'walk through Timbermaw Hold''s tunnel, just north of Donova, to Felwood'
     it: 'attraversa il tunnel di Timbermaw Hold, appena a nord di Donova, fino a Felwood'
     de: 'geh durch den Tunnel von Timbermaw Hold, direkt nördlich von Donova, nach Felwood'
+    fr: 'traverse le tunnel de Timbermaw Hold, juste au nord de Donova, jusqu''à Felwood'
   - id: wh016
     k: T
     en: '**Falling to Corruption** at the Deadwood Cauldron, at the top of Felpaw Village just west of the cave mouth @(60.2,5.8|Felwood)'
     it: '**Falling to Corruption** al Deadwood Cauldron, in cima a Felpaw Village appena a ovest dell''ingresso della grotta @(60.2,5.8|Felwood)'
     de: '**Falling to Corruption** am Deadwood Cauldron, oben in Felpaw Village gleich westlich des Höhleneingangs @(60.2,5.8|Felwood)'
+    fr: '**Falling to Corruption** au Deadwood Cauldron, en haut de Felpaw Village juste à l''ouest de l''entrée de la grotte @(60.2,5.8|Felwood)'
   - id: wh017
     k: A
     en: '**Mystery Goo** from the Deadwood Cauldron. It goes back to Donova: keep it for the next chapter.'
     it: '**Mystery Goo** dal Deadwood Cauldron. Torna a Donova: tienila per il prossimo capitolo.'
     de: '**Mystery Goo** vom Deadwood Cauldron. Sie geht zurück an Donova: Heb sie für das nächste Kapitel auf.'
-- title: {en: 2 · Back through Felwood (55), it: 2 · Di nuovo attraverso Felwood (55), de: '2 · Zurück durch Felwood (55)'}
+    fr: '**Mystery Goo** avec le Deadwood Cauldron. Elle retourne à Donova : garde-la pour le chapitre suivant.'
+- title: {en: 2 · Back through Felwood (55), it: 2 · Di nuovo attraverso Felwood (55), de: '2 · Zurück durch Felwood (55)', fr: '2 · Retour par Felwood (55)'}
   steps:
   - id: wh018
     k: G
     en: 'south along the Felwood road to Bloodvenom Post @(34.4,53.0|Felwood)'
     it: 'a sud lungo la strada di Felwood fino a Bloodvenom Post @(34.4,53.0|Felwood)'
     de: 'südlich die Straße von Felwood entlang zum Bloodvenom Post @(34.4,53.0|Felwood)'
+    fr: 'va vers le sud par la route de Felwood jusqu''à Bloodvenom Post @(34.4,53.0|Felwood)'
   - id: wh019
     k: T
     en: '**Wild Guardians** to Trull Failbane @(34.7,52.8|Felwood)'
     it: '**Wild Guardians** a Trull Failbane @(34.7,52.8|Felwood)'
     de: '**Wild Guardians** bei Trull Failbane abgeben @(34.7,52.8|Felwood)'
+    fr: '**Wild Guardians** à Trull Failbane @(34.7,52.8|Felwood)'
   - id: wh020
     k: A
     en: 'the next **Wild Guardians** from Trull Failbane. Its Moontouched Owlbeasts are in Winterspring, in the next chapter: keep it.'
     it: 'la successiva **Wild Guardians** da Trull Failbane. I suoi Moontouched Owlbeast sono a Winterspring, nel prossimo capitolo: tienila.'
     de: 'das nächste **Wild Guardians** von Trull Failbane. Seine Moontouched Owlbeasts sind in Winterspring, im nächsten Kapitel: Heb sie auf.'
+    fr: 'le **Wild Guardians** suivant auprès de Trull Failbane. Ses Moontouched Owlbeasts sont à Winterspring, au chapitre suivant : garde-la.'
   - id: wh021
     k: T
     en: '**Stag Lord''s Bauble** to Winna Hazzard @(34.2,52.3|Felwood)'
     it: '**Stag Lord''s Bauble** a Winna Hazzard @(34.2,52.3|Felwood)'
     de: '**Stag Lord''s Bauble** bei Winna Hazzard abgeben @(34.2,52.3|Felwood)'
+    fr: '**Stag Lord''s Bauble** à Winna Hazzard @(34.2,52.3|Felwood)'
   - id: wh022
     k: G
     en: 'on south along the road to the Emerald Sanctuary @(51.1,81.8|Felwood)'
     it: 'continua a sud lungo la strada fino all''Emerald Sanctuary @(51.1,81.8|Felwood)'
     de: 'weiter südlich die Straße entlang zum Emerald Sanctuary @(51.1,81.8|Felwood)'
+    fr: 'continue vers le sud par la route jusqu''à l''Emerald Sanctuary @(51.1,81.8|Felwood)'
   - id: wh023
     k: T
     en: '**Verifying the Corruption** to Taronn Redfeather @(50.9,81.6|Felwood)'
     it: '**Verifying the Corruption** a Taronn Redfeather @(50.9,81.6|Felwood)'
     de: '**Verifying the Corruption** bei Taronn Redfeather abgeben @(50.9,81.6|Felwood)'
+    fr: '**Verifying the Corruption** à Taronn Redfeather @(50.9,81.6|Felwood)'
   - id: wh024
     k: T
     en: '**Collection of the Corrupt Water** to Greta Mosshoof @(51.2,82.1|Felwood)'
     it: '**Collection of the Corrupt Water** a Greta Mosshoof @(51.2,82.1|Felwood)'
     de: '**Collection of the Corrupt Water** bei Greta Mosshoof abgeben @(51.2,82.1|Felwood)'
+    fr: '**Collection of the Corrupt Water** à Greta Mosshoof @(51.2,82.1|Felwood)'
   - id: wh025
     k: A
     en: '**Seeking Spiritual Aid** from Greta Mosshoof. It goes to Ratchet, later in this chapter: keep it.'
     it: '**Seeking Spiritual Aid** da Greta Mosshoof. Va a Ratchet, più avanti in questo capitolo: tienila.'
     de: '**Seeking Spiritual Aid** von Greta Mosshoof. Sie geht später in diesem Kapitel nach Ratchet: Heb sie auf.'
+    fr: '**Seeking Spiritual Aid** auprès de Greta Mosshoof. Elle va à Ratchet, plus loin dans ce chapitre : garde-la.'
   - id: wh026
     k: A
     en: '**The Source of the Corruption** from Greta Mosshoof. It sends you to Ketharas on Mount Hyjal: keep it.'
     it: '**The Source of the Corruption** da Greta Mosshoof. Ti manda da Ketharas sul Mount Hyjal: tienila.'
     de: '**The Source of the Corruption** von Greta Mosshoof. Sie schickt dich zu Ketharas auf dem Mount Hyjal: Heb sie auf.'
+    fr: '**The Source of the Corruption** auprès de Greta Mosshoof. Elle t''envoie à Ketharas sur Mount Hyjal : garde-la.'
   - id: wh027
     k: T
     en: '**Cleansing Felwood** to Maybess Riverbreeze, just west of the Sanctuary @(46.8,83.1|Felwood)'
     it: '**Cleansing Felwood** a Maybess Riverbreeze, appena a ovest del Sanctuary @(46.8,83.1|Felwood)'
     de: '**Cleansing Felwood** bei Maybess Riverbreeze abgeben, gleich westlich des Sanctuary @(46.8,83.1|Felwood)'
+    fr: '**Cleansing Felwood** à Maybess Riverbreeze, juste à l''ouest du Sanctuary @(46.8,83.1|Felwood)'
   - id: wh028
     k: D
     en: '**A Husband''s Last Battle**: Overlord Ror''s Claw from Overlord Ror (51), at the south end of Deadwood Village, south of Grazle @(48.2,94.3|Felwood)'
     it: '**A Husband''s Last Battle**: Overlord Ror''s Claw da Overlord Ror (51), all''estremità sud di Deadwood Village, a sud di Grazle @(48.2,94.3|Felwood)'
     de: '**A Husband''s Last Battle**: Overlord Ror''s Claw von Overlord Ror (51), am Südende von Deadwood Village, südlich von Grazle @(48.2,94.3|Felwood)'
+    fr: '**A Husband''s Last Battle** : la Overlord Ror''s Claw sur Overlord Ror (51), à l''extrémité sud de Deadwood Village, au sud de Grazle @(48.2,94.3|Felwood)'
   - id: wh029
     k: G
     en: 'back north along the road to Bloodvenom Post'
     it: 'torna a nord lungo la strada fino a Bloodvenom Post'
     de: 'zurück nach Norden die Straße entlang zum Bloodvenom Post'
+    fr: 'retourne vers le nord par la route jusqu''à Bloodvenom Post'
   - id: wh030
     k: T
     en: '**A Husband''s Last Battle** to Dreka''Sur @(34.8,52.7|Felwood)'
     it: '**A Husband''s Last Battle** a Dreka''Sur @(34.8,52.7|Felwood)'
     de: '**A Husband''s Last Battle** bei Dreka''Sur abgeben @(34.8,52.7|Felwood)'
-- title: {en: 3 · Ratchet and Gadgetzan (55), it: 3 · Ratchet e Gadgetzan (55), de: '3 · Ratchet und Gadgetzan (55)'}
+    fr: '**A Husband''s Last Battle** à Dreka''Sur @(34.8,52.7|Felwood)'
+- title: {en: 3 · Ratchet and Gadgetzan (55), it: 3 · Ratchet e Gadgetzan (55), de: '3 · Ratchet und Gadgetzan (55)', fr: '3 · Ratchet et Gadgetzan (55)'}
   steps:
   - id: wh031
     k: G
     en: 'fly from Bloodvenom Post to Ratchet'
     it: 'vola da Bloodvenom Post a Ratchet'
     de: 'flieg vom Bloodvenom Post nach Ratchet'
+    fr: 'vole de Bloodvenom Post jusqu''à Ratchet'
   - id: wh032
     k: A
     en: '**Volcanic Activity** from Liv Rizzlefix, inside @(62.5,38.7|The Barrens)'
     it: '**Volcanic Activity** da Liv Rizzlefix, all''interno @(62.5,38.7|The Barrens)'
     de: '**Volcanic Activity** von Liv Rizzlefix, drinnen @(62.5,38.7|The Barrens)'
+    fr: '**Volcanic Activity** auprès de Liv Rizzlefix, à l''intérieur @(62.5,38.7|The Barrens)'
   - id: wh033
     k: T
     en: '**Seeking Spiritual Aid** to Islen Waterseer, on the coast south-east of town @(65.8,43.8|The Barrens)'
     it: '**Seeking Spiritual Aid** a Islen Waterseer, sulla costa a sud-est della città @(65.8,43.8|The Barrens)'
     de: '**Seeking Spiritual Aid** bei Islen Waterseer abgeben, an der Küste südöstlich der Stadt @(65.8,43.8|The Barrens)'
+    fr: '**Seeking Spiritual Aid** à Islen Waterseer, sur la côte au sud-est de la ville @(65.8,43.8|The Barrens)'
   - id: wh034
     k: A
     en: '**Cleansed Water Returns to Felwood** from Islen Waterseer. It goes to Greta in Felwood: keep it.'
     it: '**Cleansed Water Returns to Felwood** da Islen Waterseer. Va a Greta a Felwood: tienila.'
     de: '**Cleansed Water Returns to Felwood** von Islen Waterseer. Sie geht an Greta in Felwood: Heb sie auf.'
+    fr: '**Cleansed Water Returns to Felwood** auprès d''Islen Waterseer. Elle va à Greta à Felwood : garde-la.'
   - id: wh035
     k: G
     en: 'fly from Ratchet to Gadgetzan'
     it: 'vola da Ratchet a Gadgetzan'
     de: 'flieg von Ratchet nach Gadgetzan'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan'
   - id: wh036
     k: T
     en: '**March of the Silithid** to Alchemist Pestlezugg, inside @(50.9,27.0|Tanaris)'
     it: '**March of the Silithid** all''Alchemist Pestlezugg, all''interno @(50.9,27.0|Tanaris)'
     de: '**March of the Silithid** bei Alchemist Pestlezugg abgeben, drinnen @(50.9,27.0|Tanaris)'
+    fr: '**March of the Silithid** à Alchemist Pestlezugg, à l''intérieur @(50.9,27.0|Tanaris)'
   - id: wh037
     k: A
     en: '**Bungle in the Jungle** from Alchemist Pestlezugg'
     it: '**Bungle in the Jungle** dall''Alchemist Pestlezugg'
     de: '**Bungle in the Jungle** von Alchemist Pestlezugg'
+    fr: '**Bungle in the Jungle** auprès d''Alchemist Pestlezugg'
   - id: wh038
     k: A
     en: '**Super Sticky** from Tran''rek @(51.6,26.8|Tanaris)'
     it: '**Super Sticky** da Tran''rek @(51.6,26.8|Tanaris)'
     de: '**Super Sticky** von Tran''rek @(51.6,26.8|Tanaris)'
+    fr: '**Super Sticky** auprès de Tran''rek @(51.6,26.8|Tanaris)'
   - id: wh039
     k: D
     en: '**Meet at the Grave**: at the graveyard just east of town, drink a Videre Elixir. It kills you: release your spirit and talk to Gaeriyan as a ghost @(54.0,28.7|Tanaris)'
     it: '**Meet at the Grave**: al cimitero appena a est della città bevi un Videre Elixir. Ti uccide: rilascia lo spirito e parla con Gaeriyan da fantasma @(54.0,28.7|Tanaris)'
     de: '**Meet at the Grave**: Trink am Friedhof gleich östlich der Stadt ein Videre Elixir. Es tötet dich: Lass deinen Geist frei und sprich als Geist mit Gaeriyan @(54.0,28.7|Tanaris)'
+    fr: '**Meet at the Grave** : au cimetière juste à l''est de la ville, bois un Videre Elixir. Il te tue : libère ton esprit et parle à Gaeriyan en fantôme @(54.0,28.7|Tanaris)'
   - id: wh040
     k: T
     en: '**Meet at the Grave** to Gaeriyan @(54.0,23.2|Tanaris)'
     it: '**Meet at the Grave** a Gaeriyan @(54.0,23.2|Tanaris)'
     de: '**Meet at the Grave** bei Gaeriyan abgeben @(54.0,23.2|Tanaris)'
+    fr: '**Meet at the Grave** à Gaeriyan @(54.0,23.2|Tanaris)'
   - id: wh041
     k: A
     en: '**A Grave Situation** from Gaeriyan, then run back to your body'
     it: '**A Grave Situation** da Gaeriyan, poi torna di corsa al tuo corpo'
     de: '**A Grave Situation** von Gaeriyan, dann lauf zurück zu deinem Körper'
+    fr: '**A Grave Situation** auprès de Gaeriyan, puis retourne en courant à ton corps'
   - id: wh042
     k: T
     en: '**A Grave Situation** at A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
     it: '**A Grave Situation** ad A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
     de: '**A Grave Situation** an A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
+    fr: '**A Grave Situation** à A Conspicuous Gravestone @(53.8,29.1|Tanaris)'
   - id: wh043
     k: A
     en: '**Linken''s Sword** from A Conspicuous Gravestone'
     it: '**Linken''s Sword** da A Conspicuous Gravestone'
     de: '**Linken''s Sword** von A Conspicuous Gravestone'
+    fr: '**Linken''s Sword** avec A Conspicuous Gravestone'
   - k: N
     en: 'A-Me 01''s escort in Un''Goro (Chasing A-Me 01, 6,550 XP) needs a Mithril Casing, an Engineering item. Gadgetzan''s Auction House is the last before the crater: buy one here only if you want it.'
     it: 'La scorta di A-Me 01 a Un''Goro (Chasing A-Me 01, 6.550 XP) richiede un Mithril Casing, un oggetto di Engineering. L''Auction House di Gadgetzan è l''ultima prima del cratere: compralo qui solo se vuoi fare la scorta.'
     de: 'A-Me 01s Eskorte in Un''Goro (Chasing A-Me 01, 6.550 XP) braucht ein Mithril Casing, ein Ingenieurs-Item. Das Auktionshaus von Gadgetzan ist das letzte vor dem Krater: Kauf hier nur eines, wenn du es willst.'
+    fr: 'L''escorte d''A-Me 01 à Un''Goro (Chasing A-Me 01, 6 550 XP) demande un Mithril Casing, un objet d''Ingénierie. L''hôtel des ventes de Gadgetzan est le dernier avant le cratère : n''en achète un ici que si tu le veux.'
   - id: wh044
     k: G
     en: 'fly from Gadgetzan to Marshal''s Refuge'
     it: 'vola da Gadgetzan a Marshal''s Refuge'
     de: 'flieg von Gadgetzan zum Marshal''s Refuge'
-- title: {en: '4 · Marshal''s Refuge and the north (55)', it: '4 · Marshal''s Refuge e il nord (55)', de: '4 · Marshal''s Refuge und der Norden (55)'}
+    fr: 'vole de Gadgetzan jusqu''à Marshal''s Refuge'
+- title: {en: '4 · Marshal''s Refuge and the north (55)', it: '4 · Marshal''s Refuge e il nord (55)', de: '4 · Marshal''s Refuge und der Norden (55)', fr: '4 · Marshal''s Refuge et le nord (55)'}
   steps:
   - id: wh045
     k: A
     en: '**Lost!** from Spraggle Frock @(43.6,8.5)'
     it: '**Lost!** da Spraggle Frock @(43.6,8.5)'
     de: '**Lost!** von Spraggle Frock @(43.6,8.5)'
+    fr: '**Lost!** auprès de Spraggle Frock @(43.6,8.5)'
   - id: wh046
     k: A
     en: '**Beware of Pterrordax** from the wooden sign beside him @(43.5,8.4)'
     it: '**Beware of Pterrordax** dal cartello di legno accanto a lui @(43.5,8.4)'
     de: '**Beware of Pterrordax** vom Holzschild neben ihm @(43.5,8.4)'
+    fr: '**Beware of Pterrordax** sur le panneau en bois à côté de lui @(43.5,8.4)'
   - id: wh047
     k: T
     en: '**Linken''s Sword** to Linken, at the back of the refuge @(44.7,8.1)'
     it: '**Linken''s Sword** a Linken, in fondo al rifugio @(44.7,8.1)'
     de: '**Linken''s Sword** bei Linken abgeben, hinten im Refuge @(44.7,8.1)'
+    fr: '**Linken''s Sword** à Linken, au fond du refuge @(44.7,8.1)'
   - id: wh048
     k: A
     en: '**A Gnome''s Assistance** from Linken'
     it: '**A Gnome''s Assistance** da Linken'
     de: '**A Gnome''s Assistance** von Linken'
+    fr: '**A Gnome''s Assistance** auprès de Linken'
   - id: wh049
     k: T
     en: '**A Gnome''s Assistance** to J.D. Collie, in the cave behind him @(41.9,2.7)'
     it: '**A Gnome''s Assistance** a J.D. Collie, nella grotta dietro di lui @(41.9,2.7)'
     de: '**A Gnome''s Assistance** bei J.D. Collie abgeben, in der Höhle hinter ihm @(41.9,2.7)'
+    fr: '**A Gnome''s Assistance** à J.D. Collie, dans la grotte derrière lui @(41.9,2.7)'
   - id: wh050
     k: A
     en: '**Linken''s Memory** from J.D. Collie. It goes to Eridan Bluewind in Felwood: keep it.'
     it: '**Linken''s Memory** da J.D. Collie. Va a Eridan Bluewind a Felwood: tienila.'
     de: '**Linken''s Memory** von J.D. Collie. Sie geht an Eridan Bluewind in Felwood: Heb sie auf.'
+    fr: '**Linken''s Memory** auprès de J.D. Collie. Elle va à Eridan Bluewind à Felwood : garde-la.'
   - id: wh051
     k: A
     en: '**The Northern Pylon**, **The Eastern Pylon** and **The Western Pylon** from J.D. Collie'
     it: '**The Northern Pylon**, **The Eastern Pylon** e **The Western Pylon** da J.D. Collie'
     de: '**The Northern Pylon**, **The Eastern Pylon** und **The Western Pylon** von J.D. Collie'
+    fr: '**The Northern Pylon**, **The Eastern Pylon** et **The Western Pylon** auprès de J.D. Collie'
   - id: wh052
     k: A
     en: '**Roll the Bones** from Spark Nilminer @(43.5,7.4)'
     it: '**Roll the Bones** da Spark Nilminer @(43.5,7.4)'
     de: '**Roll the Bones** von Spark Nilminer @(43.5,7.4)'
+    fr: '**Roll the Bones** auprès de Spark Nilminer @(43.5,7.4)'
   - id: wh053
     k: A
     en: '**Alien Ecology** from Hol''anyee Marshal @(43.9,7.2)'
     it: '**Alien Ecology** da Hol''anyee Marshal @(43.9,7.2)'
     de: '**Alien Ecology** von Hol''anyee Marshal @(43.9,7.2)'
+    fr: '**Alien Ecology** auprès de Hol''anyee Marshal @(43.9,7.2)'
   - id: wh054
     k: A
     en: '**Expedition Salvation** from Williden Marshal @(44.0,7.1)'
     it: '**Expedition Salvation** da Williden Marshal @(44.0,7.1)'
     de: '**Expedition Salvation** von Williden Marshal @(44.0,7.1)'
+    fr: '**Expedition Salvation** auprès de Williden Marshal @(44.0,7.1)'
   - id: wh055
     k: A
     en: '**Chasing A-Me 01** from Karna Remtravel, just outside the refuge on the way east @(46.4,13.4)'
     it: '**Chasing A-Me 01** da Karna Remtravel, appena fuori dal rifugio verso est @(46.4,13.4)'
     de: '**Chasing A-Me 01** von Karna Remtravel, direkt vor dem Refuge auf dem Weg nach Osten @(46.4,13.4)'
+    fr: '**Chasing A-Me 01** auprès de Karna Remtravel, juste devant le refuge sur la route vers l''est @(46.4,13.4)'
   - id: wh056
     k: D
     en: '**Super Sticky**: 12 Super Sticky Tar from the Tar Beasts in the Lakkari Tar Pits, south-east of the refuge @(46.9,19.5)'
     it: '**Super Sticky**: 12 Super Sticky Tar dai Tar Beast nei Lakkari Tar Pits, a sud-est del rifugio @(46.9,19.5)'
     de: '**Super Sticky**: 12 Super Sticky Tar von den Tar Beasts in den Lakkari Tar Pits, südöstlich des Refuge @(46.9,19.5)'
+    fr: '**Super Sticky** : 12 Super Sticky Tar sur les Tar Beasts des Lakkari Tar Pits, au sud-est du refuge @(46.9,19.5)'
   - id: wh057
     k: D
     en: '**The Northern Pylon**: the Northern Crystal Pylon on the slope east of the refuge @(56.5,12.5)'
     it: '**The Northern Pylon**: il Northern Crystal Pylon sul pendio a est del rifugio @(56.5,12.5)'
     de: '**The Northern Pylon**: der Northern Crystal Pylon am Hang östlich des Refuge @(56.5,12.5)'
+    fr: '**The Northern Pylon** : le Northern Crystal Pylon sur la pente à l''est du refuge @(56.5,12.5)'
   - id: wh058
     k: D
     en: '**Beware of Pterrordax**: 10 Pterrordax on the slopes around the pylon @(56.9,9.8); the 15 Frenzied Pterrordax glide over the west of the crater, later in the chapter @(35.0,41.1)'
     it: '**Beware of Pterrordax**: 10 Pterrordax sui pendii intorno al pilastro @(56.9,9.8); i 15 Frenzied Pterrordax volano nell''ovest del cratere, più avanti nel capitolo @(35.0,41.1)'
     de: '**Beware of Pterrordax**: 10 Pterrordax an den Hängen rund um den Pylon @(56.9,9.8); die 15 Frenzied Pterrordax gleiten später im Kapitel über dem Westen des Kraters @(35.0,41.1)'
+    fr: '**Beware of Pterrordax** : 10 Pterrordax sur les pentes autour du pylône @(56.9,9.8) ; les 15 Frenzied Pterrordax planent sur l''ouest du cratère, plus tard dans le chapitre @(35.0,41.1)'
   - id: wh059
     k: T
     en: '**Chasing A-Me 01** to A-Me 01, among the gorillas of Ironstone Plateau @(67.7,16.8). Stay out of the deep cave.'
     it: '**Chasing A-Me 01** ad A-Me 01, tra i gorilla dell''Ironstone Plateau @(67.7,16.8). Resta fuori dalla grotta profonda.'
     de: '**Chasing A-Me 01** bei A-Me 01 abgeben, unter den Gorillas des Ironstone Plateau @(67.7,16.8). Bleib aus der tiefen Höhle heraus.'
+    fr: '**Chasing A-Me 01** à A-Me 01, parmi les gorilles d''Ironstone Plateau @(67.7,16.8). Reste hors de la grotte profonde.'
   - k: N
     en: 'A-Me 01''s next quests need the Mithril Casing: skip them unless you bought one.'
     it: 'Le quest successive di A-Me 01 richiedono il Mithril Casing: saltale se non l''hai comprato.'
     de: 'A-Me 01s nächste Quests brauchen das Mithril Casing: Überspring sie, außer du hast eines gekauft.'
-- title: {en: '5 · The east and Torwa (55)', it: '5 · L''est e Torwa (55)', de: '5 · Der Osten und Torwa (55)'}
+    fr: 'Les quêtes suivantes d''A-Me 01 demandent le Mithril Casing : ignore-les sauf si tu en as acheté un.'
+- title: {en: '5 · The east and Torwa (55)', it: '5 · L''est e Torwa (55)', de: '5 · Der Osten und Torwa (55)', fr: '5 · L''est et Torwa (55)'}
   steps:
   - id: wh060
     k: D
     en: '**Bungle in the Jungle**: 5 Un''Goro Soil, which every creature in the crater can drop, and the dirt piles @(58.2,35.1)'
     it: '**Bungle in the Jungle**: 5 Un''Goro Soil, che può lasciare qualsiasi creatura del cratere, e dai mucchi di terra @(58.2,35.1)'
     de: '**Bungle in the Jungle**: 5 Un''Goro Soil, die jedes Wesen im Krater droppen kann, und die Dirt Piles @(58.2,35.1)'
+    fr: '**Bungle in the Jungle** : 5 Un''Goro Soil, que toute créature du cratère peut lâcher, et les tas de terre @(58.2,35.1)'
   - id: wh061
     k: D
     en: '**Roll the Bones**: 8 Dinosaur Bones from the Diemetradons of the eastern jungle @(70.5,32.5), or from the ground in the south-west later @(32.7,73.5)'
     it: '**Roll the Bones**: 8 Dinosaur Bone dai Diemetradon della giungla est @(70.5,32.5), o da terra nel sud-ovest più avanti @(32.7,73.5)'
     de: '**Roll the Bones**: 8 Dinosaur Bones von den Diemetradons des östlichen Dschungels @(70.5,32.5), oder vom Boden im Südwesten später @(32.7,73.5)'
+    fr: '**Roll the Bones** : 8 Dinosaur Bones sur les Diemetradons de la jungle de l''est @(70.5,32.5), ou au sol dans le sud-ouest plus tard @(32.7,73.5)'
   - id: wh062
     k: D
     en: '**Expedition Salvation**: the Crate of Foodstuffs at the abandoned camp in the eastern jungle @(68.5,36.5)'
     it: '**Expedition Salvation**: la Crate of Foodstuffs al campo abbandonato nella giungla est @(68.5,36.5)'
     de: '**Expedition Salvation**: die Crate of Foodstuffs im verlassenen Lager im östlichen Dschungel @(68.5,36.5)'
+    fr: '**Expedition Salvation** : la Crate of Foodstuffs au camp abandonné de la jungle de l''est @(68.5,36.5)'
   - id: wh063
     k: G
     en: 'ride south along the east side to Torwa Pathfinder, at the foot of the ramp @(71.6,76.0)'
     it: 'vai a sud lungo il lato est fino a Torwa Pathfinder, ai piedi della rampa @(71.6,76.0)'
     de: 'reite südlich an der Ostseite entlang zu Torwa Pathfinder, am Fuß der Rampe @(71.6,76.0)'
+    fr: 'va vers le sud le long du côté est jusqu''à Torwa Pathfinder, au pied de la rampe @(71.6,76.0)'
   - id: wh064
     k: A
     en: '**The Bait for Lar''korwi** and **Uncanny Crystal** from Torwa Pathfinder @(71.6,76.0)'
     it: '**The Bait for Lar''korwi** e **Uncanny Crystal** da Torwa Pathfinder @(71.6,76.0)'
     de: '**The Bait for Lar''korwi** und **Uncanny Crystal** von Torwa Pathfinder @(71.6,76.0)'
+    fr: '**The Bait for Lar''korwi** et **Uncanny Crystal** auprès de Torwa Pathfinder @(71.6,76.0)'
   - k: N
     en: 'If a ravasaur dropped a Crystal Infused Scale, Torwa takes it too (Microcrystal Contamination, 5,650 XP).'
     it: 'Se un ravasaur ti ha lasciato una Crystal Infused Scale, Torwa prende anche quella (Microcrystal Contamination, 5.650 XP).'
     de: 'Wenn ein Ravasaur eine Crystal Infused Scale gedroppt hat, nimmt Torwa sie auch an (Microcrystal Contamination, 5.650 XP).'
+    fr: 'Si un ravasaur a lâché une Crystal Infused Scale, Torwa la prend aussi (Microcrystal Contamination, 5 650 XP).'
   - id: wh065
     k: A
     class: [druid]
     en: '**Bloodpetal Poison** from Torwa Pathfinder: 8 Gorishi Stings and 8 Bloodcap, both on this chapter''s way through the south and west of the crater'
     it: '**Bloodpetal Poison** da Torwa Pathfinder: 8 Gorishi Sting e 8 Bloodcap, entrambi sulla strada di questo capitolo attraverso il sud e l''ovest del cratere'
     de: '**Bloodpetal Poison** von Torwa Pathfinder: 8 Gorishi Stings und 8 Bloodcap, beide auf dem Weg dieses Kapitels durch den Süden und Westen des Kraters'
+    fr: '**Bloodpetal Poison** auprès de Torwa Pathfinder : 8 Gorishi Stings et 8 Bloodcap, les deux sur le chemin de ce chapitre dans le sud et l''ouest du cratère'
   - id: wh066
     k: D
     en: '**Uncanny Crystal**: the Damaged Blue Crystal, a short ride west of Torwa''s camp @(66.3,75.2)'
     it: '**Uncanny Crystal**: il Damaged Blue Crystal, poco a ovest del campo di Torwa @(66.3,75.2)'
     de: '**Uncanny Crystal**: der Damaged Blue Crystal, ein kurzer Ritt westlich von Torwas Lager @(66.3,75.2)'
+    fr: '**Uncanny Crystal** : le Damaged Blue Crystal, un court trajet à l''ouest du camp de Torwa @(66.3,75.2)'
   - id: wh067
     k: T
     en: '**Uncanny Crystal** to Torwa Pathfinder'
     it: '**Uncanny Crystal** a Torwa Pathfinder'
     de: '**Uncanny Crystal** bei Torwa Pathfinder abgeben'
+    fr: '**Uncanny Crystal** à Torwa Pathfinder'
   - id: wh068
     k: D
     en: '**The Eastern Pylon**: the Eastern Crystal Pylon on the eastern cliffs @(77.2,50.0)'
     it: '**The Eastern Pylon**: l''Eastern Crystal Pylon sulle scogliere est @(77.2,50.0)'
     de: '**The Eastern Pylon**: der Eastern Crystal Pylon auf den östlichen Klippen @(77.2,50.0)'
+    fr: '**The Eastern Pylon** : l''Eastern Crystal Pylon sur les falaises de l''est @(77.2,50.0)'
   - id: wh069
     k: D
     en: '**The Bait for Lar''korwi**: at Lar''korwi''s lair just below the pylon, open Torwa''s Pouch and set down the meat and the pheromone mixture; Lar''korwi (56) comes. Kill him and take his head @(79.6,49.8). Raptors surround the lair: clear them first.'
     it: '**The Bait for Lar''korwi**: nella tana di Lar''korwi appena sotto il pilastro apri il Torwa''s Pouch e posa la carne e la miscela di feromoni; arriva Lar''korwi (56). Uccidilo e prendi la sua testa @(79.6,49.8). Intorno alla tana ci sono dei raptor: ripuliscili prima.'
     de: '**The Bait for Lar''korwi**: Öffne an Lar''korwis Bau direkt unter dem Pylon Torwa''s Pouch und leg das Fleisch und die Pheromon-Mischung aus; Lar''korwi (56) kommt. Töte ihn und nimm seinen Kopf @(79.6,49.8). Raptoren umgeben den Bau: Räum sie zuerst.'
+    fr: '**The Bait for Lar''korwi** : à l''antre de Lar''korwi juste sous le pylône, ouvre la Torwa''s Pouch et pose la viande et le mélange de phéromones ; Lar''korwi (56) arrive. Tue-le et prends sa tête @(79.6,49.8). Des raptors entourent l''antre : nettoie-les d''abord.'
   - id: wh070
     k: T
     en: '**The Bait for Lar''korwi** to Torwa Pathfinder @(71.6,76.0)'
     it: '**The Bait for Lar''korwi** a Torwa Pathfinder @(71.6,76.0)'
     de: '**The Bait for Lar''korwi** bei Torwa Pathfinder abgeben @(71.6,76.0)'
-- title: {en: '6 · The south, the west and Fire Plume Ridge (56)', it: '6 · Il sud, l''ovest e Fire Plume Ridge (56)', de: '6 · Der Süden, der Westen und Fire Plume Ridge (56)'}
+    fr: '**The Bait for Lar''korwi** à Torwa Pathfinder @(71.6,76.0)'
+- title: {en: '6 · The south, the west and Fire Plume Ridge (56)', it: '6 · Il sud, l''ovest e Fire Plume Ridge (56)', de: '6 · Der Süden, der Westen und Fire Plume Ridge (56)', fr: '6 · Le sud, l''ouest et Fire Plume Ridge (56)'}
   steps:
   - id: wh071
     k: D
     en: '**Alien Ecology**: use the Scraping Vial on a hatchery, a chamber with hanging larvae, in the Gorishi hive of the Slithering Scar in the south @(48.6,85.2)'
     it: '**Alien Ecology**: usa la Scraping Vial su una hatchery, una camera con larve appese, nell''alveare Gorishi dello Slithering Scar a sud @(48.6,85.2)'
     de: '**Alien Ecology**: Benutze das Scraping Vial an einer Brutstätte, einer Kammer mit hängenden Larven, im Gorishi-Bau der Slithering Scar im Süden @(48.6,85.2)'
+    fr: '**Alien Ecology** : utilise la Scraping Vial sur un nid, une chambre avec des larves suspendues, dans la ruche Gorishi du Slithering Scar au sud @(48.6,85.2)'
   - id: wh072
     k: D
     en: '**Bungle in the Jungle**: a Gorishi Scent Gland from the Gorishi wasps of the same hive @(53.4,85.8). Gorishi Workers below 45% health may call friends.'
     it: '**Bungle in the Jungle**: una Gorishi Scent Gland dalle vespe Gorishi dello stesso alveare @(53.4,85.8). I Gorishi Worker sotto il 45% di vita possono chiamare aiuto.'
     de: '**Bungle in the Jungle**: eine Gorishi Scent Gland von den Gorishi-Wespen desselben Baus @(53.4,85.8). Gorishi Workers unter 45% Gesundheit können Freunde rufen.'
+    fr: '**Bungle in the Jungle** : une Gorishi Scent Gland sur les guêpes Gorishi de la même ruche @(53.4,85.8). Les Gorishi Workers sous 45 % de vie peuvent appeler des amis.'
   - id: wh073
     k: D
     class: [druid]
     en: '**Bloodpetal Poison**: 8 Gorishi Stings from the Gorishi Wasps and Stingers (51–52) in and around the hive, about one kill in seven. Kill whatever bug stands near you to make room for more wasps; their Silithid Pox makes you take more physical damage for 30 minutes. @(53.4,85.8)'
     it: '**Bloodpetal Poison**: 8 Gorishi Sting dai Gorishi Wasp e Stinger (51–52) dentro e intorno all''alveare, circa uno ogni sette uccisioni. Uccidi qualsiasi insetto ti stia vicino per far spazio ad altre vespe; il loro Silithid Pox ti fa subire più danno fisico per 30 minuti. @(53.4,85.8)'
     de: '**Bloodpetal Poison**: 8 Gorishi Stings von den Gorishi Wasps und Stingers (51–52) im und um den Bau, etwa jeder siebte Kill. Töte jeden Käfer in deiner Nähe, um Platz für mehr Wespen zu machen; ihr Silithid Pox lässt dich 30 Minuten lang mehr physischen Schaden nehmen. @(53.4,85.8)'
+    fr: '**Bloodpetal Poison** : 8 Gorishi Stings sur les Gorishi Wasps et Stingers (51–52) dans et autour de la ruche, environ une mort sur sept. Tue tout insecte près de toi pour faire de la place à d''autres guêpes ; leur Silithid Pox te fait prendre plus de dégâts physiques pendant 30 minutes. @(53.4,85.8)'
   - id: wh074
     k: D
     en: '**Expedition Salvation**: the Research Equipment in the south-west jungle @(38.5,66.1)'
     it: '**Expedition Salvation**: la Research Equipment nella giungla sud-ovest @(38.5,66.1)'
     de: '**Expedition Salvation**: die Research Equipment im Dschungel im Südwesten @(38.5,66.1)'
+    fr: '**Expedition Salvation** : le Research Equipment dans la jungle du sud-ouest @(38.5,66.1)'
   - id: wh075
     k: D
     en: '**Roll the Bones**: the Dinosaur Bones you still need, on the ground among the stegodons of the south-west @(32.7,73.5). The stegodons are elite: pick the bones up around them. Gruff (57), a rare devilsaur, prowls around 38,75.'
     it: '**Roll the Bones**: le Dinosaur Bone che ti mancano, a terra tra gli stegodon del sud-ovest @(32.7,73.5). Gli stegodon sono elite: raccogli le ossa intorno a loro. Gruff (57), un devilsaur raro, gira intorno a 38,75.'
     de: '**Roll the Bones**: die Dinosaur Bones, die du noch brauchst, am Boden zwischen den Stegodons im Südwesten @(32.7,73.5). Die Stegodons sind Elites: Heb die Knochen rund um sie auf. Gruff (57), ein seltener Devilsaur, streift um 38,75.'
+    fr: '**Roll the Bones** : les Dinosaur Bones qu''il te manque, au sol parmi les stégodons du sud-ouest @(32.7,73.5). Les stégodons sont élites : ramasse les os autour d''eux. Gruff (57), un devilsaur rare, rôde vers 38,75.'
   - id: wh076
     k: D
     en: '**The Western Pylon**: the Western Crystal Pylon on the western cliffs @(23.9,59.2)'
     it: '**The Western Pylon**: il Western Crystal Pylon sulle scogliere ovest @(23.9,59.2)'
     de: '**The Western Pylon**: der Western Crystal Pylon auf den westlichen Klippen @(23.9,59.2)'
+    fr: '**The Western Pylon** : le Western Crystal Pylon sur les falaises de l''ouest @(23.9,59.2)'
   - id: wh077
     k: D
     en: '**Larion and Muigin**: 5 Bloodpetal Trappers (52–53), in the jungle on the way north to Golakka @(35.5,44.0)'
     it: '**Larion and Muigin**: 5 Bloodpetal Trapper (52–53), nella giungla sulla strada a nord verso Golakka @(35.5,44.0)'
     de: '**Larion and Muigin**: 5 Bloodpetal Trappers (52–53), im Dschungel auf dem Weg nach Norden zu Golakka @(35.5,44.0)'
+    fr: '**Larion and Muigin** : 5 Bloodpetal Trappers (52–53), dans la jungle en allant vers le nord jusqu''à Golakka @(35.5,44.0)'
   - id: wh078
     k: A
     en: '**Finding the Source** from Krakle, by the water at Golakka Hot Springs @(30.9,50.4)'
     it: '**Finding the Source** da Krakle, vicino all''acqua alle Golakka Hot Springs @(30.9,50.4)'
     de: '**Finding the Source** von Krakle, am Wasser an den Golakka Hot Springs @(30.9,50.4)'
+    fr: '**Finding the Source** auprès de Krakle, au bord de l''eau à Golakka Hot Springs @(30.9,50.4)'
   - id: wh079
     k: D
     class: [druid]
     en: '**Bloodpetal Poison**: 8 Bloodcap from the Bloodpetal Sprouts all over the western half of the crater, here around Golakka and on the way to Fire Plume Ridge. About every other sprout gives one.'
     it: '**Bloodpetal Poison**: 8 Bloodcap dai Bloodpetal Sprout in tutta la metà ovest del cratere, qui intorno a Golakka e sulla strada per Fire Plume Ridge. Circa un germoglio su due ne dà uno.'
     de: '**Bloodpetal Poison**: 8 Bloodcap von den Bloodpetal Sprouts überall in der westlichen Hälfte des Kraters, hier rund um Golakka und auf dem Weg zum Fire Plume Ridge. Etwa jeder zweite Sprout gibt eines.'
+    fr: '**Bloodpetal Poison** : 8 Bloodcap sur les Bloodpetal Sprouts dans toute la moitié ouest du cratère, ici autour de Golakka et en allant vers Fire Plume Ridge. Environ un sprout sur deux en donne un.'
   - k: N
     en: 'King Mosh (60), a rare devilsaur, roams the crater''s west around 27,46: if you meet him, ride away.'
     it: 'King Mosh (60), un devilsaur raro, gira nell''ovest del cratere intorno a 27,46: se lo incontri, allontanati in sella.'
     de: 'King Mosh (60), ein seltener Devilsaur, streift im Westen des Kraters um 27,46: Wenn du ihn triffst, reite weg.'
+    fr: 'King Mosh (60), un devilsaur rare, rôde dans l''ouest du cratère vers 27,46 : si tu le croises, éloigne-toi.'
   - id: wh080
     k: D
     en: '**Beware of Pterrordax**: the 15 Frenzied Pterrordax over the west of the crater, between Golakka and Fire Plume Ridge @(35.0,41.1)'
     it: '**Beware of Pterrordax**: i 15 Frenzied Pterrordax nell''ovest del cratere, tra Golakka e Fire Plume Ridge @(35.0,41.1)'
     de: '**Beware of Pterrordax**: die 15 Frenzied Pterrordax über dem Westen des Kraters, zwischen Golakka und Fire Plume Ridge @(35.0,41.1)'
+    fr: '**Beware of Pterrordax** : les 15 Frenzied Pterrordax dans l''ouest du cratère, entre Golakka et Fire Plume Ridge @(35.0,41.1)'
   - id: wh081
     k: D
     en: '**Finding the Source**: use Krakle''s Thermometer on the hot spot near the top of Fire Plume Ridge @(49.7,45.6)'
     it: '**Finding the Source**: usa il termometro di Krakle sul punto caldo vicino alla cima di Fire Plume Ridge @(49.7,45.6)'
     de: '**Finding the Source**: Benutze Krakle''s Thermometer am Hot Spot nahe der Spitze des Fire Plume Ridge @(49.7,45.6)'
+    fr: '**Finding the Source** : utilise le Krakle''s Thermometer sur le point chaud près du sommet de Fire Plume Ridge @(49.7,45.6)'
   - id: wh082
     k: D
     en: '**Volcanic Activity**: 9 Un''Goro Ash from the fire elementals on Fire Plume Ridge @(49.4,48.0)'
     it: '**Volcanic Activity**: 9 Un''Goro Ash dagli elementali del fuoco di Fire Plume Ridge @(49.4,48.0)'
     de: '**Volcanic Activity**: 9 Un''Goro Ash von den Feuerelementaren auf dem Fire Plume Ridge @(49.4,48.0)'
+    fr: '**Volcanic Activity** : 9 Un''Goro Ash sur les élémentaires de feu de Fire Plume Ridge @(49.4,48.0)'
   - id: wh083
     k: D
     en: '**Larion and Muigin**: 5 Bloodpetal Flayers (51–52), at the foot of Fire Plume Ridge @(56.1,49.7)'
     it: '**Larion and Muigin**: 5 Bloodpetal Flayer (51–52), ai piedi di Fire Plume Ridge @(56.1,49.7)'
     de: '**Larion and Muigin**: 5 Bloodpetal Flayers (51–52), am Fuß des Fire Plume Ridge @(56.1,49.7)'
+    fr: '**Larion and Muigin** : 5 Bloodpetal Flayers (51–52), au pied de Fire Plume Ridge @(56.1,49.7)'
   - id: wh084
     k: T
     en: '**Finding the Source** to Krakle @(30.9,50.4)'
     it: '**Finding the Source** a Krakle @(30.9,50.4)'
     de: '**Finding the Source** bei Krakle abgeben @(30.9,50.4)'
+    fr: '**Finding the Source** à Krakle @(30.9,50.4)'
   - id: wh085
     k: A
     en: '**The New Springs** from Krakle. It ends with Donova in Winterspring: keep it.'
     it: '**The New Springs** da Krakle. Finisce con Donova a Winterspring: tienila.'
     de: '**The New Springs** von Krakle. Sie endet bei Donova in Winterspring: Heb sie auf.'
+    fr: '**The New Springs** auprès de Krakle. Elle finit avec Donova à Winterspring : garde-la.'
   - id: wh086
     k: G
     class: [druid]
     en: 'ride south-east to Torwa Pathfinder, at the foot of the ramp @(71.6,76.0)'
     it: 'cavalca a sud-est fino a Torwa Pathfinder, ai piedi della rampa @(71.6,76.0)'
     de: 'reite südöstlich zu Torwa Pathfinder, am Fuß der Rampe @(71.6,76.0)'
+    fr: 'va vers le sud-est jusqu''à Torwa Pathfinder, au pied de la rampe @(71.6,76.0)'
   - id: wh087
     k: T
     class: [druid]
     en: '**Bloodpetal Poison** to Torwa Pathfinder'
     it: '**Bloodpetal Poison** a Torwa Pathfinder'
     de: '**Bloodpetal Poison** bei Torwa Pathfinder abgeben'
+    fr: '**Bloodpetal Poison** à Torwa Pathfinder'
   - id: wh088
     k: A
     class: [druid]
     en: '**Toxic Test** from Torwa Pathfinder: he gives you the Devilsaur Barb'
     it: '**Toxic Test** da Torwa Pathfinder: ti dà il Devilsaur Barb'
     de: '**Toxic Test** von Torwa Pathfinder: Er gibt dir den Devilsaur Barb'
+    fr: '**Toxic Test** auprès de Torwa Pathfinder : il te donne le Devilsaur Barb'
   - id: wh089
     k: G
     class: [druid]
     en: 'back north-west to Ringo on Fire Plume Ridge'
     it: 'torna a nord-ovest da Ringo su Fire Plume Ridge'
     de: 'zurück nach Nordwesten zu Ringo auf dem Fire Plume Ridge'
+    fr: 'retourne vers le nord-ouest jusqu''à Ringo sur Fire Plume Ridge'
   - id: wh090
     k: T
     en: '**Lost!** to Ringo, on the south-east slope of Fire Plume Ridge @(51.9,49.9)'
     it: '**Lost!** a Ringo, sul pendio sud-est di Fire Plume Ridge @(51.9,49.9)'
     de: '**Lost!** bei Ringo abgeben, am Südosthang des Fire Plume Ridge @(51.9,49.9)'
+    fr: '**Lost!** à Ringo, sur la pente sud-est de Fire Plume Ridge @(51.9,49.9)'
   - id: wh091
     k: A
     en: '**A Little Help From My Friends** from Ringo'
     it: '**A Little Help From My Friends** da Ringo'
     de: '**A Little Help From My Friends** von Ringo'
+    fr: '**A Little Help From My Friends** auprès de Ringo'
   - id: wh092
     k: D
     en: '**A Little Help From My Friends**: walk Ringo to Marshal''s Refuge. He faints on the way: wake him with Spraggle''s Canteen.'
     it: '**A Little Help From My Friends**: accompagna Ringo a Marshal''s Refuge. Lungo la strada sviene: sveglialo con la Spraggle''s Canteen.'
     de: '**A Little Help From My Friends**: Führe Ringo zum Marshal''s Refuge. Er fällt unterwegs in Ohnmacht: Weck ihn mit Spraggle''s Canteen.'
-- title: {en: '7 · Back to Marshal''s Refuge, Gadgetzan and Ratchet (56)', it: '7 · Ritorno a Marshal''s Refuge, Gadgetzan e Ratchet (56)', de: '7 · Zurück zum Marshal''s Refuge, nach Gadgetzan und Ratchet (56)'}
+    fr: '**A Little Help From My Friends** : accompagne Ringo jusqu''à Marshal''s Refuge. Il s''évanouit en chemin : réveille-le avec la Spraggle''s Canteen.'
+- title: {en: '7 · Back to Marshal''s Refuge, Gadgetzan and Ratchet (56)', it: '7 · Ritorno a Marshal''s Refuge, Gadgetzan e Ratchet (56)', de: '7 · Zurück zum Marshal''s Refuge, nach Gadgetzan und Ratchet (56)', fr: '7 · Retour à Marshal''s Refuge, Gadgetzan et Ratchet (56)'}
   steps:
   - id: wh093
     k: T
     en: '**A Little Help From My Friends** to Spraggle Frock @(43.6,8.5)'
     it: '**A Little Help From My Friends** a Spraggle Frock @(43.6,8.5)'
     de: '**A Little Help From My Friends** bei Spraggle Frock abgeben @(43.6,8.5)'
+    fr: '**A Little Help From My Friends** à Spraggle Frock @(43.6,8.5)'
   - id: wh094
     k: T
     en: '**Beware of Pterrordax** to Spraggle Frock'
     it: '**Beware of Pterrordax** a Spraggle Frock'
     de: '**Beware of Pterrordax** bei Spraggle Frock abgeben'
+    fr: '**Beware of Pterrordax** à Spraggle Frock'
   - id: wh095
     k: T
     en: '**Roll the Bones** to Spark Nilminer @(43.5,7.4)'
     it: '**Roll the Bones** a Spark Nilminer @(43.5,7.4)'
     de: '**Roll the Bones** bei Spark Nilminer abgeben @(43.5,7.4)'
+    fr: '**Roll the Bones** à Spark Nilminer @(43.5,7.4)'
   - id: wh096
     k: T
     en: '**Alien Ecology** to Hol''anyee Marshal @(43.9,7.2)'
     it: '**Alien Ecology** a Hol''anyee Marshal @(43.9,7.2)'
     de: '**Alien Ecology** bei Hol''anyee Marshal abgeben @(43.9,7.2)'
+    fr: '**Alien Ecology** à Hol''anyee Marshal @(43.9,7.2)'
   - id: wh097
     k: T
     en: '**Expedition Salvation** to Williden Marshal @(44.0,7.1)'
     it: '**Expedition Salvation** a Williden Marshal @(44.0,7.1)'
     de: '**Expedition Salvation** bei Williden Marshal abgeben @(44.0,7.1)'
+    fr: '**Expedition Salvation** à Williden Marshal @(44.0,7.1)'
   - id: wh098
     k: T
     en: '**The Northern Pylon**, **The Eastern Pylon** and **The Western Pylon** to J.D. Collie @(41.9,2.7)'
     it: '**The Northern Pylon**, **The Eastern Pylon** e **The Western Pylon** a J.D. Collie @(41.9,2.7)'
     de: '**The Northern Pylon**, **The Eastern Pylon** und **The Western Pylon** bei J.D. Collie abgeben @(41.9,2.7)'
+    fr: '**The Northern Pylon**, **The Eastern Pylon** et **The Western Pylon** à J.D. Collie @(41.9,2.7)'
   - id: wh099
     k: A
     en: '**Making Sense of It** from J.D. Collie'
     it: '**Making Sense of It** da J.D. Collie'
     de: '**Making Sense of It** von J.D. Collie'
+    fr: '**Making Sense of It** auprès de J.D. Collie'
   - id: wh100
     k: T
     en: '**Making Sense of It** to J.D. Collie'
     it: '**Making Sense of It** a J.D. Collie'
     de: '**Making Sense of It** bei J.D. Collie abgeben'
+    fr: '**Making Sense of It** à J.D. Collie'
   - id: wh101
     k: T
     en: '**Larion and Muigin** to Larion @(45.5,8.7)'
     it: '**Larion and Muigin** a Larion @(45.5,8.7)'
     de: '**Larion and Muigin** bei Larion abgeben @(45.5,8.7)'
+    fr: '**Larion and Muigin** à Larion @(45.5,8.7)'
   - id: wh102
     k: A
     en: '**Marvon''s Workshop** from Larion. It goes to Liv Rizzlefix in Ratchet, at the end of this chapter: keep it.'
     it: '**Marvon''s Workshop** da Larion. Va a Liv Rizzlefix a Ratchet, alla fine di questo capitolo: tienila.'
     de: '**Marvon''s Workshop** von Larion. Sie geht am Ende dieses Kapitels an Liv Rizzlefix in Ratchet: Heb sie auf.'
+    fr: '**Marvon''s Workshop** auprès de Larion. Elle va à Liv Rizzlefix à Ratchet, à la fin de ce chapitre : garde-la.'
   - id: wh103
     k: D
     class: [druid]
     en: '**Toxic Test**: stab any Devilsaur with the Devilsaur Barb. They are elites (54–55) with Mighty Blow and they outrun Travel Form: Hibernate or Entangling Roots one from range, walk in, stab and leave. One walks the north-east of the crater, south-east of Marshal''s Refuge. @(57.3,23.7)'
     it: '**Toxic Test**: colpisci un Devilsaur qualsiasi con il Devilsaur Barb. Sono elite (54–55) con Mighty Blow e sono più veloci della Travel Form: Hibernate o Entangling Roots da lontano, avvicinati, colpisci e vattene. Uno gira nel nord-est del cratere, a sud-est di Marshal''s Refuge. @(57.3,23.7)'
     de: '**Toxic Test**: Stich einen beliebigen Devilsaur mit dem Devilsaur Barb. Sie sind Elites (54–55) mit Mighty Blow und laufen schneller als Travel Form: Setz einen aus der Distanz mit Hibernate oder Entangling Roots fest, geh hin, stich und geh weg. Einer läuft im Nordosten des Kraters, südöstlich vom Marshal''s Refuge. @(57.3,23.7)'
+    fr: '**Toxic Test** : plante le Devilsaur Barb dans n''importe quel Devilsaur. Ce sont des élites (54–55) avec Mighty Blow et ils courent plus vite que Travel Form : Hibernate ou Entangling Roots sur l''un d''eux à distance, approche-toi, plante et pars. L''un d''eux marche dans le nord-est du cratère, au sud-est de Marshal''s Refuge. @(57.3,23.7)'
   - id: wh104
     k: T
     class: [druid]
     en: '**Toxic Test** to Torwa Pathfinder, south along the east side @(71.6,76.0)'
     it: '**Toxic Test** a Torwa Pathfinder, a sud lungo il lato est @(71.6,76.0)'
     de: '**Toxic Test** bei Torwa Pathfinder abgeben, südlich an der Ostseite entlang @(71.6,76.0)'
+    fr: '**Toxic Test** à Torwa Pathfinder, vers le sud le long du côté est @(71.6,76.0)'
   - k: N
     class: [druid]
     en: 'Torwa then offers A Better Ingredient: Atal''alarion in the Sunken Temple, a dungeon off this route. Take it only if you''ll run the temple.'
     it: 'Poi Torwa offre A Better Ingredient: Atal''alarion nel Sunken Temple, un dungeon fuori da questo percorso. Prendila solo se farai il tempio.'
     de: 'Torwa bietet dann A Better Ingredient an: Atal''alarion im Sunken Temple, einem Dungeon abseits dieser Route. Nimm sie nur an, wenn du den Tempel läufst.'
+    fr: 'Torwa te propose ensuite A Better Ingredient : Atal''alarion dans le Sunken Temple, un donjon hors de cette route. Ne la prends que si tu comptes faire le temple.'
   - id: wh105
     k: G
     class: [druid]
     en: 'ride up the ramp behind Torwa and east to Gadgetzan @(51.0,29.3|Tanaris)'
     it: 'sali la rampa dietro Torwa e vai a est fino a Gadgetzan @(51.0,29.3|Tanaris)'
     de: 'reite die Rampe hinter Torwa hinauf und östlich nach Gadgetzan @(51.0,29.3|Tanaris)'
+    fr: 'monte la rampe derrière Torwa et va vers l''est jusqu''à Gadgetzan @(51.0,29.3|Tanaris)'
   - id: wh106
     k: G
     class: [warrior, hunter, rogue, priest, shaman, mage, warlock, paladin]
     en: 'fly from Marshal''s Refuge to Gadgetzan'
     it: 'vola da Marshal''s Refuge a Gadgetzan'
     de: 'flieg vom Marshal''s Refuge nach Gadgetzan'
+    fr: 'vole de Marshal''s Refuge jusqu''à Gadgetzan'
   - id: wh107
     k: T
     en: '**Bungle in the Jungle** to Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
     it: '**Bungle in the Jungle** all''Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
     de: '**Bungle in the Jungle** bei Alchemist Pestlezugg abgeben @(50.9,27.0|Tanaris)'
+    fr: '**Bungle in the Jungle** à Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
   - k: N
     en: 'Pestlezugg then offers Pawn Captures Queen, for the Gorishi Hive Queen: skip it.'
     it: 'Pestlezugg poi offre Pawn Captures Queen, per la Gorishi Hive Queen: saltala.'
     de: 'Pestlezugg bietet dann Pawn Captures Queen an, für die Gorishi Hive Queen: Überspring sie.'
+    fr: 'Pestlezugg te propose ensuite Pawn Captures Queen, pour la Gorishi Hive Queen : ignore-la.'
   - id: wh108
     k: T
     en: '**Super Sticky** to Tran''rek @(51.6,26.8|Tanaris)'
     it: '**Super Sticky** a Tran''rek @(51.6,26.8|Tanaris)'
     de: '**Super Sticky** bei Tran''rek abgeben @(51.6,26.8|Tanaris)'
+    fr: '**Super Sticky** à Tran''rek @(51.6,26.8|Tanaris)'
   - id: wh109
     k: G
     en: 'fly from Gadgetzan to Ratchet'
     it: 'vola da Gadgetzan a Ratchet'
     de: 'flieg von Gadgetzan nach Ratchet'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet'
   - id: wh110
     k: T
     en: '**Volcanic Activity** to Liv Rizzlefix @(62.5,38.7|The Barrens)'
     it: '**Volcanic Activity** a Liv Rizzlefix @(62.5,38.7|The Barrens)'
     de: '**Volcanic Activity** bei Liv Rizzlefix abgeben @(62.5,38.7|The Barrens)'
+    fr: '**Volcanic Activity** à Liv Rizzlefix @(62.5,38.7|The Barrens)'
   - id: wh111
     k: T
     en: '**Marvon''s Workshop** to Liv Rizzlefix @(62.5,38.7|The Barrens)'
     it: '**Marvon''s Workshop** a Liv Rizzlefix @(62.5,38.7|The Barrens)'
     de: '**Marvon''s Workshop** bei Liv Rizzlefix abgeben @(62.5,38.7|The Barrens)'
+    fr: '**Marvon''s Workshop** à Liv Rizzlefix @(62.5,38.7|The Barrens)'
   - k: N
     en: 'Liv then offers Zapper Fuel, for Atal''ai Haze from the Sunken Temple: skip it.'
     it: 'Liv poi offre Zapper Fuel, per l''Atal''ai Haze del Sunken Temple: saltala.'
     de: 'Liv bietet dann Zapper Fuel an, für Atal''ai Haze aus dem Sunken Temple: Überspring sie.'
+    fr: 'Liv propose ensuite Zapper Fuel, pour l''Atal''ai Haze du Sunken Temple : ignore-la.'
 - title: 8 · Orgrimmar (56)
   steps:
   - id: wh112
@@ -626,6 +745,7 @@ sections:
     en: 'fly from Ratchet to Orgrimmar'
     it: 'vola da Ratchet a Orgrimmar'
     de: 'flieg von Ratchet nach Orgrimmar'
+    fr: 'vole de Ratchet jusqu''à Orgrimmar'
   - id: wh113
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -633,6 +753,7 @@ sections:
     en: 'your level 56 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 56 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 56 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 56 auprès de ton maître de classe à Orgrimmar'
   - id: wh116
     k: G
     class: [druid, paladin]
@@ -640,6 +761,7 @@ sections:
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: wh117
     k: TR
     class: [druid]
@@ -647,6 +769,7 @@ sections:
     en: 'your level 56 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 56 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 56 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 56 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: wh118
     k: TR
     class: [paladin]
@@ -654,6 +777,7 @@ sections:
     en: 'your level 56 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 56 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     de: 'deine Zauber von Level 56 bei Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    fr: 'tes sorts de niveau 56 auprès d''Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: wh119
     k: G
     class: [druid, paladin]
@@ -661,19 +785,23 @@ sections:
     en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
+    fr: 'retourne à Orgrimmar en volant avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: wh114
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: wh115
     k: TR
     race: [tauren]
     en: 'your level 56 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 56 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 56 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 56 auprès de ton maître de classe à Thunder Bluff'
   - k: N
     en: 'Next: Felwood and Winterspring again, by the flight to Splintertree Post (chapter *Felwood · Winterspring II*).'
     it: 'Prossima tappa: di nuovo Felwood e Winterspring, con il volo per Splintertree Post (capitolo *Felwood · Winterspring II*).'
     de: 'Weiter: Felwood und wieder Winterspring, per Flug nach Splintertree Post (Kapitel *Felwood · Winterspring II*).'
+    fr: 'Ensuite : Felwood et Winterspring encore, par le vol jusqu''à Splintertree Post (chapitre *Felwood · Winterspring II*).'

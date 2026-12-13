@@ -6,7 +6,7 @@ zone: Western Plaguelands
 levels: 58–60
 faction: alliance
 sections:
-- title: {en: 1 · The Skeleton Key (55+), it: 1 · La Skeleton Key (55+), de: '1 · Der Skeleton Key (55+)'}
+- title: {en: 1 · The Skeleton Key (55+), it: 1 · La Skeleton Key (55+), de: '1 · Der Skeleton Key (55+)', fr: '1 · La Skeleton Key (55+)'}
   steps:
   - id: xsc001
     k: T
@@ -14,85 +14,99 @@ sections:
     en: '**Skeletal Fragments** to Alchemist Arbington, at Chillwind Camp, if you haven''t yet @(42.7,83.8|Western Plaguelands)'
     it: '**Skeletal Fragments** all''Alchemist Arbington, a Chillwind Camp, se non l''hai già fatto @(42.7,83.8|Western Plaguelands)'
     de: '**Skeletal Fragments** bei Alchemist Arbington abgeben, im Chillwind Camp, falls noch nicht geschehen @(42.7,83.8|Western Plaguelands)'
+    fr: '**Skeletal Fragments** à Alchemist Arbington, à Chillwind Camp, si ce n''est pas encore fait @(42.7,83.8|Western Plaguelands)'
   - id: xsc002
     k: A
     loc: out
     en: '**Mold Rhymes With...** from Alchemist Arbington'
     it: '**Mold Rhymes With...** dall''Alchemist Arbington'
     de: '**Mold Rhymes With...** von Alchemist Arbington'
+    fr: '**Mold Rhymes With...** auprès d''Alchemist Arbington'
   - id: xsc003
     k: D
     loc: out
     en: buy 2 Thorium Bars at the Auction House, or mine and smelt them, and carry 15 gold for Krinkle
     it: compra 2 Thorium Bar all'Auction House, o estraili e fondili, e porta 15 monete d'oro per Krinkle
     de: 'kauf 2 Thorium Bars im Auktionshaus, oder bau sie ab und schmilz sie, und nimm 15 Gold für Krinkle mit'
+    fr: 'achète 2 Thorium Bars à l''hôtel des ventes, ou mine-les et fonds-les, et prends 15 pièces d''or pour Krinkle'
   - id: xsc004
     k: G
     loc: out
     en: fly to Gadgetzan
     it: vola a Gadgetzan
     de: 'flieg nach Gadgetzan'
+    fr: 'vole jusqu''à Gadgetzan'
   - id: xsc005
     k: T
     loc: out
     en: '**Mold Rhymes With...** to Krinkle Goodsteel, paying the 15 gold @(51.5,28.8|Tanaris)'
     it: '**Mold Rhymes With...** a Krinkle Goodsteel, pagando le 15 monete d''oro @(51.5,28.8|Tanaris)'
     de: '**Mold Rhymes With...** bei Krinkle Goodsteel abgeben und die 15 Gold zahlen @(51.5,28.8|Tanaris)'
+    fr: '**Mold Rhymes With...** à Krinkle Goodsteel, en payant les 15 pièces d''or @(51.5,28.8|Tanaris)'
   - id: xsc006
     k: A
     loc: out
     en: '**Fire Plume Forged** from Krinkle Goodsteel'
     it: '**Fire Plume Forged** da Krinkle Goodsteel'
     de: '**Fire Plume Forged** von Krinkle Goodsteel'
+    fr: '**Fire Plume Forged** auprès de Krinkle Goodsteel'
   - id: xsc007
     k: D
     loc: out
     en: '**Fire Plume Forged**: at Fire Plume Ridge in Un''Goro Crater, use the Unfinished Skeleton Key by the lava lake, with the 2 Thorium Bars'
     it: '**Fire Plume Forged**: a Fire Plume Ridge, a Un''Goro Crater, usa la Unfinished Skeleton Key vicino al lago di lava, con i 2 Thorium Bar'
     de: '**Fire Plume Forged**: Benutze am Fire Plume Ridge im Un''Goro Crater den Unfinished Skeleton Key am Lavasee, mit den 2 Thorium Bars'
+    fr: '**Fire Plume Forged** : à Fire Plume Ridge, dans Un''Goro Crater, utilise la Unfinished Skeleton Key près du lac de lave, avec les 2 Thorium Bars'
   - id: xsc008
     k: G
     loc: out
     en: fly back to Chillwind Camp
     it: torna in volo a Chillwind Camp
     de: 'flieg zurück zum Chillwind Camp'
+    fr: 'retourne en volant à Chillwind Camp'
   - id: xsc009
     k: T
     loc: out
     en: '**Fire Plume Forged** to Alchemist Arbington @(42.7,83.8|Western Plaguelands)'
     it: '**Fire Plume Forged** all''Alchemist Arbington @(42.7,83.8|Western Plaguelands)'
     de: '**Fire Plume Forged** bei Alchemist Arbington abgeben @(42.7,83.8|Western Plaguelands)'
+    fr: '**Fire Plume Forged** à Alchemist Arbington @(42.7,83.8|Western Plaguelands)'
   - id: xsc010
     k: A
     loc: out
     en: '**Araj''s Scarab** from Alchemist Arbington'
     it: '**Araj''s Scarab** dall''Alchemist Arbington'
     de: '**Araj''s Scarab** von Alchemist Arbington'
+    fr: '**Araj''s Scarab** auprès d''Alchemist Arbington'
   - id: xsc011
     k: D
     loc: out
     en: '**Araj''s Scarab**: kill Araj the Summoner (elite, 61) in the ruins of Andorhal, with your group, and loot Araj''s Scarab from his Phylactery @(45.3,69.2|Western Plaguelands)'
     it: '**Araj''s Scarab**: uccidi Araj the Summoner (elite, 61) tra le rovine di Andorhal, con il gruppo, e prendi l''Araj''s Scarab dalla sua Phylactery @(45.3,69.2|Western Plaguelands)'
     de: '**Araj''s Scarab**: Töte Araj the Summoner (Elite, 61) in den Ruinen von Andorhal, mit deiner Gruppe, und loote Araj''s Scarab von seiner Phylactery @(45.3,69.2|Western Plaguelands)'
+    fr: '**Araj''s Scarab** : tue Araj the Summoner (élite, 61) dans les ruines d''Andorhal, avec ton groupe, et loote Araj''s Scarab sur son Phylactery @(45.3,69.2|Western Plaguelands)'
   - id: xsc012
     k: T
     loc: out
     en: '**Araj''s Scarab** to Alchemist Arbington'
     it: '**Araj''s Scarab** all''Alchemist Arbington'
     de: '**Araj''s Scarab** bei Alchemist Arbington abgeben'
+    fr: '**Araj''s Scarab** à Alchemist Arbington'
   - id: xsc013
     k: A
     loc: out
     en: '**The Key to Scholomance** from Alchemist Arbington'
     it: '**The Key to Scholomance** dall''Alchemist Arbington'
     de: '**The Key to Scholomance** von Alchemist Arbington'
+    fr: '**The Key to Scholomance** auprès d''Alchemist Arbington'
   - id: xsc014
     k: T
     loc: out
     en: '**The Key to Scholomance** to Alchemist Arbington: you get the Skeleton Key'
     it: '**The Key to Scholomance** all''Alchemist Arbington: ricevi la Skeleton Key'
     de: '**The Key to Scholomance** bei Alchemist Arbington abgeben: Du bekommst den Skeleton Key'
-- title: {en: 2 · The quests (52+), it: 2 · Le quest (52+), de: '2 · Die Quests (52+)'}
+    fr: '**The Key to Scholomance** à Alchemist Arbington : tu reçois la Skeleton Key'
+- title: {en: 2 · The quests (52+), it: 2 · Le quest (52+), de: '2 · Die Quests (52+)', fr: '2 · Les quêtes (52+)'}
   steps:
   - id: xsc015
     k: A
@@ -100,31 +114,36 @@ sections:
     en: '**Barov Family Fortune** from Weldon Barov, at Chillwind Camp @(43.4,83.7|Western Plaguelands)'
     it: '**Barov Family Fortune** da Weldon Barov, a Chillwind Camp @(43.4,83.7|Western Plaguelands)'
     de: '**Barov Family Fortune** von Weldon Barov, im Chillwind Camp @(43.4,83.7|Western Plaguelands)'
+    fr: '**Barov Family Fortune** auprès de Weldon Barov, à Chillwind Camp @(43.4,83.7|Western Plaguelands)'
   - id: xsc016
     k: A
     loc: out
     en: '**Plagued Hatchlings** from Betina Bigglezink, at Light''s Hope Chapel, if you pass there @(71.7,49.9|Eastern Plaguelands)'
     it: '**Plagued Hatchlings** da Betina Bigglezink, alla Light''s Hope Chapel, se passi di lì @(71.7,49.9|Eastern Plaguelands)'
     de: '**Plagued Hatchlings** von Betina Bigglezink, in Light''s Hope Chapel, wenn du dort vorbeikommst @(71.7,49.9|Eastern Plaguelands)'
+    fr: '**Plagued Hatchlings** auprès de Betina Bigglezink, à Light''s Hope Chapel, si tu y passes @(71.7,49.9|Eastern Plaguelands)'
   - id: xsc017
     k: G
     loc: out
     en: south to Caer Darrow, the island in the lake east of Chillwind Camp
     it: a sud fino a Caer Darrow, l'isola nel lago a est di Chillwind Camp
     de: 'südlich nach Caer Darrow, der Insel im See östlich vom Chillwind Camp'
+    fr: 'va vers le sud jusqu''à Caer Darrow, l''île dans le lac à l''est de Chillwind Camp'
   - id: xsc018
     k: A
     loc: out
     en: '**Doctor Theolen Krastinov, the Butcher** from Eva Sarkhoff, on Caer Darrow @(70.2,73.7|Western Plaguelands)'
     it: '**Doctor Theolen Krastinov, the Butcher** da Eva Sarkhoff, a Caer Darrow @(70.2,73.7|Western Plaguelands)'
     de: '**Doctor Theolen Krastinov, the Butcher** von Eva Sarkhoff, auf Caer Darrow @(70.2,73.7|Western Plaguelands)'
+    fr: '**Doctor Theolen Krastinov, the Butcher** auprès d''Eva Sarkhoff, sur Caer Darrow @(70.2,73.7|Western Plaguelands)'
   - id: xsc019
     k: G
     loc: out
     en: the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it
     it: la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key
     de: 'die Tür nach Scholomance, hinten auf Caer Darrow; der Skeleton Key öffnet sie'
-- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
+    fr: 'la porte de Scholomance, au fond de Caer Darrow ; la Skeleton Key l''ouvre'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xsc020
     k: D
@@ -132,59 +151,69 @@ sections:
     en: '**Barov Family Fortune**: the four deeds. Southshore on the back-left table in the Reliquary, the first room. Tarren Mill in the room past the Chamber of Summoning, opposite the entrance. Brill on the west wall of the Laboratory near Ras Frostwhisper. Caer Darrow on the slab beside Lord Alexei Barov, in the Barov Family Vault at the end.'
     it: '**Barov Family Fortune**: i quattro atti. Southshore sul tavolo in fondo a sinistra nella Reliquary, la prima stanza. Tarren Mill nella stanza oltre la Chamber of Summoning, di fronte all''ingresso. Brill sulla parete ovest del Laboratory vicino a Ras Frostwhisper. Caer Darrow sulla lastra accanto a Lord Alexei Barov, nella Barov Family Vault alla fine.'
     de: '**Barov Family Fortune**: die vier Urkunden. Southshore auf dem Tisch hinten links im Reliquary, dem ersten Raum. Tarren Mill im Raum hinter der Chamber of Summoning, gegenüber dem Eingang. Brill an der Westwand des Laboratory nahe Ras Frostwhisper. Caer Darrow auf der Platte neben Lord Alexei Barov, im Barov Family Vault am Ende.'
+    fr: '**Barov Family Fortune** : les quatre actes de propriété. Southshore sur la table au fond à gauche dans le Reliquary, la première salle. Tarren Mill dans la salle après la Chamber of Summoning, en face de l''entrée. Brill sur le mur ouest du Laboratory près de Ras Frostwhisper. Caer Darrow sur la dalle à côté de Lord Alexei Barov, dans la Barov Family Vault tout au bout.'
   - id: xsc021
     k: D
     loc: in
     en: '**Plagued Hatchlings**: 20 Plagued Hatchlings in the Great Ossuary'
     it: '**Plagued Hatchlings**: 20 Plagued Hatchling nella Great Ossuary'
     de: '**Plagued Hatchlings**: 20 Plagued Hatchlings im Great Ossuary'
+    fr: '**Plagued Hatchlings** : 20 Plagued Hatchlings dans le Great Ossuary'
   - k: N
     en: 'Healthy Dragon Scale, a hatchling drop that starts a quest for Betina, only appears once Plagued Hatchlings is handed in: look for it on a later run.'
     it: 'La Healthy Dragon Scale, un drop dei draghetti che avvia una quest per Betina, compare solo dopo la consegna di Plagued Hatchlings: cercala in una run successiva.'
     de: 'Healthy Dragon Scale, ein Hatchling-Drop, der eine Quest für Betina startet, erscheint erst, wenn Plagued Hatchlings abgegeben ist: Such sie in einem späteren Run.'
+    fr: 'Healthy Dragon Scale, un drop des hatchlings qui lance une quête pour Betina, n''apparaît qu''une fois Plagued Hatchlings rendue : cherche-le lors d''un passage suivant.'
   - id: xsc023
     k: D
     loc: in
     en: '**Doctor Theolen Krastinov, the Butcher**: kill Doctor Theolen Krastinov, then destroy the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff in his room. Don''t kill Jandice Barov or Kirtonos yet.'
     it: '**Doctor Theolen Krastinov, the Butcher**: uccidi il Doctor Theolen Krastinov, poi distruggi i Remains of Eva Sarkhoff e i Remains of Lucien Sarkhoff nella sua stanza. Non uccidere ancora Jandice Barov né Kirtonos.'
     de: '**Doctor Theolen Krastinov, the Butcher**: Töte Doctor Theolen Krastinov und zerstöre dann die Remains of Eva Sarkhoff und die Remains of Lucien Sarkhoff in seinem Raum. Töte Jandice Barov und Kirtonos noch nicht.'
+    fr: '**Doctor Theolen Krastinov, the Butcher** : tue Doctor Theolen Krastinov, puis détruis les Remains of Eva Sarkhoff et les Remains of Lucien Sarkhoff dans sa salle. Ne tue pas encore Jandice Barov ni Kirtonos.'
   - id: xsc024
     k: T
     loc: out
     en: '**Doctor Theolen Krastinov, the Butcher** to Eva Sarkhoff, just outside'
     it: '**Doctor Theolen Krastinov, the Butcher** a Eva Sarkhoff, appena fuori'
     de: '**Doctor Theolen Krastinov, the Butcher** bei Eva Sarkhoff abgeben, direkt draußen'
+    fr: '**Doctor Theolen Krastinov, the Butcher** à Eva Sarkhoff, juste dehors'
   - id: xsc025
     k: A
     loc: out
     en: '**Krastinov''s Bag of Horrors** from Eva Sarkhoff'
     it: '**Krastinov''s Bag of Horrors** da Eva Sarkhoff'
     de: '**Krastinov''s Bag of Horrors** von Eva Sarkhoff'
+    fr: '**Krastinov''s Bag of Horrors** auprès d''Eva Sarkhoff'
   - id: xsc026
     k: D
     loc: in
     en: '**Krastinov''s Bag of Horrors**: kill Jandice Barov and loot the bag'
     it: '**Krastinov''s Bag of Horrors**: uccidi Jandice Barov e prendi la borsa'
     de: '**Krastinov''s Bag of Horrors**: Töte Jandice Barov und loote die Tasche'
+    fr: '**Krastinov''s Bag of Horrors** : tue Jandice Barov et loote le sac'
   - id: xsc027
     k: T
     loc: out
     en: '**Krastinov''s Bag of Horrors** to Eva Sarkhoff, outside again'
     it: '**Krastinov''s Bag of Horrors** a Eva Sarkhoff, di nuovo fuori'
     de: '**Krastinov''s Bag of Horrors** bei Eva Sarkhoff abgeben, wieder draußen'
+    fr: '**Krastinov''s Bag of Horrors** à Eva Sarkhoff, de nouveau dehors'
   - id: xsc028
     k: A
     loc: out
     en: '**Kirtonos the Herald** from Eva Sarkhoff'
     it: '**Kirtonos the Herald** da Eva Sarkhoff'
     de: '**Kirtonos the Herald** von Eva Sarkhoff'
+    fr: '**Kirtonos the Herald** auprès d''Eva Sarkhoff'
   - id: xsc029
     k: D
     loc: in
     en: '**Kirtonos the Herald**: use the Blood of Innocents on the Brazier of the Herald, on the north balcony of the Chamber of Summoning, and kill Kirtonos'
     it: '**Kirtonos the Herald**: usa il Blood of Innocents sul Brazier of the Herald, sul balcone nord della Chamber of Summoning, e uccidi Kirtonos'
     de: '**Kirtonos the Herald**: Benutze das Blood of Innocents am Brazier of the Herald, auf dem Nordbalkon der Chamber of Summoning, und töte Kirtonos'
-- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
+    fr: '**Kirtonos the Herald** : utilise le Blood of Innocents sur le Brazier of the Herald, sur le balcon nord de la Chamber of Summoning, et tue Kirtonos'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run', fr: '4 · Après le donjon'}
   steps:
   - id: xsc030
     k: T
@@ -192,15 +221,18 @@ sections:
     en: '**Kirtonos the Herald** to Eva Sarkhoff @(70.2,73.7|Western Plaguelands)'
     it: '**Kirtonos the Herald** a Eva Sarkhoff @(70.2,73.7|Western Plaguelands)'
     de: '**Kirtonos the Herald** bei Eva Sarkhoff abgeben @(70.2,73.7|Western Plaguelands)'
+    fr: '**Kirtonos the Herald** à Eva Sarkhoff @(70.2,73.7|Western Plaguelands)'
   - id: xsc031
     k: T
     loc: out
     en: '**Barov Family Fortune** to Weldon Barov @(43.4,83.7|Western Plaguelands)'
     it: '**Barov Family Fortune** a Weldon Barov @(43.4,83.7|Western Plaguelands)'
     de: '**Barov Family Fortune** bei Weldon Barov abgeben @(43.4,83.7|Western Plaguelands)'
+    fr: '**Barov Family Fortune** à Weldon Barov @(43.4,83.7|Western Plaguelands)'
   - id: xsc032
     k: T
     loc: out
     en: '**Plagued Hatchlings** to Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
     it: '**Plagued Hatchlings** a Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'
     de: '**Plagued Hatchlings** bei Betina Bigglezink abgeben @(71.7,49.9|Eastern Plaguelands)'
+    fr: '**Plagued Hatchlings** à Betina Bigglezink @(71.7,49.9|Eastern Plaguelands)'

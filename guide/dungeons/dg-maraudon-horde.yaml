@@ -6,7 +6,7 @@ zone: Desolace
 levels: 46–55
 faction: horde
 sections:
-- title: {en: 1 · Orgrimmar and Mulgore (41+), it: 1 · Orgrimmar e Mulgore (41+), de: '1 · Orgrimmar und Mulgore (41+)'}
+- title: {en: 1 · Orgrimmar and Mulgore (41+), it: 1 · Orgrimmar e Mulgore (41+), de: '1 · Orgrimmar und Mulgore (41+)', fr: '1 · Orgrimmar et Mulgore (41+)'}
   steps:
   - id: ymr001
     k: A
@@ -14,19 +14,22 @@ sections:
     en: '**Shadowshard Fragments** from Uthel''nay, in the Cleft of Shadow @(39.2,86.3|Orgrimmar)'
     it: '**Shadowshard Fragments** da Uthel''nay, nel Cleft of Shadow @(39.2,86.3|Orgrimmar)'
     de: '**Shadowshard Fragments** von Uthel''nay, im Cleft of Shadow @(39.2,86.3|Orgrimmar)'
+    fr: '**Shadowshard Fragments** auprès d''Uthel''nay, dans la Cleft of Shadow @(39.2,86.3|Orgrimmar)'
   - id: ymr002
     k: A
     loc: out
     en: '**An''she''s Radiance** from Olana Brighthoof, in northern Mulgore @(32.6,24.2|Mulgore), if you pass through Mulgore'
     it: '**An''she''s Radiance** da Olana Brighthoof, nel nord di Mulgore @(32.6,24.2|Mulgore), se passi da Mulgore'
     de: '**An''she''s Radiance** von Olana Brighthoof, im Norden von Mulgore @(32.6,24.2|Mulgore), wenn du durch Mulgore kommst'
+    fr: '**An''she''s Radiance** auprès d''Olana Brighthoof, dans le nord de Mulgore @(32.6,24.2|Mulgore), si tu passes par Mulgore'
   - id: ymr003
     k: G
     loc: out
     en: fly to Shadowprey Village, on the south-west coast of Desolace
     it: vola a Shadowprey Village, sulla costa sud-ovest di Desolace
     de: 'flieg nach Shadowprey Village, an der Südwestküste von Desolace'
-- title: {en: 2 · Desolace, it: 2 · Desolace, de: '2 · Desolace'}
+    fr: 'vole jusqu''à Shadowprey Village, sur la côte sud-ouest de Desolace'
+- title: {en: 2 · Desolace, it: 2 · Desolace, de: '2 · Desolace', fr: '2 · Desolace'}
   steps:
   - id: ymr004
     k: A
@@ -34,49 +37,57 @@ sections:
     en: '**Vyletongue Corruption** from Vark Battlescar @(23.2,70.3|Desolace)'
     it: '**Vyletongue Corruption** da Vark Battlescar @(23.2,70.3|Desolace)'
     de: '**Vyletongue Corruption** von Vark Battlescar @(23.2,70.3|Desolace)'
+    fr: '**Vyletongue Corruption** auprès de Vark Battlescar @(23.2,70.3|Desolace)'
   - id: ymr005
     k: A
     loc: out
     en: '**Corruption of Earth and Seed** from Selendra, just south of the village @(26.9,77.7|Desolace)'
     it: '**Corruption of Earth and Seed** da Selendra, appena a sud del villaggio @(26.9,77.7|Desolace)'
     de: '**Corruption of Earth and Seed** von Selendra, gleich südlich des Dorfes @(26.9,77.7|Desolace)'
+    fr: '**Corruption of Earth and Seed** auprès de Selendra, juste au sud du village @(26.9,77.7|Desolace)'
   - id: ymr006
     k: H
     loc: out
     en: 'set your hearthstone at the Shadowprey Village inn: you come back here after the run'
     it: 'imposta la hearthstone alla locanda di Shadowprey Village: torni qui dopo la run'
     de: 'setz deinen Ruhestein im Gasthaus von Shadowprey Village: Nach dem Run kommst du hierher zurück'
+    fr: 'définis ta pierre de foyer à l''auberge de Shadowprey Village : tu reviens ici après le donjon'
   - id: ymr007
     k: G
     loc: out
     en: east along the southern road
     it: a est lungo la strada del sud
     de: 'östlich die südliche Straße entlang'
+    fr: 'va vers l''est par la route du sud'
   - id: ymr008
     k: A
     loc: out
     en: '**The Pariah''s Instructions** from the Centaur Pariah, who walks the road south of Mannoroc Coven @(50.4,86.6|Desolace)'
     it: '**The Pariah''s Instructions** dal Centaur Pariah, che percorre la strada a sud della Mannoroc Coven @(50.4,86.6|Desolace)'
     de: '**The Pariah''s Instructions** vom Centaur Pariah, der die Straße südlich von Mannoroc Coven entlangläuft @(50.4,86.6|Desolace)'
+    fr: '**The Pariah''s Instructions** auprès du Centaur Pariah, qui marche sur la route au sud de Mannoroc Coven @(50.4,86.6|Desolace)'
   - id: ymr009
     k: G
     loc: out
     en: north to Kormek's Hut, near Thunder Axe Fortress
     it: a nord fino a Kormek's Hut, vicino a Thunder Axe Fortress
     de: 'nach Norden zu Kormek''s Hut, nahe der Thunder Axe Fortress'
+    fr: 'va vers le nord jusqu''à Kormek''s Hut, près de Thunder Axe Fortress'
   - id: ymr010
     k: A
     loc: out
     en: '**Twisted Evils** from Willow, at Kormek''s Hut @(62.2,39.6|Desolace)'
     it: '**Twisted Evils** da Willow, a Kormek''s Hut @(62.2,39.6|Desolace)'
     de: '**Twisted Evils** von Willow, in Kormek''s Hut @(62.2,39.6|Desolace)'
+    fr: '**Twisted Evils** auprès de Willow, à Kormek''s Hut @(62.2,39.6|Desolace)'
   - id: ymr011
     k: G
     loc: out
     en: west to the Maraudon caves, in the canyon on the west side of Desolace
     it: a ovest fino alle grotte di Maraudon, nel canyon sul lato ovest di Desolace
     de: 'westlich zu den Maraudon-Höhlen, im Canyon auf der Westseite von Desolace'
-- title: {en: 3 · Outside the portal, it: 3 · Fuori dal portale, de: '3 · Vor dem Portal'}
+    fr: 'va vers l''ouest jusqu''aux grottes de Maraudon, dans le canyon à l''ouest de Desolace'
+- title: {en: 3 · Outside the portal, it: 3 · Fuori dal portale, de: '3 · Vor dem Portal', fr: '3 · Devant le portail'}
   steps:
   - id: ymr012
     k: A
@@ -84,25 +95,29 @@ sections:
     en: '**Legends of Maraudon** from Cavindra, in the caves outside @(31.9,63.8|Desolace)'
     it: '**Legends of Maraudon** da Cavindra, nelle grotte esterne @(31.9,63.8|Desolace)'
     de: '**Legends of Maraudon** von Cavindra, in den Höhlen davor @(31.9,63.8|Desolace)'
+    fr: '**Legends of Maraudon** auprès de Cavindra, dans les grottes devant @(31.9,63.8|Desolace)'
   - id: ymr013
     k: D
     loc: out
     en: '**Shadowshard Fragments**: 10 Shadowshard Fragments from the Shadowshard Rumblers and Smashers (elites) outside the entrance @(28.0,58.1|Desolace)'
     it: '**Shadowshard Fragments**: 10 Shadowshard Fragment dagli Shadowshard Rumbler e Smasher (elite) fuori dall''ingresso @(28.0,58.1|Desolace)'
     de: '**Shadowshard Fragments**: 10 Shadowshard Fragments von den Shadowshard Rumblers und Smashers (Elites) vor dem Eingang @(28.0,58.1|Desolace)'
+    fr: '**Shadowshard Fragments** : 10 Shadowshard Fragments sur les Shadowshard Rumblers et Smashers (élites) devant l''entrée @(28.0,58.1|Desolace)'
   - id: ymr014
     k: D
     loc: out
     en: '**The Pariah''s Instructions** and **Twisted Evils**: kill the Nameless Prophet for the Amulet of Spirits. He respawns fast and drops Theradric Crystal Carvings reliably: farm some of the 25 here. @(28.2,64.2|Desolace)'
     it: '**The Pariah''s Instructions** e **Twisted Evils**: uccidi il Nameless Prophet per l''Amulet of Spirits. Ricompare in fretta e lascia sempre Theradric Crystal Carving: prendine qui una parte delle 25. @(28.2,64.2|Desolace)'
     de: '**The Pariah''s Instructions** und **Twisted Evils**: Töte den Nameless Prophet für das Amulet of Spirits. Er respawnt schnell und droppt zuverlässig Theradric Crystal Carvings: Farm hier einige der 25. @(28.2,64.2|Desolace)'
+    fr: '**The Pariah''s Instructions** et **Twisted Evils** : tue le Nameless Prophet pour l''Amulet of Spirits. Il réapparaît vite et lâche à coup sûr des Theradric Crystal Carvings : farme ici une partie des 25. @(28.2,64.2|Desolace)'
   - id: ymr015
     k: D
     loc: out
     en: '**Vyletongue Corruption**: at the split take the right path to the orange entrance and fill the Coated Cerulean Vial at the orange-crystal pool. The blue water where Cavindra stands doesn''t count.'
     it: '**Vyletongue Corruption**: al bivio prendi a destra verso l''ingresso arancione e riempi la Coated Cerulean Vial alla pozza dai cristalli arancioni. L''acqua blu dove sta Cavindra non vale.'
     de: '**Vyletongue Corruption**: Nimm an der Gabelung den rechten Weg zum orangen Eingang und fülle das Coated Cerulean Vial am Becken mit orangem Kristall. Das blaue Wasser, wo Cavindra steht, zählt nicht.'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: '**Vyletongue Corruption** : à l''embranchement, prends le chemin de droite vers l''entrée orange et remplis la Coated Cerulean Vial au bassin de cristaux orange. L''eau bleue où se tient Cavindra ne compte pas.'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: ymr016
     k: D
@@ -110,67 +125,78 @@ sections:
     en: '**The Pariah''s Instructions**: use the Amulet of Spirits on the five Khans, Kolk, Gelk, Magra, Maraudos and Veng, and loot their gems'
     it: '**The Pariah''s Instructions**: usa l''Amulet of Spirits sui cinque Khan, Kolk, Gelk, Magra, Maraudos e Veng, e prendi le loro gemme'
     de: '**The Pariah''s Instructions**: Benutze das Amulet of Spirits an den fünf Khans, Kolk, Gelk, Magra, Maraudos und Veng, und loote ihre Edelsteine'
+    fr: '**The Pariah''s Instructions** : utilise l''Amulet of Spirits sur les cinq Khans, Kolk, Gelk, Magra, Maraudos et Veng, et loote leurs gemmes'
   - id: ymr017
     k: D
     loc: in
     en: '**Twisted Evils**: the rest of the 25 Theradric Crystal Carvings from the mobs inside'
     it: '**Twisted Evils**: il resto delle 25 Theradric Crystal Carving dai mob dentro'
     de: '**Twisted Evils**: der Rest der 25 Theradric Crystal Carvings von den Mobs drinnen'
+    fr: '**Twisted Evils** : le reste des 25 Theradric Crystal Carvings sur les mobs à l''intérieur'
   - id: ymr018
     k: D
     loc: in
     en: '**Vyletongue Corruption**: on the orange side, use the Filled Cerulean Vial near the Vylestem Vines and kill the Noxxious Scions that appear (immune to Nature). Heal 8 plants.'
     it: '**Vyletongue Corruption**: sul lato arancione usa la Filled Cerulean Vial vicino alle Vylestem Vine e uccidi i Noxxious Scion che compaiono (immuni alla Natura). Cura 8 piante.'
     de: '**Vyletongue Corruption**: Benutze auf der orangen Seite das Filled Cerulean Vial bei den Vylestem Vines und töte die Noxxious Scions, die erscheinen (immun gegen Natur). Heile 8 Pflanzen.'
+    fr: '**Vyletongue Corruption** : du côté orange, utilise la Filled Cerulean Vial près des Vylestem Vines et tue les Noxxious Scions qui apparaissent (immunisés à la Nature). Soigne 8 plantes.'
   - id: ymr019
     k: D
     loc: in
     en: '**Legends of Maraudon**: the Celebrian Rod from Noxxion and the Celebrian Diamond from Lord Vyletongue'
     it: '**Legends of Maraudon**: la Celebrian Rod da Noxxion e il Celebrian Diamond da Lord Vyletongue'
     de: '**Legends of Maraudon**: der Celebrian Rod von Noxxion und der Celebrian Diamond von Lord Vyletongue'
+    fr: '**Legends of Maraudon** : le Celebrian Rod sur Noxxion et le Celebrian Diamond sur Lord Vyletongue'
   - id: ymr020
     k: T
     loc: in
     en: '**Legends of Maraudon** to Celebras the Redeemed, who appears after you defeat Celebras the Cursed'
     it: '**Legends of Maraudon** a Celebras the Redeemed, che compare dopo che hai sconfitto Celebras the Cursed'
     de: '**Legends of Maraudon** bei Celebras the Redeemed abgeben, der erscheint, nachdem du Celebras the Cursed besiegt hast'
+    fr: '**Legends of Maraudon** à Celebras the Redeemed, qui apparaît après avoir vaincu Celebras the Cursed'
   - id: ymr021
     k: A
     loc: in
     en: '**The Scepter of Celebras** from Celebras the Redeemed'
     it: '**The Scepter of Celebras** da Celebras the Redeemed'
     de: '**The Scepter of Celebras** von Celebras the Redeemed'
+    fr: '**The Scepter of Celebras** auprès de Celebras the Redeemed'
   - id: ymr022
     k: D
     loc: in
     en: '**The Scepter of Celebras**: follow Celebras and wait for him to finish the ritual'
     it: '**The Scepter of Celebras**: segui Celebras e aspetta che finisca il rituale'
     de: '**The Scepter of Celebras**: Folge Celebras und warte, bis er das Ritual beendet hat'
+    fr: '**The Scepter of Celebras** : suis Celebras et attends qu''il finisse le rituel'
   - id: ymr023
     k: T
     loc: in
     en: '**The Scepter of Celebras** to Celebras the Redeemed'
     it: '**The Scepter of Celebras** a Celebras the Redeemed'
     de: '**The Scepter of Celebras** bei Celebras the Redeemed abgeben'
+    fr: '**The Scepter of Celebras** à Celebras the Redeemed'
   - id: ymr024
     k: D
     loc: in
     en: '**An''she''s Radiance**: the Shard of Pure Light, at the highest point of the chamber of white crystals behind Landslide, past Earth Song Falls'
     it: '**An''she''s Radiance**: lo Shard of Pure Light, nel punto più alto della sala dei cristalli bianchi dietro Landslide, dopo Earth Song Falls'
     de: '**An''she''s Radiance**: der Shard of Pure Light, am höchsten Punkt der Kammer mit den weißen Kristallen hinter Landslide, hinter Earth Song Falls'
+    fr: '**An''she''s Radiance** : le Shard of Pure Light, au point le plus haut de la salle de cristaux blancs derrière Landslide, après Earth Song Falls'
   - id: ymr025
     k: D
     loc: in
     en: '**Corruption of Earth and Seed**: kill Princess Theradras, the last boss'
     it: '**Corruption of Earth and Seed**: uccidi Princess Theradras, l''ultimo boss'
     de: '**Corruption of Earth and Seed**: Töte Princess Theradras, den letzten Boss'
+    fr: '**Corruption of Earth and Seed** : tue Princess Theradras, le dernier boss'
   - id: ymr026
     k: A
     loc: in
     en: '**Seed of Life** from Zaetar''s Spirit, who appears after Theradras'
     it: '**Seed of Life** dallo Zaetar''s Spirit, che compare dopo Theradras'
     de: '**Seed of Life** von Zaetar''s Spirit, der nach Theradras erscheint'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**Seed of Life** auprès de Zaetar''s Spirit, qui apparaît après Theradras'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: ymr027
     k: T
@@ -178,45 +204,53 @@ sections:
     en: '**Twisted Evils** to Willow @(62.2,39.6|Desolace)'
     it: '**Twisted Evils** a Willow @(62.2,39.6|Desolace)'
     de: '**Twisted Evils** bei Willow abgeben @(62.2,39.6|Desolace)'
+    fr: '**Twisted Evils** à Willow @(62.2,39.6|Desolace)'
   - id: ymr028
     k: T
     loc: out
     en: '**The Pariah''s Instructions** to the Centaur Pariah, on the southern road @(50.4,86.6|Desolace)'
     it: '**The Pariah''s Instructions** al Centaur Pariah, sulla strada del sud @(50.4,86.6|Desolace)'
     de: '**The Pariah''s Instructions** beim Centaur Pariah abgeben, auf der südlichen Straße @(50.4,86.6|Desolace)'
+    fr: '**The Pariah''s Instructions** au Centaur Pariah, sur la route du sud @(50.4,86.6|Desolace)'
   - id: ymr029
     k: H
     loc: out
     en: hearth to Shadowprey Village
     it: hearth a Shadowprey Village
     de: 'Ruhestein nach Shadowprey Village'
+    fr: 'utilise ta pierre de foyer pour Shadowprey Village'
   - id: ymr030
     k: T
     loc: out
     en: '**Vyletongue Corruption** to Vark Battlescar @(23.2,70.3|Desolace)'
     it: '**Vyletongue Corruption** a Vark Battlescar @(23.2,70.3|Desolace)'
     de: '**Vyletongue Corruption** bei Vark Battlescar abgeben @(23.2,70.3|Desolace)'
+    fr: '**Vyletongue Corruption** à Vark Battlescar @(23.2,70.3|Desolace)'
   - id: ymr031
     k: T
     loc: out
     en: '**Corruption of Earth and Seed** to Selendra @(26.9,77.7|Desolace)'
     it: '**Corruption of Earth and Seed** a Selendra @(26.9,77.7|Desolace)'
     de: '**Corruption of Earth and Seed** bei Selendra abgeben @(26.9,77.7|Desolace)'
+    fr: '**Corruption of Earth and Seed** à Selendra @(26.9,77.7|Desolace)'
   - id: ymr032
     k: T
     loc: out
     en: '**Shadowshard Fragments** to Uthel''nay @(39.2,86.3|Orgrimmar), on your next visit to Orgrimmar'
     it: '**Shadowshard Fragments** a Uthel''nay @(39.2,86.3|Orgrimmar), alla prossima visita a Orgrimmar'
     de: '**Shadowshard Fragments** bei Uthel''nay abgeben @(39.2,86.3|Orgrimmar), bei deinem nächsten Besuch in Orgrimmar'
+    fr: '**Shadowshard Fragments** à Uthel''nay @(39.2,86.3|Orgrimmar), à ta prochaine visite à Orgrimmar'
   - id: ymr033
     k: T
     loc: out
     en: '**An''she''s Radiance** to Olana Brighthoof @(32.6,24.2|Mulgore), on your next trip to Mulgore'
     it: '**An''she''s Radiance** a Olana Brighthoof @(32.6,24.2|Mulgore), al prossimo viaggio a Mulgore'
     de: '**An''she''s Radiance** bei Olana Brighthoof abgeben @(32.6,24.2|Mulgore), bei deinem nächsten Weg nach Mulgore'
+    fr: '**An''she''s Radiance** à Olana Brighthoof @(32.6,24.2|Mulgore), à ton prochain passage à Mulgore'
   - id: ymr034
     k: T
     loc: out
     en: '**Seed of Life** to Keeper Remulos in Moonglade, on your next visit @(36.2,41.8|Moonglade)'
     it: '**Seed of Life** al Keeper Remulos a Moonglade, alla prossima visita @(36.2,41.8|Moonglade)'
     de: '**Seed of Life** bei Keeper Remulos in Moonglade abgeben, bei deinem nächsten Besuch @(36.2,41.8|Moonglade)'
+    fr: '**Seed of Life** à Keeper Remulos à Moonglade, à ta prochaine visite @(36.2,41.8|Moonglade)'

@@ -14,12 +14,14 @@ sections:
     en: '**Songblade Search** from Dorin Songblade, the armorer @(25.6,46.6|Redridge Mountains)'
     it: '**Songblade Search** da Dorin Songblade, l''armaiolo @(25.6,46.6|Redridge Mountains)'
     de: '**Songblade Search** von Dorin Songblade, dem Waffenschmied @(25.6,46.6|Redridge Mountains)'
+    fr: '**Songblade Search** auprès de Dorin Songblade, l''armurier @(25.6,46.6|Redridge Mountains)'
   - id: xes002
     k: G
     loc: out
     en: fly from Lakeshire to Menethil Harbor
     it: vola da Lakeshire a Menethil Harbor
     de: 'flieg von Lakeshire nach Menethil Harbor'
+    fr: 'vole de Lakeshire jusqu''à Menethil Harbor'
 - title: 2 · Menethil Harbor
   steps:
   - id: xes003
@@ -28,36 +30,42 @@ sections:
     en: '**Young Crocolisk Skins** from James Halloran, if you never did it @(8.6,55.7|Wetlands)'
     it: '**Young Crocolisk Skins** da James Halloran, se non l''hai mai fatta @(8.6,55.7|Wetlands)'
     de: '**Young Crocolisk Skins** von James Halloran, falls du sie noch nie gemacht hast @(8.6,55.7|Wetlands)'
+    fr: '**Young Crocolisk Skins** auprès de James Halloran, si tu ne l''as jamais faite @(8.6,55.7|Wetlands)'
   - id: xes004
     k: A
     loc: out
     en: '**Lost in the Thicket Things** from Caitlin Grassman @(11.9,58.8|Wetlands)'
     it: '**Lost in the Thicket Things** da Caitlin Grassman @(11.9,58.8|Wetlands)'
     de: '**Lost in the Thicket Things** von Caitlin Grassman @(11.9,58.8|Wetlands)'
+    fr: '**Lost in the Thicket Things** auprès de Caitlin Grassman @(11.9,58.8|Wetlands)'
   - id: xes005
     k: A
     loc: out
     en: '**The Greenwarden** from First Mate Fitzsimmons, if you''ve never met Rethiel @(10.9,59.6|Wetlands)'
     it: '**The Greenwarden** dal First Mate Fitzsimmons, se non hai mai incontrato Rethiel @(10.9,59.6|Wetlands)'
     de: '**The Greenwarden** von First Mate Fitzsimmons, wenn du Rethiel noch nie getroffen hast @(10.9,59.6|Wetlands)'
+    fr: '**The Greenwarden** auprès de First Mate Fitzsimmons, si tu n''as jamais rencontré Rethiel @(10.9,59.6|Wetlands)'
   - id: xes006
     k: D
     loc: out
     en: '**Young Crocolisk Skins**: 6 Young Crocolisk Skins from the Young Wetlands Crocolisks along the coast east of town @(20.5,45.7|Wetlands)'
     it: '**Young Crocolisk Skins**: 6 Young Crocolisk Skin dagli Young Wetlands Crocolisk lungo la costa a est del paese @(20.5,45.7|Wetlands)'
     de: '**Young Crocolisk Skins**: 6 Young Crocolisk Skins von den Young Wetlands Crocolisks an der Küste östlich der Stadt @(20.5,45.7|Wetlands)'
+    fr: '**Young Crocolisk Skins** : 6 Young Crocolisk Skins sur les Young Wetlands Crocolisks le long de la côte à l''est de la ville @(20.5,45.7|Wetlands)'
   - id: xes007
     k: T
     loc: out
     en: '**Young Crocolisk Skins** to James Halloran @(8.6,55.7|Wetlands)'
     it: '**Young Crocolisk Skins** a James Halloran @(8.6,55.7|Wetlands)'
     de: '**Young Crocolisk Skins** bei James Halloran abgeben @(8.6,55.7|Wetlands)'
+    fr: '**Young Crocolisk Skins** à James Halloran @(8.6,55.7|Wetlands)'
   - id: xes008
     k: A
     loc: out
     en: '**Highland Hides** from James Halloran'
     it: '**Highland Hides** da James Halloran'
     de: '**Highland Hides** von James Halloran'
+    fr: '**Highland Hides** auprès de James Halloran'
 - title: 3 · Rethiel the Greenwarden
   steps:
   - id: xes009
@@ -66,73 +74,85 @@ sections:
     en: '**The Greenwarden** to Rethiel the Greenwarden, on the hill in the middle of the zone @(56.3,40.4|Wetlands)'
     it: '**The Greenwarden** a Rethiel the Greenwarden, sulla collina al centro della zona @(56.3,40.4|Wetlands)'
     de: '**The Greenwarden** bei Rethiel the Greenwarden abgeben, auf dem Hügel mitten in der Zone @(56.3,40.4|Wetlands)'
+    fr: '**The Greenwarden** à Rethiel the Greenwarden, sur la colline au milieu de la zone @(56.3,40.4|Wetlands)'
   - id: xes010
     k: A
     loc: out
     en: '**Tramping Paws** from Rethiel the Greenwarden'
     it: '**Tramping Paws** da Rethiel the Greenwarden'
     de: '**Tramping Paws** von Rethiel the Greenwarden'
+    fr: '**Tramping Paws** auprès de Rethiel the Greenwarden'
   - id: xes011
     k: D
     loc: out
     en: '**Tramping Paws**: 15 Mosshide Gnolls and 10 Mosshide Mongrels, south-east of Thelgen Rock @(62.3,69.3|Wetlands)'
     it: '**Tramping Paws**: 15 Mosshide Gnoll e 10 Mosshide Mongrel, a sud-est di Thelgen Rock @(62.3,69.3|Wetlands)'
     de: '**Tramping Paws**: 15 Mosshide Gnolls und 10 Mosshide Mongrels, südöstlich von Thelgen Rock @(62.3,69.3|Wetlands)'
+    fr: '**Tramping Paws** : 15 Mosshide Gnolls et 10 Mosshide Mongrels, au sud-est de Thelgen Rock @(62.3,69.3|Wetlands)'
   - id: xes012
     k: T
     loc: out
     en: '**Tramping Paws** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     it: '**Tramping Paws** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     de: '**Tramping Paws** bei Rethiel the Greenwarden abgeben @(56.3,40.4|Wetlands)'
+    fr: '**Tramping Paws** à Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
   - id: xes013
     k: A
     loc: out
     en: '**Fire Taboo** from Rethiel the Greenwarden'
     it: '**Fire Taboo** da Rethiel the Greenwarden'
     de: '**Fire Taboo** von Rethiel the Greenwarden'
+    fr: '**Fire Taboo** auprès de Rethiel the Greenwarden'
   - id: xes014
     k: D
     loc: out
     en: '**Fire Taboo**: 9 Crude Flints from the Mosshide gnolls in the camps of the middle north. The drop rate is low: kill every gnoll on the way. @(37.8,29.6|Wetlands)'
     it: '**Fire Taboo**: 9 Crude Flint dagli gnoll Mosshide nei campi del centro-nord. Cadono poco: uccidi ogni gnoll sulla strada. @(37.8,29.6|Wetlands)'
     de: '**Fire Taboo**: 9 Crude Flints von den Mosshide-Gnollen in den Lagern im mittleren Norden. Die Droprate ist niedrig: Töte jeden Gnoll auf dem Weg. @(37.8,29.6|Wetlands)'
+    fr: '**Fire Taboo** : 9 Crude Flints sur les gnolls Mosshide des camps du milieu nord. Le taux de drop est faible : tue tous les gnolls sur ton chemin. @(37.8,29.6|Wetlands)'
   - id: xes015
     k: T
     loc: out
     en: '**Fire Taboo** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     it: '**Fire Taboo** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     de: '**Fire Taboo** bei Rethiel the Greenwarden abgeben @(56.3,40.4|Wetlands)'
+    fr: '**Fire Taboo** à Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
   - id: xes016
     k: A
     loc: out
     en: '**Blisters on the Land** from Rethiel the Greenwarden'
     it: '**Blisters on the Land** da Rethiel the Greenwarden'
     de: '**Blisters on the Land** von Rethiel the Greenwarden'
+    fr: '**Blisters on the Land** auprès de Rethiel the Greenwarden'
   - id: xes017
     k: D
     loc: out
     en: '**Blisters on the Land**: 12 Fen Creepers. They are stealthed and stay in the streams around Rethiel''s hill: walk through the water to find them. @(54.0,41.4|Wetlands)'
     it: '**Blisters on the Land**: 12 Fen Creeper. Sono in stealth e stanno nei torrenti intorno alla collina di Rethiel: cammina nell''acqua per trovarli. @(54.0,41.4|Wetlands)'
     de: '**Blisters on the Land**: 12 Fen Creepers. Sie sind getarnt und halten sich in den Bächen rund um Rethiels Hügel auf: Lauf durchs Wasser, um sie zu finden. @(54.0,41.4|Wetlands)'
+    fr: '**Blisters on the Land** : 12 Fen Creepers. Ils sont furtifs et restent dans les ruisseaux autour de la colline de Rethiel : marche dans l''eau pour les trouver. @(54.0,41.4|Wetlands)'
   - id: xes018
     k: T
     loc: out
     en: '**Blisters on the Land** to Rethiel the Greenwarden'
     it: '**Blisters on the Land** a Rethiel the Greenwarden'
     de: '**Blisters on the Land** bei Rethiel the Greenwarden abgeben'
+    fr: '**Blisters on the Land** à Rethiel the Greenwarden'
   - id: xes019
     k: A
     loc: out
     en: '**Horrors in the Highland** from Rethiel the Greenwarden'
     it: '**Horrors in the Highland** da Rethiel the Greenwarden'
     de: '**Horrors in the Highland** von Rethiel the Greenwarden'
+    fr: '**Horrors in the Highland** auprès de Rethiel the Greenwarden'
   - id: xes020
     k: G
     loc: out
     en: 'the Excavation Site: the path starts just south of Thelgen Rock. A Highland Lurker (29, elite) waits outside: pull it with your group. @(47.5,57.0|Wetlands)'
     it: 'l''Excavation Site: il sentiero parte appena a sud di Thelgen Rock. Fuori aspetta un Highland Lurker (29, elite): tiralo con il gruppo. @(47.5,57.0|Wetlands)'
     de: 'die Excavation Site: Der Pfad beginnt gleich südlich von Thelgen Rock. Ein Highland Lurker (29, Elite) wartet draußen: Zieh ihn mit deiner Gruppe. @(47.5,57.0|Wetlands)'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: 'l''Excavation Site : le chemin commence juste au sud de Thelgen Rock. Un Highland Lurker (29, élite) attend devant : pull-le avec ton groupe. @(47.5,57.0|Wetlands)'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xes021
     k: D
@@ -140,49 +160,57 @@ sections:
     en: '**Highland Hides**: 4 Thicket Raptor Hides from the Thicket raptors in Stalker''s Thicket, around Shadetooth'
     it: '**Highland Hides**: 4 Thicket Raptor Hide dai raptor Thicket nello Stalker''s Thicket, intorno a Shadetooth'
     de: '**Highland Hides**: 4 Thicket Raptor Hides von den Thicket Raptors in Stalker''s Thicket, rund um Shadetooth'
+    fr: '**Highland Hides** : 4 Thicket Raptor Hides sur les raptors Thicket dans Stalker''s Thicket, autour de Shadetooth'
   - id: xes022
     k: T
     loc: in
     en: '**Songblade Search** at Daewyn Songblade''s body, in a tent in the Dragonmaw camp just after Shadetooth'
     it: '**Songblade Search** al corpo di Daewyn Songblade, in una tenda nel campo Dragonmaw subito dopo Shadetooth'
     de: '**Songblade Search** an Daewyn Songblades Leiche, in einem Zelt im Dragonmaw-Lager direkt nach Shadetooth'
+    fr: '**Songblade Search** sur le corps de Daewyn Songblade, dans une tente du camp Dragonmaw juste après Shadetooth'
   - id: xes023
     k: A
     loc: in
     en: '**Fallen in the Fen** from Daewyn''s body'
     it: '**Fallen in the Fen** dal corpo di Daewyn'
     de: '**Fallen in the Fen** von Daewyns Leiche'
+    fr: '**Fallen in the Fen** sur le corps de Daewyn'
   - id: xes024
     k: D
     loc: in
     en: '**Lost in the Thicket Things**: find Ardin Grassman, on a wooden structure near the last boss''s arena'
     it: '**Lost in the Thicket Things**: trova Ardin Grassman, su una struttura di legno vicino all''arena dell''ultimo boss'
     de: '**Lost in the Thicket Things**: Finde Ardin Grassman, auf einer Holzkonstruktion nahe der Arena des letzten Bosses'
+    fr: '**Lost in the Thicket Things** : trouve Ardin Grassman, sur une structure en bois près de l''arène du dernier boss'
   - id: xes025
     k: T
     loc: in
     en: '**Lost in the Thicket Things** to Ardin Grassman'
     it: '**Lost in the Thicket Things** ad Ardin Grassman'
     de: '**Lost in the Thicket Things** bei Ardin Grassman abgeben'
+    fr: '**Lost in the Thicket Things** à Ardin Grassman'
   - id: xes026
     k: A
     loc: in
     en: '**Heartwoven** from Ardin Grassman'
     it: '**Heartwoven** da Ardin Grassman'
     de: '**Heartwoven** von Ardin Grassman'
+    fr: '**Heartwoven** auprès d''Ardin Grassman'
   - id: xes027
     k: D
     loc: in
     en: '**Horrors in the Highland**: the Horrible Rootcore from the Highland Horror, the third boss'
     it: '**Horrors in the Highland**: il Horrible Rootcore dall''Highland Horror, il terzo boss'
     de: '**Horrors in the Highland**: der Horrible Rootcore vom Highland Horror, dem dritten Boss'
+    fr: '**Horrors in the Highland** : le Horrible Rootcore sur le Highland Horror, le troisième boss'
   - id: xes028
     k: A
     loc: in
     en: '**Lost Relic Carry** from the Titan Relic that the Relic Guardian, the last boss, drops'
     it: '**Lost Relic Carry** dalla Titan Relic che lascia il Relic Guardian, l''ultimo boss'
     de: '**Lost Relic Carry** vom Titan Relic, das der Relic Guardian, der letzte Boss, droppt'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**Lost Relic Carry** avec le Titan Relic que lâche le Relic Guardian, le dernier boss'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: xes029
     k: T
@@ -190,51 +218,60 @@ sections:
     en: '**Horrors in the Highland** to Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     it: '**Horrors in the Highland** a Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
     de: '**Horrors in the Highland** bei Rethiel the Greenwarden abgeben @(56.3,40.4|Wetlands)'
+    fr: '**Horrors in the Highland** à Rethiel the Greenwarden @(56.3,40.4|Wetlands)'
   - id: xes030
     k: T
     loc: out
     en: '**Lost Relic Carry** to Prospector Whelgar, at his dig on the way west @(38.8,52.4|Wetlands)'
     it: '**Lost Relic Carry** al Prospector Whelgar, al suo scavo sulla strada verso ovest @(38.8,52.4|Wetlands)'
     de: '**Lost Relic Carry** bei Prospector Whelgar abgeben, an seiner Grabung auf dem Weg nach Westen @(38.8,52.4|Wetlands)'
+    fr: '**Lost Relic Carry** à Prospector Whelgar, à sa fouille sur la route de l''ouest @(38.8,52.4|Wetlands)'
   - id: xes031
     k: A
     loc: out
     en: '**Prehistoric Prism** from Prospector Whelgar'
     it: '**Prehistoric Prism** dal Prospector Whelgar'
     de: '**Prehistoric Prism** von Prospector Whelgar'
+    fr: '**Prehistoric Prism** auprès de Prospector Whelgar'
   - id: xes032
     k: G
     loc: out
     en: west along the road to Menethil Harbor
     it: a ovest lungo la strada fino a Menethil Harbor
     de: 'westlich die Straße entlang nach Menethil Harbor'
+    fr: 'va vers l''ouest par la route jusqu''à Menethil Harbor'
   - id: xes033
     k: T
     loc: out
     en: '**Highland Hides** to James Halloran @(8.6,55.7|Wetlands)'
     it: '**Highland Hides** a James Halloran @(8.6,55.7|Wetlands)'
     de: '**Highland Hides** bei James Halloran abgeben @(8.6,55.7|Wetlands)'
+    fr: '**Highland Hides** à James Halloran @(8.6,55.7|Wetlands)'
   - id: xes034
     k: T
     loc: out
     en: '**Heartwoven** to Caitlin Grassman @(11.9,58.8|Wetlands)'
     it: '**Heartwoven** a Caitlin Grassman @(11.9,58.8|Wetlands)'
     de: '**Heartwoven** bei Caitlin Grassman abgeben @(11.9,58.8|Wetlands)'
+    fr: '**Heartwoven** à Caitlin Grassman @(11.9,58.8|Wetlands)'
   - id: xes035
     k: G
     loc: out
     en: fly from Menethil Harbor to Ironforge
     it: vola da Menethil Harbor a Ironforge
     de: 'flieg von Menethil Harbor nach Ironforge'
+    fr: 'vole de Menethil Harbor jusqu''à Ironforge'
   - id: xes036
     k: T
     loc: out
     en: '**Prehistoric Prism** to High Explorer Magellas, in the Hall of Explorers @(69.9,18.5|Ironforge)'
     it: '**Prehistoric Prism** all''High Explorer Magellas, nella Hall of Explorers @(69.9,18.5|Ironforge)'
     de: '**Prehistoric Prism** bei High Explorer Magellas abgeben, in der Hall of Explorers @(69.9,18.5|Ironforge)'
+    fr: '**Prehistoric Prism** à High Explorer Magellas, dans le Hall of Explorers @(69.9,18.5|Ironforge)'
   - id: xes037
     k: T
     loc: out
     en: '**Fallen in the Fen** to Dorin Songblade in Lakeshire, on your next pass @(25.6,46.6|Redridge Mountains)'
     it: '**Fallen in the Fen** a Dorin Songblade a Lakeshire, al prossimo passaggio @(25.6,46.6|Redridge Mountains)'
     de: '**Fallen in the Fen** bei Dorin Songblade in Lakeshire abgeben, wenn du das nächste Mal vorbeikommst @(25.6,46.6|Redridge Mountains)'
+    fr: '**Fallen in the Fen** à Dorin Songblade à Lakeshire, à ton prochain passage @(25.6,46.6|Redridge Mountains)'

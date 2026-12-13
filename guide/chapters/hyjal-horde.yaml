@@ -6,188 +6,224 @@ zone: Mount Hyjal
 levels: 58–59
 provisional: true
 sections:
-- title: {en: 1 · Into Mount Hyjal (58), it: 1 · Ingresso a Mount Hyjal (58), de: '1 · In den Mount Hyjal (58)'}
+- title: {en: 1 · Into Mount Hyjal (58), it: 1 · Ingresso a Mount Hyjal (58), de: '1 · In den Mount Hyjal (58)', fr: '1 · Direction Mount Hyjal (58)'}
   steps:
   - id: hx001
     k: G
     en: 'from Everlook, ride south down the road through Frostwhisper Gorge @(62.3,67.0|Winterspring) to the mouth of Darkwhisper Gorge @(60.3,73.0|Winterspring)'
     it: 'da Everlook vai a sud lungo la strada della Frostwhisper Gorge @(62.3,67.0|Winterspring) fino all''imbocco della Darkwhisper Gorge @(60.3,73.0|Winterspring)'
     de: 'reite von Everlook südlich die Straße durch Frostwhisper Gorge @(62.3,67.0|Winterspring) zur Mündung von Darkwhisper Gorge @(60.3,73.0|Winterspring)'
+    fr: 'depuis Everlook, va vers le sud par la route à travers Frostwhisper Gorge @(62.3,67.0|Winterspring) jusqu''à l''entrée de Darkwhisper Gorge @(60.3,73.0|Winterspring)'
   - id: hx002
     k: G
     en: 'follow Darkwhisper Gorge south to its bend @(58.3,82.2|Winterspring), turn west @(53.5,84.6|Winterspring) and ride on into Mount Hyjal @(50.5,83.2|Winterspring). Elites line the whole way: full speed, no stops.'
     it: 'segui la Darkwhisper Gorge verso sud fino alla curva @(58.3,82.2|Winterspring), gira a ovest @(53.5,84.6|Winterspring) e prosegui fino a Mount Hyjal @(50.5,83.2|Winterspring). Gli elite sono lungo tutta la strada: massima velocità, nessuna sosta.'
     de: 'folge Darkwhisper Gorge nach Süden bis zur Biegung @(58.3,82.2|Winterspring), biege nach Westen ab @(53.5,84.6|Winterspring) und reite weiter in den Mount Hyjal @(50.5,83.2|Winterspring). Elites säumen den ganzen Weg: Volle Geschwindigkeit, keine Stopps.'
+    fr: 'suis Darkwhisper Gorge vers le sud jusqu''à son coude @(58.3,82.2|Winterspring), tourne vers l''ouest @(53.5,84.6|Winterspring) et continue jusque dans Mount Hyjal @(50.5,83.2|Winterspring). Des élites bordent tout le chemin : pleine vitesse, aucun arrêt.'
   - id: hx003
     k: T
     en: '**A Cousin Abroad** to Thark Gorax, by the road a little inside the zone @(79.9,70.7)'
     it: '**A Cousin Abroad** a Thark Gorax, sulla strada poco dentro la zona @(79.9,70.7)'
     de: '**A Cousin Abroad** bei Thark Gorax abgeben, an der Straße ein Stück in der Zone @(79.9,70.7)'
+    fr: '**A Cousin Abroad** à Thark Gorax, au bord de la route un peu à l''intérieur de la zone @(79.9,70.7)'
   - id: hx004
     k: A
     en: '**Farsight Guided** from Thark Gorax. It goes to Ortak Lomgok in Elderwild, in the next chapter: keep it.'
     it: '**Farsight Guided** da Thark Gorax. Va a Ortak Lomgok a Elderwild, nel prossimo capitolo: tienila.'
     de: '**Farsight Guided** von Thark Gorax. Sie geht an Ortak Lomgok in Elderwild, im nächsten Kapitel: Heb sie auf.'
+    fr: '**Farsight Guided** auprès de Thark Gorax. Elle va à Ortak Lomgok à Elderwild, au chapitre suivant : garde-la.'
   - id: hx005
     k: A
     en: '**One Person''s Trash** from the Loose Cog, by the path south-west of him @(75.3,77.4)'
     it: '**One Person''s Trash** dal Loose Cog, sul sentiero a sud-ovest di lui @(75.3,77.4)'
     de: '**One Person''s Trash** vom Loose Cog, am Pfad südwestlich von ihm @(75.3,77.4)'
+    fr: '**One Person''s Trash** avec le Loose Cog, près du sentier au sud-ouest de lui @(75.3,77.4)'
   - id: hx006
     k: T
     en: '**One Person''s Trash** and **The Source of the Corruption** to Ketharas, the hermit, at the Hermit''s Abode a little further south-west @(73.3,81.9)'
     it: '**One Person''s Trash** e **The Source of the Corruption** a Ketharas, l''eremita, all''Hermit''s Abode poco più a sud-ovest @(73.3,81.9)'
     de: '**One Person''s Trash** und **The Source of the Corruption** bei Ketharas, dem Einsiedler, abgeben, am Hermit''s Abode ein Stück weiter südwestlich @(73.3,81.9)'
+    fr: '**One Person''s Trash** et **The Source of the Corruption** à Ketharas, l''ermite, à l''Hermit''s Abode un peu plus au sud-ouest @(73.3,81.9)'
   - id: hx007
     k: A
     en: '**Seeds for a New Season**, **Hope for Hatchlings** and **Woods Workshop** from Ketharas'
     it: '**Seeds for a New Season**, **Hope for Hatchlings** e **Woods Workshop** da Ketharas'
     de: '**Seeds for a New Season**, **Hope for Hatchlings** und **Woods Workshop** von Ketharas'
+    fr: '**Seeds for a New Season**, **Hope for Hatchlings** et **Woods Workshop** auprès de Ketharas'
   - id: hx008
     k: D
     en: '**Seeds for a New Season**: 10 Untainted Seeds on the slopes north-east of the Hermit''s Abode, up towards the road you came in on @(78.6,71.7)'
     it: '**Seeds for a New Season**: 10 Untainted Seed sui pendii a nord-est dell''Hermit''s Abode, salendo verso la strada da cui sei arrivato @(78.6,71.7)'
     de: '**Seeds for a New Season**: 10 Untainted Seeds an den Hängen nordöstlich des Hermit''s Abode, hinauf Richtung der Straße, auf der du gekommen bist @(78.6,71.7)'
+    fr: '**Seeds for a New Season** : 10 Untainted Seeds sur les pentes au nord-est de l''Hermit''s Abode, en montant vers la route par laquelle tu es arrivé @(78.6,71.7)'
   - id: hx009
     k: D
     en: '**Hope for Hatchlings**: 12 Hyjal Owl Eggs on the same slopes @(77.6,74.0)'
     it: '**Hope for Hatchlings**: 12 Hyjal Owl Egg sugli stessi pendii @(77.6,74.0)'
     de: '**Hope for Hatchlings**: 12 Hyjal Owl Eggs an denselben Hängen @(77.6,74.0)'
+    fr: '**Hope for Hatchlings** : 12 Hyjal Owl Eggs sur les mêmes pentes @(77.6,74.0)'
   - id: hx010
     k: T
     en: '**Seeds for a New Season** and **Hope for Hatchlings** to Ketharas @(73.3,81.9)'
     it: '**Seeds for a New Season** e **Hope for Hatchlings** a Ketharas @(73.3,81.9)'
     de: '**Seeds for a New Season** und **Hope for Hatchlings** bei Ketharas abgeben @(73.3,81.9)'
+    fr: '**Seeds for a New Season** et **Hope for Hatchlings** à Ketharas @(73.3,81.9)'
   - id: hx011
     k: A
     en: '**Violence Into Verdure** and **The Bounty of Nature** from Ketharas'
     it: '**Violence Into Verdure** e **The Bounty of Nature** da Ketharas'
     de: '**Violence Into Verdure** und **The Bounty of Nature** von Ketharas'
-- title: {en: '2 · Kaylaena and the ancients'' outpost (58)', it: '2 · Kaylaena e l''avamposto degli antichi (58)', de: '2 · Kaylaena und der Außenposten der Ancients (58)'}
+    fr: '**Violence Into Verdure** et **The Bounty of Nature** auprès de Ketharas'
+- title: {en: '2 · Kaylaena and the ancients'' outpost (58)', it: '2 · Kaylaena e l''avamposto degli antichi (58)', de: '2 · Kaylaena und der Außenposten der Ancients (58)', fr: '2 · Kaylaena et l''avant-poste des anciens (58)'}
   steps:
   - id: hx012
     k: G
     en: 'ride north-west over the shrub field to Kaylaena Springwhisper''s workshop on the slope above it @(60.1,61.2). Celastrus the Bitter (elite, 57) patrols the field, Sunderbark (elite, 56) stands in its middle, and Ghansurok (elite, 61) prowls around the workshop: give them room.'
     it: 'vai a nord-ovest attraverso il campo di arbusti fino al laboratorio di Kaylaena Springwhisper, sul pendio sopra il campo @(60.1,61.2). Celastrus the Bitter (elite, 57) pattuglia il campo, Sunderbark (elite, 56) sta al centro e Ghansurok (elite, 61) gira intorno al laboratorio: stagli lontano.'
     de: 'reite nordwestlich über das Strauchfeld zu Kaylaena Springwhispers Werkstatt am Hang darüber @(60.1,61.2). Celastrus the Bitter (Elite, 57) patrouilliert das Feld, Sunderbark (Elite, 56) steht in seiner Mitte, und Ghansurok (Elite, 61) streift um die Werkstatt: Gib ihnen Raum.'
+    fr: 'va vers le nord-ouest à travers le champ d''arbustes jusqu''à l''atelier de Kaylaena Springwhisper sur la pente au-dessus @(60.1,61.2). Celastrus the Bitter (élite, 57) patrouille dans le champ, Sunderbark (élite, 56) se tient au milieu, et Ghansurok (élite, 61) rôde autour de l''atelier : laisse-leur de la place.'
   - id: hx013
     k: T
     en: '**Woods Workshop** to Kaylaena Springwhisper @(60.1,61.2)'
     it: '**Woods Workshop** a Kaylaena Springwhisper @(60.1,61.2)'
     de: '**Woods Workshop** bei Kaylaena Springwhisper abgeben @(60.1,61.2)'
+    fr: '**Woods Workshop** à Kaylaena Springwhisper @(60.1,61.2)'
   - id: hx014
     k: A
     en: '**Kindling, Kinda** and **Premiere Parts** from Kaylaena Springwhisper. Premiere Parts goes to Nami in Everlook, in section 4: keep it.'
     it: '**Kindling, Kinda** e **Premiere Parts** da Kaylaena Springwhisper. Premiere Parts va a Nami a Everlook, nella sezione 4: tienila.'
     de: '**Kindling, Kinda** und **Premiere Parts** von Kaylaena Springwhisper. Premiere Parts geht an Nami in Everlook, in Abschnitt 4: Heb sie auf.'
+    fr: '**Kindling, Kinda** et **Premiere Parts** auprès de Kaylaena Springwhisper. Premiere Parts va à Nami à Everlook, dans la section 4 : garde-la.'
   - id: hx015
     k: G
     en: 'ride south down the west side of the shrub field to the ancients'' outpost @(54.0,84.4)'
     it: 'scendi a sud lungo il lato ovest del campo di arbusti fino all''avamposto degli antichi @(54.0,84.4)'
     de: 'reite südlich an der Westseite des Strauchfelds entlang zum Außenposten der Ancients @(54.0,84.4)'
+    fr: 'descends vers le sud le long du côté ouest du champ d''arbustes jusqu''à l''avant-poste des anciens @(54.0,84.4)'
   - id: hx016
     k: D
     en: 'learn the Tainted Foothills flight path from Bluebell @(55.0,82.8)'
     it: 'impara il flight path delle Tainted Foothills da Bluebell @(55.0,82.8)'
     de: 'lern den Flugpunkt Tainted Foothills bei Bluebell @(55.0,82.8)'
+    fr: 'apprends le point de vol de Tainted Foothills auprès de Bluebell @(55.0,82.8)'
   - id: hx017
     k: A
     en: '**Rub Some Dirt In It** and **Leaves to Ligatures** from Hyacinth @(54.0,84.4)'
     it: '**Rub Some Dirt In It** e **Leaves to Ligatures** da Hyacinth @(54.0,84.4)'
     de: '**Rub Some Dirt In It** und **Leaves to Ligatures** von Hyacinth @(54.0,84.4)'
+    fr: '**Rub Some Dirt In It** et **Leaves to Ligatures** auprès de Hyacinth @(54.0,84.4)'
   - k: N
     en: 'Thylaen, beside her, offers Celastrus the Bitter: an elite, with a group only.'
     it: 'Thylaen, accanto a lei, offre Celastrus the Bitter: un elite, solo in gruppo.'
     de: 'Thylaen, neben ihr, bietet Celastrus the Bitter an: ein Elite, nur mit Gruppe.'
+    fr: 'Thylaen, à côté d''elle, propose Celastrus the Bitter : un élite, avec un groupe seulement.'
   - id: hx018
     k: D
     en: '**Rub Some Dirt In It**: 6 Untainted Soil in the fields south and east of the outpost @(56.8,87.2) and @(61.1,83.3)'
     it: '**Rub Some Dirt In It**: 6 Untainted Soil nei campi a sud e a est dell''avamposto @(56.8,87.2) e @(61.1,83.3)'
     de: '**Rub Some Dirt In It**: 6 Untainted Soil auf den Feldern südlich und östlich des Außenpostens @(56.8,87.2) und @(61.1,83.3)'
+    fr: '**Rub Some Dirt In It** : 6 Untainted Soil dans les champs au sud et à l''est de l''avant-poste @(56.8,87.2) et @(61.1,83.3)'
   - id: hx019
     k: D
     en: '**The Bounty of Nature**: 2 Hyjal Venison Cuts from the Hyjal Stags in the same fields @(65.2,81.1)'
     it: '**The Bounty of Nature**: 2 Hyjal Venison Cut dagli Hyjal Stag negli stessi campi @(65.2,81.1)'
     de: '**The Bounty of Nature**: 2 Hyjal Venison Cuts von den Hyjal Stags auf denselben Feldern @(65.2,81.1)'
+    fr: '**The Bounty of Nature** : 2 Hyjal Venison Cuts sur les Hyjal Stags des mêmes champs @(65.2,81.1)'
   - id: hx020
     k: D
     en: '**Violence Into Verdure**: use the Bag of Enchanted Seeds beside the three wrecks at the east end of the fields: the Ruined Catapult @(62.9,82.9), the Ruined Flying Machine @(66.1,83.5) and the Ruined Ballista a little north @(66.3,79.2)'
     it: '**Violence Into Verdure**: usa il Bag of Enchanted Seeds accanto ai tre relitti all''estremità est dei campi: il Ruined Catapult @(62.9,82.9), il Ruined Flying Machine @(66.1,83.5) e il Ruined Ballista poco più a nord @(66.3,79.2)'
     de: '**Violence Into Verdure**: Benutze die Bag of Enchanted Seeds neben den drei Wracks am Ostende der Felder: die Ruined Catapult @(62.9,82.9), die Ruined Flying Machine @(66.1,83.5) und die Ruined Ballista ein Stück nördlich @(66.3,79.2)'
+    fr: '**Violence Into Verdure** : utilise le Bag of Enchanted Seeds à côté des trois épaves à l''extrémité est des champs : la Ruined Catapult @(62.9,82.9), la Ruined Flying Machine @(66.1,83.5) et la Ruined Ballista un peu au nord @(66.3,79.2)'
   - id: hx021
     k: D
     en: '**Kindling, Kinda**: 15 Tainted Shrubbery in the shrub field, north of the wrecks @(60.9,70.3)'
     it: '**Kindling, Kinda**: 15 Tainted Shrubbery nel campo di arbusti, a nord dei relitti @(60.9,70.3)'
     de: '**Kindling, Kinda**: 15 Tainted Shrubbery im Strauchfeld, nördlich der Wracks @(60.9,70.3)'
+    fr: '**Kindling, Kinda** : 15 Tainted Shrubbery dans le champ d''arbustes, au nord des épaves @(60.9,70.3)'
   - id: hx022
     k: D
     en: '**Leaves to Ligatures**: 12 Verdant Leaves from the Tainted Shrubbery. They drop only while you have the quest @(65.0,70.7)'
     it: '**Leaves to Ligatures**: 12 Verdant Leaves dalle Tainted Shrubbery. Cadono solo mentre hai la quest @(65.0,70.7)'
     de: '**Leaves to Ligatures**: 12 Verdant Leaves von der Tainted Shrubbery. Sie droppen nur, solange du die Quest hast @(65.0,70.7)'
+    fr: '**Leaves to Ligatures** : 12 Verdant Leaves sur les Tainted Shrubbery. Elles ne tombent que pendant que tu as la quête @(65.0,70.7)'
   - id: hx023
     k: D
     en: '**The Bounty of Nature**: 6 Scarlet Dart Tubers in the open ground of the shrub field, most in its western half @(59.5,73.5)'
     it: '**The Bounty of Nature**: 6 Scarlet Dart Tuber nel terreno aperto del campo di arbusti, quasi tutti nella metà ovest @(59.5,73.5)'
     de: '**The Bounty of Nature**: 6 Scarlet Dart Tubers auf dem offenen Boden des Strauchfelds, die meisten in der westlichen Hälfte @(59.5,73.5)'
+    fr: '**The Bounty of Nature** : 6 Scarlet Dart Tubers en terrain découvert dans le champ d''arbustes, la plupart dans sa moitié ouest @(59.5,73.5)'
   - id: hx024
     k: G
     en: 'ride south-east back to the Hermit''s Abode'
     it: 'torna a sud-est all''Hermit''s Abode'
     de: 'reite südöstlich zurück zum Hermit''s Abode'
+    fr: 'retourne vers le sud-est jusqu''à l''Hermit''s Abode'
   - id: hx025
     k: T
     en: '**Violence Into Verdure** and **The Bounty of Nature** to Ketharas @(73.3,81.9)'
     it: '**Violence Into Verdure** e **The Bounty of Nature** a Ketharas @(73.3,81.9)'
     de: '**Violence Into Verdure** und **The Bounty of Nature** bei Ketharas abgeben @(73.3,81.9)'
+    fr: '**Violence Into Verdure** et **The Bounty of Nature** à Ketharas @(73.3,81.9)'
   - id: hx026
     k: A
     en: '**Rites of Respect** from Ketharas'
     it: '**Rites of Respect** da Ketharas'
     de: '**Rites of Respect** von Ketharas'
+    fr: '**Rites of Respect** auprès de Ketharas'
   - id: hx027
     k: D
     en: '**Rites of Respect**: at Ketharas''s shrine, the pair of standing stones west of the Hermit''s Abode @(66.7,84.3)'
     it: '**Rites of Respect**: al santuario di Ketharas, la coppia di pietre a ovest dell''Hermit''s Abode @(66.7,84.3)'
     de: '**Rites of Respect**: an Ketharas'' Schrein, dem Paar Standsteine westlich des Hermit''s Abode @(66.7,84.3)'
+    fr: '**Rites of Respect** : au sanctuaire de Ketharas, la paire de pierres dressées à l''ouest de l''Hermit''s Abode @(66.7,84.3)'
   - id: hx028
     k: T
     en: '**Rites of Respect** to Ketharas'
     it: '**Rites of Respect** a Ketharas'
     de: '**Rites of Respect** bei Ketharas abgeben'
+    fr: '**Rites of Respect** à Ketharas'
   - id: hx029
     k: A
     en: '**Ancient Allies** from Ketharas'
     it: '**Ancient Allies** da Ketharas'
     de: '**Ancient Allies** von Ketharas'
+    fr: '**Ancient Allies** auprès de Ketharas'
   - id: hx030
     k: T
     en: '**Ancient Allies** to Fraxinus, at the ancients'' outpost @(53.4,84.3)'
     it: '**Ancient Allies** a Fraxinus, all''avamposto degli antichi @(53.4,84.3)'
     de: '**Ancient Allies** bei Fraxinus abgeben, am Außenposten der Ancients @(53.4,84.3)'
+    fr: '**Ancient Allies** à Fraxinus, à l''avant-poste des anciens @(53.4,84.3)'
   - id: hx031
     k: T
     en: '**Rub Some Dirt In It** and **Leaves to Ligatures** to Hyacinth @(54.0,84.4)'
     it: '**Rub Some Dirt In It** e **Leaves to Ligatures** a Hyacinth @(54.0,84.4)'
     de: '**Rub Some Dirt In It** und **Leaves to Ligatures** bei Hyacinth abgeben @(54.0,84.4)'
+    fr: '**Rub Some Dirt In It** et **Leaves to Ligatures** à Hyacinth @(54.0,84.4)'
   - id: hx032
     k: A
     en: '**Bark Bite** from Hyacinth'
     it: '**Bark Bite** da Hyacinth'
     de: '**Bark Bite** von Hyacinth'
+    fr: '**Bark Bite** auprès de Hyacinth'
   - id: hx033
     k: D
     en: '**Bark Bite**: put the poultice on Fraxinus @(53.4,84.3)'
     it: '**Bark Bite**: metti l''impiastro su Fraxinus @(53.4,84.3)'
     de: '**Bark Bite**: Leg den Umschlag auf Fraxinus @(53.4,84.3)'
+    fr: '**Bark Bite** : mets le cataplasme sur Fraxinus @(53.4,84.3)'
   - id: hx034
     k: T
     en: '**Bark Bite** to Fraxinus'
     it: '**Bark Bite** a Fraxinus'
     de: '**Bark Bite** bei Fraxinus abgeben'
+    fr: '**Bark Bite** à Fraxinus'
   - k: N
     en: 'Fraxinus then offers The Dying Ancients, against Sunderbark (elite, 56): with a group only.'
     it: 'Fraxinus poi offre The Dying Ancients, contro Sunderbark (elite, 56): solo in gruppo.'
     de: 'Fraxinus bietet dann The Dying Ancients an, gegen Sunderbark (Elite, 56): nur mit Gruppe.'
+    fr: 'Fraxinus propose ensuite The Dying Ancients, contre Sunderbark (élite, 56) : avec un groupe seulement.'
 - title: 3 · Felblood Scar (59)
   steps:
   - id: hx035
@@ -195,259 +231,311 @@ sections:
     en: '**Notation, Notation, Notation** and **A Curious Question** from the Curious Crow, at the southern end of Felblood Scar, west of the outpost @(48.3,85.7)'
     it: '**Notation, Notation, Notation** e **A Curious Question** dal Curious Crow, all''estremità sud di Felblood Scar, a ovest dell''avamposto @(48.3,85.7)'
     de: '**Notation, Notation, Notation** und **A Curious Question** vom Curious Crow, am Südende von Felblood Scar, westlich des Außenpostens @(48.3,85.7)'
+    fr: '**Notation, Notation, Notation** et **A Curious Question** auprès du Curious Crow, à l''extrémité sud de Felblood Scar, à l''ouest de l''avant-poste @(48.3,85.7)'
   - id: hx036
     k: T
     en: '**A Curious Question** to Felflick, the demon caged in the middle of the scar @(49.3,77.1)'
     it: '**A Curious Question** a Felflick, il demone in gabbia al centro della cicatrice @(49.3,77.1)'
     de: '**A Curious Question** bei Felflick abgeben, dem Dämon im Käfig mitten in der Scar @(49.3,77.1)'
+    fr: '**A Curious Question** à Felflick, le démon en cage au milieu de la cicatrice @(49.3,77.1)'
   - id: hx037
     k: A
     en: '**Taste of Ash** from Felflick'
     it: '**Taste of Ash** da Felflick'
     de: '**Taste of Ash** von Felflick'
+    fr: '**Taste of Ash** auprès de Felflick'
   - id: hx038
     k: D
     en: '**Taste of Ash**: 12 Ashen Acolytes at the camp in the north of the scar @(49.5,71.7). Awakened Fel Ash Slimes (elite, 58) ooze about: pull the Acolytes away from them.'
     it: '**Taste of Ash**: 12 Ashen Acolyte al campo nel nord della cicatrice @(49.5,71.7). In giro ci sono gli Awakened Fel Ash Slime (elite, 58): tira gli Acolyte lontano da loro.'
     de: '**Taste of Ash**: 12 Ashen Acolytes im Lager im Norden der Scar @(49.5,71.7). Awakened Fel Ash Slimes (Elite, 58) schleimen umher: Zieh die Acolytes von ihnen weg.'
+    fr: '**Taste of Ash** : 12 Ashen Acolytes au camp dans le nord de la cicatrice @(49.5,71.7). Des Awakened Fel Ash Slimes (élites, 58) suintent par là : éloigne les Acolytes d''eux.'
   - id: hx039
     k: D
     en: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes from the same Acolytes. Not every one carries notes: keep going until you have twelve.'
     it: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes dagli stessi Acolyte. Non tutti le hanno: continua finché non ne hai dodici.'
     de: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes von denselben Acolytes. Nicht jeder trägt Notizen: Mach weiter, bis du zwölf hast.'
+    fr: '**Notation, Notation, Notation** : 12 Fel Ash Experimentation Notes sur les mêmes Acolytes. Tous n''ont pas de notes : continue jusqu''à en avoir douze.'
   - id: hx040
     k: T
     en: '**Taste of Ash** to Felflick @(49.3,77.1)'
     it: '**Taste of Ash** a Felflick @(49.3,77.1)'
     de: '**Taste of Ash** bei Felflick abgeben @(49.3,77.1)'
+    fr: '**Taste of Ash** à Felflick @(49.3,77.1)'
   - id: hx041
     k: A
     en: '**Crystalline Collection** from Felflick'
     it: '**Crystalline Collection** da Felflick'
     de: '**Crystalline Collection** von Felflick'
+    fr: '**Crystalline Collection** auprès de Felflick'
   - id: hx042
     k: D
     en: '**Crystalline Collection**: 8 Fel-Slime Crystals in the scar west and south of Felflick @(47.5,74.5), and the Pristine Fel-Slime Crystal at the scar''s southern end, close to the Crow @(48.1,82.7)'
     it: '**Crystalline Collection**: 8 Fel-Slime Crystal nella cicatrice a ovest e a sud di Felflick @(47.5,74.5), e il Pristine Fel-Slime Crystal all''estremità sud, vicino al Crow @(48.1,82.7)'
     de: '**Crystalline Collection**: 8 Fel-Slime Crystals in der Scar westlich und südlich von Felflick @(47.5,74.5) und der Pristine Fel-Slime Crystal am Südende der Scar, nahe dem Crow @(48.1,82.7)'
+    fr: '**Crystalline Collection** : 8 Fel-Slime Crystals dans la cicatrice à l''ouest et au sud de Felflick @(47.5,74.5), et le Pristine Fel-Slime Crystal à l''extrémité sud de la cicatrice, près du Crow @(48.1,82.7)'
   - id: hx043
     k: T
     en: '**Notation, Notation, Notation** to the Curious Crow @(48.3,85.7)'
     it: '**Notation, Notation, Notation** al Curious Crow @(48.3,85.7)'
     de: '**Notation, Notation, Notation** beim Curious Crow abgeben @(48.3,85.7)'
+    fr: '**Notation, Notation, Notation** au Curious Crow @(48.3,85.7)'
   - id: hx044
     k: A
     en: '**A Prolific Source** and **Prickly Pinecones** from the Curious Crow'
     it: '**A Prolific Source** e **Prickly Pinecones** dal Curious Crow'
     de: '**A Prolific Source** und **Prickly Pinecones** vom Curious Crow'
+    fr: '**A Prolific Source** et **Prickly Pinecones** auprès du Curious Crow'
   - id: hx045
     k: T
     en: '**Crystalline Collection** to Felflick @(49.3,77.1)'
     it: '**Crystalline Collection** a Felflick @(49.3,77.1)'
     de: '**Crystalline Collection** bei Felflick abgeben @(49.3,77.1)'
+    fr: '**Crystalline Collection** à Felflick @(49.3,77.1)'
   - id: hx046
     k: A
     en: '**The Hydra''s Head** and **A Revenge So Sweet** from Felflick'
     it: '**The Hydra''s Head** e **A Revenge So Sweet** da Felflick'
     de: '**The Hydra''s Head** und **A Revenge So Sweet** von Felflick'
+    fr: '**The Hydra''s Head** et **A Revenge So Sweet** auprès de Felflick'
   - id: hx047
     k: D
     en: '**The Hydra''s Head**: the bones of the three warlocks in and around the Ashen camp: Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) and Frezzlie Popwhiz @(42.5,72.6)'
     it: '**The Hydra''s Head**: le ossa dei tre warlock dentro e intorno al campo Ashen: Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) e Frezzlie Popwhiz @(42.5,72.6)'
     de: '**The Hydra''s Head**: die Knochen der drei Hexenmeister im und um das Ashen-Lager: Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) und Frezzlie Popwhiz @(42.5,72.6)'
+    fr: '**The Hydra''s Head** : les os des trois démonistes dans et autour du camp Ashen : Tyaeha Darkoath @(46.2,67.6), Dazka Shadowsleep @(44.7,68.2) et Frezzlie Popwhiz @(42.5,72.6)'
   - id: hx048
     k: D
     en: '**A Revenge So Sweet**: Brashann Grimdark, in the Ashen camp @(49.5,69.6)'
     it: '**A Revenge So Sweet**: Brashann Grimdark, nel campo Ashen @(49.5,69.6)'
     de: '**A Revenge So Sweet**: Brashann Grimdark, im Ashen-Lager @(49.5,69.6)'
+    fr: '**A Revenge So Sweet** : Brashann Grimdark, dans le camp Ashen @(49.5,69.6)'
   - id: hx049
     k: T
     en: '**The Hydra''s Head** and **A Revenge So Sweet** to Felflick @(49.3,77.1)'
     it: '**The Hydra''s Head** e **A Revenge So Sweet** a Felflick @(49.3,77.1)'
     de: '**The Hydra''s Head** und **A Revenge So Sweet** bei Felflick abgeben @(49.3,77.1)'
+    fr: '**The Hydra''s Head** et **A Revenge So Sweet** à Felflick @(49.3,77.1)'
   - id: hx050
     k: A
     en: '**A Fitting End** from Felflick'
     it: '**A Fitting End** da Felflick'
     de: '**A Fitting End** von Felflick'
+    fr: '**A Fitting End** auprès de Felflick'
   - id: hx051
     k: D
     en: '**A Fitting End**: use the bones at the bone pile on the scar''s south-western rim @(40.8,80.3)'
     it: '**A Fitting End**: usa le ossa al mucchio di ossa sul bordo sud-ovest della cicatrice @(40.8,80.3)'
     de: '**A Fitting End**: Benutze die Knochen am Knochenhaufen am südwestlichen Rand der Scar @(40.8,80.3)'
+    fr: '**A Fitting End** : utilise les os au tas d''os sur le bord sud-ouest de la cicatrice @(40.8,80.3)'
   - id: hx052
     k: T
     en: '**A Fitting End** at the Bone Pile. The hand-in wakes the Awakened Fel Ash Slime (elite, 58): leave it, unless you have a group for Amalgamated Marrow.'
     it: '**A Fitting End** al Bone Pile. La consegna risveglia l''Awakened Fel Ash Slime (elite, 58): lascialo stare, a meno che tu non abbia un gruppo per Amalgamated Marrow.'
     de: '**A Fitting End** am Bone Pile. Die Abgabe weckt den Awakened Fel Ash Slime (Elite, 58): Lass ihn, außer du hast eine Gruppe für Amalgamated Marrow.'
+    fr: '**A Fitting End** au Bone Pile. La remise réveille l''Awakened Fel Ash Slime (élite, 58) : laisse-le, sauf si tu as un groupe pour Amalgamated Marrow.'
   - id: hx053
     k: D
     en: '**Prickly Pinecones**: 10 Prickly Pinecones under the healthy trees just south of the bone pile @(40.0,83.5) and east of the Crow @(50.4,82.7)'
     it: '**Prickly Pinecones**: 10 Prickly Pinecone sotto gli alberi sani appena a sud del mucchio di ossa @(40.0,83.5) e a est del Crow @(50.4,82.7)'
     de: '**Prickly Pinecones**: 10 Prickly Pinecones unter den gesunden Bäumen gleich südlich des Knochenhaufens @(40.0,83.5) und östlich des Crow @(50.4,82.7)'
+    fr: '**Prickly Pinecones** : 10 Prickly Pinecones sous les arbres sains juste au sud du tas d''os @(40.0,83.5) et à l''est du Crow @(50.4,82.7)'
   - id: hx054
     k: D
     en: '**A Prolific Source**: 8 Fel-Slime Ooze from the Noxious Slimes of the scar''s southern half, thickest in its south-western corner @(44.5,83.5). Not every slime leaves ooze.'
     it: '**A Prolific Source**: 8 Fel-Slime Ooze dai Noxious Slime della metà sud della cicatrice, più fitti nell''angolo sud-ovest @(44.5,83.5). Non tutti lasciano la melma.'
     de: '**A Prolific Source**: 8 Fel-Slime Ooze von den Noxious Slimes in der südlichen Hälfte der Scar, am dichtesten in ihrer Südwestecke @(44.5,83.5). Nicht jeder Slime hinterlässt Ooze.'
+    fr: '**A Prolific Source** : 8 Fel-Slime Ooze sur les Noxious Slimes de la moitié sud de la cicatrice, plus nombreux dans son coin sud-ouest @(44.5,83.5). Tous les slimes ne laissent pas d''ooze.'
   - id: hx055
     k: T
     en: '**A Prolific Source** and **Prickly Pinecones** to the Curious Crow @(48.3,85.7)'
     it: '**A Prolific Source** e **Prickly Pinecones** al Curious Crow @(48.3,85.7)'
     de: '**A Prolific Source** und **Prickly Pinecones** beim Curious Crow abgeben @(48.3,85.7)'
+    fr: '**A Prolific Source** et **Prickly Pinecones** au Curious Crow @(48.3,85.7)'
   - id: hx056
     k: A
     en: '**The Experimental Method** from the Curious Crow'
     it: '**The Experimental Method** dal Curious Crow'
     de: '**The Experimental Method** vom Curious Crow'
+    fr: '**The Experimental Method** auprès du Curious Crow'
   - id: hx057
     k: D
     en: '**The Experimental Method**: use the Crow''s item at the four Ashen workstations in the camp @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) and @(42.7,71.9)'
     it: '**The Experimental Method**: usa l''oggetto del Crow ai quattro banchi di lavoro Ashen nel campo @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) e @(42.7,71.9)'
     de: '**The Experimental Method**: Benutze das Item des Crow an den vier Ashen-Werkbänken im Lager @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) und @(42.7,71.9)'
+    fr: '**The Experimental Method** : utilise l''objet du Crow aux quatre postes de travail Ashen du camp @(49.6,69.6), @(46.6,67.5), @(44.3,68.3) et @(42.7,71.9)'
   - id: hx058
     k: T
     en: '**The Experimental Method** to the Curious Crow @(48.3,85.7)'
     it: '**The Experimental Method** al Curious Crow @(48.3,85.7)'
     de: '**The Experimental Method** beim Curious Crow abgeben @(48.3,85.7)'
+    fr: '**The Experimental Method** au Curious Crow @(48.3,85.7)'
   - id: hx059
     k: A
     en: '**The Western Post** from the Curious Crow. It goes to Zet''gan in Elderwild, in the next chapter: keep it.'
     it: '**The Western Post** dal Curious Crow. Va a Zet''gan a Elderwild, nel prossimo capitolo: tienila.'
     de: '**The Western Post** vom Curious Crow. Sie geht an Zet''gan in Elderwild, im nächsten Kapitel: Heb sie auf.'
+    fr: '**The Western Post** auprès du Curious Crow. Elle va à Zet''gan à Elderwild, au chapitre suivant : garde-la.'
   - id: hx060
     k: A
     en: '**The Dying God** from Velician, who waits alone west across the slope from the scar @(36.7,78.3)'
     it: '**The Dying God** da Velician, che aspetta da solo a ovest della cicatrice, attraverso il pendio @(36.7,78.3)'
     de: '**The Dying God** von Velician, der allein westlich über den Hang von der Scar wartet @(36.7,78.3)'
+    fr: '**The Dying God** auprès de Velician, qui attend seul à l''ouest en travers de la pente depuis la cicatrice @(36.7,78.3)'
   - id: hx061
     k: T
     en: '**The Dying God** to the Curious Crow @(48.3,85.7)'
     it: '**The Dying God** al Curious Crow @(48.3,85.7)'
     de: '**The Dying God** beim Curious Crow abgeben @(48.3,85.7)'
+    fr: '**The Dying God** au Curious Crow @(48.3,85.7)'
   - id: hx062
     k: A
     en: '**An Oldstone But An Old Friend** from the Curious Crow'
     it: '**An Oldstone But An Old Friend** dal Curious Crow'
     de: '**An Oldstone But An Old Friend** vom Curious Crow'
+    fr: '**An Oldstone But An Old Friend** auprès du Curious Crow'
   - id: hx063
     k: T
     en: '**An Oldstone But An Old Friend** to Ketharas, east across the foothills @(73.3,81.9)'
     it: '**An Oldstone But An Old Friend** a Ketharas, a est attraverso le colline @(73.3,81.9)'
     de: '**An Oldstone But An Old Friend** bei Ketharas abgeben, östlich quer durch die Foothills @(73.3,81.9)'
+    fr: '**An Oldstone But An Old Friend** à Ketharas, vers l''est à travers les contreforts @(73.3,81.9)'
   - id: hx064
     k: A
     en: '**Aid from Moonglade** from Ketharas'
     it: '**Aid from Moonglade** da Ketharas'
     de: '**Aid from Moonglade** von Ketharas'
-- title: {en: 4 · Moonglade and Everlook (59), it: 4 · Moonglade ed Everlook (59), de: '4 · Moonglade und Everlook (59)'}
+    fr: '**Aid from Moonglade** auprès de Ketharas'
+- title: {en: 4 · Moonglade and Everlook (59), it: 4 · Moonglade ed Everlook (59), de: '4 · Moonglade und Everlook (59)', fr: '4 · Moonglade et Everlook (59)'}
   steps:
   - id: hx065
     k: H
     en: 'hearth to Everlook'
     it: 'hearthstone per Everlook'
     de: 'Ruhestein nach Everlook'
+    fr: 'utilise ta pierre de foyer pour Everlook'
   - id: hx066
     k: G
     en: 'ride west along the road to the Timbermaw Hold tunnel at Winterspring''s western end, where Salfa stands @(27.7,34.5|Winterspring), and take the tunnel''s Moonglade branch down to Moonglade'
     it: 'vai a ovest lungo la strada fino al tunnel di Timbermaw Hold all''estremità ovest di Winterspring, dove sta Salfa @(27.7,34.5|Winterspring), e prendi il ramo del tunnel che scende a Moonglade'
     de: 'reite westlich die Straße entlang zum Tunnel von Timbermaw Hold am Westende von Winterspring, wo Salfa steht @(27.7,34.5|Winterspring), und nimm die Moonglade-Abzweigung des Tunnels hinunter nach Moonglade'
+    fr: 'va vers l''ouest par la route jusqu''au tunnel de Timbermaw Hold à l''extrémité ouest de Winterspring, où se tient Salfa @(27.7,34.5|Winterspring), et prends la branche Moonglade du tunnel jusqu''à Moonglade'
   - id: hx067
     k: T
     en: '**Aid from Moonglade** to Dendrite Starblaze, upstairs in his building in the north-east of Nighthaven @(56.2,30.6|Moonglade)'
     it: '**Aid from Moonglade** a Dendrite Starblaze, al piano di sopra del suo edificio nel nord-est di Nighthaven @(56.2,30.6|Moonglade)'
     de: '**Aid from Moonglade** bei Dendrite Starblaze abgeben, oben in seinem Gebäude im Nordosten von Nighthaven @(56.2,30.6|Moonglade)'
+    fr: '**Aid from Moonglade** à Dendrite Starblaze, à l''étage de son bâtiment au nord-est de Nighthaven @(56.2,30.6|Moonglade)'
   - id: hx068
     k: A
     en: '**The Ancient, Orokai** from Dendrite Starblaze'
     it: '**The Ancient, Orokai** da Dendrite Starblaze'
     de: '**The Ancient, Orokai** von Dendrite Starblaze'
+    fr: '**The Ancient, Orokai** auprès de Dendrite Starblaze'
   - id: hx069
     k: T
     en: '**The Ancient, Orokai** to Orokai, the ancient, south-west of the village @(41.4,43.6|Moonglade)'
     it: '**The Ancient, Orokai** a Orokai, l''antico, a sud-ovest del villaggio @(41.4,43.6|Moonglade)'
     de: '**The Ancient, Orokai** bei Orokai abgeben, dem Ancient, südwestlich des Dorfes @(41.4,43.6|Moonglade)'
+    fr: '**The Ancient, Orokai** à Orokai, l''ancien, au sud-ouest du village @(41.4,43.6|Moonglade)'
   - id: hx070
     k: A
     en: '**Stolen Power** from Orokai'
     it: '**Stolen Power** da Orokai'
     de: '**Stolen Power** von Orokai'
+    fr: '**Stolen Power** auprès d''Orokai'
   - id: hx071
     k: D
     en: '**Stolen Power**: talk to Orokai again when you''re ready and watch what he shows you'
     it: '**Stolen Power**: parla di nuovo con Orokai quando sei pronto e guarda cosa ti mostra'
     de: '**Stolen Power**: Sprich noch einmal mit Orokai, wenn du bereit bist, und sieh dir an, was er zeigt'
+    fr: '**Stolen Power** : reparle à Orokai quand tu es prêt et regarde ce qu''il te montre'
   - id: hx072
     k: T
     en: '**Stolen Power** to Dendrite Starblaze @(56.2,30.6|Moonglade)'
     it: '**Stolen Power** a Dendrite Starblaze @(56.2,30.6|Moonglade)'
     de: '**Stolen Power** bei Dendrite Starblaze abgeben @(56.2,30.6|Moonglade)'
+    fr: '**Stolen Power** à Dendrite Starblaze @(56.2,30.6|Moonglade)'
   - id: hx073
     k: A
     en: '**The Pact** from Dendrite Starblaze. It goes to Ketharas: keep it.'
     it: '**The Pact** da Dendrite Starblaze. Va a Ketharas: tienila.'
     de: '**The Pact** von Dendrite Starblaze. Sie geht an Ketharas: Heb sie auf.'
+    fr: '**The Pact** auprès de Dendrite Starblaze. Elle va à Ketharas : garde-la.'
   - id: hx074
     k: T
     en: '**Rabine Saturna** to Rabine Saturna, in her house in Nighthaven @(51.7,45.1|Moonglade)'
     it: '**Rabine Saturna** a Rabine Saturna, nella sua casa a Nighthaven @(51.7,45.1|Moonglade)'
     de: '**Rabine Saturna** bei Rabine Saturna abgeben, in ihrem Haus in Nighthaven @(51.7,45.1|Moonglade)'
+    fr: '**Rabine Saturna** à Rabine Saturna, dans sa maison à Nighthaven @(51.7,45.1|Moonglade)'
   - id: hx075
     k: A
     en: '**Wasteland** from Rabine Saturna. It goes to Layo Starstrike in Silithus, the last chapter: keep it.'
     it: '**Wasteland** da Rabine Saturna. Va a Layo Starstrike a Silithus, l''ultimo capitolo: tienila.'
     de: '**Wasteland** von Rabine Saturna. Sie geht an Layo Starstrike in Silithus, im letzten Kapitel: Heb sie auf.'
+    fr: '**Wasteland** auprès de Rabine Saturna. Elle va à Layo Starstrike à Silithus, au dernier chapitre : garde-la.'
   - id: hx076
     k: D
     en: 'learn the Moonglade flight path from Faustron, west of the lake @(32.1,66.6|Moonglade)'
     it: 'impara il flight path di Moonglade da Faustron, a ovest del lago @(32.1,66.6|Moonglade)'
     de: 'lern den Flugpunkt Moonglade bei Faustron, westlich des Sees @(32.1,66.6|Moonglade)'
+    fr: 'apprends le point de vol de Moonglade auprès de Faustron, à l''ouest du lac @(32.1,66.6|Moonglade)'
   - id: hx077
     k: G
     en: 'fly from Moonglade to Everlook'
     it: 'vola da Moonglade a Everlook'
     de: 'flieg von Moonglade nach Everlook'
+    fr: 'vole de Moonglade jusqu''à Everlook'
   - id: hx078
     k: T
     en: '**Premiere Parts** to Nami, between Everlook''s flight masters @(61.3,36.9|Winterspring)'
     it: '**Premiere Parts** a Nami, tra i due flight master di Everlook @(61.3,36.9|Winterspring)'
     de: '**Premiere Parts** bei Nami abgeben, zwischen den Flugmeistern von Everlook @(61.3,36.9|Winterspring)'
+    fr: '**Premiere Parts** à Nami, entre les maîtres de vol d''Everlook @(61.3,36.9|Winterspring)'
   - id: hx079
     k: D
     en: 'buy 6 Bolts of Runecloth, 2 Rugged Armor Kits and 1 Cured Rugged Hide at Everlook''s Auction House, from Auctioneer Grizzlin @(61.5,37.2|Winterspring): they''re for Threading a Solution and Leather for Inclement Weather, at the Horde outpost in Elderwild in the next chapter'
     it: 'compra 6 Bolt of Runecloth, 2 Rugged Armor Kit e 1 Cured Rugged Hide all''Auction House di Everlook, da Auctioneer Grizzlin @(61.5,37.2|Winterspring): servono per Threading a Solution e Leather for Inclement Weather, all''avamposto dell''Orda di Elderwild nel prossimo capitolo'
     de: 'kauf 6 Bolts of Runecloth, 2 Rugged Armor Kits und 1 Cured Rugged Hide im Auktionshaus von Everlook, bei Auctioneer Grizzlin @(61.5,37.2|Winterspring): Sie sind für Threading a Solution und Leather for Inclement Weather, am Horde-Außenposten in Elderwild im nächsten Kapitel'
+    fr: 'achète 6 Bolts of Runecloth, 2 Rugged Armor Kits et 1 Cured Rugged Hide à l''hôtel des ventes d''Everlook, auprès d''Auctioneer Grizzlin @(61.5,37.2|Winterspring) : ils servent pour Threading a Solution et Leather for Inclement Weather, à l''avant-poste de la Horde à Elderwild au chapitre suivant'
   - id: hx080
     k: A
     en: '**Crate Expectations** from Nami. Her crate''s cells fizzle out with time and knocks: fly straight to the Tainted Foothills and take it to Kaylaena, with no detours or fights (about four minutes).'
     it: '**Crate Expectations** da Nami. Le celle della sua cassa si esauriscono con il tempo e con gli urti: vola dritto alle Tainted Foothills e portala a Kaylaena, senza deviazioni né combattimenti (circa quattro minuti).'
     de: '**Crate Expectations** von Nami. Die Zellen ihrer Kiste fallen mit der Zeit und bei Stößen aus: Flieg direkt zu den Tainted Foothills und bring sie zu Kaylaena, ohne Umwege oder Kämpfe (etwa vier Minuten).'
+    fr: '**Crate Expectations** auprès de Nami. Les cellules de sa caisse s''épuisent avec le temps et les chocs : vole directement jusqu''aux Tainted Foothills et apporte-la à Kaylaena, sans détour ni combat (environ quatre minutes).'
   - id: hx081
     k: G
     en: 'fly from Everlook to the Tainted Foothills'
     it: 'vola da Everlook alle Tainted Foothills'
     de: 'flieg von Everlook zu den Tainted Foothills'
+    fr: 'vole d''Everlook jusqu''aux Tainted Foothills'
   - id: hx082
     k: T
     en: '**Crate Expectations** and **Kindling, Kinda** to Kaylaena Springwhisper, north of Bluebell @(60.1,61.2)'
     it: '**Crate Expectations** e **Kindling, Kinda** a Kaylaena Springwhisper, a nord di Bluebell @(60.1,61.2)'
     de: '**Crate Expectations** und **Kindling, Kinda** bei Kaylaena Springwhisper abgeben, nördlich von Bluebell @(60.1,61.2)'
+    fr: '**Crate Expectations** et **Kindling, Kinda** à Kaylaena Springwhisper, au nord de Bluebell @(60.1,61.2)'
   - id: hx083
     k: A
     en: '**Rubble Rummage** from Kaylaena Springwhisper. The rubble is in Dae''gun, in the next chapter: keep it.'
     it: '**Rubble Rummage** da Kaylaena Springwhisper. Le macerie sono a Dae''gun, nel prossimo capitolo: tienila.'
     de: '**Rubble Rummage** von Kaylaena Springwhisper. Der Rubble ist in Dae''gun, im nächsten Kapitel: Heb sie auf.'
+    fr: '**Rubble Rummage** auprès de Kaylaena Springwhisper. Les gravats sont à Dae''gun, au chapitre suivant : garde-la.'
   - id: hx084
     k: T
     en: '**The Pact** to Ketharas, south-east at the Hermit''s Abode @(73.3,81.9)'
     it: '**The Pact** a Ketharas, a sud-est all''Hermit''s Abode @(73.3,81.9)'
     de: '**The Pact** bei Ketharas abgeben, südöstlich am Hermit''s Abode @(73.3,81.9)'
+    fr: '**The Pact** à Ketharas, au sud-est à l''Hermit''s Abode @(73.3,81.9)'
   - id: hx085
     k: A
     en: '**The Capricious Corvid** and **Taking to New Heights** from Ketharas. They go to the Curious Crow and to Skylord Omnuron, in the next chapter: keep them.'
     it: '**The Capricious Corvid** e **Taking to New Heights** da Ketharas. Vanno al Curious Crow e allo Skylord Omnuron, nel prossimo capitolo: tienile.'
     de: '**The Capricious Corvid** und **Taking to New Heights** von Ketharas. Sie gehen an den Curious Crow und an Skylord Omnuron, im nächsten Kapitel: Heb sie auf.'
+    fr: '**The Capricious Corvid** et **Taking to New Heights** auprès de Ketharas. Elles vont au Curious Crow et à Skylord Omnuron, au chapitre suivant : garde-les.'
   - k: N
     en: 'Next: Malorne''s Retreat, Barkskin Burrow, Elderwild, the Cradle of Tranquility and the Summit of Eternity (chapter *Mount Hyjal II · Elderwild and the Summit*).'
     it: 'Prossima tappa: Malorne''s Retreat, Barkskin Burrow, Elderwild, il Cradle of Tranquility e il Summit of Eternity (capitolo *Mount Hyjal II · Elderwild and the Summit*).'
     de: 'Weiter: Malorne''s Retreat, Barkskin Burrow, Elderwild, die Cradle of Tranquility und der Summit of Eternity (Kapitel *Mount Hyjal II · Elderwild and the Summit*).'
+    fr: 'Ensuite : Malorne''s Retreat, Barkskin Burrow, Elderwild, la Cradle of Tranquility et le Summit of Eternity (chapitre *Mount Hyjal II · Elderwild and the Summit*).'

@@ -34,7 +34,7 @@ import yaml
 KIND_ALIAS = {"D": "C"}
 STEP_KINDS = {"A", "T", "D", "G", "H", "TR", "S", "N"}
 # the guide's languages: English, then the translations
-LANGS = ("en", "it", "de")
+LANGS = ("en", "it", "de", "fr")
 TRANSLATIONS = LANGS[1:]
 LANG_NAMES = {"it": "Italian", "de": "German", "fr": "French"}
 STEP_KEYS = {"id", "k", "class", "race", "faction", "loc", *LANGS}

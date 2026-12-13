@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        locale: [enUS, deDE, itIT]
+        locale: [enUS, deDE, frFR, itIT]
     steps:
       - uses: actions/checkout@v4
       - uses: leafo/gh-actions-lua@v10

@@ -6,182 +6,216 @@ zone: Western Plaguelands
 levels: 57–58
 provisional: true
 sections:
-- title: {en: 1 · Orgrimmar and the Undercity (57), it: 1 · Orgrimmar e Undercity (57), de: '1 · Orgrimmar und die Undercity (57)'}
+- title: {en: 1 · Orgrimmar and the Undercity (57), it: 1 · Orgrimmar e Undercity (57), de: '1 · Orgrimmar und die Undercity (57)', fr: '1 · Orgrimmar et l''Undercity (57)'}
   steps:
   - id: pz001
     k: A
     en: '**Taking Back Silithus** from Cenarion Emissary Blackhoof @(47.6,65.8|Orgrimmar). It goes to Silithus, the last chapter: keep it.'
     it: '**Taking Back Silithus** da Cenarion Emissary Blackhoof @(47.6,65.8|Orgrimmar). Va a Silithus, l''ultimo capitolo: tienila.'
     de: '**Taking Back Silithus** von Cenarion Emissary Blackhoof @(47.6,65.8|Orgrimmar). Sie geht nach Silithus, dem letzten Kapitel: Heb sie auf.'
+    fr: '**Taking Back Silithus** auprès de Cenarion Emissary Blackhoof @(47.6,65.8|Orgrimmar). Elle va à Silithus, au dernier chapitre : garde-la.'
   - id: pz002
     k: G
     en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
     it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
     de: 'raus durch das Haupttor von Orgrimmar zum Zeppelinturm nordöstlich der Stadt @(50.8,13.5|Durotar)'
+    fr: 'sors par la porte principale d''Orgrimmar jusqu''à la tour des zeppelins au nord-est de la ville @(50.8,13.5|Durotar)'
   - id: pz003
     k: G
     en: 'take the zeppelin to the Undercity, get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades) and go down into the Undercity'
     it: 'prendi lo zeppelin per Undercity, scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades) e scendi a Undercity'
     de: 'nimm den Zeppelin zur Undercity, steig am Turm in Tirisfal aus @(60.7,58.9|Tirisfal Glades) und geh hinunter in die Undercity'
+    fr: 'prends le zeppelin pour l''Undercity, descends à la tour de Tirisfal @(60.7,58.9|Tirisfal Glades) et descends dans l''Undercity'
   - id: pz004
     k: A
     en: '**A Call to Arms: The Plaguelands!** and **The New Frontier** from Harbinger Balthazad @(63.9,44.1|Undercity). The New Frontier goes to Hamuul in Thunder Bluff, at the end of this chapter: keep it.'
     it: '**A Call to Arms: The Plaguelands!** e **The New Frontier** da Harbinger Balthazad @(63.9,44.1|Undercity). The New Frontier va da Hamuul a Thunder Bluff, alla fine di questo capitolo: tienila.'
     de: '**A Call to Arms: The Plaguelands!** und **The New Frontier** von Harbinger Balthazad @(63.9,44.1|Undercity). The New Frontier geht am Ende dieses Kapitels an Hamuul in Thunder Bluff: Heb sie auf.'
+    fr: '**A Call to Arms: The Plaguelands!** et **The New Frontier** auprès de Harbinger Balthazad @(63.9,44.1|Undercity). The New Frontier va à Hamuul à Thunder Bluff, à la fin de ce chapitre : garde-la.'
   - id: pz005
     k: A
     en: '**Grain of Memory** from Abigail Sawyer @(54.7,38.8|Undercity). The wardrobe it asks for is on Mount Hyjal, two chapters on: keep it.'
     it: '**Grain of Memory** da Abigail Sawyer @(54.7,38.8|Undercity). L''armadio che cerca è sul Mount Hyjal, tra due capitoli: tienila.'
     de: '**Grain of Memory** von Abigail Sawyer @(54.7,38.8|Undercity). Der Schrank, den sie sucht, ist zwei Kapitel weiter am Mount Hyjal: Heb sie auf.'
+    fr: '**Grain of Memory** auprès d''Abigail Sawyer @(54.7,38.8|Undercity). L''armoire qu''elle demande est sur Mount Hyjal, deux chapitres plus loin : garde-la.'
   - id: pz006
     k: A
     en: '**The Champion of the Banshee Queen** from Lady Sylvanas Windrunner, in the Royal Quarter @(58.0,91.8|Undercity). Nathanos is in the Eastern Plaguelands, later: keep it.'
     it: '**The Champion of the Banshee Queen** da Lady Sylvanas Windrunner, nel Royal Quarter @(58.0,91.8|Undercity). Nathanos è nelle Eastern Plaguelands, più avanti: tienila.'
     de: '**The Champion of the Banshee Queen** von Lady Sylvanas Windrunner, im Royal Quarter @(58.0,91.8|Undercity). Nathanos ist später in den Eastern Plaguelands: Heb sie auf.'
+    fr: '**The Champion of the Banshee Queen** auprès de Lady Sylvanas Windrunner, dans le Royal Quarter @(58.0,91.8|Undercity). Nathanos est dans les Eastern Plaguelands, plus tard : garde-la.'
   - id: pz007
     k: G
     en: 'out of the Undercity and east along the road through Tirisfal to the Bulwark, on the border of the Western Plaguelands @(83.1,68.9|Tirisfal Glades)'
     it: 'esci da Undercity e vai a est lungo la strada attraverso Tirisfal fino al Bulwark, al confine con le Western Plaguelands @(83.1,68.9|Tirisfal Glades)'
     de: 'raus aus der Undercity und östlich die Straße durch Tirisfal zum Bulwark, an der Grenze der Western Plaguelands @(83.1,68.9|Tirisfal Glades)'
-- title: {en: 2 · The Bulwark and the Scarlet camp (57), it: 2 · Il Bulwark e il campo Scarlet (57), de: '2 · Das Bulwark und das Scarlet-Lager (57)'}
+    fr: 'sors de l''Undercity et va vers l''est par la route à travers Tirisfal jusqu''au Bulwark, à la frontière des Western Plaguelands @(83.1,68.9|Tirisfal Glades)'
+- title: {en: 2 · The Bulwark and the Scarlet camp (57), it: 2 · Il Bulwark e il campo Scarlet (57), de: '2 · Das Bulwark und das Scarlet-Lager (57)', fr: '2 · Le Bulwark et le camp Scarlet (57)'}
   steps:
   - id: pz008
     k: T
     en: '**A Call to Arms: The Plaguelands!** to High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     it: '**A Call to Arms: The Plaguelands!** a High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     de: '**A Call to Arms: The Plaguelands!** bei High Executor Derrington abgeben @(83.1,68.9|Tirisfal Glades)'
+    fr: '**A Call to Arms: The Plaguelands!** à High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
   - id: pz009
     k: A
     en: '**Scarlet Diversions** from High Executor Derrington'
     it: '**Scarlet Diversions** da High Executor Derrington'
     de: '**Scarlet Diversions** von High Executor Derrington'
+    fr: '**Scarlet Diversions** auprès de High Executor Derrington'
   - id: pz010
     k: T
     en: '**The Everlook Report** to Argent Officer Garush @(83.2,68.5|Tirisfal Glades)'
     it: '**The Everlook Report** all''Argent Officer Garush @(83.2,68.5|Tirisfal Glades)'
     de: '**The Everlook Report** bei Argent Officer Garush abgeben @(83.2,68.5|Tirisfal Glades)'
+    fr: '**The Everlook Report** à Argent Officer Garush @(83.2,68.5|Tirisfal Glades)'
   - id: pz011
     k: A
     en: '**Argent Dawn Commission** from Argent Officer Garush'
     it: '**Argent Dawn Commission** dall''Argent Officer Garush'
     de: '**Argent Dawn Commission** von Argent Officer Garush'
+    fr: '**Argent Dawn Commission** auprès d''Argent Officer Garush'
   - id: pz012
     k: T
     en: '**Argent Dawn Commission** to Argent Officer Garush. Wear the commission as a trinket: the Scourge drop Scourgestones for small Argent Dawn quests.'
     it: '**Argent Dawn Commission** all''Argent Officer Garush. Indossa la commissione come trinket: lo Scourge lascia Scourgestone per piccole quest dell''Argent Dawn.'
     de: '**Argent Dawn Commission** bei Argent Officer Garush abgeben. Trag die Commission als Schmuckstück: Die Scourge droppen Scourgestones für kleine Argent Dawn-Quests.'
+    fr: '**Argent Dawn Commission** à Argent Officer Garush. Porte la commission comme bijou : le Scourge lâche des Scourgestones pour les petites quêtes de l''Argent Dawn.'
   - id: pz013
     k: A
     en: '**A Cousin Abroad** from Argent Officer Garush. The cousin waits at the edge of Mount Hyjal, two chapters on: keep it.'
     it: '**A Cousin Abroad** dall''Argent Officer Garush. Il cugino aspetta al margine del Mount Hyjal, tra due capitoli: tienila.'
     de: '**A Cousin Abroad** von Argent Officer Garush. Der Cousin wartet am Rand des Mount Hyjal, zwei Kapitel weiter: Heb sie auf.'
+    fr: '**A Cousin Abroad** auprès d''Argent Officer Garush. Le cousin attend au bord de Mount Hyjal, deux chapitres plus loin : garde-la.'
   - id: pz014
     k: A
     en: '**A Plague Upon Thee** from Mickey Levine @(83.3,72.3|Tirisfal Glades). The termites are in the Plaguewood, later: keep it.'
     it: '**A Plague Upon Thee** da Mickey Levine @(83.3,72.3|Tirisfal Glades). Le termiti sono nella Plaguewood, più avanti: tienila.'
     de: '**A Plague Upon Thee** von Mickey Levine @(83.3,72.3|Tirisfal Glades). Die Termiten sind später im Plaguewood: Heb sie auf.'
+    fr: '**A Plague Upon Thee** auprès de Mickey Levine @(83.3,72.3|Tirisfal Glades). Les termites sont dans le Plaguewood, plus tard : garde-la.'
   - id: pz015
     k: D
     en: '**Scarlet Diversions**: ride south-east to the Scarlet Crusade camp between Felstone Field and Dalson''s Tears. Burn the command tent with the Flame in a Bottle and plant the Scourge Banner @(40.7,52.0). Clear the guards around the tent first.'
     it: '**Scarlet Diversions**: vai a sud-est fino al campo della Scarlet Crusade tra Felstone Field e Dalson''s Tears. Brucia la tenda di comando con la Flame in a Bottle e pianta lo Scourge Banner @(40.7,52.0). Prima elimina le guardie attorno alla tenda.'
     de: '**Scarlet Diversions**: Reite südöstlich zum Lager des Scarlet Crusade zwischen Felstone Field und Dalson''s Tears. Verbrenn das Kommandozelt mit der Flame in a Bottle und pflanz das Scourge Banner auf @(40.7,52.0). Räum zuerst die Wachen um das Zelt.'
+    fr: '**Scarlet Diversions** : va vers le sud-est jusqu''au camp de la Scarlet Crusade entre Felstone Field et Dalson''s Tears. Brûle la tente de commandement avec la Flame in a Bottle et plante la Scourge Banner @(40.7,52.0). Nettoie d''abord les gardes autour de la tente.'
   - id: pz016
     k: A
     en: '**Better Late Than Never** from Janice Felstone''s ghost, upstairs in the farmhouse at the field''s edge @(38.4,54.1)'
     it: '**Better Late Than Never** dal fantasma di Janice Felstone, al piano di sopra della fattoria sul margine del campo @(38.4,54.1)'
     de: '**Better Late Than Never** vom Geist von Janice Felstone, oben im Bauernhaus am Rand des Feldes @(38.4,54.1)'
+    fr: '**Better Late Than Never** auprès du fantôme de Janice Felstone, à l''étage de la ferme au bord du champ @(38.4,54.1)'
   - id: pz017
     k: T
     en: '**Better Late Than Never** at Janice''s Parcel, inside the house @(38.7,55.2)'
     it: '**Better Late Than Never** al Janice''s Parcel, dentro la casa @(38.7,55.2)'
     de: '**Better Late Than Never** an Janice''s Parcel abgeben, im Haus @(38.7,55.2)'
+    fr: '**Better Late Than Never** au Janice''s Parcel, dans la maison @(38.7,55.2)'
   - id: pz018
     k: A
     en: 'the next **Better Late Than Never** from Janice''s Parcel. It goes to the Undercity, at the end of this chapter: keep it.'
     it: 'la successiva **Better Late Than Never** dal Janice''s Parcel. Va a Undercity, alla fine di questo capitolo: tienila.'
     de: 'das nächste **Better Late Than Never** von Janice''s Parcel. Es geht am Ende dieses Kapitels zur Undercity: Heb sie auf.'
+    fr: 'le **Better Late Than Never** suivant avec le Janice''s Parcel. Il va à l''Undercity, à la fin de ce chapitre : garde-le.'
   - id: pz019
     k: G
     en: 'ride back north-west to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'torna a nord-ovest al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite zurück nach Nordwesten zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'retourne vers le nord-ouest jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz020
     k: T
     en: '**Scarlet Diversions** to High Executor Derrington'
     it: '**Scarlet Diversions** a High Executor Derrington'
     de: '**Scarlet Diversions** bei High Executor Derrington abgeben'
+    fr: '**Scarlet Diversions** à High Executor Derrington'
   - id: pz021
     k: A
     en: '**All Along the Watchtowers** and **The Scourge Cauldrons** from High Executor Derrington'
     it: '**All Along the Watchtowers** e **The Scourge Cauldrons** da High Executor Derrington'
     de: '**All Along the Watchtowers** und **The Scourge Cauldrons** von High Executor Derrington'
+    fr: '**All Along the Watchtowers** et **The Scourge Cauldrons** auprès de High Executor Derrington'
   - id: pz022
     k: T
     en: '**The Scourge Cauldrons** to Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     it: '**The Scourge Cauldrons** alla Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     de: '**The Scourge Cauldrons** bei Shadow Priestess Vandis abgeben @(83.0,71.9|Tirisfal Glades)'
+    fr: '**The Scourge Cauldrons** à Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
   - id: pz023
     k: A
     en: '**Target: Felstone Field** from Shadow Priestess Vandis'
     it: '**Target: Felstone Field** dalla Shadow Priestess Vandis'
     de: '**Target: Felstone Field** von Shadow Priestess Vandis'
-- title: {en: 3 · Andorhal and Felstone Field (57), it: 3 · Andorhal e Felstone Field (57), de: '3 · Andorhal und Felstone Field (57)'}
+    fr: '**Target: Felstone Field** auprès de Shadow Priestess Vandis'
+- title: {en: 3 · Andorhal and Felstone Field (57), it: 3 · Andorhal e Felstone Field (57), de: '3 · Andorhal und Felstone Field (57)', fr: '3 · Andorhal et Felstone Field (57)'}
   steps:
   - id: pz024
     k: D
     en: '**All Along the Watchtowers**: use the Beacon Torch at the foot of each of the four watchtowers around the edge of Andorhal, south-east of the Bulwark @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) and @(46.6,71.1). Skeletal Warlords and Flesh Golems (elite, 57) walk the streets, and the Fallen Hero of the Horde (elite, 59) wanders between Andorhal and Northridge: keep to the towers at the edge.'
     it: '**All Along the Watchtowers**: usa la Beacon Torch ai piedi di ognuna delle quattro torri di guardia ai margini di Andorhal, a sud-est del Bulwark @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) e @(46.6,71.1). Per le strade girano Skeletal Warlord e Flesh Golem (elite, 57), e il Fallen Hero of the Horde (elite, 59) vaga tra Andorhal e Northridge: resta alle torri sul margine.'
     de: '**All Along the Watchtowers**: Benutze die Beacon Torch am Fuß jedes der vier Wachtürme am Rand von Andorhal, südöstlich des Bulwark @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) und @(46.6,71.1). Skeletal Warlords und Flesh Golems (Elite, 57) laufen durch die Straßen, und der Fallen Hero of the Horde (Elite, 59) streift zwischen Andorhal und Northridge: Bleib bei den Türmen am Rand.'
+    fr: '**All Along the Watchtowers** : utilise la Beacon Torch au pied de chacune des quatre tours de guet autour du bord d''Andorhal, au sud-est du Bulwark @(40.1,71.6), @(42.3,66.2), @(44.3,63.3) et @(46.6,71.1). Des Skeletal Warlords et Flesh Golems (élites, 57) marchent dans les rues, et le Fallen Hero of the Horde (élite, 59) erre entre Andorhal et Northridge : reste aux tours du bord.'
   - id: pz025
     k: D
     en: '**Target: Felstone Field**: the Felstone Field Cauldron Key from Cauldron Lord Bilemaw (53), among the Jabbering Ghouls (54) at the cauldron west of Andorhal @(37.0,57.3)'
     it: '**Target: Felstone Field**: la Felstone Field Cauldron Key dal Cauldron Lord Bilemaw (53), tra i Jabbering Ghoul (54) al calderone a ovest di Andorhal @(37.0,57.3)'
     de: '**Target: Felstone Field**: der Felstone Field Cauldron Key von Cauldron Lord Bilemaw (53), unter den Jabbering Ghouls (54) am Kessel westlich von Andorhal @(37.0,57.3)'
+    fr: '**Target: Felstone Field** : la Felstone Field Cauldron Key sur Cauldron Lord Bilemaw (53), parmi les Jabbering Ghouls (54) au chaudron à l''ouest d''Andorhal @(37.0,57.3)'
   - id: pz026
     k: T
     en: '**Target: Felstone Field** at the Scourge Cauldron @(37.2,56.8)'
     it: '**Target: Felstone Field** allo Scourge Cauldron @(37.2,56.8)'
     de: '**Target: Felstone Field** am Scourge Cauldron @(37.2,56.8)'
+    fr: '**Target: Felstone Field** au Scourge Cauldron @(37.2,56.8)'
   - id: pz027
     k: A
     en: '**Return to the Bulwark** from the Scourge Cauldron'
     it: '**Return to the Bulwark** dallo Scourge Cauldron'
     de: '**Return to the Bulwark** vom Scourge Cauldron'
+    fr: '**Return to the Bulwark** avec le Scourge Cauldron'
   - id: pz028
     k: G
     en: 'ride back north-west to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'torna a nord-ovest al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite zurück nach Nordwesten zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'retourne vers le nord-ouest jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz029
     k: T
     en: '**Return to the Bulwark** to Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     it: '**Return to the Bulwark** alla Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     de: '**Return to the Bulwark** bei Shadow Priestess Vandis abgeben @(83.0,71.9|Tirisfal Glades)'
+    fr: '**Return to the Bulwark** à Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
   - id: pz030
     k: A
     en: '**Target: Dalson''s Tears** from Shadow Priestess Vandis'
     it: '**Target: Dalson''s Tears** dalla Shadow Priestess Vandis'
     de: '**Target: Dalson''s Tears** von Shadow Priestess Vandis'
+    fr: '**Target: Dalson''s Tears** auprès de Shadow Priestess Vandis'
   - id: pz031
     k: T
     en: '**All Along the Watchtowers** to High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     it: '**All Along the Watchtowers** a High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     de: '**All Along the Watchtowers** bei High Executor Derrington abgeben @(83.1,68.9|Tirisfal Glades)'
+    fr: '**All Along the Watchtowers** à High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
   - id: pz032
     k: A
     en: '**Scholomance** from High Executor Derrington, at 55'
     it: '**Scholomance** da High Executor Derrington, al 55'
     de: '**Scholomance** von High Executor Derrington, mit 55'
+    fr: '**Scholomance** auprès de High Executor Derrington, au niveau 55'
   - id: pz033
     k: T
     en: '**Scholomance** to Apothecary Dithers, beside him @(83.3,69.2|Tirisfal Glades)'
     it: '**Scholomance** all''Apothecary Dithers, accanto a lui @(83.3,69.2|Tirisfal Glades)'
     de: '**Scholomance** bei Apothecary Dithers abgeben, neben ihm @(83.3,69.2|Tirisfal Glades)'
+    fr: '**Scholomance** à Apothecary Dithers, à côté de lui @(83.3,69.2|Tirisfal Glades)'
   - id: pz034
     k: A
     en: '**Skeletal Fragments** from Apothecary Dithers'
     it: '**Skeletal Fragments** dall''Apothecary Dithers'
     de: '**Skeletal Fragments** von Apothecary Dithers'
+    fr: '**Skeletal Fragments** auprès d''Apothecary Dithers'
 - title: '4 · Dalson''s Tears (57)'
   steps:
   - id: pz035
@@ -189,596 +223,714 @@ sections:
     en: '**Mrs. Dalson''s Diary** from the diary in the barn at Dalson''s Tears, east of the Scarlet camp @(47.8,50.7)'
     it: '**Mrs. Dalson''s Diary** dal diario nel fienile di Dalson''s Tears, a est del campo Scarlet @(47.8,50.7)'
     de: '**Mrs. Dalson''s Diary** vom Tagebuch in der Scheune in Dalson''s Tears, östlich des Scarlet-Lagers @(47.8,50.7)'
+    fr: '**Mrs. Dalson''s Diary** avec le journal dans la grange de Dalson''s Tears, à l''est du camp Scarlet @(47.8,50.7)'
   - id: pz036
     k: T
     en: '**Mrs. Dalson''s Diary** at the diary'
     it: '**Mrs. Dalson''s Diary** al diario'
     de: '**Mrs. Dalson''s Diary** am Tagebuch abgeben'
+    fr: '**Mrs. Dalson''s Diary** au journal'
   - id: pz037
     k: D
     en: 'the Dalson Outhouse Key, from the skeleton that wanders around the farm @(47.7,49.9)'
     it: 'la Dalson Outhouse Key, dallo scheletro che gira intorno alla fattoria @(47.7,49.9)'
     de: 'der Dalson Outhouse Key, vom Skelett, das über die Farm wandert @(47.7,49.9)'
+    fr: 'la Dalson Outhouse Key, sur le squelette qui erre autour de la ferme @(47.7,49.9)'
   - id: pz038
     k: A
     en: '**Locked Away** from the Outhouse @(48.1,49.6)'
     it: '**Locked Away** dall''Outhouse @(48.1,49.6)'
     de: '**Locked Away** vom Outhouse @(48.1,49.6)'
+    fr: '**Locked Away** avec l''Outhouse @(48.1,49.6)'
   - id: pz039
     k: T
     en: '**Locked Away** at the Outhouse. Farmer Dalson comes out: kill him for the Dalson Cabinet Key.'
     it: '**Locked Away** all''Outhouse. Esce il Farmer Dalson: uccidilo per la Dalson Cabinet Key.'
     de: '**Locked Away** am Outhouse abgeben. Farmer Dalson kommt heraus: Töte ihn für den Dalson Cabinet Key.'
+    fr: '**Locked Away** à l''Outhouse. Farmer Dalson sort : tue-le pour la Dalson Cabinet Key.'
   - id: pz040
     k: A
     en: 'the next **Locked Away** from the Locked Cabinet, in the farmhouse @(47.4,49.6)'
     it: 'la successiva **Locked Away** dal Locked Cabinet, nella fattoria @(47.4,49.6)'
     de: 'das nächste **Locked Away** vom Locked Cabinet, im Bauernhaus @(47.4,49.6)'
+    fr: 'le **Locked Away** suivant avec le Locked Cabinet, dans la ferme @(47.4,49.6)'
   - id: pz041
     k: T
     en: '**Locked Away** at the Locked Cabinet'
     it: '**Locked Away** al Locked Cabinet'
     de: '**Locked Away** am Locked Cabinet abgeben'
+    fr: '**Locked Away** au Locked Cabinet'
   - id: pz042
     k: D
     en: '**Target: Dalson''s Tears**: the Dalson''s Tears Cauldron Key from the Cauldron Lord south-west of the farmhouse @(46.1,52.5)'
     it: '**Target: Dalson''s Tears**: la Dalson''s Tears Cauldron Key dal Cauldron Lord a sud-ovest della fattoria @(46.1,52.5)'
     de: '**Target: Dalson''s Tears**: der Dalson''s Tears Cauldron Key vom Cauldron Lord südwestlich des Bauernhauses @(46.1,52.5)'
+    fr: '**Target: Dalson''s Tears** : la Dalson''s Tears Cauldron Key sur le Cauldron Lord au sud-ouest de la ferme @(46.1,52.5)'
   - id: pz043
     k: T
     en: '**Target: Dalson''s Tears** at the Scourge Cauldron @(46.2,51.9)'
     it: '**Target: Dalson''s Tears** allo Scourge Cauldron @(46.2,51.9)'
     de: '**Target: Dalson''s Tears** am Scourge Cauldron @(46.2,51.9)'
+    fr: '**Target: Dalson''s Tears** au Scourge Cauldron @(46.2,51.9)'
   - id: pz044
     k: A
     en: '**Return to the Bulwark** from the Scourge Cauldron'
     it: '**Return to the Bulwark** dallo Scourge Cauldron'
     de: '**Return to the Bulwark** vom Scourge Cauldron'
+    fr: '**Return to the Bulwark** avec le Scourge Cauldron'
   - id: pz045
     k: G
     en: 'ride back north-west to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'torna a nord-ovest al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite zurück nach Nordwesten zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'retourne vers le nord-ouest jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz046
     k: T
     en: '**Return to the Bulwark** to Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     it: '**Return to the Bulwark** alla Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     de: '**Return to the Bulwark** bei Shadow Priestess Vandis abgeben @(83.0,71.9|Tirisfal Glades)'
+    fr: '**Return to the Bulwark** à Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
   - id: pz047
     k: A
     en: '**Target: Writhing Haunt** from Shadow Priestess Vandis'
     it: '**Target: Writhing Haunt** dalla Shadow Priestess Vandis'
     de: '**Target: Writhing Haunt** von Shadow Priestess Vandis'
-- title: {en: 5 · The Writhing Haunt, Darrowshire and Chromie (57–58), it: 5 · Writhing Haunt, Darrowshire e Chromie (57–58), de: '5 · Das Writhing Haunt'}
+    fr: '**Target: Writhing Haunt** auprès de Shadow Priestess Vandis'
+- title: {en: 5 · The Writhing Haunt, Darrowshire and Chromie (57–58), it: 5 · Writhing Haunt, Darrowshire e Chromie (57–58), de: '5 · Das Writhing Haunt', fr: '5 · Le Writhing Haunt'}
   steps:
   - id: pz048
     k: G
     en: 'ride south-east past Andorhal to the farm at the Writhing Haunt @(53.7,64.7)'
     it: 'vai a sud-est oltre Andorhal fino alla fattoria del Writhing Haunt @(53.7,64.7)'
     de: 'reite südöstlich an Andorhal vorbei zur Farm am Writhing Haunt @(53.7,64.7)'
+    fr: 'va vers le sud-est, après Andorhal, jusqu''à la ferme au Writhing Haunt @(53.7,64.7)'
   - id: pz049
     k: A
     en: '**The Wildlife Suffers Too** from Mulgris Deepriver @(53.7,64.7)'
     it: '**The Wildlife Suffers Too** da Mulgris Deepriver @(53.7,64.7)'
     de: '**The Wildlife Suffers Too** von Mulgris Deepriver @(53.7,64.7)'
+    fr: '**The Wildlife Suffers Too** auprès de Mulgris Deepriver @(53.7,64.7)'
   - id: pz050
     k: D
     en: '**The Wildlife Suffers Too**: 8 Diseased Wolves around the Writhing Haunt @(50.9,62.5)'
     it: '**The Wildlife Suffers Too**: 8 Diseased Wolf intorno al Writhing Haunt @(50.9,62.5)'
     de: '**The Wildlife Suffers Too**: 8 Diseased Wolves rund um das Writhing Haunt @(50.9,62.5)'
+    fr: '**The Wildlife Suffers Too** : 8 Diseased Wolves autour du Writhing Haunt @(50.9,62.5)'
   - id: pz051
     k: T
     en: '**The Wildlife Suffers Too** to Mulgris Deepriver'
     it: '**The Wildlife Suffers Too** a Mulgris Deepriver'
     de: '**The Wildlife Suffers Too** bei Mulgris Deepriver abgeben'
+    fr: '**The Wildlife Suffers Too** à Mulgris Deepriver'
   - id: pz052
     k: A
     en: 'the next **The Wildlife Suffers Too** from Mulgris Deepriver'
     it: 'la successiva **The Wildlife Suffers Too** da Mulgris Deepriver'
     de: 'das nächste **The Wildlife Suffers Too** von Mulgris Deepriver'
+    fr: 'le **The Wildlife Suffers Too** suivant auprès de Mulgris Deepriver'
   - id: pz053
     k: D
     en: '**The Wildlife Suffers Too**: 8 Diseased Grizzlies (55–56) in the woods east and north of Mulgris @(54.6,51.8) and @(58.3,58.7)'
     it: '**The Wildlife Suffers Too**: 8 Diseased Grizzly (55–56) nei boschi a est e a nord di Mulgris @(54.6,51.8) e @(58.3,58.7)'
     de: '**The Wildlife Suffers Too**: 8 Diseased Grizzlies (55–56) in den Wäldern östlich und nördlich von Mulgris @(54.6,51.8) und @(58.3,58.7)'
+    fr: '**The Wildlife Suffers Too** : 8 Diseased Grizzlies (55–56) dans les bois à l''est et au nord de Mulgris @(54.6,51.8) et @(58.3,58.7)'
   - id: pz054
     k: T
     en: '**The Wildlife Suffers Too** to Mulgris Deepriver @(53.7,64.7)'
     it: '**The Wildlife Suffers Too** a Mulgris Deepriver @(53.7,64.7)'
     de: '**The Wildlife Suffers Too** bei Mulgris Deepriver abgeben @(53.7,64.7)'
+    fr: '**The Wildlife Suffers Too** à Mulgris Deepriver @(53.7,64.7)'
   - id: pz055
     k: A
     en: '**Glyphed Oaken Branch** from Mulgris Deepriver. It goes to Nara Wildmane in Thunder Bluff, at the end of this chapter: keep it.'
     it: '**Glyphed Oaken Branch** da Mulgris Deepriver. Va a Nara Wildmane a Thunder Bluff, alla fine di questo capitolo: tienila.'
     de: '**Glyphed Oaken Branch** von Mulgris Deepriver. Sie geht am Ende dieses Kapitels an Nara Wildmane in Thunder Bluff: Heb sie auf.'
+    fr: '**Glyphed Oaken Branch** auprès de Mulgris Deepriver. Elle va à Nara Wildmane à Thunder Bluff, à la fin de ce chapitre : garde-la.'
   - id: pz056
     k: D
     en: '**Target: Writhing Haunt**: the Writhing Haunt Cauldron Key from the Cauldron Lord at the Writhing Haunt, by Mulgris'' farm @(52.7,66.0)'
     it: '**Target: Writhing Haunt**: la Writhing Haunt Cauldron Key dal Cauldron Lord del Writhing Haunt, accanto alla fattoria di Mulgris @(52.7,66.0)'
     de: '**Target: Writhing Haunt**: der Writhing Haunt Cauldron Key vom Cauldron Lord am Writhing Haunt, bei Mulgris'' Farm @(52.7,66.0)'
+    fr: '**Target: Writhing Haunt** : la Writhing Haunt Cauldron Key sur le Cauldron Lord au Writhing Haunt, près de la ferme de Mulgris @(52.7,66.0)'
   - id: pz057
     k: T
     en: '**Target: Writhing Haunt** at the Scourge Cauldron @(53.0,65.6)'
     it: '**Target: Writhing Haunt** allo Scourge Cauldron @(53.0,65.6)'
     de: '**Target: Writhing Haunt** am Scourge Cauldron @(53.0,65.6)'
+    fr: '**Target: Writhing Haunt** au Scourge Cauldron @(53.0,65.6)'
   - id: pz058
     k: A
     en: '**Return to the Bulwark** from the Scourge Cauldron. Keep it for the end of this section.'
     it: '**Return to the Bulwark** dallo Scourge Cauldron. Tienila per la fine di questa sezione.'
     de: '**Return to the Bulwark** vom Scourge Cauldron. Heb sie für das Ende dieses Abschnitts auf.'
+    fr: '**Return to the Bulwark** avec le Scourge Cauldron. Garde-la pour la fin de cette section.'
   - id: pz059
     k: G
     en: 'ride south to Marlene Redpath''s farmhouse on Sorrow Hill @(49.2,78.6)'
     it: 'vai a sud fino alla fattoria di Marlene Redpath su Sorrow Hill @(49.2,78.6)'
     de: 'reite südlich zu Marlene Redpaths Bauernhaus auf dem Sorrow Hill @(49.2,78.6)'
+    fr: 'va vers le sud jusqu''à la ferme de Marlene Redpath sur Sorrow Hill @(49.2,78.6)'
   - id: pz060
     k: A
     en: '**Little Pamela** from Marlene Redpath, in her farmhouse @(49.2,78.6)'
     it: '**Little Pamela** da Marlene Redpath, nella sua fattoria @(49.2,78.6)'
     de: '**Little Pamela** von Marlene Redpath, in ihrem Bauernhaus @(49.2,78.6)'
+    fr: '**Little Pamela** auprès de Marlene Redpath, dans sa ferme @(49.2,78.6)'
   - id: pz061
     k: G
     en: 'follow the southern road east into the Eastern Plaguelands. The ruins of Darrowshire lie south of the road.'
     it: 'segui la strada sud verso est fino alle Eastern Plaguelands. Le rovine di Darrowshire sono a sud della strada.'
     de: 'folge der südlichen Straße nach Osten in die Eastern Plaguelands. Die Ruinen von Darrowshire liegen südlich der Straße.'
+    fr: 'suis la route sud vers l''est jusque dans les Eastern Plaguelands. Les ruines de Darrowshire sont au sud de la route.'
   - id: pz062
     k: T
     en: '**Little Pamela** to Pamela Redpath''s ghost, by the ruined house at the south end @(31.2,78.0|Eastern Plaguelands)'
     it: '**Little Pamela** al fantasma di Pamela Redpath, vicino alla casa in rovina all''estremità sud @(31.2,78.0|Eastern Plaguelands)'
     de: '**Little Pamela** beim Geist von Pamela Redpath abgeben, am zerstörten Haus am Südende @(31.2,78.0|Eastern Plaguelands)'
+    fr: '**Little Pamela** au fantôme de Pamela Redpath, près de la maison en ruine à l''extrémité sud @(31.2,78.0|Eastern Plaguelands)'
   - id: pz063
     k: A
     en: '**Pamela''s Doll** from Pamela Redpath'
     it: '**Pamela''s Doll** da Pamela Redpath'
     de: '**Pamela''s Doll** von Pamela Redpath'
+    fr: '**Pamela''s Doll** auprès de Pamela Redpath'
   - id: pz064
     k: D
     en: '**Pamela''s Doll**: the doll''s head, left side and right side in the ruined houses of Darrowshire @(33.1,78.2|Eastern Plaguelands); put them together. Picking one up can call out ghosts.'
     it: '**Pamela''s Doll**: la testa, il lato sinistro e il lato destro della bambola nelle case in rovina di Darrowshire @(33.1,78.2|Eastern Plaguelands); poi rimettila insieme. Raccogliere un pezzo può far comparire dei fantasmi.'
     de: '**Pamela''s Doll**: der Kopf, die linke und die rechte Seite der Puppe in den zerstörten Häusern von Darrowshire @(33.1,78.2|Eastern Plaguelands); Setz sie zusammen. Wenn du eines aufhebst, können Geister erscheinen.'
+    fr: '**Pamela''s Doll** : la tête, le côté gauche et le côté droit de la poupée dans les maisons en ruine de Darrowshire @(33.1,78.2|Eastern Plaguelands) ; assemble-les. En ramasser une peut appeler des fantômes.'
   - id: pz065
     k: T
     en: '**Pamela''s Doll** to Pamela Redpath'
     it: '**Pamela''s Doll** a Pamela Redpath'
     de: '**Pamela''s Doll** bei Pamela Redpath abgeben'
+    fr: '**Pamela''s Doll** à Pamela Redpath'
   - id: pz066
     k: A
     en: '**Auntie Marlene** and **Uncle Carlin** from Pamela Redpath. Carlin is at Light''s Hope Chapel, later: keep it.'
     it: '**Auntie Marlene** e **Uncle Carlin** da Pamela Redpath. Carlin è a Light''s Hope Chapel, più avanti: tienila.'
     de: '**Auntie Marlene** und **Uncle Carlin** von Pamela Redpath. Carlin ist später in der Light''s Hope Chapel: Heb sie auf.'
+    fr: '**Auntie Marlene** et **Uncle Carlin** auprès de Pamela Redpath. Carlin est à Light''s Hope Chapel, plus tard : garde-la.'
   - id: pz067
     k: G
     en: 'ride back west along the road to Marlene''s farmhouse'
     it: 'torna a ovest lungo la strada fino alla fattoria di Marlene'
     de: 'reite die Straße zurück nach Westen zu Marlenes Bauernhaus'
+    fr: 'retourne vers l''ouest par la route jusqu''à la ferme de Marlene'
   - id: pz068
     k: T
     en: '**Auntie Marlene** to Marlene Redpath, upstairs @(49.2,78.6)'
     it: '**Auntie Marlene** a Marlene Redpath, al piano di sopra @(49.2,78.6)'
     de: '**Auntie Marlene** bei Marlene Redpath abgeben, oben @(49.2,78.6)'
+    fr: '**Auntie Marlene** à Marlene Redpath, à l''étage @(49.2,78.6)'
   - id: pz069
     k: A
     en: '**A Strange Historian** from Marlene Redpath'
     it: '**A Strange Historian** da Marlene Redpath'
     de: '**A Strange Historian** von Marlene Redpath'
+    fr: '**A Strange Historian** auprès de Marlene Redpath'
   - id: pz070
     k: D
     en: '**A Strange Historian**: Joseph''s Wedding Ring, at Joseph Redpath''s Monument just north of the farmhouse @(49.7,76.8)'
     it: '**A Strange Historian**: il Joseph''s Wedding Ring, al Joseph Redpath''s Monument appena a nord della fattoria @(49.7,76.8)'
     de: '**A Strange Historian**: Joseph''s Wedding Ring, am Joseph Redpath''s Monument gleich nördlich des Bauernhauses @(49.7,76.8)'
+    fr: '**A Strange Historian** : la Joseph''s Wedding Ring, au Joseph Redpath''s Monument juste au nord de la ferme @(49.7,76.8)'
   - id: pz071
     k: G
     en: 'ride north-west to Andorhal'
     it: 'vai a nord-ovest fino ad Andorhal'
     de: 'reite nordwestlich nach Andorhal'
+    fr: 'va vers le nord-ouest jusqu''à Andorhal'
   - id: pz072
     k: T
     en: '**A Strange Historian** to Chromie, upstairs in the ruined inn on the west side of Andorhal @(39.5,66.8)'
     it: '**A Strange Historian** a Chromie, al piano di sopra della locanda in rovina sul lato ovest di Andorhal @(39.5,66.8)'
     de: '**A Strange Historian** bei Chromie abgeben, oben im zerstörten Gasthaus an der Westseite von Andorhal @(39.5,66.8)'
+    fr: '**A Strange Historian** à Chromie, à l''étage de l''auberge en ruine du côté ouest d''Andorhal @(39.5,66.8)'
   - id: pz073
     k: A
     en: '**The Annals of Darrowshire** and **A Matter of Time** from Chromie'
     it: '**The Annals of Darrowshire** e **A Matter of Time** da Chromie'
     de: '**The Annals of Darrowshire** und **A Matter of Time** von Chromie'
+    fr: '**The Annals of Darrowshire** et **A Matter of Time** auprès de Chromie'
   - id: pz074
     k: D
     en: '**The Annals of Darrowshire**: the right one of the musty tomes in Andorhal''s town hall @(43.5,69.8). Skeletal Warlords and Flesh Golems (elite, 57) walk the streets: let them pass.'
     it: '**The Annals of Darrowshire**: il tomo giusto tra quelli ammuffiti nel municipio di Andorhal @(43.5,69.8). Per le strade girano Skeletal Warlord e Flesh Golem (elite, 57): lasciali passare.'
     de: '**The Annals of Darrowshire**: der richtige der Musty Tomes im Rathaus von Andorhal @(43.5,69.8). Skeletal Warlords und Flesh Golems (Elite, 57) laufen durch die Straßen: Lass sie vorbei.'
+    fr: '**The Annals of Darrowshire** : le bon des Musty Tomes dans l''hôtel de ville d''Andorhal @(43.5,69.8). Des Skeletal Warlords et Flesh Golems (élites, 57) marchent dans les rues : laisse-les passer.'
   - id: pz075
     k: D
     en: '**Skeletal Fragments**: 15 Skeletal Fragments from any skeleton in Andorhal @(40.0,67.7)'
     it: '**Skeletal Fragments**: 15 Skeletal Fragment da qualsiasi scheletro di Andorhal @(40.0,67.7)'
     de: '**Skeletal Fragments**: 15 Skeletal Fragments von beliebigen Skeletten in Andorhal @(40.0,67.7)'
+    fr: '**Skeletal Fragments** : 15 Skeletal Fragments sur n''importe quel squelette d''Andorhal @(40.0,67.7)'
   - id: pz076
     k: D
     en: '**A Matter of Time**: use the Temporal Displacer by each grain silo on the north side of town and kill 15 Temporal Parasites (55–57) @(46.8,62.6). One silo at a time, away from the elites.'
     it: '**A Matter of Time**: usa il Temporal Displacer vicino a ogni silo del grano sul lato nord della città e uccidi 15 Temporal Parasite (55–57) @(46.8,62.6). Un silo alla volta, lontano dagli elite.'
     de: '**A Matter of Time**: Benutze den Temporal Displacer an jedem Getreidesilo an der Nordseite der Stadt und töte 15 Temporal Parasites (55–57) @(46.8,62.6). Ein Silo nach dem anderen, weg von den Elites.'
+    fr: '**A Matter of Time** : utilise le Temporal Displacer à côté de chaque silo à grain du côté nord de la ville et tue 15 Temporal Parasites (55–57) @(46.8,62.6). Un silo à la fois, loin des élites.'
   - id: pz077
     k: T
     en: '**A Matter of Time** to Chromie @(39.5,66.8)'
     it: '**A Matter of Time** a Chromie @(39.5,66.8)'
     de: '**A Matter of Time** bei Chromie abgeben @(39.5,66.8)'
+    fr: '**A Matter of Time** à Chromie @(39.5,66.8)'
   - id: pz078
     k: A
     en: '**Counting Out Time** from Chromie'
     it: '**Counting Out Time** da Chromie'
     de: '**Counting Out Time** von Chromie'
+    fr: '**Counting Out Time** auprès de Chromie'
   - id: pz079
     k: D
     en: '**Counting Out Time**: 5 watches from the small lockboxes in the rubble all over Andorhal @(40.4,67.6). Ghouls and skeletons stand next to most of them.'
     it: '**Counting Out Time**: 5 orologi dai piccoli forzieri tra le macerie di Andorhal @(40.4,67.6). Accanto a quasi tutti ci sono ghoul e scheletri.'
     de: '**Counting Out Time**: 5 Taschenuhren aus den kleinen Schließkisten im Schutt überall in Andorhal @(40.4,67.6). Neben den meisten stehen Ghule und Skelette.'
+    fr: '**Counting Out Time** : 5 montres dans les petits coffres dans les décombres partout dans Andorhal @(40.4,67.6). Des goules et des squelettes se tiennent à côté de la plupart.'
   - id: pz080
     k: T
     en: '**Counting Out Time** and **The Annals of Darrowshire** to Chromie'
     it: '**Counting Out Time** e **The Annals of Darrowshire** a Chromie'
     de: '**Counting Out Time** und **The Annals of Darrowshire** bei Chromie abgeben'
+    fr: '**Counting Out Time** et **The Annals of Darrowshire** à Chromie'
   - id: pz081
     k: A
     en: '**Brother Carlin** from Chromie. Carlin is at Light''s Hope Chapel: keep it.'
     it: '**Brother Carlin** da Chromie. Carlin è a Light''s Hope Chapel: tienila.'
     de: '**Brother Carlin** von Chromie. Carlin ist in der Light''s Hope Chapel: Heb sie auf.'
+    fr: '**Brother Carlin** auprès de Chromie. Carlin est à Light''s Hope Chapel : garde-la.'
   - id: pz082
     k: G
     en: 'ride back north-west to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'torna a nord-ovest al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite zurück nach Nordwesten zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'retourne vers le nord-ouest jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz083
     k: T
     en: '**Return to the Bulwark** to Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     it: '**Return to the Bulwark** alla Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     de: '**Return to the Bulwark** bei Shadow Priestess Vandis abgeben @(83.0,71.9|Tirisfal Glades)'
+    fr: '**Return to the Bulwark** à Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
   - id: pz084
     k: A
     en: '**Target: Gahrron''s Withering** from Shadow Priestess Vandis'
     it: '**Target: Gahrron''s Withering** dalla Shadow Priestess Vandis'
     de: '**Target: Gahrron''s Withering** von Shadow Priestess Vandis'
+    fr: '**Target: Gahrron''s Withering** auprès de Shadow Priestess Vandis'
   - id: pz085
     k: T
     en: '**Skeletal Fragments** to Apothecary Dithers @(83.3,69.2|Tirisfal Glades)'
     it: '**Skeletal Fragments** all''Apothecary Dithers @(83.3,69.2|Tirisfal Glades)'
     de: '**Skeletal Fragments** bei Apothecary Dithers abgeben @(83.3,69.2|Tirisfal Glades)'
+    fr: '**Skeletal Fragments** à Apothecary Dithers @(83.3,69.2|Tirisfal Glades)'
   - k: N
     en: 'Dithers'' next task goes to Gadgetzan: skip it. If you collected 20 Minion''s Scourgestones or 10 Invader''s Scourgestones, Argent Officer Garush takes them now (550 XP each).'
     it: 'Il compito successivo di Dithers va a Gadgetzan: saltalo. Se hai raccolto 20 Minion''s Scourgestone o 10 Invader''s Scourgestone, l''Argent Officer Garush li prende adesso (550 XP ciascuna).'
     de: 'Dithers'' nächste Aufgabe geht nach Gadgetzan: Überspring sie. Wenn du 20 Minion''s Scourgestones oder 10 Invader''s Scourgestones gesammelt hast, nimmt Argent Officer Garush sie jetzt an (je 550 XP).'
-- title: {en: '6 · Northridge and Gahrron''s Withering (58)', it: '6 · Northridge e Gahrron''s Withering (58)', de: '6 · Northridge und Gahrron''s Withering (58)'}
+    fr: 'La tâche suivante de Dithers va à Gadgetzan : ignore-la. Si tu as récupéré 20 Minion''s Scourgestones ou 10 Invader''s Scourgestones, Argent Officer Garush les prend maintenant (550 XP chacune).'
+- title: {en: '6 · Northridge and Gahrron''s Withering (58)', it: '6 · Northridge e Gahrron''s Withering (58)', de: '6 · Northridge und Gahrron''s Withering (58)', fr: '6 · Northridge et Gahrron''s Withering (58)'}
   steps:
   - id: pz086
     k: G
     en: 'ride east to the Northridge lumber mill @(51.9,28.1)'
     it: 'vai a est fino alla segheria di Northridge @(51.9,28.1)'
     de: 'reite östlich zum Sägewerk von Northridge @(51.9,28.1)'
+    fr: 'va vers l''est jusqu''à la scierie de Northridge @(51.9,28.1)'
   - id: pz087
     k: A
     en: '**Unfinished Business** from Kirsta Deepshadow, who hides at the camp''s edge @(51.9,28.1)'
     it: '**Unfinished Business** da Kirsta Deepshadow, nascosta al margine del campo @(51.9,28.1)'
     de: '**Unfinished Business** von Kirsta Deepshadow, die sich am Rand des Lagers versteckt @(51.9,28.1)'
+    fr: '**Unfinished Business** auprès de Kirsta Deepshadow, qui se cache au bord du camp @(51.9,28.1)'
   - id: pz088
     k: D
     en: '**Unfinished Business**: 2 each of the Scarlet Medics, Hunters, Knights and Mages around the lumber camp and the road toward Hearthglen @(51.4,43.5)'
     it: '**Unfinished Business**: 2 ciascuno di Scarlet Medic, Hunter, Knight e Mage intorno al campo della segheria e sulla strada verso Hearthglen @(51.4,43.5)'
     de: '**Unfinished Business**: je 2 Scarlet Medics, Hunters, Knights und Mages rund um das Holzfällerlager und die Straße Richtung Hearthglen @(51.4,43.5)'
+    fr: '**Unfinished Business** : 2 de chaque parmi les Scarlet Medics, Hunters, Knights et Mages autour du camp de bûcherons et de la route vers Hearthglen @(51.4,43.5)'
   - id: pz089
     k: T
     en: '**Unfinished Business** to Kirsta Deepshadow'
     it: '**Unfinished Business** a Kirsta Deepshadow'
     de: '**Unfinished Business** bei Kirsta Deepshadow abgeben'
+    fr: '**Unfinished Business** à Kirsta Deepshadow'
   - id: pz090
     k: A
     en: 'the next **Unfinished Business** from Kirsta Deepshadow'
     it: 'la successiva **Unfinished Business** da Kirsta Deepshadow'
     de: 'das nächste **Unfinished Business** von Kirsta Deepshadow'
+    fr: 'le **Unfinished Business** suivant auprès de Kirsta Deepshadow'
   - id: pz091
     k: D
     en: '**Unfinished Business**: Huntsman Radley (56), who walks the Northridge camp east of Kirsta @(57.8,36.1), and Cavalier Durgen (57), at the tower on Hearthglen''s southern approach @(55.2,23.6). Clear the guards at the tower''s base and the one that circles it first.'
     it: '**Unfinished Business**: Huntsman Radley (56), che gira per il campo di Northridge a est di Kirsta @(57.8,36.1), e Cavalier Durgen (57), alla torre sull''accesso sud di Hearthglen @(55.2,23.6). Prima abbatti le guardie ai piedi della torre e quella che le gira intorno.'
     de: '**Unfinished Business**: Huntsman Radley (56), der durch das Lager von Northridge östlich von Kirsta läuft @(57.8,36.1), und Cavalier Durgen (57), am Turm auf Hearthglens südlicher Zufahrt @(55.2,23.6). Räum zuerst die Wachen am Fuß des Turms und die, die ihn umkreist.'
+    fr: '**Unfinished Business** : Huntsman Radley (56), qui marche dans le camp de Northridge à l''est de Kirsta @(57.8,36.1), et Cavalier Durgen (57), à la tour sur l''approche sud de Hearthglen @(55.2,23.6). Nettoie d''abord les gardes au pied de la tour et celui qui la contourne.'
   - id: pz092
     k: T
     en: '**Unfinished Business** to Kirsta Deepshadow @(51.9,28.1)'
     it: '**Unfinished Business** a Kirsta Deepshadow @(51.9,28.1)'
     de: '**Unfinished Business** bei Kirsta Deepshadow abgeben @(51.9,28.1)'
+    fr: '**Unfinished Business** à Kirsta Deepshadow @(51.9,28.1)'
   - id: pz093
     k: A
     en: 'the last **Unfinished Business** from Kirsta Deepshadow'
     it: 'l''ultima **Unfinished Business** da Kirsta Deepshadow'
     de: 'das letzte **Unfinished Business** von Kirsta Deepshadow'
+    fr: 'le dernier **Unfinished Business** auprès de Kirsta Deepshadow'
   - id: pz094
     k: D
     en: '**Unfinished Business**: climb the hill west of Hearthglen and look down on the town @(45.8,18.3). Sentinels at the gate see stealth, and an elite patrols nearby.'
     it: '**Unfinished Business**: sali sulla collina a ovest di Hearthglen e guarda giù sulla città @(45.8,18.3). Le sentinelle alla porta vedono lo stealth, e un elite fa la ronda lì vicino.'
     de: '**Unfinished Business**: Klettere auf den Hügel westlich von Hearthglen und blick auf die Stadt hinunter @(45.8,18.3). Sentinels am Tor sehen Tarnung, und eine Elite patrouilliert in der Nähe.'
+    fr: '**Unfinished Business** : monte sur la colline à l''ouest de Hearthglen et regarde la ville d''en haut @(45.8,18.3). Les sentinelles à la porte voient la furtivité, et un élite patrouille près de là.'
   - id: pz095
     k: T
     en: '**Unfinished Business** to Kirsta Deepshadow'
     it: '**Unfinished Business** a Kirsta Deepshadow'
     de: '**Unfinished Business** bei Kirsta Deepshadow abgeben'
+    fr: '**Unfinished Business** à Kirsta Deepshadow'
   - id: pz096
     k: G
     en: 'ride east to the border river: Tirion Fordring lives in a small hut on the bank @(5.2,35.6|Eastern Plaguelands)'
     it: 'vai a est fino al fiume di confine: Tirion Fordring vive in una piccola capanna sulla riva @(5.2,35.6|Eastern Plaguelands)'
     de: 'reite östlich zum Grenzfluss: Tirion Fordring lebt in einer kleinen Hütte am Ufer @(5.2,35.6|Eastern Plaguelands)'
+    fr: 'va vers l''est jusqu''à la rivière frontière : Tirion Fordring vit dans une petite hutte sur la berge @(5.2,35.6|Eastern Plaguelands)'
   - id: pz097
     k: A
     en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** from Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
     it: '**Demon Dogs**, **Blood Tinged Skies** e **Carrion Grubbage** da Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
     de: '**Demon Dogs**, **Blood Tinged Skies** und **Carrion Grubbage** von Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
+    fr: '**Demon Dogs**, **Blood Tinged Skies** et **Carrion Grubbage** auprès de Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
   - id: pz098
     k: D
     en: '**Target: Gahrron''s Withering**: ride south from Tirion''s hut to Gahrron''s Withering. Cauldron Lord Soulwrath (58) guards the cauldron and carries the key @(62.2,59.1): clear the ghouls first and pull him alone.'
     it: '**Target: Gahrron''s Withering**: dalla capanna di Tirion vai a sud fino a Gahrron''s Withering. Il Cauldron Lord Soulwrath (58) sorveglia il calderone e ha la chiave @(62.2,59.1): abbatti prima i ghoul e tiralo da solo.'
     de: '**Target: Gahrron''s Withering**: Reite von Tirions Hütte südlich nach Gahrron''s Withering. Cauldron Lord Soulwrath (58) bewacht den Kessel und trägt den Schlüssel @(62.2,59.1): Räum zuerst die Ghule und zieh ihn allein.'
+    fr: '**Target: Gahrron''s Withering** : va vers le sud depuis la hutte de Tirion jusqu''à Gahrron''s Withering. Cauldron Lord Soulwrath (58) garde le chaudron et porte la clé @(62.2,59.1) : nettoie d''abord les goules et pull-le seul.'
   - id: pz099
     k: T
     en: '**Target: Gahrron''s Withering** at the Scourge Cauldron @(62.5,58.5)'
     it: '**Target: Gahrron''s Withering** allo Scourge Cauldron @(62.5,58.5)'
     de: '**Target: Gahrron''s Withering** am Scourge Cauldron @(62.5,58.5)'
+    fr: '**Target: Gahrron''s Withering** au Scourge Cauldron @(62.5,58.5)'
   - id: pz100
     k: A
     en: '**Return to the Bulwark** from the Scourge Cauldron. Keep it for the end of the chapter.'
     it: '**Return to the Bulwark** dallo Scourge Cauldron. Tienila per la fine del capitolo.'
     de: '**Return to the Bulwark** vom Scourge Cauldron. Heb sie für das Ende des Kapitels auf.'
-- title: {en: 7 · The Eastern Plaguelands (58), it: 7 · Le Eastern Plaguelands (58), de: '7 · Die Eastern Plaguelands (58)'}
+    fr: '**Return to the Bulwark** avec le Scourge Cauldron. Garde-la pour la fin du chapitre.'
+- title: {en: 7 · The Eastern Plaguelands (58), it: 7 · Le Eastern Plaguelands (58), de: '7 · Die Eastern Plaguelands (58)', fr: '7 · Les Eastern Plaguelands (58)'}
   steps:
   - id: pz101
     k: G
     en: 'ride east along the southern road into the Eastern Plaguelands, to Nathanos Blightcaller at the Marris Stead, the farm north of the road @(22.2,63.5|Eastern Plaguelands)'
     it: 'vai a est lungo la strada sud nelle Eastern Plaguelands, fino a Nathanos Blightcaller al Marris Stead, la fattoria a nord della strada @(22.2,63.5|Eastern Plaguelands)'
     de: 'reite die südliche Straße nach Osten in die Eastern Plaguelands, zu Nathanos Blightcaller am Marris Stead, der Farm nördlich der Straße @(22.2,63.5|Eastern Plaguelands)'
+    fr: 'va vers l''est par la route sud dans les Eastern Plaguelands, jusqu''à Nathanos Blightcaller au Marris Stead, la ferme au nord de la route @(22.2,63.5|Eastern Plaguelands)'
   - id: pz102
     k: T
     en: '**The Champion of the Banshee Queen** to Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
     it: '**The Champion of the Banshee Queen** a Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
     de: '**The Champion of the Banshee Queen** bei Nathanos Blightcaller abgeben @(22.2,63.5|Eastern Plaguelands)'
+    fr: '**The Champion of the Banshee Queen** à Nathanos Blightcaller @(22.2,63.5|Eastern Plaguelands)'
   - id: pz103
     k: A
     en: '**Un-Life''s Little Annoyances** and **The Ranger Lord''s Behest** from Nathanos Blightcaller'
     it: '**Un-Life''s Little Annoyances** e **The Ranger Lord''s Behest** da Nathanos Blightcaller'
     de: '**Un-Life''s Little Annoyances** und **The Ranger Lord''s Behest** von Nathanos Blightcaller'
+    fr: '**Un-Life''s Little Annoyances** et **The Ranger Lord''s Behest** auprès de Nathanos Blightcaller'
   - k: N
     en: 'Nathanos also offers To Kill With Purpose: a timed run through Corin''s Crossing, among Scourge of 57–60. Skip it: the Stratholme prep guide takes it, on the way to Ramstein.'
     it: 'Nathanos offre anche To Kill With Purpose: una corsa a tempo dentro Corin''s Crossing, tra Scourge di livello 57–60. Saltala: la prende la guida di preparazione di Stratholme, per arrivare a Ramstein.'
     de: 'Nathanos bietet auch To Kill With Purpose an: einen Zeitlauf durch Corin''s Crossing, unter Scourge von 57–60. Überspring ihn: Der Stratholme-Vorbereitungsguide nimmt sie, auf dem Weg nach Ramstein.'
+    fr: 'Nathanos propose aussi To Kill With Purpose : une course chronométrée à travers Corin''s Crossing, parmi des Scourge de niveau 57–60. Ignore-la : le guide de préparation de Stratholme la prend, sur la route de Ramstein.'
   - id: pz104
     k: D
     en: '**Blood Tinged Skies**: 30 Plaguebats along the southern road as you ride east @(14.9,55.9|Eastern Plaguelands). Gargantuan Plaguebats (60) fly among them near the western border.'
     it: '**Blood Tinged Skies**: 30 Plaguebat lungo la strada sud mentre vai verso est @(14.9,55.9|Eastern Plaguelands). Vicino al confine ovest tra loro volano i Gargantuan Plaguebat (60).'
     de: '**Blood Tinged Skies**: 30 Plaguebats an der südlichen Straße, während du nach Osten reitest @(14.9,55.9|Eastern Plaguelands). Gargantuan Plaguebats (60) fliegen unter ihnen nahe der Westgrenze.'
+    fr: '**Blood Tinged Skies** : 30 Plaguebats le long de la route sud en allant vers l''est @(14.9,55.9|Eastern Plaguelands). Des Gargantuan Plaguebats (60) volent parmi eux près de la frontière ouest.'
   - id: pz105
     k: D
     en: '**Demon Dogs**: 20 Plaguehound Runts by the same road @(28.6,63.6|Eastern Plaguelands); the Plaguehounds and Frenzied Plaguehounds come later'
     it: '**Demon Dogs**: 20 Plaguehound Runt lungo la stessa strada @(28.6,63.6|Eastern Plaguelands); Plaguehound e Frenzied Plaguehound vengono dopo'
     de: '**Demon Dogs**: 20 Plaguehound Runts an derselben Straße @(28.6,63.6|Eastern Plaguelands); die Plaguehounds und Frenzied Plaguehounds kommen später'
+    fr: '**Demon Dogs** : 20 Plaguehound Runts près de la même route @(28.6,63.6|Eastern Plaguelands) ; les Plaguehounds et Frenzied Plaguehounds viennent plus tard'
   - id: pz106
     k: G
     en: 'ride east along the southern road to Light''s Hope Chapel @(71.7,50.0|Eastern Plaguelands)'
     it: 'vai a est lungo la strada sud fino a Light''s Hope Chapel @(71.7,50.0|Eastern Plaguelands)'
     de: 'reite die südliche Straße nach Osten zur Light''s Hope Chapel @(71.7,50.0|Eastern Plaguelands)'
+    fr: 'va vers l''est par la route sud jusqu''à Light''s Hope Chapel @(71.7,50.0|Eastern Plaguelands)'
   - id: pz107
     k: D
     en: 'learn the Light''s Hope Chapel flight path from Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)'
     it: 'impara il flight path di Light''s Hope Chapel da Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)'
     de: 'lern den Flugpunkt Light''s Hope Chapel bei Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)'
+    fr: 'apprends le point de vol de Light''s Hope Chapel auprès de Khaelyn Steelwing @(71.8,49.6|Eastern Plaguelands)'
   - id: pz108
     k: T
     en: '**Uncle Carlin** and **Brother Carlin** to Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
     it: '**Uncle Carlin** e **Brother Carlin** a Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
     de: '**Uncle Carlin** und **Brother Carlin** bei Carlin Redpath abgeben @(71.7,50.0|Eastern Plaguelands)'
+    fr: '**Uncle Carlin** et **Brother Carlin** à Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
   - id: pz109
     k: A
     en: '**Villains of Darrowshire** from Carlin Redpath'
     it: '**Villains of Darrowshire** da Carlin Redpath'
     de: '**Villains of Darrowshire** von Carlin Redpath'
+    fr: '**Villains of Darrowshire** auprès de Carlin Redpath'
   - k: N
     en: 'Carlin''s next task, at Corin''s Crossing, is among Scourge of 57–60: skip it.'
     it: 'Il compito successivo di Carlin, a Corin''s Crossing, è tra Scourge di 57–60: saltalo.'
     de: 'Carlins nächste Aufgabe, an Corin''s Crossing, liegt unter Scourge von 57–60: Überspring sie.'
+    fr: 'La tâche suivante de Carlin, à Corin''s Crossing, est parmi des Scourge de niveau 57–60 : ignore-la.'
   - id: pz110
     k: T
     en: '**Duke Nicholas Zverenhoff** to Duke Nicholas Zverenhoff, beside him @(71.6,50.1|Eastern Plaguelands)'
     it: '**Duke Nicholas Zverenhoff** al Duke Nicholas Zverenhoff, accanto a lui @(71.6,50.1|Eastern Plaguelands)'
     de: '**Duke Nicholas Zverenhoff** bei Duke Nicholas Zverenhoff abgeben, neben ihm @(71.6,50.1|Eastern Plaguelands)'
+    fr: '**Duke Nicholas Zverenhoff** à Duke Nicholas Zverenhoff, à côté de lui @(71.6,50.1|Eastern Plaguelands)'
   - id: pz111
     k: A
     en: '**The Restless Souls** from Caretaker Alen, by the graves south of the chapel @(69.9,53.7|Eastern Plaguelands). Egan is in Terrordale, at the end of this ride: keep it.'
     it: '**The Restless Souls** dal Caretaker Alen, vicino alle tombe a sud della cappella @(69.9,53.7|Eastern Plaguelands). Egan è a Terrordale, alla fine di questo giro: tienila.'
     de: '**The Restless Souls** von Caretaker Alen, bei den Gräbern südlich der Kapelle @(69.9,53.7|Eastern Plaguelands). Egan ist in Terrordale, am Ende dieses Ritts: Heb sie auf.'
+    fr: '**The Restless Souls** auprès de Caretaker Alen, près des tombes au sud de la chapelle @(69.9,53.7|Eastern Plaguelands). Egan est à Terrordale, à la fin de cette route : garde-la.'
   - id: pz112
     k: D
     en: '**Villains of Darrowshire**: the Shattered Sword of Marduk in the Infectis Scar @(46.8,55.5|Eastern Plaguelands) and the Skull of Horgus, underwater in Blackwood Lake to the north @(44.3,41.2|Eastern Plaguelands)'
     it: '**Villains of Darrowshire**: la Shattered Sword of Marduk nell''Infectis Scar @(46.8,55.5|Eastern Plaguelands) e lo Skull of Horgus, sott''acqua nel Blackwood Lake più a nord @(44.3,41.2|Eastern Plaguelands)'
     de: '**Villains of Darrowshire**: das Shattered Sword of Marduk in der Infectis Scar @(46.8,55.5|Eastern Plaguelands) und der Skull of Horgus, unter Wasser im Blackwood Lake im Norden @(44.3,41.2|Eastern Plaguelands)'
+    fr: '**Villains of Darrowshire** : la Shattered Sword of Marduk dans l''Infectis Scar @(46.8,55.5|Eastern Plaguelands) et le Skull of Horgus, sous l''eau dans Blackwood Lake au nord @(44.3,41.2|Eastern Plaguelands)'
   - id: pz113
     k: D
     en: '**Un-Life''s Little Annoyances**: 20 Noxious Plaguebats (54–56) over the plains around the scar and the lake @(50.0,50.0|Eastern Plaguelands)'
     it: '**Un-Life''s Little Annoyances**: 20 Noxious Plaguebat (54–56) sopra le pianure attorno alla fenditura e al lago @(50.0,50.0|Eastern Plaguelands)'
     de: '**Un-Life''s Little Annoyances**: 20 Noxious Plaguebats (54–56) über den Ebenen rund um die Scar und den See @(50.0,50.0|Eastern Plaguelands)'
+    fr: '**Un-Life''s Little Annoyances** : 20 Noxious Plaguebats (54–56) au-dessus des plaines autour de la cicatrice et du lac @(50.0,50.0|Eastern Plaguelands)'
   - id: pz114
     k: D
     en: '**Demon Dogs**: 5 Plaguehounds on the plains between the scar and the lake @(46.2,48.2|Eastern Plaguelands)'
     it: '**Demon Dogs**: 5 Plaguehound nelle pianure tra la cicatrice e il lago @(46.2,48.2|Eastern Plaguelands)'
     de: '**Demon Dogs**: 5 Plaguehounds auf den Ebenen zwischen der Scar und dem See @(46.2,48.2|Eastern Plaguelands)'
+    fr: '**Demon Dogs** : 5 Plaguehounds dans les plaines entre la cicatrice et le lac @(46.2,48.2|Eastern Plaguelands)'
   - id: pz115
     k: D
     en: '**Carrion Grubbage**: 15 Slabs of Carrion Worm Meat from the carrion worms of the plains @(48.3,47.4|Eastern Plaguelands)'
     it: '**Carrion Grubbage**: 15 Slab of Carrion Worm Meat dai carrion worm delle pianure @(48.3,47.4|Eastern Plaguelands)'
     de: '**Carrion Grubbage**: 15 Slabs of Carrion Worm Meat von den Carrion Worms der Ebenen @(48.3,47.4|Eastern Plaguelands)'
+    fr: '**Carrion Grubbage** : 15 Slabs of Carrion Worm Meat sur les carrion worms des plaines @(48.3,47.4|Eastern Plaguelands)'
   - id: pz116
     k: T
     en: '**Villains of Darrowshire** to Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
     it: '**Villains of Darrowshire** a Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
     de: '**Villains of Darrowshire** bei Carlin Redpath abgeben @(71.7,50.0|Eastern Plaguelands)'
+    fr: '**Villains of Darrowshire** à Carlin Redpath @(71.7,50.0|Eastern Plaguelands)'
   - id: pz117
     k: D
     en: '**The Ranger Lord''s Behest**: 8 Pathstriders (57–58), 8 Woodsmen (58–59) and 8 Rangers (59–60), the ghosts around Quel''Lithien Lodge on the edge of the Plaguewood @(45.0,15.0|Eastern Plaguelands), and the Quel''Thalas Registry inside the lodge @(45.3,12.7|Eastern Plaguelands). Pull them one at a time.'
     it: '**The Ranger Lord''s Behest**: 8 Pathstrider (57–58), 8 Woodsman (58–59) e 8 Ranger (59–60), i fantasmi attorno alla Quel''Lithien Lodge sul margine della Plaguewood @(45.0,15.0|Eastern Plaguelands), e il Quel''Thalas Registry dentro la loggia @(45.3,12.7|Eastern Plaguelands). Tirali uno alla volta.'
     de: '**The Ranger Lord''s Behest**: 8 Pathstriders (57–58), 8 Woodsmen (58–59) und 8 Rangers (59–60), die Geister rund um die Quel''Lithien Lodge am Rand des Plaguewood @(45.0,15.0|Eastern Plaguelands), und das Quel''Thalas Registry in der Lodge @(45.3,12.7|Eastern Plaguelands). Zieh sie einzeln.'
+    fr: '**The Ranger Lord''s Behest** : 8 Pathstriders (57–58), 8 Woodsmen (58–59) et 8 Rangers (59–60), les fantômes autour du Quel''Lithien Lodge en bordure du Plaguewood @(45.0,15.0|Eastern Plaguelands), et le Quel''Thalas Registry dans le pavillon @(45.3,12.7|Eastern Plaguelands). Pull-les un par un.'
   - id: pz118
     k: D
     en: '**A Plague Upon Thee**: 100 Plagueland Termites, collected with Mickey''s jar at the termite mounds of the Plaguewood @(40.4,21.5|Eastern Plaguelands)'
     it: '**A Plague Upon Thee**: 100 Plagueland Termite, raccolte con il vaso di Mickey ai termitai della Plaguewood @(40.4,21.5|Eastern Plaguelands)'
     de: '**A Plague Upon Thee**: 100 Plagueland Termites, gesammelt mit Mickeys Glas an den Termitenhügeln im Plaguewood @(40.4,21.5|Eastern Plaguelands)'
+    fr: '**A Plague Upon Thee** : 100 Plagueland Termites, récoltées avec le bocal de Mickey aux termitières du Plaguewood @(40.4,21.5|Eastern Plaguelands)'
   - id: pz119
     k: D
     en: '**Un-Life''s Little Annoyances**: 10 Monstrous Plaguebats (56–58) over the Plaguewood @(40.0,30.0|Eastern Plaguelands) and Terrordale @(20.0,30.0|Eastern Plaguelands)'
     it: '**Un-Life''s Little Annoyances**: 10 Monstrous Plaguebat (56–58) sopra la Plaguewood @(40.0,30.0|Eastern Plaguelands) e Terrordale @(20.0,30.0|Eastern Plaguelands)'
     de: '**Un-Life''s Little Annoyances**: 10 Monstrous Plaguebats (56–58) über dem Plaguewood @(40.0,30.0|Eastern Plaguelands) und Terrordale @(20.0,30.0|Eastern Plaguelands)'
+    fr: '**Un-Life''s Little Annoyances** : 10 Monstrous Plaguebats (56–58) au-dessus du Plaguewood @(40.0,30.0|Eastern Plaguelands) et de Terrordale @(20.0,30.0|Eastern Plaguelands)'
   - id: pz120
     k: D
     en: '**Demon Dogs**: 5 Frenzied Plaguehounds (57–58) in the Plaguewood @(42.6,29.6|Eastern Plaguelands). Pull one at a time.'
     it: '**Demon Dogs**: 5 Frenzied Plaguehound (57–58) nella Plaguewood @(42.6,29.6|Eastern Plaguelands). Uno alla volta.'
     de: '**Demon Dogs**: 5 Frenzied Plaguehounds (57–58) im Plaguewood @(42.6,29.6|Eastern Plaguelands). Zieh einen nach dem anderen.'
+    fr: '**Demon Dogs** : 5 Frenzied Plaguehounds (57–58) dans le Plaguewood @(42.6,29.6|Eastern Plaguelands). Pull-en un à la fois.'
   - id: pz121
     k: A
     en: '**Augustus'' Receipt Book** from Augustus the Touched, in his ruined hut in Terrordale @(11.4,26.4|Eastern Plaguelands). A Nerubian Overseer (elite, 60) walks Terrordale: wait for him to pass.'
     it: '**Augustus'' Receipt Book** da Augustus the Touched, nella sua capanna in rovina a Terrordale @(11.4,26.4|Eastern Plaguelands). Un Nerubian Overseer (elite, 60) gira per Terrordale: aspetta che passi.'
     de: '**Augustus'' Receipt Book** von Augustus the Touched, in seiner zerstörten Hütte in Terrordale @(11.4,26.4|Eastern Plaguelands). Ein Nerubian Overseer (Elite, 60) läuft durch Terrordale: Warte, bis er vorbeigeht.'
+    fr: '**Augustus'' Receipt Book** auprès d''Augustus the Touched, dans sa hutte en ruine à Terrordale @(11.4,26.4|Eastern Plaguelands). Un Nerubian Overseer (élite, 60) marche dans Terrordale : attends qu''il passe.'
   - id: pz122
     k: T
     en: '**The Restless Souls** to Egan, by Augustus'' hut @(11.4,26.6|Eastern Plaguelands)'
     it: '**The Restless Souls** a Egan, vicino alla capanna di Augustus @(11.4,26.6|Eastern Plaguelands)'
     de: '**The Restless Souls** bei Egan abgeben, an Augustus'' Hütte @(11.4,26.6|Eastern Plaguelands)'
+    fr: '**The Restless Souls** à Egan, près de la hutte d''Augustus @(11.4,26.6|Eastern Plaguelands)'
   - id: pz123
     k: D
     en: '**Augustus'' Receipt Book**: the book upstairs in the ruined inn nearby @(14.1,24.3|Eastern Plaguelands)'
     it: '**Augustus'' Receipt Book**: il libro al piano di sopra della locanda in rovina lì vicino @(14.1,24.3|Eastern Plaguelands)'
     de: '**Augustus'' Receipt Book**: das Buch oben im zerstörten Gasthaus in der Nähe @(14.1,24.3|Eastern Plaguelands)'
+    fr: '**Augustus'' Receipt Book** : le livre à l''étage de l''auberge en ruine toute proche @(14.1,24.3|Eastern Plaguelands)'
   - id: pz124
     k: T
     en: '**Augustus'' Receipt Book** to Augustus the Touched'
     it: '**Augustus'' Receipt Book** ad Augustus the Touched'
     de: '**Augustus'' Receipt Book** bei Augustus the Touched abgeben'
+    fr: '**Augustus'' Receipt Book** à Augustus the Touched'
   - id: pz125
     k: G
     en: 'cross the river west to Tirion''s hut. The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
     it: 'attraversa il fiume verso ovest fino alla capanna di Tirion. La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
     de: 'überquere den Fluss nach Westen zu Tirions Hütte. Der Terrorweb Tunnel ist der kurze Weg, mit Crypt Fiends und Horrors (53–58) dicht beieinander drinnen: Zieh sie einzeln, oder reite außen herum.'
+    fr: 'traverse la rivière vers l''ouest jusqu''à la hutte de Tirion. Le Terrorweb Tunnel est le chemin court, avec des Crypt Fiends et Horrors (53–58) très proches à l''intérieur : pull-les un par un, ou contourne.'
   - id: pz126
     k: T
     en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
     it: '**Demon Dogs**, **Blood Tinged Skies** e **Carrion Grubbage** a Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
     de: '**Demon Dogs**, **Blood Tinged Skies** und **Carrion Grubbage** bei Tirion Fordring abgeben @(5.2,35.6|Eastern Plaguelands)'
+    fr: '**Demon Dogs**, **Blood Tinged Skies** et **Carrion Grubbage** à Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
   - id: pz127
     k: A
     en: '**Redemption** from Tirion Fordring'
     it: '**Redemption** da Tirion Fordring'
     de: '**Redemption** von Tirion Fordring'
+    fr: '**Redemption** auprès de Tirion Fordring'
   - id: pz128
     k: D
     en: '**Redemption**: listen to his story'
     it: '**Redemption**: ascolta la sua storia'
     de: '**Redemption**: Hör dir seine Geschichte an'
+    fr: '**Redemption** : écoute son histoire'
   - id: pz129
     k: T
     en: '**Redemption** to Tirion Fordring'
     it: '**Redemption** a Tirion Fordring'
     de: '**Redemption** bei Tirion Fordring abgeben'
+    fr: '**Redemption** à Tirion Fordring'
   - k: N
     en: 'Tirion then offers Of Forgotten Memories: an elite in the Undercroft, with a group only.'
     it: 'Tirion poi offre Of Forgotten Memories: un elite nell''Undercroft, solo in gruppo.'
     de: 'Tirion bietet dann Of Forgotten Memories an: eine Elite im Undercroft, nur mit einer Gruppe.'
-- title: {en: 8 · Nathanos and the Bulwark (58), it: 8 · Nathanos e il Bulwark (58), de: '8 · Nathanos und das Bulwark (58)'}
+    fr: 'Tirion propose ensuite Of Forgotten Memories : un élite dans l''Undercroft, avec un groupe seulement.'
+- title: {en: 8 · Nathanos and the Bulwark (58), it: 8 · Nathanos e il Bulwark (58), de: '8 · Nathanos und das Bulwark (58)', fr: '8 · Nathanos et le Bulwark (58)'}
   steps:
   - id: pz130
     k: G
     en: 'ride south from Tirion''s hut to the Marris Stead @(22.2,63.5|Eastern Plaguelands)'
     it: 'vai a sud dalla capanna di Tirion fino al Marris Stead @(22.2,63.5|Eastern Plaguelands)'
     de: 'reite südlich von Tirions Hütte zum Marris Stead @(22.2,63.5|Eastern Plaguelands)'
+    fr: 'va vers le sud depuis la hutte de Tirion jusqu''au Marris Stead @(22.2,63.5|Eastern Plaguelands)'
   - id: pz131
     k: T
     en: '**Un-Life''s Little Annoyances** and **The Ranger Lord''s Behest** to Nathanos Blightcaller'
     it: '**Un-Life''s Little Annoyances** e **The Ranger Lord''s Behest** a Nathanos Blightcaller'
     de: '**Un-Life''s Little Annoyances** und **The Ranger Lord''s Behest** bei Nathanos Blightcaller abgeben'
+    fr: '**Un-Life''s Little Annoyances** et **The Ranger Lord''s Behest** à Nathanos Blightcaller'
   - id: pz132
     k: G
     en: 'ride west along the southern road through the Western Plaguelands, then north to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'vai a ovest lungo la strada sud attraverso le Western Plaguelands, poi a nord fino al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite die südliche Straße nach Westen durch die Western Plaguelands, dann nördlich zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'va vers l''ouest par la route sud à travers les Western Plaguelands, puis vers le nord jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz133
     k: T
     en: '**Return to the Bulwark** to Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     it: '**Return to the Bulwark** alla Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
     de: '**Return to the Bulwark** bei Shadow Priestess Vandis abgeben @(83.0,71.9|Tirisfal Glades)'
+    fr: '**Return to the Bulwark** à Shadow Priestess Vandis @(83.0,71.9|Tirisfal Glades)'
   - id: pz134
     k: A
     en: '**Mission Accomplished!** from High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     it: '**Mission Accomplished!** da High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
     de: '**Mission Accomplished!** von High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
+    fr: '**Mission Accomplished!** auprès de High Executor Derrington @(83.1,68.9|Tirisfal Glades)'
   - id: pz135
     k: T
     en: '**Mission Accomplished!** to High Executor Derrington'
     it: '**Mission Accomplished!** a High Executor Derrington'
     de: '**Mission Accomplished!** bei High Executor Derrington abgeben'
+    fr: '**Mission Accomplished!** à High Executor Derrington'
   - id: pz136
     k: T
     en: '**A Plague Upon Thee** to Mickey Levine @(83.3,72.3|Tirisfal Glades)'
     it: '**A Plague Upon Thee** a Mickey Levine @(83.3,72.3|Tirisfal Glades)'
     de: '**A Plague Upon Thee** bei Mickey Levine abgeben @(83.3,72.3|Tirisfal Glades)'
+    fr: '**A Plague Upon Thee** à Mickey Levine @(83.3,72.3|Tirisfal Glades)'
   - id: pz137
     k: A
     en: 'the next **A Plague Upon Thee** from Mickey Levine'
     it: 'la successiva **A Plague Upon Thee** da Mickey Levine'
     de: 'das nächste **A Plague Upon Thee** von Mickey Levine'
+    fr: 'le **A Plague Upon Thee** suivant auprès de Mickey Levine'
   - id: pz138
     k: D
     en: '**A Plague Upon Thee**: ride east and set the Barrel of Plagueland Termites down in the middle of the Northridge lumber mill @(48.3,32.0)'
     it: '**A Plague Upon Thee**: vai a est e posa il Barrel of Plagueland Termites al centro della segheria di Northridge @(48.3,32.0)'
     de: '**A Plague Upon Thee**: Reite östlich und stell das Barrel of Plagueland Termites mitten im Sägewerk von Northridge ab @(48.3,32.0)'
+    fr: '**A Plague Upon Thee** : va vers l''est et pose le Barrel of Plagueland Termites au milieu de la scierie de Northridge @(48.3,32.0)'
   - id: pz139
     k: T
     en: '**A Plague Upon Thee** at the Termite Barrel'
     it: '**A Plague Upon Thee** al Termite Barrel'
     de: '**A Plague Upon Thee** am Termite Barrel'
+    fr: '**A Plague Upon Thee** au Termite Barrel'
   - id: pz140
     k: A
     en: 'the last **A Plague Upon Thee** from the Termite Barrel'
     it: 'l''ultima **A Plague Upon Thee** dal Termite Barrel'
     de: 'das letzte **A Plague Upon Thee** vom Termite Barrel'
+    fr: 'le dernier **A Plague Upon Thee** avec le Termite Barrel'
   - id: pz141
     k: G
     en: 'ride back north-west to the Bulwark @(83.1,68.9|Tirisfal Glades)'
     it: 'torna a nord-ovest al Bulwark @(83.1,68.9|Tirisfal Glades)'
     de: 'reite zurück nach Nordwesten zum Bulwark @(83.1,68.9|Tirisfal Glades)'
+    fr: 'retourne vers le nord-ouest jusqu''au Bulwark @(83.1,68.9|Tirisfal Glades)'
   - id: pz142
     k: T
     en: '**A Plague Upon Thee** to Mickey Levine @(83.3,72.3|Tirisfal Glades)'
     it: '**A Plague Upon Thee** a Mickey Levine @(83.3,72.3|Tirisfal Glades)'
     de: '**A Plague Upon Thee** bei Mickey Levine abgeben @(83.3,72.3|Tirisfal Glades)'
-- title: {en: 9 · The Undercity, Orgrimmar and Thunder Bluff (58), it: 9 · Undercity, Orgrimmar e Thunder Bluff (58), de: '9 · Die Undercity'}
+    fr: '**A Plague Upon Thee** à Mickey Levine @(83.3,72.3|Tirisfal Glades)'
+- title: {en: 9 · The Undercity, Orgrimmar and Thunder Bluff (58), it: 9 · Undercity, Orgrimmar e Thunder Bluff (58), de: '9 · Die Undercity', fr: '9 · L''Undercity'}
   steps:
   - id: pz143
     k: G
     en: 'ride west along the road back to the Undercity'
     it: 'torna a ovest lungo la strada fino a Undercity'
     de: 'reite die Straße nach Westen zurück zur Undercity'
+    fr: 'va vers l''ouest par la route pour retourner à l''Undercity'
   - id: pz144
     k: T
     en: '**Better Late Than Never** to Royal Overseer Bauhaus, in the Trade Quarter @(69.8,43.2|Undercity)'
     it: '**Better Late Than Never** al Royal Overseer Bauhaus, nel Trade Quarter @(69.8,43.2|Undercity)'
     de: '**Better Late Than Never** bei Royal Overseer Bauhaus abgeben, im Trade Quarter @(69.8,43.2|Undercity)'
+    fr: '**Better Late Than Never** à Royal Overseer Bauhaus, dans le Trade Quarter @(69.8,43.2|Undercity)'
   - id: pz145
     k: A
     en: '**The Jeremiah Blues** from Royal Overseer Bauhaus'
     it: '**The Jeremiah Blues** dal Royal Overseer Bauhaus'
     de: '**The Jeremiah Blues** von Royal Overseer Bauhaus'
+    fr: '**The Jeremiah Blues** auprès de Royal Overseer Bauhaus'
   - id: pz146
     k: T
     en: '**The Jeremiah Blues** to Jeremiah Payson, nearby @(67.6,44.2|Undercity)'
     it: '**The Jeremiah Blues** a Jeremiah Payson, lì vicino @(67.6,44.2|Undercity)'
     de: '**The Jeremiah Blues** bei Jeremiah Payson abgeben, in der Nähe @(67.6,44.2|Undercity)'
+    fr: '**The Jeremiah Blues** à Jeremiah Payson, tout près @(67.6,44.2|Undercity)'
   - k: N
     en: 'Jeremiah''s charm goes back to Janice in the Western Plaguelands: skip it.'
     it: 'Il portafortuna di Jeremiah torna da Janice nelle Western Plaguelands: saltalo.'
     de: 'Jeremiahs Anhänger geht zurück an Janice in den Western Plaguelands: Überspring ihn.'
+    fr: 'Le charme de Jeremiah retourne à Janice dans les Western Plaguelands : ignore-le.'
   - id: pz147
     k: G
     en: 'up to the zeppelin tower in Tirisfal @(60.7,58.9|Tirisfal Glades) and take the zeppelin to Orgrimmar'
     it: 'sali alla torre degli zeppelin di Tirisfal @(60.7,58.9|Tirisfal Glades) e prendi lo zeppelin per Orgrimmar'
     de: 'hinauf zum Zeppelinturm in Tirisfal @(60.7,58.9|Tirisfal Glades) und nimm den Zeppelin nach Orgrimmar'
+    fr: 'monte à la tour des zeppelins de Tirisfal @(60.7,58.9|Tirisfal Glades) et prends le zeppelin pour Orgrimmar'
   - id: pz148
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -786,32 +938,38 @@ sections:
     en: 'your level 58 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 58 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 58 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 58 auprès de ton maître de classe à Orgrimmar'
   - id: pz149
     k: G
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: pz150
     k: T
     en: '**The New Frontier** to Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff)'
     it: '**The New Frontier** all''Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff)'
     de: '**The New Frontier** bei Arch Druid Hamuul Runetotem abgeben, auf Elder Rise @(78.6,28.6|Thunder Bluff)'
+    fr: '**The New Frontier** à Arch Druid Hamuul Runetotem, sur Elder Rise @(78.6,28.6|Thunder Bluff)'
   - id: pz151
     k: A
     en: '**Rabine Saturna** from Arch Druid Hamuul Runetotem. Rabine is in Moonglade, where *Mount Hyjal* takes you: keep it. Her next quest opens Layo Starstrike''s chain in Silithus.'
     it: '**Rabine Saturna** dall''Arch Druid Hamuul Runetotem. Rabine è a Moonglade, dove ti porta *Mount Hyjal*: tienila. La sua missione successiva apre la catena di Layo Starstrike a Silithus.'
     de: '**Rabine Saturna** von Arch Druid Hamuul Runetotem. Rabine ist in Moonglade, wohin dich *Mount Hyjal* führt: Heb sie auf. Ihre nächste Quest öffnet Layo Starstrikes Questreihe in Silithus.'
+    fr: '**Rabine Saturna** auprès d''Arch Druid Hamuul Runetotem. Rabine est à Moonglade, où *Mount Hyjal* t''emmène : garde-la. Sa quête suivante ouvre la chaîne de Layo Starstrike à Silithus.'
   - id: pz152
     k: T
     en: '**Glyphed Oaken Branch** and **Guarding Secrets** to Nara Wildmane, beside him @(75.6,31.6|Thunder Bluff)'
     it: '**Glyphed Oaken Branch** e **Guarding Secrets** a Nara Wildmane, accanto a lui @(75.6,31.6|Thunder Bluff)'
     de: '**Glyphed Oaken Branch** und **Guarding Secrets** bei Nara Wildmane abgeben, neben ihm @(75.6,31.6|Thunder Bluff)'
+    fr: '**Glyphed Oaken Branch** et **Guarding Secrets** à Nara Wildmane, à côté de lui @(75.6,31.6|Thunder Bluff)'
   - id: pz153
     k: TR
     race: [tauren]
     en: 'your level 58 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 58 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 58 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 58 auprès de ton maître de classe à Thunder Bluff'
   - id: pz155
     k: TR
     class: [druid]
@@ -819,6 +977,7 @@ sections:
     en: 'your level 58 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 58 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 58 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 58 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: pz156
     k: TR
     class: [paladin]
@@ -826,12 +985,15 @@ sections:
     en: 'your level 58 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 58 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     de: 'deine Zauber von Level 58 bei Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    fr: 'tes sorts de niveau 58 auprès d''Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: pz154
     k: H
     en: 'hearth to Everlook'
     it: 'torna a Everlook con la pietra del ritorno'
     de: 'Ruhestein nach Everlook'
+    fr: 'utilise ta pierre de foyer pour Everlook'
   - k: N
     en: 'Next: Mount Hyjal, from Everlook (chapter *Mount Hyjal I · Tainted Foothills*).'
     it: 'Prossima tappa: Mount Hyjal, da Everlook (capitolo *Mount Hyjal I · Tainted Foothills*).'
     de: 'Weiter: Mount Hyjal, ab Everlook (Kapitel *Mount Hyjal I · Tainted Foothills*).'
+    fr: 'Ensuite : Mount Hyjal, depuis Everlook (chapitre *Mount Hyjal I · Tainted Foothills*).'

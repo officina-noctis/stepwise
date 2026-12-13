@@ -45,7 +45,7 @@ without it the addon uses the game's own waypoint.
 | `/sw size small \| medium \| large` | Size of the guide window |
 | `/sw minimap` | Show or hide the minimap button |
 | `/sw next \| prev`, `/sw goto <chapter>` | Change chapter |
-| `/sw lang en \| it \| de \| auto` | Language of the guide (auto: the game client's) |
+| `/sw lang en \| it \| de \| fr \| auto` | Language of the guide (auto: the game client's) |
 | `/sw font 90 \| 100 \| 115 \| 130` | Text size of the guide windows |
 | `/sw overview [page]` | Overview: talents, training, gear, racials, tips (the book button) |
 | `/sw talent [on \| off]` | Where this level's talent point goes; on/off for the level-up message |

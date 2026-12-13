@@ -6,7 +6,7 @@ zone: Un'Goro Crater
 levels: 58–60
 faction: horde
 sections:
-- title: {en: 1 · The Undercity and Mulgore (55+), it: 1 · Undercity e Mulgore (55+), de: '1 · Die Undercity und Mulgore (55+)'}
+- title: {en: 1 · The Undercity and Mulgore (55+), it: 1 · Undercity e Mulgore (55+), de: '1 · Die Undercity und Mulgore (55+)', fr: '1 · L''Undercity et Mulgore (55+)'}
   steps:
   - id: ysh001
     k: A
@@ -14,31 +14,36 @@ sections:
     en: '**Essence of Seeping Slimes** from Chemist Fuely, in the Apothecarium @(47.5,73.4|Undercity)'
     it: '**Essence of Seeping Slimes** dal Chemist Fuely, nell''Apothecarium @(47.5,73.4|Undercity)'
     de: '**Essence of Seeping Slimes** von Chemist Fuely, im Apothecarium @(47.5,73.4|Undercity)'
+    fr: '**Essence of Seeping Slimes** auprès de Chemist Fuely, dans l''Apothecarium @(47.5,73.4|Undercity)'
   - id: ysh002
     k: A
     loc: out
     en: '**The Dark Crystal** from Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**The Dark Crystal** dal Master Apothecary Faranell @(48.8,69.3|Undercity)'
     de: '**The Dark Crystal** von Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    fr: '**The Dark Crystal** auprès de Master Apothecary Faranell @(48.8,69.3|Undercity)'
   - id: ysh003
     k: G
     loc: out
     en: take the zeppelin to Orgrimmar and fly to Thunder Bluff
     it: prendi lo zeppelin per Orgrimmar e vola a Thunder Bluff
     de: 'nimm den Zeppelin nach Orgrimmar und flieg nach Thunder Bluff'
+    fr: 'prends le zeppelin jusqu''à Orgrimmar et vole jusqu''à Thunder Bluff'
   - id: ysh004
     k: A
     loc: out
     en: '**Crystalline Elements** from Mayena Earthseeker, on the Skywatcher Plateau just north of Thunder Bluff @(35.0,22.1|Mulgore)'
     it: '**Crystalline Elements** da Mayena Earthseeker, sullo Skywatcher Plateau appena a nord di Thunder Bluff @(35.0,22.1|Mulgore)'
     de: '**Crystalline Elements** von Mayena Earthseeker, auf dem Skywatcher Plateau nördlich von Thunder Bluff @(35.0,22.1|Mulgore)'
+    fr: '**Crystalline Elements** auprès de Mayena Earthseeker, sur le Skywatcher Plateau, juste au nord de Thunder Bluff @(35.0,22.1|Mulgore)'
   - id: ysh005
     k: G
     loc: out
     en: back to Thunder Bluff and fly to Marshal's Refuge, in Un'Goro Crater
     it: torna a Thunder Bluff e vola a Marshal's Refuge, nell'Un'Goro Crater
     de: 'zurück nach Thunder Bluff und flieg zum Marshal''s Refuge im Un''Goro Crater'
-- title: {en: 2 · Un'Goro Crater, it: 2 · Un'Goro Crater, de: '2 · Un''Goro Crater'}
+    fr: 'retourne à Thunder Bluff et vole jusqu''à Marshal''s Refuge, à Un''Goro Crater'
+- title: {en: 2 · Un'Goro Crater, it: 2 · Un'Goro Crater, de: '2 · Un''Goro Crater', fr: '2 · Un''Goro Crater'}
   steps:
   - id: ysh006
     k: D
@@ -46,13 +51,15 @@ sections:
     en: 'gather your share of the 60 Power Crystals from the crystal clusters of the crater: red, blue, green and yellow'
     it: 'raccogli la tua parte dei 60 Power Crystal dai gruppi di cristalli del cratere: rossi, blu, verdi e gialli'
     de: 'sammle deinen Anteil der 60 Power Crystals aus den Kristallclustern des Kraters: rot, blau, grün und gelb'
+    fr: 'récupère ta part des 60 Power Crystals sur les amas de cristaux du cratère : rouges, bleus, verts et jaunes'
   - id: ysh007
     k: G
     loc: out
     en: the portal is on the hill above Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
     it: il portale è sulla collina sopra il Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
     de: 'das Portal liegt auf dem Hügel über dem Marshal''s Refuge @(48.1,6.1|Un''Goro Crater)'
-- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
+    fr: 'le portail est sur la colline au-dessus de Marshal''s Refuge @(48.1,6.1|Un''Goro Crater)'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: ysh008
     k: D
@@ -60,23 +67,27 @@ sections:
     en: '**Essence of Seeping Slimes**: 8 Seeping Slime Essence from the Seeping Slimes around the tar pits in the south'
     it: '**Essence of Seeping Slimes**: 8 Seeping Slime Essence dai Seeping Slime intorno ai pozzi di catrame a sud'
     de: '**Essence of Seeping Slimes**: 8 Seeping Slime Essence von den Seeping Slimes bei den Teergruben im Süden'
+    fr: '**Essence of Seeping Slimes** : 8 Seeping Slime Essence sur les Seeping Slimes autour des fosses de goudron au sud'
   - id: ysh009
     k: D
     loc: in
     en: '**The Dark Crystal**: the colorless Drained Crystal Fragment, beside the Achromatic Crystal in the southern tar pit'
     it: '**The Dark Crystal**: il Drained Crystal Fragment incolore, accanto all''Achromatic Crystal nel pozzo di catrame a sud'
     de: '**The Dark Crystal**: das farblose Drained Crystal Fragment, neben dem Achromatic Crystal in der südlichen Teergrube'
+    fr: '**The Dark Crystal** : le Drained Crystal Fragment incolore, à côté de the Achromatic Crystal dans la fosse de goudron sud'
   - id: ysh010
     k: D
     loc: in
     en: '**Crystalline Elements**: a Moist, a Charged, a Noxious and a Fiery Crystal, one from each spot where you put in the Power Crystals of that color, after you kill the raptor they call'
     it: '**Crystalline Elements**: un Moist, un Charged, un Noxious e un Fiery Crystal, uno da ogni punto dove inserisci i Power Crystal di quel colore, dopo aver ucciso il raptor che chiamano'
     de: '**Crystalline Elements**: je ein Moist, Charged, Noxious und Fiery Crystal, eines an jeder Stelle, an der du die Power Crystals der jeweiligen Farbe einsetzt, nachdem du den Raptor getötet hast, den sie rufen'
+    fr: '**Crystalline Elements** : un Moist, un Charged, un Noxious et un Fiery Crystal, un à chaque endroit où tu places les Power Crystals de cette couleur, après avoir tué le raptor qu''ils appellent'
   - k: N
     en: 'To leave you don''t have to walk back: jump off the edge of the terrace and the game moves you outside.'
     it: 'Per uscire non serve tornare a piedi: salta giù dal bordo della terrazza e il gioco ti porta fuori.'
     de: 'Zum Verlassen musst du nicht zurücklaufen: Spring vom Rand der Terrasse und das Spiel bringt dich nach draußen.'
-- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
+    fr: 'Pour sortir, pas besoin de revenir à pied : saute du bord de la terrasse et le jeu te téléporte dehors.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run', fr: '4 · Après le donjon'}
   steps:
   - id: ysh011
     k: T
@@ -84,15 +95,18 @@ sections:
     en: '**Crystalline Elements** to Mayena Earthseeker, on your next visit to Thunder Bluff @(35.0,22.1|Mulgore)'
     it: '**Crystalline Elements** a Mayena Earthseeker, alla prossima visita a Thunder Bluff @(35.0,22.1|Mulgore)'
     de: '**Crystalline Elements** bei Mayena Earthseeker abgeben, bei deinem nächsten Besuch in Thunder Bluff @(35.0,22.1|Mulgore)'
+    fr: '**Crystalline Elements** à Mayena Earthseeker, à ta prochaine visite à Thunder Bluff @(35.0,22.1|Mulgore)'
   - id: ysh012
     k: T
     loc: out
     en: '**Essence of Seeping Slimes** to Chemist Fuely, on your next visit to the Undercity @(47.5,73.4|Undercity)'
     it: '**Essence of Seeping Slimes** al Chemist Fuely, alla prossima visita a Undercity @(47.5,73.4|Undercity)'
     de: '**Essence of Seeping Slimes** bei Chemist Fuely abgeben, bei deinem nächsten Besuch in der Undercity @(47.5,73.4|Undercity)'
+    fr: '**Essence of Seeping Slimes** à Chemist Fuely, à ta prochaine visite à l''Undercity @(47.5,73.4|Undercity)'
   - id: ysh013
     k: T
     loc: out
     en: '**The Dark Crystal** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
     it: '**The Dark Crystal** al Master Apothecary Faranell @(48.8,69.3|Undercity)'
     de: '**The Dark Crystal** bei Master Apothecary Faranell abgeben @(48.8,69.3|Undercity)'
+    fr: '**The Dark Crystal** à Master Apothecary Faranell @(48.8,69.3|Undercity)'

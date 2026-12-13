@@ -6,7 +6,7 @@ zone: The Riverglades
 levels: 40–42
 provisional: true
 sections:
-- title: {en: 1 · Training and the road to Tanaris (40), it: 1 · Addestramento e la strada per Tanaris (40), de: '1 · Training und der Weg nach Tanaris (40)'}
+- title: {en: 1 · Training and the road to Tanaris (40), it: 1 · Addestramento e la strada per Tanaris (40), de: '1 · Training und der Weg nach Tanaris (40)', fr: '1 · Entraînement et la route vers Tanaris (40)'}
   steps:
   - id: rh001
     k: G
@@ -14,6 +14,7 @@ sections:
     en: 'fly to Orgrimmar from Bragok @(63.1,37.2|The Barrens)'
     it: 'vola a Orgrimmar da Bragok @(63.1,37.2|The Barrens)'
     de: 'flieg mit Bragok nach Orgrimmar @(63.1,37.2|The Barrens)'
+    fr: 'vole jusqu''à Orgrimmar auprès de Bragok @(63.1,37.2|The Barrens)'
   - id: rh002
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -21,6 +22,7 @@ sections:
     en: 'your level 40 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 40 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 40 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 40 auprès de ton maître de classe à Orgrimmar'
   - id: rh096
     k: G
     class: [druid]
@@ -28,6 +30,7 @@ sections:
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: rh003
     k: G
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock, paladin]
@@ -35,6 +38,7 @@ sections:
     en: 'fly to Camp Taurajo from Doras @(45.1,63.9|Orgrimmar), then ride west along the road into Mulgore and north to Thunder Bluff, up the lift'
     it: 'vola a Camp Taurajo da Doras @(45.1,63.9|Orgrimmar), poi cavalca a ovest lungo la strada fino a Mulgore e a nord fino a Thunder Bluff, su con l''ascensore'
     de: 'flieg mit Doras nach Camp Taurajo @(45.1,63.9|Orgrimmar), dann reite westlich die Straße nach Mulgore und nördlich nach Thunder Bluff, den Lift hoch'
+    fr: 'vole jusqu''à Camp Taurajo auprès de Doras @(45.1,63.9|Orgrimmar), puis va vers l''ouest par la route dans Mulgore et vers le nord jusqu''à Thunder Bluff, en montant par l''ascenseur'
   - id: rh095
     k: D
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock, paladin]
@@ -42,6 +46,7 @@ sections:
     en: 'learn the Thunder Bluff flight path from Tal, by the wind riders on the central rise @(47.0,49.8|Thunder Bluff). You fly here again later.'
     it: 'impara il flight path di Thunder Bluff da Tal, presso i wind rider sull''altura centrale @(47.0,49.8|Thunder Bluff). Ci volerai di nuovo più avanti.'
     de: 'lern den Flugpunkt Thunder Bluff bei Tal, bei den Windreitern auf der zentralen Anhöhe @(47.0,49.8|Thunder Bluff). Du fliegst später wieder von hier.'
+    fr: 'apprends le point de vol de Thunder Bluff auprès de Tal, près des wind riders sur la hauteur centrale @(47.0,49.8|Thunder Bluff). Tu voles ici de nouveau plus tard.'
   - id: rh097
     k: TR
     class: [druid]
@@ -49,6 +54,7 @@ sections:
     en: 'your level 40 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 40 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 40 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 40 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: rh098
     k: TR
     class: [paladin]
@@ -56,78 +62,93 @@ sections:
     en: 'your level 40 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 40 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     de: 'deine Zauber von Level 40 bei Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    fr: 'tes sorts de niveau 40 auprès d''Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: rh004
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Bragok @(63.1,37.2|The Barrens)'
     it: 'vola a Thunder Bluff da Bragok @(63.1,37.2|The Barrens)'
     de: 'flieg mit Bragok nach Thunder Bluff @(63.1,37.2|The Barrens)'
+    fr: 'vole jusqu''à Thunder Bluff auprès de Bragok @(63.1,37.2|The Barrens)'
   - id: rh005
     k: TR
     race: [tauren]
     en: 'your level 40 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 40 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 40 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 40 auprès de ton maître de classe à Thunder Bluff'
   - id: rh006
     k: T
     en: '**The Black Shield** to Mosarn @(54.0,80.8|Thunder Bluff)'
     it: '**The Black Shield** a Mosarn @(54.0,80.8|Thunder Bluff)'
     de: '**The Black Shield** bei Mosarn abgeben @(54.0,80.8|Thunder Bluff)'
+    fr: '**The Black Shield** à Mosarn @(54.0,80.8|Thunder Bluff)'
   - id: rh007
     k: D
     en: 'only if you plan to run Krol''dok Stronghold at 45: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Thunder Bluff. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them.'
     it: 'solo se pensi di fare Krol''dok Stronghold al 45: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Thunder Bluff. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende.'
     de: 'nur wenn du mit 45 Krol''dok Stronghold laufen willst: Kauf 4 Thick Leather und 12 Iron Bar im Auktionshaus von Thunder Bluff. Sie sind für Key Ingredients (3.300 XP, plus 3.300 für die Quest davor), und kein Händler in den Riverglades verkauft sie.'
+    fr: 'seulement si tu comptes faire Krol''dok Stronghold au niveau 45 : achète 4 Thick Leather et 12 Iron Bar à l''hôtel des ventes de Thunder Bluff. Ils servent pour Key Ingredients (3 300 XP, plus 3 300 pour la quête d''avant), et aucun vendeur des Riverglades ne les vend.'
   - id: rh092
     k: D
     en: 'buy 10 Heavy Weightstones at the Auction House too: Hamur in Bolder''ok wants them for Step Two: More Rock (2,450 XP), and only blacksmiths make them. Look also for 10 Briny Seafood Stew, for Jasper''s Not My Circus in Powderfuse Port.'
     it: 'compra anche 10 Heavy Weightstone alla Auction House: Hamur a Bolder''ok le vuole per Step Two: More Rock (2.450 XP), e le creano solo i fabbri. Cerca anche 10 Briny Seafood Stew, per Not My Circus di Jasper a Powderfuse Port.'
     de: 'kauf auch 10 Heavy Weightstones im Auktionshaus: Hamur in Bolder''ok will sie für Step Two: More Rock (2.450 XP), und nur Schmiede stellen sie her. Such auch 10 Briny Seafood Stew, für Jasper''s Not My Circus in Powderfuse Port.'
+    fr: 'achète aussi 10 Heavy Weightstones à l''hôtel des ventes : Hamur à Bolder''ok les veut pour Step Two: More Rock (2 450 XP), et seuls les forgerons les fabriquent. Cherche aussi 10 Briny Seafood Stew, pour Jasper''s Not My Circus à Powderfuse Port.'
   - id: rh008
     k: G
     en: 'fly to Freewind Post from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'vola a Freewind Post da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal nach Freewind Post @(47.0,49.8|Thunder Bluff)'
+    fr: 'vole jusqu''à Freewind Post avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: rh009
     k: G
     en: 'east from Freewind Post down into the Shimmering Flats, then south along the road into Tanaris, to Gadgetzan'
     it: 'a est da Freewind Post giù nelle Shimmering Flats, poi a sud lungo la strada fino a Tanaris, a Gadgetzan'
     de: 'östlich von Freewind Post hinunter in die Shimmering Flats, dann südlich die Straße nach Tanaris, nach Gadgetzan'
+    fr: 'va vers l''est depuis Freewind Post, descends dans les Shimmering Flats, puis vers le sud par la route dans Tanaris, jusqu''à Gadgetzan'
   - id: rh010
     k: D
     en: 'learn the Gadgetzan flight path from Bulkrek Ragefist @(51.6,25.4|Tanaris)'
     it: 'impara il flight path di Gadgetzan da Bulkrek Ragefist @(51.6,25.4|Tanaris)'
     de: 'lern den Flugpunkt Gadgetzan bei Bulkrek Ragefist @(51.6,25.4|Tanaris)'
+    fr: 'apprends le point de vol de Gadgetzan auprès de Bulkrek Ragefist @(51.6,25.4|Tanaris)'
   - id: rh011
     k: G
     en: 'ride north-east to Steamwheedle Port and take the boat to Powderfuse Port, from the dock by Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
     it: 'cavalca a nord-est fino a Steamwheedle Port e prendi la barca per Powderfuse Port, dal molo vicino a Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
     de: 'reite nordöstlich nach Steamwheedle Port und nimm das Boot nach Powderfuse Port, vom Dock bei Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
-- title: {en: 2 · Powderfuse Port and the road west (40), it: 2 · Powderfuse Port e la strada verso ovest (40), de: '2 · Powderfuse Port und der Weg nach Westen (40)'}
+    fr: 'va vers le nord-est jusqu''à Steamwheedle Port et prends le bateau pour Powderfuse Port, depuis le quai près de Wharfmaster Steamfizzle @(67.6,23.2|Tanaris)'
+- title: {en: 2 · Powderfuse Port and the road west (40), it: 2 · Powderfuse Port e la strada verso ovest (40), de: '2 · Powderfuse Port und der Weg nach Westen (40)', fr: '2 · Powderfuse Port et la route vers l''ouest (40)'}
   steps:
   - k: N
     en: 'Gul''gash, a rare elite (49), walks the coast around the port: keep an eye out for him.'
     it: 'Gul''gash, un élite raro (49), gira sulla costa attorno al porto: tienilo d''occhio.'
     de: 'Gul''gash, ein seltener Elite (49), läuft an der Küste rund um den Hafen: Behalt ihn im Auge.'
+    fr: 'Gul''gash, un rare élite (49), marche sur la côte autour du port : garde un œil dessus.'
   - id: rh012
     k: A
     en: '**Frazzlespark''s Crate** from Friz Frazzlespark, at the west end of the docks @(77.1,52.9)'
     it: '**Frazzlespark''s Crate** da Friz Frazzlespark, all''estremità ovest dei moli @(77.1,52.9)'
     de: '**Frazzlespark''s Crate** von Friz Frazzlespark, am Westende der Docks @(77.1,52.9)'
+    fr: '**Frazzlespark''s Crate** auprès de Friz Frazzlespark, à l''extrémité ouest des quais @(77.1,52.9)'
   - k: N
     en: 'The port''s other quests are for 42 and up: you come back for them in the next chapter.'
     it: 'Le altre missioni del porto sono dal livello 42: torni a prenderle nel prossimo capitolo.'
     de: 'Die anderen Quests des Hafens sind für 42 und höher: Du kommst im nächsten Kapitel dafür zurück.'
+    fr: 'Les autres quêtes du port sont pour le niveau 42 et plus : tu reviens pour elles au chapitre suivant.'
   - id: rh013
     k: A
     en: '**Gaseous Gold** from Sleebo Fizzlespout, at his workshop on the hill by the road west @(68.2,48.6)'
     it: '**Gaseous Gold** da Sleebo Fizzlespout, nella sua officina sulla collina lungo la strada verso ovest @(68.2,48.6)'
     de: '**Gaseous Gold** von Sleebo Fizzlespout, in seiner Werkstatt auf dem Hügel an der Straße nach Westen @(68.2,48.6)'
+    fr: '**Gaseous Gold** auprès de Sleebo Fizzlespout, à son atelier sur la colline près de la route de l''ouest @(68.2,48.6)'
   - id: rh014
     k: G
     en: 'west along the road to Rog''mar, the Horde fort @(59.6,45.1)'
     it: 'a ovest lungo la strada fino a Rog''mar, il forte dell''Orda @(59.6,45.1)'
     de: 'westlich die Straße entlang nach Rog''mar, dem Horde-Fort @(59.6,45.1)'
+    fr: 'va vers l''ouest par la route jusqu''à Rog''mar, le fort de la Horde @(59.6,45.1)'
 - title: 3 · Rog'mar (40)
   steps:
   - id: rh015
@@ -135,431 +156,517 @@ sections:
     en: 'learn the Rog''mar flight path from Grakna @(59.6,45.1)'
     it: 'impara il flight path di Rog''mar da Grakna @(59.6,45.1)'
     de: 'lern den Flugpunkt Rog''mar bei Grakna @(59.6,45.1)'
+    fr: 'apprends le point de vol de Rog''mar auprès de Grakna @(59.6,45.1)'
   - id: rh093
     k: T
     en: '**Report to Rog''mar** to Krom''rosh, if you took it in Grom''gol'
     it: '**Report to Rog''mar** a Krom''rosh, se l''hai presa a Grom''gol'
     de: '**Report to Rog''mar** bei Krom''rosh abgeben, wenn du sie in Grom''gol genommen hast'
+    fr: '**Report to Rog''mar** à Krom''rosh, si tu l''as prise à Grom''gol'
   - id: rh016
     k: T
     en: '**Frazzlespark''s Crate** to Krom''rosh @(59.4,45.6)'
     it: '**Frazzlespark''s Crate** a Krom''rosh @(59.4,45.6)'
     de: '**Frazzlespark''s Crate** bei Krom''rosh abgeben @(59.4,45.6)'
+    fr: '**Frazzlespark''s Crate** à Krom''rosh @(59.4,45.6)'
   - id: rh017
     k: A
     en: '**A Message in Blood** and **Food for the Taking** from Krom''rosh'
     it: '**A Message in Blood** e **Food for the Taking** da Krom''rosh'
     de: '**A Message in Blood** und **Food for the Taking** von Krom''rosh'
+    fr: '**A Message in Blood** et **Food for the Taking** auprès de Krom''rosh'
   - id: rh018
     k: A
     en: '**Borrowed Blades** from Kreza Darkthorn @(59.9,46.0)'
     it: '**Borrowed Blades** da Kreza Darkthorn @(59.9,46.0)'
     de: '**Borrowed Blades** von Kreza Darkthorn @(59.9,46.0)'
+    fr: '**Borrowed Blades** auprès de Kreza Darkthorn @(59.9,46.0)'
   - id: rh019
     k: H
     en: 'set your hearthstone with Innkeeper Toka @(58.0,45.1)'
     it: 'imposta la pietra del ritorno da Innkeeper Toka @(58.0,45.1)'
     de: 'setz deinen Ruhestein bei Innkeeper Toka @(58.0,45.1)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Toka @(58.0,45.1)'
   - id: rh094
     k: T
     en: '**Finding Tan''jani** to Tan''jani @(58.1,45.3), if you took it in Hammerfall'
     it: '**Finding Tan''jani** a Tan''jani @(58.1,45.3), se l''hai presa a Hammerfall'
     de: '**Finding Tan''jani** bei Tan''jani abgeben @(58.1,45.3), wenn du sie in Hammerfall genommen hast'
+    fr: '**Finding Tan''jani** à Tan''jani @(58.1,45.3), si tu l''as prise à Hammerfall'
   - id: rh020
     k: A
     en: '**Fetch ''n'' Fletch** from Tan''jani @(58.1,45.3)'
     it: '**Fetch ''n'' Fletch** da Tan''jani @(58.1,45.3)'
     de: '**Fetch ''n'' Fletch** von Tan''jani @(58.1,45.3)'
+    fr: '**Fetch ''n'' Fletch** auprès de Tan''jani @(58.1,45.3)'
   - id: rh021
     k: A
     en: '**Feathers for Fletching** from Neza Bloodsnout @(60.5,47.9)'
     it: '**Feathers for Fletching** da Neza Bloodsnout @(60.5,47.9)'
     de: '**Feathers for Fletching** von Neza Bloodsnout @(60.5,47.9)'
-- title: {en: 4 · The plains, the logging camp and Meadowsbrook (40–41), it: 4 · Le pianure, il campo dei taglialegna e Meadowsbrook (40–41), de: '4 · Die Ebenen'}
+    fr: '**Feathers for Fletching** auprès de Neza Bloodsnout @(60.5,47.9)'
+- title: {en: 4 · The plains, the logging camp and Meadowsbrook (40–41), it: 4 · Le pianure, il campo dei taglialegna e Meadowsbrook (40–41), de: '4 · Die Ebenen', fr: '4 · Les plaines'}
   steps:
   - k: N
     en: 'Terral''s Watch, the tower south of the marsh, is an Alliance outpost: keep clear of it.'
     it: 'Terral''s Watch, la torre a sud della palude, è un avamposto dell''Alleanza: stanne lontano.'
     de: 'Terral''s Watch, der Turm südlich des Sumpfes, ist ein Allianz-Außenposten: Halte dich fern.'
+    fr: 'Terral''s Watch, la tour au sud du marais, est un avant-poste de l''Alliance : reste loin.'
   - id: rh022
     k: A
     en: '**A Feast for Buzzards** from the Picked Carcass in the grass south-east of Rog''mar @(61.6,58.8)'
     it: '**A Feast for Buzzards** dalla Picked Carcass nell''erba a sud-est di Rog''mar @(61.6,58.8)'
     de: '**A Feast for Buzzards** vom Picked Carcass im Gras südöstlich von Rog''mar @(61.6,58.8)'
+    fr: '**A Feast for Buzzards** avec la Picked Carcass dans l''herbe au sud-est de Rog''mar @(61.6,58.8)'
   - id: rh023
     k: D
     en: '**Gaseous Gold**: fill 8 Marsh Gas Vials at the vents in the marsh beside the carcass @(62.1,58.7)'
     it: '**Gaseous Gold**: riempi 8 Marsh Gas Vial alle bocche di gas nella palude accanto alla carcassa @(62.1,58.7)'
     de: '**Gaseous Gold**: Füll 8 Marsh Gas Vials an den Schloten im Sumpf neben dem Carcass @(62.1,58.7)'
+    fr: '**Gaseous Gold** : remplis 8 Marsh Gas Vials aux évents du marais à côté de la carcasse @(62.1,58.7)'
   - id: rh024
     k: D
     en: '**Feathers for Fletching**: 6 Plains Buzzard Feathers from the Low Plains Buzzards on the plains just east @(65.4,56.7)'
     it: '**Feathers for Fletching**: 6 Plains Buzzard Feather dai Low Plains Buzzard nelle pianure appena a est @(65.4,56.7)'
     de: '**Feathers for Fletching**: 6 Plains Buzzard Feathers von den Low Plains Buzzards auf den Ebenen gleich östlich @(65.4,56.7)'
+    fr: '**Feathers for Fletching** : 6 Plains Buzzard Feathers sur les Low Plains Buzzards dans les plaines juste à l''est @(65.4,56.7)'
   - id: rh025
     k: D
     en: '**Borrowed Blades**: 10 Woodworker''s Axes from the lumberjacks at Turner''s Logging Camp, west across the river @(40.2,62.8)'
     it: '**Borrowed Blades**: 10 Woodworker''s Axe dai taglialegna del Turner''s Logging Camp, a ovest oltre il fiume @(40.2,62.8)'
     de: '**Borrowed Blades**: 10 Woodworker''s Axes von den Holzfällern im Turner''s Logging Camp, westlich über den Fluss @(40.2,62.8)'
+    fr: '**Borrowed Blades** : 10 Woodworker''s Axes sur les bûcherons de Turner''s Logging Camp, vers l''ouest de l''autre côté de la rivière @(40.2,62.8)'
   - id: rh026
     k: D
     en: '**Fetch ''n'' Fletch**: Wood Bundles from the Peasant Woodpiles around the camp @(38.3,63.1), then turn them into 20 Makeshift Stickin'' Spears'
     it: '**Fetch ''n'' Fletch**: Wood Bundle dalle Peasant Woodpile attorno al campo @(38.3,63.1), poi trasformali in 20 Makeshift Stickin'' Spear'
     de: '**Fetch ''n'' Fletch**: Wood Bundles von den Peasant Woodpiles rund um das Lager @(38.3,63.1), dann mach daraus 20 Makeshift Stickin'' Spears'
+    fr: '**Fetch ''n'' Fletch** : des Wood Bundles sur les Peasant Woodpiles autour du camp @(38.3,63.1), puis transforme-les en 20 Makeshift Stickin'' Spears'
   - id: rh027
     k: D
     en: '**A Message in Blood** and **Food for the Taking**: 12 Meadowsbrook Farmhands and 6 Feed Satchels at the Meadowsbrook farm, south down the river @(45.6,81.1)'
     it: '**A Message in Blood** e **Food for the Taking**: 12 Meadowsbrook Farmhand e 6 Feed Satchel alla fattoria di Meadowsbrook, a sud lungo il fiume @(45.6,81.1)'
     de: '**A Message in Blood** und **Food for the Taking**: 12 Meadowsbrook Farmhands und 6 Feed Satchels auf der Meadowsbrook-Farm, südlich den Fluss entlang @(45.6,81.1)'
+    fr: '**A Message in Blood** et **Food for the Taking** : 12 Meadowsbrook Farmhands et 6 Feed Satchels à la ferme de Meadowsbrook, au sud le long de la rivière @(45.6,81.1)'
   - id: rh028
     k: G
     en: 'back north to Rog''mar'
     it: 'torna a nord a Rog''mar'
     de: 'zurück nach Norden nach Rog''mar'
-- title: {en: '5 · Rog''mar and the training grounds (41)', it: '5 · Rog''mar e il campo di addestramento (41)', de: '5 · Rog''mar und die Trainingsgelände (41)'}
+    fr: 'retourne vers le nord jusqu''à Rog''mar'
+- title: {en: '5 · Rog''mar and the training grounds (41)', it: '5 · Rog''mar e il campo di addestramento (41)', de: '5 · Rog''mar und die Trainingsgelände (41)', fr: '5 · Rog''mar et le terrain d''entraînement (41)'}
   steps:
   - id: rh029
     k: T
     en: '**Borrowed Blades** to Kreza Darkthorn @(59.9,46.0)'
     it: '**Borrowed Blades** a Kreza Darkthorn @(59.9,46.0)'
     de: '**Borrowed Blades** bei Kreza Darkthorn abgeben @(59.9,46.0)'
+    fr: '**Borrowed Blades** à Kreza Darkthorn @(59.9,46.0)'
   - id: rh030
     k: A
     en: '**The Goblin Trader** from Kreza Darkthorn: keep it for Friz in Powderfuse Port'
     it: '**The Goblin Trader** da Kreza Darkthorn: tienila per Friz a Powderfuse Port'
     de: '**The Goblin Trader** von Kreza Darkthorn: Heb sie für Friz in Powderfuse Port auf'
+    fr: '**The Goblin Trader** auprès de Kreza Darkthorn : garde-la pour Friz à Powderfuse Port'
   - id: rh031
     k: T
     en: '**A Message in Blood** and **Food for the Taking** to Krom''rosh @(59.4,45.6)'
     it: '**A Message in Blood** e **Food for the Taking** a Krom''rosh @(59.4,45.6)'
     de: '**A Message in Blood** und **Food for the Taking** bei Krom''rosh abgeben @(59.4,45.6)'
+    fr: '**A Message in Blood** et **Food for the Taking** à Krom''rosh @(59.4,45.6)'
   - id: rh032
     k: A
     en: '**A Gift From Our Enemies** and **Show Them How It''s Done** from Krom''rosh'
     it: '**A Gift From Our Enemies** e **Show Them How It''s Done** da Krom''rosh'
     de: '**A Gift From Our Enemies** und **Show Them How It''s Done** von Krom''rosh'
+    fr: '**A Gift From Our Enemies** et **Show Them How It''s Done** auprès de Krom''rosh'
   - id: rh033
     k: T
     en: '**A Gift From Our Enemies** to Gorg @(58.6,44.6)'
     it: '**A Gift From Our Enemies** a Gorg @(58.6,44.6)'
     de: '**A Gift From Our Enemies** bei Gorg abgeben @(58.6,44.6)'
+    fr: '**A Gift From Our Enemies** à Gorg @(58.6,44.6)'
   - id: rh034
     k: A
     en: '**A Serving of Strength** from Gorg'
     it: '**A Serving of Strength** da Gorg'
     de: '**A Serving of Strength** von Gorg'
+    fr: '**A Serving of Strength** auprès de Gorg'
   - id: rh035
     k: T
     en: '**Fetch ''n'' Fletch** to Tan''jani @(58.1,45.3)'
     it: '**Fetch ''n'' Fletch** a Tan''jani @(58.1,45.3)'
     de: '**Fetch ''n'' Fletch** bei Tan''jani abgeben @(58.1,45.3)'
+    fr: '**Fetch ''n'' Fletch** à Tan''jani @(58.1,45.3)'
   - id: rh036
     k: A
     en: '**Stick ''Em** from Tan''jani'
     it: '**Stick ''Em** da Tan''jani'
     de: '**Stick ''Em** von Tan''jani'
+    fr: '**Stick ''Em** auprès de Tan''jani'
   - id: rh037
     k: T
     en: '**Feathers for Fletching** and **A Feast for Buzzards** to Neza Bloodsnout @(60.5,47.9)'
     it: '**Feathers for Fletching** e **A Feast for Buzzards** a Neza Bloodsnout @(60.5,47.9)'
     de: '**Feathers for Fletching** und **A Feast for Buzzards** bei Neza Bloodsnout abgeben @(60.5,47.9)'
+    fr: '**Feathers for Fletching** et **A Feast for Buzzards** à Neza Bloodsnout @(60.5,47.9)'
   - id: rh038
     k: A
     en: '**Poison Tips** and **Song of the Strider** from Neza Bloodsnout'
     it: '**Poison Tips** e **Song of the Strider** da Neza Bloodsnout'
     de: '**Poison Tips** und **Song of the Strider** von Neza Bloodsnout'
+    fr: '**Poison Tips** et **Song of the Strider** auprès de Neza Bloodsnout'
   - id: rh039
     k: D
     en: '**A Serving of Strength**: feed 8 Rog''mar Trainees on the training grounds north of the fort @(59.6,37.2)'
     it: '**A Serving of Strength**: dai da mangiare a 8 Rog''mar Trainee nel campo di addestramento a nord del forte @(59.6,37.2)'
     de: '**A Serving of Strength**: Füttere 8 Rog''mar Trainees auf dem Trainingsgelände nördlich des Forts @(59.6,37.2)'
+    fr: '**A Serving of Strength** : nourris 8 Rog''mar Trainees au terrain d''entraînement au nord du fort @(59.6,37.2)'
   - id: rh040
     k: T
     en: '**A Serving of Strength** to Gorg @(58.6,44.6)'
     it: '**A Serving of Strength** a Gorg @(58.6,44.6)'
     de: '**A Serving of Strength** bei Gorg abgeben @(58.6,44.6)'
-- title: {en: 6 · The Wildplains (41), it: 6 · Le Wildplains (41), de: '6 · Die Wildplains (41)'}
+    fr: '**A Serving of Strength** à Gorg @(58.6,44.6)'
+- title: {en: 6 · The Wildplains (41), it: 6 · Le Wildplains (41), de: '6 · Die Wildplains (41)', fr: '6 · Les Wildplains (41)'}
   steps:
   - id: rh041
     k: D
     en: '**Song of the Strider**: an Intact Tallstrider Beak from the Roving Tallstriders south-east of Rog''mar @(64.9,56.3)'
     it: '**Song of the Strider**: un Intact Tallstrider Beak dai Roving Tallstrider a sud-est di Rog''mar @(64.9,56.3)'
     de: '**Song of the Strider**: ein Intact Tallstrider Beak von den Roving Tallstriders südöstlich von Rog''mar @(64.9,56.3)'
+    fr: '**Song of the Strider** : un Intact Tallstrider Beak sur les Roving Tallstriders au sud-est de Rog''mar @(64.9,56.3)'
   - id: rh042
     k: D
     en: '**Poison Tips**: 4 Glade Viper Venoms from the Glade Vipers in the marsh @(62.0,58.6)'
     it: '**Poison Tips**: 4 Glade Viper Venom dalle Glade Viper nella palude @(62.0,58.6)'
     de: '**Poison Tips**: 4 Glade Viper Venoms von den Glade Vipers im Sumpf @(62.0,58.6)'
+    fr: '**Poison Tips** : 4 Glade Viper Venoms sur les Glade Vipers du marais @(62.0,58.6)'
   - id: rh043
     k: T
     en: '**Song of the Strider** and **Poison Tips** to Neza Bloodsnout @(60.5,47.9)'
     it: '**Song of the Strider** e **Poison Tips** a Neza Bloodsnout @(60.5,47.9)'
     de: '**Song of the Strider** und **Poison Tips** bei Neza Bloodsnout abgeben @(60.5,47.9)'
+    fr: '**Song of the Strider** et **Poison Tips** à Neza Bloodsnout @(60.5,47.9)'
   - id: rh044
     k: A
     en: '**A Hunter''s Quiver** from Neza Bloodsnout'
     it: '**A Hunter''s Quiver** da Neza Bloodsnout'
     de: '**A Hunter''s Quiver** von Neza Bloodsnout'
+    fr: '**A Hunter''s Quiver** auprès de Neza Bloodsnout'
   - id: rh045
     k: D
     en: '**A Hunter''s Quiver**: 6 Prized Lion Hides from the Wildplains lions on the plains south of Rog''mar @(59.4,53.5)'
     it: '**A Hunter''s Quiver**: 6 Prized Lion Hide dai leoni delle Wildplains nelle pianure a sud di Rog''mar @(59.4,53.5)'
     de: '**A Hunter''s Quiver**: 6 Prized Lion Hides von den Wildplains-Löwen auf den Ebenen südlich von Rog''mar @(59.4,53.5)'
+    fr: '**A Hunter''s Quiver** : 6 Prized Lion Hides sur les Wildplains lions des plaines au sud de Rog''mar @(59.4,53.5)'
   - k: N
     en: 'Ombassa, an elite lion (41), prowls these plains: pull away from him.'
     it: 'Ombassa, un leone élite (41), gira in queste pianure: tira i mostri lontano da lui.'
     de: 'Ombassa, ein Elite-Löwe (41), streift durch diese Ebenen: Zieh weg von ihm.'
+    fr: 'Ombassa, un lion élite (41), rôde dans ces plaines : éloigne-toi de lui.'
   - id: rh046
     k: T
     en: '**A Hunter''s Quiver** to Neza Bloodsnout'
     it: '**A Hunter''s Quiver** a Neza Bloodsnout'
     de: '**A Hunter''s Quiver** bei Neza Bloodsnout abgeben'
+    fr: '**A Hunter''s Quiver** à Neza Bloodsnout'
   - id: rh047
     k: A
     en: '**Gnoll Infestation** from Neza Bloodsnout'
     it: '**Gnoll Infestation** da Neza Bloodsnout'
     de: '**Gnoll Infestation** von Neza Bloodsnout'
+    fr: '**Gnoll Infestation** auprès de Neza Bloodsnout'
   - id: rh048
     k: A
     en: '**Snargl''s Snout** from Neza Bloodsnout, with your group: Snargl is an elite gnoll (40)'
     it: '**Snargl''s Snout** da Neza Bloodsnout, con il gruppo: Snargl è uno gnoll élite (40)'
     de: '**Snargl''s Snout** von Neza Bloodsnout, mit deiner Gruppe: Snargl ist ein Elite-Gnoll (40)'
+    fr: '**Snargl''s Snout** auprès de Neza Bloodsnout, avec ton groupe : Snargl est un gnoll élite (40)'
   - id: rh049
     k: A
     en: '**King of the Wild Plains** from Neza Bloodsnout, with your group: Ombassa is an elite lion (41)'
     it: '**King of the Wild Plains** da Neza Bloodsnout, con il gruppo: Ombassa è un leone élite (41)'
     de: '**King of the Wild Plains** von Neza Bloodsnout, mit deiner Gruppe: Ombassa ist ein Elite-Löwe (41)'
+    fr: '**King of the Wild Plains** auprès de Neza Bloodsnout, avec ton groupe : Ombassa est un lion élite (41)'
   - id: rh050
     k: A
     en: '**Bristle Hills Bandits** from Kreza Darkthorn @(59.9,46.0)'
     it: '**Bristle Hills Bandits** da Kreza Darkthorn @(59.9,46.0)'
     de: '**Bristle Hills Bandits** von Kreza Darkthorn @(59.9,46.0)'
+    fr: '**Bristle Hills Bandits** auprès de Kreza Darkthorn @(59.9,46.0)'
   - id: rh051
     k: D
     en: '**King of the Wild Plains**: use the Tallstrider Call on the plains to call Ombassa, and take his hide, with your group @(59.4,53.9)'
     it: '**King of the Wild Plains**: usa la Tallstrider Call nelle pianure per chiamare Ombassa, e prendi la sua pelle, con il gruppo @(59.4,53.9)'
     de: '**King of the Wild Plains**: Benutze den Tallstrider Call auf den Ebenen, um Ombassa zu rufen, und nimm seine Haut, mit deiner Gruppe @(59.4,53.9)'
-- title: {en: 7 · The river and the Bristle Hills (41–42), it: 7 · Il fiume e le Bristle Hills (41–42), de: '7 · Der Fluss und die Bristle Hills (41–42)'}
+    fr: '**King of the Wild Plains** : utilise le Tallstrider Call dans les plaines pour appeler Ombassa, et prends sa peau, avec ton groupe @(59.4,53.9)'
+- title: {en: 7 · The river and the Bristle Hills (41–42), it: 7 · Il fiume e le Bristle Hills (41–42), de: '7 · Der Fluss und die Bristle Hills (41–42)', fr: '7 · La rivière et les Bristle Hills (41–42)'}
   steps:
   - id: rh052
     k: D
     en: '**Stick ''Em**: impale 10 Freshwater Crocolisks with the spears, along the river south-west of Rog''mar @(52.5,57.4)'
     it: '**Stick ''Em**: infilza 10 Freshwater Crocolisk con le lance, lungo il fiume a sud-ovest di Rog''mar @(52.5,57.4)'
     de: '**Stick ''Em**: Spieße 10 Freshwater Crocolisks mit den Speeren auf, den Fluss entlang südwestlich von Rog''mar @(52.5,57.4)'
+    fr: '**Stick ''Em** : empale 10 Freshwater Crocolisks avec les lances, le long de la rivière au sud-ouest de Rog''mar @(52.5,57.4)'
   - k: N
     en: 'Ghostmaw, an elite crocolisk (42), prowls the river: if he comes your way, back off and let him pass.'
     it: 'Ghostmaw, un coccodrillo élite (42), gira lungo il fiume: se viene verso di te, allontanati e lascialo passare.'
     de: 'Ghostmaw, ein Elite-Krokodil (42), streift am Fluss entlang: Wenn er auf dich zukommt, weich zurück und lass ihn vorbei.'
+    fr: 'Ghostmaw, un crocolisk élite (42), rôde le long de la rivière : s''il vient vers toi, recule et laisse-le passer.'
   - id: rh053
     k: D
     en: '**Show Them How It''s Done**: 8 Farholde Priests and 12 Farholde Scouts in the camps south of the river @(47.8,66.7)'
     it: '**Show Them How It''s Done**: 8 Farholde Priest e 12 Farholde Scout negli accampamenti a sud del fiume @(47.8,66.7)'
     de: '**Show Them How It''s Done**: 8 Farholde Priests und 12 Farholde Scouts in den Lagern südlich des Flusses @(47.8,66.7)'
+    fr: '**Show Them How It''s Done** : 8 Farholde Priests et 12 Farholde Scouts dans les camps au sud de la rivière @(47.8,66.7)'
   - id: rh054
     k: D
     en: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes in the gnoll camps of the Bristle Hills, far to the south-west @(29.0,64.7)'
     it: '**Gnoll Infestation**: 8 Redridge Mystic, 8 Redridge Trapper e 6 Redridge Brute negli accampamenti gnoll delle Bristle Hills, lontano a sud-ovest @(29.0,64.7)'
     de: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers und 6 Redridge Brutes in den Gnoll-Lagern der Bristle Hills, weit im Südwesten @(29.0,64.7)'
+    fr: '**Gnoll Infestation** : 8 Redridge Mystics, 8 Redridge Trappers et 6 Redridge Brutes dans les camps de gnolls des Bristle Hills, loin au sud-ouest @(29.0,64.7)'
   - id: rh055
     k: D
     en: '**Bristle Hills Bandits**: 40 Stolen Ore from the same gnolls'
     it: '**Bristle Hills Bandits**: 40 Stolen Ore dagli stessi gnoll'
     de: '**Bristle Hills Bandits**: 40 Stolen Ore von denselben Gnollen'
+    fr: '**Bristle Hills Bandits** : 40 Stolen Ore sur les mêmes gnolls'
   - id: rh056
     k: A
     en: '**Clear ''em Out** and **Proof of Profit** from Gelinda Coppergleam, the prospector camped south of the gnolls @(30.2,69.1)'
     it: '**Clear ''em Out** e **Proof of Profit** da Gelinda Coppergleam, la cercatrice accampata a sud degli gnoll @(30.2,69.1)'
     de: '**Clear ''em Out** und **Proof of Profit** von Gelinda Coppergleam, der Prospektorin, die südlich der Gnolle lagert @(30.2,69.1)'
+    fr: '**Clear ''em Out** et **Proof of Profit** auprès de Gelinda Coppergleam, la prospectrice campée au sud des gnolls @(30.2,69.1)'
   - id: rh057
     k: D
     en: '**Clear ''em Out**: 8 Cinderscale Whelps and 4 Cinderscale Warriors in the hollow @(29.8,72.5)'
     it: '**Clear ''em Out**: 8 Cinderscale Whelp e 4 Cinderscale Warrior nella conca @(29.8,72.5)'
     de: '**Clear ''em Out**: 8 Cinderscale Whelps und 4 Cinderscale Warriors in der Senke @(29.8,72.5)'
+    fr: '**Clear ''em Out** : 8 Cinderscale Whelps et 4 Cinderscale Warriors dans le creux @(29.8,72.5)'
   - id: rh058
     k: D
     en: '**Proof of Profit**: the Cubic Draconia at the back of the hollow, by the warriors @(30.1,73.3)'
     it: '**Proof of Profit**: la Cubic Draconia in fondo alla conca, vicino ai guerrieri @(30.1,73.3)'
     de: '**Proof of Profit**: der Cubic Draconia hinten in der Senke, bei den Warriors @(30.1,73.3)'
+    fr: '**Proof of Profit** : le Cubic Draconia au fond du creux, près des warriors @(30.1,73.3)'
   - k: N
     en: 'Scaldaron, a rare elite drake (43), can be in the hollow: leave him alone.'
     it: 'Scaldaron, un draco élite raro (43), può essere nella conca: lascialo stare.'
     de: 'Scaldaron, ein seltener Elite-Drache (43), kann in der Senke sein: Lass ihn in Ruhe.'
+    fr: 'Scaldaron, un drake rare élite (43), peut être dans le creux : laisse-le tranquille.'
   - id: rh059
     k: T
     en: '**Clear ''em Out** and **Proof of Profit** to Gelinda Coppergleam'
     it: '**Clear ''em Out** e **Proof of Profit** a Gelinda Coppergleam'
     de: '**Clear ''em Out** und **Proof of Profit** bei Gelinda Coppergleam abgeben'
+    fr: '**Clear ''em Out** et **Proof of Profit** à Gelinda Coppergleam'
   - k: N
     en: 'Snargl, the elite, roams the south-western camps: pull the gnolls away from him.'
     it: 'Snargl, l''élite, gira negli accampamenti a sud-ovest: tira gli gnoll lontano da lui.'
     de: 'Snargl, der Elite, streift durch die südwestlichen Lager: Zieh die Gnolle von ihm weg.'
+    fr: 'Snargl, l''élite, rôde dans les camps du sud-ouest : éloigne les gnolls de lui.'
   - id: rh060
     k: D
     en: '**Snargl''s Snout**: kill Snargl with your group @(16.0,73.2)'
     it: '**Snargl''s Snout**: uccidi Snargl con il gruppo @(16.0,73.2)'
     de: '**Snargl''s Snout**: Töte Snargl mit deiner Gruppe @(16.0,73.2)'
+    fr: '**Snargl''s Snout** : tue Snargl avec ton groupe @(16.0,73.2)'
   - id: rh061
     k: H
     en: 'hearth to Rog''mar'
     it: 'usa la pietra del ritorno per Rog''mar'
     de: 'Ruhestein nach Rog''mar'
+    fr: 'utilise ta pierre de foyer pour Rog''mar'
   - id: rh062
     k: T
     en: '**Gnoll Infestation**, **Snargl''s Snout** and **King of the Wild Plains** to Neza Bloodsnout @(60.5,47.9)'
     it: '**Gnoll Infestation**, **Snargl''s Snout** e **King of the Wild Plains** a Neza Bloodsnout @(60.5,47.9)'
     de: '**Gnoll Infestation**, **Snargl''s Snout** und **King of the Wild Plains** bei Neza Bloodsnout abgeben @(60.5,47.9)'
+    fr: '**Gnoll Infestation**, **Snargl''s Snout** et **King of the Wild Plains** à Neza Bloodsnout @(60.5,47.9)'
   - id: rh063
     k: T
     en: '**Bristle Hills Bandits** to Kreza Darkthorn @(59.9,46.0)'
     it: '**Bristle Hills Bandits** a Kreza Darkthorn @(59.9,46.0)'
     de: '**Bristle Hills Bandits** bei Kreza Darkthorn abgeben @(59.9,46.0)'
+    fr: '**Bristle Hills Bandits** à Kreza Darkthorn @(59.9,46.0)'
   - id: rh064
     k: T
     en: '**Show Them How It''s Done** to Krom''rosh @(59.4,45.6)'
     it: '**Show Them How It''s Done** a Krom''rosh @(59.4,45.6)'
     de: '**Show Them How It''s Done** bei Krom''rosh abgeben @(59.4,45.6)'
+    fr: '**Show Them How It''s Done** à Krom''rosh @(59.4,45.6)'
   - id: rh065
     k: T
     en: '**Stick ''Em** to Tan''jani @(58.1,45.3)'
     it: '**Stick ''Em** a Tan''jani @(58.1,45.3)'
     de: '**Stick ''Em** bei Tan''jani abgeben @(58.1,45.3)'
+    fr: '**Stick ''Em** à Tan''jani @(58.1,45.3)'
   - id: rh066
     k: A
     en: '**Encroaching Twilight** and **Twilight Missives** from Tran''gul @(59.5,44.0)'
     it: '**Encroaching Twilight** e **Twilight Missives** da Tran''gul @(59.5,44.0)'
     de: '**Encroaching Twilight** und **Twilight Missives** von Tran''gul @(59.5,44.0)'
+    fr: '**Encroaching Twilight** et **Twilight Missives** auprès de Tran''gul @(59.5,44.0)'
 - title: 8 · Sunnyglade (42)
   steps:
   - k: N
     en: 'Sunnyglade is the farm town west of Rog''mar, taken by the Twilight''s Hammer. Chogg''Zac, an elite two-headed ogre (41), walks its western streets.'
     it: 'Sunnyglade è il villaggio di fattorie a ovest di Rog''mar, preso dal Twilight''s Hammer. Chogg''Zac, un ogre élite a due teste (41), gira nelle sue strade a ovest.'
     de: 'Sunnyglade ist die Farmstadt westlich von Rog''mar, vom Twilight''s Hammer eingenommen. Chogg''Zac, ein zweiköpfiger Elite-Oger (41), läuft durch seine westlichen Straßen.'
+    fr: 'Sunnyglade est la ville agricole à l''ouest de Rog''mar, prise par le Twilight''s Hammer. Chogg''Zac, un ogre élite à deux têtes (41), marche dans ses rues de l''ouest.'
   - id: rh067
     k: A
     en: '**Biting the Hand** from Fuzzle, the kobold in a cage at the south edge of town @(47.3,51.4)'
     it: '**Biting the Hand** da Fuzzle, il coboldo in gabbia al margine sud del villaggio @(47.3,51.4)'
     de: '**Biting the Hand** von Fuzzle, dem Kobold im Käfig am Südrand der Stadt @(47.3,51.4)'
+    fr: '**Biting the Hand** auprès de Fuzzle, le kobold dans une cage au bord sud de la ville @(47.3,51.4)'
   - id: rh068
     k: D
     en: '**Encroaching Twilight**: 8 Twilight Raiders and 8 Twilight Neophytes in the streets and fields @(48.0,48.5)'
     it: '**Encroaching Twilight**: 8 Twilight Raider e 8 Twilight Neophyte nelle strade e nei campi @(48.0,48.5)'
     de: '**Encroaching Twilight**: 8 Twilight Raiders und 8 Twilight Neophytes in den Straßen und auf den Feldern @(48.0,48.5)'
+    fr: '**Encroaching Twilight** : 8 Twilight Raiders et 8 Twilight Neophytes dans les rues et les champs @(48.0,48.5)'
   - id: rh069
     k: D
     en: '**Twilight Missives**: 3 Twilight Missives from the Twilight Shadowmancers @(47.2,47.8)'
     it: '**Twilight Missives**: 3 Twilight Missive dai Twilight Shadowmancer @(47.2,47.8)'
     de: '**Twilight Missives**: 3 Twilight Missives von den Twilight Shadowmancers @(47.2,47.8)'
+    fr: '**Twilight Missives** : 3 Twilight Missives sur les Twilight Shadowmancers @(47.2,47.8)'
   - id: rh070
     k: D
     en: '**Biting the Hand**: 20 Twilight Finger Bones from the cultists'
     it: '**Biting the Hand**: 20 Twilight Finger Bone dai cultisti'
     de: '**Biting the Hand**: 20 Twilight Finger Bones von den Kultisten'
+    fr: '**Biting the Hand** : 20 Twilight Finger Bones sur les cultistes'
   - id: rh071
     k: T
     en: '**Encroaching Twilight** and **Twilight Missives** to Tran''gul, back in Rog''mar @(59.5,44.0)'
     it: '**Encroaching Twilight** e **Twilight Missives** a Tran''gul, di nuovo a Rog''mar @(59.5,44.0)'
     de: '**Encroaching Twilight** und **Twilight Missives** bei Tran''gul abgeben, zurück in Rog''mar @(59.5,44.0)'
+    fr: '**Encroaching Twilight** et **Twilight Missives** à Tran''gul, de retour à Rog''mar @(59.5,44.0)'
   - id: rh072
     k: A
     en: '**Digging for Answers** from Tran''gul'
     it: '**Digging for Answers** da Tran''gul'
     de: '**Digging for Answers** von Tran''gul'
+    fr: '**Digging for Answers** auprès de Tran''gul'
   - id: rh073
     k: D
     en: '**Digging for Answers**: beat Clubtoe, the ogre miner at the eastern edge of Sunnyglade, until he gives in @(50.0,47.0)'
     it: '**Digging for Answers**: batti Clubtoe, l''ogre minatore al margine est di Sunnyglade, finché non si arrende @(50.0,47.0)'
     de: '**Digging for Answers**: Prügel Clubtoe, den Oger-Minenarbeiter am Ostrand von Sunnyglade, bis er nachgibt @(50.0,47.0)'
+    fr: '**Digging for Answers** : frappe Clubtoe, l''ogre mineur au bord est de Sunnyglade, jusqu''à ce qu''il cède @(50.0,47.0)'
   - id: rh074
     k: T
     en: '**Digging for Answers** to Clubtoe'
     it: '**Digging for Answers** a Clubtoe'
     de: '**Digging for Answers** bei Clubtoe abgeben'
+    fr: '**Digging for Answers** à Clubtoe'
   - id: rh075
     k: A
     en: '**The Purple Ones** and **Sickening Lights** from Clubtoe'
     it: '**The Purple Ones** e **Sickening Lights** da Clubtoe'
     de: '**The Purple Ones** und **Sickening Lights** von Clubtoe'
+    fr: '**The Purple Ones** et **Sickening Lights** auprès de Clubtoe'
   - id: rh076
     k: T
     en: '**The Purple Ones** to the Twilight Brute in the caves under the town @(47.6,49.2)'
     it: '**The Purple Ones** al Twilight Brute nelle grotte sotto il villaggio @(47.6,49.2)'
     de: '**The Purple Ones** beim Twilight Brute in den Höhlen unter der Stadt abgeben @(47.6,49.2)'
+    fr: '**The Purple Ones** au Twilight Brute dans les grottes sous la ville @(47.6,49.2)'
   - id: rh077
     k: A
     en: 'the next **The Purple Ones** from the Twilight Brute'
     it: 'la successiva **The Purple Ones** dal Twilight Brute'
     de: 'das nächste **The Purple Ones** vom Twilight Brute'
+    fr: 'le **The Purple Ones** suivant auprès du Twilight Brute'
   - id: rh078
     k: D
     en: '**The Purple Ones**: 5 Empowered Brutes and 10 Twilight Ritualists in the caves @(48.4,50.2)'
     it: '**The Purple Ones**: 5 Empowered Brute e 10 Twilight Ritualist nelle grotte @(48.4,50.2)'
     de: '**The Purple Ones**: 5 Empowered Brutes und 10 Twilight Ritualists in den Höhlen @(48.4,50.2)'
+    fr: '**The Purple Ones** : 5 Empowered Brutes et 10 Twilight Ritualists dans les grottes @(48.4,50.2)'
   - id: rh079
     k: D
     en: '**Sickening Lights**: destroy 5 Twilight Ritual Circles in the caves @(47.4,50.1)'
     it: '**Sickening Lights**: distruggi 5 Twilight Ritual Circle nelle grotte @(47.4,50.1)'
     de: '**Sickening Lights**: Zerstöre 5 Twilight Ritual Circles in den Höhlen @(47.4,50.1)'
+    fr: '**Sickening Lights** : détruis 5 Twilight Ritual Circles dans les grottes @(47.4,50.1)'
   - id: rh080
     k: T
     en: '**The Purple Ones** and **Sickening Lights** to Clubtoe @(50.0,47.0)'
     it: '**The Purple Ones** e **Sickening Lights** a Clubtoe @(50.0,47.0)'
     de: '**The Purple Ones** und **Sickening Lights** bei Clubtoe abgeben @(50.0,47.0)'
+    fr: '**The Purple Ones** et **Sickening Lights** à Clubtoe @(50.0,47.0)'
   - id: rh081
     k: A
     en: '**Twilight No More!** from Clubtoe, with your group: Chogg''Zac is an elite (41). Its follow-ups open Bolder''ok''s quests in the next chapter.'
     it: '**Twilight No More!** da Clubtoe, con il gruppo: Chogg''Zac è un élite (41). Le missioni che seguono aprono quelle di Bolder''ok nel prossimo capitolo.'
     de: '**Twilight No More!** von Clubtoe, mit deiner Gruppe: Chogg''Zac ist ein Elite (41). Ihre Folgequests öffnen Bolder''oks Quests im nächsten Kapitel.'
+    fr: '**Twilight No More!** auprès de Clubtoe, avec ton groupe : Chogg''Zac est un élite (41). Ses suites ouvrent les quêtes de Bolder''ok au chapitre suivant.'
   - id: rh082
     k: D
     en: '**Twilight No More!**: Chogg''s Head and Zac''s Head from Chogg''Zac, with your group, at the western edge of town @(44.9,51.2)'
     it: '**Twilight No More!**: Chogg''s Head e Zac''s Head da Chogg''Zac, con il gruppo, al margine ovest del villaggio @(44.9,51.2)'
     de: '**Twilight No More!**: Chogg''s Head und Zac''s Head von Chogg''Zac, mit deiner Gruppe, am Westrand der Stadt @(44.9,51.2)'
+    fr: '**Twilight No More!** : Chogg''s Head et Zac''s Head sur Chogg''Zac, avec ton groupe, au bord ouest de la ville @(44.9,51.2)'
   - id: rh083
     k: T
     en: '**Twilight No More!** to Clubtoe'
     it: '**Twilight No More!** a Clubtoe'
     de: '**Twilight No More!** bei Clubtoe abgeben'
+    fr: '**Twilight No More!** à Clubtoe'
   - id: rh084
     k: A
     en: '**Spread the Word** from Clubtoe'
     it: '**Spread the Word** da Clubtoe'
     de: '**Spread the Word** von Clubtoe'
+    fr: '**Spread the Word** auprès de Clubtoe'
   - id: rh085
     k: T
     en: '**Biting the Hand** to Fuzzle in his cage @(47.3,51.4)'
     it: '**Biting the Hand** a Fuzzle nella sua gabbia @(47.3,51.4)'
     de: '**Biting the Hand** bei Fuzzle in seinem Käfig abgeben @(47.3,51.4)'
+    fr: '**Biting the Hand** à Fuzzle dans sa cage @(47.3,51.4)'
   - id: rh086
     k: A
     en: 'the next **Biting the Hand** from Fuzzle'
     it: 'la successiva **Biting the Hand** da Fuzzle'
     de: 'das nächste **Biting the Hand** von Fuzzle'
+    fr: 'le **Biting the Hand** suivant auprès de Fuzzle'
   - id: rh087
     k: D
     en: '**Biting the Hand**: lead Fuzzle west out of town to his treasure and keep the cultists off him @(41.6,47.7)'
     it: '**Biting the Hand**: porta Fuzzle a ovest fuori dal villaggio fino al suo tesoro e tieni lontani i cultisti @(41.6,47.7)'
     de: '**Biting the Hand**: Führe Fuzzle westlich aus der Stadt zu seinem Schatz und halte die Kultisten von ihm fern @(41.6,47.7)'
+    fr: '**Biting the Hand** : mène Fuzzle vers l''ouest hors de la ville jusqu''à son trésor et garde les cultistes loin de lui @(41.6,47.7)'
   - id: rh088
     k: T
     en: '**Biting the Hand** at Fuzzle''s Treasure'
     it: '**Biting the Hand** al Fuzzle''s Treasure'
     de: '**Biting the Hand** an Fuzzle''s Treasure'
+    fr: '**Biting the Hand** au Fuzzle''s Treasure'
   - id: rh089
     k: T
     en: '**Spread the Word** to Tran''gul in Rog''mar @(59.5,44.0)'
     it: '**Spread the Word** a Tran''gul a Rog''mar @(59.5,44.0)'
     de: '**Spread the Word** bei Tran''gul in Rog''mar abgeben @(59.5,44.0)'
+    fr: '**Spread the Word** à Tran''gul à Rog''mar @(59.5,44.0)'
   - id: rh090
     k: A
     en: '**Land of Giants** from Tran''gul: keep it for Clugfist in Bolder''ok'
     it: '**Land of Giants** da Tran''gul: tienila per Clugfist a Bolder''ok'
     de: '**Land of Giants** von Tran''gul: Heb sie für Clugfist in Bolder''ok auf'
+    fr: '**Land of Giants** auprès de Tran''gul : garde-la pour Clugfist à Bolder''ok'
   - id: rh091
     k: A
     en: '**On the Other Side** from Tan''jani @(58.1,45.3): keep it for Witch Doctor Uzer''i at Camp Mojache in Feralas, later'
     it: '**On the Other Side** da Tan''jani @(58.1,45.3): tienila per Witch Doctor Uzer''i a Camp Mojache in Feralas, più avanti'
     de: '**On the Other Side** von Tan''jani @(58.1,45.3): Heb sie später für Witch Doctor Uzer''i in Camp Mojache in Feralas auf'
+    fr: '**On the Other Side** auprès de Tan''jani @(58.1,45.3) : garde-la pour Witch Doctor Uzer''i à Camp Mojache à Feralas, plus tard'
   - k: N
     en: 'Next: Bolder''ok, the ogre town north of Rog''mar (chapter *The Riverglades II*).'
     it: 'Prossima tappa: Bolder''ok, la città degli ogre a nord di Rog''mar (capitolo *The Riverglades II*).'
     de: 'Weiter: Bolder''ok, die Ogerstadt nördlich von Rog''mar (Kapitel *The Riverglades II*).'
+    fr: 'Ensuite : Bolder''ok, la ville des ogres au nord de Rog''mar (chapitre *The Riverglades II*).'

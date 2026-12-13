@@ -6,7 +6,7 @@ zone: The Barrens
 levels: 15–24
 faction: alliance
 sections:
-- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+), de: '1 · Vor dem Run (15+)'}
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+), de: '1 · Vor dem Run (15+)', fr: '1 · Avant le donjon (15+)'}
   steps:
   - id: xwc001
     k: D
@@ -14,55 +14,64 @@ sections:
     en: learn the Ratchet flight path from Bragok @(63.1,37.2|The Barrens)
     it: impara il flight path di Ratchet da Bragok @(63.1,37.2|The Barrens)
     de: 'lern den Flugpunkt Ratchet bei Bragok @(63.1,37.2|The Barrens)'
+    fr: 'apprends le point de vol de Ratchet auprès de Bragok @(63.1,37.2|The Barrens)'
   - id: xwc002
     k: A
     loc: out
     en: '**Raptor Horns** from Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     it: '**Raptor Horns** da Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     de: '**Raptor Horns** von Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    fr: '**Raptor Horns** auprès de Mebok Mizzyrix @(62.4,37.6|The Barrens)'
   - id: xwc003
     k: A
     loc: out
     en: '**Trouble at the Docks** from Crane Operator Bigglefuzz, by the crane on the docks @(63.1,37.6|The Barrens)'
     it: '**Trouble at the Docks** dal Crane Operator Bigglefuzz, vicino alla gru sul molo @(63.1,37.6|The Barrens)'
     de: '**Trouble at the Docks** von Crane Operator Bigglefuzz, am Kran an den Docks @(63.1,37.6|The Barrens)'
+    fr: '**Trouble at the Docks** auprès de Crane Operator Bigglefuzz, près de la grue sur les quais @(63.1,37.6|The Barrens)'
   - id: xwc004
     k: D
     loc: out
     en: '**Raptor Horns**: 5 Intact Raptor Horns from the Sunscale Scytheclaws in the hills north-west of Ratchet @(61.2,34.0|The Barrens) and @(60.0,32.0|The Barrens)'
     it: '**Raptor Horns**: 5 Intact Raptor Horn dai Sunscale Scytheclaw sulle colline a nord-ovest di Ratchet @(61.2,34.0|The Barrens) e @(60.0,32.0|The Barrens)'
     de: '**Raptor Horns**: 5 Intact Raptor Horns von den Sunscale Scytheclaws in den Hügeln nordwestlich von Ratchet @(61.2,34.0|The Barrens) und @(60.0,32.0|The Barrens)'
+    fr: '**Raptor Horns** : 5 Intact Raptor Horns sur les Sunscale Scytheclaws dans les collines au nord-ouest de Ratchet @(61.2,34.0|The Barrens) et @(60.0,32.0|The Barrens)'
   - id: xwc005
     k: T
     loc: out
     en: '**Raptor Horns** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     it: '**Raptor Horns** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     de: '**Raptor Horns** bei Mebok Mizzyrix abgeben @(62.4,37.6|The Barrens)'
+    fr: '**Raptor Horns** à Mebok Mizzyrix @(62.4,37.6|The Barrens)'
   - id: xwc006
     k: A
     loc: out
     en: '**Smart Drinks** from Mebok Mizzyrix'
     it: '**Smart Drinks** da Mebok Mizzyrix'
     de: '**Smart Drinks** von Mebok Mizzyrix'
+    fr: '**Smart Drinks** auprès de Mebok Mizzyrix'
   - id: xwc007
     k: G
     loc: out
     en: west along the road to the Wailing Caverns, in the hills south-west of the Crossroads
     it: a ovest lungo la strada fino alle Wailing Caverns, sulle colline a sud-ovest del Crossroads
     de: 'westlich die Straße entlang zu den Wailing Caverns, in den Hügeln südwestlich der Crossroads'
+    fr: 'va vers l''ouest par la route jusqu''aux Wailing Caverns, dans les collines au sud-ouest du Crossroads'
   - id: xwc008
     k: A
     loc: out
     en: '**Deviate Hides** and **Deviate Eradication**, from Nalpak and Ebru, in a hidden alcove above the cave mouth: climb the hill by the Meeting Stone, cross the top of the cavern and drop onto the ledge @(46.0,35.7|The Barrens)'
     it: '**Deviate Hides** e **Deviate Eradication**, da Nalpak ed Ebru, in una nicchia nascosta sopra l''imbocco della grotta: sali sulla collina vicino alla Meeting Stone, attraversa la cima della caverna e salta sulla sporgenza @(46.0,35.7|The Barrens)'
     de: '**Deviate Hides** und **Deviate Eradication**, von Nalpak und Ebru, in einer versteckten Nische über dem Höhleneingang: Steig den Hügel am Meeting Stone hoch, überquere die Oberseite der Höhle und lass dich auf den Vorsprung fallen @(46.0,35.7|The Barrens)'
+    fr: '**Deviate Hides** et **Deviate Eradication**, auprès de Nalpak et Ebru, dans une alcôve cachée au-dessus de l''entrée de la grotte : grimpe la colline près de la Meeting Stone, traverse le haut de la caverne et saute sur le rebord @(46.0,35.7|The Barrens)'
   - id: xwc009
     k: D
     loc: out
     en: '**Trouble at the Docks**: kill Mad Magglish, a stealthed goblin in the cave in front of the dungeon portal, for the 99-Year-Old Port @(46.5,35.5|The Barrens)'
     it: '**Trouble at the Docks**: uccidi Mad Magglish, un goblin in stealth nella grotta davanti al portale, per il 99-Year-Old Port @(46.5,35.5|The Barrens)'
     de: '**Trouble at the Docks**: Töte Mad Magglish, einen getarnten Goblin in der Höhle vor dem Dungeonportal, für den 99-Year-Old Port @(46.5,35.5|The Barrens)'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: '**Trouble at the Docks** : tue Mad Magglish, un gobelin furtif dans la grotte devant le portail du donjon, pour le 99-Year-Old Port @(46.5,35.5|The Barrens)'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: xwc010
     k: D
@@ -70,25 +79,29 @@ sections:
     en: '**Deviate Eradication**: 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers and 7 Deviate Dreadfangs'
     it: '**Deviate Eradication**: 7 Deviate Ravager, 7 Deviate Viper, 7 Deviate Shambler e 7 Deviate Dreadfang'
     de: '**Deviate Eradication**: 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers und 7 Deviate Dreadfangs'
+    fr: '**Deviate Eradication** : 7 Deviate Ravagers, 7 Deviate Vipers, 7 Deviate Shamblers et 7 Deviate Dreadfangs'
   - id: xwc011
     k: D
     loc: both
     en: '**Deviate Hides**: 20 Deviate Hides from the elite beasts, inside and in the outer cave. Twenty is a lot for one run: finish in the outer cave if you''re short.'
     it: '**Deviate Hides**: 20 Deviate Hide dalle bestie elite, dentro e nella grotta esterna. Venti sono tante per una run: finisci nella grotta esterna se ne mancano.'
     de: '**Deviate Hides**: 20 Deviate Hides von den Elite-Tieren, drinnen und in der äußeren Höhle. Zwanzig sind viel für einen Run: Mach in der äußeren Höhle fertig, wenn dir welche fehlen.'
+    fr: '**Deviate Hides** : 20 Deviate Hides sur les bêtes élites, dans le donjon et dans la grotte extérieure. Vingt, c''est beaucoup pour un seul passage : finis dans la grotte extérieure s''il t''en manque.'
   - id: xwc012
     k: D
     loc: both
     en: '**Smart Drinks**: 6 Wailing Essences from the Evolving Ectoplasms, inside or in the outer cave'
     it: '**Smart Drinks**: 6 Wailing Essence dagli Evolving Ectoplasm, dentro o nella grotta esterna'
     de: '**Smart Drinks**: 6 Wailing Essences von den Evolving Ectoplasms, drinnen oder in der äußeren Höhle'
+    fr: '**Smart Drinks** : 6 Wailing Essences sur les Evolving Ectoplasms, dans le donjon ou dans la grotte extérieure'
   - id: xwc013
     k: A
     loc: in
     en: '**The Glowing Shard**: right-click the Glowing Shard that Mutanus the Devourer, the last boss, drops'
     it: '**The Glowing Shard**: clic destro sul Glowing Shard che lascia Mutanus the Devourer, l''ultimo boss'
     de: '**The Glowing Shard**: Rechtsklick auf den Glowing Shard, den Mutanus the Devourer, der letzte Boss, droppt'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: '**The Glowing Shard** : clic droit sur le Glowing Shard que lâche Mutanus the Devourer, le dernier boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: xwc014
     k: T
@@ -96,43 +109,51 @@ sections:
     en: '**Deviate Hides** and **Deviate Eradication**, to Nalpak and Ebru, in the alcove @(46.0,35.7|The Barrens)'
     it: '**Deviate Hides** e **Deviate Eradication**, a Nalpak ed Ebru, nella nicchia @(46.0,35.7|The Barrens)'
     de: '**Deviate Hides** und **Deviate Eradication** bei Nalpak und Ebru abgeben, in der Nische @(46.0,35.7|The Barrens)'
+    fr: '**Deviate Hides** et **Deviate Eradication**, à Nalpak et Ebru, dans l''alcôve @(46.0,35.7|The Barrens)'
   - id: xwc015
     k: G
     loc: out
     en: back east to Ratchet
     it: torna a est verso Ratchet
     de: 'zurück nach Osten nach Ratchet'
+    fr: 'retourne vers l''est jusqu''à Ratchet'
   - id: xwc016
     k: T
     loc: out
     en: '**Smart Drinks** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     it: '**Smart Drinks** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
     de: '**Smart Drinks** bei Mebok Mizzyrix abgeben @(62.4,37.6|The Barrens)'
+    fr: '**Smart Drinks** à Mebok Mizzyrix @(62.4,37.6|The Barrens)'
   - id: xwc017
     k: T
     loc: out
     en: '**Trouble at the Docks** to Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
     it: '**Trouble at the Docks** al Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
     de: '**Trouble at the Docks** bei Crane Operator Bigglefuzz abgeben @(63.1,37.6|The Barrens)'
+    fr: '**Trouble at the Docks** à Crane Operator Bigglefuzz @(63.1,37.6|The Barrens)'
   - id: xwc018
     k: D
     loc: out
     en: '**The Glowing Shard**: ask Sputtervalve about the shard @(63.0,37.2|The Barrens)'
     it: '**The Glowing Shard**: chiedi a Sputtervalve del frammento @(63.0,37.2|The Barrens)'
     de: '**The Glowing Shard**: Frag Sputtervalve nach dem Shard @(63.0,37.2|The Barrens)'
+    fr: '**The Glowing Shard** : interroge Sputtervalve sur l''éclat @(63.0,37.2|The Barrens)'
   - id: xwc019
     k: T
     loc: out
     en: '**The Glowing Shard** to Falla Sagewind, in a hut on the hill above the Wailing Caverns @(48.2,32.8|The Barrens)'
     it: '**The Glowing Shard** a Falla Sagewind, in una capanna sulla collina sopra le Wailing Caverns @(48.2,32.8|The Barrens)'
     de: '**The Glowing Shard** bei Falla Sagewind abgeben, in einer Hütte auf dem Hügel über den Wailing Caverns @(48.2,32.8|The Barrens)'
+    fr: '**The Glowing Shard** à Falla Sagewind, dans une hutte sur la colline au-dessus des Wailing Caverns @(48.2,32.8|The Barrens)'
   - id: xwc020
     k: A
     loc: out
     en: '**In Nightmares** from Falla Sagewind. It goes to Mathrengyl Bearwalker in Darnassus @(35.4,8.4|Darnassus): keep it for your next visit.'
     it: '**In Nightmares** da Falla Sagewind. Va a Mathrengyl Bearwalker a Darnassus @(35.4,8.4|Darnassus): tienila per la prossima visita.'
     de: '**In Nightmares** von Falla Sagewind. Sie geht an Mathrengyl Bearwalker in Darnassus @(35.4,8.4|Darnassus): Heb sie für deinen nächsten Besuch auf.'
+    fr: '**In Nightmares** auprès de Falla Sagewind. Elle va à Mathrengyl Bearwalker à Darnassus @(35.4,8.4|Darnassus) : garde-la pour ta prochaine visite.'
   - k: N
     en: 'The Glowing Shard and In Nightmares are 7,150 XP for one more ride to the caverns: worth it if you''re going north or west anyway, otherwise leave the shard.'
     it: 'The Glowing Shard e In Nightmares valgono 7.150 XP per un''altra cavalcata fino alle caverne: conviene se vai comunque a nord o a ovest, altrimenti lascia il frammento.'
     de: 'The Glowing Shard und In Nightmares bringen 7.150 XP für einen weiteren Ritt zu den Caverns: lohnt sich, wenn du sowieso nach Norden oder Westen willst, sonst lass den Shard weg.'
+    fr: 'The Glowing Shard et In Nightmares valent 7 150 XP pour un trajet de plus jusqu''aux cavernes : ça vaut le coup si tu vas au nord ou à l''ouest de toute façon, sinon laisse l''éclat.'

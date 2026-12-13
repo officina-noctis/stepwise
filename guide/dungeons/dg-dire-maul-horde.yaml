@@ -10,6 +10,7 @@ sections:
     en: 1 · Moonglade and Silithus (only if you pass by, 56+)
     it: 1 · Moonglade e Silithus (solo se passi di lì, 56+)
     de: '1 · Moonglade und Silithus (nur wenn du vorbeikommst, 56+)'
+    fr: '1 · Moonglade et Silithus (seulement si tu passes par là, 56+)'
     _flow: false
   steps:
   - id: ydi001
@@ -18,24 +19,28 @@ sections:
     en: '**A Reliquary of Purity** from Rabine Saturna, in her house in Nighthaven @(51.7,45.1|Moonglade)'
     it: '**A Reliquary of Purity** da Rabine Saturna, nella sua casa a Nighthaven @(51.7,45.1|Moonglade)'
     de: '**A Reliquary of Purity** von Rabine Saturna, in ihrem Haus in Nighthaven @(51.7,45.1|Moonglade)'
+    fr: '**A Reliquary of Purity** auprès de Rabine Saturna, dans sa maison à Nighthaven @(51.7,45.1|Moonglade)'
   - id: ydi002
     k: D
     loc: out
     en: '**A Reliquary of Purity**: the Reliquary of Purity, from the Dusty Reliquary in a building in Southwind Village, Silithus @(63.2,55.3|Silithus)'
     it: '**A Reliquary of Purity**: il Reliquary of Purity, dal Dusty Reliquary in un edificio di Southwind Village, a Silithus @(63.2,55.3|Silithus)'
     de: '**A Reliquary of Purity**: das Reliquary of Purity, aus dem Dusty Reliquary in einem Gebäude in Southwind Village, Silithus @(63.2,55.3|Silithus)'
+    fr: '**A Reliquary of Purity** : le Reliquary of Purity, dans le Dusty Reliquary d''un bâtiment de Southwind Village, Silithus @(63.2,55.3|Silithus)'
   - id: ydi003
     k: T
     loc: out
     en: '**A Reliquary of Purity** to Rabine Saturna @(51.7,45.1|Moonglade)'
     it: '**A Reliquary of Purity** a Rabine Saturna @(51.7,45.1|Moonglade)'
     de: '**A Reliquary of Purity** bei Rabine Saturna abgeben @(51.7,45.1|Moonglade)'
+    fr: '**A Reliquary of Purity** à Rabine Saturna @(51.7,45.1|Moonglade)'
   - id: ydi004
     k: A
     loc: out
     en: '**Shards of the Felvine** from Rabine Saturna'
     it: '**Shards of the Felvine** da Rabine Saturna'
     de: '**Shards of the Felvine** von Rabine Saturna'
+    fr: '**Shards of the Felvine** auprès de Rabine Saturna'
 - title: 2 · Feralas (54+)
   steps:
   - id: ydi005
@@ -44,36 +49,42 @@ sections:
     en: fly to Camp Mojache
     it: vola a Camp Mojache
     de: 'flieg nach Camp Mojache'
+    fr: 'vole jusqu''à Camp Mojache'
   - id: ydi006
     k: A
     loc: out
     en: '**Lethtendris''s Web** from Talo Thornhoof @(76.2,43.8|Feralas)'
     it: '**Lethtendris''s Web** da Talo Thornhoof @(76.2,43.8|Feralas)'
     de: '**Lethtendris''s Web** von Talo Thornhoof @(76.2,43.8|Feralas)'
+    fr: '**Lethtendris''s Web** auprès de Talo Thornhoof @(76.2,43.8|Feralas)'
   - id: ydi007
     k: A
     loc: out
     en: '**Elven Legends** from Sage Korolusk @(74.4,44.0|Feralas)'
     it: '**Elven Legends** da Sage Korolusk @(74.4,44.0|Feralas)'
     de: '**Elven Legends** von Sage Korolusk @(74.4,44.0|Feralas)'
+    fr: '**Elven Legends** auprès de Sage Korolusk @(74.4,44.0|Feralas)'
   - id: ydi008
     k: G
     loc: out
     en: north to Lariss Pavilion
     it: a nord fino a Lariss Pavilion
     de: 'nach Norden zum Lariss Pavilion'
+    fr: 'va vers le nord jusqu''à Lariss Pavilion'
   - id: ydi009
     k: A
     loc: out
     en: '**Pusillin and the Elder Azj''Tordin** from Azj''Tordin @(76.9,37.3|Feralas)'
     it: '**Pusillin and the Elder Azj''Tordin** da Azj''Tordin @(76.9,37.3|Feralas)'
     de: '**Pusillin and the Elder Azj''Tordin** von Azj''Tordin @(76.9,37.3|Feralas)'
+    fr: '**Pusillin and the Elder Azj''Tordin** auprès d''Azj''Tordin @(76.9,37.3|Feralas)'
   - id: ydi010
     k: G
     loc: out
     en: west along the road to Dire Maul, the ruined city in the middle of Feralas
     it: a ovest lungo la strada fino a Dire Maul, la città in rovina al centro di Feralas
     de: 'westlich die Straße entlang nach Dire Maul, der zerstörten Stadt mitten in Feralas'
+    fr: 'va vers l''ouest par la route jusqu''à Dire Maul, la cité en ruines au milieu de Feralas'
 - title: 3 · East
   steps:
   - id: ydi011
@@ -82,18 +93,21 @@ sections:
     en: '**Pusillin and the Elder Azj''Tordin**: talk to Pusillin by the entrance several times as he runs off to the platform at the back, then kill him for the Book of Incantations. He also drops the Crescent Key.'
     it: '**Pusillin and the Elder Azj''Tordin**: parla più volte con Pusillin vicino all''ingresso mentre scappa verso la piattaforma in fondo, poi uccidilo per il Book of Incantations. Lascia anche la Crescent Key.'
     de: '**Pusillin and the Elder Azj''Tordin**: Sprich mehrmals mit Pusillin am Eingang, während er zur Plattform hinten rennt, und töte ihn dann für das Book of Incantations. Er droppt auch den Crescent Key.'
+    fr: '**Pusillin and the Elder Azj''Tordin** : parle plusieurs fois à Pusillin près de l''entrée pendant qu''il s''enfuit vers la plateforme du fond, puis tue-le pour le Book of Incantations. Il lâche aussi la Crescent Key.'
   - id: ydi012
     k: D
     loc: in
     en: '**Lethtendris''s Web**: Lethtendris''s Web, from Lethtendris'
     it: '**Lethtendris''s Web**: la Lethtendris''s Web, da Lethtendris'
     de: '**Lethtendris''s Web**: Lethtendris''s Web, von Lethtendris'
+    fr: '**Lethtendris''s Web** : le Lethtendris''s Web, sur Lethtendris'
   - id: ydi013
     k: D
     loc: in
     en: '**Shards of the Felvine**: kill Alzzinn the Wildshaper, loot a Felvine Shard and use the Reliquary of Purity on it'
     it: '**Shards of the Felvine**: uccidi Alzzinn the Wildshaper, prendi un Felvine Shard e usa il Reliquary of Purity su di esso'
     de: '**Shards of the Felvine**: Töte Alzzinn the Wildshaper, loote einen Felvine Shard und benutze das Reliquary of Purity darauf'
+    fr: '**Shards of the Felvine** : tue Alzzinn the Wildshaper, loote un Felvine Shard et utilise le Reliquary of Purity dessus'
 - title: 4 · West
   steps:
   - id: ydi014
@@ -102,36 +116,42 @@ sections:
     en: '**The Madness Within** from the Shen''dralar Ancient, on the bridge in the upper Court of the Highborne'
     it: '**The Madness Within** dallo Shen''dralar Ancient, sul ponte nella parte alta della Court of the Highborne'
     de: '**The Madness Within** vom Shen''dralar Ancient, auf der Brücke im oberen Court of the Highborne'
+    fr: '**The Madness Within** auprès du Shen''dralar Ancient, sur le pont du haut de la Court of the Highborne'
   - id: ydi015
     k: D
     loc: in
     en: '**Elven Legends**: in the Athenaeum, click the skeletal remains beside Lorekeeper Lydros and choose to mourn'
     it: '**Elven Legends**: nell''Athenaeum clicca i resti scheletrici accanto al Lorekeeper Lydros e scegli di piangerli'
     de: '**Elven Legends**: Klick im Athenaeum auf die Skelettreste neben Lorekeeper Lydros und wähle zu trauern'
+    fr: '**Elven Legends** : dans l''Athenaeum, clique sur les restes de squelette à côté de Lorekeeper Lydros et choisis de te recueillir'
   - id: ydi016
     k: D
     loc: in
     en: '**The Madness Within**: kill Immol''thar and Prince Tortheldrin'
     it: '**The Madness Within**: uccidi Immol''thar e Prince Tortheldrin'
     de: '**The Madness Within**: Töte Immol''thar und Prince Tortheldrin'
+    fr: '**The Madness Within** : tue Immol''thar et Prince Tortheldrin'
   - id: ydi017
     k: T
     loc: in
     en: '**The Madness Within** to the Shen''dralar Ancient'
     it: '**The Madness Within** allo Shen''dralar Ancient'
     de: '**The Madness Within** beim Shen''dralar Ancient abgeben'
+    fr: '**The Madness Within** au Shen''dralar Ancient'
   - id: ydi018
     k: A
     loc: in
     en: '**The Treasure of the Shen''dralar** from the Shen''dralar Ancient'
     it: '**The Treasure of the Shen''dralar** dallo Shen''dralar Ancient'
     de: '**The Treasure of the Shen''dralar** vom Shen''dralar Ancient'
+    fr: '**The Treasure of the Shen''dralar** auprès du Shen''dralar Ancient'
   - id: ydi019
     k: T
     loc: in
     en: '**The Treasure of the Shen''dralar** at the chest under the ramp in the Athenaeum'
     it: '**The Treasure of the Shen''dralar** al forziere sotto la rampa dell''Athenaeum'
     de: '**The Treasure of the Shen''dralar** an der Truhe unter der Rampe im Athenaeum'
+    fr: '**The Treasure of the Shen''dralar** au coffre sous la rampe dans l''Athenaeum'
 - title: 5 · North
   steps:
   - id: ydi020
@@ -140,49 +160,57 @@ sections:
     en: '**A Broken Trap** from the Broken Trap, if you brought a Thorium Widget and a Frost Oil'
     it: '**A Broken Trap** dalla Broken Trap, se hai portato un Thorium Widget e un Frost Oil'
     de: '**A Broken Trap** von der Broken Trap, wenn du ein Thorium Widget und ein Frost Oil dabei hast'
+    fr: '**A Broken Trap** avec le Broken Trap, si tu as apporté un Thorium Widget et une Frost Oil'
   - id: ydi021
     k: T
     loc: in
     en: '**A Broken Trap**: the trap catches Guard Slip''kik, so you can keep going without killing him'
     it: '**A Broken Trap**: la trappola blocca la Guard Slip''kik, così puoi proseguire senza ucciderla'
     de: '**A Broken Trap**: Die Falle fängt Guard Slip''kik, sodass du weitergehen kannst, ohne ihn zu töten'
+    fr: '**A Broken Trap** : le piège attrape Guard Slip''kik, tu peux donc continuer sans le tuer'
   - id: ydi022
     k: A
     loc: in
     en: '**The Gordok Ogre Suit** from Knot Thimblejack. Don''t take Free Knot! first: Knot leaves and the suit is gone.'
     it: '**The Gordok Ogre Suit** da Knot Thimblejack. Non prendere prima Free Knot!: Knot se ne va e la tuta sparisce.'
     de: '**The Gordok Ogre Suit** von Knot Thimblejack. Nimm nicht zuerst Free Knot!: Knot geht weg und der Anzug ist verloren.'
+    fr: '**The Gordok Ogre Suit** auprès de Knot Thimblejack. Ne prends pas Free Knot! d''abord : Knot s''en va et le costume est perdu.'
   - id: ydi023
     k: D
     loc: in
     en: '**The Gordok Ogre Suit**: the Ogre Tannin, from the basket upstairs in the corner after the first ramp'
     it: '**The Gordok Ogre Suit**: l''Ogre Tannin, dal cesto al piano di sopra nell''angolo dopo la prima rampa'
     de: '**The Gordok Ogre Suit**: der Ogre Tannin, aus dem Korb oben in der Ecke nach der ersten Rampe'
+    fr: '**The Gordok Ogre Suit** : l''Ogre Tannin, dans le panier à l''étage, dans le coin après la première rampe'
   - id: ydi024
     k: T
     loc: in
     en: '**The Gordok Ogre Suit** to Knot Thimblejack, with the leather, cloth and thread'
     it: '**The Gordok Ogre Suit** a Knot Thimblejack, con cuoio, stoffa e filo'
     de: '**The Gordok Ogre Suit** bei Knot Thimblejack abgeben, mit dem Leder, Stoff und Garn'
+    fr: '**The Gordok Ogre Suit** à Knot Thimblejack, avec le cuir, le tissu et le fil'
   - id: ydi025
     k: A
     loc: in
     en: '**Unfinished Gordok Business** from Captain Kromcrush, while you wear the suit'
     it: '**Unfinished Gordok Business** dal Captain Kromcrush, mentre indossi la tuta'
     de: '**Unfinished Gordok Business** von Captain Kromcrush, während du den Anzug trägst'
+    fr: '**Unfinished Gordok Business** auprès de Captain Kromcrush, quand tu portes le costume'
   - id: ydi026
     k: D
     loc: in
     en: '**Unfinished Gordok Business**: the Gauntlet of Gordok Might, from the chest behind Prince Tortheldrin in West'
     it: '**Unfinished Gordok Business**: il Gauntlet of Gordok Might, dal forziere dietro Prince Tortheldrin in West'
     de: '**Unfinished Gordok Business**: der Gauntlet of Gordok Might, aus der Truhe hinter Prince Tortheldrin in West'
+    fr: '**Unfinished Gordok Business** : le Gauntlet of Gordok Might, dans le coffre derrière Prince Tortheldrin à l''Ouest'
   - id: ydi027
     k: T
     loc: in
     en: '**Unfinished Gordok Business** to Captain Kromcrush'
     it: '**Unfinished Gordok Business** al Captain Kromcrush'
     de: '**Unfinished Gordok Business** bei Captain Kromcrush abgeben'
-- title: {en: 6 · After the run, it: 6 · Dopo la run, de: '6 · Nach dem Run'}
+    fr: '**Unfinished Gordok Business** à Captain Kromcrush'
+- title: {en: 6 · After the run, it: 6 · Dopo la run, de: '6 · Nach dem Run', fr: '6 · Après le donjon'}
   steps:
   - id: ydi028
     k: T
@@ -190,21 +218,25 @@ sections:
     en: '**Pusillin and the Elder Azj''Tordin** to Azj''Tordin @(76.9,37.3|Feralas)'
     it: '**Pusillin and the Elder Azj''Tordin** ad Azj''Tordin @(76.9,37.3|Feralas)'
     de: '**Pusillin and the Elder Azj''Tordin** bei Azj''Tordin abgeben @(76.9,37.3|Feralas)'
+    fr: '**Pusillin and the Elder Azj''Tordin** à Azj''Tordin @(76.9,37.3|Feralas)'
   - id: ydi029
     k: T
     loc: out
     en: '**Lethtendris''s Web** to Talo Thornhoof, in Camp Mojache @(76.2,43.8|Feralas)'
     it: '**Lethtendris''s Web** a Talo Thornhoof, a Camp Mojache @(76.2,43.8|Feralas)'
     de: '**Lethtendris''s Web** bei Talo Thornhoof abgeben, im Camp Mojache @(76.2,43.8|Feralas)'
+    fr: '**Lethtendris''s Web** à Talo Thornhoof, à Camp Mojache @(76.2,43.8|Feralas)'
   - id: ydi030
     k: T
     loc: out
     en: '**Elven Legends** to Sage Korolusk @(74.4,44.0|Feralas)'
     it: '**Elven Legends** a Sage Korolusk @(74.4,44.0|Feralas)'
     de: '**Elven Legends** bei Sage Korolusk abgeben @(74.4,44.0|Feralas)'
+    fr: '**Elven Legends** à Sage Korolusk @(74.4,44.0|Feralas)'
   - id: ydi031
     k: T
     loc: out
     en: '**Shards of the Felvine** to Rabine Saturna, on your next visit to Moonglade @(51.7,45.1|Moonglade)'
     it: '**Shards of the Felvine** a Rabine Saturna, alla prossima visita a Moonglade @(51.7,45.1|Moonglade)'
     de: '**Shards of the Felvine** bei Rabine Saturna abgeben, bei deinem nächsten Besuch in Moonglade @(51.7,45.1|Moonglade)'
+    fr: '**Shards of the Felvine** à Rabine Saturna, à ta prochaine visite à Moonglade @(51.7,45.1|Moonglade)'
