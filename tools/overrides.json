@@ -1,5 +1,5 @@
 {
- "_comment": "Step id -> QuestieDB quest IDs, for steps where the guide merges a quest chain into one quest. Empty since 8 Nov: the guide now splits Secure the Mountain into three quests.",
+ "_comment": "Step id -> QuestieDB quest IDs, for steps the title alone can't place: a quest chain the guide merges into one quest, or a repeatable quest that never enters the quest log (Gregan's The Videre Elixir, 4041, offered only with the Evoroot in your bags).",
  "_coord_zones": {
   "_why": "coordinates written without a zone in a chapter set in another zone: Tanaris in the Un'Goro chapter (sections 2-4), Un'Goro Crater in the Winterspring one (sections 3-6), Hillsbrad Foothills on the way to Thoradin's Wall in the Arathi one",
   "ar007": "Hillsbrad Foothills",
@@ -87,5 +87,17 @@
   "dm227:the-binding": 1689,
   "bw046:jarl-needs-a-blade": 1203,
   "bw047:jarl-needs-a-blade": 1203
- }
+ },
+ "fw073": [
+  4041
+ ],
+ "fw078": [
+  4041
+ ],
+ "fh052": [
+  4041
+ ],
+ "fh053": [
+  4041
+ ]
 }
