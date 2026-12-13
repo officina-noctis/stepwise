@@ -259,13 +259,13 @@ sections:
   - id: ybd049
     k: A
     loc: out
-    en: '**The Eastern Kingdom** from Thrall'
-    it: '**The Eastern Kingdom** da Thrall'
+    en: '**The Eastern Kingdoms** from Thrall'
+    it: '**The Eastern Kingdoms** da Thrall'
   - id: ybd050
     k: T
     loc: out
-    en: '**The Eastern Kingdom** to Thrall: hear his plan'
-    it: '**The Eastern Kingdom** a Thrall: ascolta il suo piano'
+    en: '**The Eastern Kingdoms** to Thrall: hear his plan'
+    it: '**The Eastern Kingdoms** a Thrall: ascolta il suo piano'
   - id: ybd051
     k: A
     loc: out

@@ -17,8 +17,8 @@ sections:
     k: T
     class: [priest]
     race: [dwarf]
-    en: '**A Lack of Fear** to High Priest Rohan in the Mystic Ward @(24.7,8.2|Ironforge). You learn Chastise.'
-    it: '**A Lack of Fear** a High Priest Rohan nel Mystic Ward @(24.7,8.2|Ironforge). Impari Chastise.'
+    en: '**Chastise** to High Priest Rohan in the Mystic Ward @(24.7,8.2|Ironforge). You learn Chastise.'
+    it: '**Chastise** a High Priest Rohan nel Mystic Ward @(24.7,8.2|Ironforge). Impari Chastise.'
   - id: wl002
     k: TR
     class: [priest]
@@ -144,8 +144,8 @@ sections:
     en: '**Daily Delivery** from Einar Stonegrip at the crossroads @(49.9,39.4)'
     it: '**Daily Delivery** da Einar Stonegrip all''incrocio @(49.9,39.4)'
   - k: N
-    en: 'Take it now, before Young Crocolisk Skins. A bug reported on 9 November, not fixed yet, breaks Daily Delivery once you have turned in Young Crocolisk Skins: Einar no longer offers it, or it can''t be completed. If that happens to you, the route passes Einar again in section 4: try once more there, and once the bug is fixed it will work again.'
-    it: 'Prendila adesso, prima di Young Crocolisk Skins. Un bug segnalato il 9 novembre, non ancora corretto, rompe Daily Delivery dopo che hai consegnato Young Crocolisk Skins: Einar non la offre più, oppure non si riesce a completare. Se ti succede, il percorso ripassa da Einar nella sezione 4: riprova lì, e quando il bug sarà corretto tornerà a funzionare.'
+    en: 'Take it now, before Young Crocolisk Skins. A bug reported in November and still open in December: once you have Young Crocolisk Skins, Einar no longer offers Daily Delivery, or it can''t be completed. The step in section 4 is only for a character who missed it here and hasn''t taken Young Crocolisk Skins yet.'
+    it: 'Prendila adesso, prima di Young Crocolisk Skins. Un bug segnalato a novembre e ancora aperto a dicembre: quando hai Young Crocolisk Skins, Einar non offre più Daily Delivery, oppure non si riesce a completare. Il passo della sezione 4 serve solo a chi l''ha mancata qui e non ha ancora preso Young Crocolisk Skins.'
   - id: wl059
     k: G
     en: follow the road west to Menethil Harbor
