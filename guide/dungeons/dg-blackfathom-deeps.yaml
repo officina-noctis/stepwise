@@ -40,12 +40,6 @@ sections:
     loc: out
     en: '**Researching the Corruption** from Gershala Nightwhisper'
     it: '**Researching the Corruption** da Gershala Nightwhisper'
-  - id: xbf026
-    k: A
-    class: [paladin]
-    loc: out
-    en: '**Seeking the Kor Gem** from Thundris Windweaver @(37.4,40.1|Darkshore)'
-    it: '**Seeking the Kor Gem** da Thundris Windweaver @(37.4,40.1|Darkshore)'
   - id: xbf007
     k: D
     loc: out
@@ -88,12 +82,6 @@ sections:
     loc: both
     en: '**Researching the Corruption**: 8 Corrupted Brain Stems from the naga and satyrs, inside and outside the dungeon'
     it: '**Researching the Corruption**: 8 Corrupted Brain Stem da naga e satiri, dentro e fuori il dungeon'
-  - id: xbf027
-    k: D
-    class: [paladin]
-    loc: both
-    en: '**Seeking the Kor Gem**: a Corrupted Kor Gem from the Blackfathom Oracles and Tide Priestesses, inside and outside the dungeon'
-    it: '**Seeking the Kor Gem**: una Corrupted Kor Gem dalle Blackfathom Oracle e Tide Priestess, dentro e fuori dal dungeon'
   - id: xbf015
     k: D
     loc: in
@@ -131,12 +119,6 @@ sections:
     loc: out
     en: '**Researching the Corruption** to Gershala Nightwhisper @(38.3,43.0|Darkshore)'
     it: '**Researching the Corruption** a Gershala Nightwhisper @(38.3,43.0|Darkshore)'
-  - id: xbf028
-    k: T
-    class: [paladin]
-    loc: out
-    en: '**Seeking the Kor Gem** to Thundris Windweaver: you get the Purified Kor Gem for Jordan Stilwell @(37.4,40.1|Darkshore)'
-    it: '**Seeking the Kor Gem** a Thundris Windweaver: ricevi la Purified Kor Gem per Jordan Stilwell @(37.4,40.1|Darkshore)'
   - id: xbf022
     k: G
     loc: out
