@@ -123,6 +123,26 @@ sections:
     k: T
     en: '**Meeting the Magister** to Magister Kirandis, inside the temple @(47.4,76.5)'
     it: '**Meeting the Magister** a Magister Kirandis, dentro il tempio @(47.4,76.5)'
+  - id: sd043
+    k: A
+    en: '**Phantasmal Problems** from Vindael, the blacksmith on the temple''s western side @(42.0,79.0). He gives you the Unfinished Master Sword.'
+    it: '**Phantasmal Problems** da Vindael, il fabbro sul lato ovest del tempio @(42.0,79.0). Ti dà la Unfinished Master Sword.'
+  - id: sd044
+    k: D
+    en: '**Phantasmal Problems**: with the sword in your bags, jump down at the spot just west of Vindael @(41.4,78.6). This takes the sword into the spirit realm and gives you the Phantasmal Blade.'
+    it: '**Phantasmal Problems**: con la spada in borsa, buttati giù nel punto appena a ovest di Vindael @(41.4,78.6). Così la spada passa nel regno degli spiriti e ottieni la Phantasmal Blade.'
+  - id: sd045
+    k: T
+    en: '**Phantasmal Problems** to Vindael'
+    it: '**Phantasmal Problems** a Vindael'
+  - id: sd046
+    k: A
+    en: '**Spectral Iron Ore** from Vindael. He gives you Vindael''s Spectral Pickaxe: you don''t need Mining.'
+    it: '**Spectral Iron Ore** da Vindael. Ti dà il Vindael''s Spectral Pickaxe: non serve Mining.'
+  - id: sd047
+    k: D
+    en: '**Spectral Iron Ore**: 10 ore from the Spectral Iron Deposits. They are all around the temple and between the temple and the gardens: mine every one you pass while you do the gardens @(49.8,65.3)'
+    it: '**Spectral Iron Ore**: 10 minerali dagli Spectral Iron Deposit. Sono tutto intorno al tempio e tra il tempio e i giardini: estrai ogni deposito che incontri mentre fai i giardini @(49.8,65.3)'
   - id: sd025
     k: A
     en: '**A Heart of Crystal** from Historian Biraxas, beside him @(46.0,78.2)'
@@ -158,6 +178,18 @@ sections:
     k: T
     en: '**What They''ve Done to My Peonies** to Mithera'
     it: '**What They''ve Done to My Peonies** a Mithera'
+  - id: sd048
+    k: T
+    en: '**Spectral Iron Ore** to Vindael @(42.0,79.0)'
+    it: '**Spectral Iron Ore** a Vindael @(42.0,79.0)'
+  - id: sd049
+    k: A
+    en: '**Tempered Expectations** from Vindael'
+    it: '**Tempered Expectations** da Vindael'
+  - id: sd050
+    k: D
+    en: '**Tempered Expectations**: finish off 8 Bears, Prowlers or Blind Screechers with the Phantasmal Blade. They are thickest along the road north of the temple, where you go next @(45.3,52.5)'
+    it: '**Tempered Expectations**: finisci 8 Bear, Prowler o Blind Screecher con la Phantasmal Blade. Sono più fitti lungo la strada a nord del tempio, dove vai ora @(45.3,52.5)'
   - id: sd033
     k: D
     en: '**A Heart of Crystal**: the Depleted Crystal Heart from a Decrepit Pylon Protector (42–43, not elite), back at the western pylon @(44.4,34.9). Pull one from its west side.'
@@ -178,6 +210,10 @@ sections:
     k: T
     en: '**Mana Mania** to Historian Biraxas'
     it: '**Mana Mania** a Historian Biraxas'
+  - id: sd051
+    k: T
+    en: '**Tempered Expectations** to Vindael @(42.0,79.0)'
+    it: '**Tempered Expectations** a Vindael @(42.0,79.0)'
   - k: N
     en: 'Shen''dralas has no flight path and no inn. Next: ride back north through the Valley of Bones, west along Desolace''s southern edge and south into Feralas (chapter *Feralas*).'
     it: 'Shen''dralas non ha flight path né inn. Prossima tappa: torna a nord per la Valley of Bones, a ovest lungo il margine sud di Desolace e poi a sud verso Feralas (capitolo *Feralas*).'

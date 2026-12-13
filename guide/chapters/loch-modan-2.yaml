@@ -274,8 +274,8 @@ sections:
     k: A
     class: [priest]
     race: [dwarf]
-    en: '**A Lack of Fear** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City). You turn it in to High Priest Rohan in Ironforge when you pass through on the way to the Wetlands.'
-    it: '**A Lack of Fear** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City). La consegni a High Priest Rohan a Ironforge quando ci passi andando verso le Wetlands.'
+    en: '**Chastise** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City). You turn it in to High Priest Rohan in Ironforge when you pass through on the way to the Wetlands.'
+    it: '**Chastise** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City). La consegni a High Priest Rohan a Ironforge quando ci passi andando verso le Wetlands.'
   - id: l2057
     k: A
     class: [priest]

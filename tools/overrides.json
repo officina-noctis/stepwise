@@ -67,7 +67,9 @@
   "ar024": "Hillsbrad Foothills"
  },
  "_ids": {
-  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones)",
+  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones); the Sunken Temple takes the first The Essence of Eranikus, 3373; Dire Maul's The Treasure of the Shen'dralar is the Alliance's 7462",
+  "xtt059:the-essence-of-eranikus": 3373,
+  "xdi018:the-treasure-of-the-shendralar": 7462,
   "l2035:contingency-plan": 94819,
   "zi228:taming-the-beast": 94978,
   "zi231:taming-the-beast": 94979,
