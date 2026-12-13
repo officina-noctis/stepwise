@@ -1,0 +1,84 @@
+# dg-shapers-terrace-horde: The Shaper's Terrace (Horde)
+# Format: guide/README.md
+
+title: The Shaper's Terrace
+zone: Un'Goro Crater
+levels: 58–60
+faction: horde
+sections:
+- title: {en: 1 · The Undercity and Mulgore (55+), it: 1 · Undercity e Mulgore (55+)}
+  steps:
+  - id: ysh001
+    k: A
+    loc: out
+    en: '**Essence of Seeping Slimes** from Chemist Fuely, in the Apothecarium @(47.5,73.4|Undercity)'
+    it: '**Essence of Seeping Slimes** dal Chemist Fuely, nell''Apothecarium @(47.5,73.4|Undercity)'
+  - id: ysh002
+    k: A
+    loc: out
+    en: '**The Dark Crystal** from Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    it: '**The Dark Crystal** dal Master Apothecary Faranell @(48.8,69.3|Undercity)'
+  - id: ysh003
+    k: G
+    loc: out
+    en: take the zeppelin to Orgrimmar and fly to Thunder Bluff
+    it: prendi lo zeppelin per Orgrimmar e vola a Thunder Bluff
+  - id: ysh004
+    k: A
+    loc: out
+    en: '**Crystalline Elements** from Mayena Earthseeker, on the Skywatcher Plateau just north of Thunder Bluff @(35.0,22.1|Mulgore)'
+    it: '**Crystalline Elements** da Mayena Earthseeker, sullo Skywatcher Plateau appena a nord di Thunder Bluff @(35.0,22.1|Mulgore)'
+  - id: ysh005
+    k: G
+    loc: out
+    en: back to Thunder Bluff and fly to Marshal's Refuge, in Un'Goro Crater
+    it: torna a Thunder Bluff e vola a Marshal's Refuge, nell'Un'Goro Crater
+- title: {en: 2 · Un'Goro Crater, it: 2 · Un'Goro Crater}
+  steps:
+  - id: ysh006
+    k: D
+    loc: out
+    en: 'gather your share of the 60 Power Crystals from the crystal clusters of the crater: red, blue, green and yellow'
+    it: 'raccogli la tua parte dei 60 Power Crystal dai gruppi di cristalli del cratere: rossi, blu, verdi e gialli'
+  - id: ysh007
+    k: G
+    loc: out
+    en: the portal is on the hill above Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
+    it: il portale è sulla collina sopra il Marshal's Refuge @(48.1,6.1|Un'Goro Crater)
+- title: {en: 3 · Inside, it: 3 · Dentro}
+  steps:
+  - id: ysh008
+    k: D
+    loc: in
+    en: '**Essence of Seeping Slimes**: 8 Seeping Slime Essence from the Seeping Slimes around the tar pits in the south'
+    it: '**Essence of Seeping Slimes**: 8 Seeping Slime Essence dai Seeping Slime intorno ai pozzi di catrame a sud'
+  - id: ysh009
+    k: D
+    loc: in
+    en: '**The Dark Crystal**: the colorless Drained Crystal Fragment, beside the Achromatic Crystal in the southern tar pit'
+    it: '**The Dark Crystal**: il Drained Crystal Fragment incolore, accanto all''Achromatic Crystal nel pozzo di catrame a sud'
+  - id: ysh010
+    k: D
+    loc: in
+    en: '**Crystalline Elements**: a Moist, a Charged, a Noxious and a Fiery Crystal, one from each spot where you put in the Power Crystals of that color, after you kill the raptor they call'
+    it: '**Crystalline Elements**: un Moist, un Charged, un Noxious e un Fiery Crystal, uno da ogni punto dove inserisci i Power Crystal di quel colore, dopo aver ucciso il raptor che chiamano'
+  - k: N
+    en: 'To leave you don''t have to walk back: jump off the edge of the terrace and the game moves you outside.'
+    it: 'Per uscire non serve tornare a piedi: salta giù dal bordo della terrazza e il gioco ti porta fuori.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run}
+  steps:
+  - id: ysh011
+    k: T
+    loc: out
+    en: '**Crystalline Elements** to Mayena Earthseeker, on your next visit to Thunder Bluff @(35.0,22.1|Mulgore)'
+    it: '**Crystalline Elements** a Mayena Earthseeker, alla prossima visita a Thunder Bluff @(35.0,22.1|Mulgore)'
+  - id: ysh012
+    k: T
+    loc: out
+    en: '**Essence of Seeping Slimes** to Chemist Fuely, on your next visit to the Undercity @(47.5,73.4|Undercity)'
+    it: '**Essence of Seeping Slimes** al Chemist Fuely, alla prossima visita a Undercity @(47.5,73.4|Undercity)'
+  - id: ysh013
+    k: T
+    loc: out
+    en: '**The Dark Crystal** to Master Apothecary Faranell @(48.8,69.3|Undercity)'
+    it: '**The Dark Crystal** al Master Apothecary Faranell @(48.8,69.3|Undercity)'

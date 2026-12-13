@@ -15,18 +15,22 @@ sections:
     k: G
     en: 'follow Darkwhisper Gorge south to its bend @(58.3,82.2|Winterspring), turn west @(53.5,84.6|Winterspring) and ride on into Mount Hyjal @(50.5,83.2|Winterspring). Elites line the whole way: full speed, no stops.'
     it: 'segui la Darkwhisper Gorge verso sud fino alla curva @(58.3,82.2|Winterspring), gira a ovest @(53.5,84.6|Winterspring) e prosegui fino a Mount Hyjal @(50.5,83.2|Winterspring). Gli elite sono lungo tutta la strada: massima velocità, nessuna sosta.'
+  - id: hj084
+    k: T
+    en: '**A Cousin Abroad** to Quintus Wainworth, by the road a little inside the zone @(79.8,70.7)'
+    it: '**A Cousin Abroad** a Quintus Wainworth, sulla strada poco dentro la zona @(79.8,70.7)'
   - id: hj003
     k: A
-    en: '**Venom Maws** from Quintus Wainworth, by the road a little inside the zone @(79.8,70.7)'
-    it: '**Venom Maws** da Quintus Wainworth, sulla strada poco dentro la zona @(79.8,70.7)'
+    en: '**Venom Maws** from Quintus Wainworth'
+    it: '**Venom Maws** da Quintus Wainworth'
   - id: hj004
     k: A
     en: '**One Person''s Trash** from the Loose Cog, by the path south-west of him @(75.3,77.4)'
     it: '**One Person''s Trash** dal Loose Cog, sul sentiero a sud-ovest di lui @(75.3,77.4)'
   - id: hj005
     k: T
-    en: '**Venom Maws** and **One Person''s Trash** to Ketharas, the hermit, at the Hermit''s Abode a little further south-west @(73.3,81.9)'
-    it: '**Venom Maws** e **One Person''s Trash** a Ketharas, l''eremita, all''Hermit''s Abode poco più a sud-ovest @(73.3,81.9)'
+    en: '**Venom Maws**, **One Person''s Trash** and **The Source of the Corruption** to Ketharas, the hermit, at the Hermit''s Abode a little further south-west @(73.3,81.9)'
+    it: '**Venom Maws**, **One Person''s Trash** e **The Source of the Corruption** a Ketharas, l''eremita, all''Hermit''s Abode poco più a sud-ovest @(73.3,81.9)'
   - id: hj006
     k: A
     en: '**Seeds for a New Season**, **Hope for Hatchlings** and **Woods Workshop** from Ketharas'

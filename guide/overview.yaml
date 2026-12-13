@@ -13,20 +13,26 @@ pages:
       it: '**Più di 1000 quest nuove**. Ogni starting zone ne ha 30–50, più una **bag quest gratuita** da 6 slot intorno al livello 6, i trainer junior delle gathering profession e un''introduzione al **camping**: sedersi vicino al fuoco di un campo dà **Boosted Rest**.'
     - en: '**Talents from level 10**, with a new milestone at 16 points next to the classic 11, 21 and 31. **Riding and dual spec at 40**. The Legacy system usually opens around 25, and its *Talented* perk brings talents up to 5 levels early.'
       it: '**Talenti dal 10**, con un nuovo traguardo a 16 punti oltre a quelli classici di 11, 21 e 31. **Riding e dual spec al 40**. Il Legacy system si apre di solito intorno al 25, e il perk *Talented* anticipa i talenti fino a 5 livelli.'
-    - en: '**New boats**: Stormwind Harbor ↔ Auberdine, Menethil Harbor ↔ Southshore ↔ Auberdine, Gadgetzan ↔ Powderfuse Port (Riverglades).'
+    - race: [human, dwarf, gnome, nightelf, skyborne]
+      en: '**New boats**: Stormwind Harbor ↔ Auberdine, Menethil Harbor ↔ Southshore ↔ Auberdine, Gadgetzan ↔ Powderfuse Port (Riverglades).'
       it: '**Nuove navi**: Stormwind Harbor ↔ Auberdine, Menethil Harbor ↔ Southshore ↔ Auberdine, Gadgetzan ↔ Powderfuse Port (Riverglades).'
+    - race: [orc, troll, tauren, undead, windshaper]
+      en: '**New boat**: Steamwheedle Port, in Tanaris ↔ Powderfuse Port (Riverglades). The zeppelins link Orgrimmar, the Undercity and Grom''gol as in Classic.'
+      it: '**Nuova nave**: Steamwheedle Port, a Tanaris ↔ Powderfuse Port (Riverglades). Gli zeppelin collegano Orgrimmar, Undercity e Grom''gol come in Classic.'
   - quote:
       en: '**How reliable is this?** The beta stopped at level 30. Up to 30 the route builds on routes that were tested in beta. From 30 to 40 the chapters follow the classic speed route for those levels, adapted to Forever''s quest XP, boats and new dungeons, and checked after launch against Forever''s quest data: they stay marked provisional until we''ve played them. **From 40 to 60** (the Riverglades to Silithus) the order comes from the Polestar route, built from players'' recordings, and every prerequisite is checked against Forever''s quest data.'
       it: '**Quanto è affidabile?** La beta si fermava al livello 30. Fino al 30 il percorso si basa su route testate in beta. Dal 30 al 40 i capitoli seguono il classico percorso veloce per quei livelli, adattato all''XP delle quest, alle navi e ai dungeon nuovi di Forever, e controllato dopo il lancio con i dati delle quest di Forever: restano segnati come provvisori finché non li abbiamo giocati. **Dal 40 al 60** (dalle Riverglades a Silithus) l''ordine viene dal percorso Polestar, costruito dalle registrazioni dei giocatori, e ogni prerequisito è controllato con i dati delle quest di Forever.'
 - title: {en: 'Dungeons: only when they pay off', it: 'Dungeon: solo quando conviene'}
   blocks:
-  - text:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    text:
       en: 'The goal is level 60 in the least time, so a dungeon is on the route only when its quests are worth more than the questing you would do in the same time. In Forever that usually means a dungeon close to where you already are, with most of its quests nearby. Each dungeon chapter tells you when to skip it: if the group doesn''t come together in about 10 minutes, keep questing.'
       it: 'L''obiettivo è il 60 nel minor tempo possibile, quindi un dungeon entra nel percorso solo se le sue quest rendono più del questing che faresti nello stesso tempo. In Forever questo vuol dire di solito un dungeon vicino a dove sei già, con quasi tutte le quest a portata di mano. Ogni capitolo con un dungeon ti dice quando saltarlo: se il gruppo non si forma in circa 10 minuti, continua a fare quest.'
   - text:
       en: '**If you are behind the chapter levels**, don''t skip the optional dungeons: their quests are the fastest way to catch up, and with a group the run often takes less time than the questing it replaces.'
       it: '**Se sei indietro rispetto ai livelli dei capitoli**, non saltare i dungeon opzionali: le loro quest sono il modo più rapido per recuperare, e con un gruppo la run spesso dura meno del questing che sostituisce.'
-  - table:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    table:
       head: [Dungeon, {en: 'On the route?', it: 'Nel percorso?'}, {en: Why, it: Perché}]
       rows:
       - [Hall of Thanes, {en: 'Yes', it: Sì}, {en: 'Under Ironforge, five quests in one run', it: 'Sotto Ironforge, cinque quest in una run'}]
@@ -42,20 +48,57 @@ pages:
       - [Blackrock Depths, 'No', {en: A long run; at 50–51 its quests are for groups of 52–60, it: Una run lunga; al 50–51 le sue quest sono per gruppi di 52–60}]
       - [Dire Maul, 'No', {en: 'In Feralas, which the route leaves at 53; from 56 Mount Hyjal pays more in the same time', it: 'A Feralas, che il percorso lascia al 53; dal 56 Mount Hyjal rende di più nello stesso tempo'}]
       - [The Shaper's Terrace, {en: If a group forms, it: Se si forma un gruppo}, {en: 'New in Forever (58–60), entrance above Marshal''s Refuge in Un''Goro, on the way to Silithus. Its quests are still unclear in the sources: a bonus run with the 10-minute rule', it: 'Nuovo in Forever (58–60), ingresso sopra Marshal''s Refuge a Un''Goro, sulla strada per Silithus. Le fonti non sono ancora chiare sulle sue quest: una run extra con la regola dei 10 minuti'}]
-      - ['Lower Blackrock Spire, Stratholme, Scholomance', 'No', {en: Long runs for groups of 58–60, it: Run lunghe per gruppi di 58–60}]
+      - ['Lower and Upper Blackrock Spire, Stratholme, Scholomance', 'No', {en: Long runs for groups of 58–60, it: Run lunghe per gruppi di 58–60}]
       - [Blackmaw Hold, 'No', {en: 'New in Forever (55–60, Azshara); its quests start with Mathrengyl in Darnassus and Ekkal in Azshara, which the route leaves at 52–53', it: 'Nuovo in Forever (55–60, Azshara); le sue quest partono da Mathrengyl a Darnassus e da Ekkal ad Azshara, che il percorso lascia al 52–53'}]
       - [Uldaman, 'No', {en: 'Its quests start in the Badlands and Loch Modan, off this route', it: 'Le sue quest partono dalle Badlands e da Loch Modan, fuori da questo percorso'}]
       - [Maraudon, 'No', {en: Its quests need trips across Desolace; Shen'dralas and Feralas pay more in the same time, it: Le sue quest richiedono giri per Desolace; Shen'dralas e Feralas rendono di più nello stesso tempo}]
       - [Blackfathom Deeps, 'No', {en: Two boat trips and two Darnassus visits for one dungeon, it: Due viaggi in nave e due visite a Darnassus per un solo dungeon}]
       - [Gnomeregan, 'No', {en: 'Long run, quests spread around Ironforge and Dun Morogh', it: 'Run lunga, quest sparse tra Ironforge e Dun Morogh'}]
       - ['Scarlet Monastery, Razorfen Kraul, Razorfen Downs', 'No', {en: Far from the route in this level range, it: Lontani dal percorso a questi livelli}]
+  - race: [orc, troll, tauren, undead, windshaper]
+    text:
+      en: 'The Horde route has no dungeon runs of its own: every dungeon is a prep guide, opened from the skull button. Each guide takes all of the dungeon''s quests, so the run gives as much XP as it can. The menu shows how much quest XP each one still gives at your level.'
+      it: 'Il percorso dell''Orda non ha run di dungeon proprie: ogni dungeon è una guida di preparazione, che si apre dal pulsante con il teschio. Ogni guida prende tutte le quest del dungeon, così la run rende tutta l''XP possibile. Il menu mostra quanta XP di quest dà ancora ognuna al tuo livello.'
+  - race: [orc, troll, tauren, undead, windshaper]
+    table:
+      head: [Dungeon, {en: Levels, it: Livelli}, {en: Zone, it: Zona}]
+      rows:
+      - ['Ragefire Chasm', '13–18', 'Orgrimmar']
+      - ['Ruins of Lordaeron', '15–22', 'Tirisfal Glades']
+      - ['Wailing Caverns', '15–24', 'The Barrens']
+      - ['Shadowfang Keep', '18–25', 'Silverpine Forest']
+      - ['Blackfathom Deeps', '24–32', 'Ashenvale']
+      - ['City of Dalaran', '30–35', 'Alterac Mountains']
+      - ['Razorfen Kraul', '29–38', 'The Barrens']
+      - ['Gnomeregan', '29–38', 'Dun Morogh']
+      - ['Scarlet Monastery', '30–46', 'Tirisfal Glades']
+      - ['The Drowned City', '35–42', 'Stranglethorn Vale']
+      - ['Razorfen Downs', '37–46', 'The Barrens']
+      - ['Krol''dok Stronghold', '40–47', 'The Riverglades']
+      - ['Uldaman', '41–51', 'Badlands']
+      - ['Zul''Farrak', '44–54', 'Tanaris']
+      - ['Maraudon', '46–55', 'Desolace']
+      - ['Alcaz Island Prison', '48–55', 'Dustwallow Marsh']
+      - ['Sunken Temple', '50–60', 'Swamp of Sorrows']
+      - ['Blackrock Depths', '52–60', 'Burning Steppes']
+      - ['Dire Maul', '54–60', 'Feralas']
+      - ['Lower Blackrock Spire', '55–60', 'Burning Steppes']
+      - ['Upper Blackrock Spire', '57–60', 'Burning Steppes']
+      - ['Blackmaw Hold', '55–60', 'Azshara']
+      - ['The Shaper''s Terrace', '58–60', 'Un''Goro Crater']
+      - ['Stratholme', '58–60', 'Eastern Plaguelands']
+      - ['Scholomance', '58–60', 'Western Plaguelands']
 - title: {en: XP bonuses, it: Bonus di XP}
   blocks:
   - list:
     - en: '**Rested XP builds only in inns, capital cities or a sleeping bag.** Anywhere else it doesn''t build at all, so always end a session in an inn or a capital: hearth or fly there before you log out. Rested XP doubles the XP from kills until it runs out, but doesn''t boost quest XP.'
       it: '**Il Rested XP si accumula solo in una inn, in una capitale o in un sleeping bag.** Altrove non si accumula affatto, quindi chiudi sempre la sessione in una inn o in una capitale: usa l''hearthstone o vola lì prima di disconnetterti. Il Rested XP raddoppia l''XP dalle uccisioni finché non si esaurisce, ma non aumenta quella delle quest.'
-    - en: '**Well Fed: +5% XP from kills.** Almost every cooked food gives it for about 15 minutes after 10 seconds of eating. It doesn''t survive death and doesn''t apply to quests. Learn Cooking in Kharanos (*Dun Morogh* chapter) and cook the meat you loot.'
+    - race: [human, dwarf, gnome, nightelf, skyborne]
+      en: '**Well Fed: +5% XP from kills.** Almost every cooked food gives it for about 15 minutes after 10 seconds of eating. It doesn''t survive death and doesn''t apply to quests. Learn Cooking in Kharanos (*Dun Morogh* chapter) and cook the meat you loot.'
       it: '**Well Fed: +5% di XP dalle uccisioni.** Quasi tutto il cibo cucinato lo dà per circa 15 minuti, dopo 10 secondi che mangi. Si perde se muori e non vale per le quest. Impara Cooking a Kharanos (capitolo *Dun Morogh*) e cucina la carne che raccogli.'
+    - race: [orc, troll, tauren, undead, windshaper]
+      en: '**Well Fed: +5% XP from kills.** Almost every cooked food gives it for about 15 minutes after 10 seconds of eating. It doesn''t survive death and doesn''t apply to quests. Learn Cooking in your starting zone, with *Camping 101: Cooking*, and cook the meat you loot.'
+      it: '**Well Fed: +5% di XP dalle uccisioni.** Quasi tutto il cibo cucinato lo dà per circa 15 minuti, dopo 10 secondi che mangi. Si perde se muori e non vale per le quest. Impara Cooking nella tua zona iniziale, con *Camping 101: Cooking*, e cucina la carne che raccogli.'
     - class: [priest]
       en: '**Smoothies are the Priest''s food.** They are new Forever drinks that restore mana and give Well Fed with Spirit, so you get the XP bonus while you drink anyway. The first is **Venomous Smoothie** at Cooking 25 (Refreshing Spring Water, Mild Spices, Small Venom Sac). Smoothie recipes are bought with Merchant''s Favor from the Cooking vendors of the trade camps (30 Favor for the Venomous Smoothie); the Forever Chef addon shows where each recipe is.'
       it: '**Gli smoothie sono il cibo del Priest.** Sono bevande nuove di Forever che ripristinano mana e danno Well Fed con Spirit, quindi ottieni il bonus di XP mentre bevi comunque. Il primo è il **Venomous Smoothie** a Cooking 25 (Refreshing Spring Water, Mild Spices, Small Venom Sac). Le ricette degli smoothie si comprano con il Merchant''s Favor dai venditori di Cooking dei trade camp (30 Favor per il Venomous Smoothie); l''addon Forever Chef mostra dove si trova ogni ricetta.'
@@ -74,10 +117,14 @@ pages:
     - class: [shaman]
       en: '**A Shaman drinks between pulls**: cook the meat you loot and eat it at the same time for Well Fed.'
       it: '**Uno Shaman beve tra un pull e l''altro**: cucina la carne che raccogli e mangiala insieme per il Well Fed.'
-    - en: '**Boosted Rest**: sit by a camp''s fire (*The Great Outdoors* in Dun Morogh teaches it).'
+    - race: [human, dwarf, gnome, nightelf, skyborne]
+      en: '**Boosted Rest**: sit by a camp''s fire (*The Great Outdoors* in Dun Morogh teaches it).'
       it: '**Boosted Rest**: siediti vicino al fuoco di un campo (te lo insegna *The Great Outdoors* in Dun Morogh).'
-    - en: '**Cozy Sleeping Bag: up to +3% XP** for an hour after you lie in it for 3 minutes, and it counts as a rested area, even while logged out. Use it during breaks you take anyway and at the end of a session. Take its first quest in *Westfall I*; the rest of the chain runs through The Barrens, Stonetalon Mountains, Loch Modan and Thoradin''s Wall, and the guide does all of it at 33–37: you get the bag on Thoradin''s Wall in *Alterac · Arathi Highlands*.'
-      it: '**Cozy Sleeping Bag: fino a +3% di XP** per un''ora dopo esserci rimasto sdraiato 3 minuti, e conta come area rested, anche da disconnesso. Usalo nelle pause che fai comunque e a fine sessione. La prima quest si prende in *Westfall I*; il resto della chain passa da The Barrens, Stonetalon Mountains, Loch Modan e Thoradin''s Wall, e la guida la fa tutta tra il 33 e il 37: il sacco lo prendi su Thoradin''s Wall in *Alterac · Arathi Highlands*.'
+    - race: [orc, troll, tauren, undead, windshaper]
+      en: '**Boosted Rest**: sit by a camp''s fire (*The Great Outdoors* in your starting zone teaches it).'
+      it: '**Boosted Rest**: siediti vicino al fuoco di un campo (te lo insegna *The Great Outdoors* nella tua zona iniziale).'
+    - en: '**Cozy Sleeping Bag: up to +3% XP** for an hour after you lie in it for 3 minutes, and it counts as a rested area, even while logged out. Use it during breaks you take anyway and at the end of a session. Alliance: take its first quest in *Westfall I*; the rest of the chain runs through The Barrens, Stonetalon Mountains, Loch Modan and Thoradin''s Wall, and the guide does all of it at 33–37: you get the bag on Thoradin''s Wall in *Alterac · Arathi Highlands*. Horde: the chain starts in *The Southern Barrens*, crosses to Westfall from *Stranglethorn Vale I*, goes on in Stonetalon at the start of *Desolace*, and ends at 39 on the Loch Modan dam and Thoradin''s Wall, at the end of *Arathi Highlands*.'
+      it: '**Cozy Sleeping Bag: fino a +3% di XP** per un''ora dopo esserci rimasto sdraiato 3 minuti, e conta come area rested, anche da disconnesso. Usalo nelle pause che fai comunque e a fine sessione. Alleanza: la prima quest si prende in *Westfall I*; il resto della chain passa da The Barrens, Stonetalon Mountains, Loch Modan e Thoradin''s Wall, e la guida la fa tutta tra il 33 e il 37: il sacco lo prendi su Thoradin''s Wall in *Alterac · Arathi Highlands*. Orda: la chain parte in *The Southern Barrens*, passa a Westfall da *Stranglethorn Vale I*, prosegue a Stonetalon all''inizio di *Desolace* e finisce al 39 sulla diga di Loch Modan e su Thoradin''s Wall, alla fine di *Arathi Highlands*.'
 - title: {en: 'Gold for level 40: riding and dual spec', it: 'Gold per il 40: riding e dual spec'}
   blocks:
   - text:
@@ -113,7 +160,8 @@ pages:
       it: '**Dal 22 la spesa sono i poison**: compra reagenti e fiale dal venditore di poison, non all''Auction House. Impara Pick Pocket al 4 e usalo sugli umanoidi prima di ucciderli: ti paga il training.'
 - title: {en: The route, it: Il percorso}
   blocks:
-  - table:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    table:
       head: [{en: Levels, it: Livelli}, {en: Where, it: Dove}, Dungeon]
       rows:
       - {race: [gnome, dwarf], cells: [1–11, {en: 'Dun Morogh: Coldridge Valley, Kharanos, eastern Dun Morogh', it: 'Dun Morogh: Coldridge Valley, Kharanos, est della zona'}, —]}
@@ -154,15 +202,64 @@ pages:
       - [56–57, '**Mount Hyjal** I: Tainted Foothills, Moonglade', —]
       - [57–59, {en: '**Mount Hyjal** II: Elderwild and the Summit', it: '**Mount Hyjal** II: Elderwild e il Summit'}, —]
       - [59–60, Silithus, {en: '**The Shaper''s Terrace** (58–60), if a group forms', it: '**The Shaper''s Terrace** (58–60), se si forma un gruppo'}]
-  - text:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    text:
       en: New Forever zones and dungeons are in bold. Mount Hyjal is reached from Winterspring through Darkwhisper Gorge.
       it: Zone e dungeon nuovi di Forever sono in grassetto. A Mount Hyjal si arriva da Winterspring attraverso Darkwhisper Gorge.
-  - heading:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    heading:
       en: Dungeons off the route
       it: Dungeon fuori percorso
-  - text:
+  - race: [human, dwarf, gnome, nightelf, skyborne]
+    text:
       en: 'Wailing Caverns, Razorfen Kraul and Razorfen Downs (The Barrens) and Shadowfang Keep (Silverpine Forest) are in Horde territory. They are left out of the main route: they are worth the trip only if you find a group with the quests. Ruins of Lordaeron (15–20) is a new dungeon in Tirisfal Glades. Alliance players can enter it and get four quests that start inside, but it''s deep in Horde land, and its quests are grey by the time the route reaches Southshore.'
       it: 'Wailing Caverns, Razorfen Kraul e Razorfen Downs (The Barrens) e Shadowfang Keep (Silverpine Forest) sono in territorio Horde. Sono fuori dal percorso principale: valgono il viaggio solo se trovi un gruppo con le quest. Ruins of Lordaeron (15–20) è un dungeon nuovo nelle Tirisfal Glades. L''Alliance può entrarci e ha quattro quest che iniziano dentro, ma è in piena terra Horde, e quando il percorso arriva a Southshore le sue quest sono ormai grigie.'
+  - race: [orc, troll, tauren, undead, windshaper]
+    table:
+      head: [{en: Levels, it: Livelli}, {en: Where, it: Dove}]
+      rows:
+      - {race: [orc, troll], cells: ['1–12', {en: 'Durotar: Valley of Trials, Razor Hill, Sen''jin Village', it: 'Durotar: Valley of Trials, Razor Hill, Sen''jin Village'}]}
+      - {race: [tauren], cells: ['1–12', {en: 'Mulgore: Camp Narache, Bloodhoof Village, Thunder Bluff', it: 'Mulgore: Camp Narache, Bloodhoof Village, Thunder Bluff'}]}
+      - {race: [undead], cells: ['1–13', {en: 'Tirisfal Glades: Deathknell, Brill, the Undercity', it: 'Tirisfal Glades: Deathknell, Brill, Undercity'}]}
+      - {race: [undead], cells: ['13–16', {en: 'Silverpine Forest, then the zeppelin to Orgrimmar', it: 'Silverpine Forest, poi lo zeppelin per Orgrimmar'}]}
+      - {race: [windshaper], cells: ['1–14', {en: 'Zephras Isle, then the skyship to Mulgore', it: 'Zephras Isle, poi la nave volante per Mulgore'}]}
+      - ['12–18', 'The Barrens']
+      - ['18–21', {en: 'The Barrens, Stonetalon Mountains', it: 'The Barrens e Stonetalon Mountains'}]
+      - ['21–25', 'Hillsbrad Foothills']
+      - ['24–26', 'The Southern Barrens']
+      - ['26–27', 'Stonetalon Mountains']
+      - ['27–29', 'Ashenvale']
+      - ['29–30', 'Thousand Needles']
+      - ['30–31', 'Hillsbrad Foothills II']
+      - ['31–32', 'Stranglethorn Vale I']
+      - ['32–33', {en: 'Thousand Needles II, The Shimmering Flats', it: 'Thousand Needles II e The Shimmering Flats'}]
+      - ['33–35', 'Desolace']
+      - ['35–37', 'Stranglethorn Vale II']
+      - ['37–38', {en: 'Hillsbrad Foothills III, Alterac Mountains', it: 'Hillsbrad Foothills III e Alterac Mountains'}]
+      - ['38–39', 'Arathi Highlands']
+      - ['39–40', 'Dustwallow Marsh']
+      - ['40–42', {en: '**The Riverglades** I: Rog''mar and Sunnyglade', it: '**The Riverglades** I: Rog''mar e Sunnyglade'}]
+      - ['42–45', {en: '**The Riverglades** II: Bolder''ok and Powderfuse Port', it: '**The Riverglades** II: Bolder''ok e Powderfuse Port'}]
+      - ['45', '**Shen''dralas**']
+      - ['45–46', 'Feralas']
+      - ['46–48', 'Tanaris']
+      - ['48–49', 'The Hinterlands']
+      - ['49–50', 'Stranglethorn Vale III']
+      - ['50–51', {en: 'Swamp of Sorrows, Blasted Lands', it: 'Swamp of Sorrows e Blasted Lands'}]
+      - ['51–52', {en: 'Burning Steppes, Searing Gorge', it: 'Burning Steppes e Searing Gorge'}]
+      - ['52–53', 'Un''Goro Crater']
+      - ['53–54', 'Azshara']
+      - ['54–55', {en: 'Felwood, Winterspring', it: 'Felwood e Winterspring'}]
+      - ['55–56', {en: 'Winterspring, Un''Goro Crater', it: 'Winterspring e Un''Goro Crater'}]
+      - ['56–57', {en: 'Felwood, Winterspring II', it: 'Felwood e Winterspring II'}]
+      - ['57–58', {en: 'Western and Eastern Plaguelands', it: 'Western e Eastern Plaguelands'}]
+      - ['58–59', '**Mount Hyjal** I: Tainted Foothills']
+      - ['59–60', {en: '**Mount Hyjal** II: Elderwild and the Summit', it: '**Mount Hyjal** II: Elderwild e il Summit'}]
+      - ['59–60', 'Silithus']
+  - race: [orc, troll, tauren, undead, windshaper]
+    text:
+      en: 'New Forever zones are in bold. The Horde route has no dungeon runs: every dungeon is a prep guide, on the Dungeons page.'
+      it: 'Le zone nuove di Forever sono in grassetto. Il percorso dell''Orda non ha run di dungeon: ogni dungeon è una guida di preparazione, nella pagina Dungeon.'
 - title: {en: Racials, it: Racial}
   blocks:
   - text:
@@ -188,6 +285,26 @@ pages:
     list:
     - en: '**High Order Skyborne**: **Elemental Insight** adds 5% damage against elementals, **Read Leyline** reads the ley lines (Zephras Isle uses it in a quest) and **Walk on Air** lets you float down from heights.'
       it: '**High Order Skyborne**: **Elemental Insight** aggiunge il 5% di danno contro gli elementali, **Read Leyline** legge le ley line (Zephras Isle la usa in una quest) e **Walk on Air** ti fa scendere planando dall''alto.'
+  - race: [orc]
+    list:
+    - en: '**Orc**: **Blood Fury** adds 10% attack power and spell power for 15 seconds (2-minute cooldown): use it on a hard pull. **Shatter Curse** removes curses and cuts the magic damage you take for a few seconds. **Hardiness** makes stuns 20% shorter, and **Command** adds 5% damage to Hunter and Warlock pets.'
+      it: '**Orc**: **Blood Fury** aggiunge il 10% di attack power e spell power per 15 secondi (cooldown di 2 minuti): usala su un pull difficile. **Shatter Curse** rimuove le maledizioni e riduce per qualche secondo i danni magici che subisci. **Hardiness** accorcia gli stun del 20%, e **Command** aggiunge il 5% di danni ai pet di Hunter e Warlock.'
+  - race: [troll]
+    list:
+    - en: '**Troll**: **Berserking** adds 10% attack and casting speed for 15 seconds. **Rapid Regeneration** is a channel that restores half your health over 6 seconds; moving, acting or taking damage stops it, so use it after a fight instead of eating. **Beast Slaying** adds 5% damage against beasts, and **Regeneration** raises your health regeneration, also in combat.'
+      it: '**Troll**: **Berserking** aggiunge il 10% di velocità d''attacco e di lancio per 15 secondi. **Rapid Regeneration** è un canale che ridà metà della vita in 6 secondi; muoverti, agire o subire danni lo interrompe, quindi usalo dopo un combattimento invece di mangiare. **Beast Slaying** aggiunge il 5% di danni contro le bestie, e **Regeneration** aumenta la rigenerazione della vita, anche in combattimento.'
+  - race: [tauren]
+    list:
+    - en: '**Tauren**: **War Stomp** stuns up to 5 enemies within 8 yards for 2 seconds. **Cultivation** makes a second copy of a nearby herb that you can pick without Herbalism. **Endurance** adds 5% health, and **Plainsrunning** builds up to 60% extra run speed while you keep moving on foot.'
+      it: '**Tauren**: **War Stomp** stordisce fino a 5 nemici entro 8 yard per 2 secondi. **Cultivation** crea una seconda copia di un''erba vicina che puoi raccogliere senza Herbalism. **Endurance** aggiunge il 5% di vita, e **Plainsrunning** accumula fino al 60% di velocità di corsa in più finché continui a muoverti a piedi.'
+  - race: [undead]
+    list:
+    - en: '**Undead**: **Will of the Forsaken** breaks Charm, Fear and Sleep. **Cannibalize** eats a humanoid or undead corpse within 5 yards and restores health and mana for 10 seconds: it replaces food and water after a fight. **Touch of the Grave** sometimes drains health from your target, and **Underwater Breathing** makes your breath last much longer.'
+      it: '**Undead**: **Will of the Forsaken** spezza Charm, Fear e Sleep. **Cannibalize** mangia un cadavere umanoide o non morto entro 5 yard e ridà vita e mana per 10 secondi: sostituisce cibo e acqua dopo un combattimento. **Touch of the Grave** a volte drena vita dal bersaglio, e **Underwater Breathing** fa durare molto di più il respiro.'
+  - race: [windshaper]
+    list:
+    - en: '**Windshaper Skyborne**: **Walk on Air** lets you glide down from heights, as for the High Order. **Skysight** raises your run speed for a short time, more after you charge it at an Elemental Convergence. **Wind Blessed** adds a little haste, and **Elemental Insight** adds 5% damage against elementals.'
+      it: '**Windshaper Skyborne**: **Walk on Air** ti fa planare dall''alto, come per l''High Order. **Skysight** aumenta per poco la velocità di corsa, di più dopo averla caricata a un''Elemental Convergence. **Wind Blessed** aggiunge un po'' di haste, e **Elemental Insight** aggiunge il 5% di danni contro gli elementali.'
 
 classes:
   priest:

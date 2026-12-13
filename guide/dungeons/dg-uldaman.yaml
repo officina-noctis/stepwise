@@ -4,6 +4,7 @@
 title: Uldaman
 zone: Badlands
 levels: 41–51
+faction: alliance
 sections:
 - title: {en: 1 · Ironforge and Loch Modan (38+), it: 1 · Ironforge e Loch Modan (38+)}
   steps:

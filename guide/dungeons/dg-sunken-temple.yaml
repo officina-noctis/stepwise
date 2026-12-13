@@ -4,6 +4,7 @@
 title: Sunken Temple
 zone: Swamp of Sorrows
 levels: 50–60
+faction: alliance
 sections:
 - title: {en: 1 · Stormwind and the Swamp of Sorrows (46+), it: 1 · Stormwind e la Swamp of Sorrows (46+)}
   steps:

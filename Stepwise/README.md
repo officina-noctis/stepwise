@@ -6,26 +6,11 @@ complete and turn in quests.
 
 ## Routes
 
-The guide covers every Alliance race and class (28 pairs). The addon reads your race and
-class at login and picks the route on its own:
+The guide covers every race and class of both factions, from the starting zone to 60. The addon reads your race and class at login and picks your route on its own: class and race steps only show for the characters they're written for.
 
-| Race | Classes | Starting zone |
-| --- | --- | --- |
-| Human | Warrior, Paladin, Hunter, Rogue, Priest, Mage, Warlock | Elwynn Forest (1-11) |
-| Dwarf | Warrior, Paladin, Hunter, Rogue, Priest, Shaman | Dun Morogh (1-11) |
-| Gnome | Warrior, Rogue, Priest, Mage, Warlock | Dun Morogh (1-11) |
-| Night Elf | Warrior, Hunter, Rogue, Priest, Druid | Teldrassil (1-12) |
-| High Order Skyborne | Warrior, Hunter, Rogue, Mage, Druid | Zephras Isle (1-13) |
+Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the Horde. A prep guide can be opened as a detour from the route and brings you back to it when you're done.
 
-After the starting zone every route goes on through Loch Modan, Westfall, Wetlands,
-Stranglethorn Vale, The Riverglades, Mount Hyjal and more, up to Silithus at 60. Class and
-race steps only show for the characters they're written for. 26 dungeon prep guides can be
-opened as a detour from the route and bring you back to it when you're done.
-
-A character that already has some levels when the addon is first installed starts at the
-chapter and section of its level (a level 7 dwarf: Dun Morogh, *Brewnall Village and Frostmane
-Hold (7–9)*): the steps before it count as done. Right-click a step to change it, or
-`/sw reset confirm` to place the guide for your level again.
+A character that already has some levels when the addon is first installed starts at the chapter and section of its level: the steps before it count as done. Right-click a step to change it, or `/sw reset confirm` to place the guide for your level again.
 
 ## Overview and talents
 

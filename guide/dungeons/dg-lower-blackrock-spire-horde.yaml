@@ -1,0 +1,181 @@
+# dg-lower-blackrock-spire-horde: Lower Blackrock Spire (Horde)
+# Format: guide/README.md
+
+title: Lower Blackrock Spire
+zone: Burning Steppes
+levels: 55–60
+faction: horde
+sections:
+- title: {en: 1 · Kargath (55+), it: 1 · Kargath (55+)}
+  steps:
+  - id: ylb001
+    k: A
+    loc: out
+    en: '**Blood and Thunder** from Warlord Goretooth, in the tower of Kargath @(5.8,47.5|Badlands)'
+    it: '**Blood and Thunder** dal Warlord Goretooth, nella torre di Kargath @(5.8,47.5|Badlands)'
+  - id: ylb002
+    k: T
+    loc: out
+    en: '**Blood and Thunder** to Warlord Goretooth: he gives you his orders'
+    it: '**Blood and Thunder** al Warlord Goretooth: ti dà i suoi ordini'
+  - id: ylb003
+    k: A
+    loc: out
+    en: '**Warlord''s Command**: right-click Warlord Goretooth''s Command, the letter he gives you'
+    it: '**Warlord''s Command**: clicca col destro Warlord Goretooth''s Command, la lettera che ti dà'
+  - id: ylb004
+    k: A
+    loc: out
+    en: '**The Pack Mistress** from Galamav the Marksman, beside him @(6.0,47.7|Badlands)'
+    it: '**The Pack Mistress** da Galamav the Marksman, accanto a lui @(6.0,47.7|Badlands)'
+  - id: ylb005
+    k: A
+    loc: out
+    en: '**Operative Bijou** from Grandmaster Lexlort @(5.9,47.6|Badlands)'
+    it: '**Operative Bijou** dal Grandmaster Lexlort @(5.9,47.6|Badlands)'
+  - id: ylb006
+    k: G
+    loc: out
+    en: fly from Kargath to Flame Crest
+    it: vola da Kargath a Flame Crest
+  - id: ylb007
+    k: A
+    loc: out
+    en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** from Kibler, in the Flame Crest cave @(65.9,21.9|Burning Steppes)'
+    it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** da Kibler, nella grotta di Flame Crest @(65.9,21.9|Burning Steppes)'
+  - id: ylb008
+    k: A
+    loc: out
+    en: '**Mother''s Milk** from Ragged John, just outside the cave @(65.0,23.8|Burning Steppes)'
+    it: '**Mother''s Milk** da Ragged John, appena fuori dalla grotta @(65.0,23.8|Burning Steppes)'
+  - id: ylb009
+    k: G
+    loc: out
+    en: west into Blackrock Mountain and up to Lower Blackrock Spire
+    it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: ylb030
+    k: A
+    loc: in
+    en: '**Seal of Ascension** from Vaelan, the Scarshield Infiltrator near the start, from level 57. It leads to the key of Upper Blackrock Spire.'
+    it: '**Seal of Ascension** da Vaelan, lo Scarshield Infiltrator vicino all''inizio, dal livello 57. Porta alla chiave di Upper Blackrock Spire.'
+  - id: ylb010
+    k: D
+    loc: in
+    en: '**Kibler''s Exotic Pets**: cage a Bloodaxe Worg Pup with Kibler''s cage'
+    it: '**Kibler''s Exotic Pets**: metti in gabbia un Bloodaxe Worg Pup con la gabbia di Kibler'
+  - id: ylb011
+    k: D
+    loc: in
+    en: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Eggs from the egg sacs in the Skitterweb Tunnels'
+    it: '**En-Ay-Es-Tee-Why**: 15 Spire Spider Egg dalle sacche di uova negli Skitterweb Tunnels'
+  - id: ylb012
+    k: D
+    loc: in
+    en: '**Mother''s Milk**: let Mother Smolderweb poison you, then keep the debuff until you reach Ragged John'
+    it: '**Mother''s Milk**: fatti avvelenare da Mother Smolderweb, poi tieni il debuff fino a Ragged John'
+  - id: ylb013
+    k: A
+    loc: in
+    en: '**Urok Doomhowl** from Warosh, in Hordemar City'
+    it: '**Urok Doomhowl** da Warosh, a Hordemar City'
+  - id: ylb014
+    k: D
+    loc: in
+    en: '**Urok Doomhowl**: a Roughshod Pike and Omokk''s Head; use the head at Urok''s Tribute Pile past the Skitterweb Tunnels and kill Urok for Warosh''s Mojo'
+    it: '**Urok Doomhowl**: una Roughshod Pike e la testa di Omokk; usa la testa all''Urok''s Tribute Pile oltre gli Skitterweb Tunnels e uccidi Urok per il Warosh''s Mojo'
+  - id: ylb015
+    k: T
+    loc: in
+    en: '**Urok Doomhowl** to Warosh'
+    it: '**Urok Doomhowl** a Warosh'
+  - id: ylb016
+    k: T
+    loc: in
+    en: '**Operative Bijou** to Bijou, on a ledge over Hordemar City, up the ramp from Tazz''Alaor'
+    it: '**Operative Bijou** a Bijou, su una sporgenza sopra Hordemar City, su per la rampa da Tazz''Alaor'
+  - id: ylb017
+    k: A
+    loc: in
+    en: '**Bijou''s Belongings** from Bijou'
+    it: '**Bijou''s Belongings** da Bijou'
+  - id: ylb018
+    k: D
+    loc: in
+    en: '**Bijou''s Belongings**: the treasure box in a corner of Hordemar City; its spot changes'
+    it: '**Bijou''s Belongings**: la cassa del tesoro in un angolo di Hordemar City; il punto cambia'
+  - id: ylb019
+    k: T
+    loc: in
+    en: '**Bijou''s Belongings** to Bijou'
+    it: '**Bijou''s Belongings** a Bijou'
+  - id: ylb020
+    k: A
+    loc: in
+    en: '**Bijou''s Reconnaissance Report** from Bijou'
+    it: '**Bijou''s Reconnaissance Report** da Bijou'
+  - id: ylb021
+    k: D
+    loc: in
+    en: '**The Pack Mistress**: kill Halycon'
+    it: '**The Pack Mistress**: uccidi Halycon'
+  - id: ylb022
+    k: D
+    loc: in
+    en: '**Warlord''s Command**: kill War Master Voone, Highlord Omokk and Overlord Wyrmthalak, and take the Important Blackrock Documents from the scroll that spawns near one of them; its spot changes'
+    it: '**Warlord''s Command**: uccidi War Master Voone, Highlord Omokk e Overlord Wyrmthalak, e prendi gli Important Blackrock Documents dalla pergamena che compare vicino a uno di loro; il punto cambia'
+  - id: ylb031
+    k: D
+    loc: in
+    en: '**Seal of Ascension**: the Gemstone of Spirestone from Highlord Omokk, of Smolderthorn from War Master Voone and of Bloodaxe from Overlord Wyrmthalak, and the Unadorned Seal of Ascension from the Scarshield orcs'
+    it: '**Seal of Ascension**: la Gemstone of Spirestone da Highlord Omokk, quella di Smolderthorn da War Master Voone e quella di Bloodaxe da Overlord Wyrmthalak, e l''Unadorned Seal of Ascension dagli orchi Scarshield'
+  - id: ylb032
+    k: T
+    loc: in
+    en: '**Seal of Ascension** to Vaelan, back near the start'
+    it: '**Seal of Ascension** a Vaelan, di nuovo vicino all''inizio'
+  - id: ylb033
+    k: A
+    loc: in
+    en: 'the next **Seal of Ascension** from Vaelan: it goes on in the Upper Blackrock Spire guide'
+    it: 'la **Seal of Ascension** successiva da Vaelan: continua nella guida di Upper Blackrock Spire'
+- title:
+    en: 3 · Flame Crest and Kargath, after the run
+    it: 3 · Flame Crest e Kargath, dopo la run
+  steps:
+  - id: ylb023
+    k: T
+    loc: out
+    en: '**Mother''s Milk** to Ragged John, still poisoned @(65.0,23.8|Burning Steppes)'
+    it: '**Mother''s Milk** a Ragged John, ancora avvelenato @(65.0,23.8|Burning Steppes)'
+  - id: ylb024
+    k: T
+    loc: out
+    en: '**Kibler''s Exotic Pets** and **En-Ay-Es-Tee-Why** to Kibler @(65.9,21.9|Burning Steppes)'
+    it: '**Kibler''s Exotic Pets** e **En-Ay-Es-Tee-Why** a Kibler @(65.9,21.9|Burning Steppes)'
+  - id: ylb025
+    k: G
+    loc: out
+    en: fly from Flame Crest to Kargath
+    it: vola da Flame Crest a Kargath
+  - id: ylb026
+    k: T
+    loc: out
+    en: '**Warlord''s Command** to Warlord Goretooth @(5.8,47.5|Badlands)'
+    it: '**Warlord''s Command** al Warlord Goretooth @(5.8,47.5|Badlands)'
+  - id: ylb027
+    k: A
+    loc: out
+    en: '**Eitrigg''s Wisdom** from Warlord Goretooth. It goes to Eitrigg and Thrall in Orgrimmar, and leads to Upper Blackrock Spire.'
+    it: '**Eitrigg''s Wisdom** dal Warlord Goretooth. Porta da Eitrigg e Thrall a Orgrimmar, e poi a Upper Blackrock Spire.'
+  - id: ylb028
+    k: T
+    loc: out
+    en: '**The Pack Mistress** to Galamav the Marksman @(6.0,47.7|Badlands)'
+    it: '**The Pack Mistress** a Galamav the Marksman @(6.0,47.7|Badlands)'
+  - id: ylb029
+    k: T
+    loc: out
+    en: '**Bijou''s Reconnaissance Report** to Grandmaster Lexlort @(5.9,47.6|Badlands)'
+    it: '**Bijou''s Reconnaissance Report** al Grandmaster Lexlort @(5.9,47.6|Badlands)'

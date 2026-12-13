@@ -4,6 +4,7 @@
 title: Scholomance
 zone: Western Plaguelands
 levels: 58–60
+faction: alliance
 sections:
 - title: {en: 1 · The Skeleton Key (55+), it: 1 · La Skeleton Key (55+)}
   steps:

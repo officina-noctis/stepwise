@@ -1,0 +1,122 @@
+# dg-razorfen-kraul-horde: Razorfen Kraul (Horde)
+# Format: guide/README.md
+
+title: Razorfen Kraul
+zone: The Barrens
+levels: 29–38
+faction: horde
+sections:
+- title: {en: 1 · Before the run (29+), it: 1 · Prima della run (29+)}
+  steps:
+  - id: yrk001
+    k: A
+    loc: out
+    en: '**Going, Going, Guano!** from Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity), if you pass through the Undercity'
+    it: '**Going, Going, Guano!** dal Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity), se passi da Undercity'
+  - id: yrk002
+    k: A
+    loc: out
+    en: '**A Vengeful Fate** from Auld Stonespire, on Hunter Rise @(36.0,59.9|Thunder Bluff)'
+    it: '**A Vengeful Fate** da Auld Stonespire, su Hunter Rise @(36.0,59.9|Thunder Bluff)'
+  - id: yrk003
+    k: A
+    loc: out
+    en: '**Blueleaf Tubers** from Mebok Mizzyrix @(62.4,37.6|The Barrens), if you didn''t take it in the Barrens'
+    it: '**Blueleaf Tubers** da Mebok Mizzyrix @(62.4,37.6|The Barrens), se non l''hai presa nelle Barrens'
+  - id: yrk004
+    k: D
+    loc: out
+    en: '**Blueleaf Tubers**: take the Crate With Holes, the Snufflenose Owner''s Manual and the Snufflenose Command Stick from the crates beside Mebok @(62.3,37.6|The Barrens)'
+    it: '**Blueleaf Tubers**: prendi la Crate With Holes, lo Snufflenose Owner''s Manual e lo Snufflenose Command Stick dalle casse accanto a Mebok @(62.3,37.6|The Barrens)'
+  - id: yrk005
+    k: A
+    class: [warrior]
+    loc: out
+    en: '**Brutal Armor** from Thun''grim Firegaze, east of the Crossroads @(57.2,30.3|The Barrens), after Trial at the Field of Giants. Besides Roogug''s vial it needs 15 Smoky Iron Ingots from the Windshear kobolds of Stonetalon Mountains, 10 Powdered Azurite from the Hillsbrad Miners and 10 Iron Bars: buy the bars at the Orgrimmar Auction House.'
+    it: '**Brutal Armor** da Thun''grim Firegaze, a est del Crossroads @(57.2,30.3|The Barrens), dopo Trial at the Field of Giants. Oltre alla fiala di Roogug servono 15 Smoky Iron Ingot dai coboldi Windshear di Stonetalon Mountains, 10 Powdered Azurite dagli Hillsbrad Miner e 10 Iron Bar: compra le barre all''Auction House di Orgrimmar.'
+  - id: yrk006
+    k: G
+    loc: out
+    en: ride south along the Southern Gold Road. Just before the Great Lift, go west along the brambles to the Razorfen Kraul entrance.
+    it: cavalca a sud lungo la Southern Gold Road. Poco prima del Great Lift, vai a ovest lungo i rovi fino all'ingresso di Razorfen Kraul.
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: yrk007
+    k: D
+    class: [warrior]
+    loc: in
+    en: '**Brutal Armor**: the Vial of Phlogiston from Roogug, the first boss'
+    it: '**Brutal Armor**: la Vial of Phlogiston da Roogug, il primo boss'
+  - id: yrk008
+    k: D
+    loc: in
+    en: '**Blueleaf Tubers**: use the Crate With Holes to call a Snufflenose Gopher, then the Command Stick to send it digging. You need 6 Blueleaf Tubers.'
+    it: '**Blueleaf Tubers**: usa la Crate With Holes per chiamare uno Snufflenose Gopher, poi il Command Stick per mandarlo a scavare. Servono 6 Blueleaf Tuber.'
+  - id: yrk009
+    k: D
+    loc: in
+    en: '**Going, Going, Guano!**: 1 Kraul Guano from the Kraul Bats and Greater Kraul Bats'
+    it: '**Going, Going, Guano!**: 1 Kraul Guano dai Kraul Bat e Greater Kraul Bat'
+  - id: yrk010
+    k: A
+    loc: in
+    en: '**Willix the Importer** from Willix the Importer, in a tent near Charlga Razorflank, the last boss'
+    it: '**Willix the Importer** da Willix the Importer, in una tenda vicino a Charlga Razorflank, l''ultimo boss'
+  - id: yrk011
+    k: D
+    loc: in
+    en: '**A Vengeful Fate**: Razorflank''s Heart from Charlga Razorflank'
+    it: '**A Vengeful Fate**: il Razorflank''s Heart da Charlga Razorflank'
+  - id: yrk019
+    k: A
+    loc: in
+    en: '**An Unholy Alliance** from the Small Scroll that Charlga Razorflank drops'
+    it: '**An Unholy Alliance** dallo Small Scroll che lascia Charlga Razorflank'
+  - id: yrk012
+    k: D
+    loc: in
+    en: '**Willix the Importer**: escort Willix out of the dungeon. Stay close to him: the quest fails if he gets too far from you.'
+    it: '**Willix the Importer**: scorta Willix fuori dal dungeon. Stagli vicino: la quest fallisce se si allontana troppo da te.'
+  - id: yrk013
+    k: T
+    loc: out
+    en: '**Willix the Importer** to Willix, just outside the portal'
+    it: '**Willix the Importer** a Willix, appena fuori dal portale'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: yrk014
+    k: G
+    loc: out
+    en: back north along the Southern Gold Road to Ratchet
+    it: torna a nord lungo la Southern Gold Road fino a Ratchet
+  - id: yrk015
+    k: T
+    loc: out
+    en: '**Blueleaf Tubers** to Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+    it: '**Blueleaf Tubers** a Mebok Mizzyrix @(62.4,37.6|The Barrens)'
+  - id: yrk016
+    k: T
+    class: [warrior]
+    loc: out
+    en: '**Brutal Armor** to Thun''grim Firegaze, once you have all the parts @(57.2,30.3|The Barrens)'
+    it: '**Brutal Armor** a Thun''grim Firegaze, quando hai tutti i pezzi @(57.2,30.3|The Barrens)'
+  - id: yrk017
+    k: T
+    loc: out
+    en: '**A Vengeful Fate** to Auld Stonespire @(36.0,59.9|Thunder Bluff), on your next visit to Thunder Bluff'
+    it: '**A Vengeful Fate** ad Auld Stonespire @(36.0,59.9|Thunder Bluff), alla prossima visita a Thunder Bluff'
+  - id: yrk018
+    k: T
+    loc: out
+    en: '**Going, Going, Guano!** to Master Apothecary Faranell @(48.8,69.3|Undercity), on your next visit to the Undercity'
+    it: '**Going, Going, Guano!** al Master Apothecary Faranell @(48.8,69.3|Undercity), alla prossima visita a Undercity'
+  - id: yrk020
+    k: T
+    loc: out
+    en: '**An Unholy Alliance** to Varimathras, in the Royal Quarter @(56.3,92.2|Undercity)'
+    it: '**An Unholy Alliance** a Varimathras, nel Royal Quarter @(56.3,92.2|Undercity)'
+  - id: yrk021
+    k: A
+    loc: out
+    en: 'the next **An Unholy Alliance** from Varimathras: Ambassador Malcin waits outside Razorfen Downs. Keep it for that run.'
+    it: 'la successiva **An Unholy Alliance** da Varimathras: l''Ambassador Malcin è fuori da Razorfen Downs. Tienila per quella run.'

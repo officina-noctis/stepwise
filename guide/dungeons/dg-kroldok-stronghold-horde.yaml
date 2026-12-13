@@ -1,0 +1,120 @@
+# dg-kroldok-stronghold-horde: Krol'dok Stronghold (Horde)
+# Format: guide/README.md
+
+title: Krol'dok Stronghold
+zone: The Riverglades
+levels: 40–47
+faction: horde
+sections:
+- title: {en: 1 · Rog'mar (40+), it: 1 · Rog'mar (40+)}
+  steps:
+  - id: yks001
+    k: D
+    loc: out
+    en: buy 4 Thick Leather and 12 Iron Bar at the Orgrimmar or Thunder Bluff Auction House. They're for Key Ingredients, after the run; no vendor in the Riverglades sells them.
+    it: compra 4 Thick Leather e 12 Iron Bar all'Auction House di Orgrimmar o Thunder Bluff. Servono per Key Ingredients, dopo la run; nessun vendor delle Riverglades li vende.
+  - id: yks002
+    k: G
+    loc: out
+    en: fly to Rog'mar, the Horde fort in the Riverglades @(59.6,45.1|The Riverglades)
+    it: vola a Rog'mar, il forte dell'Orda nelle Riverglades @(59.6,45.1|The Riverglades)
+  - id: yks003
+    k: A
+    loc: out
+    en: '**Eye of Mugg** from Krom''rosh @(59.4,45.6|The Riverglades), after It Is Time, Brother...'
+    it: '**Eye of Mugg** da Krom''rosh @(59.4,45.6|The Riverglades), dopo It Is Time, Brother...'
+  - id: yks004
+    k: A
+    loc: out
+    en: '**Tome of Twilight** from Tran''gul @(59.5,44.0|The Riverglades)'
+    it: '**Tome of Twilight** da Tran''gul @(59.5,44.0|The Riverglades)'
+  - id: yks005
+    k: G
+    loc: out
+    en: ride west to Da'grosh's camp, south-west of the stronghold
+    it: cavalca a ovest fino al campo di Da'grosh, a sud-ovest della fortezza
+  - id: yks006
+    k: A
+    loc: out
+    en: '**A Token of Vengeance** from Da''grosh @(33.5,37.9|The Riverglades), after Bring Me His Head'
+    it: '**A Token of Vengeance** da Da''grosh @(33.5,37.9|The Riverglades), dopo Bring Me His Head'
+  - id: yks007
+    k: G
+    loc: out
+    en: 'the dungeon portal is in a small cave west of the fortress gates @(37.5,37.2|The Riverglades). The meeting stone is on the hillside between the gates and the cave; the gates themselves stay closed.'
+    it: 'il portale del dungeon è in una piccola grotta a ovest dei cancelli della fortezza @(37.5,37.2|The Riverglades). La meeting stone è sul pendio tra i cancelli e la grotta; i cancelli restano chiusi.'
+- title: {en: 2 · Inside, it: 2 · Dentro}
+  steps:
+  - id: yks008
+    k: D
+    loc: in
+    en: '**A Token of Vengeance**: 15 Cultist Ears from the Twilight''s Hammer cultists inside the stronghold'
+    it: '**A Token of Vengeance**: 15 Cultist Ear dai cultisti del Twilight''s Hammer dentro la fortezza'
+  - id: yks009
+    k: A
+    loc: in
+    en: '**Krol''dok Moulding** from the Krol''dok Mould, which Tunk, the ogre blacksmith next to War Handler Ashka, drops about half the time. It''s group loot: one per run.'
+    it: '**Krol''dok Moulding** dal Krol''dok Mould, che Tunk, il fabbro ogre accanto a War Handler Ashka, lascia circa metà delle volte. È loot di gruppo: uno per run.'
+  - id: yks010
+    k: D
+    loc: in
+    en: '**Tome of Twilight**: kill Nar''gurk and take the Tome of Twilight'
+    it: '**Tome of Twilight**: uccidi Nar''gurk e prendi il Tome of Twilight'
+  - id: yks011
+    k: A
+    loc: in
+    en: '**Krol''dok No More!** from the Horde prisoner inside the stronghold: talk to them to start it'
+    it: '**Krol''dok No More!** dal prigioniero dell''Orda dentro la fortezza: parlagli per iniziarla'
+  - id: yks012
+    k: D
+    loc: in
+    en: '**Krol''dok No More!**: escort the prisoner out. Clear the way first.'
+    it: '**Krol''dok No More!**: scorta il prigioniero fuori. Prima libera la strada.'
+  - id: yks013
+    k: D
+    loc: in
+    en: '**Eye of Mugg**: kill Overlord Mugg, the last boss, and take the Eye of Mugg'
+    it: '**Eye of Mugg**: uccidi Overlord Mugg, l''ultimo boss, e prendi l''Eye of Mugg'
+  - k: N
+    en: 'The bosses, in order: Slavecrusher Grox, Twilight Commander Zarmok, War Handler Ashka (with Tunk), Nar''gurk, Bossman Toof, Overlord Mugg.'
+    it: 'I boss, in ordine: Slavecrusher Grox, Twilight Commander Zarmok, War Handler Ashka (con Tunk), Nar''gurk, Bossman Toof, Overlord Mugg.'
+- title: {en: 3 · After the run, it: 3 · Dopo la run}
+  steps:
+  - id: yks014
+    k: T
+    loc: out
+    en: '**A Token of Vengeance** to Da''grosh, south-west of the dungeon @(33.5,37.9|The Riverglades)'
+    it: '**A Token of Vengeance** a Da''grosh, a sud-ovest del dungeon @(33.5,37.9|The Riverglades)'
+  - id: yks015
+    k: G
+    loc: out
+    en: ride east back to Rog'mar
+    it: torna a est verso Rog'mar
+  - id: yks016
+    k: T
+    loc: out
+    en: '**Eye of Mugg** to Krom''rosh @(59.4,45.6|The Riverglades)'
+    it: '**Eye of Mugg** a Krom''rosh @(59.4,45.6|The Riverglades)'
+  - id: yks017
+    k: T
+    loc: out
+    en: '**Tome of Twilight** to Tran''gul @(59.5,44.0|The Riverglades)'
+    it: '**Tome of Twilight** a Tran''gul @(59.5,44.0|The Riverglades)'
+  - id: yks018
+    k: T
+    loc: out
+    en: '**Krol''dok Moulding** to Kreza Darkthorn, if the mould dropped @(59.9,46.0|The Riverglades)'
+    it: '**Krol''dok Moulding** a Kreza Darkthorn, se lo stampo è droppato @(59.9,46.0|The Riverglades)'
+  - id: yks019
+    k: A
+    loc: out
+    en: '**Key Ingredients** from Kreza Darkthorn'
+    it: '**Key Ingredients** da Kreza Darkthorn'
+  - id: yks020
+    k: T
+    loc: out
+    en: '**Key Ingredients** to Kreza Darkthorn, with the 4 Thick Leather and 12 Iron Bar. You get the Krol''dok Compound Key, a shortcut for later runs.'
+    it: '**Key Ingredients** a Kreza Darkthorn, con i 4 Thick Leather e i 12 Iron Bar. Ricevi la Krol''dok Compound Key, una scorciatoia per le run successive.'
+  - k: N
+    en: 'The Horde''s Krol''dok No More! still has placeholder text in the quest databases ("Escort NAME to safety"), so it may not be in the game yet. If a prisoner offers it, escort him out; if it doesn''t complete on its own, check your quest log for the NPC.'
+    it: 'Il Krol''dok No More! dell''Orda ha ancora un testo provvisorio nei database delle quest ("Escort NAME to safety"), quindi potrebbe non essere ancora nel gioco. Se un prigioniero te la offre, scortalo fuori; se non si completa da sola, guarda l''NPC nel quest log.'

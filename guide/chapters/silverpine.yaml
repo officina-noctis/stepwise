@@ -1,0 +1,445 @@
+# silverpine: Silverpine Forest
+# Format: guide/README.md
+
+title: Silverpine Forest
+zone: Silverpine Forest
+levels: 13–16
+provisional: true
+sections:
+- title: {en: 1 · Erland and the Ivar Patch (13), it: 1 · Erland e la Ivar Patch (13)}
+  steps:
+  - id: sp001
+    k: A
+    en: '**Escorting Erland** from Deathstalker Erland, where the road from Tirisfal enters Silverpine @(56.2,9.2)'
+    it: '**Escorting Erland** da Deathstalker Erland, dove la strada da Tirisfal entra a Silverpine @(56.2,9.2)'
+  - k: N
+    en: 'If Erland isn''t there, someone is escorting him: wait for him to come back, or group with them.'
+    it: 'Se Erland non c''è, qualcuno lo sta scortando: aspetta che torni, o mettiti in gruppo con loro.'
+  - id: sp002
+    k: D
+    en: '**Escorting Erland**: follow him south and kill the worgs that ambush him'
+    it: '**Escorting Erland**: seguilo verso sud e uccidi i worg che lo attaccano'
+  - id: sp003
+    k: T
+    en: '**Escorting Erland** to Rane Yorick, at the Ivar Patch @(53.5,13.4)'
+    it: '**Escorting Erland** a Rane Yorick, alla Ivar Patch @(53.5,13.4)'
+  - id: sp004
+    k: A
+    en: '**The Deathstalkers'' Report** and **Wild Hearts** from Rane Yorick'
+    it: '**The Deathstalkers'' Report** e **Wild Hearts** da Rane Yorick'
+  - id: sp005
+    k: D
+    en: '**Wild Hearts**: 3 Discolored Worg Hearts from the Mottled Worgs around the farm @(56.2,13.6)'
+    it: '**Wild Hearts**: 3 Discolored Worg Heart dai Mottled Worg intorno alla fattoria @(56.2,13.6)'
+  - id: sp006
+    k: D
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers**: Astor''s Letter of Introduction from Astor Hadren, who walks the road south to the Sepulcher @(49.7,32.2)'
+    it: '**The Deathstalkers**: Astor''s Letter of Introduction da Astor Hadren, che cammina sulla strada a sud verso il Sepulcher @(49.7,32.2)'
+  - id: sp007
+    k: G
+    en: 'south along the road to the Sepulcher @(44.0,40.5)'
+    it: 'a sud lungo la strada fino al Sepulcher @(44.0,40.5)'
+- title: {en: 2 · The Sepulcher (13), it: 2 · Il Sepulcher (13)}
+  steps:
+  - id: sp008
+    k: A
+    en: '**Prove Your Worth** from Dalar Dawnweaver @(44.2,39.8)'
+    it: '**Prove Your Worth** da Dalar Dawnweaver @(44.2,39.8)'
+  - id: sp009
+    k: A
+    en: '**Border Crossings** from Shadow Priest Allister @(44.0,40.9)'
+    it: '**Border Crossings** da Shadow Priest Allister @(44.0,40.9)'
+  - id: sp010
+    k: A
+    race: [undead]
+    en: '**Supplying the Sepulcher** from Deathguard Podrig @(43.4,41.7)'
+    it: '**Supplying the Sepulcher** da Deathguard Podrig @(43.4,41.7)'
+  - id: sp011
+    k: T
+    en: '**The Deathstalkers'' Report** to High Executor Hadrec, inside the crypt @(43.4,40.9)'
+    it: '**The Deathstalkers'' Report** a High Executor Hadrec, dentro la cripta @(43.4,40.9)'
+  - id: sp012
+    k: A
+    en: '**Speak with Renferrel** and **The Dead Fields** from High Executor Hadrec'
+    it: '**Speak with Renferrel** e **The Dead Fields** da High Executor Hadrec'
+  - id: sp013
+    k: T
+    en: '**Delivery to Silverpine Forest**, **Wild Hearts** and **Speak with Renferrel** to Apothecary Renferrel @(42.8,40.9)'
+    it: '**Delivery to Silverpine Forest**, **Wild Hearts** e **Speak with Renferrel** ad Apothecary Renferrel @(42.8,40.9)'
+  - id: sp014
+    k: A
+    en: '**Return to Quinn**, **A Recipe For Death** and **Zinge''s Delivery** from Apothecary Renferrel'
+    it: '**Return to Quinn**, **A Recipe For Death** e **Zinge''s Delivery** da Apothecary Renferrel'
+  - id: sp015
+    k: D
+    en: 'learn the Sepulcher flight path from Karos Razok @(45.6,42.6)'
+    it: 'impara il flight path del Sepulcher da Karos Razok @(45.6,42.6)'
+  - id: sp016
+    k: T
+    race: [undead]
+    en: '**Supplying the Sepulcher** to Karos Razok'
+    it: '**Supplying the Sepulcher** a Karos Razok'
+  - id: sp017
+    k: A
+    race: [undead]
+    en: '**Ride to the Undercity** from Karos Razok: keep it for your trip to the Undercity'
+    it: '**Ride to the Undercity** da Karos Razok: tienila per il viaggio a Undercity'
+  - id: sp018
+    k: D
+    en: '**Prove Your Worth**: 5 Moonrage Whitescalps in the woods east of the Sepulcher @(50.3,39.2)'
+    it: '**Prove Your Worth**: 5 Moonrage Whitescalp nei boschi a est del Sepulcher @(50.3,39.2)'
+  - k: N
+    en: 'A Son of Arugal, a level 25 elite worgen, can roam the woods of Silverpine. Keep away from it.'
+    it: 'Nei boschi di Silverpine può girare un Son of Arugal, un worgen elite di livello 25. Stagli lontano.'
+  - id: sp019
+    k: T
+    en: '**Prove Your Worth** to Dalar Dawnweaver @(44.2,39.8)'
+    it: '**Prove Your Worth** a Dalar Dawnweaver @(44.2,39.8)'
+  - id: sp020
+    k: A
+    en: '**Arugal''s Folly** from Dalar Dawnweaver'
+    it: '**Arugal''s Folly** da Dalar Dawnweaver'
+- title: {en: 3 · The north of Silverpine (13–14), it: 3 · Il nord di Silverpine (13–14)}
+  steps:
+  - id: sp021
+    k: D
+    en: '**Arugal''s Folly**: the Remedy of Arugal from the Dusty Spellbooks, upstairs in the house at Valgan''s Field @(52.8,28.6)'
+    it: '**Arugal''s Folly**: il Remedy of Arugal dai Dusty Spellbooks, al piano di sopra della casa a Valgan''s Field @(52.8,28.6)'
+  - id: sp022
+    k: T
+    en: '**Return to Quinn** to Quinn Yorick, upstairs in the Ivar Patch house @(53.4,12.6)'
+    it: '**Return to Quinn** a Quinn Yorick, al piano di sopra della casa della Ivar Patch @(53.4,12.6)'
+  - id: sp023
+    k: A
+    en: '**Wild Eyes** from Quinn Yorick'
+    it: '**Wild Eyes** da Quinn Yorick'
+  - id: sp024
+    k: D
+    en: '**Wild Eyes**: 3 Murloc Eyes from the Vile Fin Shredders on the north coast @(65.1,11.8)'
+    it: '**Wild Eyes**: 3 Murloc Eye dai Vile Fin Shredder sulla costa nord @(65.1,11.8)'
+  - id: sp025
+    k: D
+    en: '**The Dead Fields**: the Essence of Nightlash from Nightlash, at the Dead Field west of the Ivar Patch @(45.3,21.2)'
+    it: '**The Dead Fields**: l''Essence of Nightlash da Nightlash, al Dead Field a ovest della Ivar Patch @(45.3,21.2)'
+  - k: N
+    en: 'Fear doesn''t work on the Rot Hide gnolls around Nightlash.'
+    it: 'La paura non funziona sugli gnoll Rot Hide intorno a Nightlash.'
+  - id: sp026
+    k: D
+    en: '**A Recipe For Death**: 6 Skittering Blood from the Moss Stalkers and Mist Creepers in the north-west woods @(35.5,13.0)'
+    it: '**A Recipe For Death**: 6 Skittering Blood dai Moss Stalker e Mist Creeper nei boschi a nord-ovest @(35.5,13.0)'
+  - k: N
+    en: 'Krethis Shadowspinner, a level 15 rare spider, lives at the north end: leave her alone.'
+    it: 'Krethis Shadowspinner, un ragno rare di livello 15, vive all''estremità nord: lasciala stare.'
+  - id: sp027
+    k: D
+    en: '**A Recipe For Death**: 6 Grizzled Bear Hearts from the Grizzled Bears on the way back south @(41.6,21.6)'
+    it: '**A Recipe For Death**: 6 Grizzled Bear Heart dai Grizzled Bear tornando verso sud @(41.6,21.6)'
+  - id: sp028
+    k: T
+    en: '**Arugal''s Folly** to Dalar Dawnweaver @(44.2,39.8)'
+    it: '**Arugal''s Folly** a Dalar Dawnweaver @(44.2,39.8)'
+  - id: sp029
+    k: A
+    en: '**Arugal''s Folly** from Dalar Dawnweaver'
+    it: '**Arugal''s Folly** da Dalar Dawnweaver'
+  - id: sp030
+    k: T
+    en: '**The Dead Fields** to High Executor Hadrec @(43.4,40.9)'
+    it: '**The Dead Fields** a High Executor Hadrec @(43.4,40.9)'
+  - id: sp031
+    k: A
+    en: '**The Decrepit Ferry** from High Executor Hadrec'
+    it: '**The Decrepit Ferry** da High Executor Hadrec'
+  - id: sp032
+    k: T
+    en: '**Wild Eyes** to Apothecary Renferrel @(42.8,40.9)'
+    it: '**Wild Eyes** ad Apothecary Renferrel @(42.8,40.9)'
+  - id: sp033
+    k: A
+    en: '**Return to Quinn (Again)** from Apothecary Renferrel'
+    it: '**Return to Quinn (Again)** da Apothecary Renferrel'
+- title: {en: 4 · Shackles, Ivar, the ferry and the crate (14), it: 4 · Catene, Ivar, il traghetto e la cassa (14)}
+  steps:
+  - id: sp034
+    k: D
+    en: '**Arugal''s Folly**: 6 Glutton Shackles from the Moonrage Gluttons and 3 Darksoul Shackles from the Moonrage Darksouls, north of the Sepulcher @(43.8,31.0)'
+    it: '**Arugal''s Folly**: 6 Glutton Shackle dai Moonrage Glutton e 3 Darksoul Shackle dai Moonrage Darksoul, a nord del Sepulcher @(43.8,31.0)'
+  - k: N
+    en: 'The Darksouls enrage when they are low on health: finish them fast.'
+    it: 'I Darksoul vanno in enrage quando hanno poca vita: finiscili in fretta.'
+  - id: sp035
+    k: T
+    en: '**Return to Quinn (Again)** to Quinn Yorick @(53.4,12.6)'
+    it: '**Return to Quinn (Again)** a Quinn Yorick @(53.4,12.6)'
+  - id: sp036
+    k: A
+    en: '**Ivar the Foul** from Rane Yorick @(53.5,13.4)'
+    it: '**Ivar the Foul** da Rane Yorick @(53.5,13.4)'
+  - id: sp037
+    k: D
+    en: '**Ivar the Foul**: Ivar''s Head from Ivar the Foul, in the barn west of the farm @(51.5,13.9)'
+    it: '**Ivar the Foul**: Ivar''s Head da Ivar the Foul, nel fienile a ovest della fattoria @(51.5,13.9)'
+  - k: N
+    en: 'Ivar has two Ravenclaw Slaves with him, and they can''t be feared. Clear the mobs in front of the barn first.'
+    it: 'Ivar ha con sé due Ravenclaw Slave, che non si possono spaventare. Prima pulisci i mob davanti al fienile.'
+  - id: sp038
+    k: T
+    en: '**Ivar the Foul** to Rane Yorick @(53.5,13.4)'
+    it: '**Ivar the Foul** a Rane Yorick @(53.5,13.4)'
+  - id: sp039
+    k: T
+    en: '**The Decrepit Ferry** at the Corpse Laden Boat, at the ferry dock on the lake shore @(58.4,34.9)'
+    it: '**The Decrepit Ferry** alla Corpse Laden Boat, al molo del traghetto sulla riva del lago @(58.4,34.9)'
+  - id: sp040
+    k: A
+    en: '**Rot Hide Clues** from the Corpse Laden Boat'
+    it: '**Rot Hide Clues** dalla Corpse Laden Boat'
+  - k: N
+    en: 'The Hands of Ravenclaw around the dock stun in melee: pull them one at a time.'
+    it: 'Le Hands of Ravenclaw intorno al molo stordiscono in mischia: tirale una alla volta.'
+  - id: sp041
+    k: T
+    en: '**Border Crossings** at the Dalaran Crate, south along the road @(49.9,60.3)'
+    it: '**Border Crossings** alla Dalaran Crate, a sud lungo la strada @(49.9,60.3)'
+  - id: sp042
+    k: A
+    en: '**Maps and Runes** from the Dalaran Crate'
+    it: '**Maps and Runes** dalla Dalaran Crate'
+  - k: N
+    en: 'Dalaran Apprentices guard the crate and cast Frostbolt: draw them away one at a time.'
+    it: 'I Dalaran Apprentice sorvegliano la cassa e lanciano Frostbolt: tirali via uno alla volta.'
+  - id: sp043
+    k: T
+    en: '**Maps and Runes** to Shadow Priest Allister @(44.0,40.9)'
+    it: '**Maps and Runes** a Shadow Priest Allister @(44.0,40.9)'
+  - id: sp044
+    k: A
+    en: '**Dalar''s Analysis** from Shadow Priest Allister'
+    it: '**Dalar''s Analysis** da Shadow Priest Allister'
+  - id: sp045
+    k: T
+    en: '**Arugal''s Folly** and **Dalar''s Analysis** to Dalar Dawnweaver @(44.2,39.8)'
+    it: '**Arugal''s Folly** e **Dalar''s Analysis** a Dalar Dawnweaver @(44.2,39.8)'
+  - id: sp046
+    k: A
+    en: '**Dalaran''s Intentions** and **Arugal''s Folly** from Dalar Dawnweaver'
+    it: '**Dalaran''s Intentions** e **Arugal''s Folly** da Dalar Dawnweaver'
+  - id: sp047
+    k: T
+    en: '**Dalaran''s Intentions** to Shadow Priest Allister'
+    it: '**Dalaran''s Intentions** a Shadow Priest Allister'
+  - id: sp048
+    k: A
+    en: '**Ambermill Investigations** from Shadow Priest Allister'
+    it: '**Ambermill Investigations** da Shadow Priest Allister'
+  - id: sp049
+    k: T
+    en: '**Rot Hide Clues** to High Executor Hadrec @(43.4,40.9)'
+    it: '**Rot Hide Clues** a High Executor Hadrec @(43.4,40.9)'
+  - id: sp050
+    k: A
+    en: '**The Engraved Ring** and **Rot Hide Ichor** from High Executor Hadrec'
+    it: '**The Engraved Ring** e **Rot Hide Ichor** da High Executor Hadrec'
+- title: {en: 5 · Brill and Undercity (14), it: 5 · Brill e Undercity (14)}
+  steps:
+  - id: sp051
+    k: H
+    en: 'hearth to Brill'
+    it: 'hearth a Brill'
+  - id: sp052
+    k: T
+    en: '**The Engraved Ring** to Magistrate Sevren, in the town hall @(61.3,50.8|Tirisfal Glades)'
+    it: '**The Engraved Ring** a Magistrate Sevren, nel municipio @(61.3,50.8|Tirisfal Glades)'
+  - id: sp053
+    k: A
+    en: '**Raleigh and the Undercity** from Magistrate Sevren'
+    it: '**Raleigh and the Undercity** da Magistrate Sevren'
+  - id: sp054
+    k: G
+    en: 'south to the Ruins of Lordaeron and down the lift into the Undercity'
+    it: 'a sud fino alle Ruins of Lordaeron e giù con l''ascensore fino a Undercity'
+  - id: sp055
+    k: T
+    race: [undead]
+    en: '**Ride to the Undercity** to Gordon Wendham, in the Trade Quarter @(61.5,41.8|Undercity)'
+    it: '**Ride to the Undercity** a Gordon Wendham, nel Trade Quarter @(61.5,41.8|Undercity)'
+  - id: sp056
+    k: A
+    race: [undead]
+    en: '**Michael Garrett** from Gordon Wendham'
+    it: '**Michael Garrett** da Gordon Wendham'
+  - id: sp057
+    k: T
+    race: [undead]
+    en: '**Michael Garrett** to Michael Garrett, the bat master @(63.2,48.6|Undercity)'
+    it: '**Michael Garrett** a Michael Garrett, il maestro dei pipistrelli @(63.2,48.6|Undercity)'
+  - id: sp058
+    k: A
+    race: [undead]
+    en: '**Return to Podrig** from Michael Garrett: keep it for the Sepulcher'
+    it: '**Return to Podrig** da Michael Garrett: tienila per il Sepulcher'
+  - id: sp059
+    k: T
+    en: '**Raleigh and the Undercity** to Raleigh Andrean, beside Gordon Wendham @(62.0,42.8|Undercity)'
+    it: '**Raleigh and the Undercity** a Raleigh Andrean, accanto a Gordon Wendham @(62.0,42.8|Undercity)'
+  - id: sp060
+    k: T
+    en: '**A Recipe For Death** to Master Apothecary Faranell, in the Apothecarium @(48.8,69.3|Undercity)'
+    it: '**A Recipe For Death** a Master Apothecary Faranell, nell''Apothecarium @(48.8,69.3|Undercity)'
+  - id: sp061
+    k: S
+    en: '**A Recipe For Death**: the next part sends you for Berard''s Journal in Pyrewood Village, among elites. Take it only with a group.'
+    it: '**A Recipe For Death**: la parte successiva ti manda a prendere il Berard''s Journal a Pyrewood Village, tra gli elite. Prendila solo in gruppo.'
+  - id: sp062
+    k: T
+    en: '**Zinge''s Delivery** to Apothecary Zinge, beside him @(50.1,68.0|Undercity)'
+    it: '**Zinge''s Delivery** ad Apothecary Zinge, accanto a lui @(50.1,68.0|Undercity)'
+  - id: sp063
+    k: A
+    en: '**Sample for Helbrim** from Apothecary Zinge: Helbrim is at the Crossroads, keep it for the Barrens'
+    it: '**Sample for Helbrim** da Apothecary Zinge: Helbrim è alle Crossroads, tienila per le Barrens'
+  - id: sp064
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** to Mennet Carkad, in the Rogues'' Quarter @(83.5,69.1|Undercity)'
+    it: '**The Deathstalkers** a Mennet Carkad, nel Rogues'' Quarter @(83.5,69.1|Undercity)'
+  - id: sp065
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** from Mennet Carkad'
+    it: '**The Deathstalkers** da Mennet Carkad'
+  - id: sp066
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** to Andron Gant @(54.8,76.3|Undercity)'
+    it: '**The Deathstalkers** ad Andron Gant @(54.8,76.3|Undercity)'
+  - id: sp067
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** from Andron Gant'
+    it: '**The Deathstalkers** da Andron Gant'
+  - id: sp068
+    k: D
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers**: Andron''s Ledger from Andron''s Bookshelf, beside him @(55.4,77.0|Undercity)'
+    it: '**The Deathstalkers**: Andron''s Ledger dall''Andron''s Bookshelf, accanto a lui @(55.4,77.0|Undercity)'
+  - id: sp069
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** to Mennet Carkad @(83.5,69.1|Undercity)'
+    it: '**The Deathstalkers** a Mennet Carkad @(83.5,69.1|Undercity)'
+  - id: sp070
+    k: A
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** from Mennet Carkad'
+    it: '**The Deathstalkers** da Mennet Carkad'
+  - id: sp071
+    k: T
+    class: [rogue]
+    race: [undead]
+    en: '**The Deathstalkers** to Varimathras, in the Royal Quarter @(56.2,92.2|Undercity)'
+    it: '**The Deathstalkers** a Varimathras, nel Royal Quarter @(56.2,92.2|Undercity)'
+  - id: sp072
+    k: TR
+    en: 'your level 14 spells from your class trainer'
+    it: 'i tuoi incantesimi del livello 14 dal trainer della tua classe'
+  - id: sp073
+    k: G
+    en: 'fly back to the Sepulcher from Michael Garrett @(63.2,48.6|Undercity)'
+    it: 'torna in volo al Sepulcher da Michael Garrett @(63.2,48.6|Undercity)'
+  - id: sp074
+    k: T
+    race: [undead]
+    en: '**Return to Podrig** to Deathguard Podrig @(43.4,41.7)'
+    it: '**Return to Podrig** a Deathguard Podrig @(43.4,41.7)'
+  - id: sp075
+    k: H
+    en: 'set your hearthstone with Innkeeper Bates @(43.2,41.3)'
+    it: 'imposta l''hearthstone da Innkeeper Bates @(43.2,41.3)'
+- title: {en: 6 · Deep Elem Mine and Ambermill (14–15), it: 6 · Deep Elem Mine e Ambermill (14–15)}
+  steps:
+  - id: sp076
+    k: D
+    en: '**Arugal''s Folly**: the Head of Grimson from Grimson the Pale, inside the Deep Elem Mine east of the Sepulcher @(58.6,44.9)'
+    it: '**Arugal''s Folly**: la Head of Grimson da Grimson the Pale, dentro la Deep Elem Mine a est del Sepulcher @(58.6,44.9)'
+  - k: N
+    en: 'Moonrage Gluttons and Darksouls fill the mine, and Bloodhowlers wait at its mouth: pull one at a time.'
+    it: 'Moonrage Glutton e Darksoul riempiono la miniera, e i Bloodhowler aspettano all''ingresso: tirali uno alla volta.'
+  - id: sp077
+    k: D
+    en: '**Ambermill Investigations**: 8 Dalaran Pendants from the Dalaran Protectors and Mages at Ambermill @(58.6,63.2)'
+    it: '**Ambermill Investigations**: 8 Dalaran Pendant dai Dalaran Protector e Mage ad Ambermill @(58.6,63.2)'
+  - k: N
+    en: 'Conjurors and Warders of level 16 to 18 hold the east end of Ambermill: stay on the west side.'
+    it: 'Conjuror e Warder di livello 16–18 tengono l''estremità est di Ambermill: resta sul lato ovest.'
+  - id: sp078
+    k: G
+    en: 'back north along the road to the Sepulcher'
+    it: 'torna a nord lungo la strada fino al Sepulcher'
+  - id: sp079
+    k: T
+    en: '**Arugal''s Folly** to Dalar Dawnweaver @(44.2,39.8)'
+    it: '**Arugal''s Folly** a Dalar Dawnweaver @(44.2,39.8)'
+  - id: sp080
+    k: S
+    en: '**Arugal''s Folly**: the next part asks for Pyrewood Shackles from the Pyrewood villagers, who are elites. Take it only with a group, like **Pyrewood Ambush** in the village chapel.'
+    it: '**Arugal''s Folly**: la parte successiva chiede le Pyrewood Shackle agli abitanti di Pyrewood, che sono elite. Prendila solo in gruppo, come **Pyrewood Ambush** nella cappella del villaggio.'
+  - id: sp081
+    k: T
+    en: '**Ambermill Investigations** to Shadow Priest Allister @(44.0,40.9)'
+    it: '**Ambermill Investigations** a Shadow Priest Allister @(44.0,40.9)'
+- title: {en: 7 · Fenris Isle, then on to the Barrens (15–16), it: 7 · Fenris Isle, poi verso le Barrens (15–16)}
+  steps:
+  - id: sp082
+    k: G
+    en: 'east to the lake shore, then swim across to Fenris Isle, away from the keep @(65.2,28.9)'
+    it: 'a est fino alla riva del lago, poi a nuoto fino a Fenris Isle, lontano dalla fortezza @(65.2,28.9)'
+  - id: sp083
+    k: D
+    en: '**Rot Hide Ichor**: 8 Rot Hide Ichor from the Rot Hide Plague Weavers and Brutes outside Fenris Keep @(66.5,27.5)'
+    it: '**Rot Hide Ichor**: 8 Rot Hide Ichor dai Rot Hide Plague Weaver e Brute fuori da Fenris Keep @(66.5,27.5)'
+  - k: N
+    en: 'The gnolls inside the keep are level 18 and 19, with Thule Ravenclaw, a level 24 elite: stay outside.'
+    it: 'Gli gnoll dentro la fortezza sono di livello 18 e 19, con Thule Ravenclaw, un elite di livello 24: resta fuori.'
+  - id: sp084
+    k: H
+    en: 'hearth to the Sepulcher'
+    it: 'hearth al Sepulcher'
+  - id: sp085
+    k: T
+    en: '**Rot Hide Ichor** to Apothecary Renferrel @(42.8,40.9)'
+    it: '**Rot Hide Ichor** ad Apothecary Renferrel @(42.8,40.9)'
+  - id: sp086
+    k: A
+    en: '**Rot Hide Origins** from Apothecary Renferrel'
+    it: '**Rot Hide Origins** da Apothecary Renferrel'
+  - id: sp087
+    k: G
+    en: 'fly to the Undercity from Karos Razok @(45.6,42.6)'
+    it: 'vola a Undercity da Karos Razok @(45.6,42.6)'
+  - id: sp088
+    k: T
+    en: '**Rot Hide Origins** to Bethor Iceshard, in the Magic Quarter @(84.1,17.4|Undercity)'
+    it: '**Rot Hide Origins** a Bethor Iceshard, nel Magic Quarter @(84.1,17.4|Undercity)'
+  - id: sp089
+    k: A
+    en: '**Thule Ravenclaw** from Bethor Iceshard: keep it for your next visit to the Sepulcher'
+    it: '**Thule Ravenclaw** da Bethor Iceshard: tienila per la prossima visita al Sepulcher'
+  - id: sp090
+    k: TR
+    en: 'your level 16 spells from your class trainer'
+    it: 'i tuoi incantesimi del livello 16 dal trainer della tua classe'
+  - id: sp091
+    k: G
+    en: 'leave the Undercity and take the zeppelin to Orgrimmar, from the tower east of the Ruins of Lordaeron @(60.7,58.9|Tirisfal Glades)'
+    it: 'esci da Undercity e prendi lo zeppelin per Orgrimmar, dalla torre a est delle Ruins of Lordaeron @(60.7,58.9|Tirisfal Glades)'
