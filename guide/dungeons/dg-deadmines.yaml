@@ -276,12 +276,6 @@ sections:
     loc: in
     en: '**Underground Assault**: the Gnoam Sprecklesprocket from Sneed''s Shredder, in the lumber mill'
     it: '**Underground Assault**: il Gnoam Sprecklesprocket dallo Sneed''s Shredder, nella segheria'
-  - id: xdm067
-    k: D
-    class: [paladin]
-    loc: in
-    en: '**The Test of Righteousness**: Whitestone Oak Lumber from the Goblin Woodcarvers in the lumber mill, if you have the quest from Jordan Stilwell (Shadowfang Keep guide)'
-    it: '**The Test of Righteousness**: Whitestone Oak Lumber dai Goblin Woodcarver nella segheria, se hai la quest di Jordan Stilwell (guida di Shadowfang Keep)'
   - id: xdm053
     k: D
     loc: in

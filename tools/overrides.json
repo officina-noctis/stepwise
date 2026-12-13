@@ -67,14 +67,13 @@
   "ar024": "Hillsbrad Foothills"
  },
  "_ids": {
-  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones); Jarl Needs a Blade (1203 and Forever's 81570 complete together: 1203 has the item); A Cousin Abroad from Argent Officer Garush is the Horde's 97319 (92842 is Pureheart's); Ragefire Chasm's Hidden Enemies is the third part, 5728 (5726 and 5727 are Durotar's); Scarlet Monastery's Test of Lore steps are the chain's last two parts, 1160 and 6628; Razorfen Downs's An Unholy Alliance is the second part, 6521, for Malcin's head; the Horde's Sunken Temple takes the first The Essence of Eranikus, 3373, like the Alliance's; Upper Blackrock Spire's Seal of Ascension is the second part, 4743, since the first is done in Lower Blackrock Spire; the paladin's Whitestone Oak Lumber in The Deadmines is for the second The Test of Righteousness, 1654",
+  "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones); Jarl Needs a Blade (1203 and Forever's 81570 complete together: 1203 has the item); A Cousin Abroad from Argent Officer Garush is the Horde's 97319 (92842 is Pureheart's); Ragefire Chasm's Hidden Enemies is the third part, 5728 (5726 and 5727 are Durotar's); Scarlet Monastery's Test of Lore steps are the chain's last two parts, 1160 and 6628; Razorfen Downs's An Unholy Alliance is the second part, 6521, for Malcin's head; the Horde's Sunken Temple takes the first The Essence of Eranikus, 3373, like the Alliance's; Upper Blackrock Spire's Seal of Ascension is the second part, 4743, since the first is done in Lower Blackrock Spire",
   "yrf003:hidden-enemies": 5728,
   "ysm004:test-of-lore": 1160,
   "ysm016:test-of-lore": 6628,
   "yrd020:an-unholy-alliance": 6521,
   "ytt027:the-essence-of-eranikus": 3373,
   "yub002:seal-of-ascension": 4743,
-  "xdm067:the-test-of-righteousness": 1654,
   "xub002:seal-of-ascension": 4743,
   "pz013:a-cousin-abroad": 97319,
   "l2035:contingency-plan": 94819,
