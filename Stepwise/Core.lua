@@ -2045,6 +2045,7 @@ end
 
 function FG:Refresh()
     if not self.ready then return end
+    if self.RenderOverviewWindow then self:RenderOverviewWindow() end
     self.frontierCache = nil
     local ch = self:Chapter()
     local cur = self:CurrentStep(ch)
@@ -2134,7 +2135,8 @@ end
 -- ---------------------------------------------------------------------------
 
 -- The pages for this character: its class's notes first (talents on top), racials, then the
--- guide's general pages. Lines for another class or race are left out.
+-- guide's general pages. Lines for another class or race are left out. A page's group is the
+-- Overview window's tab it goes in: class, race or guide.
 function FG:OverviewPages()
     local lang = self:Lang()
     local forKey = (self.classToken or "") .. "/" .. (self.raceToken or "") .. "/" .. lang
@@ -2150,7 +2152,10 @@ function FG:OverviewPages()
             for _, l in ipairs(p.lines) do
                 if self:IsVisible(l) then lines[#lines + 1] = l end
             end
-            if #lines > 0 then pages[#pages + 1] = { id = p.id, title = p.title, lines = lines } end
+            if #lines > 0 then
+                local group = (p.f and p.f.class) and "class" or (p.id == "racials" and "race" or "guide")
+                pages[#pages + 1] = { id = p.id, title = p.title, lines = lines, group = group }
+            end
         end
     end
     self.ovPages, self.ovFor = pages, forKey
@@ -2479,7 +2484,7 @@ end
 -- ---------------------------------------------------------------------------
 
 local HELP = {
-    "/sw  options",
+    "/sw  options (the Settings tab of the Overview window)",
     "/sw show  show or hide the guide window",
     "/sw style classic | modern  look of the addon (no name: switch)",
     "/sw size small | medium | large  size of the guide window",
@@ -2487,9 +2492,9 @@ local HELP = {
     "/sw next | prev  change chapter",
     "/sw goto <chapter>  e.g. /sw goto loch-modan",
     "/sw route  the route you follow (from your race) · /sw route <name> | auto  to change it",
-    "/sw overview  talents, training, gear and tips for your character (the book button)",
+    "/sw overview [page]  talents, training, gear and tips for your character (the book button)",
     "/sw font 90 | 100 | 115 | 130  text size of the guide windows",
-    "/sw lang en | it | auto  language of the guide (auto: the game client's)",
+    "/sw lang en | it | de | fr | auto  language of the guide (auto: the game client's)",
     "/sw talent  where this level's talent point goes · /sw talent on | off  the message at each level-up",
     "/sw prep  dungeon prep guides · /sw prep <dungeon> to open one · /sw prep stop to go back to the route",
     "/sw wp auto | tomtom | native | off  waypoint mode",

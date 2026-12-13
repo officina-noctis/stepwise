@@ -145,7 +145,7 @@ local function flush() while #timers > 0 do local t = timers; timers = {}; for _
 
 -- ---- load addon ---------------------------------------------------------------
 local ns = {}
-for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua" }) do
+for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua", "Overview.lua" }) do
     local chunk = assert(loadfile(dir .. "/" .. file))
     chunk("Stepwise", ns)
 end
@@ -2073,31 +2073,40 @@ do
     local tal = FG:OverviewText(pages[1], 12)
     check(tal:find("|cff40ff40>|r |cff40ff4012–16|r", 1, true) and not tal:find("[[", 1, true) and not tal:find("**", 1, true),
         "overview: level 12 marks the Spirit Tap row, no markdown left")
-    -- the mode in the guide window
+    -- the Overview window: its own, centred, with tabs under it
     SlashCmdList.STEPWISE("overview")
-    check(FG.ovMode and FG.rowsShown == 0 and FG.frame.ov:IsShown() and FG.frame.pageBtn:IsShown()
-        and FG.frame.ov.text:GetText():find("Spirit Tap", 1, true), "overview mode: steps hidden, talents page shown")
-    check(FG.frame.progress:GetText() == "1/" .. #pages, "overview mode: page 1/" .. #pages)
+    local ow = StepwiseOverview
+    check(ow and ow:IsShown() and FG.CDB.ovTab == "class" and FG.rowsShown > 0 and FG.frame.ovBtn.active,
+        "overview: a window of its own on the class tab, the guide's steps stay")
+    local classPages = FG:OverviewTabPages("class")
+    check(FG.CDB.ovPage == "leveling-talents" and ow.chips[1]:IsShown() and ow.chips[1].selected
+        and ow.chips[#classPages]:IsShown() and #classPages < #pages, "overview: a button per class page, talents first")
+    check(ow.trows[1]:IsShown() and ow.trows[1].text:GetText():find("Wand Specialization", 1, true)
+        and ow.trows[2].lv:GetText() == "12–16" and ow.trows[2].hl:IsShown() and not ow.trows[1].hl:IsShown()
+        and ow.trows[1].text:GetText():find("|c", 1, true) == nil, "overview: the talents as a timeline, level 12 on Spirit Tap, the done rows plain")
+    check(ow.text:IsShown() and ow.text:GetText():find("Shadow", 1, true) and not ow.text:GetText():find("Spirit Tap 5/5", 1, true),
+        "overview: the page's other text beside the timeline")
     local chapter = FG.CDB.chapter
-    FG.frame.nextBtn:GetScript("OnClick")(FG.frame.nextBtn)
-    check(FG.CDB.ovPage == pages[2].id and FG.CDB.chapter == chapter, "overview mode: > turns the page, not the chapter")
-    FG.frame.prevBtn:GetScript("OnClick")(FG.frame.prevBtn)
-    FG.frame.prevBtn:GetScript("OnClick")(FG.frame.prevBtn)
-    check(FG.CDB.ovPage == pages[#pages].id, "overview mode: < from the first page goes to the last")
-    FG:ShowOverviewMenu()
-    local menuRows = 0
-    for _, r in ipairs(FG.ovMenu.rows) do if r:IsShown() then menuRows = menuRows + 1 end end
-    check(menuRows == #pages, "overview menu: one line per page")
-    FG.ovMenu.rows[3]:GetScript("OnClick")(FG.ovMenu.rows[3])
-    check(FG.CDB.ovPage == pages[3].id and FG.ovMode, "overview menu: a click opens the page")
+    ow.chips[2]:GetScript("OnClick")(ow.chips[2])
+    check(FG.CDB.ovPage == classPages[2].id and FG.CDB.chapter == chapter, "overview: a page button opens that page, the chapter stays")
+    ow.tabs.guide:GetScript("OnClick")(ow.tabs.guide)
+    check(FG.CDB.ovTab == "guide" and FG.CDB.ovPage == FG:OverviewTabPages("guide")[1].id, "overview: the Guide tab opens on its first page")
+    ow.tabs.race:GetScript("OnClick")(ow.tabs.race)
+    check(FG.CDB.ovPage == "racials" and ow.tabs.race.label:GetText() == "Gnome" and ow.tabs.class.label:GetText() == "Priest",
+        "overview: the class and race tabs are named after them, the race tab has the racials")
+    ow.tabs.class:GetScript("OnClick")(ow.tabs.class)
+    check(FG.CDB.ovPage == classPages[2].id, "overview: each tab keeps its page")
     FG.frame.ovBtn:GetScript("OnClick")(FG.frame.ovBtn)
-    check(not FG.ovMode and FG.rowsShown > 0 and not FG.frame.ov:IsShown() and not FG.ovMenu:IsShown(),
-        "the i button again: back to the steps")
+    check(not ow:IsShown() and not FG.frame.ovBtn.active, "the book button again closes it")
     SlashCmdList.STEPWISE("overview route")
-    check(FG.ovMode and FG.CDB.ovPage == "the-route", "/fg overview route opens The route")
-    FG.frame:GetScript("OnMouseWheel")(FG.frame, -1)
-    check(FG.ovMode and FG.CDB.chapter == chapter and (FG.scroll or 0) == 0, "mouse wheel in overview mode scrolls the text, not the steps")
+    check(ow:IsShown() and FG.CDB.ovTab == "guide" and FG.CDB.ovPage == "the-route", "/fg overview route opens The route, in the Guide tab")
+    FG:ToggleOptions()
+    check(ow:IsShown() and FG.CDB.ovTab == "settings" and StepwiseOptions:IsShown() and not ow.scroll:IsShown()
+        and not FG.frame.ovBtn.active, "options: the Settings tab of the same window")
+    FG.frame.ovBtn:GetScript("OnClick")(FG.frame.ovBtn)
+    check(ow:IsShown() and FG.CDB.ovTab == "class" and not StepwiseOptions:IsShown(), "the book button from Settings: the class tab")
     FG:ToggleOverview()
+    check(not ow:IsShown(), "/fg overview again closes it")
     -- talent point in chat
     printed = {}
     level = 13
@@ -2197,7 +2206,7 @@ do
     level = 10
     fire("PLAYER_LOGIN")
     if not FG.frame:IsShown() then FG:ToggleUI() end
-    if FG.ovMode then FG:ToggleOverview() end
+    FG:HideOverview()
     -- the game's rule for quests below you, on QuestieDB's table
     ns.Data.questXP[999001] = { 10, 840 }
     ns.Data.questXP[999002] = { 4, 355 }
@@ -2331,8 +2340,9 @@ do
     FG:RenderUI()
     check(not FG.frame.ready:IsShown(), "XP line: off in the options")
     FG.DB.ui.readyXP = true
+    FG:RenderUI()
     FG:ToggleOverview()
-    check(not FG.frame.ready:IsShown() and FG.frame.ovBtn.active and rawget(FG.frame.ovBtn, "edge") == nil, "overview: ready line hidden, book button active, no frame around it")
+    check(FG.frame.ready:IsShown() and FG.frame.ovBtn.active and rawget(FG.frame.ovBtn, "edge") == nil, "overview: the guide keeps its ready line, book button active, no frame around it")
     FG:ToggleOverview()
     check(not FG.frame.ovBtn.active, "back to the steps: book button not active")
     check(rawget(FG.frame, "optBtn") == nil and FG.frame.prepBtn.icon ~= nil and FG.frame.ovBtn.icon ~= nil, "header: icons for Overview and prep, no options gear")
@@ -2439,7 +2449,7 @@ do
     level = 1
     fire("PLAYER_LOGIN")
     if not FG.frame:IsShown() then FG:ToggleUI() end
-    if FG.ovMode then FG:ToggleOverview() end
+    FG:HideOverview()
     FG:SetWindowSize("small")
     FG:RenderUI()
     local sb = FG.frame.sb
@@ -2454,10 +2464,9 @@ do
     FG:SetCompact(true)
     check(not sb:IsShown(), "scroll bar: hidden in compact mode")
     FG:SetCompact(false)
-    FG:ToggleOverview()
     FG:OpenOverviewPage("leveling-talents")
-    check(FG.sbState.mode == "overview", "scroll bar: follows the Overview text")
-    FG:ToggleOverview()
+    check(FG.sbState.mode == "steps" and sb:IsShown(), "scroll bar: the guide's steps keep it while the Overview is open")
+    FG:HideOverview()
     -- resize by hand, back to a preset from the options
     FG.sizing = true
     FG.frame:GetScript("OnSizeChanged")(FG.frame, 377.4, 401)
@@ -2641,9 +2650,9 @@ do
     SlashCmdList.STEPWISE("minimap")
     check(mb:IsShown() and not FG.DB.ui.minimap.hide, "/fg minimap shows it again")
     SlashCmdList.STEPWISE("")
-    check(not o:IsShown(), "/fg again closes the options")
+    check(not StepwiseOverview:IsShown(), "/fg again closes the options")
     mb:GetScript("OnClick")(mb, "LeftButton")
-    check(o:IsShown(), "minimap left-click: options")
+    check(StepwiseOverview:IsShown() and o:IsShown(), "minimap left-click: options")
     mb:GetScript("OnClick")(mb, "RightButton")
     check(not f:IsShown(), "minimap right-click: hides the guide")
     mb:GetScript("OnClick")(mb, "RightButton")
@@ -2793,7 +2802,7 @@ do
     -- step icons: left of the text in classic (the current step's edge doesn't run under the
     -- check box), right of the text in modern
     if not FG.frame:IsShown() then FG:ToggleUI() end
-    if FG.ovMode then FG:ToggleOverview() end
+    FG:HideOverview()
     FG:SetStyle("classic")
     local row = FG.frame.rows[1]
     check(row.icon:IsShown() and row.textX >= 42, "classic: the icon left of the text, after the check box")
