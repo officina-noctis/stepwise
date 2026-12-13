@@ -1021,6 +1021,24 @@ do
     check(FG:StepTargets(gs)[1] == "Cinghiale Zannagrossa" and b:GetAttribute("macrotext1"):find("Cinghiale Zannagrossa", 1, true),
         "a name learned on mouseover goes in the macro")
     StepwiseDB.npcNames = nil
+    FG:RenderUI()
+    -- in combat the rows hold still, so each button stays over its step
+    local function rowSteps()
+        local t = {}
+        for _, r in ipairs(FG.frame.rows) do if r:IsShown() then t[#t + 1] = r.step.id end end
+        return table.concat(t, ",")
+    end
+    local beforeRows = rowSteps()
+    inCombat = true
+    have = { 5, 0, 5 }
+    fire("QUEST_LOG_UPDATE")
+    check(FG:IsDone(gs) and FG:TargetsLocked() and rowSteps() == beforeRows, "in combat, rr025 done: the rows hold still")
+    check(row.step == gs and row.check:GetChecked() == true, "in combat: the check box of rr025 still updates")
+    FG.frame:GetScript("OnMouseWheel")(FG.frame, -1)
+    check(rowSteps() == beforeRows and (FG.scroll or 0) == 0, "in combat: the mouse wheel waits too")
+    inCombat = false
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "PLAYER_REGEN_ENABLED")
+    check(rowSteps() ~= beforeRows and not FG:TargetsLocked(), "after the fight: the list moves on")
     -- the quest complete: nothing left to target
     have = { 5, 5, 5 }
     complete(gq.id)

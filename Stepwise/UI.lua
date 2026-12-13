@@ -497,7 +497,7 @@ function FG:CreateUI()
     f:EnableMouse(true)
     f:RegisterForDrag("LeftButton")
     f:SetScript("OnDragStart", function(frame)
-        if not FG.DB.ui.locked then frame:StartMoving() end
+        if not FG.DB.ui.locked and not (FG.TargetsLocked and FG:TargetsLocked()) then frame:StartMoving() end
     end)
     f:SetScript("OnDragStop", function(frame)
         frame:StopMovingOrSizing()
@@ -531,7 +531,7 @@ function FG:CreateUI()
         for _, dot in ipairs(g.dots) do color(dot, "SetColorTexture", { c[1], c[2], c[3], hot and 1 or 0.8 }) end
     end
     f.grip:SetScript("OnMouseDown", function(_, button)
-        if button ~= "LeftButton" or FG.DB.ui.locked then return end
+        if button ~= "LeftButton" or FG.DB.ui.locked or (FG.TargetsLocked and FG:TargetsLocked()) then return end
         FG.sizing = true
         f:StartSizing("BOTTOMRIGHT")
     end)
@@ -645,6 +645,7 @@ function FG:CreateUI()
     f.rows = {}
     f:EnableMouseWheel(true)
     f:SetScript("OnMouseWheel", function(_, delta)
+        if FG.TargetsLocked and FG:TargetsLocked() then return end
         FG.scroll = (FG.scroll or 0) - delta
         FG:RenderUI()
     end)
@@ -1020,6 +1021,21 @@ function FG:RenderUI()
     local secStep = cur or ch.steps[#ch.steps]
     f.section:SetText(cur and (sections[secStep.sec] or "")
         or (ch.prep and "|cff40ff40Prep complete|r" or "|cff40ff40Chapter complete|r"))
+
+    -- in combat, with target buttons over the list: the rows stay where they are, so each button
+    -- stays over its step; checks update now, the rest once the fight is over
+    if self.TargetsLocked and self:TargetsLocked() then
+        for _, row in ipairs(f.rows) do
+            local step = row:IsShown() and type(row.step) == "table" and row.step or nil
+            if step and step.k ~= "N" then
+                local isDone = self:IsDone(step)
+                row.check:SetChecked(isDone)
+                row:SetAlpha(isDone and 0.45 or 1)
+            end
+        end
+        self:PlaceTargets()
+        return
+    end
 
     -- visible steps of this chapter
     local vis, curPos = {}, nil
