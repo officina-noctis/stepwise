@@ -490,12 +490,6 @@ sections:
     it: '**A Visit to Gregan** a Gregan Brewspewer @(45.1,25.6|Feralas)'
     de: '**A Visit to Gregan** bei Gregan Brewspewer abgeben @(45.1,25.6|Feralas)'
     fr: '**A Visit to Gregan** à Gregan Brewspewer @(45.1,25.6|Feralas)'
-  - id: fw071
-    k: A
-    en: 'the second **The Videre Elixir** from Gregan Brewspewer: he brews it from an Evoroot'
-    it: 'la seconda **The Videre Elixir** da Gregan Brewspewer: la prepara da una Evoroot'
-    de: 'das zweite **The Videre Elixir** von Gregan Brewspewer: Er braut es aus einer Evoroot'
-    fr: 'le deuxième **The Videre Elixir** auprès de Gregan Brewspewer : il le prépare avec une Evoroot'
   - id: fw072
     k: A
     en: '**The Giant Guardian** from Rockbiter, the giant just north-west of Gregan''s camp @(42.4,22.0|Feralas)'
@@ -504,10 +498,10 @@ sections:
     fr: '**The Giant Guardian** auprès de Rockbiter, le géant juste au nord-ouest du camp de Gregan @(42.4,22.0|Feralas)'
   - id: fw073
     k: D
-    en: '**The Videre Elixir**: the Evoroot grows inside a ruined building north of Rockbiter @(44.5,10.2|Feralas). Climb in through the break in its wall from the ledge beside it, or use the Bait Gregan sells beside Miblon Snarltooth, who guards the front door, to draw him off.'
-    it: '**The Videre Elixir**: la Evoroot cresce dentro un edificio in rovina a nord di Rockbiter @(44.5,10.2|Feralas). Entra dalla breccia nel muro dalla cengia accanto, oppure usa la Bait che vende Gregan accanto a Miblon Snarltooth, che sorveglia la porta principale, per allontanarlo.'
-    de: '**The Videre Elixir**: Die Evoroot wächst in einem zerstörten Gebäude nördlich von Rockbiter @(44.5,10.2|Feralas). Klettere durch die Lücke in der Wand vom Sims daneben hinein, oder benutze den Bait, den Gregan verkauft, neben Miblon Snarltooth, der die Vordertür bewacht, um ihn wegzulocken.'
-    fr: '**The Videre Elixir** : l''Evoroot pousse dans un bâtiment en ruine au nord de Rockbiter @(44.5,10.2|Feralas). Entre par la brèche dans son mur depuis le rebord à côté, ou utilise l''Appât que Gregan vend pour attirer Miblon Snarltooth, qui garde la porte d''entrée.'
+    en: '**The Videre Elixir**: the Evoroot Gregan needs grows inside a ruined building north of Rockbiter @(44.5,10.2|Feralas). Climb in through the break in its wall from the ledge beside it, or use the Bait Gregan sells beside Miblon Snarltooth, who guards the front door, to draw him off. The quest is repeatable: Gregan offers it only once you have the Evoroot, so there is nothing to accept first.'
+    it: '**The Videre Elixir**: la Evoroot che serve a Gregan cresce dentro un edificio in rovina a nord di Rockbiter @(44.5,10.2|Feralas). Entra dalla breccia nel muro dalla cengia accanto, oppure usa la Bait che vende Gregan accanto a Miblon Snarltooth, che sorveglia la porta principale, per allontanarlo. La quest è ripetibile: Gregan la offre solo quando hai la Evoroot, quindi non c''è niente da accettare prima.'
+    de: '**The Videre Elixir**: Die Evoroot, die Gregan braucht, wächst in einem zerstörten Gebäude nördlich von Rockbiter @(44.5,10.2|Feralas). Klettere vom Sims daneben durch die Lücke in der Wand hinein, oder lock Miblon Snarltooth, der die Vordertür bewacht, mit dem Bait weg, den Gregan verkauft. Die Quest ist wiederholbar: Gregan bietet sie erst an, wenn du die Evoroot hast, du musst vorher also nichts annehmen.'
+    fr: '**The Videre Elixir** : l''Evoroot dont Gregan a besoin pousse dans un bâtiment en ruine au nord de Rockbiter @(44.5,10.2|Feralas). Entre par la brèche dans son mur depuis le rebord à côté, ou utilise l''Appât que vend Gregan pour éloigner Miblon Snarltooth, qui garde la porte d''entrée. La quête est répétable : Gregan ne la propose qu''une fois que tu as l''Evoroot, il n''y a donc rien à prendre avant.'
   - id: fw074
     k: T
     en: '**The Giant Guardian** to Shay Leafrunner, in the small round building at the back of the Ravenwind Ruins @(38.2,10.3|Feralas)'
@@ -534,10 +528,10 @@ sections:
     fr: '**Wandering Shay** à Rockbiter @(42.4,22.0|Feralas)'
   - id: fw078
     k: T
-    en: '**The Videre Elixir** to Gregan Brewspewer @(45.1,25.6|Feralas)'
-    it: '**The Videre Elixir** a Gregan Brewspewer @(45.1,25.6|Feralas)'
-    de: '**The Videre Elixir** bei Gregan Brewspewer abgeben @(45.1,25.6|Feralas)'
-    fr: '**The Videre Elixir** à Gregan Brewspewer @(45.1,25.6|Feralas)'
+    en: '**The Videre Elixir** to Gregan Brewspewer, with the Evoroot @(45.1,25.6|Feralas)'
+    it: '**The Videre Elixir** a Gregan Brewspewer, con la Evoroot @(45.1,25.6|Feralas)'
+    de: '**The Videre Elixir** mit der Evoroot bei Gregan Brewspewer abgeben @(45.1,25.6|Feralas)'
+    fr: '**The Videre Elixir** à Gregan Brewspewer, avec l''Evoroot @(45.1,25.6|Feralas)'
   - k: N
     en: 'Gregan gives you three Videre Elixirs: keep them. Donova takes one for The Videre Elixir in the next chapter.'
     it: 'Gregan ti dà tre Videre Elixir: tienili. Donova ne prende uno per The Videre Elixir nel prossimo capitolo.'

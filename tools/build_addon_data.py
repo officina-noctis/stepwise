@@ -1086,7 +1086,8 @@ def main():
             refs = []
             heads = quest_head(s["text"], True) if s["k"] in STEP_KINDS_WITH_QUESTS else []
             titles = [t for t, _ in heads]
-            for i, (title, ordinal) in enumerate(heads):
+            # a step with an override names its quests by ID: it doesn't open or close a title's instance
+            for i, (title, ordinal) in enumerate(heads if s["id"] not in overrides else []):
                 sl = slug(title)
                 # one instance per class filter: class quests with the same title can be different
                 # quests (a step without a filter shares the instance of the filtered ones)
