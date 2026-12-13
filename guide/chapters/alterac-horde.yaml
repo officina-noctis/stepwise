@@ -12,36 +12,78 @@ sections:
     k: G
     en: 'fly to Grom''gol from Gringer @(26.9,77.1|Stranglethorn Vale)'
     it: 'vola a Grom''gol da Gringer @(26.9,77.1|Stranglethorn Vale)'
+  - id: ha034
+    k: G
+    class: [warrior, mage, priest, rogue, warlock, paladin]
+    en: 'take the zeppelin to the Undercity from the Grom''gol tower, then get off at the tower in Tirisfal and go into the Undercity @(60.7,58.9|Tirisfal Glades)'
+    it: 'prendi lo zeppelin per Undercity dalla torre di Grom''gol, poi scendi alla torre di Tirisfal ed entra a Undercity @(60.7,58.9|Tirisfal Glades)'
+  - id: ha035
+    k: TR
+    class: [warrior]
+    en: 'your level 34 and 36 spells from Christoph Walker @(46.9,15.2|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Christoph Walker @(46.9,15.2|Undercity)'
+  - id: ha036
+    k: TR
+    class: [priest]
+    en: 'your level 34 and 36 spells from Father Lankester @(49.4,15.9|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Father Lankester @(49.4,15.9|Undercity)'
+  - id: ha037
+    k: TR
+    class: [paladin]
+    en: 'your level 34 and 36 spells from Garen Largo @(47.5,15.0|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Garen Largo @(47.5,15.0|Undercity)'
+  - id: ha038
+    k: TR
+    class: [mage]
+    en: 'your level 34 and 36 spells from Pierce Shackleton, in the Magic Quarter @(85.5,13.5|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Pierce Shackleton, nel Magic Quarter @(85.5,13.5|Undercity)'
+  - id: ha039
+    k: TR
+    class: [warlock]
+    en: 'your level 34 and 36 spells from Kaal Soulreaper, in the Magic Quarter @(86.2,15.9|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Kaal Soulreaper, nel Magic Quarter @(86.2,15.9|Undercity)'
+  - id: ha040
+    k: TR
+    class: [rogue]
+    en: 'your level 34 and 36 spells from Miles Dexter, in the Rogues'' Quarter @(85.2,71.6|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 34 e 36 da Miles Dexter, nel Rogues'' Quarter @(85.2,71.6|Undercity)'
   - id: ha002
     k: G
+    class: [hunter, shaman, druid]
     en: 'take the zeppelin to Orgrimmar from the Grom''gol tower, then into Orgrimmar through the main gate'
     it: 'prendi lo zeppelin per Orgrimmar dalla torre di Grom''gol, poi entra a Orgrimmar dal cancello principale'
   - id: ha003
     k: TR
+    class: [hunter, shaman, druid]
     race: [orc, troll, windshaper, undead]
     en: 'your level 34 and 36 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi dei livelli 34 e 36 dal trainer della tua classe a Orgrimmar'
   - id: ha004
     k: G
+    class: [hunter, shaman, druid]
     race: [tauren]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
   - id: ha005
     k: TR
+    class: [hunter, shaman, druid]
     race: [tauren]
     en: 'your level 34 and 36 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi dei livelli 34 e 36 dal trainer della tua classe a Thunder Bluff'
   - id: ha006
     k: G
+    class: [hunter, shaman, druid]
     race: [tauren]
     en: 'fly back to Orgrimmar from Tal'
     it: 'torna in volo a Orgrimmar da Tal'
   - id: ha007
     k: G
+    class: [hunter, shaman, druid]
     en: 'out of Orgrimmar''s main gate to the zeppelin tower north-east of the city @(50.8,13.5|Durotar)'
     it: 'esci dal cancello principale di Orgrimmar fino alla torre degli zeppelin a nord-est della città @(50.8,13.5|Durotar)'
   - id: ha008
     k: G
+    class: [hunter, shaman, druid]
     en: 'take the zeppelin to the Undercity, then get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades)'
     it: 'prendi lo zeppelin per Undercity, poi scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades)'
   - id: ha009
