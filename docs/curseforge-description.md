@@ -4,16 +4,14 @@
 
 ## Why you'll like it
 
-- **1 to 60, start to finish.** From your starting zone all the way to 60, dungeons included. "Where do I go now?" is no longer a question.
-- **Every race and class, Alliance and Horde.** Stepwise reads your race and class at login and picks your route. Class quests, trainer visits and race-only steps show up only for the characters that need them.
-- **It checks itself off.** Accept a quest, finish it, turn it in, grab a flight path, set your hearthstone, walk into a zone or a dungeon, drop a boss: Stepwise notices and moves on. You play, it keeps score.
-- **An arrow with a sense of direction.** It points at the quest giver, the turn-in NPC, or the closest spawn of whatever you still need, and jumps to the next one once you've cleared it. Works with TomTom or with the game's own waypoint.
-- **Your class, sorted.** The book button opens the Overview: leveling talents with your current row marked, training, class quests, rotation, gear, racials, XP bonuses and more. Every time you ding, the chat tells you where the new talent point goes. No more staring at the talent tree wondering.
-- **XP recap.** Three numbers for the chapter you're on: XP turned in, ready to turn in, and still to do. Hover for the quests behind each number, where to turn them in, and the XP already waiting for you in other chapters. Few things feel better than a fat stack of turn-ins.
-- **Dungeon prep guides.** 27 for the Alliance and 25 for the Horde: short side trips that load you up with the right quests before you walk in. Finish one or bail out, and you're right back where you left the route. The dungeon menu shows how much quest XP each one still gives at your level, so you know if the detour is worth it.
-- **Quest log check.** Tells you what to abandon, which turn-ins you forgot, and when your log is about to burst.
-- **Pick your look.** *Classic*, with a gold Blizzard-style frame and the game's quest icons, or *modern*, flat with a colour stripe per step and the same icons on the right. Small, medium, large, or any size you drag it to, and it stays that way. Compact shows only the current step, whole. A thin scroll bar shows where you are in the chapter.
-- **Light as a feather.** Only the game's own textures and fonts, and nothing running every frame. Your FPS won't even notice it's there.
+- **1 to 60, every race and class, Alliance and Horde.** Your route is picked at login, dungeons included.
+- **It checks itself off.** Quests, flight paths, hearthstone, zones, bosses: you play, it keeps score.
+- **An arrow with a sense of direction.** Always pointing at the next NPC or the closest mob you need. TomTom optional.
+- **Your class, sorted.** Talents, training, class quests and gear in one Overview, plus a chat tip at every ding.
+- **XP recap.** What you've turned in, what's ready and what's left. Few things feel better than a fat stack of turn-ins.
+- **Dungeon prep guides.** Grab the right quests before you walk in, then jump back on the route.
+- **Quest log check.** What to abandon, what you forgot to turn in, and when your log is about to burst.
+- **Pick your look.** Classic or modern, any size, light as a feather on your FPS.
 
 ## Commands
 
