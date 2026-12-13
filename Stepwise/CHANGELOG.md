@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0](https://github.com/officina-noctis/stepwise/compare/v1.2.0...v1.3.0) (2026-12-13)
+
+
+### Features
+
+* French guide ([#78](https://github.com/officina-noctis/stepwise/issues/78)) ([c21c33a](https://github.com/officina-noctis/stepwise/commit/c21c33ab7fcc1150889d46520041c594f8df4f10))
+* German guide ([#76](https://github.com/officina-noctis/stepwise/issues/76)) ([8bea3f9](https://github.com/officina-noctis/stepwise/commit/8bea3f9dc144be86df64204a10d6a08f7fb5a9dd))
+
 ## [1.2.0](https://github.com/officina-noctis/stepwise/compare/v1.1.5...v1.2.0) (2026-12-13)
 
 
