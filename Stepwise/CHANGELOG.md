@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/officina-noctis/stepwise/compare/v1.4.2...v1.4.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* Winterspring says to keep the Chillwind Horns and Yeti Furs for the next chapter ([#85](https://github.com/officina-noctis/stepwise/issues/85)) ([6852508](https://github.com/officina-noctis/stepwise/commit/6852508218d82f86415f29c9aea5abe67215a660))
+
 ## [1.4.2](https://github.com/officina-noctis/stepwise/compare/v1.4.1...v1.4.2) (2026-12-13)
 
 
