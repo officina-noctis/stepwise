@@ -368,8 +368,8 @@ sections:
     it: la terza **Captain Sander's Hidden Treasure** dal Broken Barrel
   - id: wf040
     k: D
-    en: '**The State of the Mines**: 4 Kobold Diggers in Jangolode Mine @(45.3,20.0)'
-    it: '**The State of the Mines**: 4 Kobold Digger nella Jangolode Mine @(45.3,20.0)'
+    en: '**The State of the Mines**: 4 kills at Jangolode Mine. The Defias Smugglers and Defias Trappers at the entrance count as well as the Kobold Diggers inside @(44.5,25.2)'
+    it: '**The State of the Mines**: 4 uccisioni alla Jangolode Mine. Valgono i Defias Smuggler e i Defias Trapper all''ingresso oltre ai Kobold Digger dentro @(44.5,25.2)'
   - id: wf074
     k: T
     en: '**Captain Sander''s Hidden Treasure** to the Old Jug, just west of the mine @(40.7,17.1)'

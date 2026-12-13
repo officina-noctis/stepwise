@@ -814,8 +814,8 @@ do
     local q = ns.Data.quests[key]
     local id = q.id
     local miners, diggers = FG.stepById["wf041"], FG.stepById["wf040"]
-    check(q.on and q.on[1] == "Kobold Digger" and q.on[2] == "Riverpaw Miner", "objectives known: Kobold Digger, Riverpaw Miner")
-    check(miners.obj[key][1] == 2 and diggers.obj[key][1] == 1, "wf041 = Riverpaw Miners, wf040 = Kobold Diggers")
+    check(q.on and q.on[1] == "Riverpaw Miner" and q.on[2] == "Defias Smuggler", "objectives known: Riverpaw Miner, then the Jangolode kill credit")
+    check(miners.obj[key][1] == 1 and diggers.obj[key][1] == 2, "wf041 = Riverpaw Miners, wf040 = the Jangolode kills")
     check(miners.index < diggers.index, "the guide now does the miners first")
     FG:SetChapter(miners.chapter)
     for _, s2 in ipairs(ns.Data.chapters[miners.chapter].steps) do if s2.index < miners.index then FG.CDB.done[s2.id] = true end end
@@ -825,8 +825,8 @@ do
     C_QuestLog.GetQuestObjectives = function(qid)
         if qid ~= id then return nil end
         return {
-            { text = (en and "Kobold Digger slain" or "Koboldbuddler getötet") .. ": " .. dig .. "/4", numFulfilled = dig, numRequired = 4, finished = dig >= 4 },
             { text = (en and "Riverpaw Miner slain" or "Bergmann der Flusspfoten getötet") .. ": " .. min .. "/6", numFulfilled = min, numRequired = 6, finished = min >= 6 },
+            { text = (en and "Kobold Digger slain" or "Koboldbuddler getötet") .. ": " .. dig .. "/4", numFulfilled = dig, numRequired = 4, finished = dig >= 4 },
         }
     end
     FG:Refresh()
@@ -845,8 +845,8 @@ do
     diggers.c = nil
     local pts = FG:StepPoints(diggers)
     local only1 = true
-    for _, p in ipairs(pts) do if p[4] ~= 1 then only1 = false end end
-    check(#pts > 0 and only1, string.format("wf040 without text coordinates: %d Kobold Digger spawns only", #pts))
+    for _, p in ipairs(pts) do if p[4] ~= 2 then only1 = false end end
+    check(#pts > 0 and only1, string.format("wf040 without text coordinates: %d Jangolode spawns only", #pts))
     diggers.c = saved
     -- Redridge Goulash: rr025 covers snouts and spider meat; once the snouts are done only the spiders are left
     local gk = "rr014:redridge-goulash"

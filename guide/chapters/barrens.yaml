@@ -144,8 +144,8 @@ sections:
     en: '**Scramble** from the same Pocket Litter'
     it: '**Scramble** dalla stessa Pocket Litter'
   - k: N
-    en: 'The campfire in the middle of the camp is Rekindle (Simple Wood and Flint and Tinder). It''s optional and not needed for the Sleeping Bag, and players report that the fire can''t be clicked: it''s a known bug. Skip it.'
-    it: 'Il fuoco al centro del campo è Rekindle (Simple Wood e Flint and Tinder). È facoltativa e non serve per la Sleeping Bag, e i giocatori segnalano che il fuoco non si può cliccare: è un bug noto. Saltala.'
+    en: 'The campfire in the middle of the camp is Rekindle. It gives no XP and isn''t needed for the Sleeping Bag: skip it.'
+    it: 'Il fuoco al centro del campo è Rekindle. Non dà XP e non serve per la Sleeping Bag: saltala.'
   - id: bn028
     k: T
     en: '**Scramble** at the Mound of Dirt on the hillside: from the camp go north up the hill, and the mound is below you on the slope. Jump down onto it without falling too far. @(39.6,49.9|Stonetalon Mountains)'
