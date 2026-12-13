@@ -31,6 +31,12 @@ sections:
     k: G
     en: 'into the Undercity through the Ruins of Lordaeron, to the flight master @(63.2,48.6|Undercity)'
     it: 'entra a Undercity dalle Ruins of Lordaeron, fino al maestro di volo @(63.2,48.6|Undercity)'
+  - id: hn040
+    k: TR
+    class: [paladin]
+    race: [undead]
+    en: 'your level 22 to 30 spells from Garen Largo @(47.5,15.0|Undercity)'
+    it: 'i tuoi incantesimi dal livello 22 al 30 da Garen Largo @(47.5,15.0|Undercity)'
   - id: hn006
     k: D
     race: [orc, troll, tauren, windshaper]

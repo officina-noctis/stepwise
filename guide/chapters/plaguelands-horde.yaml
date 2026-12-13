@@ -629,6 +629,7 @@ sections:
     it: 'sali alla torre degli zeppelin di Tirisfal @(60.7,58.9|Tirisfal Glades) e prendi lo zeppelin per Orgrimmar'
   - id: pz148
     k: TR
+    class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
     race: [orc, troll, windshaper, undead]
     en: 'your level 58 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 58 dal trainer della tua classe a Orgrimmar'
@@ -653,6 +654,18 @@ sections:
     race: [tauren]
     en: 'your level 58 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 58 dal trainer della tua classe a Thunder Bluff'
+  - id: pz155
+    k: TR
+    class: [druid]
+    race: [windshaper]
+    en: 'your level 58 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
+    it: 'i tuoi incantesimi del livello 58 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
+  - id: pz156
+    k: TR
+    class: [paladin]
+    race: [undead]
+    en: 'your level 58 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    it: 'i tuoi incantesimi del livello 58 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: pz154
     k: H
     en: 'hearth to Everlook'
