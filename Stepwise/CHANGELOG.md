@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/officina-noctis/stepwise/compare/v1.4.1...v1.4.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* drop the leftover ride to Thalanaar at the end of the Felwood chapter ([#83](https://github.com/officina-noctis/stepwise/issues/83)) ([0791672](https://github.com/officina-noctis/stepwise/commit/0791672c19727f5c2c44374740ffdb8d0b5c7d5f))
+
 ## [1.4.1](https://github.com/officina-noctis/stepwise/compare/v1.4.0...v1.4.1) (2026-12-13)
 
 
