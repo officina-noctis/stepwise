@@ -1,4 +1,5 @@
--- Stepwise: guide window, options window, minimap button, popups and export window.
+-- Stepwise: guide window, minimap button, popups and export window (Overview.lua: the Overview
+-- window, with the options in its Settings tab).
 -- Two styles, picked in the options or with /sw style:
 --   classic  Blizzard frames, gold border, the game's quest icons, progress bar
 --   modern   flat panel, 1 px border, a colour stripe per step kind, the current step as a card,
@@ -582,20 +583,11 @@ function FG:CreateUI()
 
     f.close = glyphButton(f, "x", function() FG:ToggleUI() end, { "Hide the guide", "/sw show or right-click the minimap button to show it again." })
     f.collapse = glyphButton(f, "-", function() FG:SetCompact(not FG.CDB.collapsed) end, { "Compact", "Only the current step." })
-    -- chapters, or the pages of the Overview while it's open
-    f.nextBtn = glyphButton(f, ">", function() if FG.ovMode then FG:ShiftOverview(1) else FG:ShiftChapter(1) end end)
-    f.prevBtn = glyphButton(f, "<", function() if FG.ovMode then FG:ShiftOverview(-1) else FG:ShiftChapter(-1) end end)
-    for _, b in ipairs({ f.nextBtn, f.prevBtn }) do
-        b:SetScript("OnEnter", function(s)
-            local next = s == f.nextBtn
-            tooltip(s, "ANCHOR_LEFT", { FG.ovMode and (next and "Next page" or "Previous page")
-                or (next and "Next chapter" or "Previous chapter") })
-        end)
-        b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    end
-    -- Overview: talents, training, gear, racials and the guide's tips, in this same window
+    f.nextBtn = glyphButton(f, ">", function() FG:ShiftChapter(1) end, { "Next chapter" })
+    f.prevBtn = glyphButton(f, "<", function() FG:ShiftChapter(-1) end, { "Previous chapter" })
+    -- Overview: talents, training, gear, racials and the guide's tips, in a window of its own
     f.ovBtn = iconButton(f, "Interface\\Icons\\INV_Misc_Book_11", function() FG:ToggleOverview() end,
-        { "Overview", "Talents, training, gear and tips for your character. Click again to go back to the steps." })
+        { "Overview", "Talents, training, gear and tips for your character, in a window of their own." })
     -- dungeon prep guides: opens the list
     f.prepBtn = iconButton(f, "Interface\\Icons\\INV_Misc_Bone_HumanSkull_01", function() FG:TogglePrepMenu() end,
         { "Dungeon prep", "Open a dungeon's prep guide as a detour: the route keeps its place and comes back when the prep is done or you leave it." })
@@ -632,35 +624,9 @@ function FG:CreateUI()
     f.rows = {}
     f:EnableMouseWheel(true)
     f:SetScript("OnMouseWheel", function(_, delta)
-        if FG.ovMode then
-            FG:ScrollOverview(-delta * 36)
-            return
-        end
         FG.scroll = (FG.scroll or 0) - delta
         FG:RenderUI()
     end)
-
-    -- Overview: one scrolling text, and the page name opens the list of pages
-    f.ov = CreateFrame("ScrollFrame", nil, f)
-    f.ov.child = CreateFrame("Frame", nil, f.ov)
-    f.ov.child:SetSize(1, 1)
-    f.ov:SetScrollChild(f.ov.child)
-    f.ov.text = f.ov.child:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-    f.ov.text:SetPoint("TOPLEFT", 0, 0)
-    f.ov.text:SetJustifyH("LEFT")
-    f.ov.text:SetJustifyV("TOP")
-    if f.ov.text.SetSpacing then f.ov.text:SetSpacing(2) end
-    f.ov:Hide()
-    f.pageBtn = CreateFrame("Button", nil, f)
-    f.pageBtn:SetPoint("TOPLEFT", f.section, "TOPLEFT", -2, 2)
-    f.pageBtn:SetPoint("BOTTOMRIGHT", f.section, "BOTTOMRIGHT", 2, -2)
-    f.pageBtn.hl = f.pageBtn:CreateTexture(nil, "HIGHLIGHT")
-    f.pageBtn.hl:SetAllPoints()
-    f.pageBtn.hl:SetColorTexture(1, 1, 1, 0.1)
-    f.pageBtn:SetScript("OnClick", function() FG:ToggleOverviewMenu() end)
-    f.pageBtn:SetScript("OnEnter", function(s) tooltip(s, "ANCHOR_LEFT", { "Overview pages", "Click for the list; < and > turn the pages, the mouse wheel scrolls." }) end)
-    f.pageBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    f.pageBtn:Hide()
 
     self:LayoutMain()
     if not self.CDB.shown then f:Hide() end
@@ -1010,10 +976,7 @@ function FG:RenderUI()
     local t = T()
     local w, h = self:WindowSize()
     f:SetHeight(h)                 -- fixed: the content never changes it
-    if self.ovMode then return self:RenderOverview() end
-    f.ov:Hide()
-    f.pageBtn:Hide()
-    f.ovBtn:SetActive(false)
+    f.ovBtn:SetActive(self.OverviewShown and self:OverviewShown(true) or false)
     f.prepBtn:SetActive(self.CDB.prep ~= nil)
     f.bar:Show()
     if t.barEdge then f.barEdge:Show() end
@@ -1211,16 +1174,10 @@ end
 function FG:ScrollTo(frac)
     local st = self.sbState
     if not st then return end
-    if st.mode == "steps" then
-        local first = 1 + math.floor(frac * math.max(0, st.n - st.shown) + 0.5)
-        if first - st.base ~= self.scroll then
-            self.scroll = first - st.base
-            self:RenderUI()
-        end
-    else
-        self.ovScroll = frac * st.range
-        self.frame.ov:SetVerticalScroll(self.ovScroll)
-        self:PlaceScrollBar(st.top, st.bottom, self.ovScroll, st.range, st.view, st.view + st.range)
+    local first = 1 + math.floor(frac * math.max(0, st.n - st.shown) + 0.5)
+    if first - st.base ~= self.scroll then
+        self.scroll = first - st.base
+        self:RenderUI()
     end
 end
 
@@ -1228,12 +1185,8 @@ end
 function FG:ScrollPage(dir)
     local st = self.sbState
     if not st then return end
-    if st.mode == "steps" then
-        self.scroll = (self.scroll or 0) + dir * math.max(1, st.shown - 1)
-        self:RenderUI()
-    else
-        self:ScrollOverview(dir * (st.view - 20))
-    end
+    self.scroll = (self.scroll or 0) + dir * math.max(1, st.shown - 1)
+    self:RenderUI()
 end
 
 function FG:StopSizing()
@@ -1254,104 +1207,6 @@ function FG:StopSizing()
     if self.RefreshOptions then self:RefreshOptions() end
 end
 
--- ---------------------------------------------------------------------------
--- Overview mode: the guide window shows the Overview's pages instead of the steps
--- ---------------------------------------------------------------------------
-
--- /sw overview [page], the book button: in and out of the Overview (a page name opens that page).
-function FG:ToggleOverview(page)
-    if page then
-        local pages = self:OverviewPages()
-        local want = page:lower()
-        for _, p in ipairs(pages) do
-            if p.id == want or p.id:find(want, 1, true) or p.title:lower():find(want, 1, true) then
-                self.CDB.ovPage = p.id
-                self.ovMode = false
-                break
-            end
-        end
-    end
-    self.ovMode = not self.ovMode
-    self.ovScroll = 0
-    if self.ovMode and self.frame and not self.frame:IsShown() then self:ToggleUI() end
-    if not self.ovMode and self.ovMenu then self.ovMenu:Hide() end
-    self:RenderUI()
-end
-
-function FG:ShiftOverview(delta)
-    local pages = self:OverviewPages()
-    if #pages == 0 then return end
-    local i = self:OverviewIndex(self.CDB.ovPage) + delta
-    if i < 1 then i = #pages elseif i > #pages then i = 1 end
-    self:OpenOverviewPage(pages[i].id)
-end
-
-function FG:OpenOverviewPage(id)
-    self.CDB.ovPage = id
-    self.ovScroll = 0
-    if self.ovMenu and self.ovMenu:IsShown() then self:ShowOverviewMenu() end
-    self:RenderUI()
-end
-
-function FG:ScrollOverview(dy)
-    local f = self.frame
-    if not f then return end
-    local view = f.ov:GetHeight() or 0
-    local range = math.max(0, (f.ov.text:GetStringHeight() or 0) - view + 4)
-    self.ovScroll = math.max(0, math.min(range, (self.ovScroll or 0) + dy))
-    f.ov:SetVerticalScroll(self.ovScroll)
-    local _, h = self:WindowSize()
-    local top = f.ovTop or -40
-    self.sbState = { mode = "overview", range = range, view = math.max(1, view), top = top, bottom = -(h - PAD) }
-    self:PlaceScrollBar(top, -(h - PAD), self.ovScroll, range, math.max(1, view), math.max(1, view) + range)
-end
-
-function FG:RenderOverview()
-    local f = self.frame
-    local t = T()
-    local w, h = self:WindowSize()
-    local pages = self:OverviewPages()
-    local i = self:OverviewIndex(self.CDB.ovPage)
-    local page = pages[i]
-    if page then self.CDB.ovPage = page.id end
-    local mutedHex = format("%02x%02x%02x", t.muted[1] * 255, t.muted[2] * 255, t.muted[3] * 255)
-    f.title:SetText(format("Overview |cff%s%s|r", mutedHex, (UnitClass("player")) or ""))
-    f.prevBtn:Show()
-    f.nextBtn:Show()
-    f.progress:SetText(#pages > 0 and format("%d/%d", i, #pages) or "")
-    f.section:SetText(page and (page.title .. "  |cff888888v|r") or "No overview in this guide")
-    f.pageBtn:Show()
-    f.ovBtn:SetActive(true)
-    f.prepBtn:SetActive(false)
-    f.bar:Hide()
-    f.barEdge:Hide()
-    f.banner:Hide()
-    f.back:Hide()
-    f.ready:Hide()
-    self:HideXPPanel()
-    for _, row in ipairs(f.rows) do
-        row:Hide()
-        row.step = nil
-    end
-    self.rowsShown = 0
-
-    local top = t.top + (t.barH + 4)          -- the bar's place is free in this mode
-    f.ovTop = top
-    local width = contentWidth(w) - 4
-    f.ov:ClearAllPoints()
-    f.ov:SetPoint("TOPLEFT", f, "TOPLEFT", PAD + 2, top)
-    f.ov:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -PAD - SB_GAP, PAD)
-    f.ov.child:SetWidth(width)
-    f.ov.text:SetWidth(width)
-    setFont(f.ov.text, t.textSize)
-    color(f.ov.text, "SetTextColor", t.text)
-    f.ov.text:SetText(page and self:OverviewText(page, UnitLevel("player")) or "")
-    f.ov.child:SetHeight(math.max(1, f.ov.text:GetStringHeight() or 1))
-    f.ov:Show()
-    self:ScrollOverview(0)
-    f.contentBottom = h - PAD
-end
-
 -- Text size of the addon's windows: the guide window keeps its size and shows fewer or more
 -- steps; every window is redrawn with the new size.
 function FG:SetFontScale(scale)
@@ -1363,92 +1218,6 @@ function FG:SetFontScale(scale)
     self:ApplyStyle()
     if self.RefreshOptions then self:RefreshOptions() end
     return best
-end
-
-function FG:ToggleOverviewMenu()
-    local m = self.ovMenu
-    if m and m:IsShown() then m:Hide() return end
-    self:ShowOverviewMenu()
-end
-
--- The list of pages, next to the guide window.
-function FG:ShowOverviewMenu()
-    local m = self.ovMenu
-    local width = 220
-    if not m then
-        m = CreateFrame("Frame", "StepwiseOverviewMenu", UIParent, "BackdropTemplate")
-        self.ovMenu = m
-        m:SetWidth(width)
-        m:SetFrameStrata("DIALOG")
-        m:SetClampedToScreen(true)
-        m:EnableMouse(true)
-        m.title = m:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-        m.title:SetPoint("TOPLEFT", PAD + 2, -PAD - 2)
-        m.title:SetText("Overview")
-        m.close = glyphButton(m, "x", function() m:Hide() end)
-        m.close:SetPoint("TOPRIGHT", -6, -7)
-        m.rows = {}
-        m.Skin = function(s)
-            local t = T()
-            skinPanel(s)
-            setFont(s.title, t.titleSize)
-            color(s.title, "SetTextColor", t.title)
-            s.close:Skin()
-            for _, row in ipairs(s.rows) do
-                setFont(row.name, t.smallSize)
-                color(row.bg, "SetColorTexture", t.back)
-            end
-        end
-        m:Skin()
-        tinsert(UISpecialFrames, "StepwiseOverviewMenu")
-    end
-    local t = T()
-    local y = -(PAD + 22)
-    local pages = self:OverviewPages()
-    for n, p in ipairs(pages) do
-        local row = m.rows[n]
-        if not row then
-            row = CreateFrame("Button", nil, m)
-            row:SetSize(width - 2 * PAD, 16)
-            row.bg = row:CreateTexture(nil, "BACKGROUND")
-            row.bg:SetAllPoints()
-            row.name = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-            row.name:SetPoint("LEFT", 2, 0)
-            row.name:SetPoint("RIGHT", -2, 0)
-            row.name:SetJustifyH("LEFT")
-            row.name:SetWordWrap(false)
-            row:SetScript("OnEnter", function(r) r.bg:Show() end)
-            row:SetScript("OnLeave", function(r) if r.id ~= FG.CDB.ovPage then r.bg:Hide() end end)
-            row:SetScript("OnClick", function(r)
-                if not FG.ovMode then FG:ToggleOverview() end
-                FG:OpenOverviewPage(r.id)
-            end)
-            m.rows[n] = row
-            setFont(row.name, t.smallSize)
-            color(row.bg, "SetColorTexture", t.back)
-        end
-        row.id = p.id
-        row.name:SetText(p.title)
-        if p.id == self.CDB.ovPage then row.bg:Show() else row.bg:Hide() end
-        row:ClearAllPoints()
-        row:SetPoint("TOPLEFT", m, "TOPLEFT", PAD, y)
-        row:Show()
-        y = y - 16
-    end
-    for k = #pages + 1, #m.rows do m.rows[k]:Hide() end
-    m:SetHeight(-y + PAD)
-    m:ClearAllPoints()
-    local f = self.frame
-    if f and f:IsShown() then
-        if (f:GetLeft() or 0) > width + 10 then
-            m:SetPoint("TOPRIGHT", f, "TOPLEFT", -4, 0)
-        else
-            m:SetPoint("TOPLEFT", f, "TOPRIGHT", 4, 0)
-        end
-    else
-        m:SetPoint("CENTER")
-    end
-    m:Show()
 end
 
 -- ---------------------------------------------------------------------------
@@ -1473,212 +1242,12 @@ end
 
 function FG:ApplyStyle()
     self:LayoutMain()
-    for _, p in ipairs({ self.popup, self.prepMenu, self.ovMenu, self.exportFrame, self.optionsFrame }) do
+    for _, p in ipairs({ self.popup, self.prepMenu, self.exportFrame, self.ovWindow }) do
         if p and p.Skin then p:Skin() end
     end
     self:RenderUI()
     if self.prepMenu and self.prepMenu:IsShown() then self:ShowPrepMenu() end
-    self:RefreshOptions()
-end
-
--- ---------------------------------------------------------------------------
--- Options window (/sw or the minimap button)
--- ---------------------------------------------------------------------------
-
-local OPT_W = 300
-
-function FG:RefreshOptions()
-    local o = self.optionsFrame
-    if o and o:IsShown() then o:Refresh() end
-end
-
-function FG:ToggleOptions()
-    local o = self:CreateOptions()
-    if o:IsShown() then
-        o:Hide()
-    else
-        o:Show()
-        o:Refresh()
-    end
-end
-
-local function addonVersion()
-    local get = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
-    if not get then return "" end
-    local ok, v = pcall(get, "Stepwise", "Version")
-    return ok and v or ""
-end
-
-function FG:CreateOptions()
-    if self.optionsFrame then return self.optionsFrame end
-    local o = CreateFrame("Frame", "StepwiseOptions", UIParent, "BackdropTemplate")
-    self.optionsFrame = o
-    o:SetWidth(OPT_W)
-    o:SetPoint("CENTER")
-    o:SetFrameStrata("DIALOG")
-    o:SetClampedToScreen(true)
-    o:SetMovable(true)
-    o:EnableMouse(true)
-    o:RegisterForDrag("LeftButton")
-    o:SetScript("OnDragStart", o.StartMoving)
-    o:SetScript("OnDragStop", o.StopMovingOrSizing)
-    o:Hide()
-    o.controls, o.labels, o.buttons = {}, {}, {}
-
-    o.title = o:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-    o.title:SetPoint("TOPLEFT", PAD + 2, -10)
-    o.title:SetText("Stepwise")
-    o.version = o:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
-    o.version:SetPoint("LEFT", o.title, "RIGHT", 6, 0)
-    o.version:SetText(addonVersion())
-    o.close = glyphButton(o, "x", function() o:Hide() end)
-    o.close:SetPoint("TOPRIGHT", -6, -7)
-
-    local inner = OPT_W - 2 * PAD - 4
-    local y = -34
-    local function label(text)
-        local fs = o:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
-        fs:SetPoint("TOPLEFT", PAD + 2, y)
-        fs:SetText(text)
-        o.labels[#o.labels + 1] = fs
-        y = y - 15
-    end
-    local function choice(key, opts, get, set)
-        local c = { buttons = {} }
-        local gap = 4
-        local bw = (inner - gap * (#opts - 1)) / #opts
-        for i, opt in ipairs(opts) do
-            local b = textButton(o, opt[2], bw, function() set(opt[1]) o:Refresh() end)
-            b:SetPoint("TOPLEFT", PAD + 2 + (i - 1) * (bw + gap), y)
-            b.value = opt[1]
-            c.buttons[i] = b
-            o.buttons[#o.buttons + 1] = b
-        end
-        c.Refresh = function()
-            local v = get()
-            for _, b in ipairs(c.buttons) do
-                b.selected = (b.value == v)
-                b:Skin()
-            end
-        end
-        o.controls[key] = c
-        y = y - 26
-    end
-    local function toggle(key, text, get, set)
-        local c = CreateFrame("Button", nil, o)
-        c:SetSize(inner, 18)
-        c:SetPoint("TOPLEFT", PAD + 2, y)
-        c.box = checkBox(c)
-        c.box:SetPoint("LEFT", 0, 0)
-        c.label = c:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-        c.label:SetPoint("LEFT", 22, 0)
-        c.label:SetText(text)
-        local function flip() set(not get()) o:Refresh() end
-        c:SetScript("OnClick", flip)
-        c.box:SetScript("OnClick", flip)
-        c.Refresh = function() c.box:SetChecked(get()) end
-        o.controls[key] = c
-        y = y - 21
-    end
-
-    label("Style")
-    choice("style", { { "classic", "Classic" }, { "modern", "Modern" } },
-        function() return FG.DB.ui.style end, function(v) FG:SetStyle(v) end)
-    y = y - 4
-    label("Guide window")
-    toggle("shown", "Show the guide window", function() return FG.CDB.shown end,
-        function(v) if (v and true or false) ~= (FG.CDB.shown and true or false) then FG:ToggleUI() end end)
-    toggle("compact", "Compact: only the current step", function() return FG.CDB.collapsed end,
-        function(v) FG:SetCompact(v) end)
-    toggle("locked", "Lock the window (position and size)", function() return FG.DB.ui.locked end,
-        function(v)
-            FG.DB.ui.locked = v and true or false
-            if FG.frame then
-                if FG.DB.ui.locked then FG.frame.grip:Hide() else FG.frame.grip:Show() end
-            end
-        end)
-    choice("size", { { "small", "Small" }, { "medium", "Medium" }, { "large", "Large" } },
-        function() return not FG.DB.ui.w and FG.DB.ui.size end, function(v) FG:SetWindowSize(v) end)
-    label("Guide language")
-    local langs = { { "auto", "Game" } }
-    for _, l in ipairs(FG.LANGS) do langs[#langs + 1] = { l, FG.LANG_NAMES[l] } end
-    choice("lang", langs,
-        function() return FG.DB.ui.lang or "auto" end, function(v) FG:SetLang(v) end)
-    label("Text size")
-    choice("font", { { 0.9, "90%" }, { 1, "100%" }, { 1.15, "115%" }, { 1.3, "130%" } },
-        function() return FG.DB.ui.fontScale or 1 end, function(v) FG:SetFontScale(v) end)
-    y = y - 4
-    label("Overview and XP")
-    toggle("talents", "Talent point in chat at each level-up", function() return FG.DB.ui.talentTips end,
-        function(v) FG.DB.ui.talentTips = v and true or false end)
-    toggle("readyxp", "XP recap line (done, to turn in, to do)", function() return FG.DB.ui.readyXP end,
-        function(v) FG.DB.ui.readyXP = v and true or false FG:RenderUI() end)
-    y = y - 4
-    label("Minimap")
-    toggle("minimap", "Show the minimap button", function() return not FG.DB.ui.minimap.hide end,
-        function(v) FG:SetMinimapButton(v) end)
-    y = y - 4
-    label("Waypoints")
-    choice("wp", { { "auto", "Auto" }, { "tomtom", "TomTom" }, { "native", "Native" }, { "off", "Off" } },
-        function() return FG.CDB.wp end,
-        function(v) FG.CDB.wp = v FG:ClearWaypoint() FG.lastCurrent = nil FG:Refresh() end)
-
-    -- footer
-    y = y - 6
-    o.divider = o:CreateTexture(nil, "BORDER")
-    o.divider:SetPoint("TOPLEFT", PAD + 2, y)
-    o.divider:SetPoint("TOPRIGHT", -PAD - 2, y)
-    o.divider:SetHeight(1)
-    y = y - 8
-    -- the Overview and the dungeon prep guides are the guide window's two icons, the quest log
-    -- check its red line (and /sw check): not repeated here
-    local footer = {
-        { "Reset position", function()
-            FG.CDB.pos = nil
-            if FG.frame then
-                FG.frame:ClearAllPoints()
-                FG.frame:SetPoint("RIGHT", UIParent, "RIGHT", -60, 80)
-            end
-        end },
-    }
-    local cols = math.min(2, #footer)
-    local fw = (inner - 4 * (cols - 1)) / cols
-    for i, b in ipairs(footer) do
-        local btn = textButton(o, b[1], fw, b[2])
-        btn:SetPoint("TOPLEFT", PAD + 2 + ((i - 1) % 2) * (fw + 4), y - math.floor((i - 1) / 2) * 24)
-        o.buttons[#o.buttons + 1] = btn
-    end
-    y = y - 24 * math.ceil(#footer / 2) + 4 - PAD - 2
-    o:SetHeight(-y)
-
-    o.Refresh = function(s)
-        for _, c in pairs(s.controls) do c:Refresh() end
-    end
-    o.Skin = function(s)
-        local t = T()
-        skinPanel(s)
-        setFontFixed(s.title, t.titleSize)
-        color(s.title, "SetTextColor", t.title)
-        setFontFixed(s.version, t.smallSize)
-        color(s.version, "SetTextColor", t.muted)
-        s.close:Skin()
-        color(s.divider, "SetColorTexture", t.btnEdge)
-        for _, fs in ipairs(s.labels) do
-            setFontFixed(fs, t.smallSize)
-            color(fs, "SetTextColor", t.title)
-        end
-        for _, c in pairs(s.controls) do
-            if c.box then
-                c.box:Skin(t.blizzardBoxes and 18 or 12)
-                setFontFixed(c.label, t.textSize)
-                color(c.label, "SetTextColor", t.text)
-            end
-        end
-        for _, b in ipairs(s.buttons) do b:Skin() end
-    end
-    o:Skin()
-    tinsert(UISpecialFrames, "StepwiseOptions")
-    return o
+    if self.RefreshOptions then self:RefreshOptions() end
 end
 
 -- ---------------------------------------------------------------------------
@@ -2060,3 +1629,10 @@ function FG:ShowExport(text)
     e.box:SetFocus()
     e.box:HighlightText()
 end
+
+-- The helpers Overview.lua shares with this file.
+FG.UI = {
+    T = T, color = color, setFont = setFont, setFontFixed = setFontFixed, skinPanel = skinPanel,
+    tooltip = tooltip, glyphButton = glyphButton, textButton = textButton, checkBox = checkBox,
+    PAD = PAD, WHITE = WHITE,
+}

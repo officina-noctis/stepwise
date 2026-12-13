@@ -14,10 +14,7 @@ A character that already has some levels when the addon is first installed start
 
 ## Overview and talents
 
-The book button in the guide window switches it to the guide's Overview: your class's leveling
-talents (your level's row in green), training, class quests, rotation and gear, your race's
-racials, and the general pages. `<` and `>` turn the pages, the page name opens the list.
-At each level-up from 10 the chat tells you where the new talent point goes.
+The book button in the guide window opens the Overview, a window of its own in the middle of the screen. Its tabs, under the window, are your class (leveling talents, training, class quests, rotation and gear), your race (its racials), the guide (the general pages) and, on the right, Settings. Talents, training and the route read as a timeline: what you already have, your level, what comes next. At each level-up from 10 the chat tells you where the new talent point goes.
 
 ## XP recap
 
@@ -26,8 +23,7 @@ in, the XP ready to turn in now, and the XP still to do. They count the quests t
 steps turn in, so they change with the chapter; a step checked by hand, or skipped by the start
 at your level, is not counted as to do. Hover the line for the recap panel, with the quests of
 each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
-under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options open from
-the minimap button or `/sw`.
+under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options are the Settings tab of the Overview window, opened by the minimap button or `/sw`.
 
 ## Install
 
@@ -39,7 +35,7 @@ without it the addon uses the game's own waypoint.
 
 | Command | What it does |
 | --- | --- |
-| `/sw` | Options window |
+| `/sw` | Options: the Settings tab of the Overview window |
 | `/sw show` | Show or hide the guide window (`/sw hide` only hides it) |
 | `/sw style classic \| modern` | Look of the addon (`/sw style` alone switches) |
 | `/sw size small \| medium \| large` | Size of the guide window |
