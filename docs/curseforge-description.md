@@ -1,10 +1,12 @@
 # Stepwise: Forever Leveling Guide
 
-**Stop alt-tabbing. Start leveling.** Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Read the step, follow the arrow, do the thing, and watch it tick itself off. Repeat until 60.
+**Stop alt-tabbing. Start leveling.**
+
+Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Read the step, follow the arrow, do the thing, and watch it tick itself off. Repeat until 60.
 
 ## Why you'll like it
 
-- **1 to 60, every race and class, Alliance and Horde.** Your route is picked at login, dungeons included.
+- **1 to 60, every race and class, Alliance and Horde.** Your route is picked at login, dungeons included. "Where do I go now?" is no longer a question.
 - **It checks itself off.** Quests, flight paths, hearthstone, zones, bosses: you play, it keeps score.
 - **An arrow with a sense of direction.** Always pointing at the next NPC or the closest mob you need. TomTom optional.
 - **Your class, sorted.** Talents, training, class quests and gear in one Overview, plus a chat tip at every ding.
@@ -12,6 +14,7 @@
 - **Dungeon prep guides.** Grab the right quests before you walk in, then jump back on the route.
 - **Quest log check.** What to abandon, what you forgot to turn in, and when your log is about to burst.
 - **Pick your look.** Classic or modern, any size, light as a feather on your FPS.
+- **Speaks your language.** The addon's own text is in English and Italian, for now.
 
 ## Commands
 
@@ -30,14 +33,11 @@
 
 Left-click the minimap button for the options, right-click it to show or hide the guide.
 
-## Good to know
+## Bugs and ideas
 
-- Made for the **Forever** client only (interface 16001).
-- **Speaks your language.** The guide is in English and Italian: it follows your game client, or pick the language in the options. Quests are matched by their quest ID, so steps check off on a client in any language.
+**Found a bug?** [Report it on GitHub](https://github.com/officina-noctis/stepwise/issues/new?template=bug_report.yml): a short form asks for everything needed to fix it fast.
 
-## Found a bug?
-
-[Report it on GitHub](https://github.com/officina-noctis/stepwise/issues/new?template=bug_report.yml): a short form asks for everything needed to fix it fast.
+**Got an idea?** [Suggest it on GitHub](https://github.com/officina-noctis/stepwise/issues/new?template=feature_request.yml): tell me what you miss while leveling.
 
 ## Credits
 
