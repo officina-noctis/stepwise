@@ -966,6 +966,7 @@ function FG:Learn(key, id, title, how)
 end
 
 -- Match a quest by its English title to the closest unresolved quest key in the route.
+-- Keys outside this character's guide (another faction's or race's chapters) never match.
 function FG:MatchByTitle(id, title)
     local cands = self.titleIndex[norm(title)]
     if not cands then return nil end
@@ -973,8 +974,9 @@ function FG:MatchByTitle(id, title)
     local here = cur and cur.gi or 1
     local best, bestDist
     for _, key in ipairs(cands) do
-        if not self.idByKey[key] then
-            local d = abs((self.keyPos[key] or here) - here)
+        local pos = self.keyPos[key]
+        if pos and not self.idByKey[key] then
+            local d = abs(pos - here)
             if not bestDist or d < bestDist then best, bestDist = key, d end
         end
     end
@@ -985,8 +987,9 @@ function FG:MatchByTitle(id, title)
     -- every key with this title already has an ID: the database may be wrong for one of them.
     -- Rebind the closest one whose quest isn't taken yet.
     for _, key in ipairs(cands) do
-        local d = abs((self.keyPos[key] or here) - here)
-        if d <= 40 and self:QuestState(key) == 0 and (not bestDist or d < bestDist) then
+        local pos = self.keyPos[key]
+        local d = pos and abs(pos - here)
+        if d and d <= 40 and self:QuestState(key) == 0 and (not bestDist or d < bestDist) then
             best, bestDist = key, d
         end
     end
