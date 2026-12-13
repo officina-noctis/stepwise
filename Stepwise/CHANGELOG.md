@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/officina-noctis/stepwise/compare/v1.3.0...v1.4.0) (2026-12-13)
+
+
+### Features
+
+* Overview in a window of its own, with the options as its Settings tab ([#79](https://github.com/officina-noctis/stepwise/issues/79)) ([faf136f](https://github.com/officina-noctis/stepwise/commit/faf136f31f9a9bf15b7f21feb39d210b1a6e1bcd))
+
 ## [1.3.0](https://github.com/officina-noctis/stepwise/compare/v1.2.0...v1.3.0) (2026-12-13)
 
 
