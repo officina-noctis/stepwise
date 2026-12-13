@@ -6,33 +6,38 @@ zone: Azshara
 levels: 53–54
 provisional: true
 sections:
-- title: {en: 1 · Orgrimmar to Valormok (53), it: 1 · Da Orgrimmar a Valormok (53), de: '1 · Von Orgrimmar nach Valormok (53)'}
+- title: {en: 1 · Orgrimmar to Valormok (53), it: 1 · Da Orgrimmar a Valormok (53), de: '1 · Von Orgrimmar nach Valormok (53)', fr: '1 · D''Orgrimmar à Valormok (53)'}
   steps:
   - id: zh001
     k: H
     en: 'set your hearthstone with Innkeeper Gryshka @(54.1,68.4|Orgrimmar)'
     it: 'imposta la pietra del ritorno da Innkeeper Gryshka @(54.1,68.4|Orgrimmar)'
     de: 'setz deinen Ruhestein bei Innkeeper Gryshka @(54.1,68.4|Orgrimmar)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Gryshka @(54.1,68.4|Orgrimmar)'
   - id: zh002
     k: A
     en: '**Remote Contact** from Jes''rimon @(55.5,34.1|Orgrimmar)'
     it: '**Remote Contact** da Jes''rimon @(55.5,34.1|Orgrimmar)'
     de: '**Remote Contact** von Jes''rimon @(55.5,34.1|Orgrimmar)'
+    fr: '**Remote Contact** auprès de Jes''rimon @(55.5,34.1|Orgrimmar)'
   - id: zh003
     k: G
     en: 'fly from Orgrimmar to Splintertree Post'
     it: 'vola da Orgrimmar a Splintertree Post'
     de: 'flieg von Orgrimmar nach Splintertree Post'
+    fr: 'vole d''Orgrimmar jusqu''à Splintertree Post'
   - id: zh004
     k: G
     en: 'ride east along the road out of Splintertree Post into Azshara. Valormok, the Horde camp, sits on the hillside north of the road @(21.9,49.6)'
     it: 'cavalca a est lungo la strada fuori da Splintertree Post fino ad Azshara. Valormok, il campo dell''Orda, è sul fianco della collina a nord della strada @(21.9,49.6)'
     de: 'reite östlich die Straße aus Splintertree Post nach Azshara. Valormok, das Horde-Lager, liegt am Hang nördlich der Straße @(21.9,49.6)'
+    fr: 'va vers l''est par la route hors de Splintertree Post jusqu''à Azshara. Valormok, le camp de la Horde, est sur le flanc de colline au nord de la route @(21.9,49.6)'
   - id: zh005
     k: D
     en: 'learn the Valormok flight path from Kroum @(22.0,49.6)'
     it: 'impara il flight path di Valormok da Kroum @(22.0,49.6)'
     de: 'lern den Flugpunkt Valormok bei Kroum @(22.0,49.6)'
+    fr: 'apprends le point de vol de Valormok auprès de Kroum @(22.0,49.6)'
 - title: 2 · Valormok (53)
   steps:
   - id: zh006
@@ -40,226 +45,270 @@ sections:
     en: '**Remote Contact** to Jediga @(22.6,51.4)'
     it: '**Remote Contact** a Jediga @(22.6,51.4)'
     de: '**Remote Contact** bei Jediga abgeben @(22.6,51.4)'
+    fr: '**Remote Contact** à Jediga @(22.6,51.4)'
   - id: zh007
     k: A
     en: '**Stealing Knowledge** from Jediga'
     it: '**Stealing Knowledge** da Jediga'
     de: '**Stealing Knowledge** von Jediga'
+    fr: '**Stealing Knowledge** auprès de Jediga'
   - id: zh008
     k: A
     en: '**Betrayed** from Ag''tor Bloodfist @(22.3,51.5)'
     it: '**Betrayed** da Ag''tor Bloodfist @(22.3,51.5)'
     de: '**Betrayed** von Ag''tor Bloodfist @(22.3,51.5)'
+    fr: '**Betrayed** auprès d''Ag''tor Bloodfist @(22.3,51.5)'
   - id: zh009
     k: A
     en: '**Home on the Range** from Kurll @(21.8,52.1)'
     it: '**Home on the Range** da Kurll @(21.8,52.1)'
     de: '**Home on the Range** von Kurll @(21.8,52.1)'
+    fr: '**Home on the Range** auprès de Kurll @(21.8,52.1)'
   - id: zh010
     k: A
     en: '**Long Walks on the Beach** and **Blue Gold** from Izvi Gildfizz @(22.5,51.9)'
     it: '**Long Walks on the Beach** e **Blue Gold** da Izvi Gildfizz @(22.5,51.9)'
     de: '**Long Walks on the Beach** und **Blue Gold** von Izvi Gildfizz @(22.5,51.9)'
+    fr: '**Long Walks on the Beach** et **Blue Gold** auprès d''Izvi Gildfizz @(22.5,51.9)'
   - k: N
     en: 'Kurll''s Winter Frontier Fishery wants 10 Winter Squid from fishing: skip it unless you fish.'
     it: 'Winter Frontier Fishery di Kurll chiede 10 Winter Squid da pescare: saltala se non peschi.'
     de: 'Kurlls Winter Frontier Fishery will 10 Winter Squid vom Angeln: Überspring sie, außer du angelst.'
+    fr: 'La Winter Frontier Fishery de Kurll demande 10 Winter Squid de pêche : ignore-la sauf si tu pêches.'
   - k: N
     en: 'Loh''atu''s quests at Shadowsong Shrine are 47 and sit beside the Alliance camp at Talrendis Point: skip them.'
     it: 'Le missioni di Loh''atu a Shadowsong Shrine sono di livello 47 e stanno accanto al campo dell''Alleanza a Talrendis Point: saltale.'
     de: 'Loh''atus Quests am Shadowsong Shrine sind 47 und liegen neben dem Allianz-Lager am Talrendis Point: Überspring sie.'
-- title: {en: 3 · Around Valormok (53), it: 3 · Attorno a Valormok (53), de: '3 · Rund um Valormok (53)'}
+    fr: 'Les quêtes de Loh''atu à Shadowsong Shrine sont niveau 47 et à côté du camp de l''Alliance à Talrendis Point : ignore-les.'
+- title: {en: 3 · Around Valormok (53), it: 3 · Attorno a Valormok (53), de: '3 · Rund um Valormok (53)', fr: '3 · Autour de Valormok (53)'}
   steps:
   - id: zh011
     k: D
     en: '**Home on the Range**: 5 Mosshoof Hides from the Mosshoof Runners (45–47) in the hills south of Valormok @(20.5,65.3)'
     it: '**Home on the Range**: 5 Mosshoof Hide dai Mosshoof Runner (45–47) sulle colline a sud di Valormok @(20.5,65.3)'
     de: '**Home on the Range**: 5 Mosshoof Hides von den Mosshoof Runners (45–47) in den Hügeln südlich von Valormok @(20.5,65.3)'
+    fr: '**Home on the Range** : 5 Mosshoof Hides sur les Mosshoof Runners (45–47) dans les collines au sud de Valormok @(20.5,65.3)'
   - id: zh012
     k: T
     en: '**Home on the Range** to Kurll @(21.8,52.1)'
     it: '**Home on the Range** a Kurll @(21.8,52.1)'
     de: '**Home on the Range** bei Kurll abgeben @(21.8,52.1)'
+    fr: '**Home on the Range** à Kurll @(21.8,52.1)'
   - id: zh013
     k: A
     en: '**Gettin'' Buzzed** from Kurll. He gives you a pellet gun.'
     it: '**Gettin'' Buzzed** da Kurll. Ti dà una pistola a pallini.'
     de: '**Gettin'' Buzzed** von Kurll. Er gibt dir ein Luftgewehr.'
+    fr: '**Gettin'' Buzzed** auprès de Kurll. Il te donne un pistolet à plombs.'
   - id: zh014
     k: D
     en: '**Gettin'' Buzzed**: 5 Wild Honey: shoot the Wasp Nests just west of Valormok with Kurll''s Pellet Gun and kill the Honey Wasps that swarm out @(15.0,51.0)'
     it: '**Gettin'' Buzzed**: 5 Wild Honey: spara ai Wasp Nest appena a ovest di Valormok con la Kurll''s Pellet Gun e uccidi le Honey Wasp che escono @(15.0,51.0)'
     de: '**Gettin'' Buzzed**: 5 Wild Honey: Schieß mit Kurll''s Pellet Gun auf die Wasp Nests gleich westlich von Valormok und töte die Honey Wasps, die herausschwärmen @(15.0,51.0)'
+    fr: '**Gettin'' Buzzed** : 5 Wild Honey : tire sur les Wasp Nests juste à l''ouest de Valormok avec le Kurll''s Pellet Gun et tue les Honey Wasps qui en sortent en essaim @(15.0,51.0)'
   - id: zh015
     k: T
     en: '**Gettin'' Buzzed** to Kurll @(21.8,52.1)'
     it: '**Gettin'' Buzzed** a Kurll @(21.8,52.1)'
     de: '**Gettin'' Buzzed** bei Kurll abgeben @(21.8,52.1)'
-- title: {en: 4 · Eldarath and the Shattered Strand (53), it: 4 · Eldarath e lo Shattered Strand (53), de: '4 · Eldarath und der Shattered Strand (53)'}
+    fr: '**Gettin'' Buzzed** à Kurll @(21.8,52.1)'
+- title: {en: 4 · Eldarath and the Shattered Strand (53), it: 4 · Eldarath e lo Shattered Strand (53), de: '4 · Eldarath und der Shattered Strand (53)', fr: '4 · Eldarath et la Shattered Strand (53)'}
   steps:
   - id: zh016
     k: D
     en: '**Stealing Knowledge**: the Tablets of Beth''Amara, Jin''yael, Markri and Sael''hai, on the ground in the Ruins of Eldarath east of Valormok @(37.1,54.6), @(37.9,55.6), @(36.9,56.4) and @(38.4,58.7). The Spitelash naga guard them: pull them away first.'
     it: '**Stealing Knowledge**: le Tablet of Beth''Amara, Jin''yael, Markri e Sael''hai, a terra nelle Ruins of Eldarath a est di Valormok @(37.1,54.6), @(37.9,55.6), @(36.9,56.4) e @(38.4,58.7). I naga Spitelash le sorvegliano: allontanali prima.'
     de: '**Stealing Knowledge**: die Tablets of Beth''Amara, Jin''yael, Markri und Sael''hai, am Boden in den Ruins of Eldarath östlich von Valormok @(37.1,54.6), @(37.9,55.6), @(36.9,56.4) und @(38.4,58.7). Die Spitelash-Naga bewachen sie: Zieh sie zuerst weg.'
+    fr: '**Stealing Knowledge** : les Tablets of Beth''Amara, Jin''yael, Markri et Sael''hai, au sol dans les Ruins of Eldarath à l''est de Valormok @(37.1,54.6), @(37.9,55.6), @(36.9,56.4) et @(38.4,58.7). Les nagas Spitelash les gardent : éloigne-les d''abord.'
   - id: zh017
     k: D
     en: '**Long Walks on the Beach**: 10 Highborne Treasure Fragments: dig the Loose Sand with the Treasure Trowel 3000 on the Shattered Strand, just east of the ruins @(44.2,56.3). The Makrinni Burrowers there drop them too.'
     it: '**Long Walks on the Beach**: 10 Highborne Treasure Fragment: scava la Loose Sand con la Treasure Trowel 3000 sullo Shattered Strand, appena a est delle rovine @(44.2,56.3). Anche i Makrinni Burrower lì le lasciano.'
     de: '**Long Walks on the Beach**: 10 Highborne Treasure Fragments: Grab im Loose Sand mit dem Treasure Trowel 3000 am Shattered Strand, gleich östlich der Ruinen @(44.2,56.3). Auch die Makrinni Burrowers dort droppen sie.'
+    fr: '**Long Walks on the Beach** : 10 Highborne Treasure Fragments : creuse le Loose Sand avec la Treasure Trowel 3000 sur la Shattered Strand, juste à l''est des ruines @(44.2,56.3). Les Makrinni Burrowers de là les lâchent aussi.'
   - id: zh018
     k: A
     en: '**The Legashi Threat** from Ekkal, who camps by the road north toward Kim''jael @(42.0,38.9)'
     it: '**The Legashi Threat** da Ekkal, accampato sulla strada verso nord, verso Kim''jael @(42.0,38.9)'
     de: '**The Legashi Threat** von Ekkal, der an der Straße nach Norden Richtung Kim''jael lagert @(42.0,38.9)'
-- title: {en: 5 · The blood elves and the Legashi (53–54), it: 5 · Gli elfi del sangue e i Legashi (53–54), de: '5 · Die Blutelfen und die Legashi (53–54)'}
+    fr: '**The Legashi Threat** auprès d''Ekkal, qui campe près de la route vers le nord en direction de Kim''jael @(42.0,38.9)'
+- title: {en: 5 · The blood elves and the Legashi (53–54), it: 5 · Gli elfi del sangue e i Legashi (53–54), de: '5 · Die Blutelfen und die Legashi (53–54)', fr: '5 · Les elfes de sang et les Legashi (53–54)'}
   steps:
   - id: zh019
     k: A
     en: '**Kim''jael Indeed!** from Kim''jael, at the Legashi Encampment in the north @(53.5,21.8)'
     it: '**Kim''jael Indeed!** da Kim''jael, al Legashi Encampment nel nord @(53.5,21.8)'
     de: '**Kim''jael Indeed!** von Kim''jael, im Legashi Encampment im Norden @(53.5,21.8)'
+    fr: '**Kim''jael Indeed!** auprès de Kim''jael, au Legashi Encampment dans le nord @(53.5,21.8)'
   - id: zh020
     k: D
     en: '**Betrayed**: the Blood Elf Reclaimers and Surveyors it asks for, at the Thalassian Base Camp, south-east of Kim''jael @(56.7,28.5)'
     it: '**Betrayed**: i Blood Elf Reclaimer e Surveyor che chiede, al Thalassian Base Camp, a sud-est di Kim''jael @(56.7,28.5)'
     de: '**Betrayed**: die Blood Elf Reclaimers und Surveyors, die sie verlangt, am Thalassian Base Camp, südöstlich von Kim''jael @(56.7,28.5)'
+    fr: '**Betrayed** : les Blood Elf Reclaimers et Surveyors qu''elle demande, au Thalassian Base Camp, au sud-est de Kim''jael @(56.7,28.5)'
   - id: zh021
     k: D
     en: '**Kim''jael Indeed!**: his Compass, Scope, Stuffed Chicken and Wizzlegoober, lying around the Thalassian Base Camp just south-east of him @(57.9,29.0). The Blood Elf Surveyors (51–52) and Reclaimers (52–53) and Magister Hawkhelm (53) guard it: work from the camp''s edge.'
     it: '**Kim''jael Indeed!**: la sua Compass, Scope, Stuffed Chicken e Wizzlegoober, sparsi per il Thalassian Base Camp appena a sud-est di lui @(57.9,29.0). Lo sorvegliano i Blood Elf Surveyor (51–52) e Reclaimer (52–53) e il Magister Hawkhelm (53): lavora dal margine del campo.'
     de: '**Kim''jael Indeed!**: sein Compass, Scope, Stuffed Chicken und Wizzlegoober, die rund um das Thalassian Base Camp gleich südöstlich von ihm liegen @(57.9,29.0). Die Blood Elf Surveyors (51–52) und Reclaimers (52–53) und Magister Hawkhelm (53) bewachen es: Arbeite vom Rand des Lagers aus.'
+    fr: '**Kim''jael Indeed!** : son Compass, Scope, Stuffed Chicken et Wizzlegoober, éparpillés dans le Thalassian Base Camp juste au sud-est de lui @(57.9,29.0). Les Blood Elf Surveyors (51–52) et Reclaimers (52–53) et Magister Hawkhelm (53) le gardent : travaille depuis le bord du camp.'
   - id: zh022
     k: T
     en: '**Betrayed** at the Sin''dorei Tome of Summoning, in Magus Rimtori''s camp just east of the base camp @(59.5,31.3)'
     it: '**Betrayed** al Sin''dorei Tome of Summoning, nel campo di Magus Rimtori appena a est del campo base @(59.5,31.3)'
     de: '**Betrayed** am Sin''dorei Tome of Summoning, in Magus Rimtoris Lager gleich östlich des Base Camp @(59.5,31.3)'
+    fr: '**Betrayed** au Sin''dorei Tome of Summoning, dans le camp de Magus Rimtori juste à l''est du base camp @(59.5,31.3)'
   - id: zh023
     k: A
     en: '**Seals of the Sin''dorei** from the Sin''dorei Tome of Summoning'
     it: '**Seals of the Sin''dorei** dal Sin''dorei Tome of Summoning'
     de: '**Seals of the Sin''dorei** vom Sin''dorei Tome of Summoning'
+    fr: '**Seals of the Sin''dorei** avec le Sin''dorei Tome of Summoning'
   - id: zh024
     k: D
     en: '**Seals of the Sin''dorei**: Rimtori''s three officers carry the seals: the Seal of the Warrior from Magister Hawkhelm, at the base camp @(55.4,29.1); the Seal of the Warden from Lieutenant Suncrest, further east along the cliffs @(65.6,26.6); and the Seal of the Ranger from Ranger Lydrea, beyond him @(68.8,28.9)'
     it: '**Seals of the Sin''dorei**: i tre ufficiali di Rimtori portano i sigilli: il Seal of the Warrior da Magister Hawkhelm, al campo base @(55.4,29.1); il Seal of the Warden da Lieutenant Suncrest, più a est lungo le scogliere @(65.6,26.6); e il Seal of the Ranger da Ranger Lydrea, più in là @(68.8,28.9)'
     de: '**Seals of the Sin''dorei**: Rimtoris drei Offiziere tragen die Seals: das Seal of the Warrior von Magister Hawkhelm, am Base Camp @(55.4,29.1); das Seal of the Warden von Lieutenant Suncrest, weiter östlich an den Klippen @(65.6,26.6); und das Seal of the Ranger von Ranger Lydrea, hinter ihm @(68.8,28.9)'
+    fr: '**Seals of the Sin''dorei** : les trois officiers de Rimtori portent les sceaux : le Seal of the Warrior sur Magister Hawkhelm, au base camp @(55.4,29.1) ; le Seal of the Warden sur Lieutenant Suncrest, plus à l''est le long des falaises @(65.6,26.6) ; et le Seal of the Ranger sur Ranger Lydrea, au-delà de lui @(68.8,28.9)'
   - id: zh025
     k: D
     en: '**Blue Gold**: a Mana-Siphoning Wand from the Blood Elf Arcanists, in the same camp along the cliffs @(65.2,26.9)'
     it: '**Blue Gold**: una Mana-Siphoning Wand dai Blood Elf Arcanist, nello stesso campo lungo le scogliere @(65.2,26.9)'
     de: '**Blue Gold**: ein Mana-Siphoning Wand von den Blood Elf Arcanists, im selben Lager an den Klippen @(65.2,26.9)'
+    fr: '**Blue Gold** : une Mana-Siphoning Wand sur les Blood Elf Arcanists, dans le même camp le long des falaises @(65.2,26.9)'
   - id: zh026
     k: T
     en: '**Seals of the Sin''dorei** at the Sin''dorei Tome of Summoning @(59.5,31.3)'
     it: '**Seals of the Sin''dorei** al Sin''dorei Tome of Summoning @(59.5,31.3)'
     de: '**Seals of the Sin''dorei** am Sin''dorei Tome of Summoning abgeben @(59.5,31.3)'
+    fr: '**Seals of the Sin''dorei** au Sin''dorei Tome of Summoning @(59.5,31.3)'
   - id: zh027
     k: A
     en: '**An Explosive Gambit** from the Sin''dorei Tome of Summoning'
     it: '**An Explosive Gambit** dal Sin''dorei Tome of Summoning'
     de: '**An Explosive Gambit** vom Sin''dorei Tome of Summoning'
+    fr: '**An Explosive Gambit** avec le Sin''dorei Tome of Summoning'
   - id: zh028
     k: D
     en: '**An Explosive Gambit**: break the seals with the item it gives you, then kill Magus Rimtori (55) when she comes, and take her head @(59.5,31.3)'
     it: '**An Explosive Gambit**: rompi i sigilli con l''oggetto che ti dà, poi uccidi Magus Rimtori (55) quando arriva e prendi la sua testa @(59.5,31.3)'
     de: '**An Explosive Gambit**: Zerbrich die Seals mit dem Item, das sie dir gibt, töte dann Magus Rimtori (55), wenn sie kommt, und nimm ihren Kopf @(59.5,31.3)'
+    fr: '**An Explosive Gambit** : brise les sceaux avec l''objet qu''elle te donne, puis tue Magus Rimtori (55) quand elle arrive, et prends sa tête @(59.5,31.3)'
   - id: zh029
     k: T
     en: '**Kim''jael Indeed!** to Kim''jael @(53.5,21.8)'
     it: '**Kim''jael Indeed!** a Kim''jael @(53.5,21.8)'
     de: '**Kim''jael Indeed!** bei Kim''jael abgeben @(53.5,21.8)'
+    fr: '**Kim''jael Indeed!** à Kim''jael @(53.5,21.8)'
   - id: zh030
     k: A
     en: '**Kim''jael''s "Missing" Equipment** from Kim''jael'
     it: '**Kim''jael''s "Missing" Equipment** da Kim''jael'
     de: '**Kim''jael''s "Missing" Equipment** von Kim''jael'
+    fr: '**Kim''jael''s "Missing" Equipment** auprès de Kim''jael'
   - id: zh031
     k: D
     en: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues and 5 Legashi Hellcallers (51–53) around Kim''jael''s camp @(57.7,21.6). Stay west of the Soulstealers, Hellraisers and Blackguards further east.'
     it: '**The Legashi Threat**: 5 Legashi Satyr, 5 Legashi Rogue e 5 Legashi Hellcaller (51–53) intorno al campo di Kim''jael @(57.7,21.6). Resta a ovest dei Soulstealer, Hellraiser e Blackguard più a est.'
     de: '**The Legashi Threat**: 5 Legashi Satyrs, 5 Legashi Rogues und 5 Legashi Hellcallers (51–53) rund um Kim''jaels Lager @(57.7,21.6). Bleib westlich der Soulstealers, Hellraisers und Blackguards weiter östlich.'
+    fr: '**The Legashi Threat** : 5 Legashi Satyrs, 5 Legashi Rogues et 5 Legashi Hellcallers (51–53) autour du camp de Kim''jael @(57.7,21.6). Reste à l''ouest des Soulstealers, Hellraisers et Blackguards plus à l''est.'
   - id: zh032
     k: D
     en: '**Kim''jael''s "Missing" Equipment**: the rune on the Shattered Strand, south-west of the blood elves @(47.2,42.9)'
     it: '**Kim''jael''s "Missing" Equipment**: la runa sullo Shattered Strand, a sud-ovest dei blood elf @(47.2,42.9)'
     de: '**Kim''jael''s "Missing" Equipment**: die Rune am Shattered Strand, südwestlich der Blutelfen @(47.2,42.9)'
+    fr: '**Kim''jael''s "Missing" Equipment** : la rune sur la Shattered Strand, au sud-ouest des elfes de sang @(47.2,42.9)'
   - id: zh033
     k: T
     en: '**Kim''jael''s "Missing" Equipment** to Kim''jael @(53.5,21.8)'
     it: '**Kim''jael''s "Missing" Equipment** a Kim''jael @(53.5,21.8)'
     de: '**Kim''jael''s "Missing" Equipment** bei Kim''jael abgeben @(53.5,21.8)'
-- title: {en: 6 · Back to Valormok (54), it: 6 · Ritorno a Valormok (54), de: '6 · Zurück nach Valormok (54)'}
+    fr: '**Kim''jael''s "Missing" Equipment** à Kim''jael @(53.5,21.8)'
+- title: {en: 6 · Back to Valormok (54), it: 6 · Ritorno a Valormok (54), de: '6 · Zurück nach Valormok (54)', fr: '6 · Retour à Valormok (54)'}
   steps:
   - id: zh034
     k: T
     en: '**The Legashi Threat** to Ekkal, on the road back south @(42.0,38.9)'
     it: '**The Legashi Threat** a Ekkal, sulla strada del ritorno verso sud @(42.0,38.9)'
     de: '**The Legashi Threat** bei Ekkal abgeben, auf dem Rückweg nach Süden @(42.0,38.9)'
+    fr: '**The Legashi Threat** à Ekkal, sur la route du retour vers le sud @(42.0,38.9)'
   - id: zh035
     k: G
     en: 'south-west along the road to Valormok'
     it: 'a sud-ovest lungo la strada fino a Valormok'
     de: 'südwestlich die Straße entlang nach Valormok'
+    fr: 'va vers le sud-ouest par la route jusqu''à Valormok'
   - id: zh036
     k: T
     en: '**Stealing Knowledge** to Jediga @(22.6,51.4)'
     it: '**Stealing Knowledge** a Jediga @(22.6,51.4)'
     de: '**Stealing Knowledge** bei Jediga abgeben @(22.6,51.4)'
+    fr: '**Stealing Knowledge** à Jediga @(22.6,51.4)'
   - id: zh037
     k: A
     en: '**Delivery to Archmage Xylem** and **Delivery to Jes''rimon** from Jediga. Jes''rimon is in Orgrimmar: keep that one for the end of the chapter.'
     it: '**Delivery to Archmage Xylem** e **Delivery to Jes''rimon** da Jediga. Jes''rimon è a Orgrimmar: tieni quella per la fine del capitolo.'
     de: '**Delivery to Archmage Xylem** und **Delivery to Jes''rimon** von Jediga. Jes''rimon ist in Orgrimmar: Heb diese für das Ende des Kapitels auf.'
+    fr: '**Delivery to Archmage Xylem** et **Delivery to Jes''rimon** auprès de Jediga. Jes''rimon est à Orgrimmar : garde celle-là pour la fin du chapitre.'
   - k: N
     en: 'Her other two deliveries go to Thunder Bluff and the Undercity, and each payment comes back here: skip them.'
     it: 'Le altre due consegne vanno a Thunder Bluff e a Undercity, e ogni pagamento torna qui: saltale.'
     de: 'Ihre anderen zwei Lieferungen gehen nach Thunder Bluff und in die Undercity, und jede Bezahlung kommt hierher zurück: Überspring sie.'
+    fr: 'Ses deux autres livraisons vont à Thunder Bluff et à l''Undercity, et chaque paiement revient ici : ignore-les.'
   - id: zh038
     k: T
     en: '**An Explosive Gambit** to Ag''tor Bloodfist @(22.3,51.5)'
     it: '**An Explosive Gambit** a Ag''tor Bloodfist @(22.3,51.5)'
     de: '**An Explosive Gambit** bei Ag''tor Bloodfist abgeben @(22.3,51.5)'
+    fr: '**An Explosive Gambit** à Ag''tor Bloodfist @(22.3,51.5)'
   - id: zh039
     k: A
     en: '**Revenge Exacted** from Ag''tor Bloodfist. Belgrom Rockmaul is in Orgrimmar: keep it.'
     it: '**Revenge Exacted** da Ag''tor Bloodfist. Belgrom Rockmaul è a Orgrimmar: tienila.'
     de: '**Revenge Exacted** von Ag''tor Bloodfist. Belgrom Rockmaul ist in Orgrimmar: Heb sie auf.'
+    fr: '**Revenge Exacted** auprès d''Ag''tor Bloodfist. Belgrom Rockmaul est à Orgrimmar : garde-la.'
   - id: zh040
     k: T
     en: '**Long Walks on the Beach** and **Blue Gold** to Izvi Gildfizz @(22.5,51.9)'
     it: '**Long Walks on the Beach** e **Blue Gold** a Izvi Gildfizz @(22.5,51.9)'
     de: '**Long Walks on the Beach** und **Blue Gold** bei Izvi Gildfizz abgeben @(22.5,51.9)'
+    fr: '**Long Walks on the Beach** et **Blue Gold** à Izvi Gildfizz @(22.5,51.9)'
   - id: zh041
     k: A
     en: '**Ley of the Land** from Izvi Gildfizz. She gives you another wand.'
     it: '**Ley of the Land** da Izvi Gildfizz. Ti dà un''altra bacchetta.'
     de: '**Ley of the Land** von Izvi Gildfizz. Sie gibt dir einen weiteren Wand.'
+    fr: '**Ley of the Land** auprès d''Izvi Gildfizz. Elle te donne une autre baguette.'
   - id: zh042
     k: G
     en: 'east to Sanath Lim-yo, below the cliffs just east of Valormok. Dismount: he teleports you up, and a trail leads to Archmage Xylem''s tower. @(28.1,50.1)'
     it: 'a est da Sanath Lim-yo, sotto le scogliere appena a est di Valormok. Scendi dalla cavalcatura: ti teletrasporta in alto, e un sentiero porta alla torre di Archmage Xylem. @(28.1,50.1)'
     de: 'östlich zu Sanath Lim-yo, unter den Klippen gleich östlich von Valormok. Steig ab: Er teleportiert dich hoch, und ein Pfad führt zu Archmage Xylems Turm. @(28.1,50.1)'
+    fr: 'va vers l''est jusqu''à Sanath Lim-yo, sous les falaises juste à l''est de Valormok. Descends de monture : il te téléporte en haut, et un sentier mène à la tour d''Archmage Xylem. @(28.1,50.1)'
   - id: zh043
     k: T
     en: '**Delivery to Archmage Xylem** to Archmage Xylem @(29.2,40.2)'
     it: '**Delivery to Archmage Xylem** ad Archmage Xylem @(29.2,40.2)'
     de: '**Delivery to Archmage Xylem** bei Archmage Xylem abgeben @(29.2,40.2)'
+    fr: '**Delivery to Archmage Xylem** à Archmage Xylem @(29.2,40.2)'
   - id: zh044
     k: A
     en: '**Xylem''s Payment to Jediga** from Archmage Xylem'
     it: '**Xylem''s Payment to Jediga** da Archmage Xylem'
     de: '**Xylem''s Payment to Jediga** von Archmage Xylem'
+    fr: '**Xylem''s Payment to Jediga** auprès d''Archmage Xylem'
   - id: zh045
     k: G
     en: 'back to Sanath Lim-yo and down to Valormok'
     it: 'torna da Sanath Lim-yo e scendi a Valormok'
     de: 'zurück zu Sanath Lim-yo und hinunter nach Valormok'
+    fr: 'retourne à Sanath Lim-yo et redescends à Valormok'
   - id: zh046
     k: T
     en: '**Xylem''s Payment to Jediga** to Jediga @(22.6,51.4)'
     it: '**Xylem''s Payment to Jediga** a Jediga @(22.6,51.4)'
     de: '**Xylem''s Payment to Jediga** bei Jediga abgeben @(22.6,51.4)'
+    fr: '**Xylem''s Payment to Jediga** à Jediga @(22.6,51.4)'
 - title: 7 · Lake Mennar (54)
   steps:
   - id: zh047
@@ -267,16 +316,19 @@ sections:
     en: '**Ley of the Land**: ride south to Lake Mennar and use the wand on the Leyline Rift above the water. Celegosa, a dragon, comes to guard it: kill her and take the Tear of Mennar @(38.3,81.4). Neither Wowhead nor the quest gives her level: look at her first, and leave the quest if she''s elite.'
     it: '**Ley of the Land**: cavalca a sud fino a Lake Mennar e usa la bacchetta sulla Leyline Rift sopra l''acqua. Celegosa, un drago, arriva a difenderla: uccidila e prendi la Tear of Mennar @(38.3,81.4). Né Wowhead né la missione danno il suo livello: guardala prima, e lascia la missione se è élite.'
     de: '**Ley of the Land**: Reite südlich zum Lake Mennar und benutze den Wand am Leyline Rift über dem Wasser. Celegosa, ein Drache, kommt, um ihn zu bewachen: Töte sie und nimm die Tear of Mennar @(38.3,81.4). Weder Wowhead noch die Quest nennen ihr Level: Sieh sie dir zuerst an und lass die Quest sein, wenn sie Elite ist.'
+    fr: '**Ley of the Land** : va vers le sud jusqu''à Lake Mennar et utilise la baguette sur la Leyline Rift au-dessus de l''eau. Celegosa, un dragon, vient la garder : tue-la et prends la Tear of Mennar @(38.3,81.4). Ni Wowhead ni la quête ne donnent son niveau : regarde-la d''abord, et laisse la quête si elle est élite.'
   - id: zh048
     k: G
     en: 'back north to Valormok'
     it: 'torna a nord a Valormok'
     de: 'zurück nach Norden nach Valormok'
+    fr: 'retourne vers le nord jusqu''à Valormok'
   - id: zh049
     k: T
     en: '**Ley of the Land** to Izvi Gildfizz, if you did it @(22.5,51.9)'
     it: '**Ley of the Land** a Izvi Gildfizz, se l''hai fatta @(22.5,51.9)'
     de: '**Ley of the Land** bei Izvi Gildfizz abgeben, wenn du sie gemacht hast @(22.5,51.9)'
+    fr: '**Ley of the Land** à Izvi Gildfizz, si tu l''as faite @(22.5,51.9)'
 - title: 8 · Orgrimmar (54)
   steps:
   - id: zh050
@@ -284,16 +336,19 @@ sections:
     en: 'hearth to Orgrimmar'
     it: 'torna a Orgrimmar con la pietra del ritorno'
     de: 'Ruhestein nach Orgrimmar'
+    fr: 'utilise ta pierre de foyer pour Orgrimmar'
   - id: zh051
     k: T
     en: '**Revenge Exacted** to Belgrom Rockmaul, in the Valley of Honor @(75.2,34.2|Orgrimmar)'
     it: '**Revenge Exacted** a Belgrom Rockmaul, nella Valley of Honor @(75.2,34.2|Orgrimmar)'
     de: '**Revenge Exacted** bei Belgrom Rockmaul abgeben, im Valley of Honor @(75.2,34.2|Orgrimmar)'
+    fr: '**Revenge Exacted** à Belgrom Rockmaul, dans la Valley of Honor @(75.2,34.2|Orgrimmar)'
   - id: zh052
     k: T
     en: '**Delivery to Jes''rimon** to Jes''rimon @(55.5,34.1|Orgrimmar)'
     it: '**Delivery to Jes''rimon** a Jes''rimon @(55.5,34.1|Orgrimmar)'
     de: '**Delivery to Jes''rimon** bei Jes''rimon abgeben @(55.5,34.1|Orgrimmar)'
+    fr: '**Delivery to Jes''rimon** à Jes''rimon @(55.5,34.1|Orgrimmar)'
   - id: zh053
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -301,6 +356,7 @@ sections:
     en: 'your level 54 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 54 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 54 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 54 auprès de ton maître de classe à Orgrimmar'
   - id: zh059
     k: G
     class: [druid, paladin]
@@ -308,6 +364,7 @@ sections:
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: zh060
     k: TR
     class: [druid]
@@ -315,6 +372,7 @@ sections:
     en: 'your level 54 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 54 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 54 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 54 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: zh061
     k: TR
     class: [paladin]
@@ -322,6 +380,7 @@ sections:
     en: 'your level 54 spells from Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 54 da Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
     de: 'deine Zauber von Level 54 bei Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
+    fr: 'tes sorts de niveau 54 auprès d''Alodan the Hopeful @(25.4,14.7|Thunder Bluff)'
   - id: zh062
     k: G
     class: [druid, paladin]
@@ -329,42 +388,50 @@ sections:
     en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
+    fr: 'retourne à Orgrimmar en volant avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: zh054
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: zh055
     k: TR
     race: [tauren]
     en: 'your level 54 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 54 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 54 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 54 auprès de ton maître de classe à Thunder Bluff'
   - id: zh056
     k: T
     race: [tauren]
     en: '**Un''Goro Soil** to Arch Druid Hamuul Runetotem, on Elder Rise @(78.6,28.6|Thunder Bluff)'
     it: '**Un''Goro Soil** ad Arch Druid Hamuul Runetotem, su Elder Rise @(78.6,28.6|Thunder Bluff)'
     de: '**Un''Goro Soil** bei Arch Druid Hamuul Runetotem abgeben, auf Elder Rise @(78.6,28.6|Thunder Bluff)'
+    fr: '**Un''Goro Soil** à Arch Druid Hamuul Runetotem, sur Elder Rise @(78.6,28.6|Thunder Bluff)'
   - id: zh057
     k: A
     race: [tauren]
     en: '**Morrowgrain Research** from Arch Druid Hamuul Runetotem'
     it: '**Morrowgrain Research** da Arch Druid Hamuul Runetotem'
     de: '**Morrowgrain Research** von Arch Druid Hamuul Runetotem'
+    fr: '**Morrowgrain Research** auprès d''Arch Druid Hamuul Runetotem'
   - id: zh058
     k: T
     race: [tauren]
     en: '**Morrowgrain Research** to Bashana Runetotem, on Elder Rise @(71.1,34.2|Thunder Bluff)'
     it: '**Morrowgrain Research** a Bashana Runetotem, su Elder Rise @(71.1,34.2|Thunder Bluff)'
     de: '**Morrowgrain Research** bei Bashana Runetotem abgeben, auf Elder Rise @(71.1,34.2|Thunder Bluff)'
+    fr: '**Morrowgrain Research** à Bashana Runetotem, sur Elder Rise @(71.1,34.2|Thunder Bluff)'
   - k: N
     race: [tauren]
     en: 'Bashana''s next step wants Morrowgrain grown from Un''Goro Soil over many hours: skip it.'
     it: 'Il passo successivo di Bashana chiede Morrowgrain coltivato dalla Un''Goro Soil in molte ore: saltalo.'
     de: 'Bashanas nächster Schritt will Morrowgrain, das aus Un''Goro Soil über viele Stunden wächst: Überspring ihn.'
+    fr: 'L''étape suivante de Bashana demande du Morrowgrain cultivé à partir d''Un''Goro Soil pendant de longues heures : ignore-la.'
   - k: N
     en: 'Next: Felwood, by way of Splintertree Post (chapter *Felwood*).'
     it: 'Prossima tappa: Felwood, passando da Splintertree Post (capitolo *Felwood*).'
     de: 'Weiter: Felwood, über Splintertree Post (Kapitel *Felwood*).'
+    fr: 'Ensuite : Felwood, en passant par Splintertree Post (chapitre *Felwood*).'

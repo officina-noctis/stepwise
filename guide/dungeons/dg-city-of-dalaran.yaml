@@ -14,19 +14,22 @@ sections:
     en: '**Power Overwhelming** from High Sorcerer Andromath, at the top of the Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
     it: '**Power Overwhelming** dall''High Sorcerer Andromath, in cima al Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
     de: '**Power Overwhelming** von High Sorcerer Andromath, oben im Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
+    fr: '**Power Overwhelming** auprès de High Sorcerer Andromath, en haut du Wizard''s Sanctum @(48.9,87.7|Stormwind City)'
   - id: xcd002
     k: A
     loc: out
     en: '**A Green Sample** from Shylamiir, the herbalism trainer in Stormwind Park @(31.4,63.0|Stormwind City)'
     it: '**A Green Sample** da Shylamiir, l''istruttrice di Herbalism nello Stormwind Park @(31.4,63.0|Stormwind City)'
     de: '**A Green Sample** von Shylamiir, der Kräuterkunde-Lehrerin im Stormwind Park @(31.4,63.0|Stormwind City)'
+    fr: '**A Green Sample** auprès de Shylamiir, la maître d''herboristerie dans Stormwind Park @(31.4,63.0|Stormwind City)'
   - id: xcd003
     k: G
     loc: out
     en: 'fly from Stormwind to Southshore. Without that flight path: tram to Ironforge, fly to Menethil Harbor and take the boat, whose first stop is Southshore.'
     it: 'vola da Stormwind a Southshore. Senza quel flight path: tram per Ironforge, volo per Menethil Harbor e la nave, la cui prima fermata è Southshore.'
     de: 'flieg von Stormwind nach Southshore. Ohne diesen Flugpunkt: Tram nach Ironforge, flieg nach Menethil Harbor und nimm das Schiff, dessen erster Halt Southshore ist.'
-- title: {en: 2 · Southshore and the sewers, it: 2 · Southshore e le fogne, de: '2 · Southshore und die Kanalisation'}
+    fr: 'vole de Stormwind jusqu''à Southshore. Sans ce point de vol : prends le tram jusqu''à Ironforge, vole jusqu''à Menethil Harbor et prends le bateau, dont la première escale est Southshore.'
+- title: {en: 2 · Southshore and the sewers, it: 2 · Southshore e le fogne, de: '2 · Southshore und die Kanalisation', fr: '2 · Southshore et les égouts'}
   steps:
   - id: xcd004
     k: A
@@ -34,25 +37,29 @@ sections:
     en: '**An Alarming Request** from Emissary Jacques, in the town hall @(48.3,60.1|Hillsbrad Foothills)'
     it: '**An Alarming Request** dall''Emissary Jacques, nel municipio @(48.3,60.1|Hillsbrad Foothills)'
     de: '**An Alarming Request** von Emissary Jacques, im Rathaus @(48.3,60.1|Hillsbrad Foothills)'
+    fr: '**An Alarming Request** auprès d''Emissary Jacques, dans l''hôtel de ville @(48.3,60.1|Hillsbrad Foothills)'
   - id: xcd005
     k: G
     loc: out
     en: ride north-west out of Hillsbrad and follow the shore of Lordamere Lake round to the Dalaran sewer entrance, below the walls on the west shore
     it: esci da Hillsbrad a nord-ovest e segui la riva del Lordamere Lake fino all'ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest
     de: 'reite nach Nordwesten aus Hillsbrad und folge dem Ufer des Lordamere Lake bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer'
+    fr: 'va vers le nord-ouest hors de Hillsbrad et suis la rive de Lordamere Lake jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest'
   - id: xcd006
     k: T
     loc: out
     en: '**An Alarming Request** to the Image of Archmage Modera, outside the sewers @(68.6,45.1|Silverpine Forest)'
     it: '**An Alarming Request** all''Image of Archmage Modera, fuori dalle fogne @(68.6,45.1|Silverpine Forest)'
     de: '**An Alarming Request** beim Image of Archmage Modera abgeben, vor der Kanalisation @(68.6,45.1|Silverpine Forest)'
+    fr: '**An Alarming Request** à l''Image of Archmage Modera, devant les égouts @(68.6,45.1|Silverpine Forest)'
   - id: xcd007
     k: A
     loc: out
     en: '**Heart of Disruption** and **Starving Arcane** from the Image of Archmage Modera'
     it: '**Heart of Disruption** e **Starving Arcane** dall''Image of Archmage Modera'
     de: '**Heart of Disruption** und **Starving Arcane** vom Image of Archmage Modera'
-- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
+    fr: '**Heart of Disruption** et **Starving Arcane** auprès de l''Image of Archmage Modera'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xcd008
     k: D
@@ -60,25 +67,29 @@ sections:
     en: '**Starving Arcane**: 8 Seeking Remnants, 8 Saturated Remnants and 8 Mana Echoes on the streets. One run often isn''t enough: finish what you can.'
     it: '**Starving Arcane**: 8 Seeking Remnant, 8 Saturated Remnant e 8 Mana Echo per le strade. Spesso una run non basta: finisci quello che puoi.'
     de: '**Starving Arcane**: 8 Seeking Remnants, 8 Saturated Remnants und 8 Mana Echoes auf den Straßen. Ein Run reicht oft nicht: Mach fertig, was du kannst.'
+    fr: '**Starving Arcane** : 8 Seeking Remnants, 8 Saturated Remnants et 8 Mana Echoes dans les rues. Un seul passage ne suffit souvent pas : finis ce que tu peux.'
   - id: xcd009
     k: D
     loc: in
     en: '**A Green Sample**: a Fel Infused Blossom from the big fel plants in Runeweaver Square. Magus Fansy Goodbringer lowers the shield after the Fel Ancient.'
     it: '**A Green Sample**: un Fel Infused Blossom dalle grandi piante fel di Runeweaver Square. Magus Fansy Goodbringer abbassa lo scudo dopo il Fel Ancient.'
     de: '**A Green Sample**: ein Fel Infused Blossom von den großen Fel-Pflanzen auf dem Runeweaver Square. Magus Fansy Goodbringer senkt den Schild nach dem Fel Ancient.'
+    fr: '**A Green Sample** : une Fel Infused Blossom sur les grandes plantes gangrenées de Runeweaver Square. Magus Fansy Goodbringer baisse le bouclier après le Fel Ancient.'
   - id: xcd010
     k: D
     loc: in
     en: '**Power Overwhelming**: kill the Arcanic Enigma, a mana elemental that patrols the north-east of the city near the Path of Renewal'
     it: '**Power Overwhelming**: uccidi l''Arcanic Enigma, un elementale di mana che gira nel nord-est della città vicino al Path of Renewal'
     de: '**Power Overwhelming**: Töte den Arcanic Enigma, einen Mana-Elementar, der im Nordosten der Stadt nahe dem Path of Renewal patrouilliert'
+    fr: '**Power Overwhelming** : tue l''Arcanic Enigma, un élémentaire de mana qui patrouille dans le nord-est de la ville près du Path of Renewal'
   - id: xcd011
     k: D
     loc: in
     en: '**Heart of Disruption**: the Arcane Mote from the Shade of the Archmage, the last boss, in the Violet Chamber. Archmage Modera opens the portal on the steps of the Violet Citadel.'
     it: '**Heart of Disruption**: l''Arcane Mote dallo Shade of the Archmage, l''ultimo boss, nella Violet Chamber. Archmage Modera apre il portale sui gradini della Violet Citadel.'
     de: '**Heart of Disruption**: das Arcane Mote vom Shade of the Archmage, dem letzten Boss, in der Violet Chamber. Archmage Modera öffnet das Portal auf den Stufen der Violet Citadel.'
-- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
+    fr: '**Heart of Disruption** : l''Arcane Mote sur le Shade of the Archmage, le dernier boss, dans la Violet Chamber. Archmage Modera ouvre le portail sur les marches de la Violet Citadel.'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run', fr: '4 · Après le donjon'}
   steps:
   - id: xcd012
     k: T
@@ -86,31 +97,37 @@ sections:
     en: '**Heart of Disruption** and **Starving Arcane** to the Image of Archmage Modera @(68.6,45.1|Silverpine Forest)'
     it: '**Heart of Disruption** e **Starving Arcane** all''Image of Archmage Modera @(68.6,45.1|Silverpine Forest)'
     de: '**Heart of Disruption** und **Starving Arcane** beim Image of Archmage Modera abgeben @(68.6,45.1|Silverpine Forest)'
+    fr: '**Heart of Disruption** et **Starving Arcane** à l''Image of Archmage Modera @(68.6,45.1|Silverpine Forest)'
   - id: xcd013
     k: A
     loc: out
     en: '**Friend of the Kirin Tor** from the Image of Archmage Modera'
     it: '**Friend of the Kirin Tor** dall''Image of Archmage Modera'
     de: '**Friend of the Kirin Tor** vom Image of Archmage Modera'
+    fr: '**Friend of the Kirin Tor** auprès de l''Image of Archmage Modera'
   - id: xcd014
     k: T
     loc: out
     en: '**Friend of the Kirin Tor** to Archmage Celindra, in the Violet Citadel of Dalaran @(14.2,60.1|Alterac Mountains)'
     it: '**Friend of the Kirin Tor** ad Archmage Celindra, nella Violet Citadel di Dalaran @(14.2,60.1|Alterac Mountains)'
     de: '**Friend of the Kirin Tor** bei Archmage Celindra abgeben, in der Violet Citadel von Dalaran @(14.2,60.1|Alterac Mountains)'
+    fr: '**Friend of the Kirin Tor** à Archmage Celindra, dans la Violet Citadel de Dalaran @(14.2,60.1|Alterac Mountains)'
   - k: N
     en: 'While you''re in Dalaran, look at the quest givers for later dungeons: Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) and Ranath Nightstride at the inn (Krol''dok, 37+).'
     it: 'Già che sei a Dalaran, guarda i quest giver dei dungeon successivi: Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) e Ranath Nightstride nella locanda (Krol''dok, 37+).'
     de: 'Wenn du schon in Dalaran bist, sieh dir die Questgeber für spätere Dungeons an: Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) und Ranath Nightstride im Gasthaus (Krol''dok, 37+).'
+    fr: 'Pendant que tu es à Dalaran, regarde les donneurs de quêtes pour les donjons suivants : Magus Olvek (Scarlet Monastery, 30+), Archmage Timear (The Drowned City, 34+), Archmage Lan''dalock (Razorfen Downs 34+, Zul''Farrak 39+, Alcaz 46+) et Ranath Nightstride à l''auberge (Krol''dok, 37+).'
   - id: xcd015
     k: T
     loc: out
     en: '**Power Overwhelming** to High Sorcerer Andromath, on your next visit to Stormwind @(48.9,87.7|Stormwind City)'
     it: '**Power Overwhelming** all''High Sorcerer Andromath, alla prossima visita a Stormwind @(48.9,87.7|Stormwind City)'
     de: '**Power Overwhelming** bei High Sorcerer Andromath abgeben, bei deinem nächsten Besuch in Stormwind @(48.9,87.7|Stormwind City)'
+    fr: '**Power Overwhelming** à High Sorcerer Andromath, à ta prochaine visite à Stormwind @(48.9,87.7|Stormwind City)'
   - id: xcd016
     k: T
     loc: out
     en: '**A Green Sample** to Shylamiir @(31.4,63.0|Stormwind City)'
     it: '**A Green Sample** a Shylamiir @(31.4,63.0|Stormwind City)'
     de: '**A Green Sample** bei Shylamiir abgeben @(31.4,63.0|Stormwind City)'
+    fr: '**A Green Sample** à Shylamiir @(31.4,63.0|Stormwind City)'

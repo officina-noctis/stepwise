@@ -14,7 +14,7 @@ Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Rea
 - **Dungeon prep guides.** Grab the right quests before you walk in, then jump back on the route.
 - **Quest log check.** What to abandon, what you forgot to turn in, and when your log is about to burst.
 - **Pick your look.** Classic or modern, any size, light as a feather on your FPS.
-- **Speaks your language.** The addon's own text is in English, Italian and German.
+- **Speaks your language.** The addon's own text is in English, Italian, German and French.
 
 ## Commands
 

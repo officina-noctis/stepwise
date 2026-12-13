@@ -10,28 +10,33 @@ sections:
     en: '1 · The key: Seal of Ascension (57+)'
     it: '1 · La chiave: Seal of Ascension (57+)'
     de: '1 · Der Schlüssel: Seal of Ascension (57+)'
+    fr: '1 · La clé : Seal of Ascension (57+)'
     _flow: false
   steps:
   - k: N
     en: 'One Seal of Ascension opens the door for the whole group. The first part of the chain is in the Lower Blackrock Spire guide.'
     it: 'Una Seal of Ascension apre la porta a tutto il gruppo. La prima parte della catena è nella guida di Lower Blackrock Spire.'
     de: 'Ein Seal of Ascension öffnet die Tür für die ganze Gruppe. Der erste Teil der Questreihe steht im Guide für Lower Blackrock Spire.'
+    fr: 'Un seul Seal of Ascension ouvre la porte pour tout le groupe. La première partie de la chaîne est dans le guide de Lower Blackrock Spire.'
   - id: xub001
     k: G
     loc: out
     en: 'fly to Theramore and ride south-west to the Wyrmbog'
     it: 'vola a Theramore e cavalca a sud-ovest fino al Wyrmbog'
     de: 'flieg nach Theramore und reite südwestlich zum Wyrmbog'
+    fr: 'vole jusqu''à Theramore et va vers le sud-ouest jusqu''au Wyrmbog'
   - id: xub002
     k: D
     loc: out
     en: '**Seal of Ascension**: in Emberstrife''s Den, beat Emberstrife (elite) down to low health, then use the Unforged Seal of Ascension on him @(56.7,87.7|Dustwallow Marsh)'
     it: '**Seal of Ascension**: nella tana di Emberstrife, porta Emberstrife (elite) a poca vita, poi usa su di lui l''Unforged Seal of Ascension @(56.7,87.7|Dustwallow Marsh)'
     de: '**Seal of Ascension**: Prügle in Emberstrife''s Den Emberstrife (Elite) auf wenig Gesundheit und benutze dann das Unforged Seal of Ascension an ihm @(56.7,87.7|Dustwallow Marsh)'
+    fr: '**Seal of Ascension** : dans l''Emberstrife''s Den, réduis Emberstrife (élite) à peu de vie, puis utilise l''Unforged Seal of Ascension sur lui @(56.7,87.7|Dustwallow Marsh)'
 - title:
     en: '2 · Before the run (57+)'
     it: '2 · Prima della run (57+)'
     de: '2 · Vor dem Run (57+)'
+    fr: '2 · Avant le donjon (57+)'
   steps:
   - id: xub003
     k: A
@@ -39,94 +44,110 @@ sections:
     en: '**Return to Tinkee** from Felnok Steelspring, in Everlook, after Chillwind Horns @(61.6,38.6|Winterspring)'
     it: '**Return to Tinkee** da Felnok Steelspring, a Everlook, dopo Chillwind Horns @(61.6,38.6|Winterspring)'
     de: '**Return to Tinkee** von Felnok Steelspring, in Everlook, nach Chillwind Horns @(61.6,38.6|Winterspring)'
+    fr: '**Return to Tinkee** auprès de Felnok Steelspring, à Everlook, après Chillwind Horns @(61.6,38.6|Winterspring)'
   - id: xub004
     k: A
     loc: out
     en: '**Lorax''s Tale** from Lorax, in a small shrine in Frost Gorge, in the south-east @(63.8,73.8|Winterspring)'
     it: '**Lorax''s Tale** da Lorax, in un piccolo tempio nella Frost Gorge, a sud-est @(63.8,73.8|Winterspring)'
     de: '**Lorax''s Tale** von Lorax, in einem kleinen Schrein in Frost Gorge, im Südosten @(63.8,73.8|Winterspring)'
+    fr: '**Lorax''s Tale** auprès de Lorax, dans un petit sanctuaire de Frost Gorge, au sud-est @(63.8,73.8|Winterspring)'
   - id: xub005
     k: T
     loc: out
     en: '**Lorax''s Tale** to Lorax, once he has told it'
     it: '**Lorax''s Tale** a Lorax, quando l''ha raccontata'
     de: '**Lorax''s Tale** bei Lorax abgeben, sobald er sie erzählt hat'
+    fr: '**Lorax''s Tale** à Lorax, quand il a fini de la raconter'
   - id: xub006
     k: A
     loc: out
     en: '**The Demon Forge** from Lorax'
     it: '**The Demon Forge** da Lorax'
     de: '**The Demon Forge** von Lorax'
+    fr: '**The Demon Forge** auprès de Lorax'
   - id: xub007
     k: G
     loc: out
     en: 'fly from Everlook to Ironforge, take the Deeprun Tram to Stormwind'
     it: 'vola da Everlook a Ironforge, prendi il Deeprun Tram per Stormwind'
     de: 'flieg von Everlook nach Ironforge und nimm die Deeprun Tram nach Stormwind'
+    fr: 'vole d''Everlook jusqu''à Ironforge, prends le Deeprun Tram jusqu''à Stormwind'
   - id: xub008
     k: A
     loc: out
     en: '**Mayara Brightwing** from Count Remington Ridgewell, in Stormwind Keep @(76.9,47.8|Stormwind City)'
     it: '**Mayara Brightwing** dal Count Remington Ridgewell, nello Stormwind Keep @(76.9,47.8|Stormwind City)'
     de: '**Mayara Brightwing** von Count Remington Ridgewell, in Stormwind Keep @(76.9,47.8|Stormwind City)'
+    fr: '**Mayara Brightwing** auprès de Count Remington Ridgewell, dans Stormwind Keep @(76.9,47.8|Stormwind City)'
   - id: xub009
     k: G
     loc: out
     en: 'fly from Stormwind to Morgan''s Vigil'
     it: 'vola da Stormwind a Morgan''s Vigil'
     de: 'flieg von Stormwind nach Morgan''s Vigil'
+    fr: 'vole de Stormwind jusqu''à Morgan''s Vigil'
   - id: xub010
     k: T
     loc: out
     en: '**Mayara Brightwing** to Mayara Brightwing @(84.8,69.1|Burning Steppes)'
     it: '**Mayara Brightwing** a Mayara Brightwing @(84.8,69.1|Burning Steppes)'
     de: '**Mayara Brightwing** bei Mayara Brightwing abgeben @(84.8,69.1|Burning Steppes)'
+    fr: '**Mayara Brightwing** à Mayara Brightwing @(84.8,69.1|Burning Steppes)'
   - id: xub011
     k: A
     loc: out
     en: '**Doomrigger''s Clasp** from Mayara Brightwing'
     it: '**Doomrigger''s Clasp** da Mayara Brightwing'
     de: '**Doomrigger''s Clasp** von Mayara Brightwing'
+    fr: '**Doomrigger''s Clasp** auprès de Mayara Brightwing'
   - id: xub012
     k: A
     loc: out
     en: '**General Drakkisath''s Demise** from Marshal Maxwell, after General Drakkisath''s Command @(84.7,69.0|Burning Steppes)'
     it: '**General Drakkisath''s Demise** dal Marshal Maxwell, dopo General Drakkisath''s Command @(84.7,69.0|Burning Steppes)'
     de: '**General Drakkisath''s Demise** von Marshal Maxwell, nach General Drakkisath''s Command @(84.7,69.0|Burning Steppes)'
+    fr: '**General Drakkisath''s Demise** auprès de Marshal Maxwell, après General Drakkisath''s Command @(84.7,69.0|Burning Steppes)'
   - id: xub013
     k: G
     loc: out
     en: 'west along the road to Flame Crest'
     it: 'a ovest lungo la strada fino a Flame Crest'
     de: 'westlich die Straße entlang nach Flame Crest'
+    fr: 'va vers l''ouest par la route jusqu''à Flame Crest'
   - id: xub014
     k: T
     loc: out
     en: '**Return to Tinkee** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Return to Tinkee** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     de: '**Return to Tinkee** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
+    fr: '**Return to Tinkee** à Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
   - id: xub015
     k: A
     loc: out
     en: '**Egg Freezing** from Tinkee Steamboil'
     it: '**Egg Freezing** da Tinkee Steamboil'
     de: '**Egg Freezing** von Tinkee Steamboil'
+    fr: '**Egg Freezing** auprès de Tinkee Steamboil'
   - id: xub016
     k: G
     loc: out
     en: 'west into Blackrock Mountain and up to Blackrock Spire'
     it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire'
     de: 'westlich in den Blackrock Mountain und hoch nach Blackrock Spire'
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Blackrock Spire'
   - id: xub017
     k: A
     loc: out
     en: '**Blackhand''s Command**: kill the Scarshield Quartermaster by the spire''s entrance and right-click the letter he drops'
     it: '**Blackhand''s Command**: uccidi lo Scarshield Quartermaster vicino all''ingresso dello spire e clicca col destro la lettera che lascia'
     de: '**Blackhand''s Command**: Töte den Scarshield Quartermaster am Eingang der Spire und mach einen Rechtsklick auf den Brief, den er droppt'
+    fr: '**Blackhand''s Command** : tue le Scarshield Quartermaster près de l''entrée de la spire et fais un clic droit sur la lettre qu''il lâche'
 - title:
     en: '3 · Duke Hydraxis''s chain (56+)'
     it: '3 · La catena del Duke Hydraxis (56+)'
     de: '3 · Duke Hydraxis'' Questreihe (56+)'
+    fr: '3 · La chaîne de Duke Hydraxis (56+)'
     _flow: false
   steps:
   - id: xub018
@@ -135,34 +156,40 @@ sections:
     en: '**Poisoned Water** and **Stormers and Rumblers** from Duke Hydraxis, on the island off south-east Azshara @(79.3,73.7|Azshara)'
     it: '**Poisoned Water** e **Stormers and Rumblers** dal Duke Hydraxis, sull''isola al largo di Azshara sud-est @(79.3,73.7|Azshara)'
     de: '**Poisoned Water** und **Stormers and Rumblers** von Duke Hydraxis, auf der Insel vor dem Südosten von Azshara @(79.3,73.7|Azshara)'
+    fr: '**Poisoned Water** et **Stormers and Rumblers** auprès de Duke Hydraxis, sur l''île au large du sud-est d''Azshara @(79.3,73.7|Azshara)'
   - id: xub019
     k: D
     loc: out
     en: '**Poisoned Water**: use the Aspect of Neptulon on the Plague Ravagers and Blighted Surges by the lake south-west of Light''s Hope Chapel, then kill them: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
     it: '**Poisoned Water**: usa l''Aspect of Neptulon sui Plague Ravager e Blighted Surge vicino al lago a sud-ovest della Light''s Hope Chapel, poi uccidili: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
     de: '**Poisoned Water**: Benutze den Aspect of Neptulon an den Plague Ravagers und Blighted Surges am See südwestlich von Light''s Hope Chapel, dann töte sie: 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
+    fr: '**Poisoned Water** : utilise l''Aspect of Neptulon sur les Plague Ravagers et Blighted Surges près du lac au sud-ouest de Light''s Hope Chapel, puis tue-les : 12 Discordant Bracers @(54.5,68.8|Eastern Plaguelands)'
   - id: xub020
     k: D
     loc: out
     en: '**Stormers and Rumblers**: 15 Dust Stormers and 15 Desert Rumblers in the Crystal Vale, north-west Silithus @(21.6,18.0|Silithus)'
     it: '**Stormers and Rumblers**: 15 Dust Stormer e 15 Desert Rumbler nella Crystal Vale, a nord-ovest di Silithus @(21.6,18.0|Silithus)'
     de: '**Stormers and Rumblers**: 15 Dust Stormers und 15 Desert Rumblers im Crystal Vale, im Nordwesten von Silithus @(21.6,18.0|Silithus)'
+    fr: '**Stormers and Rumblers** : 15 Dust Stormers et 15 Desert Rumblers dans la Crystal Vale, au nord-ouest de Silithus @(21.6,18.0|Silithus)'
   - id: xub021
     k: T
     loc: out
     en: '**Poisoned Water** and **Stormers and Rumblers** to Duke Hydraxis @(79.3,73.7|Azshara)'
     it: '**Poisoned Water** e **Stormers and Rumblers** al Duke Hydraxis @(79.3,73.7|Azshara)'
     de: '**Poisoned Water** und **Stormers and Rumblers** bei Duke Hydraxis abgeben @(79.3,73.7|Azshara)'
+    fr: '**Poisoned Water** et **Stormers and Rumblers** à Duke Hydraxis @(79.3,73.7|Azshara)'
   - id: xub022
     k: A
     loc: out
     en: '**Eye of the Emberseer** from Duke Hydraxis'
     it: '**Eye of the Emberseer** dal Duke Hydraxis'
     de: '**Eye of the Emberseer** von Duke Hydraxis'
+    fr: '**Eye of the Emberseer** auprès de Duke Hydraxis'
 - title:
     en: '4 · Windsor''s chain, after Jail Break! (with a group)'
     it: '4 · La catena di Windsor, dopo Jail Break! (con un gruppo)'
     de: '4 · Windsors Questreihe, nach Jail Break! (mit Gruppe)'
+    fr: '4 · La chaîne de Windsor, après Jail Break! (en groupe)'
     _flow: false
   steps:
   - id: xub023
@@ -171,52 +198,61 @@ sections:
     en: '**Stormwind Rendezvous** from Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**Stormwind Rendezvous** dal Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**Stormwind Rendezvous** von Marshal Maxwell @(84.7,69.0|Burning Steppes)'
+    fr: '**Stormwind Rendezvous** auprès de Marshal Maxwell @(84.7,69.0|Burning Steppes)'
   - id: xub024
     k: T
     loc: out
     en: '**Stormwind Rendezvous** to Reginald Windsor, at the Stormwind gates: talk to Squire Rowe to call him @(73.6,91.1|Stormwind City)'
     it: '**Stormwind Rendezvous** a Reginald Windsor, alle porte di Stormwind: parla con Squire Rowe per chiamarlo @(73.6,91.1|Stormwind City)'
     de: '**Stormwind Rendezvous** bei Reginald Windsor abgeben, an den Toren von Stormwind: Sprich mit Squire Rowe, um ihn zu rufen @(73.6,91.1|Stormwind City)'
+    fr: '**Stormwind Rendezvous** à Reginald Windsor, aux portes de Stormwind : parle à Squire Rowe pour l''appeler @(73.6,91.1|Stormwind City)'
   - id: xub025
     k: A
     loc: out
     en: '**The Great Masquerade** from Reginald Windsor'
     it: '**The Great Masquerade** da Reginald Windsor'
     de: '**The Great Masquerade** von Reginald Windsor'
+    fr: '**The Great Masquerade** auprès de Reginald Windsor'
   - id: xub026
     k: D
     loc: out
     en: '**The Great Masquerade**: follow Reginald Windsor into Stormwind Keep and keep him alive through the fight'
     it: '**The Great Masquerade**: segui Reginald Windsor nello Stormwind Keep e tienilo in vita durante lo scontro'
     de: '**The Great Masquerade**: Folge Reginald Windsor in Stormwind Keep und halte ihn im Kampf am Leben'
+    fr: '**The Great Masquerade** : suis Reginald Windsor dans Stormwind Keep et garde-le en vie pendant le combat'
   - id: xub027
     k: T
     loc: out
     en: '**The Great Masquerade** to Highlord Bolvar Fordragon @(80.2,38.4|Stormwind City)'
     it: '**The Great Masquerade** all''Highlord Bolvar Fordragon @(80.2,38.4|Stormwind City)'
     de: '**The Great Masquerade** bei Highlord Bolvar Fordragon abgeben @(80.2,38.4|Stormwind City)'
+    fr: '**The Great Masquerade** à Highlord Bolvar Fordragon @(80.2,38.4|Stormwind City)'
   - id: xub028
     k: A
     loc: out
     en: '**The Dragon''s Eye** from Highlord Bolvar Fordragon'
     it: '**The Dragon''s Eye** dall''Highlord Bolvar Fordragon'
     de: '**The Dragon''s Eye** von Highlord Bolvar Fordragon'
+    fr: '**The Dragon''s Eye** auprès de Highlord Bolvar Fordragon'
   - id: xub029
     k: T
     loc: out
     en: '**The Dragon''s Eye** to Haleh, at the top of Mazthoril: the portal rune at the back of the cave takes you up @(54.5,51.2|Winterspring)'
     it: '**The Dragon''s Eye** a Haleh, in cima a Mazthoril: la runa a portale in fondo alla grotta ti porta su @(54.5,51.2|Winterspring)'
     de: '**The Dragon''s Eye** bei Haleh abgeben, oben in Mazthoril: Die Portalrune hinten in der Höhle bringt dich hoch @(54.5,51.2|Winterspring)'
+    fr: '**The Dragon''s Eye** à Haleh, en haut de Mazthoril : la rune de portail au fond de la grotte te fait monter @(54.5,51.2|Winterspring)'
   - id: xub030
     k: A
     loc: out
     en: '**Drakefire Amulet** from Haleh'
     it: '**Drakefire Amulet** da Haleh'
     de: '**Drakefire Amulet** von Haleh'
+    fr: '**Drakefire Amulet** auprès de Haleh'
 - title:
     en: '5 · Inside'
     it: '5 · Dentro'
     de: '5 · Drinnen'
+    fr: '5 · À l''intérieur'
   steps:
   - id: xub031
     k: T
@@ -224,58 +260,68 @@ sections:
     en: '**Seal of Ascension** to Vaelan, near the start of Lower Blackrock Spire: you get the Seal of Ascension, the key to the upper door'
     it: '**Seal of Ascension** a Vaelan, vicino all''inizio di Lower Blackrock Spire: ricevi la Seal of Ascension, la chiave della porta superiore'
     de: '**Seal of Ascension** bei Vaelan abgeben, nahe dem Start von Lower Blackrock Spire: Du bekommst das Seal of Ascension, den Schlüssel zur oberen Tür'
+    fr: '**Seal of Ascension** à Vaelan, près du début de Lower Blackrock Spire : tu reçois le Seal of Ascension, la clé de la porte du haut'
   - id: xub032
     k: D
     loc: in
     en: '**Eye of the Emberseer**: kill Pyroguard Emberseer, in the Hall of Binding past the door, for the Eye of the Emberseer'
     it: '**Eye of the Emberseer**: uccidi Pyroguard Emberseer, nella Hall of Binding oltre la porta, per l''Eye of the Emberseer'
     de: '**Eye of the Emberseer**: Töte Pyroguard Emberseer, in der Hall of Binding hinter der Tür, für das Eye of the Emberseer'
+    fr: '**Eye of the Emberseer** : tue Pyroguard Emberseer, dans la Hall of Binding après la porte, pour l''Eye of the Emberseer'
   - id: xub033
     k: D
     loc: in
     en: '**Egg Freezing**: in the Rookery, use the Eggscilloscope Prototype on a Rookery Egg. Stay back: the eggs hatch when you walk close.'
     it: '**Egg Freezing**: nella Rookery, usa l''Eggscilloscope Prototype su un Rookery Egg. Resta indietro: le uova si schiudono se ti avvicini.'
     de: '**Egg Freezing**: Benutze in der Rookery den Eggscilloscope Prototype an einem Rookery Egg. Bleib zurück: Die Eier schlüpfen, wenn du nah heran gehst.'
+    fr: '**Egg Freezing** : dans la Rookery, utilise l''Eggscilloscope Prototype sur un Rookery Egg. Reste en arrière : les œufs éclosent quand tu t''approches.'
   - id: xub034
     k: D
     loc: in
     en: '**Doomrigger''s Clasp**: Doomrigger''s Coffer, a chest between a standing and a fallen pillar in the middle of the Rookery'
     it: '**Doomrigger''s Clasp**: Doomrigger''s Coffer, uno scrigno tra un pilastro in piedi e uno caduto al centro della Rookery'
     de: '**Doomrigger''s Clasp**: Doomrigger''s Coffer, eine Truhe zwischen einer stehenden und einer umgestürzten Säule in der Mitte der Rookery'
+    fr: '**Doomrigger''s Clasp** : le Doomrigger''s Coffer, un coffre entre un pilier debout et un pilier tombé au milieu de la Rookery'
   - id: xub035
     k: D
     loc: in
     en: '**The Demon Forge**: kill Goraluk Anvilcrack, use the Blood Stained Pike on his corpse, and take the Unforged Rune Covered Breastplate in his room'
     it: '**The Demon Forge**: uccidi Goraluk Anvilcrack, usa la Blood Stained Pike sul suo cadavere e prendi l''Unforged Rune Covered Breastplate nella sua stanza'
     de: '**The Demon Forge**: Töte Goraluk Anvilcrack, benutze die Blood Stained Pike auf seiner Leiche und nimm den Unforged Rune Covered Breastplate in seinem Raum'
+    fr: '**The Demon Forge** : tue Goraluk Anvilcrack, utilise la Blood Stained Pike sur son cadavre et prends l''Unforged Rune Covered Breastplate dans sa salle'
   - id: xub036
     k: A
     loc: in
     en: '**The Matron Protectorate** from Awbee, a blue whelp lying on a ledge before The Beast''s room'
     it: '**The Matron Protectorate** da Awbee, un cucciolo di drago blu sdraiato su una sporgenza prima della stanza di The Beast'
     de: '**The Matron Protectorate** von Awbee, einem blauen Whelp, der auf einem Sims vor dem Raum von The Beast liegt'
+    fr: '**The Matron Protectorate** auprès d''Awbee, un dragonnet bleu couché sur un rebord avant la salle de The Beast'
   - id: xub037
     k: A
     loc: in
     en: '**Pip Quickwit, At Your Service!** from Pip Quickwit: if someone in the group skins The Beast, he comes out of its corpse'
     it: '**Pip Quickwit, At Your Service!** da Pip Quickwit: se qualcuno nel gruppo scuoia The Beast, esce dal suo cadavere'
     de: '**Pip Quickwit, At Your Service!** von Pip Quickwit: Wenn jemand in der Gruppe The Beast häutet, kommt er aus dessen Leiche'
+    fr: '**Pip Quickwit, At Your Service!** auprès de Pip Quickwit : si quelqu''un du groupe dépèce The Beast, il sort de son cadavre'
   - id: xub038
     k: D
     loc: in
     en: '**General Drakkisath''s Demise** and **Drakefire Amulet**: kill General Drakkisath, at the end, and take the Blood of the Black Dragon Champion'
     it: '**General Drakkisath''s Demise** e **Drakefire Amulet**: uccidi il General Drakkisath, alla fine, e prendi il Blood of the Black Dragon Champion'
     de: '**General Drakkisath''s Demise** und **Drakefire Amulet**: Töte General Drakkisath, am Ende, und nimm das Blood of the Black Dragon Champion'
+    fr: '**General Drakkisath''s Demise** et **Drakefire Amulet** : tue General Drakkisath, tout au bout, et prends le Blood of the Black Dragon Champion'
   - id: xub039
     k: T
     loc: in
     en: '**Blackhand''s Command** at Drakkisath''s Brand, behind General Drakkisath'
     it: '**Blackhand''s Command** al Drakkisath''s Brand, dietro il General Drakkisath'
     de: '**Blackhand''s Command** an Drakkisath''s Brand, hinter General Drakkisath'
+    fr: '**Blackhand''s Command** à la Drakkisath''s Brand, derrière General Drakkisath'
 - title:
     en: '6 · After the run'
     it: '6 · Dopo la run'
     de: '6 · Nach dem Run'
+    fr: '6 · Après le donjon'
   steps:
   - id: xub040
     k: T
@@ -283,104 +329,122 @@ sections:
     en: '**Egg Freezing** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Egg Freezing** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     de: '**Egg Freezing** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
+    fr: '**Egg Freezing** à Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
   - id: xub041
     k: A
     loc: out
     en: '**Egg Collection** from Tinkee Steamboil, for the next run'
     it: '**Egg Collection** da Tinkee Steamboil, per la prossima run'
     de: '**Egg Collection** von Tinkee Steamboil, für den nächsten Run'
+    fr: '**Egg Collection** auprès de Tinkee Steamboil, pour le prochain passage'
   - id: xub042
     k: G
     loc: out
     en: 'fly from Flame Crest to Morgan''s Vigil'
     it: 'vola da Flame Crest a Morgan''s Vigil'
     de: 'flieg von Flame Crest nach Morgan''s Vigil'
+    fr: 'vole de Flame Crest jusqu''à Morgan''s Vigil'
   - id: xub043
     k: T
     loc: out
     en: '**Doomrigger''s Clasp** to Mayara Brightwing @(84.8,69.1|Burning Steppes)'
     it: '**Doomrigger''s Clasp** a Mayara Brightwing @(84.8,69.1|Burning Steppes)'
     de: '**Doomrigger''s Clasp** bei Mayara Brightwing abgeben @(84.8,69.1|Burning Steppes)'
+    fr: '**Doomrigger''s Clasp** à Mayara Brightwing @(84.8,69.1|Burning Steppes)'
   - id: xub044
     k: A
     loc: out
     en: '**Delivery to Ridgewell** from Mayara Brightwing'
     it: '**Delivery to Ridgewell** da Mayara Brightwing'
     de: '**Delivery to Ridgewell** von Mayara Brightwing'
+    fr: '**Delivery to Ridgewell** auprès de Mayara Brightwing'
   - id: xub045
     k: T
     loc: out
     en: '**General Drakkisath''s Demise** to Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     it: '**General Drakkisath''s Demise** al Marshal Maxwell @(84.7,69.0|Burning Steppes)'
     de: '**General Drakkisath''s Demise** bei Marshal Maxwell abgeben @(84.7,69.0|Burning Steppes)'
+    fr: '**General Drakkisath''s Demise** à Marshal Maxwell @(84.7,69.0|Burning Steppes)'
   - id: xub046
     k: T
     loc: out
     en: '**Delivery to Ridgewell** to Count Remington Ridgewell, on your next visit to Stormwind @(76.9,47.8|Stormwind City)'
     it: '**Delivery to Ridgewell** al Count Remington Ridgewell, alla prossima visita a Stormwind @(76.9,47.8|Stormwind City)'
     de: '**Delivery to Ridgewell** bei Count Remington Ridgewell abgeben, bei deinem nächsten Besuch in Stormwind @(76.9,47.8|Stormwind City)'
+    fr: '**Delivery to Ridgewell** à Count Remington Ridgewell, à ta prochaine visite à Stormwind @(76.9,47.8|Stormwind City)'
   - id: xub047
     k: T
     loc: out
     en: '**Eye of the Emberseer** to Duke Hydraxis @(79.3,73.7|Azshara)'
     it: '**Eye of the Emberseer** al Duke Hydraxis @(79.3,73.7|Azshara)'
     de: '**Eye of the Emberseer** bei Duke Hydraxis abgeben @(79.3,73.7|Azshara)'
+    fr: '**Eye of the Emberseer** à Duke Hydraxis @(79.3,73.7|Azshara)'
   - id: xub048
     k: T
     loc: out
     en: '**The Demon Forge** to Lorax, on your next visit to Winterspring @(63.8,73.8|Winterspring)'
     it: '**The Demon Forge** a Lorax, alla prossima visita a Winterspring @(63.8,73.8|Winterspring)'
     de: '**The Demon Forge** bei Lorax abgeben, bei deinem nächsten Besuch in Winterspring @(63.8,73.8|Winterspring)'
+    fr: '**The Demon Forge** à Lorax, à ta prochaine visite à Winterspring @(63.8,73.8|Winterspring)'
   - id: xub049
     k: T
     loc: out
     en: '**Pip Quickwit, At Your Service!** to Malyfous Darkhammer, in Everlook @(61.0,38.8|Winterspring)'
     it: '**Pip Quickwit, At Your Service!** a Malyfous Darkhammer, a Everlook @(61.0,38.8|Winterspring)'
     de: '**Pip Quickwit, At Your Service!** bei Malyfous Darkhammer abgeben, in Everlook @(61.0,38.8|Winterspring)'
+    fr: '**Pip Quickwit, At Your Service!** à Malyfous Darkhammer, à Everlook @(61.0,38.8|Winterspring)'
   - id: xub050
     k: T
     loc: out
     en: '**The Matron Protectorate** to Haleh, at the top of Mazthoril: the portal rune at the back of the cave takes you up @(54.5,51.2|Winterspring)'
     it: '**The Matron Protectorate** a Haleh, in cima a Mazthoril: la runa a portale in fondo alla grotta ti porta su @(54.5,51.2|Winterspring)'
     de: '**The Matron Protectorate** bei Haleh abgeben, oben in Mazthoril: Die Portalrune hinten in der Höhle bringt dich hoch @(54.5,51.2|Winterspring)'
+    fr: '**The Matron Protectorate** à Haleh, en haut de Mazthoril : la rune de portail au fond de la grotte te fait monter @(54.5,51.2|Winterspring)'
   - id: xub051
     k: T
     loc: out
     en: '**Drakefire Amulet** to Haleh'
     it: '**Drakefire Amulet** a Haleh'
     de: '**Drakefire Amulet** bei Haleh abgeben'
+    fr: '**Drakefire Amulet** à Haleh'
   - id: xub052
     k: A
     loc: out
     en: '**Wrath of the Blue Flight** from Haleh'
     it: '**Wrath of the Blue Flight** da Haleh'
     de: '**Wrath of the Blue Flight** von Haleh'
+    fr: '**Wrath of the Blue Flight** auprès de Haleh'
   - id: xub053
     k: T
     loc: out
     en: '**Wrath of the Blue Flight** to Haleh, once she has spoken'
     it: '**Wrath of the Blue Flight** a Haleh, quando ha finito di parlare'
     de: '**Wrath of the Blue Flight** bei Haleh abgeben, sobald sie gesprochen hat'
+    fr: '**Wrath of the Blue Flight** à Haleh, quand elle a parlé'
   - id: xub054
     k: A
     loc: out
     en: 'the next **Wrath of the Blue Flight** from Haleh'
     it: 'la **Wrath of the Blue Flight** successiva da Haleh'
     de: 'das nächste **Wrath of the Blue Flight** von Haleh'
+    fr: 'le **Wrath of the Blue Flight** suivant auprès de Haleh'
   - id: xub055
     k: T
     loc: out
     en: '**Wrath of the Blue Flight** to Jeziba, in Andorhal @(39.4,66.8|Western Plaguelands)'
     it: '**Wrath of the Blue Flight** a Jeziba, ad Andorhal @(39.4,66.8|Western Plaguelands)'
     de: '**Wrath of the Blue Flight** bei Jeziba abgeben, in Andorhal @(39.4,66.8|Western Plaguelands)'
+    fr: '**Wrath of the Blue Flight** à Jeziba, à Andorhal @(39.4,66.8|Western Plaguelands)'
   - k: N
     en: 'Jeziba''s Catalogue of the Wayward leads to armor recipes that need raid materials: stop here.'
     it: 'Il Catalogue of the Wayward di Jeziba porta a ricette di armature che richiedono materiali da raid: fermati qui.'
     de: 'Jezibas Catalogue of the Wayward führt zu Rüstungsrezepten, die Raid-Materialien brauchen: Hör hier auf.'
+    fr: 'Jeziba''s Catalogue of the Wayward mène à des recettes d''armure qui demandent des matériaux de raid : arrête-toi ici.'
 - title:
     en: '7 · Second run: Egg Collection'
     it: '7 · Seconda run: Egg Collection'
     de: '7 · Zweiter Run: Egg Collection'
+    fr: '7 · Deuxième passage : Egg Collection'
   steps:
   - id: xub056
     k: D
@@ -388,21 +452,25 @@ sections:
     en: '**Egg Collection**: 8 Collected Dragon Eggs, using the Collectronic Module on the eggs of the Rookery'
     it: '**Egg Collection**: 8 Collected Dragon Egg, usando il Collectronic Module sulle uova della Rookery'
     de: '**Egg Collection**: 8 Collected Dragon Eggs, mit dem Collectronic Module an den Eiern der Rookery'
+    fr: '**Egg Collection** : 8 Collected Dragon Eggs, avec le Collectronic Module sur les œufs de la Rookery'
   - id: xub057
     k: T
     loc: out
     en: '**Egg Collection** to Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     it: '**Egg Collection** a Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
     de: '**Egg Collection** bei Tinkee Steamboil abgeben @(65.2,24.0|Burning Steppes)'
+    fr: '**Egg Collection** à Tinkee Steamboil @(65.2,24.0|Burning Steppes)'
   - id: xub058
     k: A
     loc: out
     en: '**Leonid Barthalomew** from Tinkee Steamboil'
     it: '**Leonid Barthalomew** da Tinkee Steamboil'
     de: '**Leonid Barthalomew** von Tinkee Steamboil'
+    fr: '**Leonid Barthalomew** auprès de Tinkee Steamboil'
   - id: xub059
     k: T
     loc: out
     en: '**Leonid Barthalomew** to Leonid Barthalomew the Revered, at Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'
     it: '**Leonid Barthalomew** a Leonid Barthalomew the Revered, alla Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'
     de: '**Leonid Barthalomew** bei Leonid Barthalomew the Revered abgeben, in Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'
+    fr: '**Leonid Barthalomew** à Leonid Barthalomew the Revered, à Light''s Hope Chapel @(71.9,48.3|Eastern Plaguelands)'

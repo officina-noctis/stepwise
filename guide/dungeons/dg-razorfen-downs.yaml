@@ -14,12 +14,14 @@ sections:
     en: '**The Coldbringer''s Eye** from Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
     it: '**The Coldbringer''s Eye** dall''Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
     de: '**The Coldbringer''s Eye** von Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
+    fr: '**The Coldbringer''s Eye** auprès d''Archmage Lan''dalock @(15.3,73.9|Alterac Mountains)'
   - id: xrd002
     k: G
     loc: out
     en: back to Southshore and fly to Stormwind
     it: torna a Southshore e vola a Stormwind
     de: 'zurück nach Southshore und flieg nach Stormwind'
+    fr: 'retourne à Southshore et vole jusqu''à Stormwind'
 - title: 2 · Stormwind (39+)
   steps:
   - id: xrd003
@@ -28,19 +30,22 @@ sections:
     en: '**Bring the Light** from Archbishop Benedictus, in the Cathedral of Light @(50.3,45.5|Stormwind City)'
     it: '**Bring the Light** dall''Archbishop Benedictus, nella Cathedral of Light @(50.3,45.5|Stormwind City)'
     de: '**Bring the Light** von Archbishop Benedictus, in der Cathedral of Light @(50.3,45.5|Stormwind City)'
+    fr: '**Bring the Light** auprès d''Archbishop Benedictus, dans la Cathedral of Light @(50.3,45.5|Stormwind City)'
   - id: xrd004
     k: G
     loc: out
     en: fly to Booty Bay and take the boat to Ratchet
     it: vola a Booty Bay e prendi la nave per Ratchet
     de: 'flieg nach Booty Bay und nimm das Schiff nach Ratchet'
+    fr: 'vole jusqu''à Booty Bay et prends le bateau jusqu''à Ratchet'
   - id: xrd005
     k: G
     loc: out
     en: ride south along the Southern Gold Road to the bottom of The Barrens. Razorfen Downs is on the hill just west of the Great Lift.
     it: vai a sud lungo la Southern Gold Road fino in fondo alle Barrens. Razorfen Downs è sulla collina appena a ovest del Great Lift.
     de: 'reite südlich die Southern Gold Road entlang bis zum unteren Ende von The Barrens. Razorfen Downs liegt auf dem Hügel westlich des Great Lift.'
-- title: {en: 3 · Outside the dungeon, it: 3 · Fuori dal dungeon, de: '3 · Vor dem Dungeon'}
+    fr: 'va vers le sud par la Southern Gold Road jusqu''au bas de The Barrens. Razorfen Downs est sur la colline juste à l''ouest du Great Lift.'
+- title: {en: 3 · Outside the dungeon, it: 3 · Fuori dal dungeon, de: '3 · Vor dem Dungeon', fr: '3 · Devant le donjon'}
   steps:
   - id: xrd006
     k: A
@@ -48,19 +53,22 @@ sections:
     en: '**A Host of Evil** from Myriam Moonsinger, on the hill by the entrance @(49.0,94.9|The Barrens)'
     it: '**A Host of Evil** da Myriam Moonsinger, sulla collina vicino all''ingresso @(49.0,94.9|The Barrens)'
     de: '**A Host of Evil** von Myriam Moonsinger, auf dem Hügel am Eingang @(49.0,94.9|The Barrens)'
+    fr: '**A Host of Evil** auprès de Myriam Moonsinger, sur la colline près de l''entrée @(49.0,94.9|The Barrens)'
   - id: xrd007
     k: D
     loc: out
     en: '**A Host of Evil**: 8 Razorfen Battleguards, 8 Razorfen Thornweavers and 8 Death''s Head Cultists, all outside the dungeon around the entrance @(48.6,95.5|The Barrens)'
     it: '**A Host of Evil**: 8 Razorfen Battleguard, 8 Razorfen Thornweaver e 8 Death''s Head Cultist, tutti fuori dal dungeon intorno all''ingresso @(48.6,95.5|The Barrens)'
     de: '**A Host of Evil**: 8 Razorfen Battleguards, 8 Razorfen Thornweavers und 8 Death''s Head Cultists, alle vor dem Dungeon rund um den Eingang @(48.6,95.5|The Barrens)'
+    fr: '**A Host of Evil** : 8 Razorfen Battleguards, 8 Razorfen Thornweavers et 8 Death''s Head Cultists, tous dehors autour de l''entrée @(48.6,95.5|The Barrens)'
   - id: xrd008
     k: T
     loc: out
     en: '**A Host of Evil** to Myriam Moonsinger'
     it: '**A Host of Evil** a Myriam Moonsinger'
     de: '**A Host of Evil** bei Myriam Moonsinger abgeben'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: '**A Host of Evil** à Myriam Moonsinger'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xrd009
     k: A
@@ -68,43 +76,50 @@ sections:
     en: '**Scourge of the Downs** from Belnistrasz, in a cell inside'
     it: '**Scourge of the Downs** da Belnistrasz, in una cella dentro'
     de: '**Scourge of the Downs** von Belnistrasz, in einer Zelle drinnen'
+    fr: '**Scourge of the Downs** auprès de Belnistrasz, dans une cellule à l''intérieur'
   - id: xrd010
     k: T
     loc: in
     en: '**Scourge of the Downs** to Belnistrasz: hand him his Oathstone. Everyone in the group should turn it in before the escort.'
     it: '**Scourge of the Downs** a Belnistrasz: dagli il suo Oathstone. Tutto il gruppo dovrebbe consegnarla prima della scorta.'
     de: '**Scourge of the Downs** bei Belnistrasz abgeben: Gib ihm seinen Oathstone. Jeder in der Gruppe sollte ihn vor der Eskorte abgeben.'
+    fr: '**Scourge of the Downs** à Belnistrasz : donne-lui son Oathstone. Tout le groupe doit le rendre avant l''escorte.'
   - id: xrd011
     k: A
     loc: in
     en: '**Extinguishing the Idol** from Belnistrasz'
     it: '**Extinguishing the Idol** da Belnistrasz'
     de: '**Extinguishing the Idol** von Belnistrasz'
+    fr: '**Extinguishing the Idol** auprès de Belnistrasz'
   - id: xrd012
     k: D
     loc: in
     en: '**Extinguishing the Idol**: escort Belnistrasz to the Quilboar Idol and hold off the waves while he casts'
     it: '**Extinguishing the Idol**: scorta Belnistrasz fino al Quilboar Idol e respingi le ondate mentre lancia l''incantesimo'
     de: '**Extinguishing the Idol**: Eskortiere Belnistrasz zum Quilboar Idol und halte die Wellen ab, während er zaubert'
+    fr: '**Extinguishing the Idol** : escorte Belnistrasz jusqu''au Quilboar Idol et repousse les vagues pendant qu''il incante'
   - id: xrd013
     k: T
     loc: in
     en: '**Extinguishing the Idol** at Belnistrasz''s Brazier'
     it: '**Extinguishing the Idol** al Belnistrasz''s Brazier'
     de: '**Extinguishing the Idol** an Belnistrasz''s Brazier'
+    fr: '**Extinguishing the Idol** au Belnistrasz''s Brazier'
   - id: xrd014
     k: D
     loc: in
     en: '**Bring the Light**: kill Amnennar the Coldbringer, the last boss'
     it: '**Bring the Light**: uccidi Amnennar the Coldbringer, l''ultimo boss'
     de: '**Bring the Light**: Töte Amnennar the Coldbringer, den letzten Boss'
+    fr: '**Bring the Light** : tue Amnennar the Coldbringer, le dernier boss'
   - id: xrd015
     k: D
     loc: in
     en: '**The Coldbringer''s Eye**: loot The Coldbringer''s Eye from Amnennar'
     it: '**The Coldbringer''s Eye**: prendi The Coldbringer''s Eye da Amnennar'
     de: '**The Coldbringer''s Eye**: Loote The Coldbringer''s Eye von Amnennar'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**The Coldbringer''s Eye** : loote The Coldbringer''s Eye sur Amnennar'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: xrd016
     k: T
@@ -112,9 +127,11 @@ sections:
     en: '**Bring the Light** to Archbishop Benedictus, on your next visit to Stormwind @(50.3,45.5|Stormwind City)'
     it: '**Bring the Light** all''Archbishop Benedictus, alla prossima visita a Stormwind @(50.3,45.5|Stormwind City)'
     de: '**Bring the Light** bei Archbishop Benedictus abgeben, bei deinem nächsten Besuch in Stormwind @(50.3,45.5|Stormwind City)'
+    fr: '**Bring the Light** à Archbishop Benedictus, à ta prochaine visite à Stormwind @(50.3,45.5|Stormwind City)'
   - id: xrd017
     k: T
     loc: out
     en: '**The Coldbringer''s Eye** to Archmage Lan''dalock, on your next visit to Dalaran @(15.3,73.9|Alterac Mountains)'
     it: '**The Coldbringer''s Eye** all''Archmage Lan''dalock, alla prossima visita a Dalaran @(15.3,73.9|Alterac Mountains)'
     de: '**The Coldbringer''s Eye** bei Archmage Lan''dalock abgeben, bei deinem nächsten Besuch in Dalaran @(15.3,73.9|Alterac Mountains)'
+    fr: '**The Coldbringer''s Eye** à Archmage Lan''dalock, à ta prochaine visite à Dalaran @(15.3,73.9|Alterac Mountains)'

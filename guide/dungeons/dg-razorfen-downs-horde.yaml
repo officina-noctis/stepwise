@@ -6,7 +6,7 @@ zone: The Barrens
 levels: 37–46
 faction: horde
 sections:
-- title: {en: 1 · Before the run (37+), it: 1 · Prima della run (37+), de: '1 · Vor dem Run (37+)'}
+- title: {en: 1 · Before the run (37+), it: 1 · Prima della run (37+), de: '1 · Vor dem Run (37+)', fr: '1 · Avant le donjon (37+)'}
   steps:
   - id: yrd001
     k: A
@@ -14,23 +14,27 @@ sections:
     en: '**Bring the End** from Andrew Brownell, in the Magic Quarter @(74.1,33.3|Undercity)'
     it: '**Bring the End** da Andrew Brownell, nel Magic Quarter @(74.1,33.3|Undercity)'
     de: '**Bring the End** von Andrew Brownell, im Magic Quarter @(74.1,33.3|Undercity)'
+    fr: '**Bring the End** auprès d''Andrew Brownell, dans le Magic Quarter @(74.1,33.3|Undercity)'
   - id: yrd002
     k: A
     loc: out
     en: '**The Coldbringer''s Eye** from Sutara Plainstalker, in northern Mulgore @(34.6,23.0|Mulgore), if you pass through Mulgore'
     it: '**The Coldbringer''s Eye** da Sutara Plainstalker, nel nord di Mulgore @(34.6,23.0|Mulgore), se passi da Mulgore'
     de: '**The Coldbringer''s Eye** von Sutara Plainstalker, im Norden von Mulgore @(34.6,23.0|Mulgore), wenn du durch Mulgore kommst'
+    fr: '**The Coldbringer''s Eye** auprès de Sutara Plainstalker, dans le nord de Mulgore @(34.6,23.0|Mulgore), si tu passes par Mulgore'
   - k: N
     en: 'Keep the second An Unholy Alliance from Varimathras, if you have it from Razorfen Kraul: Ambassador Malcin is outside this dungeon.'
     it: 'Tieni la seconda An Unholy Alliance da Varimathras, se ce l''hai da Razorfen Kraul: l''Ambassador Malcin è fuori da questo dungeon.'
     de: 'Behalte das zweite An Unholy Alliance von Varimathras, wenn du es aus Razorfen Kraul hast: Ambassador Malcin steht vor diesem Dungeon.'
+    fr: 'Garde le deuxième An Unholy Alliance de Varimathras, si tu l''as depuis Razorfen Kraul : Ambassador Malcin est devant ce donjon.'
   - id: yrd003
     k: G
     loc: out
     en: fly to Camp Taurajo and ride south along the Southern Gold Road to the bottom of The Barrens. Razorfen Downs is on the hill just west of the Great Lift.
     it: vola a Camp Taurajo e vai a sud lungo la Southern Gold Road fino in fondo alle Barrens. Razorfen Downs è sulla collina appena a ovest del Great Lift.
     de: 'flieg nach Camp Taurajo und reite südlich die Southern Gold Road entlang bis zum unteren Ende von The Barrens. Razorfen Downs liegt auf dem Hügel westlich des Great Lift.'
-- title: {en: 2 · Outside the dungeon, it: 2 · Fuori dal dungeon, de: '2 · Vor dem Dungeon'}
+    fr: 'vole jusqu''à Camp Taurajo et va vers le sud par la Southern Gold Road jusqu''au bas de The Barrens. Razorfen Downs est sur la colline juste à l''ouest du Great Lift.'
+- title: {en: 2 · Outside the dungeon, it: 2 · Fuori dal dungeon, de: '2 · Vor dem Dungeon', fr: '2 · Devant le donjon'}
   steps:
   - id: yrd006
     k: A
@@ -38,25 +42,29 @@ sections:
     en: '**A Host of Evil** from Myriam Moonsinger, on the hill by the entrance @(49.0,94.9|The Barrens)'
     it: '**A Host of Evil** da Myriam Moonsinger, sulla collina vicino all''ingresso @(49.0,94.9|The Barrens)'
     de: '**A Host of Evil** von Myriam Moonsinger, auf dem Hügel am Eingang @(49.0,94.9|The Barrens)'
+    fr: '**A Host of Evil** auprès de Myriam Moonsinger, sur la colline près de l''entrée @(49.0,94.9|The Barrens)'
   - id: yrd007
     k: D
     loc: out
     en: '**A Host of Evil**: 8 Razorfen Battleguards, 8 Razorfen Thornweavers and 8 Death''s Head Cultists, all outside the dungeon around the entrance @(48.6,95.5|The Barrens)'
     it: '**A Host of Evil**: 8 Razorfen Battleguard, 8 Razorfen Thornweaver e 8 Death''s Head Cultist, tutti fuori dal dungeon intorno all''ingresso @(48.6,95.5|The Barrens)'
     de: '**A Host of Evil**: 8 Razorfen Battleguards, 8 Razorfen Thornweavers und 8 Death''s Head Cultists, alle vor dem Dungeon rund um den Eingang @(48.6,95.5|The Barrens)'
+    fr: '**A Host of Evil** : 8 Razorfen Battleguards, 8 Razorfen Thornweavers et 8 Death''s Head Cultists, tous dehors autour de l''entrée @(48.6,95.5|The Barrens)'
   - id: yrd008
     k: T
     loc: out
     en: '**A Host of Evil** to Myriam Moonsinger'
     it: '**A Host of Evil** a Myriam Moonsinger'
     de: '**A Host of Evil** bei Myriam Moonsinger abgeben'
+    fr: '**A Host of Evil** à Myriam Moonsinger'
   - id: yrd020
     k: D
     loc: out
     en: '**An Unholy Alliance**: Ambassador Malcin''s Head, from Malcin at the Death''s Head camp in front of the entrance @(48.0,92.4|The Barrens)'
     it: '**An Unholy Alliance**: la Ambassador Malcin''s Head, da Malcin all''accampamento Death''s Head davanti all''ingresso @(48.0,92.4|The Barrens)'
     de: '**An Unholy Alliance**: Ambassador Malcin''s Head, von Malcin im Death''s Head-Lager vor dem Eingang @(48.0,92.4|The Barrens)'
-- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen'}
+    fr: '**An Unholy Alliance** : Ambassador Malcin''s Head, sur Malcin au camp des Death''s Head devant l''entrée @(48.0,92.4|The Barrens)'
+- title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: yrd009
     k: A
@@ -64,43 +72,50 @@ sections:
     en: '**Scourge of the Downs** from Belnistrasz, in a cell inside'
     it: '**Scourge of the Downs** da Belnistrasz, in una cella dentro'
     de: '**Scourge of the Downs** von Belnistrasz, in einer Zelle drinnen'
+    fr: '**Scourge of the Downs** auprès de Belnistrasz, dans une cellule à l''intérieur'
   - id: yrd010
     k: T
     loc: in
     en: '**Scourge of the Downs** to Belnistrasz: hand him his Oathstone. Everyone in the group should turn it in before the escort.'
     it: '**Scourge of the Downs** a Belnistrasz: dagli il suo Oathstone. Tutto il gruppo dovrebbe consegnarla prima della scorta.'
     de: '**Scourge of the Downs** bei Belnistrasz abgeben: Gib ihm seinen Oathstone. Jeder in der Gruppe sollte ihn vor der Eskorte abgeben.'
+    fr: '**Scourge of the Downs** à Belnistrasz : donne-lui son Oathstone. Tout le groupe doit le rendre avant l''escorte.'
   - id: yrd011
     k: A
     loc: in
     en: '**Extinguishing the Idol** from Belnistrasz'
     it: '**Extinguishing the Idol** da Belnistrasz'
     de: '**Extinguishing the Idol** von Belnistrasz'
+    fr: '**Extinguishing the Idol** auprès de Belnistrasz'
   - id: yrd012
     k: D
     loc: in
     en: '**Extinguishing the Idol**: escort Belnistrasz to the Quilboar Idol and hold off the waves while he casts'
     it: '**Extinguishing the Idol**: scorta Belnistrasz fino al Quilboar Idol e respingi le ondate mentre lancia l''incantesimo'
     de: '**Extinguishing the Idol**: Eskortiere Belnistrasz zum Quilboar Idol und halte die Wellen ab, während er zaubert'
+    fr: '**Extinguishing the Idol** : escorte Belnistrasz jusqu''au Quilboar Idol et repousse les vagues pendant qu''il incante'
   - id: yrd013
     k: T
     loc: in
     en: '**Extinguishing the Idol** at Belnistrasz''s Brazier'
     it: '**Extinguishing the Idol** al Belnistrasz''s Brazier'
     de: '**Extinguishing the Idol** an Belnistrasz''s Brazier'
+    fr: '**Extinguishing the Idol** au Belnistrasz''s Brazier'
   - id: yrd014
     k: D
     loc: in
     en: '**Bring the End**: the Skull of the Coldbringer from Amnennar the Coldbringer, the last boss'
     it: '**Bring the End**: lo Skull of the Coldbringer da Amnennar the Coldbringer, l''ultimo boss'
     de: '**Bring the End**: der Skull of the Coldbringer von Amnennar the Coldbringer, dem letzten Boss'
+    fr: '**Bring the End** : le Skull of the Coldbringer sur Amnennar the Coldbringer, le dernier boss'
   - id: yrd015
     k: D
     loc: in
     en: '**The Coldbringer''s Eye**: loot The Coldbringer''s Eye from Amnennar'
     it: '**The Coldbringer''s Eye**: prendi The Coldbringer''s Eye da Amnennar'
     de: '**The Coldbringer''s Eye**: Loote The Coldbringer''s Eye von Amnennar'
-- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run'}
+    fr: '**The Coldbringer''s Eye** : loote The Coldbringer''s Eye sur Amnennar'
+- title: {en: 4 · After the run, it: 4 · Dopo la run, de: '4 · Nach dem Run', fr: '4 · Après le donjon'}
   steps:
   - id: yrd016
     k: T
@@ -108,15 +123,18 @@ sections:
     en: '**Bring the End** to Andrew Brownell @(74.1,33.3|Undercity), on your next visit to the Undercity'
     it: '**Bring the End** ad Andrew Brownell @(74.1,33.3|Undercity), alla prossima visita a Undercity'
     de: '**Bring the End** bei Andrew Brownell abgeben @(74.1,33.3|Undercity), bei deinem nächsten Besuch in der Undercity'
+    fr: '**Bring the End** à Andrew Brownell @(74.1,33.3|Undercity), à ta prochaine visite à l''Undercity'
   - id: yrd017
     k: T
     loc: out
     en: '**An Unholy Alliance** to Varimathras, in the Royal Quarter @(56.3,92.2|Undercity)'
     it: '**An Unholy Alliance** a Varimathras, nel Royal Quarter @(56.3,92.2|Undercity)'
     de: '**An Unholy Alliance** bei Varimathras abgeben, im Royal Quarter @(56.3,92.2|Undercity)'
+    fr: '**An Unholy Alliance** à Varimathras, dans le Royal Quarter @(56.3,92.2|Undercity)'
   - id: yrd018
     k: T
     loc: out
     en: '**The Coldbringer''s Eye** to Sutara Plainstalker @(34.6,23.0|Mulgore), on your next trip to Mulgore'
     it: '**The Coldbringer''s Eye** a Sutara Plainstalker @(34.6,23.0|Mulgore), al prossimo viaggio a Mulgore'
     de: '**The Coldbringer''s Eye** bei Sutara Plainstalker abgeben @(34.6,23.0|Mulgore), bei deinem nächsten Ausflug nach Mulgore'
+    fr: '**The Coldbringer''s Eye** à Sutara Plainstalker @(34.6,23.0|Mulgore), à ton prochain passage à Mulgore'

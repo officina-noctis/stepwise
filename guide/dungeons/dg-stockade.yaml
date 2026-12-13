@@ -6,7 +6,7 @@ zone: Stormwind City
 levels: 24–32
 faction: alliance
 sections:
-- title: {en: '1 · Dun Modr (only from Ironforge, 22+)', it: '1 · Dun Modr (solo da Ironforge, 22+)', de: '1 · Dun Modr (nur ab Ironforge, 22+)'}
+- title: {en: '1 · Dun Modr (only from Ironforge, 22+)', it: '1 · Dun Modr (solo da Ironforge, 22+)', de: '1 · Dun Modr (nur ab Ironforge, 22+)', fr: '1 · Dun Modr (seulement depuis Ironforge, 22+)'}
   steps:
   - id: xst001
     k: A
@@ -14,25 +14,29 @@ sections:
     en: '**The Dark Iron War** from Motley Garmason, at Dun Modr in the north of the Wetlands @(49.7,18.2|Wetlands)'
     it: '**The Dark Iron War** da Motley Garmason, a Dun Modr nel nord delle Wetlands @(49.7,18.2|Wetlands)'
     de: '**The Dark Iron War** von Motley Garmason, in Dun Modr im Norden der Wetlands @(49.7,18.2|Wetlands)'
+    fr: '**The Dark Iron War** auprès de Motley Garmason, à Dun Modr dans le nord des Wetlands @(49.7,18.2|Wetlands)'
   - id: xst002
     k: D
     loc: out
     en: '**The Dark Iron War**: 15 Dark Iron Dwarves, 5 Tunnelers, 5 Saboteurs and 5 Demolitionists around Dun Modr and towards the Thandol Span @(62.3,29.6|Wetlands)'
     it: '**The Dark Iron War**: 15 Dark Iron Dwarf, 5 Tunneler, 5 Saboteur e 5 Demolitionist intorno a Dun Modr e verso il Thandol Span @(62.3,29.6|Wetlands)'
     de: '**The Dark Iron War**: 15 Dark Iron Dwarves, 5 Tunnelers, 5 Saboteurs und 5 Demolitionists rund um Dun Modr und Richtung Thandol Span @(62.3,29.6|Wetlands)'
+    fr: '**The Dark Iron War** : 15 Dark Iron Dwarves, 5 Tunnelers, 5 Saboteurs et 5 Demolitionists autour de Dun Modr et vers le Thandol Span @(62.3,29.6|Wetlands)'
   - id: xst003
     k: T
     loc: out
     en: '**The Dark Iron War** to Motley Garmason @(49.7,18.2|Wetlands)'
     it: '**The Dark Iron War** a Motley Garmason @(49.7,18.2|Wetlands)'
     de: '**The Dark Iron War** bei Motley Garmason abgeben @(49.7,18.2|Wetlands)'
+    fr: '**The Dark Iron War** à Motley Garmason @(49.7,18.2|Wetlands)'
   - id: xst004
     k: A
     loc: out
     en: '**The Fury Runs Deep** from Motley Garmason'
     it: '**The Fury Runs Deep** da Motley Garmason'
     de: '**The Fury Runs Deep** von Motley Garmason'
-- title: {en: 2 · Lakeshire and Darkshire (22+), it: 2 · Lakeshire e Darkshire (22+), de: '2 · Lakeshire und Darkshire (22+)'}
+    fr: '**The Fury Runs Deep** auprès de Motley Garmason'
+- title: {en: 2 · Lakeshire and Darkshire (22+), it: 2 · Lakeshire e Darkshire (22+), de: '2 · Lakeshire und Darkshire (22+)', fr: '2 · Lakeshire et Darkshire (22+)'}
   steps:
   - id: xst005
     k: G
@@ -40,30 +44,35 @@ sections:
     en: fly from Stormwind to Lakeshire
     it: vola da Stormwind a Lakeshire
     de: 'flieg von Stormwind nach Lakeshire'
+    fr: 'vole de Stormwind jusqu''à Lakeshire'
   - id: xst006
     k: A
     loc: out
     en: '**What Comes Around...** from Guard Berton, on the bridge into town @(21.2,46.6|Redridge Mountains)'
     it: '**What Comes Around...** dalla Guard Berton, sul ponte all''ingresso del paese @(21.2,46.6|Redridge Mountains)'
     de: '**What Comes Around...** von Guard Berton, auf der Brücke in die Stadt @(21.2,46.6|Redridge Mountains)'
+    fr: '**What Comes Around...** auprès de Guard Berton, sur le pont à l''entrée de la ville @(21.2,46.6|Redridge Mountains)'
   - id: xst007
     k: G
     loc: out
     en: fly from Lakeshire to Darkshire
     it: vola da Lakeshire a Darkshire
     de: 'flieg von Lakeshire nach Darkshire'
+    fr: 'vole de Lakeshire jusqu''à Darkshire'
   - id: xst008
     k: A
     loc: out
     en: '**Crime and Punishment** from Councilman Millstipe, in the town hall @(71.9,47.8|Duskwood)'
     it: '**Crime and Punishment** dal Councilman Millstipe, nel municipio @(71.9,47.8|Duskwood)'
     de: '**Crime and Punishment** von Councilman Millstipe, im Rathaus @(71.9,47.8|Duskwood)'
+    fr: '**Crime and Punishment** auprès de Councilman Millstipe, dans l''hôtel de ville @(71.9,47.8|Duskwood)'
   - id: xst009
     k: G
     loc: out
     en: fly from Darkshire to Stormwind
     it: vola da Darkshire a Stormwind
     de: 'flieg von Darkshire nach Stormwind'
+    fr: 'vole de Darkshire jusqu''à Stormwind'
 - title: 3 · Stormwind
   steps:
   - id: xst010
@@ -72,37 +81,43 @@ sections:
     en: '**The Color of Blood** from Nikova Raskol, in Old Town @(76.4,63.7|Stormwind City)'
     it: '**The Color of Blood** da Nikova Raskol, a Old Town @(76.4,63.7|Stormwind City)'
     de: '**The Color of Blood** von Nikova Raskol, in Old Town @(76.4,63.7|Stormwind City)'
+    fr: '**The Color of Blood** auprès de Nikova Raskol, dans Old Town @(76.4,63.7|Stormwind City)'
   - id: xst011
     k: T
     loc: out
     en: '**The Unsent Letter** to Baros Alexston, if you still have it from the Deadmines @(57.8,47.8|Stormwind City)'
     it: '**The Unsent Letter** a Baros Alexston, se ce l''hai ancora dai Deadmines @(57.8,47.8|Stormwind City)'
     de: '**The Unsent Letter** bei Baros Alexston abgeben, wenn du sie noch aus den Deadmines hast @(57.8,47.8|Stormwind City)'
+    fr: '**The Unsent Letter** à Baros Alexston, si tu l''as encore depuis les Deadmines @(57.8,47.8|Stormwind City)'
   - id: xst012
     k: A
     loc: out
     en: '**Bazil Thredd** from Baros Alexston'
     it: '**Bazil Thredd** da Baros Alexston'
     de: '**Bazil Thredd** von Baros Alexston'
+    fr: '**Bazil Thredd** auprès de Baros Alexston'
   - id: xst013
     k: A
     loc: out
     en: '**Quell the Uprising** from Warden Thelwater, at the Stockade entrance in the Mage Quarter @(51.5,69.4|Stormwind City)'
     it: '**Quell the Uprising** dal Warden Thelwater, all''ingresso dello Stockade nel Mage Quarter @(51.5,69.4|Stormwind City)'
     de: '**Quell the Uprising** von Warden Thelwater, am Eingang des Stockade im Mage Quarter @(51.5,69.4|Stormwind City)'
+    fr: '**Quell the Uprising** auprès de Warden Thelwater, à l''entrée de la Stockade dans le Mage Quarter @(51.5,69.4|Stormwind City)'
   - id: xst014
     k: T
     loc: out
     en: '**Bazil Thredd** to Warden Thelwater'
     it: '**Bazil Thredd** al Warden Thelwater'
     de: '**Bazil Thredd** bei Warden Thelwater abgeben'
+    fr: '**Bazil Thredd** à Warden Thelwater'
   - id: xst015
     k: A
     loc: out
     en: '**The Stockade Riots** from Warden Thelwater'
     it: '**The Stockade Riots** dal Warden Thelwater'
     de: '**The Stockade Riots** von Warden Thelwater'
-- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen'}
+    fr: '**The Stockade Riots** auprès de Warden Thelwater'
+- title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xst016
     k: D
@@ -110,37 +125,43 @@ sections:
     en: '**Quell the Uprising**: 10 Defias Prisoners, 8 Defias Convicts and 8 Defias Insurgents'
     it: '**Quell the Uprising**: 10 Defias Prisoner, 8 Defias Convict e 8 Defias Insurgent'
     de: '**Quell the Uprising**: 10 Defias Prisoners, 8 Defias Convicts und 8 Defias Insurgents'
+    fr: '**Quell the Uprising** : 10 Defias Prisoners, 8 Defias Convicts et 8 Defias Insurgents'
   - id: xst017
     k: D
     loc: in
     en: '**The Color of Blood**: 10 Red Wool Bandanas from the Defias'
     it: '**The Color of Blood**: 10 Red Wool Bandana dai Defias'
     de: '**The Color of Blood**: 10 Red Wool Bandanas von den Defias'
+    fr: '**The Color of Blood** : 10 Red Wool Bandanas sur les Defias'
   - id: xst018
     k: D
     loc: in
     en: '**What Comes Around...**: the Head of Targorr, from Targorr the Dread'
     it: '**What Comes Around...**: la Head of Targorr, da Targorr the Dread'
     de: '**What Comes Around...**: der Head of Targorr, von Targorr the Dread'
+    fr: '**What Comes Around...** : la Head of Targorr, sur Targorr the Dread'
   - id: xst019
     k: D
     loc: in
     en: '**Crime and Punishment**: the Hand of Dextren Ward, from Dextren Ward'
     it: '**Crime and Punishment**: la Hand of Dextren Ward, da Dextren Ward'
     de: '**Crime and Punishment**: die Hand of Dextren Ward, von Dextren Ward'
+    fr: '**Crime and Punishment** : la Hand of Dextren Ward, sur Dextren Ward'
   - id: xst020
     k: D
     loc: in
     en: '**The Fury Runs Deep**: the Head of Deepfury, from Kam Deepfury'
     it: '**The Fury Runs Deep**: la Head of Deepfury, da Kam Deepfury'
     de: '**The Fury Runs Deep**: der Head of Deepfury, von Kam Deepfury'
+    fr: '**The Fury Runs Deep** : la Head of Deepfury, sur Kam Deepfury'
   - id: xst021
     k: D
     loc: in
     en: '**The Stockade Riots**: the Head of Bazil Thredd, at the far end'
     it: '**The Stockade Riots**: la Head of Bazil Thredd, in fondo'
     de: '**The Stockade Riots**: der Head of Bazil Thredd, ganz am Ende'
-- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run'}
+    fr: '**The Stockade Riots** : la Head of Bazil Thredd, tout au fond'
+- title: {en: 5 · After the run, it: 5 · Dopo la run, de: '5 · Nach dem Run', fr: '5 · Après le donjon'}
   steps:
   - id: xst022
     k: T
@@ -148,43 +169,51 @@ sections:
     en: '**Quell the Uprising** and **The Stockade Riots** to Warden Thelwater @(51.5,69.4|Stormwind City)'
     it: '**Quell the Uprising** e **The Stockade Riots** al Warden Thelwater @(51.5,69.4|Stormwind City)'
     de: '**Quell the Uprising** und **The Stockade Riots** bei Warden Thelwater abgeben @(51.5,69.4|Stormwind City)'
+    fr: '**Quell the Uprising** et **The Stockade Riots** à Warden Thelwater @(51.5,69.4|Stormwind City)'
   - id: xst023
     k: T
     loc: out
     en: '**The Color of Blood** to Nikova Raskol @(76.4,63.7|Stormwind City)'
     it: '**The Color of Blood** a Nikova Raskol @(76.4,63.7|Stormwind City)'
     de: '**The Color of Blood** bei Nikova Raskol abgeben @(76.4,63.7|Stormwind City)'
+    fr: '**The Color of Blood** à Nikova Raskol @(76.4,63.7|Stormwind City)'
   - id: xst024
     k: G
     loc: out
     en: fly from Stormwind to Darkshire
     it: vola da Stormwind a Darkshire
     de: 'flieg von Stormwind nach Darkshire'
+    fr: 'vole de Stormwind jusqu''à Darkshire'
   - id: xst025
     k: T
     loc: out
     en: '**Crime and Punishment** to Councilman Millstipe @(71.9,47.8|Duskwood)'
     it: '**Crime and Punishment** al Councilman Millstipe @(71.9,47.8|Duskwood)'
     de: '**Crime and Punishment** bei Councilman Millstipe abgeben @(71.9,47.8|Duskwood)'
+    fr: '**Crime and Punishment** à Councilman Millstipe @(71.9,47.8|Duskwood)'
   - id: xst026
     k: G
     loc: out
     en: fly from Darkshire to Lakeshire
     it: vola da Darkshire a Lakeshire
     de: 'flieg von Darkshire nach Lakeshire'
+    fr: 'vole de Darkshire jusqu''à Lakeshire'
   - id: xst027
     k: T
     loc: out
     en: '**What Comes Around...** to Guard Berton @(21.2,46.6|Redridge Mountains)'
     it: '**What Comes Around...** alla Guard Berton @(21.2,46.6|Redridge Mountains)'
     de: '**What Comes Around...** bei Guard Berton abgeben @(21.2,46.6|Redridge Mountains)'
+    fr: '**What Comes Around...** à Guard Berton @(21.2,46.6|Redridge Mountains)'
   - k: N
     en: Not heading that way? Keep Crime and Punishment and What Comes Around... for your next pass through Darkshire and Lakeshire.
     it: Non vai da quella parte? Tieni Crime and Punishment e What Comes Around... per il prossimo passaggio da Darkshire e Lakeshire.
     de: 'Du willst nicht in diese Richtung? Heb Crime and Punishment und What Comes Around... für deinen nächsten Weg durch Darkshire und Lakeshire auf.'
+    fr: 'Tu ne passes pas par là ? Garde Crime and Punishment et What Comes Around... pour ton prochain passage à Darkshire et Lakeshire.'
   - id: xst028
     k: T
     loc: out
     en: '**The Fury Runs Deep** to Motley Garmason, on your next trip through the Wetlands @(49.7,18.2|Wetlands)'
     it: '**The Fury Runs Deep** a Motley Garmason, al prossimo passaggio nelle Wetlands @(49.7,18.2|Wetlands)'
     de: '**The Fury Runs Deep** bei Motley Garmason abgeben, bei deinem nächsten Weg durch die Wetlands @(49.7,18.2|Wetlands)'
+    fr: '**The Fury Runs Deep** à Motley Garmason, à ton prochain passage dans les Wetlands @(49.7,18.2|Wetlands)'

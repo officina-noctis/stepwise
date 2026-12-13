@@ -5,47 +5,55 @@ title: The Riverglades I · Farholde Keep and Sunnyglade
 zone: The Riverglades
 levels: 40–43
 sections:
-- title: {en: 1 · Into the Riverglades (40), it: 1 · Ingresso nelle Riverglades (40), de: '1 · In die Riverglades (40)'}
+- title: {en: 1 · Into the Riverglades (40), it: 1 · Ingresso nelle Riverglades (40), de: '1 · In die Riverglades (40)', fr: '1 · Direction les Riverglades (40)'}
   steps:
   - id: rg122
     k: D
     en: 'only if you plan to run Krol''dok Stronghold at 44: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Ironforge before you leave. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them. The key it gives is only a shortcut for later runs.'
     it: 'solo se pensi di fare Krol''dok Stronghold al 44: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Ironforge prima di partire. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende. La chiave che ricevi è solo una scorciatoia per le run successive.'
     de: 'nur wenn du Krol''dok Stronghold mit 44 laufen willst: Kauf 4 Thick Leather und 12 Iron Bar im Auktionshaus in Ironforge, bevor du losziehst. Sie sind für Key Ingredients (3.300 XP, plus 3.300 für die Quest davor), und kein Händler in den Riverglades verkauft sie. Der Schlüssel, den sie gibt, ist nur eine Abkürzung für spätere Runs.'
+    fr: 'seulement si tu comptes faire Krol''dok Stronghold au niveau 44 : achète 4 Thick Leather et 12 Iron Bar à l''hôtel des ventes d''Ironforge avant de partir. Ils servent pour Key Ingredients (3 300 XP, plus 3 300 pour la quête d''avant), et aucun vendeur des Riverglades ne les vend. La clé qu''elle donne n''est qu''un raccourci pour les runs suivants.'
   - id: rg001
     k: G
     en: fly from Ironforge to Lakeshire, then ride north out of town and up through Blackrock Pass @(44.8,8.9|Redridge Mountains). The road comes down into the western Riverglades.
     it: vola da Ironforge a Lakeshire, poi esci dal villaggio verso nord e sali per Blackrock Pass @(44.8,8.9|Redridge Mountains). La strada scende nella parte ovest delle Riverglades.
     de: 'flieg von Ironforge nach Lakeshire, dann reite nördlich aus der Stadt und hinauf durch den Blackrock Pass @(44.8,8.9|Redridge Mountains). Die Straße führt in die westlichen Riverglades hinunter.'
+    fr: 'vole d''Ironforge jusqu''à Lakeshire, puis sors de la ville vers le nord et monte par Blackrock Pass @(44.8,8.9|Redridge Mountains). La route descend dans l''ouest des Riverglades.'
   - id: rg002
     k: A
     en: '**The Lost Scout** from Scout Bolain, beside the road east of the pass @(23.7,67.8)'
     it: '**The Lost Scout** da Scout Bolain, accanto alla strada a est del passo @(23.7,67.8)'
     de: '**The Lost Scout** von Scout Bolain, neben der Straße östlich des Passes @(23.7,67.8)'
+    fr: '**The Lost Scout** auprès de Scout Bolain, à côté de la route à l''est du col @(23.7,67.8)'
   - id: rg003
     k: T
     en: '**The Lost Scout** to Cedric Dalton at Southern Watch, the outpost above the river @(39.6,74.7)'
     it: '**The Lost Scout** a Cedric Dalton a Southern Watch, l''avamposto sopra il fiume @(39.6,74.7)'
     de: '**The Lost Scout** bei Cedric Dalton in Southern Watch abgeben, dem Außenposten über dem Fluss @(39.6,74.7)'
+    fr: '**The Lost Scout** à Cedric Dalton, à Southern Watch, l''avant-poste au-dessus de la rivière @(39.6,74.7)'
   - id: rg004
     k: A
     en: '**Gnoll Infestation** and **Southern Watch Gnoll Report** from Cedric Dalton. Keep the report: it goes to Demar Brant in Farholde Keep.'
     it: '**Gnoll Infestation** e **Southern Watch Gnoll Report** da Cedric Dalton. Tieni il rapporto: va a Demar Brant a Farholde Keep.'
     de: '**Gnoll Infestation** und **Southern Watch Gnoll Report** von Cedric Dalton. Behalt den Report: Er geht an Demar Brant in Farholde Keep.'
+    fr: '**Gnoll Infestation** et **Southern Watch Gnoll Report** auprès de Cedric Dalton. Garde le rapport : il va à Demar Brant à Farholde Keep.'
   - id: rg005
     k: A
     en: '**Snargl''s Snout** from Cedric Dalton, with your group: Snargl is an elite gnoll (40)'
     it: '**Snargl''s Snout** da Cedric Dalton, con il gruppo: Snargl è uno gnoll elite (40)'
     de: '**Snargl''s Snout** von Cedric Dalton, mit deiner Gruppe: Snargl ist ein Elite-Gnoll (40)'
+    fr: '**Snargl''s Snout** auprès de Cedric Dalton, avec ton groupe : Snargl est un gnoll élite (40)'
   - id: rg006
     k: A
     en: '**Unsavory Plant Food** and **Stolen Saws** from Halligan Turner, north up the road at Turner''s Logging Camp @(41.2,62.9)'
     it: '**Unsavory Plant Food** e **Stolen Saws** da Halligan Turner, più a nord lungo la strada a Turner''s Logging Camp @(41.2,62.9)'
     de: '**Unsavory Plant Food** und **Stolen Saws** von Halligan Turner, nördlich die Straße hinauf in Turner''s Logging Camp @(41.2,62.9)'
+    fr: '**Unsavory Plant Food** et **Stolen Saws** auprès de Halligan Turner, vers le nord par la route, à Turner''s Logging Camp @(41.2,62.9)'
 - title:
     en: 2 · The Bristle Hills and Southern Watch (40–41)
     it: 2 · Le Bristle Hills e Southern Watch (40–41)
     de: '2 · Die Bristle Hills und Southern Watch (40–41)'
+    fr: '2 · Les Bristle Hills et Southern Watch (40–41)'
     _flow: false
   steps:
   - id: rg007
@@ -53,139 +61,167 @@ sections:
     en: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes in the gnoll camps on the slopes west of the lumber camp @(21.0,65.0), all the way back to the pass'
     it: '**Gnoll Infestation**: 8 Redridge Mystic, 8 Redridge Trapper e 6 Redridge Brute nei campi degli gnoll sui pendii a ovest del campo dei taglialegna @(21.0,65.0), fino al passo'
     de: '**Gnoll Infestation**: 8 Redridge Mystics, 8 Redridge Trappers und 6 Redridge Brutes in den Gnoll-Lagern an den Hängen westlich des Holzfällerlagers @(21.0,65.0), bis ganz zurück zum Pass'
+    fr: '**Gnoll Infestation** : 8 Redridge Mystics, 8 Redridge Trappers et 6 Redridge Brutes dans les camps de gnolls sur les pentes à l''ouest du camp de bûcherons @(21.0,65.0), jusqu''au col'
   - id: rg008
     k: D
     en: '**Stolen Saws**: 8 Saw Blades, which lie only in the western camps near the pass @(19.5,70.5)'
     it: '**Stolen Saws**: 8 Saw Blade, che si trovano solo nei campi a ovest vicino al passo @(19.5,70.5)'
     de: '**Stolen Saws**: 8 Saw Blades, die nur in den westlichen Lagern nahe dem Pass liegen @(19.5,70.5)'
+    fr: '**Stolen Saws** : 8 Saw Blades, qui ne traînent que dans les camps de l''ouest près du col @(19.5,70.5)'
   - k: N
     en: 'Snargl, the elite, roams the south-western camps: pull the gnolls away from him.'
     it: 'Snargl, l''elite, gira per i campi a sud-ovest: allontana gli gnoll da lui prima di attaccarli.'
     de: 'Snargl, die Elite, streift durch die südwestlichen Lager: Zieh die Gnolls von ihm weg.'
+    fr: 'Snargl, l''élite, rôde dans les camps du sud-ouest : éloigne les gnolls de lui.'
   - id: rg009
     k: D
     en: '**Snargl''s Snout**: kill Snargl with your group @(16.1,73.2)'
     it: '**Snargl''s Snout**: uccidi Snargl con il gruppo @(16.1,73.2)'
     de: '**Snargl''s Snout**: Töte Snargl mit deiner Gruppe @(16.1,73.2)'
+    fr: '**Snargl''s Snout** : tue Snargl avec ton groupe @(16.1,73.2)'
   - id: rg010
     k: T
     en: '**Gnoll Infestation** and **Snargl''s Snout**, to Cedric Dalton at Southern Watch'
     it: '**Gnoll Infestation** e **Snargl''s Snout**, a Cedric Dalton a Southern Watch'
     de: '**Gnoll Infestation** und **Snargl''s Snout** bei Cedric Dalton in Southern Watch abgeben'
+    fr: '**Gnoll Infestation** et **Snargl''s Snout**, à Cedric Dalton à Southern Watch'
   - id: rg011
     k: A
     en: '**Clear ''em Out** and **Proof of Profit** from Gelinda Coppergleam, the prospector camped south-west of Southern Watch @(30.2,69.1)'
     it: '**Clear ''em Out** e **Proof of Profit** da Gelinda Coppergleam, la cercatrice accampata a sud-ovest di Southern Watch @(30.2,69.1)'
     de: '**Clear ''em Out** und **Proof of Profit** von Gelinda Coppergleam, der Prospektorin südwestlich von Southern Watch @(30.2,69.1)'
+    fr: '**Clear ''em Out** et **Proof of Profit** auprès de Gelinda Coppergleam, la prospectrice campée au sud-ouest de Southern Watch @(30.2,69.1)'
   - id: rg012
     k: D
     en: '**Clear ''em Out**: 8 Cinderscale Whelps and 4 Cinderscale Warriors in the hollow @(29.8,72.5)'
     it: '**Clear ''em Out**: 8 Cinderscale Whelp e 4 Cinderscale Warrior nella conca @(29.8,72.5)'
     de: '**Clear ''em Out**: 8 Cinderscale Whelps und 4 Cinderscale Warriors in der Senke @(29.8,72.5)'
+    fr: '**Clear ''em Out** : 8 Cinderscale Whelps et 4 Cinderscale Warriors dans le creux @(29.8,72.5)'
   - id: rg013
     k: D
     en: '**Proof of Profit**: the Cubic Draconia at the back of the hollow, by the warriors @(30.1,73.3)'
     it: '**Proof of Profit**: il Cubic Draconia in fondo alla conca, vicino ai warrior @(30.1,73.3)'
     de: '**Proof of Profit**: das Cubic Draconia hinten in der Senke, bei den Warriors @(30.1,73.3)'
+    fr: '**Proof of Profit** : le Cubic Draconia au fond du creux, près des warriors @(30.1,73.3)'
   - k: N
     en: 'Scaldaron, a rare elite drake, can be in the hollow: leave him alone.'
     it: 'Nella conca può esserci Scaldaron, un drago rare elite: lascialo stare.'
     de: 'Scaldaron, ein seltener Elite-Drache, kann in der Senke sein: Lass ihn in Ruhe.'
+    fr: 'Scaldaron, un drake rare élite, peut être dans le creux : laisse-le tranquille.'
   - id: rg014
     k: T
     en: '**Clear ''em Out** and **Proof of Profit**, to Gelinda Coppergleam'
     it: '**Clear ''em Out** e **Proof of Profit**, a Gelinda Coppergleam'
     de: '**Clear ''em Out** und **Proof of Profit** bei Gelinda Coppergleam abgeben'
-- title: {en: 3 · The river farms (41), it: 3 · Le fattorie sul fiume (41), de: '3 · Die Farmen am Fluss (41)'}
+    fr: '**Clear ''em Out** et **Proof of Profit**, à Gelinda Coppergleam'
+- title: {en: 3 · The river farms (41), it: 3 · Le fattorie sul fiume (41), de: '3 · Die Farmen am Fluss (41)', fr: '3 · Les fermes de la rivière (41)'}
   steps:
   - id: rg015
     k: A
     en: '**Eyes for the Watchman** and **Hats Off**, from Eleanor and Robbie Holmsby at their farm by the river @(43.4,82.4)'
     it: '**Eyes for the Watchman** e **Hats Off**, da Eleanor e Robbie Holmsby alla loro fattoria sul fiume @(43.4,82.4)'
     de: '**Eyes for the Watchman** und **Hats Off** von Eleanor und Robbie Holmsby auf ihrer Farm am Fluss @(43.4,82.4)'
+    fr: '**Eyes for the Watchman** et **Hats Off**, auprès d''Eleanor et Robbie Holmsby à leur ferme au bord de la rivière @(43.4,82.4)'
   - id: rg016
     k: A
     en: '**Freshwater Fiends** from Benjy Wheeler, north-east across the fields at Wheeler''s Grange @(54.9,73.0)'
     it: '**Freshwater Fiends** da Benjy Wheeler, a nord-est attraverso i campi a Wheeler''s Grange @(54.9,73.0)'
     de: '**Freshwater Fiends** von Benjy Wheeler, nordöstlich über die Felder in Wheeler''s Grange @(54.9,73.0)'
+    fr: '**Freshwater Fiends** auprès de Benjy Wheeler, au nord-est à travers les champs à Wheeler''s Grange @(54.9,73.0)'
   - k: N
     en: 'Benjy also offers My Kingdom for a Horse: take it on the next visit, after Farholde Keep.'
     it: 'Benjy offre anche My Kingdom for a Horse: prendila alla visita successiva, dopo Farholde Keep.'
     de: 'Benjy bietet auch My Kingdom for a Horse an: Nimm sie beim nächsten Besuch, nach Farholde Keep.'
+    fr: 'Benjy propose aussi My Kingdom for a Horse : prends-la à la prochaine visite, après Farholde Keep.'
   - id: rg017
     k: A
     en: '**If a Tree Falls, and No One Hears...** from Curly, a lumberjack stuck on the riverbank north-west of the murlocs @(46.1,71.0)'
     it: '**If a Tree Falls, and No One Hears...** da Curly, un taglialegna bloccato sulla riva a nord-ovest dei murloc @(46.1,71.0)'
     de: '**If a Tree Falls, and No One Hears...** von Curly, einem Holzfäller, der am Flussufer nordwestlich der Murlocs festsitzt @(46.1,71.0)'
+    fr: '**If a Tree Falls, and No One Hears...** auprès de Curly, un bûcheron coincé sur la berge au nord-ouest des murlocs @(46.1,71.0)'
   - id: rg018
     k: D
     en: '**Freshwater Fiends** and **Unsavory Plant Food**: 8 Mudfin Warriors and 8 Mudfin Oracles on the banks south-west of the farm @(50.0,79.5). They drop the 8 Mudfin Murloc Heads.'
     it: '**Freshwater Fiends** e **Unsavory Plant Food**: 8 Mudfin Warrior e 8 Mudfin Oracle sulle rive a sud-ovest della fattoria @(50.0,79.5). Lasciano le 8 Mudfin Murloc Head.'
     de: '**Freshwater Fiends** und **Unsavory Plant Food**: 8 Mudfin Warriors und 8 Mudfin Oracles an den Ufern südwestlich der Farm @(50.0,79.5). Sie droppen die 8 Mudfin Murloc Heads.'
+    fr: '**Freshwater Fiends** et **Unsavory Plant Food** : 8 Mudfin Warriors et 8 Mudfin Oracles sur les berges au sud-ouest de la ferme @(50.0,79.5). Ils lâchent les 8 Mudfin Murloc Heads.'
   - id: rg019
     k: D
     en: '**Unsavory Plant Food**: 4 Jumbo Crawfish Shells from the crawfish in the shallows, and 4 Fresh Manure in the fields of Meadowsbrook, between the river and the farm @(45.5,80.2)'
     it: '**Unsavory Plant Food**: 4 Jumbo Crawfish Shell dai gamberi nell''acqua bassa, e 4 Fresh Manure nei campi di Meadowsbrook, tra il fiume e la fattoria @(45.5,80.2)'
     de: '**Unsavory Plant Food**: 4 Jumbo Crawfish Shells von den Flusskrebsen im Flachwasser, und 4 Fresh Manure auf den Feldern von Meadowsbrook, zwischen Fluss und Farm @(45.5,80.2)'
+    fr: '**Unsavory Plant Food** : 4 Jumbo Crawfish Shells sur les écrevisses des hauts-fonds, et 4 Fresh Manure dans les champs de Meadowsbrook, entre la rivière et la ferme @(45.5,80.2)'
   - id: rg020
     k: D
     en: '**Hats Off**: Robbie''s Hat, on the riverbank among the murlocs @(49.3,78.7)'
     it: '**Hats Off**: Robbie''s Hat, sulla riva tra i murloc @(49.3,78.7)'
     de: '**Hats Off**: Robbie''s Hat, am Flussufer zwischen den Murlocs @(49.3,78.7)'
+    fr: '**Hats Off** : le Robbie''s Hat, sur la berge parmi les murlocs @(49.3,78.7)'
   - k: N
     en: 'Ghostmaw, an elite (42), prowls the river: if he comes your way, back off and let him pass.'
     it: 'Ghostmaw, un elite (42), gira lungo il fiume: se viene verso di te, allontanati e lascialo passare.'
     de: 'Ghostmaw, eine Elite (42), streift den Fluss entlang: Wenn er auf dich zukommt, weich zurück und lass ihn vorbei.'
+    fr: 'Ghostmaw, un élite (42), rôde le long de la rivière : s''il vient vers toi, recule et laisse-le passer.'
   - id: rg021
     k: T
     en: '**Hats Off** to Robbie Holmsby'
     it: '**Hats Off** a Robbie Holmsby'
     de: '**Hats Off** bei Robbie Holmsby abgeben'
+    fr: '**Hats Off** à Robbie Holmsby'
   - id: rg022
     k: T
     en: '**Eyes for the Watchman** to Watcher Fredericks, at the west end of Southern Watch @(36.4,75.8)'
     it: '**Eyes for the Watchman** a Watcher Fredericks, all''estremità ovest di Southern Watch @(36.4,75.8)'
     de: '**Eyes for the Watchman** bei Watcher Fredericks abgeben, am Westende von Southern Watch @(36.4,75.8)'
+    fr: '**Eyes for the Watchman** à Watcher Fredericks, à l''extrémité ouest de Southern Watch @(36.4,75.8)'
   - id: rg023
     k: T
     en: '**Stolen Saws** and **Unsavory Plant Food**, to Halligan Turner at the lumber camp'
     it: '**Stolen Saws** e **Unsavory Plant Food**, a Halligan Turner al campo dei taglialegna'
     de: '**Stolen Saws** und **Unsavory Plant Food** bei Halligan Turner im Holzfällerlager abgeben'
+    fr: '**Stolen Saws** et **Unsavory Plant Food**, à Halligan Turner au camp de bûcherons'
   - id: rg024
     k: A
     en: '**From Seed to Sprout** from Halligan Turner'
     it: '**From Seed to Sprout** da Halligan Turner'
     de: '**From Seed to Sprout** von Halligan Turner'
+    fr: '**From Seed to Sprout** auprès de Halligan Turner'
   - id: rg025
     k: D
     en: '**From Seed to Sprout**: use the Tree Sprouting Kit on bare ground around the camp, five times @(38.7,62.6)'
     it: '**From Seed to Sprout**: usa il Tree Sprouting Kit sul terreno libero intorno al campo, cinque volte @(38.7,62.6)'
     de: '**From Seed to Sprout**: Benutze das Tree Sprouting Kit fünfmal auf kahlem Boden rund um das Lager @(38.7,62.6)'
+    fr: '**From Seed to Sprout** : utilise le Tree Sprouting Kit sur le sol nu autour du camp, cinq fois @(38.7,62.6)'
   - id: rg026
     k: T
     en: '**If a Tree Falls, and No One Hears...** to Hurley, at the camp''s south end @(41.4,64.5)'
     it: '**If a Tree Falls, and No One Hears...** a Hurley, all''estremità sud del campo @(41.4,64.5)'
     de: '**If a Tree Falls, and No One Hears...** bei Hurley abgeben, am Südende des Lagers @(41.4,64.5)'
+    fr: '**If a Tree Falls, and No One Hears...** à Hurley, à l''extrémité sud du camp @(41.4,64.5)'
   - id: rg027
     k: A
     en: '**Helping Hands** from Hurley'
     it: '**Helping Hands** da Hurley'
     de: '**Helping Hands** von Hurley'
+    fr: '**Helping Hands** auprès de Hurley'
   - id: rg028
     k: D
     en: '**Helping Hands**: go with Hurley to Curly, south-east of the camp @(46.0,70.8), and keep the attackers off him. If it fails, Hurley offers it again.'
     it: '**Helping Hands**: accompagna Hurley da Curly, a sud-est del campo @(46.0,70.8), e tienigli lontani gli attaccanti. Se fallisce, Hurley te la offre di nuovo.'
     de: '**Helping Hands**: Geh mit Hurley zu Curly, südöstlich des Lagers @(46.0,70.8), und halte die Angreifer von ihm fern. Wenn es fehlschlägt, bietet Hurley sie noch einmal an.'
+    fr: '**Helping Hands** : va avec Hurley jusqu''à Curly, au sud-est du camp @(46.0,70.8), et tiens les attaquants loin de lui. Si elle échoue, Hurley la repropose.'
   - id: rg029
     k: T
     en: '**From Seed to Sprout** and **Helping Hands**, to Halligan Turner'
     it: '**From Seed to Sprout** e **Helping Hands**, a Halligan Turner'
     de: '**From Seed to Sprout** und **Helping Hands** bei Halligan Turner abgeben'
+    fr: '**From Seed to Sprout** et **Helping Hands**, à Halligan Turner'
   - id: rg030
     k: T
     en: '**Freshwater Fiends** to Benjy Wheeler, on your way east'
     it: '**Freshwater Fiends** a Benjy Wheeler, andando verso est'
     de: '**Freshwater Fiends** bei Benjy Wheeler abgeben, auf deinem Weg nach Osten'
+    fr: '**Freshwater Fiends** à Benjy Wheeler, en allant vers l''est'
 - title: 4 · Farholde Keep (41)
   steps:
   - id: rg031
@@ -193,342 +229,411 @@ sections:
     en: learn the Farholde Keep flight path from Gretchen Mayberry, at the western gate @(60.6,81.5)
     it: impara il flight path di Farholde Keep da Gretchen Mayberry, alla porta ovest @(60.6,81.5)
     de: 'lern den Flugpunkt Farholde Keep bei Gretchen Mayberry, am Westtor @(60.6,81.5)'
+    fr: 'apprends le point de vol de Farholde Keep auprès de Gretchen Mayberry, à la porte ouest @(60.6,81.5)'
   - id: rg032
     k: A
     en: '**Foreman''s Plight** from Bertrand Ironbrow, just inside the western gate @(63.4,80.6)'
     it: '**Foreman''s Plight** da Bertrand Ironbrow, appena dentro la porta ovest @(63.4,80.6)'
     de: '**Foreman''s Plight** von Bertrand Ironbrow, gleich hinter dem Westtor @(63.4,80.6)'
+    fr: '**Foreman''s Plight** auprès de Bertrand Ironbrow, juste à l''intérieur de la porte ouest @(63.4,80.6)'
   - id: rg033
     k: T
     en: '**Southern Watch Gnoll Report** to Demar Brant, in the keep at the east end @(66.7,81.0)'
     it: '**Southern Watch Gnoll Report** a Demar Brant, nella fortezza all''estremità est @(66.7,81.0)'
     de: '**Southern Watch Gnoll Report** bei Demar Brant abgeben, in der Festung am Ostende @(66.7,81.0)'
+    fr: '**Southern Watch Gnoll Report** à Demar Brant, dans le fort à l''extrémité est @(66.7,81.0)'
   - id: rg034
     k: A
     en: '**My Kingdom for a Horse** and **Saving Sunnyglade** from Demar Brant'
     it: '**My Kingdom for a Horse** e **Saving Sunnyglade** da Demar Brant'
     de: '**My Kingdom for a Horse** und **Saving Sunnyglade** von Demar Brant'
+    fr: '**My Kingdom for a Horse** et **Saving Sunnyglade** auprès de Demar Brant'
   - id: rg035
     k: A
     en: '**Curious Trinkets** and **Scraps of Knowledge** from Ashe Amberhall, beside him @(66.7,81.1). Both are for Sunnyglade, later.'
     it: '**Curious Trinkets** e **Scraps of Knowledge** da Ashe Amberhall, accanto a lui @(66.7,81.1). Sono tutte e due per Sunnyglade, più avanti.'
     de: '**Curious Trinkets** und **Scraps of Knowledge** von Ashe Amberhall, neben ihm @(66.7,81.1). Beide sind für Sunnyglade, später.'
+    fr: '**Curious Trinkets** et **Scraps of Knowledge** auprès d''Ashe Amberhall, à côté de lui @(66.7,81.1). Les deux sont pour Sunnyglade, plus tard.'
   - id: rg123
     k: A
     en: '**Stuff ''Em and Stick ''Em** from Ember Bladewhisper, the weapons trainer at the training grounds in the north-east of the keep, a few steps north of Demar Brant @(66.2,79.6)'
     it: '**Stuff ''Em and Stick ''Em** da Ember Bladewhisper, la weapons trainer nei campi di addestramento nell''angolo nord-est della fortezza, pochi passi a nord di Demar Brant @(66.2,79.6)'
     de: '**Stuff ''Em and Stick ''Em** von Ember Bladewhisper, dem Waffenlehrer auf dem Übungsplatz im Nordosten der Festung, ein paar Schritte nördlich von Demar Brant @(66.2,79.6)'
+    fr: '**Stuff ''Em and Stick ''Em** auprès d''Ember Bladewhisper, le maître d''armes au terrain d''entraînement au nord-est du fort, à quelques pas au nord de Demar Brant @(66.2,79.6)'
   - id: rg036
     k: A
     en: '**Love Thy Neighbor** from Cassandra Wheeler, by the inn @(64.7,82.9). Keep it: it goes to Halligan Turner.'
     it: '**Love Thy Neighbor** da Cassandra Wheeler, vicino alla inn @(64.7,82.9). Tienila: va a Halligan Turner.'
     de: '**Love Thy Neighbor** von Cassandra Wheeler, beim Gasthaus @(64.7,82.9). Heb sie auf: Sie geht an Halligan Turner.'
+    fr: '**Love Thy Neighbor** auprès de Cassandra Wheeler, près de l''auberge @(64.7,82.9). Garde-la : elle va à Halligan Turner.'
   - id: rg037
     k: H
     en: set your hearthstone with Barracks Master Harlan, at the inn @(64.6,84.2)
     it: imposta la hearthstone da Barracks Master Harlan, alla inn @(64.6,84.2)
     de: 'setz deinen Ruhestein bei Barracks Master Harlan, im Gasthaus @(64.6,84.2)'
+    fr: 'définis ta pierre de foyer auprès de Barracks Master Harlan, à l''auberge @(64.6,84.2)'
   - id: rg038
     k: A
     en: '**Bats in the Belfry** from Sister Rowland, in the old cathedral at the south-west corner of the keep @(61.8,83.1)'
     it: '**Bats in the Belfry** da Sister Rowland, nella vecchia cattedrale all''angolo sud-ovest della fortezza @(61.8,83.1)'
     de: '**Bats in the Belfry** von Sister Rowland, in der alten Kathedrale an der Südwestecke der Festung @(61.8,83.1)'
+    fr: '**Bats in the Belfry** auprès de Sister Rowland, dans l''ancienne cathédrale au coin sud-ouest du fort @(61.8,83.1)'
   - id: rg039
     k: D
     en: '**Bats in the Belfry**: 5 Roosting Duskbats in the upper floor of the cathedral @(60.3,84.7). Abbot Schuncke (elite 53) stands inside: never attack him, and pull the bats away from him.'
     it: '**Bats in the Belfry**: 5 Roosting Duskbat al piano alto della cattedrale @(60.3,84.7). Dentro c''è Abbot Schuncke (elite 53): non attaccarlo mai, e tira i pipistrelli lontano da lui.'
     de: '**Bats in the Belfry**: 5 Roosting Duskbats im Obergeschoss der Kathedrale @(60.3,84.7). Abbot Schuncke (Elite 53) steht drinnen: Greif ihn nie an und zieh die Fledermäuse von ihm weg.'
+    fr: '**Bats in the Belfry** : 5 Roosting Duskbats à l''étage supérieur de la cathédrale @(60.3,84.7). Abbot Schuncke (élite 53) se tient à l''intérieur : ne l''attaque jamais, et éloigne les chauves-souris de lui.'
   - id: rg040
     k: T
     en: '**Bats in the Belfry** to Sister Rowland'
     it: '**Bats in the Belfry** a Sister Rowland'
     de: '**Bats in the Belfry** bei Sister Rowland abgeben'
+    fr: '**Bats in the Belfry** à Sister Rowland'
   - id: rg041
     k: A
     en: '**Keeping the Light On** from Sister Rowland'
     it: '**Keeping the Light On** da Sister Rowland'
     de: '**Keeping the Light On** von Sister Rowland'
+    fr: '**Keeping the Light On** auprès de Sister Rowland'
   - id: rg042
     k: D
     en: buy 5 Holy Candle from Marla Bell, beside the cathedral @(62.2,86.0)
     it: compra 5 Holy Candle da Marla Bell, accanto alla cattedrale @(62.2,86.0)
     de: 'kauf 5 Holy Candle bei Marla Bell, neben der Kathedrale @(62.2,86.0)'
+    fr: 'achète 5 Holy Candle auprès de Marla Bell, à côté de la cathédrale @(62.2,86.0)'
   - id: rg043
     k: T
     en: '**Keeping the Light On** to Sister Rowland'
     it: '**Keeping the Light On** a Sister Rowland'
     de: '**Keeping the Light On** bei Sister Rowland abgeben'
+    fr: '**Keeping the Light On** à Sister Rowland'
   - id: rg044
     k: A
     en: '**In Memoriam** from Sister Rowland'
     it: '**In Memoriam** da Sister Rowland'
     de: '**In Memoriam** von Sister Rowland'
+    fr: '**In Memoriam** auprès de Sister Rowland'
   - id: rg045
     k: D
     en: '**In Memoriam**: use the Bundle of Candles on the graves in the chapel graveyard @(61.9,83.7)'
     it: '**In Memoriam**: usa il Bundle of Candles sulle tombe del cimitero della cappella @(61.9,83.7)'
     de: '**In Memoriam**: Benutze das Bundle of Candles auf den Gräbern im Kapellenfriedhof @(61.9,83.7)'
+    fr: '**In Memoriam** : utilise le Bundle of Candles sur les tombes du cimetière de la chapelle @(61.9,83.7)'
   - id: rg046
     k: T
     en: '**In Memoriam** to Sister Rowland'
     it: '**In Memoriam** a Sister Rowland'
     de: '**In Memoriam** bei Sister Rowland abgeben'
-- title: {en: 5 · Wheeler's Grange and the plains (41–42), it: 5 · Wheeler's Grange e le pianure (41–42), de: '5 · Wheeler''s Grange und die Ebenen (41–42)'}
+    fr: '**In Memoriam** à Sister Rowland'
+- title: {en: 5 · Wheeler's Grange and the plains (41–42), it: 5 · Wheeler's Grange e le pianure (41–42), de: '5 · Wheeler''s Grange und die Ebenen (41–42)', fr: '5 · Wheeler''s Grange et les plaines (41–42)'}
   steps:
   - id: rg047
     k: T
     en: '**My Kingdom for a Horse** to Benjy Wheeler, west at Wheeler''s Grange @(54.9,73.0)'
     it: '**My Kingdom for a Horse** a Benjy Wheeler, a ovest a Wheeler''s Grange @(54.9,73.0)'
     de: '**My Kingdom for a Horse** bei Benjy Wheeler abgeben, westlich in Wheeler''s Grange @(54.9,73.0)'
+    fr: '**My Kingdom for a Horse** à Benjy Wheeler, à l''ouest à Wheeler''s Grange @(54.9,73.0)'
   - id: rg048
     k: A
     en: '**Foal Play** from Benjy Wheeler'
     it: '**Foal Play** da Benjy Wheeler'
     de: '**Foal Play** von Benjy Wheeler'
+    fr: '**Foal Play** auprès de Benjy Wheeler'
   - id: rg049
     k: D
     en: '**Foal Play**: the Pawprint Tracing, around the stables south of the farmhouse @(54.8,78.0)'
     it: '**Foal Play**: la Pawprint Tracing, intorno alle stalle a sud della casa @(54.8,78.0)'
     de: '**Foal Play**: das Pawprint Tracing, rund um die Ställe südlich des Bauernhauses @(54.8,78.0)'
+    fr: '**Foal Play** : le Pawprint Tracing, autour des écuries au sud de la ferme @(54.8,78.0)'
   - id: rg050
     k: D
     en: '**Stuff ''Em and Stick ''Em**: 3 Bundles of Hay around the farm @(54.8,75.3)'
     it: '**Stuff ''Em and Stick ''Em**: 3 Bundle of Hay intorno alla fattoria @(54.8,75.3)'
     de: '**Stuff ''Em and Stick ''Em**: 3 Bundles of Hay rund um die Farm @(54.8,75.3)'
+    fr: '**Stuff ''Em and Stick ''Em** : 3 Bundles of Hay autour de la ferme @(54.8,75.3)'
   - id: rg051
     k: T
     en: '**Foal Play** to Benjy Wheeler'
     it: '**Foal Play** a Benjy Wheeler'
     de: '**Foal Play** bei Benjy Wheeler abgeben'
+    fr: '**Foal Play** à Benjy Wheeler'
   - id: rg052
     k: A
     en: '**Coyote Huntin''** and **Wheeler''s Fleeing Steeds** from Benjy Wheeler'
     it: '**Coyote Huntin''** e **Wheeler''s Fleeing Steeds** da Benjy Wheeler'
     de: '**Coyote Huntin''** und **Wheeler''s Fleeing Steeds** von Benjy Wheeler'
+    fr: '**Coyote Huntin''** et **Wheeler''s Fleeing Steeds** auprès de Benjy Wheeler'
   - id: rg053
     k: D
     en: '**Coyote Huntin''**: Sootfur''s Pelt from Sootfur, the big dark coyote at the back of the den in the hills south of the farm @(54.5,85.6)'
     it: '**Coyote Huntin''**: Sootfur''s Pelt da Sootfur, il grosso coyote scuro in fondo alla tana sulle colline a sud della fattoria @(54.5,85.6)'
     de: '**Coyote Huntin''**: Sootfur''s Pelt von Sootfur, dem großen dunklen Kojoten hinten im Bau in den Hügeln südlich der Farm @(54.5,85.6)'
+    fr: '**Coyote Huntin''** : la Sootfur''s Pelt sur Sootfur, le gros coyote sombre au fond du terrier dans les collines au sud de la ferme @(54.5,85.6)'
   - id: rg054
     k: T
     en: '**Wheeler''s Fleeing Steeds** at the Lost Horse, which ran north up the river past the farm: give it the feed @(53.7,66.4)'
     it: '**Wheeler''s Fleeing Steeds** al Lost Horse, scappato a nord lungo il fiume oltre la fattoria: dagli il mangime @(53.7,66.4)'
     de: '**Wheeler''s Fleeing Steeds** am Lost Horse, das den Fluss entlang nach Norden an der Farm vorbei gelaufen ist: Gib ihm das Futter @(53.7,66.4)'
+    fr: '**Wheeler''s Fleeing Steeds** au Lost Horse, qui a couru vers le nord le long de la rivière après la ferme : donne-lui le fourrage @(53.7,66.4)'
   - id: rg055
     k: A
     en: '**Rescue Roundup** from the Lost Horse'
     it: '**Rescue Roundup** dal Lost Horse'
     de: '**Rescue Roundup** vom Lost Horse'
+    fr: '**Rescue Roundup** avec le Lost Horse'
   - id: rg056
     k: D
     en: '**Rescue Roundup**: walk the horse back to Wheeler''s Grange @(54.9,73.0)'
     it: '**Rescue Roundup**: riporta il cavallo a Wheeler''s Grange @(54.9,73.0)'
     de: '**Rescue Roundup**: Führ das Pferd zurück nach Wheeler''s Grange @(54.9,73.0)'
+    fr: '**Rescue Roundup** : ramène le cheval à Wheeler''s Grange @(54.9,73.0)'
   - id: rg057
     k: T
     en: '**Rescue Roundup** and **Coyote Huntin''**, to Benjy Wheeler'
     it: '**Rescue Roundup** e **Coyote Huntin''**, a Benjy Wheeler'
     de: '**Rescue Roundup** und **Coyote Huntin''** bei Benjy Wheeler abgeben'
+    fr: '**Rescue Roundup** et **Coyote Huntin''**, à Benjy Wheeler'
   - id: rg058
     k: D
     en: '**Foreman''s Plight**: the Foreman''s Crate, by the track north towards Terral''s Watch @(51.1,57.2)'
     it: '**Foreman''s Plight**: la Foreman''s Crate, accanto al sentiero verso nord per Terral''s Watch @(51.1,57.2)'
     de: '**Foreman''s Plight**: die Foreman''s Crate, am Pfad nach Norden Richtung Terral''s Watch @(51.1,57.2)'
+    fr: '**Foreman''s Plight** : la Foreman''s Crate, près de la piste vers le nord en direction de Terral''s Watch @(51.1,57.2)'
   - id: rg059
     k: A
     en: '**Hunting the Hunters** and **A Fur Trade** from Watcher Cornelius, at Terral''s Watch, the tower on the plains north-east of the crate @(59.5,64.0)'
     it: '**Hunting the Hunters** e **A Fur Trade** da Watcher Cornelius, a Terral''s Watch, la torre nelle pianure a nord-est della cassa @(59.5,64.0)'
     de: '**Hunting the Hunters** und **A Fur Trade** von Watcher Cornelius, in Terral''s Watch, dem Turm auf den Ebenen nordöstlich der Kiste @(59.5,64.0)'
+    fr: '**Hunting the Hunters** et **A Fur Trade** auprès de Watcher Cornelius, à Terral''s Watch, la tour dans les plaines au nord-est de la caisse @(59.5,64.0)'
   - id: rg060
     k: A
     en: '**A Feast for Buzzards** from the Picked Carcass in the grass north-east of the tower, on the way to the poachers @(61.6,58.8)'
     it: '**A Feast for Buzzards** dal Picked Carcass nell''erba a nord-est della torre, sulla strada verso i bracconieri @(61.6,58.8)'
     de: '**A Feast for Buzzards** vom Picked Carcass im Gras nordöstlich des Turms, auf dem Weg zu den Wilderern @(61.6,58.8)'
+    fr: '**A Feast for Buzzards** avec la Picked Carcass dans l''herbe au nord-est de la tour, en allant vers les braconniers @(61.6,58.8)'
   - id: rg061
     k: D
     en: '**Hunting the Hunters**: 12 Rog''mar Poachers on the plains north of the tower @(58.0,57.0)'
     it: '**Hunting the Hunters**: 12 Rog''mar Poacher nelle pianure a nord della torre @(58.0,57.0)'
     de: '**Hunting the Hunters**: 12 Rog''mar Poachers auf den Ebenen nördlich des Turms @(58.0,57.0)'
+    fr: '**Hunting the Hunters** : 12 Rog''mar Poachers dans les plaines au nord de la tour @(58.0,57.0)'
   - id: rg062
     k: D
     en: '**A Fur Trade**: 8 Prized Lion Hides from the Wildplains lions among the poachers @(59.4,53.8)'
     it: '**A Fur Trade**: 8 Prized Lion Hide dai leoni Wildplains tra i bracconieri @(59.4,53.8)'
     de: '**A Fur Trade**: 8 Prized Lion Hides von den Wildplains Lions unter den Wilderern @(59.4,53.8)'
+    fr: '**A Fur Trade** : 8 Prized Lion Hides sur les Wildplains lions parmi les braconniers @(59.4,53.8)'
   - k: N
     en: 'Ombassa, an elite lion (41), prowls these plains: pull away from him.'
     it: 'Ombassa, un leone elite (41), gira per queste pianure: allontanati da lui.'
     de: 'Ombassa, ein Elite-Löwe (41), streift über diese Ebenen: Zieh von ihm weg.'
+    fr: 'Ombassa, un lion élite (41), rôde dans ces plaines : éloigne-toi de lui.'
   - id: rg063
     k: T
     en: '**Hunting the Hunters**, **A Fur Trade** and **A Feast for Buzzards**, to Watcher Cornelius'
     it: '**Hunting the Hunters**, **A Fur Trade** e **A Feast for Buzzards**, a Watcher Cornelius'
     de: '**Hunting the Hunters**, **A Fur Trade** und **A Feast for Buzzards** bei Watcher Cornelius abgeben'
+    fr: '**Hunting the Hunters**, **A Fur Trade** et **A Feast for Buzzards**, à Watcher Cornelius'
   - id: rg064
     k: A
     en: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** and **Rog''mar Supplies** from Watcher Cornelius'
     it: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** e **Rog''mar Supplies** da Watcher Cornelius'
     de: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** und **Rog''mar Supplies** von Watcher Cornelius'
+    fr: '**A Few Furs for Friz**, **Song of the Strider**, **Preventative Measures**, **In Need of Relief** et **Rog''mar Supplies** auprès de Watcher Cornelius'
   - k: N
     en: Keep A Few Furs for Friz (Powderfuse Port) and In Need of Relief (Dunston Willis in Bolder'ok) for the next chapter. The other three are done in the north, later in this chapter.
     it: Tieni A Few Furs for Friz (Powderfuse Port) e In Need of Relief (Dunston Willis a Bolder'ok) per il prossimo capitolo. Le altre tre si fanno a nord, più avanti in questo capitolo.
     de: 'Heb A Few Furs for Friz (Powderfuse Port) und In Need of Relief (Dunston Willis in Bolder''ok) für das nächste Kapitel auf. Die anderen drei machst du später in diesem Kapitel im Norden.'
+    fr: 'Garde A Few Furs for Friz (Powderfuse Port) et In Need of Relief (Dunston Willis à Bolder''ok) pour le chapitre suivant. Les trois autres se font dans le nord, plus loin dans ce chapitre.'
   - id: rg065
     k: T
     en: '**Stuff ''Em and Stick ''Em** and **Foreman''s Plight**, back south in Farholde Keep: to Ember Bladewhisper at the training grounds @(66.2,79.6) and Bertrand Ironbrow by the western gate @(63.4,80.6)'
     it: '**Stuff ''Em and Stick ''Em** e **Foreman''s Plight**, di nuovo a sud a Farholde Keep: a Ember Bladewhisper nei campi di addestramento @(66.2,79.6) e a Bertrand Ironbrow vicino alla porta ovest @(63.4,80.6)'
     de: '**Stuff ''Em and Stick ''Em** und **Foreman''s Plight** zurück im Süden in Farholde Keep abgeben: bei Ember Bladewhisper auf dem Übungsplatz @(66.2,79.6) und bei Bertrand Ironbrow am Westtor @(63.4,80.6)'
+    fr: '**Stuff ''Em and Stick ''Em** et **Foreman''s Plight**, de retour au sud à Farholde Keep : à Ember Bladewhisper au terrain d''entraînement @(66.2,79.6) et à Bertrand Ironbrow près de la porte ouest @(63.4,80.6)'
   - id: rg066
     k: A
     en: '**High Stakes** from Bertrand Ironbrow. It''s for Turner''s Logging Camp, in the next chapter.'
     it: '**High Stakes** da Bertrand Ironbrow. È per Turner''s Logging Camp, nel prossimo capitolo.'
     de: '**High Stakes** von Bertrand Ironbrow. Sie ist für Turner''s Logging Camp, im nächsten Kapitel.'
+    fr: '**High Stakes** auprès de Bertrand Ironbrow. Elle est pour Turner''s Logging Camp, au chapitre suivant.'
   - id: rg067
     k: A
     en: '**WANTED: Ghostmaw** from the poster by the keep @(65.6,80.8), with your group: he''s an elite (42) on the river between Wheeler''s Grange and Terral''s Watch'
     it: '**WANTED: Ghostmaw** dal manifesto vicino alla fortezza @(65.6,80.8), con il gruppo: è un elite (42) sul fiume tra Wheeler''s Grange e Terral''s Watch'
     de: '**WANTED: Ghostmaw** vom Steckbrief bei der Festung @(65.6,80.8), mit deiner Gruppe: Er ist eine Elite (42) am Fluss zwischen Wheeler''s Grange und Terral''s Watch'
+    fr: '**WANTED: Ghostmaw** sur l''affiche près du fort @(65.6,80.8), avec ton groupe : c''est un élite (42) sur la rivière entre Wheeler''s Grange et Terral''s Watch'
   - id: rg068
     k: A
     en: '**WANTED: Blademaster Kaijo** from the poster, with your group: he''s an elite (42) on the Rog''mar training grounds, later in this chapter'
     it: '**WANTED: Blademaster Kaijo** dal manifesto, con il gruppo: è un elite (42) nei campi di addestramento di Rog''mar, più avanti in questo capitolo'
     de: '**WANTED: Blademaster Kaijo** vom Steckbrief, mit deiner Gruppe: Er ist eine Elite (42) auf Rog''mars Übungsplatz, später in diesem Kapitel'
+    fr: '**WANTED: Blademaster Kaijo** sur l''affiche, avec ton groupe : c''est un élite (42) sur le terrain d''entraînement de Rog''mar, plus tard dans ce chapitre'
   - id: rg069
     k: D
     en: '**WANTED: Ghostmaw**: Ghostmaw''s Fang, with your group, on your way north along the river @(51.6,67.4)'
     it: '**WANTED: Ghostmaw**: Ghostmaw''s Fang, con il gruppo, andando a nord lungo il fiume @(51.6,67.4)'
     de: '**WANTED: Ghostmaw**: Ghostmaw''s Fang, mit deiner Gruppe, auf deinem Weg nach Norden am Fluss @(51.6,67.4)'
+    fr: '**WANTED: Ghostmaw** : le Ghostmaw''s Fang, avec ton groupe, en remontant la rivière vers le nord @(51.6,67.4)'
 - title: 6 · Sunnyglade (42)
   steps:
   - k: N
     en: 'Sunnyglade is the farm town north of Terral''s Watch, across the river. Keep clear of Rog''mar, the Horde fort east of it: its guards are level 55.'
     it: 'Sunnyglade è il villaggio a nord di Terral''s Watch, oltre il fiume. Stai lontano da Rog''mar, il forte Horde a est: le sue guardie sono di livello 55.'
     de: 'Sunnyglade ist die Bauernstadt nördlich von Terral''s Watch, jenseits des Flusses. Halt dich von Rog''mar fern, dem Horde-Fort östlich davon: Seine Wachen sind Level 55.'
+    fr: 'Sunnyglade est la ville agricole au nord de Terral''s Watch, de l''autre côté de la rivière. Reste loin de Rog''mar, le fort de la Horde à l''est : ses gardes sont niveau 55.'
   - id: rg070
     k: A
     en: '**Biting the Hand** from Fuzzle, the kobold in a cage at the south edge of town @(47.3,51.4)'
     it: '**Biting the Hand** da Fuzzle, il kobold in gabbia al margine sud del villaggio @(47.3,51.4)'
     de: '**Biting the Hand** von Fuzzle, dem Kobold im Käfig am Südrand der Stadt @(47.3,51.4)'
+    fr: '**Biting the Hand** auprès de Fuzzle, le kobold dans une cage au bord sud de la ville @(47.3,51.4)'
   - id: rg071
     k: A
     en: '**Abominable Magics** and **Indiscriminate Purge** from Apprentice Claire, in the cave under the eastern edge of town. The way in is at @(50.0,46.0).'
     it: '**Abominable Magics** e **Indiscriminate Purge** da Apprentice Claire, nella grotta sotto il margine est del villaggio. L''ingresso è a @(50.0,46.0).'
     de: '**Abominable Magics** und **Indiscriminate Purge** von Apprentice Claire, in der Höhle unter dem Ostrand der Stadt. Der Eingang liegt bei @(50.0,46.0).'
+    fr: '**Abominable Magics** et **Indiscriminate Purge** auprès d''Apprentice Claire, dans la grotte sous le bord est de la ville. L''entrée est en @(50.0,46.0).'
   - id: rg072
     k: A
     en: '**What We Lost** from Farmer Elbrim, at his farm on the north-eastern edge @(52.8,42.4)'
     it: '**What We Lost** da Farmer Elbrim, alla sua fattoria al margine nord-est @(52.8,42.4)'
     de: '**What We Lost** von Farmer Elbrim, auf seiner Farm am Nordostrand @(52.8,42.4)'
+    fr: '**What We Lost** auprès de Farmer Elbrim, dans sa ferme au bord nord-est @(52.8,42.4)'
   - id: rg073
     k: D
     en: '**Abominable Magics**: fill the Crystal Catalyst at the ritual circles in the middle of town @(47.8,50.0)'
     it: '**Abominable Magics**: riempi il Crystal Catalyst ai cerchi rituali al centro del villaggio @(47.8,50.0)'
     de: '**Abominable Magics**: Füll den Crystal Catalyst an den Ritualkreisen mitten in der Stadt @(47.8,50.0)'
+    fr: '**Abominable Magics** : remplis le Crystal Catalyst aux cercles rituels au milieu de la ville @(47.8,50.0)'
   - id: rg074
     k: D
     en: '**Indiscriminate Purge**: 5 Empowered Brutes and 5 Twilight Ritualists, around the ritual circles @(47.7,50.4)'
     it: '**Indiscriminate Purge**: 5 Empowered Brute e 5 Twilight Ritualist, intorno ai cerchi rituali @(47.7,50.4)'
     de: '**Indiscriminate Purge**: 5 Empowered Brutes und 5 Twilight Ritualists, rund um die Ritualkreise @(47.7,50.4)'
+    fr: '**Indiscriminate Purge** : 5 Empowered Brutes et 5 Twilight Ritualists, autour des cercles rituels @(47.7,50.4)'
   - id: rg075
     k: D
     en: '**Saving Sunnyglade**: 8 Twilight Raiders, 8 Twilight Shadowmancers and 8 Twilight Neophytes in the streets and fields @(48.0,48.5)'
     it: '**Saving Sunnyglade**: 8 Twilight Raider, 8 Twilight Shadowmancer e 8 Twilight Neophyte nelle strade e nei campi @(48.0,48.5)'
     de: '**Saving Sunnyglade**: 8 Twilight Raiders, 8 Twilight Shadowmancers und 8 Twilight Neophytes in den Straßen und auf den Feldern @(48.0,48.5)'
+    fr: '**Saving Sunnyglade** : 8 Twilight Raiders, 8 Twilight Shadowmancers et 8 Twilight Neophytes dans les rues et les champs @(48.0,48.5)'
   - id: rg076
     k: D
     en: '**Scraps of Knowledge**, **Curious Trinkets** and **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms and 20 Twilight Finger Bones, which any cultist can drop'
     it: '**Scraps of Knowledge**, **Curious Trinkets** e **Biting the Hand**: 5 Twilight Page, 25 Twilight Charm e 20 Twilight Finger Bone, che può lasciare qualsiasi cultista'
     de: '**Scraps of Knowledge**, **Curious Trinkets** und **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms und 20 Twilight Finger Bones, die jeder Kultist droppen kann'
+    fr: '**Scraps of Knowledge**, **Curious Trinkets** et **Biting the Hand** : 5 Twilight Pages, 25 Twilight Charms et 20 Twilight Finger Bones, que n''importe quel cultiste peut lâcher'
   - k: N
     en: 'The Twilight Raiders also drop Farmers'' Mementos (one for each of Elbrim''s graves) and, sometimes, a Field Marshal''s Log: if it drops, accept Field Marshal''s Log from it and keep it for Demar Brant.'
     it: 'I Twilight Raider lasciano anche i Farmers'' Mementos (uno per ogni tomba di Elbrim) e, a volte, un Field Marshal''s Log: se lo trovi, prendi da lì Field Marshal''s Log e tienila per Demar Brant.'
     de: 'Die Twilight Raiders droppen auch Farmers'' Mementos (eines für jedes von Elbrims Gräbern) und manchmal ein Field Marshal''s Log: Wenn es droppt, nimm Field Marshal''s Log daraus an und heb es für Demar Brant auf.'
+    fr: 'Les Twilight Raiders lâchent aussi des Farmers'' Mementos (un pour chacune des tombes d''Elbrim) et parfois un Field Marshal''s Log : s''il tombe, prends la quête Field Marshal''s Log avec et garde-la pour Demar Brant.'
   - k: N
     en: 'Keep the Mageweave Cloth from the cultists: Brother Lowley in Farholde Keep wants 20 later.'
     it: 'Tieni la Mageweave Cloth dei cultisti: Brother Lowley a Farholde Keep ne vuole 20 più avanti.'
     de: 'Behalt das Mageweave Cloth von den Kultisten: Brother Lowley in Farholde Keep will später 20.'
+    fr: 'Garde le Mageweave Cloth des cultistes : Brother Lowley à Farholde Keep en veut 20 plus tard.'
   - k: N
     en: 'Danger: Chogg''Zac, an elite two-headed ogre (41), walks the western streets around 44–47, 47–52. More players die here than anywhere else in the zone.'
     it: 'Pericolo: Chogg''Zac, un ogre elite a due teste (41), cammina per le strade a ovest intorno a 44–47, 47–52. Qui muoiono più giocatori che in qualsiasi altro punto della zona.'
     de: 'Gefahr: Chogg''Zac, ein zweiköpfiger Elite-Oger (41), läuft in den westlichen Straßen um 44–47, 47–52. Hier sterben mehr Spieler als sonst irgendwo in der Zone.'
+    fr: 'Danger : Chogg''Zac, un ogre élite à deux têtes (41), marche dans les rues de l''ouest vers 44–47, 47–52. Plus de joueurs meurent ici que partout ailleurs dans la zone.'
   - id: rg077
     k: D
     en: '**What We Lost**: put a memento on each of the 5 Loose Soil graves west of Elbrim''s farm @(48.2,44.5)'
     it: '**What We Lost**: metti un ricordo su ognuna delle 5 tombe di Loose Soil a ovest della fattoria di Elbrim @(48.2,44.5)'
     de: '**What We Lost**: Leg ein Memento auf jedes der 5 Loose Soil-Gräber westlich von Elbrims Farm @(48.2,44.5)'
+    fr: '**What We Lost** : mets un memento sur chacune des 5 tombes Loose Soil à l''ouest de la ferme d''Elbrim @(48.2,44.5)'
   - id: rg078
     k: T
     en: '**Abominable Magics** and **Indiscriminate Purge**, to Apprentice Claire in the cave @(50.0,46.0)'
     it: '**Abominable Magics** e **Indiscriminate Purge**, ad Apprentice Claire nella grotta @(50.0,46.0)'
     de: '**Abominable Magics** und **Indiscriminate Purge** bei Apprentice Claire in der Höhle abgeben @(50.0,46.0)'
+    fr: '**Abominable Magics** et **Indiscriminate Purge**, à Apprentice Claire dans la grotte @(50.0,46.0)'
   - id: rg079
     k: A
     en: '**Cut Off the Heads** from Apprentice Claire, with your group'
     it: '**Cut Off the Heads** da Apprentice Claire, con il gruppo'
     de: '**Cut Off the Heads** von Apprentice Claire, mit deiner Gruppe'
+    fr: '**Cut Off the Heads** auprès d''Apprentice Claire, avec ton groupe'
   - id: rg080
     k: D
     en: '**Cut Off the Heads**: Chogg''s Head and Zac''s Head from Chogg''Zac, with your group, at the western edge of town @(44.8,51.2)'
     it: '**Cut Off the Heads**: Chogg''s Head e Zac''s Head da Chogg''Zac, con il gruppo, al margine ovest del villaggio @(44.8,51.2)'
     de: '**Cut Off the Heads**: Chogg''s Head und Zac''s Head von Chogg''Zac, mit deiner Gruppe, am Westrand der Stadt @(44.8,51.2)'
+    fr: '**Cut Off the Heads** : Chogg''s Head et Zac''s Head sur Chogg''Zac, avec ton groupe, au bord ouest de la ville @(44.8,51.2)'
   - id: rg081
     k: T
     en: '**Cut Off the Heads** to Apprentice Claire'
     it: '**Cut Off the Heads** ad Apprentice Claire'
     de: '**Cut Off the Heads** bei Apprentice Claire abgeben'
+    fr: '**Cut Off the Heads** à Apprentice Claire'
   - id: rg082
     k: A
     en: '**An Unsettling Discovery** from Apprentice Claire. Keep it for Ashe Amberhall.'
     it: '**An Unsettling Discovery** da Apprentice Claire. Tienila per Ashe Amberhall.'
     de: '**An Unsettling Discovery** von Apprentice Claire. Heb sie für Ashe Amberhall auf.'
+    fr: '**An Unsettling Discovery** auprès d''Apprentice Claire. Garde-la pour Ashe Amberhall.'
   - k: N
     en: Without the group, Claire still gives An Unsettling Discovery only after Cut Off the Heads, so it stays out.
     it: Senza gruppo Claire dà An Unsettling Discovery solo dopo Cut Off the Heads, quindi resta fuori.
     de: 'Ohne die Gruppe gibt Claire An Unsettling Discovery erst nach Cut Off the Heads, also bleibt sie aus.'
+    fr: 'Sans le groupe, Claire ne donne An Unsettling Discovery qu''après Cut Off the Heads, donc elle reste de côté.'
   - id: rg083
     k: T
     en: '**Biting the Hand** to Fuzzle in his cage'
     it: '**Biting the Hand** a Fuzzle nella gabbia'
     de: '**Biting the Hand** bei Fuzzle in seinem Käfig abgeben'
+    fr: '**Biting the Hand** à Fuzzle dans sa cage'
   - id: rg084
     k: A
     en: the next **Biting the Hand** from Fuzzle
     it: la successiva **Biting the Hand** da Fuzzle
     de: 'das nächste **Biting the Hand** von Fuzzle'
+    fr: 'le **Biting the Hand** suivant auprès de Fuzzle'
   - id: rg085
     k: D
     en: '**Biting the Hand**: lead Fuzzle west out of town to his treasure and keep the cultists off him @(41.6,47.7)'
     it: '**Biting the Hand**: porta Fuzzle fuori dal villaggio verso ovest fino al suo tesoro e tienigli lontani i cultisti @(41.6,47.7)'
     de: '**Biting the Hand**: Führ Fuzzle westlich aus der Stadt zu seinem Schatz und halte die Kultisten von ihm fern @(41.6,47.7)'
+    fr: '**Biting the Hand** : mène Fuzzle vers l''ouest hors de la ville jusqu''à son trésor et garde les cultistes loin de lui @(41.6,47.7)'
   - id: rg086
     k: T
     en: '**Biting the Hand** at Fuzzle''s Treasure'
     it: '**Biting the Hand** al Fuzzle''s Treasure'
     de: '**Biting the Hand** an Fuzzle''s Treasure abgeben'
+    fr: '**Biting the Hand** au Fuzzle''s Treasure'
   - id: rg087
     k: T
     en: '**What We Lost** to Farmer Elbrim, back east at his farm'
     it: '**What We Lost** a Farmer Elbrim, di nuovo a est alla sua fattoria'
     de: '**What We Lost** bei Farmer Elbrim abgeben, zurück im Osten auf seiner Farm'
+    fr: '**What We Lost** à Farmer Elbrim, de retour à l''est à sa ferme'
   - id: rg088
     k: A
     en: '**All That''s Left** from Farmer Elbrim'
     it: '**All That''s Left** da Farmer Elbrim'
     de: '**All That''s Left** von Farmer Elbrim'
+    fr: '**All That''s Left** auprès de Farmer Elbrim'
   - id: rg089
     k: D
     en: '**All That''s Left**: the Discarded Doll and the Damaged Locket in the burnt farmhouse beside the farm @(53.6,44.9)'
     it: '**All That''s Left**: la Discarded Doll e il Damaged Locket nella casa bruciata accanto alla fattoria @(53.6,44.9)'
     de: '**All That''s Left**: die Discarded Doll und das Damaged Locket im abgebrannten Bauernhaus neben der Farm @(53.6,44.9)'
+    fr: '**All That''s Left** : la Discarded Doll et le Damaged Locket dans la ferme brûlée à côté de la ferme @(53.6,44.9)'
   - id: rg090
     k: T
     en: '**All That''s Left** to Farmer Elbrim'
     it: '**All That''s Left** a Farmer Elbrim'
     de: '**All That''s Left** bei Farmer Elbrim abgeben'
+    fr: '**All That''s Left** à Farmer Elbrim'
 - title:
     en: 7 · Rog'mar's training grounds and Sleebo (42–43)
     it: 7 · I campi di addestramento di Rog'mar e Sleebo (42–43)
     de: '7 · Rog''mars Übungsplatz und Sleebo (42–43)'
+    fr: '7 · Le terrain d''entraînement de Rog''mar et Sleebo (42–43)'
     _flow: false
   steps:
   - id: rg091
@@ -536,161 +641,194 @@ sections:
     en: '**Preventative Measures**: 12 Rog''mar Trainees on the drill grounds north of the fort @(59.9,36.5)'
     it: '**Preventative Measures**: 12 Rog''mar Trainee nei campi di addestramento a nord del forte @(59.9,36.5)'
     de: '**Preventative Measures**: 12 Rog''mar Trainees auf dem Drillplatz nördlich des Forts @(59.9,36.5)'
+    fr: '**Preventative Measures** : 12 Rog''mar Trainees sur le terrain d''exercice au nord du fort @(59.9,36.5)'
   - id: rg092
     k: D
     en: '**Rog''mar Supplies**: 8 Rog''mar Supply Crates around the drill grounds @(60.0,36.5)'
     it: '**Rog''mar Supplies**: 8 Rog''mar Supply Crate intorno ai campi di addestramento @(60.0,36.5)'
     de: '**Rog''mar Supplies**: 8 Rog''mar Supply Crates rund um den Drillplatz @(60.0,36.5)'
+    fr: '**Rog''mar Supplies** : 8 Rog''mar Supply Crates autour du terrain d''exercice @(60.0,36.5)'
   - k: N
     en: 'Rog''mar Grunts (55) guard the fort''s north wall, around 59–61, 39–41: take the crates and trainees further north.'
     it: 'I Rog''mar Grunt (55) fanno la guardia al muro nord del forte, intorno a 59–61, 39–41: prendi casse e reclute più a nord.'
     de: 'Rog''mar Grunts (55) bewachen die Nordmauer des Forts, um 59–61, 39–41: Nimm die Kisten und Trainees weiter nördlich.'
+    fr: 'Des Rog''mar Grunts (55) gardent le mur nord du fort, vers 59–61, 39–41 : prends les caisses et les trainees plus au nord.'
   - id: rg093
     k: D
     en: '**WANTED: Blademaster Kaijo**: the Blademaster''s Banner from Blademaster Kaijo, with your group, on the training grounds @(58.3,38.8)'
     it: '**WANTED: Blademaster Kaijo**: il Blademaster''s Banner da Blademaster Kaijo, con il gruppo, nei campi di addestramento @(58.3,38.8)'
     de: '**WANTED: Blademaster Kaijo**: das Blademaster''s Banner von Blademaster Kaijo, mit deiner Gruppe, auf dem Übungsplatz @(58.3,38.8)'
+    fr: '**WANTED: Blademaster Kaijo** : la Blademaster''s Banner sur Blademaster Kaijo, avec ton groupe, au terrain d''entraînement @(58.3,38.8)'
   - id: rg094
     k: A
     en: '**Gaseous Gold** from Sleebo Fizzlespout, at his workshop on the hill south-east of Rog''mar @(68.2,48.6). Let Komuk and the Bolder''ok ogres (Horde elites) pass before you cross the road east of the fort.'
     it: '**Gaseous Gold** da Sleebo Fizzlespout, al suo laboratorio sulla collina a sud-est di Rog''mar @(68.2,48.6). Lascia passare Komuk e gli ogre di Bolder''ok (elite Horde) prima di attraversare la strada a est del forte.'
     de: '**Gaseous Gold** von Sleebo Fizzlespout, in seiner Werkstatt auf dem Hügel südöstlich von Rog''mar @(68.2,48.6). Lass Komuk und die Oger von Bolder''ok (Horde-Elites) vorbei, bevor du die Straße östlich des Forts überquerst.'
+    fr: '**Gaseous Gold** auprès de Sleebo Fizzlespout, à son atelier sur la colline au sud-est de Rog''mar @(68.2,48.6). Laisse passer Komuk et les ogres de Bolder''ok (élites de la Horde) avant de traverser la route à l''est du fort.'
   - id: rg095
     k: D
     en: '**Song of the Strider**: an Intact Tallstrider Beak from the Roving Tallstriders in the meadows south-west of the workshop @(63.7,58.0)'
     it: '**Song of the Strider**: un Intact Tallstrider Beak dai Roving Tallstrider nei prati a sud-ovest del laboratorio @(63.7,58.0)'
     de: '**Song of the Strider**: ein Intact Tallstrider Beak von den Roving Tallstriders auf den Wiesen südwestlich der Werkstatt @(63.7,58.0)'
+    fr: '**Song of the Strider** : un Intact Tallstrider Beak sur les Roving Tallstriders dans les prairies au sud-ouest de l''atelier @(63.7,58.0)'
   - id: rg096
     k: D
     en: '**Gaseous Gold**: fill 8 Marsh Gas Vials at the vents in the marsh further south-west @(62.1,58.7)'
     it: '**Gaseous Gold**: riempi 8 Marsh Gas Vial agli sfiati della palude, più a sud-ovest @(62.1,58.7)'
     de: '**Gaseous Gold**: Füll 8 Marsh Gas Vials an den Schlöten im Sumpf weiter südwestlich @(62.1,58.7)'
+    fr: '**Gaseous Gold** : remplis 8 Marsh Gas Vials aux évents du marais plus au sud-ouest @(62.1,58.7)'
   - id: rg097
     k: T
     en: '**Song of the Strider**, **Preventative Measures** and **Rog''mar Supplies**, to Watcher Cornelius, just south-west of the marsh'
     it: '**Song of the Strider**, **Preventative Measures** e **Rog''mar Supplies**, a Watcher Cornelius, appena a sud-ovest della palude'
     de: '**Song of the Strider**, **Preventative Measures** und **Rog''mar Supplies** bei Watcher Cornelius abgeben, gleich südwestlich des Sumpfs'
+    fr: '**Song of the Strider**, **Preventative Measures** et **Rog''mar Supplies**, à Watcher Cornelius, juste au sud-ouest du marais'
   - id: rg098
     k: A
     en: '**The Rog''mar Situation** from Watcher Cornelius. Keep it for Demar Brant.'
     it: '**The Rog''mar Situation** da Watcher Cornelius. Tienila per Demar Brant.'
     de: '**The Rog''mar Situation** von Watcher Cornelius. Heb sie für Demar Brant auf.'
+    fr: '**The Rog''mar Situation** auprès de Watcher Cornelius. Garde-la pour Demar Brant.'
   - id: rg099
     k: T
     en: '**The Rog''mar Situation** and **Saving Sunnyglade**, to Demar Brant in Farholde Keep'
     it: '**The Rog''mar Situation** e **Saving Sunnyglade**, a Demar Brant a Farholde Keep'
     de: '**The Rog''mar Situation** und **Saving Sunnyglade** bei Demar Brant in Farholde Keep abgeben'
+    fr: '**The Rog''mar Situation** et **Saving Sunnyglade**, à Demar Brant à Farholde Keep'
   - id: rg100
     k: T
     en: '**Curious Trinkets** and **Scraps of Knowledge**, to Ashe Amberhall'
     it: '**Curious Trinkets** e **Scraps of Knowledge**, ad Ashe Amberhall'
     de: '**Curious Trinkets** und **Scraps of Knowledge** bei Ashe Amberhall abgeben'
+    fr: '**Curious Trinkets** et **Scraps of Knowledge**, à Ashe Amberhall'
   - id: rg101
     k: A
     en: '**A Small Favor** from Ashe Amberhall. It''s for the Western Front, in the next chapter.'
     it: '**A Small Favor** da Ashe Amberhall. È per il Western Front, nel prossimo capitolo.'
     de: '**A Small Favor** von Ashe Amberhall. Sie ist für die Western Front, im nächsten Kapitel.'
+    fr: '**A Small Favor** auprès d''Ashe Amberhall. Elle est pour le Western Front, au chapitre suivant.'
   - id: rg102
     k: T
     en: '**An Unsettling Discovery** to Ashe Amberhall, if you did Cut Off the Heads'
     it: '**An Unsettling Discovery** ad Ashe Amberhall, se hai fatto Cut Off the Heads'
     de: '**An Unsettling Discovery** bei Ashe Amberhall abgeben, wenn du Cut Off the Heads gemacht hast'
+    fr: '**An Unsettling Discovery** à Ashe Amberhall, si tu as fait Cut Off the Heads'
   - id: rg103
     k: T
     en: '**Field Marshal''s Log** to Demar Brant, if it dropped'
     it: '**Field Marshal''s Log** a Demar Brant, se l''hai trovato'
     de: '**Field Marshal''s Log** bei Demar Brant abgeben, wenn es gedroppt ist'
+    fr: '**Field Marshal''s Log** à Demar Brant, s''il est tombé'
   - id: rg104
     k: A
     en: '**Saving Marshal Ryan** from Demar Brant, if you handed in the log'
     it: '**Saving Marshal Ryan** da Demar Brant, se gli hai consegnato il registro'
     de: '**Saving Marshal Ryan** von Demar Brant, wenn du das Log abgegeben hast'
+    fr: '**Saving Marshal Ryan** auprès de Demar Brant, si tu as rendu le log'
   - id: rg105
     k: A
     en: '**Out in the Field** and **The Western Front** from Demar Brant. Keep them for the next chapter.'
     it: '**Out in the Field** e **The Western Front** da Demar Brant. Tienile per il prossimo capitolo.'
     de: '**Out in the Field** und **The Western Front** von Demar Brant. Heb sie für das nächste Kapitel auf.'
+    fr: '**Out in the Field** et **The Western Front** auprès de Demar Brant. Garde-les pour le chapitre suivant.'
   - id: rg106
     k: A
     en: '**Wound Dressings** from Brother Lowley, by the barracks @(65.6,79.0). He wants 20 Mageweave Cloth: hand it in when you have it.'
     it: '**Wound Dressings** da Brother Lowley, vicino alle caserme @(65.6,79.0). Vuole 20 Mageweave Cloth: consegnala quando le hai.'
     de: '**Wound Dressings** von Brother Lowley, bei der Kaserne @(65.6,79.0). Er will 20 Mageweave Cloth: Gib es ab, wenn du es hast.'
+    fr: '**Wound Dressings** auprès de Brother Lowley, près des casernes @(65.6,79.0). Il veut 20 Mageweave Cloth : rends-les quand tu les as.'
   - id: rg107
     k: T
     en: '**WANTED: Blademaster Kaijo** to Ember Bladewhisper, if you got the banner'
     it: '**WANTED: Blademaster Kaijo** a Ember Bladewhisper, se hai lo stendardo'
     de: '**WANTED: Blademaster Kaijo** bei Ember Bladewhisper abgeben, wenn du das Banner hast'
+    fr: '**WANTED: Blademaster Kaijo** à Ember Bladewhisper, si tu as la bannière'
   - id: rg108
     k: T
     en: '**WANTED: Ghostmaw** to Wheatley, south of the inn @(63.5,85.1), if you got the fang'
     it: '**WANTED: Ghostmaw** a Wheatley, a sud della inn @(63.5,85.1), se hai la zanna'
     de: '**WANTED: Ghostmaw** bei Wheatley abgeben, südlich des Gasthauses @(63.5,85.1), wenn du den Fang hast'
+    fr: '**WANTED: Ghostmaw** à Wheatley, au sud de l''auberge @(63.5,85.1), si tu as le croc'
   - id: rg109
     k: A
     en: '**Apple of My Eye** from Tessa Dawnbright, west of the inn by the orchard @(63.9,82.2)'
     it: '**Apple of My Eye** da Tessa Dawnbright, a ovest della inn vicino al frutteto @(63.9,82.2)'
     de: '**Apple of My Eye** von Tessa Dawnbright, westlich des Gasthauses am Obstgarten @(63.9,82.2)'
+    fr: '**Apple of My Eye** auprès de Tessa Dawnbright, à l''ouest de l''auberge près du verger @(63.9,82.2)'
   - id: rg110
     k: D
     en: '**Apple of My Eye**: 6 Fresh Apples from the trees around the orchard @(63.0,83.8)'
     it: '**Apple of My Eye**: 6 Fresh Apple dagli alberi intorno al frutteto @(63.0,83.8)'
     de: '**Apple of My Eye**: 6 Fresh Apples von den Bäumen im Obstgarten @(63.0,83.8)'
+    fr: '**Apple of My Eye** : 6 Fresh Apples sur les arbres autour du verger @(63.0,83.8)'
   - id: rg111
     k: T
     en: '**Apple of My Eye** to Tessa Dawnbright'
     it: '**Apple of My Eye** a Tessa Dawnbright'
     de: '**Apple of My Eye** bei Tessa Dawnbright abgeben'
+    fr: '**Apple of My Eye** à Tessa Dawnbright'
   - id: rg112
     k: A
     en: '**Fit for a Princess** from Tessa Dawnbright'
     it: '**Fit for a Princess** da Tessa Dawnbright'
     de: '**Fit for a Princess** von Tessa Dawnbright'
+    fr: '**Fit for a Princess** auprès de Tessa Dawnbright'
   - id: rg113
     k: D
     en: '**Fit for a Princess**: 3 Coyote Pelts from the Plains Coyotes west and south-west of the keep, towards Wheeler''s Grange @(54.6,84.0)'
     it: '**Fit for a Princess**: 3 Coyote Pelt dai Plains Coyote a ovest e a sud-ovest della fortezza, verso Wheeler''s Grange @(54.6,84.0)'
     de: '**Fit for a Princess**: 3 Coyote Pelts von den Plains Coyotes westlich und südwestlich der Festung, Richtung Wheeler''s Grange @(54.6,84.0)'
+    fr: '**Fit for a Princess** : 3 Coyote Pelts sur les Plains Coyotes à l''ouest et au sud-ouest du fort, vers Wheeler''s Grange @(54.6,84.0)'
   - id: rg114
     k: T
     en: '**Fit for a Princess** to Tessa Dawnbright'
     it: '**Fit for a Princess** a Tessa Dawnbright'
     de: '**Fit for a Princess** bei Tessa Dawnbright abgeben'
+    fr: '**Fit for a Princess** à Tessa Dawnbright'
   - id: rg115
     k: A
     en: '**Stepped Out** from Tessa Dawnbright. Keep it for Gray Dawnbright in Powderfuse Port.'
     it: '**Stepped Out** da Tessa Dawnbright. Tienila per Gray Dawnbright a Powderfuse Port.'
     de: '**Stepped Out** von Tessa Dawnbright. Heb sie für Gray Dawnbright in Powderfuse Port auf.'
+    fr: '**Stepped Out** auprès de Tessa Dawnbright. Garde-la pour Gray Dawnbright à Powderfuse Port.'
   - id: rg116
     k: A
     en: '**King of the Wild Plains** from Watcher Cornelius at Terral''s Watch, with your group: Ombassa is an elite lion (41)'
     it: '**King of the Wild Plains** da Watcher Cornelius a Terral''s Watch, con il gruppo: Ombassa è un leone elite (41)'
     de: '**King of the Wild Plains** von Watcher Cornelius in Terral''s Watch, mit deiner Gruppe: Ombassa ist ein Elite-Löwe (41)'
+    fr: '**King of the Wild Plains** auprès de Watcher Cornelius à Terral''s Watch, avec ton groupe : Ombassa est un lion élite (41)'
   - id: rg117
     k: D
     en: '**King of the Wild Plains**: Ombassa''s Hide, with your group, on the plains north of Terral''s Watch @(59.5,53.8)'
     it: '**King of the Wild Plains**: Ombassa''s Hide, con il gruppo, nelle pianure a nord di Terral''s Watch @(59.5,53.8)'
     de: '**King of the Wild Plains**: Ombassa''s Hide, mit deiner Gruppe, auf den Ebenen nördlich von Terral''s Watch @(59.5,53.8)'
+    fr: '**King of the Wild Plains** : la Ombassa''s Hide, avec ton groupe, dans les plaines au nord de Terral''s Watch @(59.5,53.8)'
   - id: rg118
     k: T
     en: '**Gaseous Gold** to Sleebo Fizzlespout, at his workshop'
     it: '**Gaseous Gold** a Sleebo Fizzlespout, al suo laboratorio'
     de: '**Gaseous Gold** bei Sleebo Fizzlespout abgeben, in seiner Werkstatt'
+    fr: '**Gaseous Gold** à Sleebo Fizzlespout, à son atelier'
   - id: rg119
     k: A
     en: '**Rock ''em and Sock ''em** from Sleebo Fizzlespout'
     it: '**Rock ''em and Sock ''em** da Sleebo Fizzlespout'
     de: '**Rock ''em and Sock ''em** von Sleebo Fizzlespout'
+    fr: '**Rock ''em and Sock ''em** auprès de Sleebo Fizzlespout'
   - id: rg120
     k: D
     en: '**Rock ''em and Sock ''em**: beat his G45-B4G in the stress test beside the workshop @(68.2,48.6)'
     it: '**Rock ''em and Sock ''em**: batti il suo G45-B4G nella prova accanto al laboratorio @(68.2,48.6)'
     de: '**Rock ''em and Sock ''em**: Besiege seinen G45-B4G im Belastungstest neben der Werkstatt @(68.2,48.6)'
+    fr: '**Rock ''em and Sock ''em** : bats son G45-B4G au test de résistance à côté de l''atelier @(68.2,48.6)'
   - id: rg121
     k: T
     en: '**Rock ''em and Sock ''em** to Sleebo Fizzlespout'
     it: '**Rock ''em and Sock ''em** a Sleebo Fizzlespout'
     de: '**Rock ''em and Sock ''em** bei Sleebo Fizzlespout abgeben'
+    fr: '**Rock ''em and Sock ''em** à Sleebo Fizzlespout'
   - k: N
     en: 'Next: Powderfuse Port, down the road east (chapter *The Riverglades II*).'
     it: 'Prossima tappa: Powderfuse Port, lungo la strada verso est (capitolo *The Riverglades II*).'
     de: 'Weiter: Powderfuse Port, die Straße östlich hinunter (Kapitel *The Riverglades II*).'
+    fr: 'Ensuite : Powderfuse Port, plus loin sur la route vers l''est (chapitre *The Riverglades II*).'

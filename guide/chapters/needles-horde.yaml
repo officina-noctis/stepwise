@@ -6,42 +6,49 @@ zone: Thousand Needles
 levels: 29–30
 provisional: true
 sections:
-- title: {en: 1 · Camp Taurajo and the Great Lift (29), it: 1 · Camp Taurajo e il Great Lift (29), de: '1 · Camp Taurajo und der Great Lift (29)'}
+- title: {en: 1 · Camp Taurajo and the Great Lift (29), it: 1 · Camp Taurajo e il Great Lift (29), de: '1 · Camp Taurajo und der Great Lift (29)', fr: '1 · Camp Taurajo et la Great Lift (29)'}
   steps:
   - id: nd001
     k: G
     en: 'fly to Camp Taurajo from Andruk @(12.2,33.8|Ashenvale)'
     it: 'vola a Camp Taurajo da Andruk @(12.2,33.8|Ashenvale)'
     de: 'flieg mit Andruk nach Camp Taurajo @(12.2,33.8|Ashenvale)'
+    fr: 'vole jusqu''à Camp Taurajo auprès d''Andruk @(12.2,33.8|Ashenvale)'
   - id: nd002
     k: A
     en: '**A New Ore Sample** from Tatternack Steelforge: the ore is in Thousand Needles @(45.1,57.7|The Barrens)'
     it: '**A New Ore Sample** da Tatternack Steelforge: il minerale è a Thousand Needles @(45.1,57.7|The Barrens)'
     de: '**A New Ore Sample** von Tatternack Steelforge: Das Erz ist in Thousand Needles @(45.1,57.7|The Barrens)'
+    fr: '**A New Ore Sample** auprès de Tatternack Steelforge : le minerai est à Thousand Needles @(45.1,57.7|The Barrens)'
   - id: nd003
     k: G
     en: 'south along the Gold Road to the Great Lift, at the edge of Thousand Needles @(31.9,21.7)'
     it: 'a sud lungo la Gold Road fino al Great Lift, al confine di Thousand Needles @(31.9,21.7)'
     de: 'südlich die Gold Road entlang zum Great Lift, am Rand von Thousand Needles @(31.9,21.7)'
+    fr: 'va vers le sud par la Gold Road jusqu''à la Great Lift, au bord de Thousand Needles @(31.9,21.7)'
   - id: nd004
     k: T
     en: '**Calling in the Reserves** to Grish Longrunner, by the lift @(31.9,21.7)'
     it: '**Calling in the Reserves** a Grish Longrunner, vicino all''ascensore @(31.9,21.7)'
     de: '**Calling in the Reserves** bei Grish Longrunner abgeben, am Lift @(31.9,21.7)'
+    fr: '**Calling in the Reserves** à Grish Longrunner, près de l''ascenseur @(31.9,21.7)'
   - id: nd005
     k: A
     en: '**Message to Freewind Post** from Brave Moonhorn @(32.2,22.2)'
     it: '**Message to Freewind Post** da Brave Moonhorn @(32.2,22.2)'
     de: '**Message to Freewind Post** von Brave Moonhorn @(32.2,22.2)'
+    fr: '**Message to Freewind Post** auprès de Brave Moonhorn @(32.2,22.2)'
   - id: nd006
     k: G
     en: 'ride the Great Lift down, then south-east along the road to Freewind Post, and up its lift onto the mesa @(45.7,50.7)'
     it: 'scendi con il Great Lift, poi a sud-est lungo la strada fino a Freewind Post, e sali con il suo ascensore sull''altopiano @(45.7,50.7)'
     de: 'fahr den Great Lift hinunter, dann südöstlich die Straße entlang nach Freewind Post und mit seinem Lift hoch auf die Mesa @(45.7,50.7)'
+    fr: 'descends par la Great Lift, puis va vers le sud-est par la route jusqu''à Freewind Post, et monte son ascenseur sur la mesa @(45.7,50.7)'
   - k: N
     en: 'Step on and off the lifts only while the platform is stopped: a fall from them kills.'
     it: 'Sali e scendi dagli ascensori solo quando la piattaforma è ferma: cadere uccide.'
     de: 'Steig nur auf die Lifte und von ihnen ab, wenn die Plattform steht: Ein Sturz von ihnen ist tödlich.'
+    fr: 'Monte et descends des ascenseurs seulement quand la plateforme est arrêtée : une chute en meurt.'
 - title: 2 · Freewind Post (29)
   steps:
   - id: nd007
@@ -49,205 +56,246 @@ sections:
     en: 'learn the Freewind Post flight path from Nyse @(45.1,49.1)'
     it: 'impara il flight path di Freewind Post da Nyse @(45.1,49.1)'
     de: 'lern den Flugpunkt Freewind Post bei Nyse @(45.1,49.1)'
+    fr: 'apprends le point de vol de Freewind Post auprès de Nyse @(45.1,49.1)'
   - id: nd008
     k: H
     en: 'set your hearthstone with Innkeeper Abeqwa @(46.1,51.5)'
     it: 'imposta l''hearthstone da Innkeeper Abeqwa @(46.1,51.5)'
     de: 'setz deinen Ruhestein bei Innkeeper Abeqwa @(46.1,51.5)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Abeqwa @(46.1,51.5)'
   - id: nd009
     k: T
     en: '**Message to Freewind Post** to Cliffwatcher Longhorn @(45.7,50.7)'
     it: '**Message to Freewind Post** a Cliffwatcher Longhorn @(45.7,50.7)'
     de: '**Message to Freewind Post** bei Cliffwatcher Longhorn abgeben @(45.7,50.7)'
+    fr: '**Message to Freewind Post** à Cliffwatcher Longhorn @(45.7,50.7)'
   - id: nd010
     k: A
     en: '**Pacify the Centaur** from Cliffwatcher Longhorn'
     it: '**Pacify the Centaur** da Cliffwatcher Longhorn'
     de: '**Pacify the Centaur** von Cliffwatcher Longhorn'
+    fr: '**Pacify the Centaur** auprès de Cliffwatcher Longhorn'
   - id: nd011
     k: A
     en: '**WANTED: Arnak Grimtotem** from the Wanted poster beside him @(46.0,50.9)'
     it: '**WANTED: Arnak Grimtotem** dal manifesto Wanted accanto a lui @(46.0,50.9)'
     de: '**WANTED: Arnak Grimtotem** vom Wanted-Aushang neben ihm @(46.0,50.9)'
+    fr: '**WANTED: Arnak Grimtotem** sur l''affiche Wanted à côté de lui @(46.0,50.9)'
   - id: nd012
     k: A
     en: '**Stolen Freewind Supplies** and **Stop the Screeching** from Jandia @(46.2,51.5)'
     it: '**Stolen Freewind Supplies** e **Stop the Screeching** da Jandia @(46.2,51.5)'
     de: '**Stolen Freewind Supplies** und **Stop the Screeching** von Jandia @(46.2,51.5)'
+    fr: '**Stolen Freewind Supplies** et **Stop the Screeching** auprès de Jandia @(46.2,51.5)'
   - id: nd013
     k: A
     en: '**Alien Egg** from Hagar Lightninghoof @(44.6,50.3)'
     it: '**Alien Egg** da Hagar Lightninghoof @(44.6,50.3)'
     de: '**Alien Egg** von Hagar Lightninghoof @(44.6,50.3)'
+    fr: '**Alien Egg** auprès de Hagar Lightninghoof @(44.6,50.3)'
   - id: nd014
     k: A
     en: '**Wind Rider** from Elu @(44.9,48.9)'
     it: '**Wind Rider** da Elu @(44.9,48.9)'
     de: '**Wind Rider** von Elu @(44.9,48.9)'
-- title: {en: 3 · Splithoof Crag, Dorn and the east (29), it: '3 · Splithoof Crag, Dorn e l''est (29)', de: '3 · Splithoof Crag'}
+    fr: '**Wind Rider** auprès d''Elu @(44.9,48.9)'
+- title: {en: 3 · Splithoof Crag, Dorn and the east (29), it: '3 · Splithoof Crag, Dorn e l''est (29)', de: '3 · Splithoof Crag', fr: '3 · Splithoof Crag'}
   steps:
   - id: nd015
     k: G
     en: 'down the lift on the north-east side of the mesa'
     it: 'scendi con l''ascensore sul lato nord-est dell''altopiano'
     de: 'den Lift an der Nordostseite der Mesa hinunter'
+    fr: 'descends par l''ascenseur du côté nord-est de la mesa'
   - id: nd016
     k: D
     en: '**Pacify the Centaur**: 12 Galak Scouts, 10 Galak Wranglers and 6 Galak Windchasers, around Splithoof Crag north of Freewind @(43.5,39.1)'
     it: '**Pacify the Centaur**: 12 Galak Scout, 10 Galak Wrangler e 6 Galak Windchaser, attorno a Splithoof Crag a nord di Freewind @(43.5,39.1)'
     de: '**Pacify the Centaur**: 12 Galak Scouts, 10 Galak Wranglers und 6 Galak Windchasers, rund um Splithoof Crag nördlich von Freewind @(43.5,39.1)'
+    fr: '**Pacify the Centaur** : 12 Galak Scouts, 10 Galak Wranglers et 6 Galak Windchasers, autour de Splithoof Crag au nord de Freewind @(43.5,39.1)'
   - k: N
     en: 'The Galak Messenger walks a round from Splithoof Crag @(39.4,33.1): his note starts Assassination Plot. Kill him if you meet him.'
     it: 'Il Galak Messenger fa un giro partendo da Splithoof Crag @(39.4,33.1): il suo biglietto inizia Assassination Plot. Uccidilo se lo incontri.'
     de: 'Der Galak Messenger läuft eine Runde von Splithoof Crag aus @(39.4,33.1): Seine Notiz startet Assassination Plot. Töte ihn, wenn du ihn triffst.'
+    fr: 'Le Galak Messenger fait une ronde depuis Splithoof Crag @(39.4,33.1) : sa note lance Assassination Plot. Tue-le si tu le croises.'
   - id: nd017
     k: A
     en: '**Test of Faith** from Dorn Plainstalker, in a small cave up the ramp @(54.0,41.5)'
     it: '**Test of Faith** da Dorn Plainstalker, in una piccola grotta in cima alla rampa @(54.0,41.5)'
     de: '**Test of Faith** von Dorn Plainstalker, in einer kleinen Höhle die Rampe hoch @(54.0,41.5)'
+    fr: '**Test of Faith** auprès de Dorn Plainstalker, dans une petite grotte en haut de la rampe @(54.0,41.5)'
   - id: nd018
     k: D
     en: '**Test of Faith**: talk to Dorn to go up to the planks, then leap from their very end'
     it: '**Test of Faith**: parla con Dorn per salire sulle assi, poi salta dalla loro estremità'
     de: '**Test of Faith**: Sprich mit Dorn, um zu den Planken hinaufzugehen, und spring dann ganz vom Ende'
+    fr: '**Test of Faith** : parle à Dorn pour monter sur les planches, puis saute tout au bout'
   - k: N
     en: 'Jump only from the very tip of the planks, with the quest in your log: the fall becomes a teleport back.'
     it: 'Salta solo dalla punta estrema delle assi, con la quest nel log: la caduta diventa un teletrasporto indietro.'
     de: 'Spring nur von der äußersten Spitze der Planken, mit der Quest im Log: Der Sturz wird zu einem Teleport zurück.'
+    fr: 'Saute seulement depuis l''extrême bout des planches, avec la quête dans ton journal : la chute devient une téléportation de retour.'
   - id: nd019
     k: T
     en: '**Test of Faith** to Dorn Plainstalker @(54.0,41.5)'
     it: '**Test of Faith** a Dorn Plainstalker @(54.0,41.5)'
     de: '**Test of Faith** bei Dorn Plainstalker abgeben @(54.0,41.5)'
+    fr: '**Test of Faith** à Dorn Plainstalker @(54.0,41.5)'
   - id: nd020
     k: S
     en: '**Test of Endurance** from Dorn: Grenka Bloodscreech is level 31 and comes with harpy packs that stun and silence. Take it only with a group of three.'
     it: '**Test of Endurance** da Dorn: Grenka Bloodscreech è di livello 31 e arriva con gruppi di arpie che stordiscono e silenziano. Prendila solo in un gruppo di tre.'
     de: '**Test of Endurance** von Dorn: Grenka Bloodscreech ist Level 31 und kommt mit Harpyien-Rudeln, die betäuben und zum Schweigen bringen. Nimm sie nur mit einer Gruppe aus drei an.'
+    fr: '**Test of Endurance** auprès de Dorn : Grenka Bloodscreech est niveau 31 et vient avec des groupes de harpies qui étourdissent et réduisent au silence. Ne la prends qu''avec un groupe de trois.'
   - id: nd021
     k: D
     en: '**Alien Egg**: the Alien Egg, at one of its three spots south of Dorn @(56.4,50.4)'
     it: '**Alien Egg**: l''Alien Egg, in uno dei suoi tre punti a sud di Dorn @(56.4,50.4)'
     de: '**Alien Egg**: das Alien Egg, an einem seiner drei Orte südlich von Dorn @(56.4,50.4)'
+    fr: '**Alien Egg** : l''Alien Egg, à l''un de ses trois emplacements au sud de Dorn @(56.4,50.4)'
   - id: nd022
     k: D
     en: '**A New Ore Sample**: an Unrefined Ore Sample from Gibblesnik or the Gravelsnout kobolds @(55.6,50.5)'
     it: '**A New Ore Sample**: un Unrefined Ore Sample da Gibblesnik o dai kobold Gravelsnout @(55.6,50.5)'
     de: '**A New Ore Sample**: ein Unrefined Ore Sample von Gibblesnik oder den Gravelsnout-Kobolden @(55.6,50.5)'
+    fr: '**A New Ore Sample** : un Unrefined Ore Sample sur Gibblesnik ou les kobolds Gravelsnout @(55.6,50.5)'
   - k: N
     en: 'Stormheart, a level 30 elite, walks a long round here: watch for him.'
     it: 'Stormheart, un elite di livello 30, fa un lungo giro qui: tienilo d''occhio.'
     de: 'Stormheart, ein Elite auf Level 30, läuft hier eine lange Runde: Achte auf ihn.'
+    fr: 'Stormheart, un élite de niveau 30, fait une longue ronde ici : fais attention.'
   - id: nd023
     k: G
     en: 'back up the lift to Freewind Post @(45.7,50.7)'
     it: 'risali con l''ascensore a Freewind Post @(45.7,50.7)'
     de: 'den Lift hoch zurück nach Freewind Post @(45.7,50.7)'
+    fr: 'remonte par l''ascenseur jusqu''à Freewind Post @(45.7,50.7)'
   - id: nd024
     k: T
     en: '**Pacify the Centaur** to Cliffwatcher Longhorn @(45.7,50.7)'
     it: '**Pacify the Centaur** a Cliffwatcher Longhorn @(45.7,50.7)'
     de: '**Pacify the Centaur** bei Cliffwatcher Longhorn abgeben @(45.7,50.7)'
+    fr: '**Pacify the Centaur** à Cliffwatcher Longhorn @(45.7,50.7)'
   - id: nd025
     k: A
     en: '**Grimtotem Spying** from Cliffwatcher Longhorn'
     it: '**Grimtotem Spying** da Cliffwatcher Longhorn'
     de: '**Grimtotem Spying** von Cliffwatcher Longhorn'
+    fr: '**Grimtotem Spying** auprès de Cliffwatcher Longhorn'
   - id: nd026
     k: T
     en: '**Alien Egg** to Hagar Lightninghoof @(44.6,50.3)'
     it: '**Alien Egg** a Hagar Lightninghoof @(44.6,50.3)'
     de: '**Alien Egg** bei Hagar Lightninghoof abgeben @(44.6,50.3)'
+    fr: '**Alien Egg** à Hagar Lightninghoof @(44.6,50.3)'
   - id: nd027
     k: A
     en: '**Serpent Wild** from Hagar Lightninghoof: Motega is at Whitereach Post'
     it: '**Serpent Wild** da Hagar Lightninghoof: Motega è a Whitereach Post'
     de: '**Serpent Wild** von Hagar Lightninghoof: Motega ist am Whitereach Post'
-- title: {en: 4 · Roguefeather Den, Highperch and Whitereach Post (29–30), it: 4 · Roguefeather Den, Highperch e Whitereach Post (29–30), de: '4 · Roguefeather Den'}
+    fr: '**Serpent Wild** auprès de Hagar Lightninghoof : Motega est à Whitereach Post'
+- title: {en: 4 · Roguefeather Den, Highperch and Whitereach Post (29–30), it: 4 · Roguefeather Den, Highperch e Whitereach Post (29–30), de: '4 · Roguefeather Den', fr: '4 · Roguefeather Den'}
   steps:
   - id: nd028
     k: G
     en: 'down the lift and west to Roguefeather Den @(27.2,51.0)'
     it: 'scendi con l''ascensore e vai a ovest fino a Roguefeather Den @(27.2,51.0)'
     de: 'den Lift hinunter und westlich zur Roguefeather Den @(27.2,51.0)'
+    fr: 'descends par l''ascenseur et va vers l''ouest jusqu''à Roguefeather Den @(27.2,51.0)'
   - id: nd029
     k: D
     en: '**Stop the Screeching**: 5 Screeching Harpies, 5 Screeching Roguefeathers and 5 Screeching Windcallers @(27.2,51.0)'
     it: '**Stop the Screeching**: 5 Screeching Harpy, 5 Screeching Roguefeather e 5 Screeching Windcaller @(27.2,51.0)'
     de: '**Stop the Screeching**: 5 Screeching Harpies, 5 Screeching Roguefeathers und 5 Screeching Windcallers @(27.2,51.0)'
+    fr: '**Stop the Screeching** : 5 Screeching Harpies, 5 Screeching Roguefeathers et 5 Screeching Windcallers @(27.2,51.0)'
   - id: nd030
     k: D
     en: '**Stolen Freewind Supplies**: 8 Stolen Freewind Supplies from the floor of the den @(26.9,52.8)'
     it: '**Stolen Freewind Supplies**: 8 Stolen Freewind Supplies dal pavimento della tana @(26.9,52.8)'
     de: '**Stolen Freewind Supplies**: 8 Stolen Freewind Supplies vom Boden der Den @(26.9,52.8)'
+    fr: '**Stolen Freewind Supplies** : 8 Stolen Freewind Supplies sur le sol de l''antre @(26.9,52.8)'
   - k: N
     en: 'The Windcallers stun within 10 yards: pull one harpy at a time.'
     it: 'I Windcaller stordiscono entro 10 yard: tira un''arpia alla volta.'
     de: 'Die Windcallers betäuben im Umkreis von 10 Metern: Zieh jeweils eine Harpyie.'
+    fr: 'Les Windcallers étourdissent dans un rayon de 10 mètres : pull une harpie à la fois.'
   - id: nd031
     k: G
     en: 'north-west onto Highperch, through the gap in the canyon wall west of Whitereach Post @(17.9,40.6)'
     it: 'a nord-ovest su Highperch, attraverso il varco nella parete del canyon a ovest di Whitereach Post @(17.9,40.6)'
     de: 'nordwestlich auf die Highperch, durch die Lücke in der Canyonwand westlich vom Whitereach Post @(17.9,40.6)'
+    fr: 'va vers le nord-ouest sur Highperch, par la brèche dans la paroi du canyon à l''ouest de Whitereach Post @(17.9,40.6)'
   - k: N
     en: 'Rok''Alim the Pounder, a level 30 elite, and Achellios the Banished, a level 31 rare with hounds, roam the canyon.'
     it: 'Rok''Alim the Pounder, un elite di livello 30, e Achellios the Banished, un raro di livello 31 con i suoi segugi, girano nel canyon.'
     de: 'Rok''Alim the Pounder, ein Elite auf Level 30, und Achellios the Banished, ein Seltener auf Level 31 mit Hunden, streifen durch den Canyon.'
+    fr: 'Rok''Alim the Pounder, un élite de niveau 30, et Achellios the Banished, un rare de niveau 31 avec des chiens, rôdent dans le canyon.'
   - id: nd032
     k: A
     en: '**Homeward Bound** from Pao''ka Swiftmountain @(17.9,40.6)'
     it: '**Homeward Bound** da Pao''ka Swiftmountain @(17.9,40.6)'
     de: '**Homeward Bound** von Pao''ka Swiftmountain @(17.9,40.6)'
+    fr: '**Homeward Bound** auprès de Pao''ka Swiftmountain @(17.9,40.6)'
   - id: nd033
     k: D
     en: '**Homeward Bound**: escort Pao''ka across Highperch @(15.2,32.7)'
     it: '**Homeward Bound**: scorta Pao''ka attraverso Highperch @(15.2,32.7)'
     de: '**Homeward Bound**: Eskortiere Pao''ka über die Highperch @(15.2,32.7)'
+    fr: '**Homeward Bound** : escorte Pao''ka à travers Highperch @(15.2,32.7)'
   - k: N
     en: 'Three Highperch Wyverns attack in the middle of Highperch: hit the easternmost one, and the other two vanish.'
     it: 'Tre Highperch Wyvern attaccano a metà di Highperch: colpisci quella più a est, e le altre due spariscono.'
     de: 'Drei Highperch Wyverns greifen mitten auf der Highperch an: Schlag die östlichste an, und die anderen beiden verschwinden.'
+    fr: 'Trois Highperch Wyverns attaquent au milieu de Highperch : frappe la plus à l''est, et les deux autres disparaissent.'
   - id: nd034
     k: D
     en: '**Wind Rider**: 10 Highperch Wyvern Eggs from the nests across the plateau @(12.0,37.0)'
     it: '**Wind Rider**: 10 Highperch Wyvern Egg dai nidi sull''altopiano @(12.0,37.0)'
     de: '**Wind Rider**: 10 Highperch Wyvern Eggs aus den Nestern über das Plateau verteilt @(12.0,37.0)'
+    fr: '**Wind Rider** : 10 Highperch Wyvern Eggs dans les nids sur tout le plateau @(12.0,37.0)'
   - id: nd035
     k: T
     en: '**Serpent Wild** and **Homeward Bound** to Motega Firemane, at Whitereach Post @(21.5,32.4)'
     it: '**Serpent Wild** e **Homeward Bound** a Motega Firemane, a Whitereach Post @(21.5,32.4)'
     de: '**Serpent Wild** und **Homeward Bound** bei Motega Firemane abgeben, am Whitereach Post @(21.5,32.4)'
+    fr: '**Serpent Wild** et **Homeward Bound** à Motega Firemane, à Whitereach Post @(21.5,32.4)'
   - id: nd036
     k: A
     race: [tauren]
     en: '**Sacred Fire** from Motega Firemane: it ends with Magatha in Thunder Bluff'
     it: '**Sacred Fire** da Motega Firemane: finisce da Magatha a Thunder Bluff'
     de: '**Sacred Fire** von Motega Firemane: Sie endet bei Magatha in Thunder Bluff'
+    fr: '**Sacred Fire** auprès de Motega Firemane : elle se termine avec Magatha à Thunder Bluff'
   - id: nd037
     k: S
     en: '**Hypercapacitor Gizmo** from Wizlo Bearingshiner: the Enraged Panther is a level 30 elite. Take it only with a friend.'
     it: '**Hypercapacitor Gizmo** da Wizlo Bearingshiner: l''Enraged Panther è un elite di livello 30. Prendila solo con un amico.'
     de: '**Hypercapacitor Gizmo** von Wizlo Bearingshiner: Der Enraged Panther ist ein Elite auf Level 30. Nimm sie nur mit einem Freund an.'
+    fr: '**Hypercapacitor Gizmo** auprès de Wizlo Bearingshiner : l''Enraged Panther est un élite de niveau 30. Ne la prends qu''avec un ami.'
   - id: nd038
     k: T
     en: '**Assassination Plot** to Kanati Greycloud, if you have the note @(21.2,32.1)'
     it: '**Assassination Plot** a Kanati Greycloud, se hai il biglietto @(21.2,32.1)'
     de: '**Assassination Plot** bei Kanati Greycloud abgeben, wenn du die Notiz hast @(21.2,32.1)'
+    fr: '**Assassination Plot** à Kanati Greycloud, si tu as la note @(21.2,32.1)'
   - id: nd039
     k: A
     en: '**Protect Kanati Greycloud** from Kanati, if you handed in the note: three Galak Assassins come at once'
     it: '**Protect Kanati Greycloud** da Kanati, se hai consegnato il biglietto: tre Galak Assassin arrivano subito'
     de: '**Protect Kanati Greycloud** von Kanati, wenn du die Notiz abgegeben hast: Drei Galak Assassins kommen auf einmal'
+    fr: '**Protect Kanati Greycloud** auprès de Kanati, si tu as rendu la note : trois Galak Assassins arrivent d''un coup'
   - id: nd040
     k: D
     en: '**Protect Kanati Greycloud**: kill the three Galak Assassins, if you have the quest @(21.2,31.7)'
     it: '**Protect Kanati Greycloud**: uccidi i tre Galak Assassin, se hai la quest @(21.2,31.7)'
     de: '**Protect Kanati Greycloud**: Töte die drei Galak Assassins, wenn du die Quest hast @(21.2,31.7)'
+    fr: '**Protect Kanati Greycloud** : tue les trois Galak Assassins, si tu as la quête @(21.2,31.7)'
   - id: nd041
     k: T
     en: '**Protect Kanati Greycloud** to Kanati Greycloud, if you have it'
     it: '**Protect Kanati Greycloud** a Kanati Greycloud, se ce l''hai'
     de: '**Protect Kanati Greycloud** bei Kanati Greycloud abgeben, wenn du sie hast'
+    fr: '**Protect Kanati Greycloud** à Kanati Greycloud, si tu l''as'
 - title: 5 · Darkcloud Pinnacle (30)
   steps:
   - id: nd042
@@ -256,88 +304,105 @@ sections:
     en: '**Sacred Fire**: 10 Incendia Agave around the hot pools east of Whitereach, some under the water @(35.8,34.9)'
     it: '**Sacred Fire**: 10 Incendia Agave attorno alle pozze calde a est di Whitereach, alcune sott''acqua @(35.8,34.9)'
     de: '**Sacred Fire**: 10 Incendia Agave rund um die heißen Becken östlich von Whitereach, manche unter Wasser @(35.8,34.9)'
+    fr: '**Sacred Fire** : 10 Incendia Agave autour des sources chaudes à l''est de Whitereach, certaines sous l''eau @(35.8,34.9)'
   - k: N
     race: [tauren]
     en: 'The elementals by the pools stun and make you miss: pull one at a time.'
     it: 'Gli elementali vicino alle pozze stordiscono e ti fanno mancare i colpi: tirali uno alla volta.'
     de: 'Die Elementare an den Becken betäuben und lassen dich verfehlen: Zieh einen nach dem anderen.'
+    fr: 'Les élémentaires près des sources étourdissent et te font rater : pull-les un par un.'
   - id: nd043
     k: D
     en: '**Grimtotem Spying**: Secret Note #1, from the Document Chest on top of Darkcloud Pinnacle @(31.8,32.6)'
     it: '**Grimtotem Spying**: la Secret Note #1, dal Document Chest in cima a Darkcloud Pinnacle @(31.8,32.6)'
     de: '**Grimtotem Spying**: Secret Note #1, aus der Document Chest oben auf dem Darkcloud Pinnacle @(31.8,32.6)'
+    fr: '**Grimtotem Spying** : Secret Note #1, dans le Document Chest au sommet de Darkcloud Pinnacle @(31.8,32.6)'
   - id: nd044
     k: D
     en: '**Grimtotem Spying**: Secret Note #2, from the Document Chest in the big tent @(33.8,40.0)'
     it: '**Grimtotem Spying**: la Secret Note #2, dal Document Chest nella tenda grande @(33.8,40.0)'
     de: '**Grimtotem Spying**: Secret Note #2, aus der Document Chest im großen Zelt @(33.8,40.0)'
+    fr: '**Grimtotem Spying** : Secret Note #2, dans le Document Chest de la grande tente @(33.8,40.0)'
   - id: nd045
     k: D
     en: '**Grimtotem Spying**: Secret Note #3, from the Document Chest in the tent on the eastern plateau @(39.3,41.5)'
     it: '**Grimtotem Spying**: la Secret Note #3, dal Document Chest nella tenda sull''altopiano est @(39.3,41.5)'
     de: '**Grimtotem Spying**: Secret Note #3, aus der Document Chest im Zelt auf dem östlichen Plateau @(39.3,41.5)'
+    fr: '**Grimtotem Spying** : Secret Note #3, dans le Document Chest de la tente sur le plateau est @(39.3,41.5)'
   - id: nd046
     k: D
     en: '**WANTED: Arnak Grimtotem**: Arnak''s Hoof from Arnak, on the northern plateau @(38.1,26.9)'
     it: '**WANTED: Arnak Grimtotem**: l''Arnak''s Hoof da Arnak, sull''altopiano nord @(38.1,26.9)'
     de: '**WANTED: Arnak Grimtotem**: Arnak''s Hoof von Arnak, auf dem nördlichen Plateau @(38.1,26.9)'
+    fr: '**WANTED: Arnak Grimtotem** : le Arnak''s Hoof sur Arnak, sur le plateau nord @(38.1,26.9)'
   - id: nd047
     k: A
     en: '**Free at Last** from Lakota Windsong, beside Arnak @(38.0,26.4)'
     it: '**Free at Last** da Lakota Windsong, accanto ad Arnak @(38.0,26.4)'
     de: '**Free at Last** von Lakota Windsong, neben Arnak @(38.0,26.4)'
+    fr: '**Free at Last** auprès de Lakota Windsong, à côté d''Arnak @(38.0,26.4)'
   - id: nd048
     k: D
     en: '**Free at Last**: escort Lakota along the platforms to the foot of Darkcloud Pinnacle @(31.1,36.9)'
     it: '**Free at Last**: scorta Lakota lungo le piattaforme fino ai piedi di Darkcloud Pinnacle @(31.1,36.9)'
     de: '**Free at Last**: Eskortiere Lakota über die Plattformen zum Fuß des Darkcloud Pinnacle @(31.1,36.9)'
+    fr: '**Free at Last** : escorte Lakota le long des plateformes jusqu''au pied de Darkcloud Pinnacle @(31.1,36.9)'
   - k: N
     en: 'Two Grimtotems appear at every platform she reaches: run ahead and clear the next one. If it goes wrong, run back: the escort fails but you live.'
     it: 'Due Grimtotem compaiono a ogni piattaforma che raggiunge: corri avanti e pulisci la successiva. Se va male, torna indietro: la scorta fallisce ma sopravvivi.'
     de: 'An jeder Plattform, die sie erreicht, tauchen zwei Grimtotems auf: Lauf voraus und räum die nächste. Wenn es schiefgeht, lauf zurück: Die Eskorte scheitert, aber du überlebst.'
+    fr: 'Deux Grimtotems apparaissent à chaque plateforme qu''elle atteint : cours devant et nettoie la suivante. Si ça tourne mal, cours en arrière : l''escorte échoue mais tu survis.'
   - id: nd049
     k: H
     en: 'hearth to Freewind Post'
     it: 'hearth a Freewind Post'
     de: 'Ruhestein nach Freewind Post'
+    fr: 'utilise ta pierre de foyer pour Freewind Post'
   - id: nd050
     k: T
     en: '**Free at Last** to Thalia Amberhide @(46.0,51.6)'
     it: '**Free at Last** a Thalia Amberhide @(46.0,51.6)'
     de: '**Free at Last** bei Thalia Amberhide abgeben @(46.0,51.6)'
+    fr: '**Free at Last** à Thalia Amberhide @(46.0,51.6)'
   - id: nd051
     k: T
     en: '**WANTED: Arnak Grimtotem** and **Grimtotem Spying** to Cliffwatcher Longhorn @(45.7,50.7)'
     it: '**WANTED: Arnak Grimtotem** e **Grimtotem Spying** a Cliffwatcher Longhorn @(45.7,50.7)'
     de: '**WANTED: Arnak Grimtotem** und **Grimtotem Spying** bei Cliffwatcher Longhorn abgeben @(45.7,50.7)'
+    fr: '**WANTED: Arnak Grimtotem** et **Grimtotem Spying** à Cliffwatcher Longhorn @(45.7,50.7)'
   - id: nd052
     k: T
     en: '**Stolen Freewind Supplies** and **Stop the Screeching** to Jandia @(46.2,51.5)'
     it: '**Stolen Freewind Supplies** e **Stop the Screeching** a Jandia @(46.2,51.5)'
     de: '**Stolen Freewind Supplies** und **Stop the Screeching** bei Jandia abgeben @(46.2,51.5)'
+    fr: '**Stolen Freewind Supplies** et **Stop the Screeching** à Jandia @(46.2,51.5)'
   - id: nd053
     k: T
     en: '**Wind Rider** to Elu @(44.9,48.9)'
     it: '**Wind Rider** a Elu @(44.9,48.9)'
     de: '**Wind Rider** bei Elu abgeben @(44.9,48.9)'
-- title: {en: 6 · Camp Taurajo, then the city (30), it: 6 · Camp Taurajo, poi la città (30), de: '6 · Camp Taurajo'}
+    fr: '**Wind Rider** à Elu @(44.9,48.9)'
+- title: {en: 6 · Camp Taurajo, then the city (30), it: 6 · Camp Taurajo, poi la città (30), de: '6 · Camp Taurajo', fr: '6 · Camp Taurajo'}
   steps:
   - id: nd054
     k: G
     en: 'fly to Camp Taurajo from Nyse @(45.1,49.1)'
     it: 'vola a Camp Taurajo da Nyse @(45.1,49.1)'
     de: 'flieg mit Nyse nach Camp Taurajo @(45.1,49.1)'
+    fr: 'vole jusqu''à Camp Taurajo auprès de Nyse @(45.1,49.1)'
   - id: nd055
     k: T
     en: '**A New Ore Sample** to Tatternack Steelforge @(45.1,57.7|The Barrens)'
     it: '**A New Ore Sample** a Tatternack Steelforge @(45.1,57.7|The Barrens)'
     de: '**A New Ore Sample** bei Tatternack Steelforge abgeben @(45.1,57.7|The Barrens)'
+    fr: '**A New Ore Sample** à Tatternack Steelforge @(45.1,57.7|The Barrens)'
   - id: nd056
     k: G
     race: [orc, troll, windshaper, undead]
     en: 'fly to Orgrimmar from Omusa Thunderhorn @(44.5,59.1|The Barrens)'
     it: 'vola a Orgrimmar da Omusa Thunderhorn @(44.5,59.1|The Barrens)'
     de: 'flieg mit Omusa Thunderhorn nach Orgrimmar @(44.5,59.1|The Barrens)'
+    fr: 'vole jusqu''à Orgrimmar auprès d''Omusa Thunderhorn @(44.5,59.1|The Barrens)'
   - id: nd057
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
@@ -345,6 +410,7 @@ sections:
     en: 'your level 30 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 30 dal trainer della tua classe a Orgrimmar'
     de: 'deine Zauber von Level 30 bei deinem Lehrer in Orgrimmar'
+    fr: 'tes sorts de niveau 30 auprès de ton maître de classe à Orgrimmar'
   - id: nd062
     k: G
     class: [druid]
@@ -352,6 +418,7 @@ sections:
     en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
     it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
     de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: nd063
     k: TR
     class: [druid]
@@ -359,6 +426,7 @@ sections:
     en: 'your level 30 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
     it: 'i tuoi incantesimi del livello 30 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
     de: 'deine Zauber von Level 30 bei Turak Runetotem, auf Elder Rise @(76.5,27.2|Thunder Bluff)'
+    fr: 'tes sorts de niveau 30 auprès de Turak Runetotem, sur Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: nd064
     k: G
     class: [druid]
@@ -366,27 +434,32 @@ sections:
     en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
     it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
     de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
+    fr: 'retourne à Orgrimmar en volant avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: nd058
     k: G
     race: [tauren]
     en: 'fly to Thunder Bluff from Omusa Thunderhorn @(44.5,59.1|The Barrens)'
     it: 'vola a Thunder Bluff da Omusa Thunderhorn @(44.5,59.1|The Barrens)'
     de: 'flieg mit Omusa Thunderhorn nach Thunder Bluff @(44.5,59.1|The Barrens)'
+    fr: 'vole jusqu''à Thunder Bluff auprès d''Omusa Thunderhorn @(44.5,59.1|The Barrens)'
   - id: nd059
     k: T
     race: [tauren]
     en: '**Sacred Fire** to Magatha Grimtotem, on Elder Rise @(69.8,30.9|Thunder Bluff)'
     it: '**Sacred Fire** a Magatha Grimtotem, su Elder Rise @(69.8,30.9|Thunder Bluff)'
     de: '**Sacred Fire** bei Magatha Grimtotem abgeben, auf Elder Rise @(69.8,30.9|Thunder Bluff)'
+    fr: '**Sacred Fire** à Magatha Grimtotem, sur Elder Rise @(69.8,30.9|Thunder Bluff)'
   - id: nd060
     k: S
     race: [tauren]
     en: '**Arikara** from Magatha: lighting the Sacred Fire of Life brings out Arikara, an elite. Take it only with a friend.'
     it: '**Arikara** da Magatha: accendere il Sacred Fire of Life fa comparire Arikara, un elite. Prendila solo con un amico.'
     de: '**Arikara** von Magatha: Das Entzünden des Sacred Fire of Life bringt Arikara hervor, einen Elite. Nimm sie nur mit einem Freund an.'
+    fr: '**Arikara** auprès de Magatha : allumer le Sacred Fire of Life fait apparaître Arikara, un élite. Ne la prends qu''avec un ami.'
   - id: nd061
     k: TR
     race: [tauren]
     en: 'your level 30 spells from your class trainer in Thunder Bluff'
     it: 'i tuoi incantesimi del livello 30 dal trainer della tua classe a Thunder Bluff'
     de: 'deine Zauber von Level 30 bei deinem Lehrer in Thunder Bluff'
+    fr: 'tes sorts de niveau 30 auprès de ton maître de classe à Thunder Bluff'

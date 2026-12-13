@@ -6,7 +6,7 @@ zone: Tirisfal Glades
 levels: 15–22
 faction: alliance
 sections:
-- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+), de: '1 · Vor dem Run (15+)'}
+- title: {en: 1 · Before the run (15+), it: 1 · Prima della run (15+), de: '1 · Vor dem Run (15+)', fr: '1 · Avant le donjon (15+)'}
   steps:
   - id: xrl001
     k: G
@@ -14,17 +14,20 @@ sections:
     en: take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop
     it: prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata
     de: 'nimm das Schiff von Menethil Harbor Richtung Auberdine und steig in Southshore aus, dem ersten Halt'
+    fr: 'prends le bateau de Menethil Harbor vers Auberdine et descends à Southshore, la première escale'
   - id: xrl002
     k: G
     loc: out
     en: from Southshore, follow the road west into Silverpine Forest, then north into Tirisfal Glades, to the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.
     it: da Southshore segui la strada verso ovest fino a Silverpine Forest, poi a nord fino a Tirisfal Glades, alla città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.
     de: 'folge von Southshore der Straße nach Westen in den Silverpine Forest, dann nach Norden in die Tirisfal Glades, zur zerstörten Stadt über der Undercity. Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
+    fr: 'depuis Southshore, suis la route vers l''ouest jusqu''à Silverpine Forest, puis vers le nord jusqu''à Tirisfal Glades, à la cité en ruines au-dessus d''Undercity. Entre par la porte principale et, avant la salle du trône, monte l''escalier à gauche jusqu''au portail du donjon.'
   - k: N
     en: 'Hearth to Stormwind or Ironforge before you leave, if you can: the turn-ins are all there and in Darkshire.'
     it: 'Se puoi, imposta la hearthstone a Stormwind o Ironforge prima di partire: le consegne sono tutte lì e a Darkshire.'
     de: 'Benutz vorher den Ruhestein nach Stormwind oder Ironforge, wenn du kannst: Die Abgaben sind alle dort und in Darkshire.'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: 'Utilise ta pierre de foyer pour Stormwind ou Ironforge avant de partir, si tu peux : les remises de quêtes sont toutes là-bas et à Darkshire.'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: xrl003
     k: A
@@ -32,43 +35,50 @@ sections:
     en: '**Abominable Creatures** from Captain Truman: turn left as you enter'
     it: '**Abominable Creatures** da Captain Truman: gira a sinistra appena entri'
     de: '**Abominable Creatures** von Captain Truman: gleich links, wenn du reinkommst'
+    fr: '**Abominable Creatures** auprès de Captain Truman : tourne à gauche en entrant'
   - id: xrl005
     k: A
     loc: in
     en: '**Bloodied Insignia**: right-click the first Bloodied Insignia the undead drop'
     it: '**Bloodied Insignia**: clic destro sulla prima Bloodied Insignia che lasciano i non morti'
     de: '**Bloodied Insignia**: Rechtsklick auf die erste Bloodied Insignia, die die Untoten droppen'
+    fr: '**Bloodied Insignia** : clic droit sur la première Bloodied Insignia que lâchent les morts-vivants'
   - id: xrl004
     k: D
     loc: in
     en: '**Bloodied Insignia**: 10 Bloodied Insignias from the undead, all through the dungeon'
     it: '**Bloodied Insignia**: 10 Bloodied Insignia dai non morti, in tutto il dungeon'
     de: '**Bloodied Insignia**: 10 Bloodied Insignias von den Untoten, überall im Dungeon'
+    fr: '**Bloodied Insignia** : 10 Bloodied Insignias sur les morts-vivants, partout dans le donjon'
   - id: xrl006
     k: D
     loc: in
     en: '**Abominable Creatures**: loot the **Head of the Baron** from The Baron, the second boss'
     it: '**Abominable Creatures**: prendi la **Head of the Baron** da The Baron, il secondo boss'
     de: '**Abominable Creatures**: Loote den **Head of the Baron** von The Baron, dem zweiten Boss'
+    fr: '**Abominable Creatures** : loote la **Head of the Baron** sur The Baron, le deuxième boss'
   - id: xrl007
     k: A
     loc: in
     en: '**Remember That I Love You** from the Crumpled Paper beside Edward Heartweaver''s body, in the graveyard area'
     it: '**Remember That I Love You** dal Crumpled Paper accanto al corpo di Edward Heartweaver, nella zona del cimitero'
     de: '**Remember That I Love You** vom Crumpled Paper neben Edward Heartweavers Leiche, im Friedhofsbereich'
+    fr: '**Remember That I Love You** avec le Crumpled Paper à côté du corps d''Edward Heartweaver, dans la zone du cimetière'
   - id: xrl008
     k: A
     loc: in
     en: '**Crest of Lordaeron**: look for the Crest on the walls. It spawns at one of five spots: in the crypt to the right of the fountain (opening the door wakes a Banshee), in the tower to the right of Bjork''s patrol, on the wall behind Bjork, at the top of the tower left of the spiders, or at the top of the tower after The Abandoned.'
     it: '**Crest of Lordaeron**: cerca il Crest sui muri. Compare in uno di cinque punti: nella cripta a destra della fontana (aprendo la porta si sveglia una Banshee), nella torre a destra del giro di Bjork, sul muro dietro Bjork, in cima alla torre a sinistra dei ragni, o in cima alla torre dopo The Abandoned.'
     de: '**Crest of Lordaeron**: Such das Crest an den Wänden. Es spawnt an einem von fünf Orten: in der Krypta rechts vom Brunnen (beim Öffnen der Tür wacht eine Banshee auf), im Turm rechts von Bjorks Patrouille, an der Wand hinter Bjork, oben im Turm links von den Spinnen oder oben im Turm nach The Abandoned.'
+    fr: '**Crest of Lordaeron** : cherche le Crest sur les murs. Il apparaît à l''un de cinq endroits : dans la crypte à droite de la fontaine (ouvrir la porte réveille une Banshee), dans la tour à droite de la patrouille de Bjork, sur le mur derrière Bjork, en haut de la tour à gauche des araignées, ou en haut de la tour après The Abandoned.'
   - id: xrl009
     k: T
     loc: in
     en: '**Abominable Creatures** to Captain Truman, on your way out'
     it: '**Abominable Creatures** a Captain Truman, uscendo'
     de: '**Abominable Creatures** bei Captain Truman abgeben, auf dem Weg nach draußen'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: '**Abominable Creatures** à Captain Truman, en sortant'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: xrl010
     k: H
@@ -76,39 +86,46 @@ sections:
     en: hearth to Stormwind or Ironforge, and take the tram to Stormwind if needed
     it: hearthstone per Stormwind o Ironforge, e il tram per Stormwind se serve
     de: 'benutz den Ruhestein nach Stormwind oder Ironforge und nimm bei Bedarf die Tram nach Stormwind'
+    fr: 'utilise ta pierre de foyer pour Stormwind ou Ironforge, et prends le tram jusqu''à Stormwind si besoin'
   - id: xrl011
     k: T
     loc: out
     en: '**Remember That I Love You** to Orphan Matron Nightingale, in Cathedral Square @(56.3,54.0|Stormwind City)'
     it: '**Remember That I Love You** a Orphan Matron Nightingale, in Cathedral Square @(56.3,54.0|Stormwind City)'
     de: '**Remember That I Love You** bei Orphan Matron Nightingale abgeben, am Cathedral Square @(56.3,54.0|Stormwind City)'
+    fr: '**Remember That I Love You** à Orphan Matron Nightingale, à Cathedral Square @(56.3,54.0|Stormwind City)'
   - id: xrl012
     k: A
     loc: out
     en: the next **Remember That I Love You** from Orphan Matron Nightingale
     it: la **Remember That I Love You** successiva da Orphan Matron Nightingale
     de: 'das nächste **Remember That I Love You** von Orphan Matron Nightingale'
+    fr: 'le **Remember That I Love You** suivant auprès d''Orphan Matron Nightingale'
   - id: xrl013
     k: T
     loc: out
     en: '**Bloodied Insignia** to General Marcus Jonathan @(69.2,82.7|Stormwind City)'
     it: '**Bloodied Insignia** al General Marcus Jonathan @(69.2,82.7|Stormwind City)'
     de: '**Bloodied Insignia** bei General Marcus Jonathan abgeben @(69.2,82.7|Stormwind City)'
+    fr: '**Bloodied Insignia** à General Marcus Jonathan @(69.2,82.7|Stormwind City)'
   - id: xrl014
     k: T
     loc: out
     en: '**Crest of Lordaeron** to Lady Dena Kennedy, in the library wing of Stormwind Keep @(68.0,28.9|Stormwind City)'
     it: '**Crest of Lordaeron** a Lady Dena Kennedy, nell''ala della biblioteca di Stormwind Keep @(68.0,28.9|Stormwind City)'
     de: '**Crest of Lordaeron** bei Lady Dena Kennedy abgeben, im Bibliotheksflügel von Stormwind Keep @(68.0,28.9|Stormwind City)'
+    fr: '**Crest of Lordaeron** à Lady Dena Kennedy, dans l''aile de la bibliothèque de Stormwind Keep @(68.0,28.9|Stormwind City)'
   - id: xrl015
     k: G
     loc: out
     en: fly from Stormwind to Darkshire
     it: vola da Stormwind a Darkshire
     de: 'flieg von Stormwind nach Darkshire'
+    fr: 'vole de Stormwind jusqu''à Darkshire'
   - id: xrl016
     k: T
     loc: out
     en: the next **Remember That I Love You** to Avette Fellwood, the bowyer @(73.0,44.4|Duskwood)
     it: la **Remember That I Love You** successiva ad Avette Fellwood, la costruttrice di archi @(73.0,44.4|Duskwood)
     de: 'das nächste **Remember That I Love You** bei Avette Fellwood abgeben, dem Bogenbauer @(73.0,44.4|Duskwood)'
+    fr: 'le **Remember That I Love You** suivant à Avette Fellwood, l''archère @(73.0,44.4|Duskwood)'

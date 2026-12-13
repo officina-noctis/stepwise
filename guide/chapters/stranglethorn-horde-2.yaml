@@ -6,53 +6,62 @@ zone: Stranglethorn Vale
 levels: 35–37
 provisional: true
 sections:
-- title: {en: 1 · The boat to Booty Bay (35), it: 1 · La barca per Booty Bay (35), de: '1 · Das Schiff nach Booty Bay (35)'}
+- title: {en: 1 · The boat to Booty Bay (35), it: 1 · La barca per Booty Bay (35), de: '1 · Das Schiff nach Booty Bay (35)', fr: '1 · Le bateau pour Booty Bay (35)'}
   steps:
   - id: gg001
     k: G
     en: 'fly to Ratchet from Thalon @(21.6,74.1|Desolace)'
     it: 'vola a Ratchet da Thalon @(21.6,74.1|Desolace)'
     de: 'flieg mit Thalon nach Ratchet @(21.6,74.1|Desolace)'
+    fr: 'vole jusqu''à Ratchet avec Thalon @(21.6,74.1|Desolace)'
   - id: gg002
     k: G
     en: 'take the boat to Booty Bay, at the end of the Ratchet docks @(63.7,38.6|The Barrens)'
     it: 'prendi la barca per Booty Bay, in fondo ai moli di Ratchet @(63.7,38.6|The Barrens)'
     de: 'nimm das Schiff nach Booty Bay, am Ende der Docks von Ratchet @(63.7,38.6|The Barrens)'
+    fr: 'prends le bateau pour Booty Bay, au bout des quais de Ratchet @(63.7,38.6|The Barrens)'
   - id: gg003
     k: D
     en: 'learn the Booty Bay flight path from Gringer @(26.9,77.1)'
     it: 'impara il flight path di Booty Bay da Gringer @(26.9,77.1)'
     de: 'lern den Flugpunkt Booty Bay bei Gringer @(26.9,77.1)'
+    fr: 'apprends le point de vol de Booty Bay auprès de Gringer @(26.9,77.1)'
   - id: gg004
     k: H
     en: 'set your hearthstone with Innkeeper Skindle @(27.0,77.3)'
     it: 'imposta l''hearthstone da Innkeeper Skindle @(27.0,77.3)'
     de: 'setz deinen Ruhestein bei Innkeeper Skindle @(27.0,77.3)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Skindle @(27.0,77.3)'
   - id: gg005
     k: A
     en: '**Singing Blue Shards** from Crank Fizzlebub, in the inn @(27.1,77.2)'
     it: '**Singing Blue Shards** da Crank Fizzlebub, nella inn @(27.1,77.2)'
     de: '**Singing Blue Shards** von Crank Fizzlebub, im Gasthaus @(27.1,77.2)'
+    fr: '**Singing Blue Shards** auprès de Crank Fizzlebub, dans l''auberge @(27.1,77.2)'
   - id: gg006
     k: A
     en: '**Bloodscalp Ears** and **Hostile Takeover** from Kebok, in the inn @(27.0,77.1)'
     it: '**Bloodscalp Ears** e **Hostile Takeover** da Kebok, nella inn @(27.0,77.1)'
     de: '**Bloodscalp Ears** und **Hostile Takeover** von Kebok, im Gasthaus @(27.0,77.1)'
+    fr: '**Bloodscalp Ears** et **Hostile Takeover** auprès de Kebok, dans l''auberge @(27.0,77.1)'
   - id: gg007
     k: A
     en: '**Investigate the Camp** from Krazek, on the top floor of the inn @(26.9,77.2)'
     it: '**Investigate the Camp** da Krazek, all''ultimo piano della inn @(26.9,77.2)'
     de: '**Investigate the Camp** von Krazek, im obersten Stock des Gasthauses @(26.9,77.2)'
+    fr: '**Investigate the Camp** auprès de Krazek, à l''étage supérieur de l''auberge @(26.9,77.2)'
   - id: gg008
     k: A
     en: '**Supply and Demand** from Drizzlik in Tan-Your-Hide Leatherworks, down the ramp from the flight master @(28.3,77.6)'
     it: '**Supply and Demand** da Drizzlik nella Tan-Your-Hide Leatherworks, giù dalla rampa del maestro di volo @(28.3,77.6)'
     de: '**Supply and Demand** von Drizzlik in Tan-Your-Hide Leatherworks, die Rampe hinunter vom Flugmeister @(28.3,77.6)'
+    fr: '**Supply and Demand** auprès de Drizzlik, à Tan-Your-Hide Leatherworks, en bas de la rampe depuis le maître de vol @(28.3,77.6)'
   - id: gg009
     k: G
     en: 'north along the road through the jungle to Grom''gol Base Camp @(32.5,29.4)'
     it: 'a nord lungo la strada nella giungla fino a Grom''gol Base Camp @(32.5,29.4)'
     de: 'nördlich die Straße durch den Dschungel zum Grom''gol Base Camp @(32.5,29.4)'
+    fr: 'va vers le nord par la route à travers la jungle jusqu''à Grom''gol Base Camp @(32.5,29.4)'
 - title: 2 · Grom'gol (35)
   steps:
   - id: gg010
@@ -60,262 +69,314 @@ sections:
     en: '**Hunt for Yenniku** from Nimboya @(32.2,27.7)'
     it: '**Hunt for Yenniku** da Nimboya @(32.2,27.7)'
     de: '**Hunt for Yenniku** von Nimboya @(32.2,27.7)'
+    fr: '**Hunt for Yenniku** auprès de Nimboya @(32.2,27.7)'
   - id: gg011
     k: A
     en: '**Bloody Bone Necklaces** and **The Vile Reef** from Kin''weelay @(32.3,27.7)'
     it: '**Bloody Bone Necklaces** e **The Vile Reef** da Kin''weelay @(32.3,27.7)'
     de: '**Bloody Bone Necklaces** und **The Vile Reef** von Kin''weelay @(32.3,27.7)'
+    fr: '**Bloody Bone Necklaces** et **The Vile Reef** auprès de Kin''weelay @(32.3,27.7)'
   - id: gg012
     k: A
     en: '**The Defense of Grom''gol** from Commander Aggro''gosh @(32.2,28.9)'
     it: '**The Defense of Grom''gol** da Commander Aggro''gosh @(32.2,28.9)'
     de: '**The Defense of Grom''gol** von Commander Aggro''gosh @(32.2,28.9)'
+    fr: '**The Defense of Grom''gol** auprès de Commander Aggro''gosh @(32.2,28.9)'
   - id: gg013
     k: A
     en: '**Mok''thardin''s Enchantment** from Far Seer Mok''thardin @(32.1,29.2)'
     it: '**Mok''thardin''s Enchantment** da Far Seer Mok''thardin @(32.1,29.2)'
     de: '**Mok''thardin''s Enchantment** von Far Seer Mok''thardin @(32.1,29.2)'
+    fr: '**Mok''thardin''s Enchantment** auprès de Far Seer Mok''thardin @(32.1,29.2)'
   - id: gg014
     k: A
     en: '**Weed Whacked** from Gemmil @(32.8,28.5)'
     it: '**Weed Whacked** da Gemmil @(32.8,28.5)'
     de: '**Weed Whacked** von Gemmil @(32.8,28.5)'
+    fr: '**Weed Whacked** auprès de Gemmil @(32.8,28.5)'
   - id: gg015
     k: A
     en: '**Trollbane** from Nimboya. Keep it: Zengu is at Hammerfall, in the Arathi Highlands, your next stop.'
     it: '**Trollbane** da Nimboya. Tienila: Zengu è a Hammerfall, negli Arathi Highlands, la tua prossima tappa.'
     de: '**Trollbane** von Nimboya. Heb sie auf: Zengu ist in Hammerfall, in den Arathi Highlands, deinem nächsten Halt.'
+    fr: '**Trollbane** auprès de Nimboya. Garde-la : Zengu est à Hammerfall, dans les Arathi Highlands, ta prochaine étape.'
   - k: N
     en: 'Aggro''gosh''s Report to Rog''mar needs level 36: take it when you come back, later in this chapter.'
     it: 'Report to Rog''mar di Aggro''gosh richiede il livello 36: prendila quando torni, più avanti in questo capitolo.'
     de: 'Aggro''gosh''s Report to Rog''mar braucht Level 36: Nimm sie an, wenn du später in diesem Kapitel zurückkommst.'
+    fr: 'Aggro''gosh''s Report to Rog''mar demande le niveau 36 : prends-la à ton retour, plus tard dans ce chapitre.'
   - id: gg016
     k: D
     en: '**Weed Whacked**: 6 Carnivorous Weeds, just south of the camp @(34.1,28.7)'
     it: '**Weed Whacked**: 6 Carnivorous Weed, appena a sud del campo @(34.1,28.7)'
     de: '**Weed Whacked**: 6 Carnivorous Weeds, gleich südlich des Lagers @(34.1,28.7)'
+    fr: '**Weed Whacked** : 6 Carnivorous Weeds, juste au sud du camp @(34.1,28.7)'
   - id: gg017
     k: T
     en: '**Weed Whacked** to Nerrist, Gemmil''s mother @(32.7,29.2)'
     it: '**Weed Whacked** a Nerrist, la madre di Gemmil @(32.7,29.2)'
     de: '**Weed Whacked** bei Nerrist abgeben, Gemmils Mutter @(32.7,29.2)'
-- title: {en: 3 · Panthers, raptors and Nesingwary (36), it: 3 · Pantere, raptor e Nesingwary (36), de: '3 · Panther'}
+    fr: '**Weed Whacked** à Nerrist, la mère de Gemmil @(32.7,29.2)'
+- title: {en: 3 · Panthers, raptors and Nesingwary (36), it: 3 · Pantere, raptor e Nesingwary (36), de: '3 · Panther', fr: '3 · Panthères'}
   steps:
   - id: gg018
     k: D
     en: '**Panther Mastery**: 10 Shadowmaw Panthers, east of the camp @(40.7,34.8)'
     it: '**Panther Mastery**: 10 Shadowmaw Panther, a est del campo @(40.7,34.8)'
     de: '**Panther Mastery**: 10 Shadowmaw Panthers, östlich des Lagers @(40.7,34.8)'
+    fr: '**Panther Mastery** : 10 Shadowmaw Panthers, à l''est du camp @(40.7,34.8)'
   - id: gg019
     k: D
     en: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws from the same panthers, and a Pristine Tigress Fang from the Stranglethorn Tigresses among them'
     it: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claw dalle stesse pantere, e una Pristine Tigress Fang dalle Stranglethorn Tigress tra loro'
     de: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws von denselben Panthern und ein Pristine Tigress Fang von den Stranglethorn Tigresses unter ihnen'
+    fr: '**Mok''thardin''s Enchantment** : 8 Shadowmaw Claws sur les mêmes panthères, et une Pristine Tigress Fang sur les Stranglethorn Tigresses parmi elles'
   - id: gg020
     k: D
     en: '**Hostile Takeover**: 8 Tumbled Crystals from the Venture Co. Geologists at the camp on Lake Nazferiti @(44.2,19.7)'
     it: '**Hostile Takeover**: 8 Tumbled Crystal dai Venture Co. Geologist al campo sul Lake Nazferiti @(44.2,19.7)'
     de: '**Hostile Takeover**: 8 Tumbled Crystals von den Venture Co. Geologists im Lager am Lake Nazferiti @(44.2,19.7)'
+    fr: '**Hostile Takeover** : 8 Tumbled Crystals sur les Venture Co. Geologists du camp sur Lake Nazferiti @(44.2,19.7)'
   - id: gg021
     k: D
     en: '**The Defense of Grom''gol** and **Raptor Mastery**: 15 and 10 Lashtail Raptors, west of the lake @(35.6,23.7)'
     it: '**The Defense of Grom''gol** e **Raptor Mastery**: 15 e 10 Lashtail Raptor, a ovest del lago @(35.6,23.7)'
     de: '**The Defense of Grom''gol** und **Raptor Mastery**: 15 und 10 Lashtail Raptors, westlich des Sees @(35.6,23.7)'
+    fr: '**The Defense of Grom''gol** et **Raptor Mastery** : 15 et 10 Lashtail Raptors, à l''ouest du lac @(35.6,23.7)'
   - id: gg022
     k: D
     en: '**Tiger Mastery**: 10 Elder Stranglethorn Tigers on the hill to the north-west @(33.2,18.7)'
     it: '**Tiger Mastery**: 10 Elder Stranglethorn Tiger sulla collina a nord-ovest @(33.2,18.7)'
     de: '**Tiger Mastery**: 10 Elder Stranglethorn Tigers auf dem Hügel im Nordwesten @(33.2,18.7)'
+    fr: '**Tiger Mastery** : 10 Elder Stranglethorn Tigers sur la colline au nord-ouest @(33.2,18.7)'
   - id: gg023
     k: G
     en: 'north to Nesingwary''s Expedition @(35.6,10.6)'
     it: 'a nord fino a Nesingwary''s Expedition @(35.6,10.6)'
     de: 'nördlich zu Nesingwary''s Expedition @(35.6,10.6)'
+    fr: 'va vers le nord jusqu''à Nesingwary''s Expedition @(35.6,10.6)'
   - id: gg024
     k: D
     en: '**Investigate the Camp**: you''ve found it once you reach the camp'
     it: '**Investigate the Camp**: la trovi appena arrivi al campo'
     de: '**Investigate the Camp**: Du hast es gefunden, sobald du das Lager erreichst'
+    fr: '**Investigate the Camp** : tu l''as trouvé dès que tu arrives au camp'
   - id: gg025
     k: T
     en: '**Hemet Nesingwary** and **Hunting in Stranglethorn** to Hemet Nesingwary Jr. @(35.7,10.8)'
     it: '**Hemet Nesingwary** e **Hunting in Stranglethorn** a Hemet Nesingwary Jr. @(35.7,10.8)'
     de: '**Hemet Nesingwary** und **Hunting in Stranglethorn** bei Hemet Nesingwary Jr. abgeben @(35.7,10.8)'
+    fr: '**Hemet Nesingwary** et **Hunting in Stranglethorn** à Hemet Nesingwary Jr. @(35.7,10.8)'
   - id: gg026
     k: T
     en: '**Tiger Mastery**, **Panther Mastery** and **Raptor Mastery**, to Ajeck Rouack, Sir S. J. Erlgadin and Hemet Nesingwary Jr. @(35.6,10.6)'
     it: '**Tiger Mastery**, **Panther Mastery** e **Raptor Mastery**, ad Ajeck Rouack, Sir S. J. Erlgadin e Hemet Nesingwary Jr. @(35.6,10.6)'
     de: '**Tiger Mastery**, **Panther Mastery** und **Raptor Mastery** bei Ajeck Rouack, Sir S. J. Erlgadin und Hemet Nesingwary Jr. abgeben @(35.6,10.6)'
+    fr: '**Tiger Mastery**, **Panther Mastery** et **Raptor Mastery**, auprès d''Ajeck Rouack, Sir S. J. Erlgadin et Hemet Nesingwary Jr. @(35.6,10.6)'
   - id: gg027
     k: A
     en: 'the next **Tiger Mastery** from Ajeck Rouack'
     it: 'la successiva **Tiger Mastery** da Ajeck Rouack'
     de: 'das nächste **Tiger Mastery** von Ajeck Rouack'
+    fr: 'le **Tiger Mastery** suivant auprès d''Ajeck Rouack'
   - k: N
     en: 'Keep the next Panther and Raptor Mastery for later: Bhag''thera is elite and the Jungle Stalkers are level 41 and more.'
     it: 'Le successive Panther e Raptor Mastery aspettano: Bhag''thera è élite e gli Jungle Stalker sono di livello 41 e oltre.'
     de: 'Heb das nächste Panther und Raptor Mastery für später auf: Bhag''thera ist Elite und die Jungle Stalkers sind Level 41 und höher.'
+    fr: 'Garde les Panther et Raptor Mastery suivants pour plus tard : Bhag''thera est élite et les Jungle Stalkers sont de niveau 41 et plus.'
   - id: gg028
     k: D
     en: '**Supply and Demand**: 2 Large River Crocolisk Skins from the River Crocolisks by the camp @(36.9,10.5)'
     it: '**Supply and Demand**: 2 Large River Crocolisk Skin dai River Crocolisk vicino al campo @(36.9,10.5)'
     de: '**Supply and Demand**: 2 Large River Crocolisk Skins von den River Crocolisks beim Lager @(36.9,10.5)'
+    fr: '**Supply and Demand** : 2 Large River Crocolisk Skins sur les River Crocolisks près du camp @(36.9,10.5)'
   - id: gg029
     k: D
     en: '**Tiger Mastery**: the Paw of Sin''Dall, from Sin''Dall on the hilltop to the south @(31.8,16.4)'
     it: '**Tiger Mastery**: la Paw of Sin''Dall, da Sin''Dall in cima alla collina a sud @(31.8,16.4)'
     de: '**Tiger Mastery**: die Paw of Sin''Dall, von Sin''Dall auf dem Hügelgipfel im Süden @(31.8,16.4)'
+    fr: '**Tiger Mastery** : la Paw of Sin''Dall, sur Sin''Dall au sommet de la colline au sud @(31.8,16.4)'
   - id: gg030
     k: T
     en: '**Tiger Mastery** to Ajeck Rouack @(35.6,10.6)'
     it: '**Tiger Mastery** ad Ajeck Rouack @(35.6,10.6)'
     de: '**Tiger Mastery** bei Ajeck Rouack abgeben @(35.6,10.6)'
-- title: {en: '4 · The Bloodscalp ruins and Zul''Kunda (36–37)', it: '4 · Le rovine Bloodscalp e Zul''Kunda (36–37)', de: '4 · Die Bloodscalp-Ruinen und Zul''Kunda (36–37)'}
+    fr: '**Tiger Mastery** à Ajeck Rouack @(35.6,10.6)'
+- title: {en: '4 · The Bloodscalp ruins and Zul''Kunda (36–37)', it: '4 · Le rovine Bloodscalp e Zul''Kunda (36–37)', de: '4 · Die Bloodscalp-Ruinen und Zul''Kunda (36–37)', fr: '4 · Les ruines Bloodscalp et Zul''Kunda (36–37)'}
   steps:
   - id: gg031
     k: A
     en: '**Anything of Value** from the Thoroughly Scavenged Supplies, in the zeppelin wreck west of the camp @(31.5,12.9)'
     it: '**Anything of Value** dai Thoroughly Scavenged Supplies, nel relitto dello zeppelin a ovest del campo @(31.5,12.9)'
     de: '**Anything of Value** von den Thoroughly Scavenged Supplies, im Zeppelinwrack westlich des Lagers @(31.5,12.9)'
+    fr: '**Anything of Value** avec les Thoroughly Scavenged Supplies, dans l''épave du zeppelin à l''ouest du camp @(31.5,12.9)'
   - id: gg032
     k: D
     en: '**Singing Blue Shards**: 10 Singing Crystal Shards from the Crystal Spine Basilisks on the way west @(26.7,16.9)'
     it: '**Singing Blue Shards**: 10 Singing Crystal Shard dai Crystal Spine Basilisk andando a ovest @(26.7,16.9)'
     de: '**Singing Blue Shards**: 10 Singing Crystal Shards von den Crystal Spine Basilisks auf dem Weg nach Westen @(26.7,16.9)'
+    fr: '**Singing Blue Shards** : 10 Singing Crystal Shards sur les Crystal Spine Basilisks sur le chemin vers l''ouest @(26.7,16.9)'
   - id: gg033
     k: D
     en: '**Hunt for Yenniku**, **Bloody Bone Necklaces** and **Bloodscalp Ears**: 9 tusks, 25 necklaces and 15 ears from the Bloodscalp trolls in the ruins @(25.0,12.0)'
     it: '**Hunt for Yenniku**, **Bloody Bone Necklaces** e **Bloodscalp Ears**: 9 zanne, 25 collane e 15 orecchie dai troll Bloodscalp nelle rovine @(25.0,12.0)'
     de: '**Hunt for Yenniku**, **Bloody Bone Necklaces** und **Bloodscalp Ears**: 9 Hauer, 25 Halsketten und 15 Ohren von den Bloodscalp-Trollen in den Ruinen @(25.0,12.0)'
+    fr: '**Hunt for Yenniku**, **Bloody Bone Necklaces** et **Bloodscalp Ears** : 9 défenses, 25 colliers et 15 oreilles sur les trolls Bloodscalp dans les ruines @(25.0,12.0)'
   - id: gg034
     k: A
     en: '**Where''s the Key?** from Zimmix Sputterspark, the goblin held in the Ruins of Zul''Kunda @(23.5,12.8)'
     it: '**Where''s the Key?** da Zimmix Sputterspark, il goblin prigioniero nelle Ruins of Zul''Kunda @(23.5,12.8)'
     de: '**Where''s the Key?** von Zimmix Sputterspark, dem Goblin, der in den Ruins of Zul''Kunda gefangen ist @(23.5,12.8)'
+    fr: '**Where''s the Key?** auprès de Zimmix Sputterspark, le gobelin retenu dans les Ruins of Zul''Kunda @(23.5,12.8)'
   - id: gg035
     k: D
     en: '**Where''s the Key?**: the Primitive Key from the trolls in the Ruins of Zul''Kunda'
     it: '**Where''s the Key?**: la Primitive Key dai troll nelle Ruins of Zul''Kunda'
     de: '**Where''s the Key?**: der Primitive Key von den Trollen in den Ruins of Zul''Kunda'
+    fr: '**Where''s the Key?** : la Primitive Key sur les trolls des Ruins of Zul''Kunda'
   - id: gg036
     k: D
     en: '**Anything of Value**: 8 Stolen Shipments, on the ground in the same ruins @(24.8,10.2)'
     it: '**Anything of Value**: 8 Stolen Shipment, a terra nelle stesse rovine @(24.8,10.2)'
     de: '**Anything of Value**: 8 Stolen Shipments, am Boden in denselben Ruinen @(24.8,10.2)'
+    fr: '**Anything of Value** : 8 Stolen Shipments, au sol dans les mêmes ruines @(24.8,10.2)'
   - id: gg037
     k: T
     en: '**Where''s the Key?** to Zimmix Sputterspark'
     it: '**Where''s the Key?** a Zimmix Sputterspark'
     de: '**Where''s the Key?** bei Zimmix Sputterspark abgeben'
+    fr: '**Where''s the Key?** à Zimmix Sputterspark'
   - id: gg038
     k: A
     en: '**Zimmix''s Great Escape** from Zimmix Sputterspark'
     it: '**Zimmix''s Great Escape** da Zimmix Sputterspark'
     de: '**Zimmix''s Great Escape** von Zimmix Sputterspark'
+    fr: '**Zimmix''s Great Escape** auprès de Zimmix Sputterspark'
   - id: gg039
     k: D
     en: '**Zimmix''s Great Escape**: guard Zimmix while he walks out of the ruins. He stops just east of them @(26.8,11.4).'
     it: '**Zimmix''s Great Escape**: proteggi Zimmix mentre esce dalle rovine. Si ferma appena a est @(26.8,11.4).'
     de: '**Zimmix''s Great Escape**: Beschütze Zimmix, während er aus den Ruinen läuft. Er hält gleich östlich davon an @(26.8,11.4).'
+    fr: '**Zimmix''s Great Escape** : protège Zimmix pendant qu''il sort des ruines. Il s''arrête juste à l''est @(26.8,11.4).'
   - id: gg040
     k: D
     en: '**The Vile Reef**: the Tablet Shard from Gri''lek the Wanderer, under the water south-west of the ruins @(24.8,23.0)'
     it: '**The Vile Reef**: il Tablet Shard da Gri''lek the Wanderer, sott''acqua a sud-ovest delle rovine @(24.8,23.0)'
     de: '**The Vile Reef**: das Tablet Shard von Gri''lek the Wanderer, unter Wasser südwestlich der Ruinen @(24.8,23.0)'
+    fr: '**The Vile Reef** : le Tablet Shard sur Gri''lek the Wanderer, sous l''eau au sud-ouest des ruines @(24.8,23.0)'
   - k: N
     en: 'The Saltscale murlocs on the reef are elites: swim straight to the tablet and back.'
     it: 'I murloc Saltscale sulla scogliera sono élite: nuota dritto alla tavoletta e torna indietro.'
     de: 'Die Saltscale-Murlocs am Riff sind Elites: Schwimm direkt zur Tafel und zurück.'
-- title: {en: '5 · Grom''gol and the ogres (37)', it: '5 · Grom''gol e gli ogre (37)', de: '5 · Grom''gol und die Oger (37)'}
+    fr: 'Les murlocs Saltscale du récif sont des élites : nage directement jusqu''à la tablette et reviens.'
+- title: {en: '5 · Grom''gol and the ogres (37)', it: '5 · Grom''gol e gli ogre (37)', de: '5 · Grom''gol und die Oger (37)', fr: '5 · Grom''gol et les ogres (37)'}
   steps:
   - id: gg041
     k: G
     en: 'back south-east to Grom''gol @(32.2,28.9)'
     it: 'torna a sud-est fino a Grom''gol @(32.2,28.9)'
     de: 'zurück nach Südosten nach Grom''gol @(32.2,28.9)'
+    fr: 'retourne vers le sud-est jusqu''à Grom''gol @(32.2,28.9)'
   - id: gg042
     k: T
     en: '**Hunt for Yenniku** to Nimboya @(32.2,27.7)'
     it: '**Hunt for Yenniku** a Nimboya @(32.2,27.7)'
     de: '**Hunt for Yenniku** bei Nimboya abgeben @(32.2,27.7)'
+    fr: '**Hunt for Yenniku** à Nimboya @(32.2,27.7)'
   - id: gg043
     k: A
     en: '**Headhunting** from Nimboya: keep it for the next visit, the Bloodscalp Headhunters are in Zul''Kunda'
     it: '**Headhunting** da Nimboya: tienila per la prossima visita, i Bloodscalp Headhunter sono a Zul''Kunda'
     de: '**Headhunting** von Nimboya: Heb sie für den nächsten Besuch auf, die Bloodscalp Headhunters sind in Zul''Kunda'
+    fr: '**Headhunting** auprès de Nimboya : garde-la pour la prochaine visite, les Bloodscalp Headhunters sont à Zul''Kunda'
   - id: gg044
     k: T
     en: '**Bloody Bone Necklaces** and **The Vile Reef** to Kin''weelay @(32.3,27.7)'
     it: '**Bloody Bone Necklaces** e **The Vile Reef** a Kin''weelay @(32.3,27.7)'
     de: '**Bloody Bone Necklaces** und **The Vile Reef** bei Kin''weelay abgeben @(32.3,27.7)'
+    fr: '**Bloody Bone Necklaces** et **The Vile Reef** à Kin''weelay @(32.3,27.7)'
   - k: N
     en: 'Kin''weelay then offers The Gurubashi Legends of Old: skip it for now, it''s level 40.'
     it: 'Kin''weelay poi offre The Gurubashi Legends of Old: per ora saltala, è di livello 40.'
     de: 'Kin''weelay bietet dann The Gurubashi Legends of Old an: Überspring sie vorerst, sie ist Level 40.'
+    fr: 'Kin''weelay te propose ensuite The Gurubashi Legends of Old : ignore-la pour l''instant, elle est de niveau 40.'
   - id: gg045
     k: T
     en: '**Mok''thardin''s Enchantment** to Far Seer Mok''thardin @(32.1,29.2)'
     it: '**Mok''thardin''s Enchantment** a Far Seer Mok''thardin @(32.1,29.2)'
     de: '**Mok''thardin''s Enchantment** bei Far Seer Mok''thardin abgeben @(32.1,29.2)'
+    fr: '**Mok''thardin''s Enchantment** à Far Seer Mok''thardin @(32.1,29.2)'
   - id: gg046
     k: T
     en: '**The Defense of Grom''gol** to Commander Aggro''gosh @(32.2,28.9)'
     it: '**The Defense of Grom''gol** a Commander Aggro''gosh @(32.2,28.9)'
     de: '**The Defense of Grom''gol** bei Commander Aggro''gosh abgeben @(32.2,28.9)'
+    fr: '**The Defense of Grom''gol** à Commander Aggro''gosh @(32.2,28.9)'
   - id: gg047
     k: A
     en: '**The Defense of Grom''gol** from Commander Aggro''gosh'
     it: '**The Defense of Grom''gol** da Commander Aggro''gosh'
     de: '**The Defense of Grom''gol** von Commander Aggro''gosh'
+    fr: '**The Defense of Grom''gol** auprès de Commander Aggro''gosh'
   - id: gg048
     k: D
     en: '**The Defense of Grom''gol**: 10 Mosh''Ogg Brutes and 5 Witch Doctors, at the ogre camp east of Grom''gol @(37.3,30.9)'
     it: '**The Defense of Grom''gol**: 10 Mosh''Ogg Brute e 5 Witch Doctor, all''accampamento ogre a est di Grom''gol @(37.3,30.9)'
     de: '**The Defense of Grom''gol**: 10 Mosh''Ogg Brutes und 5 Witch Doctors, im Ogerlager östlich von Grom''gol @(37.3,30.9)'
+    fr: '**The Defense of Grom''gol** : 10 Mosh''Ogg Brutes et 5 Witch Doctors, au camp des ogres à l''est de Grom''gol @(37.3,30.9)'
   - id: gg049
     k: T
     en: '**The Defense of Grom''gol** to Commander Aggro''gosh @(32.2,28.9)'
     it: '**The Defense of Grom''gol** a Commander Aggro''gosh @(32.2,28.9)'
     de: '**The Defense of Grom''gol** bei Commander Aggro''gosh abgeben @(32.2,28.9)'
+    fr: '**The Defense of Grom''gol** à Commander Aggro''gosh @(32.2,28.9)'
   - id: gg057
     k: A
     en: '**Report to Rog''mar** from Commander Aggro''gosh. Keep it: Krom''rosh is in the Riverglades, at 40.'
     it: '**Report to Rog''mar** da Commander Aggro''gosh. Tienila: Krom''rosh è nelle Riverglades, al 40.'
     de: '**Report to Rog''mar** von Commander Aggro''gosh. Heb sie auf: Krom''rosh ist in den Riverglades, auf Level 40.'
-- title: {en: 6 · Booty Bay turn-ins (37), it: 6 · Consegne a Booty Bay (37), de: '6 · Abgaben in Booty Bay (37)'}
+    fr: '**Report to Rog''mar** auprès de Commander Aggro''gosh. Garde-la : Krom''rosh est dans les Riverglades, au niveau 40.'
+- title: {en: 6 · Booty Bay turn-ins (37), it: 6 · Consegne a Booty Bay (37), de: '6 · Abgaben in Booty Bay (37)', fr: '6 · Remises de quêtes à Booty Bay (37)'}
   steps:
   - id: gg050
     k: H
     en: 'hearth to Booty Bay'
     it: 'hearth a Booty Bay'
     de: 'Ruhestein nach Booty Bay'
+    fr: 'utilise ta pierre de foyer pour Booty Bay'
   - id: gg051
     k: T
     en: '**Singing Blue Shards** to Crank Fizzlebub @(27.1,77.2)'
     it: '**Singing Blue Shards** a Crank Fizzlebub @(27.1,77.2)'
     de: '**Singing Blue Shards** bei Crank Fizzlebub abgeben @(27.1,77.2)'
+    fr: '**Singing Blue Shards** à Crank Fizzlebub @(27.1,77.2)'
   - id: gg052
     k: T
     en: '**Bloodscalp Ears** and **Hostile Takeover** to Kebok @(27.0,77.1)'
     it: '**Bloodscalp Ears** e **Hostile Takeover** a Kebok @(27.0,77.1)'
     de: '**Bloodscalp Ears** und **Hostile Takeover** bei Kebok abgeben @(27.0,77.1)'
+    fr: '**Bloodscalp Ears** et **Hostile Takeover** à Kebok @(27.0,77.1)'
   - id: gg053
     k: T
     en: '**Investigate the Camp** to Krazek @(26.9,77.2)'
     it: '**Investigate the Camp** a Krazek @(26.9,77.2)'
     de: '**Investigate the Camp** bei Krazek abgeben @(26.9,77.2)'
+    fr: '**Investigate the Camp** à Krazek @(26.9,77.2)'
   - id: gg054
     k: T
     en: '**Supply and Demand** to Drizzlik @(28.3,77.6)'
     it: '**Supply and Demand** a Drizzlik @(28.3,77.6)'
     de: '**Supply and Demand** bei Drizzlik abgeben @(28.3,77.6)'
+    fr: '**Supply and Demand** à Drizzlik @(28.3,77.6)'
   - id: gg055
     k: A
     en: '**Some Assembly Required** from Drizzlik: keep it for the next visit'
     it: '**Some Assembly Required** da Drizzlik: tienila per la prossima visita'
     de: '**Some Assembly Required** von Drizzlik: Heb sie für den nächsten Besuch auf'
+    fr: '**Some Assembly Required** auprès de Drizzlik : garde-la pour la prochaine visite'
   - id: gg056
     k: T
     en: '**Zimmix''s Great Escape** and **Anything of Value** to Wharfmaster Lozgil, on the docks @(26.4,73.6)'
     it: '**Zimmix''s Great Escape** e **Anything of Value** a Wharfmaster Lozgil, sui moli @(26.4,73.6)'
     de: '**Zimmix''s Great Escape** und **Anything of Value** bei Wharfmaster Lozgil abgeben, an den Docks @(26.4,73.6)'
+    fr: '**Zimmix''s Great Escape** et **Anything of Value** à Wharfmaster Lozgil, sur les quais @(26.4,73.6)'

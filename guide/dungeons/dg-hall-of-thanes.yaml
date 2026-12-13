@@ -6,7 +6,7 @@ zone: Dun Morogh
 levels: 13–20
 faction: alliance
 sections:
-- title: {en: 1 · Before the run (13+), it: 1 · Prima della run (13+), de: '1 · Vor dem Run (13+)'}
+- title: {en: 1 · Before the run (13+), it: 1 · Prima della run (13+), de: '1 · Vor dem Run (13+)', fr: '1 · Avant le donjon (13+)'}
   steps:
   - id: xht001
     k: G
@@ -14,73 +14,85 @@ sections:
     en: ride out of Ironforge and east along the road to Gol'Bolar Quarry @(64.8,58.4|Dun Morogh)
     it: esci da Ironforge e vai a est lungo la strada fino a Gol'Bolar Quarry @(64.8,58.4|Dun Morogh)
     de: 'reite aus Ironforge und östlich die Straße entlang zum Gol''Bolar Quarry @(64.8,58.4|Dun Morogh)'
+    fr: 'sors d''Ironforge et va vers l''est par la route jusqu''à Gol''Bolar Quarry @(64.8,58.4|Dun Morogh)'
   - id: xht002
     k: A
     loc: out
     en: '**Farsen''s Watch** from Earthseer Farsen, on the hillside above the quarry @(64.8,58.4|Dun Morogh)'
     it: '**Farsen''s Watch** da Earthseer Farsen, sul pendio sopra la cava @(64.8,58.4|Dun Morogh)'
     de: '**Farsen''s Watch** von Earthseer Farsen, am Hang über dem Steinbruch @(64.8,58.4|Dun Morogh)'
+    fr: '**Farsen''s Watch** auprès d''Earthseer Farsen, sur le flanc de colline au-dessus de la carrière @(64.8,58.4|Dun Morogh)'
   - id: xht003
     k: D
     loc: out
     en: '**Farsen''s Watch**: ask Farsen for his far sight and watch the Dark Iron camp'
     it: '**Farsen''s Watch**: chiedi a Farsen la sua vista lontana e osserva il campo dei Dark Iron'
     de: '**Farsen''s Watch**: Bitte Farsen um seine Fernsicht und beobachte das Lager der Dark Iron'
+    fr: '**Farsen''s Watch** : demande à Farsen sa vision lointaine et observe le camp des Dark Iron'
   - id: xht004
     k: T
     loc: out
     en: '**Farsen''s Watch** to Earthseer Farsen'
     it: '**Farsen''s Watch** a Earthseer Farsen'
     de: '**Farsen''s Watch** bei Earthseer Farsen abgeben'
+    fr: '**Farsen''s Watch** à Earthseer Farsen'
   - id: xht005
     k: A
     loc: out
     en: '**Nip ''Em in the Bud** from Earthseer Farsen'
     it: '**Nip ''Em in the Bud** da Earthseer Farsen'
     de: '**Nip ''Em in the Bud** von Earthseer Farsen'
+    fr: '**Nip ''Em in the Bud** auprès d''Earthseer Farsen'
   - id: xht006
     k: D
     loc: out
     en: '**Nip ''Em in the Bud**: 10 Dark Iron Spies around Ironband''s Compound, in south-east Dun Morogh @(76.7,60.7|Dun Morogh). Keep killing spies until one drops the **Dark Iron Map**.'
     it: '**Nip ''Em in the Bud**: 10 Dark Iron Spy intorno a Ironband''s Compound, a sud-est di Dun Morogh @(76.7,60.7|Dun Morogh). Continua a ucciderle finché una non lascia la **Dark Iron Map**.'
     de: '**Nip ''Em in the Bud**: 10 Dark Iron Spies rund um Ironband''s Compound, im Südosten von Dun Morogh @(76.7,60.7|Dun Morogh). Töte so lange Spione, bis einer die **Dark Iron Map** droppt.'
+    fr: '**Nip ''Em in the Bud** : 10 Dark Iron Spies autour d''Ironband''s Compound, dans le sud-est de Dun Morogh @(76.7,60.7|Dun Morogh). Continue de tuer des espions jusqu''à ce que l''un lâche la **Dark Iron Map**.'
   - id: xht007
     k: A
     loc: out
     en: '**Underground Map**: right-click the Dark Iron Map in your bags'
     it: '**Underground Map**: clic destro sulla Dark Iron Map nelle borse'
     de: '**Underground Map**: Rechtsklick auf die Dark Iron Map in deinen Taschen'
+    fr: '**Underground Map** : clic droit sur la Dark Iron Map dans tes sacs'
   - id: xht008
     k: T
     loc: out
     en: '**Nip ''Em in the Bud** and **Underground Map** to Earthseer Farsen @(64.8,58.4|Dun Morogh)'
     it: '**Nip ''Em in the Bud** e **Underground Map** a Earthseer Farsen @(64.8,58.4|Dun Morogh)'
     de: '**Nip ''Em in the Bud** und **Underground Map** bei Earthseer Farsen abgeben @(64.8,58.4|Dun Morogh)'
+    fr: '**Nip ''Em in the Bud** et **Underground Map** à Earthseer Farsen @(64.8,58.4|Dun Morogh)'
   - id: xht009
     k: A
     loc: out
     en: '**Old Ironforge Incursion** from Earthseer Farsen'
     it: '**Old Ironforge Incursion** da Earthseer Farsen'
     de: '**Old Ironforge Incursion** von Earthseer Farsen'
+    fr: '**Old Ironforge Incursion** auprès d''Earthseer Farsen'
   - id: xht010
     k: G
     loc: out
     en: back to Ironforge, then from the Great Forge to the High Seat, left into the web-covered passage and down into Old Ironforge @(43.5,52.0|Ironforge)
     it: torna a Ironforge, poi dalla Great Forge vai all'High Seat, a sinistra nel passaggio con le ragnatele e giù fino a Old Ironforge @(43.5,52.0|Ironforge)
     de: 'zurück nach Ironforge, dann von der Great Forge zum High Seat, links in den Gang voller Spinnweben und hinunter nach Old Ironforge @(43.5,52.0|Ironforge)'
+    fr: 'retourne à Ironforge, puis de la Great Forge va à la High Seat, prends le passage couvert de toiles à gauche et descends dans Old Ironforge @(43.5,52.0|Ironforge)'
   - id: xht011
     k: A
     loc: out
     en: '**The Restless Dead** from Afadra Dunwall, above the gate @(32.8,48.0|Ironforge)'
     it: '**The Restless Dead** da Afadra Dunwall, sopra il cancello @(32.8,48.0|Ironforge)'
     de: '**The Restless Dead** von Afadra Dunwall, über dem Tor @(32.8,48.0|Ironforge)'
+    fr: '**The Restless Dead** auprès d''Afadra Dunwall, au-dessus de la porte @(32.8,48.0|Ironforge)'
   - id: xht012
     k: A
     loc: out
     en: '**Important Heirlooms** from Thom Filch, on the bridge before the portal @(32.6,44.6|Ironforge)'
     it: '**Important Heirlooms** da Thom Filch, sul ponte prima del portale @(32.6,44.6|Ironforge)'
     de: '**Important Heirlooms** von Thom Filch, auf der Brücke vor dem Portal @(32.6,44.6|Ironforge)'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: '**Important Heirlooms** auprès de Thom Filch, sur le pont avant le portail @(32.6,44.6|Ironforge)'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: xht013
     k: D
@@ -88,47 +100,55 @@ sections:
     en: '**The Restless Dead**: 15 Enraged Apparitions and 10 Tormented Souls in the first three rooms'
     it: '**The Restless Dead**: 15 Enraged Apparition e 10 Tormented Soul nelle prime tre stanze'
     de: '**The Restless Dead**: 15 Enraged Apparitions und 10 Tormented Souls in den ersten drei Räumen'
+    fr: '**The Restless Dead** : 15 Enraged Apparitions et 10 Tormented Souls dans les trois premières salles'
   - id: xht014
     k: A
     loc: in
     en: '**An Ancient Grudge** from the Ghostly Attendant, in the west wing right after the first room'
     it: '**An Ancient Grudge** dal Ghostly Attendant, nell''ala ovest subito dopo la prima stanza'
     de: '**An Ancient Grudge** vom Ghostly Attendant, im Westflügel direkt nach dem ersten Raum'
+    fr: '**An Ancient Grudge** auprès du Ghostly Attendant, dans l''aile ouest juste après la première salle'
   - id: xht015
     k: D
     loc: in
     en: '**An Ancient Grudge**: defeat **Faldrim Anvilmar**, the first boss'
     it: '**An Ancient Grudge**: sconfiggi **Faldrim Anvilmar**, il primo boss'
     de: '**An Ancient Grudge**: Besiege **Faldrim Anvilmar**, den ersten Boss'
+    fr: '**An Ancient Grudge** : bats **Faldrim Anvilmar**, le premier boss'
   - id: xht016
     k: T
     loc: in
     en: '**An Ancient Grudge** to the Ghostly Attendant'
     it: '**An Ancient Grudge** al Ghostly Attendant'
     de: '**An Ancient Grudge** beim Ghostly Attendant abgeben'
+    fr: '**An Ancient Grudge** au Ghostly Attendant'
   - id: xht017
     k: D
     loc: in
     en: '**Old Ironforge Incursion**: loot **Durgen Dirgehammer''s Head** from the last boss in the Reliquary of Kings'
     it: '**Old Ironforge Incursion**: prendi la **Durgen Dirgehammer''s Head** dall''ultimo boss nella Reliquary of Kings'
     de: '**Old Ironforge Incursion**: Loote **Durgen Dirgehammer''s Head** vom letzten Boss im Reliquary of Kings'
+    fr: '**Old Ironforge Incursion** : loote la **Durgen Dirgehammer''s Head** sur le dernier boss, dans le Reliquary of Kings'
   - id: xht018
     k: A
     loc: in
     en: '**The Treaty of Understanding**: open the vault door in the last room and take the tablet'
     it: '**The Treaty of Understanding**: apri la porta della cripta nell''ultima stanza e prendi la tavoletta'
     de: '**The Treaty of Understanding**: Öffne die Tresortür im letzten Raum und nimm die Tafel'
+    fr: '**The Treaty of Understanding** : ouvre la porte du caveau dans la dernière salle et prends la tablette'
   - id: xht019
     k: D
     loc: in
     en: '**Important Heirlooms**: 8 Dwarven Heirlooms on walls, chairs and tables. The vaults behind the last boss hold plenty.'
     it: '**Important Heirlooms**: 8 Dwarven Heirloom su pareti, sedie e tavoli. Le cripte dietro l''ultimo boss ne hanno parecchi.'
     de: '**Important Heirlooms**: 8 Dwarven Heirlooms an Wänden, Stühlen und Tischen. Die Tresore hinter dem letzten Boss enthalten reichlich davon.'
+    fr: '**Important Heirlooms** : 8 Dwarven Heirlooms sur les murs, les chaises et les tables. Les caveaux derrière le dernier boss en contiennent beaucoup.'
   - k: N
     en: 'Take the tablet and the heirlooms **before** you pull the lever: it opens the shortcut back to the entrance.'
     it: 'Prendi la tavoletta e gli heirloom **prima** di tirare la leva: apre la scorciatoia verso l''ingresso.'
     de: 'Nimm die Tafel und die Heirlooms, **bevor** du den Hebel ziehst: Er öffnet die Abkürzung zurück zum Eingang.'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: 'Prends la tablette et les heirlooms avant d''actionner le levier : il ouvre le raccourci vers l''entrée.'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: xht020
     k: T
@@ -136,15 +156,18 @@ sections:
     en: '**The Restless Dead** to Afadra Dunwall @(32.8,48.0|Ironforge)'
     it: '**The Restless Dead** ad Afadra Dunwall @(32.8,48.0|Ironforge)'
     de: '**The Restless Dead** bei Afadra Dunwall abgeben @(32.8,48.0|Ironforge)'
+    fr: '**The Restless Dead** à Afadra Dunwall @(32.8,48.0|Ironforge)'
   - id: xht021
     k: T
     loc: out
     en: '**Important Heirlooms** to Thom Filch @(32.6,44.6|Ironforge)'
     it: '**Important Heirlooms** a Thom Filch @(32.6,44.6|Ironforge)'
     de: '**Important Heirlooms** bei Thom Filch abgeben @(32.6,44.6|Ironforge)'
+    fr: '**Important Heirlooms** à Thom Filch @(32.6,44.6|Ironforge)'
   - id: xht022
     k: T
     loc: out
     en: '**Old Ironforge Incursion** and **The Treaty of Understanding** to King Magni Bronzebeard on the High Seat @(39.4,55.6|Ironforge)'
     it: '**Old Ironforge Incursion** e **The Treaty of Understanding** a King Magni Bronzebeard sull''High Seat @(39.4,55.6|Ironforge)'
     de: '**Old Ironforge Incursion** und **The Treaty of Understanding** bei King Magni Bronzebeard abgeben, auf dem High Seat @(39.4,55.6|Ironforge)'
+    fr: '**Old Ironforge Incursion** et **The Treaty of Understanding** à King Magni Bronzebeard sur la High Seat @(39.4,55.6|Ironforge)'

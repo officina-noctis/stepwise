@@ -37,7 +37,7 @@ jobs:
 
       - name: Test
         run: |
-          for locale in enUS deDE itIT; do
+          for locale in enUS deDE frFR itIT; do
             lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise "$locale" > "test-$locale.log" \
               || { tail -n 40 "test-$locale.log"; exit 1; }
             grep -c '^ALL OK' "test-$locale.log"

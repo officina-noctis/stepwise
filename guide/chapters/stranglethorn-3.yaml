@@ -12,97 +12,116 @@ sections:
     en: set your hearthstone at the Booty Bay inn
     it: imposta la hearthstone nella inn di Booty Bay
     de: 'setz deinen Ruhestein im Gasthaus von Booty Bay'
+    fr: 'définis ta pierre de foyer à l''auberge de Booty Bay'
   - id: s3002
     k: A
     en: '**The Bloodsail Buccaneers** from First Mate Crazz, on the docks on your way to the inn @(28.1,76.2)'
     it: '**The Bloodsail Buccaneers** da First Mate Crazz, sui moli andando verso la inn @(28.1,76.2)'
     de: '**The Bloodsail Buccaneers** von First Mate Crazz, an den Docks auf dem Weg zum Gasthaus @(28.1,76.2)'
+    fr: '**The Bloodsail Buccaneers** auprès de First Mate Crazz, sur les quais en allant vers l''auberge @(28.1,76.2)'
   - id: s3003
     k: A
     en: '**Scaring Shaky** from "Sea Wolf" MacKinley @(27.8,77.1)'
     it: '**Scaring Shaky** da "Sea Wolf" MacKinley @(27.8,77.1)'
     de: '**Scaring Shaky** von "Sea Wolf" MacKinley @(27.8,77.1)'
+    fr: '**Scaring Shaky** auprès de "Sea Wolf" MacKinley @(27.8,77.1)'
   - id: s3004
     k: A
     en: '**Venture Company Mining** from Crank Fizzlebub, in the inn'
     it: '**Venture Company Mining** da Crank Fizzlebub, nella inn'
     de: '**Venture Company Mining** von Crank Fizzlebub, im Gasthaus'
+    fr: '**Venture Company Mining** auprès de Crank Fizzlebub, dans l''auberge'
   - id: s3005
     k: A
     en: '**Skullsplitter Tusks** from Kebok, in the inn'
     it: '**Skullsplitter Tusks** da Kebok, nella inn'
     de: '**Skullsplitter Tusks** von Kebok, im Gasthaus'
+    fr: '**Skullsplitter Tusks** auprès de Kebok, dans l''auberge'
   - id: s3006
     k: A
     en: '**Shady Saltseers** and **The Saltseer Captain** from Krazek, on the top floor of the inn @(27.0,77.2). They''re new in Forever, for The Drowned City, and worth 10,450 XP each.'
     it: '**Shady Saltseers** e **The Saltseer Captain** da Krazek, all''ultimo piano della inn @(27.0,77.2). Sono nuove di Forever, per The Drowned City, e valgono 10.450 XP l''una.'
     de: '**Shady Saltseers** und **The Saltseer Captain** von Krazek, im obersten Stock des Gasthauses @(27.0,77.2). Sie sind neu in Forever, für The Drowned City, und bringen je 10.450 XP.'
-- title: {en: 2 · The jungle (38–39), it: 2 · La giungla (38–39), de: '2 · Der Dschungel (38–39)'}
+    fr: '**Shady Saltseers** et **The Saltseer Captain** auprès de Krazek, à l''étage supérieur de l''auberge @(27.0,77.2). Elles sont nouvelles dans Forever, pour The Drowned City, et valent 10 450 XP chacune.'
+- title: {en: 2 · The jungle (38–39), it: 2 · La giungla (38–39), de: '2 · Der Dschungel (38–39)', fr: '2 · La jungle (38–39)'}
   steps:
   - id: s3007
     k: D
     en: '**Raptor Mastery**: 10 Jungle Stalkers around @(33.0,39.0)'
     it: '**Raptor Mastery**: 10 Jungle Stalker intorno a @(33.0,39.0)'
     de: '**Raptor Mastery**: 10 Jungle Stalkers bei @(33.0,39.0)'
+    fr: '**Raptor Mastery** : 10 Jungle Stalkers vers @(33.0,39.0)'
   - id: s3008
     k: D
     en: '**Some Assembly Required**: Snapjaw Crocolisk Skins along the stream from @(38.0,30.0) to the lake @(41.0,19.0)'
     it: '**Some Assembly Required**: Snapjaw Crocolisk Skin lungo il torrente da @(38.0,30.0) fino al lago @(41.0,19.0)'
     de: '**Some Assembly Required**: Snapjaw Crocolisk Skins entlang des Bachs von @(38.0,30.0) bis zum See @(41.0,19.0)'
+    fr: '**Some Assembly Required** : Snapjaw Crocolisk Skins le long du ruisseau de @(38.0,30.0) jusqu''au lac @(41.0,19.0)'
   - id: s3009
     k: D
     en: '**Water Elementals**: 6 Water Elemental Bracers from the Water Elementals on the island off the west coast @(20.0,23.0)'
     it: '**Water Elementals**: 6 Water Elemental Bracers dai Water Elemental sull''isola al largo della costa ovest @(20.0,23.0)'
     de: '**Water Elementals**: 6 Water Elemental Bracers von den Water Elementals auf der Insel vor der Westküste @(20.0,23.0)'
+    fr: '**Water Elementals** : 6 Water Elemental Bracers sur les Water Elementals de l''île au large de la côte ouest @(20.0,23.0)'
   - id: s3010
     k: D
     en: '**Venture Company Mining**: the Venture Co. goblins at the mine @(41.0,41.0)'
     it: '**Venture Company Mining**: i goblin della Venture Co. alla miniera @(41.0,41.0)'
     de: '**Venture Company Mining**: die Venture Co.-Goblins an der Mine @(41.0,41.0)'
+    fr: '**Venture Company Mining** : les gobelins Venture Co. à la mine @(41.0,41.0)'
   - id: s3011
     k: D
     en: '**Skullsplitter Tusks**: the Skullsplitter trolls in the camps around @(42.0,37.0)'
     it: '**Skullsplitter Tusks**: i troll Skullsplitter nei campi intorno a @(42.0,37.0)'
     de: '**Skullsplitter Tusks**: die Skullsplitter-Trolle in den Lagern bei @(42.0,37.0)'
+    fr: '**Skullsplitter Tusks** : les trolls Skullsplitter dans les camps vers @(42.0,37.0)'
   - id: s3045
     k: D
     en: '**Troll Witchery**: 4 Skullsplitter Fetishes from the Skullsplitter Mystics (39–40) and Witch Doctors (41–42), in the camps just southeast @(46.5,41.5)'
     it: '**Troll Witchery**: 4 Skullsplitter Fetish dagli Skullsplitter Mystic (39–40) e Witch Doctor (41–42), nei campi subito a sud-est @(46.5,41.5)'
     de: '**Troll Witchery**: 4 Skullsplitter Fetishes von den Skullsplitter Mystics (39–40) und Witch Doctors (41–42), in den Lagern gleich südöstlich @(46.5,41.5)'
+    fr: '**Troll Witchery** : 4 Skullsplitter Fetishes sur les Skullsplitter Mystics (39–40) et Witch Doctors (41–42), dans les camps juste au sud-est @(46.5,41.5)'
   - id: s3012
     k: T
     en: '**Raptor Mastery** at Nesingwary''s Expedition @(35.6,10.6)'
     it: '**Raptor Mastery** a Nesingwary''s Expedition @(35.6,10.6)'
     de: '**Raptor Mastery** bei Nesingwary''s Expedition abgeben @(35.6,10.6)'
+    fr: '**Raptor Mastery** à Nesingwary''s Expedition @(35.6,10.6)'
   - k: N
     en: 'Nesingwary then offers the last Raptor Mastery (Tethis, 43): skip it.'
     it: 'Nesingwary poi offre l''ultima Raptor Mastery (Tethis, 43): saltala.'
     de: 'Nesingwary bietet dann das letzte Raptor Mastery an (Tethis, 43): Überspring es.'
+    fr: 'Nesingwary te propose ensuite le dernier Raptor Mastery (Tethis, 43) : ignore-le.'
   - id: s3013
     k: A
     en: '**The Green Hills of Stranglethorn** at Nesingwary''s Expedition, only if you have all the pages for at least one chapter. Each chapter is worth 775 XP and the whole book 4,700.'
     it: '**The Green Hills of Stranglethorn** a Nesingwary''s Expedition, solo se hai tutte le pagine di almeno un capitolo. Ogni capitolo vale 775 XP e il libro intero 4.700.'
     de: '**The Green Hills of Stranglethorn** bei Nesingwary''s Expedition, nur wenn du alle Seiten für mindestens ein Kapitel hast. Jedes Kapitel bringt 775 XP und das ganze Buch 4.700.'
+    fr: '**The Green Hills of Stranglethorn** à Nesingwary''s Expedition, seulement si tu as toutes les pages d''au moins un chapitre. Chaque chapitre vaut 775 XP et le livre entier 4 700.'
   - id: s3014
     k: T
     en: '**The Green Hills of Stranglethorn** and its chapters at Nesingwary''s Expedition'
     it: '**The Green Hills of Stranglethorn** e i suoi capitoli a Nesingwary''s Expedition'
     de: '**The Green Hills of Stranglethorn** und seine Kapitel bei Nesingwary''s Expedition'
+    fr: '**The Green Hills of Stranglethorn** et ses chapitres à Nesingwary''s Expedition'
   - id: s3046
     k: G
     en: walk north to the Rebel Camp @(38.0,3.3)
     it: vai a nord fino al Rebel Camp @(38.0,3.3)
     de: 'geh nördlich zum Rebel Camp @(38.0,3.3)'
+    fr: 'va vers le nord jusqu''au Rebel Camp @(38.0,3.3)'
   - id: s3047
     k: T
     en: '**Troll Witchery** to Brother Nimetz @(37.8,3.4)'
     it: '**Troll Witchery** a Brother Nimetz @(37.8,3.4)'
     de: '**Troll Witchery** bei Brother Nimetz abgeben @(37.8,3.4)'
+    fr: '**Troll Witchery** à Brother Nimetz @(37.8,3.4)'
   - id: s3048
     k: A
     en: '**An Acquaintance in Southshore** from Brother Nimetz. It''s new in Forever and worth 3,150 XP.'
     it: '**An Acquaintance in Southshore** da Brother Nimetz. È nuova di Forever e vale 3.150 XP.'
     de: '**An Acquaintance in Southshore** von Brother Nimetz. Sie ist neu in Forever und bringt 3.150 XP.'
+    fr: '**An Acquaintance in Southshore** auprès de Brother Nimetz. Elle est nouvelle dans Forever et vaut 3 150 XP.'
 - title: '3 · Southshore: Loremaster Dibbs (39)'
   steps:
   - id: s3049
@@ -110,94 +129,113 @@ sections:
     en: take the road north into Duskwood and east to Darkshire, then fly from Darkshire to Southshore
     it: prendi la strada a nord verso Duskwood e poi a est fino a Darkshire, poi vola da Darkshire a Southshore
     de: 'nimm die Straße nach Norden nach Duskwood und östlich nach Darkshire, dann flieg von Darkshire nach Southshore'
+    fr: 'prends la route vers le nord jusqu''à Duskwood et vers l''est jusqu''à Darkshire, puis vole de Darkshire jusqu''à Southshore'
   - id: s3050
     k: T
     en: '**An Acquaintance in Southshore** to Loremaster Dibbs, in the house north of the inn @(50.6,57.0|Hillsbrad Foothills)'
     it: '**An Acquaintance in Southshore** a Loremaster Dibbs, nella casa a nord della inn @(50.6,57.0|Hillsbrad Foothills)'
     de: '**An Acquaintance in Southshore** bei Loremaster Dibbs abgeben, im Haus nördlich des Gasthauses @(50.6,57.0|Hillsbrad Foothills)'
+    fr: '**An Acquaintance in Southshore** à Loremaster Dibbs, dans la maison au nord de l''auberge @(50.6,57.0|Hillsbrad Foothills)'
   - id: s3051
     k: A
     en: '**Take Two With Water** and **Magics of the Drowned City** from Loremaster Dibbs. They''re new in Forever and worth 8,450 XP each.'
     it: '**Take Two With Water** e **Magics of the Drowned City** da Loremaster Dibbs. Sono nuove di Forever e valgono 8.450 XP l''una.'
     de: '**Take Two With Water** und **Magics of the Drowned City** von Loremaster Dibbs. Sie sind neu in Forever und bringen je 8.450 XP.'
+    fr: '**Take Two With Water** et **Magics of the Drowned City** auprès de Loremaster Dibbs. Elles sont nouvelles dans Forever et valent 8 450 XP chacune.'
   - id: s3052
     k: H
     en: hearth to Booty Bay
     it: hearthstone per Booty Bay
     de: 'Ruhestein nach Booty Bay'
-- title: {en: 4 · Booty Bay turn-ins (39), it: 4 · Consegne a Booty Bay (39), de: '4 · Abgaben in Booty Bay (39)'}
+    fr: 'utilise ta pierre de foyer pour Booty Bay'
+- title: {en: 4 · Booty Bay turn-ins (39), it: 4 · Consegne a Booty Bay (39), de: '4 · Abgaben in Booty Bay (39)', fr: '4 · Remises de quêtes à Booty Bay (39)'}
   steps:
   - id: s3022
     k: T
     en: '**Venture Company Mining** and **Skullsplitter Tusks**, to Crank Fizzlebub and Kebok'
     it: '**Venture Company Mining** e **Skullsplitter Tusks**, a Crank Fizzlebub e a Kebok'
     de: '**Venture Company Mining** und **Skullsplitter Tusks**, bei Crank Fizzlebub und Kebok abgeben'
+    fr: '**Venture Company Mining** et **Skullsplitter Tusks**, à Crank Fizzlebub et Kebok'
   - id: s3024
     k: T
     en: '**Water Elementals** to Baron Revilgaz @(27.2,76.9)'
     it: '**Water Elementals** a Baron Revilgaz @(27.2,76.9)'
     de: '**Water Elementals** bei Baron Revilgaz abgeben @(27.2,76.9)'
+    fr: '**Water Elementals** à Baron Revilgaz @(27.2,76.9)'
   - k: N
     en: 'The next step, Magical Analysis, goes to Stormwind: skip it.'
     it: 'Il passo successivo, Magical Analysis, va a Stormwind: saltalo.'
     de: 'Der nächste Schritt, Magical Analysis, geht nach Stormwind: Überspring ihn.'
+    fr: 'L''étape suivante, Magical Analysis, va à Stormwind : ignore-la.'
   - id: s3025
     k: T
     en: '**Some Assembly Required** to Drizzlik'
     it: '**Some Assembly Required** a Drizzlik'
     de: '**Some Assembly Required** bei Drizzlik abgeben'
+    fr: '**Some Assembly Required** à Drizzlik'
   - k: N
     en: 'Drizzlik then offers Excelsior: skip it, the crocolisk is elite.'
     it: 'Drizzlik poi offre Excelsior: saltala, il crocolisk è elite.'
     de: 'Drizzlik bietet dann Excelsior an: Überspring sie, das Krokodil ist Elite.'
+    fr: 'Drizzlik te propose ensuite Excelsior : ignore-la, le crocolisk est élite.'
   - id: s3026
     k: D
     en: '**The Bloodsail Buccaneers**: the Bloodsail Correspondence on the barrel at the pirate camp just north of Booty Bay @(27.3,69.5)'
     it: '**The Bloodsail Buccaneers**: la Bloodsail Correspondence sul barile al campo dei pirati subito a nord di Booty Bay @(27.3,69.5)'
     de: '**The Bloodsail Buccaneers**: die Bloodsail Correspondence auf dem Fass im Piratenlager gleich nördlich von Booty Bay @(27.3,69.5)'
+    fr: '**The Bloodsail Buccaneers** : la Bloodsail Correspondence sur le tonneau au camp de pirates juste au nord de Booty Bay @(27.3,69.5)'
   - id: s3027
     k: T
     en: '**The Bloodsail Buccaneers** at the letter'
     it: '**The Bloodsail Buccaneers** alla lettera'
     de: '**The Bloodsail Buccaneers** am Brief'
+    fr: '**The Bloodsail Buccaneers** à la lettre'
   - id: s3028
     k: A
     en: 'the next **The Bloodsail Buccaneers** from the letter: back to Booty Bay'
     it: 'la successiva **The Bloodsail Buccaneers** dalla lettera: torna a Booty Bay'
     de: 'das nächste **The Bloodsail Buccaneers** vom Brief: zurück nach Booty Bay'
+    fr: 'le **The Bloodsail Buccaneers** suivant avec la lettre : retourne à Booty Bay'
   - id: s3029
     k: D
     en: '**Scaring Shaky**: the gorillas northeast of Booty Bay @(32.0,65.0)'
     it: '**Scaring Shaky**: i gorilla a nord-est di Booty Bay @(32.0,65.0)'
     de: '**Scaring Shaky**: die Gorillas nordöstlich von Booty Bay @(32.0,65.0)'
+    fr: '**Scaring Shaky** : les gorilles au nord-est de Booty Bay @(32.0,65.0)'
   - id: s3030
     k: T
     en: '**Scaring Shaky** in Booty Bay, right after the tunnel'
     it: '**Scaring Shaky** a Booty Bay, subito dopo il tunnel'
     de: '**Scaring Shaky** in Booty Bay, direkt hinter dem Tunnel'
+    fr: '**Scaring Shaky** à Booty Bay, juste après le tunnel'
   - id: s3031
     k: A
     en: '**Return to MacKinley** and turn it in to "Sea Wolf" MacKinley, in the house across from the half ship'
     it: '**Return to MacKinley** e consegnala a "Sea Wolf" MacKinley, nella casa di fronte alla mezza barca'
     de: '**Return to MacKinley** und gib sie bei "Sea Wolf" MacKinley ab, im Haus gegenüber dem halben Schiff'
+    fr: '**Return to MacKinley** et rends-la à "Sea Wolf" MacKinley, dans la maison en face du demi-navire'
   - id: s3032
     k: T
     en: '**Return to MacKinley** to "Sea Wolf" MacKinley'
     it: '**Return to MacKinley** a "Sea Wolf" MacKinley'
     de: '**Return to MacKinley** bei "Sea Wolf" MacKinley abgeben'
+    fr: '**Return to MacKinley** à "Sea Wolf" MacKinley'
   - k: N
     en: 'MacKinley then offers Voodoo Dues: skip it.'
     it: 'MacKinley poi offre Voodoo Dues: saltala.'
     de: 'MacKinley bietet dann Voodoo Dues an: Überspring sie.'
+    fr: 'MacKinley te propose ensuite Voodoo Dues : ignore-la.'
   - id: s3033
     k: T
     en: '**The Bloodsail Buccaneers** to First Mate Crazz @(28.1,76.2)'
     it: '**The Bloodsail Buccaneers** a First Mate Crazz @(28.1,76.2)'
     de: '**The Bloodsail Buccaneers** bei First Mate Crazz abgeben @(28.1,76.2)'
+    fr: '**The Bloodsail Buccaneers** à First Mate Crazz @(28.1,76.2)'
   - k: N
     en: 'The rest of the Bloodsail chain is 41+: skip it.'
     it: 'Il resto della catena dei Bloodsail è 41+: saltalo.'
     de: 'Der Rest der Bloodsail-Questreihe ist 41+: Überspring ihn.'
+    fr: 'Le reste de la chaîne Bloodsail est niveau 41+ : ignore-le.'
 - title: 5 · The Drowned City (39–40)
   steps:
   - id: s3015
@@ -205,202 +243,239 @@ sections:
     en: 'with your group, swim down into the Sunken Hollow cave west of the Vile Reef. Bring water breathing if you can: the breath bar runs during the dive. @(21.4,27.8)'
     it: 'con il tuo gruppo, scendi nuotando nella grotta Sunken Hollow a ovest del Vile Reef. Se puoi, porta qualcosa per respirare sott''acqua: durante l''immersione la barra del respiro scende. @(21.4,27.8)'
     de: 'schwimm mit deiner Gruppe in die Sunken Hollow-Höhle westlich des Vile Reef hinunter. Bring Wasseratmung mit, wenn du kannst: Die Atemleiste läuft beim Tauchen. @(21.4,27.8)'
+    fr: 'avec ton groupe, nage vers le bas jusqu''à la grotte du Sunken Hollow à l''ouest du Vile Reef. Prends la respiration aquatique si tu peux : la barre de souffle tourne pendant la plongée. @(21.4,27.8)'
   - k: N
     en: 'Brinescale Skirmishers patrol the entrance. In the central pool, stay away from Zin''aka the shark: it kills most players in one hit.'
     it: 'All''ingresso pattugliano i Brinescale Skirmisher. Nella vasca centrale stai lontano da Zin''aka, lo squalo: uccide quasi tutti in un colpo.'
     de: 'Brinescale Skirmishers patrouillieren am Eingang. Bleib im zentralen Becken weg von Zin''aka, dem Hai: Er tötet die meisten Spieler mit einem Schlag.'
+    fr: 'Des Brinescale Skirmishers patrouillent à l''entrée. Dans le bassin central, reste loin de Zin''aka le requin : il tue la plupart des joueurs en un coup.'
   - id: s3016
     k: D
     en: '**Take Two With Water**: the rubbings of the four I''lalai tablets'
     it: '**Take Two With Water**: i calchi delle quattro tavole I''lalai'
     de: '**Take Two With Water**: die Abriebe der vier I''lalai-Tafeln'
+    fr: '**Take Two With Water** : les frottis des quatre tablettes I''lalai'
   - id: s3017
     k: D
     en: '**Magics of the Drowned City**: 5 I''lalai Fetishes from the trolls'
     it: '**Magics of the Drowned City**: 5 I''lalai Fetish dai troll'
     de: '**Magics of the Drowned City**: 5 I''lalai Fetishes von den Trollen'
+    fr: '**Magics of the Drowned City** : 5 I''lalai Fetishes sur les trolls'
   - id: s3018
     k: D
     en: '**Ancient Gurubashi Secrets**: the Ancient Gurubashi Idol from the Primeval Elemental'
     it: '**Ancient Gurubashi Secrets**: l''Ancient Gurubashi Idol dal Primeval Elemental'
     de: '**Ancient Gurubashi Secrets**: das Ancient Gurubashi Idol vom Primeval Elemental'
+    fr: '**Ancient Gurubashi Secrets** : l''Ancient Gurubashi Idol sur le Primeval Elemental'
   - id: s3019
     k: D
     en: '**Shady Saltseers**: 10 Voodoo-Infused Artifacts from the Saltseer pirates'
     it: '**Shady Saltseers**: 10 Voodoo-Infused Artifact dai pirati Saltseer'
     de: '**Shady Saltseers**: 10 Voodoo-Infused Artifacts von den Saltseer-Piraten'
+    fr: '**Shady Saltseers** : 10 Voodoo-Infused Artifacts sur les pirates Saltseer'
   - id: s3020
     k: D
     en: '**The Saltseer Captain**: kill Captain Dreadrise and 3 Saltseer Coroners'
     it: '**The Saltseer Captain**: uccidi Captain Dreadrise e 3 Saltseer Coroner'
     de: '**The Saltseer Captain**: Töte Captain Dreadrise und 3 Saltseer Coroners'
-- title: {en: 6 · Back to Booty Bay (40), it: 6 · Ritorno a Booty Bay (40), de: '6 · Zurück nach Booty Bay (40)'}
+    fr: '**The Saltseer Captain** : tue Captain Dreadrise et 3 Saltseer Coroners'
+- title: {en: 6 · Back to Booty Bay (40), it: 6 · Ritorno a Booty Bay (40), de: '6 · Zurück nach Booty Bay (40)', fr: '6 · Retour à Booty Bay (40)'}
   steps:
   - id: s3053
     k: G
     en: 'go back to Booty Bay: hearth if it''s ready, otherwise swim east to the shore and follow the coast south'
     it: 'torna a Booty Bay: con la hearthstone se è pronta, altrimenti nuota a est fino alla riva e segui la costa verso sud'
     de: 'geh zurück nach Booty Bay: Ruhestein, wenn er bereit ist, sonst schwimm östlich zum Ufer und folge der Küste nach Süden'
+    fr: 'retourne à Booty Bay : utilise ta pierre de foyer si elle est prête, sinon nage vers l''est jusqu''au rivage et suis la côte vers le sud'
   - id: s3023
     k: T
     en: '**Shady Saltseers** and **The Saltseer Captain** to Krazek, if you ran the dungeon'
     it: '**Shady Saltseers** e **The Saltseer Captain** a Krazek, se hai fatto il dungeon'
     de: '**Shady Saltseers** und **The Saltseer Captain** bei Krazek abgeben, wenn du den Dungeon gelaufen bist'
-- title: {en: '7 · Southshore, Dalaran and Ironforge (40)', it: '7 · Southshore, Dalaran e Ironforge (40)', de: '7 · Southshore, Dalaran und Ironforge (40)'}
+    fr: '**Shady Saltseers** et **The Saltseer Captain** à Krazek, si tu as fait le donjon'
+- title: {en: '7 · Southshore, Dalaran and Ironforge (40)', it: '7 · Southshore, Dalaran e Ironforge (40)', de: '7 · Southshore, Dalaran und Ironforge (40)', fr: '7 · Southshore, Dalaran et Ironforge (40)'}
   steps:
   - id: s3034
     k: G
     en: fly from Booty Bay to Southshore
     it: vola da Booty Bay a Southshore
     de: 'flieg von Booty Bay nach Southshore'
+    fr: 'vole de Booty Bay jusqu''à Southshore'
   - id: s3035
     k: T
     en: '**Take Two With Water** and **Magics of the Drowned City** to Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), if you ran the dungeon'
     it: '**Take Two With Water** e **Magics of the Drowned City** a Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), se hai fatto il dungeon'
     de: '**Take Two With Water** und **Magics of the Drowned City** bei Loremaster Dibbs abgeben @(50.6,57.0|Hillsbrad Foothills), wenn du den Dungeon gelaufen bist'
+    fr: '**Take Two With Water** et **Magics of the Drowned City** à Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), si tu as fait le donjon'
   - id: s3036
     k: A
     en: '**Findings for the Explorer''s League** and **The Web of Magic** from Loremaster Dibbs'
     it: '**Findings for the Explorer''s League** e **The Web of Magic** da Loremaster Dibbs'
     de: '**Findings for the Explorer''s League** und **The Web of Magic** von Loremaster Dibbs'
+    fr: '**Findings for the Explorer''s League** et **The Web of Magic** auprès de Loremaster Dibbs'
   - id: s3037
     k: G
     en: go north into Alterac Mountains and to Dalaran
     it: vai a nord nelle Alterac Mountains fino a Dalaran
     de: 'geh nördlich in die Alterac Mountains und nach Dalaran'
+    fr: 'va vers le nord dans les Alterac Mountains et jusqu''à Dalaran'
   - id: s3055
     k: D
     class: [rogue]
     en: '**Covert Extraction**: on the way, the Royal Aegis of Perenolde in the northern tower of the Ruins of Alterac @(41.4,40.2|Alterac Mountains) and the Blade of House Perenolde in the southern one @(38.5,58.0|Alterac Mountains). Ogres hold the ruins and elite ones ring the southern tower: stay in Stealth, nothing guards the heirlooms inside.'
     it: '**Covert Extraction**: lungo la strada, il Royal Aegis of Perenolde nella torre nord delle Ruins of Alterac @(41.4,40.2|Alterac Mountains) e la Blade of House Perenolde in quella sud @(38.5,58.0|Alterac Mountains). Le rovine sono degli ogre e intorno alla torre sud ci sono degli elite: resta in Stealth, dentro nessuno fa la guardia ai cimeli.'
     de: '**Covert Extraction**: unterwegs die Royal Aegis of Perenolde im nördlichen Turm der Ruins of Alterac @(41.4,40.2|Alterac Mountains) und die Blade of House Perenolde im südlichen @(38.5,58.0|Alterac Mountains). Oger halten die Ruinen und Elite-Oger umringen den südlichen Turm: Bleib im Schleichmodus, drinnen bewacht nichts die Erbstücke.'
+    fr: '**Covert Extraction** : en chemin, la Royal Aegis of Perenolde dans la tour nord des Ruins of Alterac @(41.4,40.2|Alterac Mountains) et la Blade of House Perenolde dans celle du sud @(38.5,58.0|Alterac Mountains). Des ogres tiennent les ruines et des élites entourent la tour sud : reste en Stealth, rien ne garde les reliques à l''intérieur.'
   - id: s3038
     k: T
     en: '**Ancient Gurubashi Secrets** to Archmage Timear, outside the Violet Hold'
     it: '**Ancient Gurubashi Secrets** ad Archmage Timear, fuori dalla Violet Hold'
     de: '**Ancient Gurubashi Secrets** bei Archmage Timear abgeben, vor der Violet Hold'
+    fr: '**Ancient Gurubashi Secrets** à Archmage Timear, devant la Violet Hold'
   - id: s3039
     k: T
     en: '**The Web of Magic** to Abra Cadabra in Dalaran: choose the blue reward'
     it: '**The Web of Magic** ad Abra Cadabra a Dalaran: scegli la reward blu'
     de: '**The Web of Magic** bei Abra Cadabra in Dalaran abgeben: Wähl die blaue Belohnung'
+    fr: '**The Web of Magic** à Abra Cadabra à Dalaran : choisis la récompense bleue'
   - id: s3054
     k: A
     en: '**Vengeance of the Highborne** from Ranath Nightstride, in the Dalaran inn @(17.8,66.0|Alterac Mountains). It''s a Krol''dok Stronghold quest (11,500 XP) for the Riverglades at 44: keep it.'
     it: '**Vengeance of the Highborne** da Ranath Nightstride, nella inn di Dalaran @(17.8,66.0|Alterac Mountains). È una quest di Krol''dok Stronghold (11.500 XP) per le Riverglades al 44: tienila.'
     de: '**Vengeance of the Highborne** von Ranath Nightstride, im Gasthaus von Dalaran @(17.8,66.0|Alterac Mountains). Sie ist eine Quest für Krol''dok Stronghold (11.500 XP) für die Riverglades mit 44: Heb sie auf.'
+    fr: '**Vengeance of the Highborne** auprès de Ranath Nightstride, dans l''auberge de Dalaran @(17.8,66.0|Alterac Mountains). C''est une quête de Krol''dok Stronghold (11 500 XP) pour les Riverglades au niveau 44 : garde-la.'
   - id: s3056
     k: G
     class: [rogue]
     en: ride back east through Alterac and up the trail behind Durnholde Keep to Ravenholdt Manor
     it: torna a est attraverso Alterac e su per il sentiero dietro Durnholde Keep fino a Ravenholdt Manor
     de: 'reite östlich zurück durch Alterac und den Pfad hinter Durnholde Keep hinauf zum Ravenholdt Manor'
+    fr: 'retourne vers l''est par Alterac et monte le sentier derrière Durnholde Keep jusqu''à Ravenholdt Manor'
   - id: s3057
     k: T
     class: [rogue]
     en: '**Covert Extraction** to Myrokos Silentform @(84.9,80.4|Alterac Mountains)'
     it: '**Covert Extraction** a Myrokos Silentform @(84.9,80.4|Alterac Mountains)'
     de: '**Covert Extraction** bei Myrokos Silentform abgeben @(84.9,80.4|Alterac Mountains)'
+    fr: '**Covert Extraction** à Myrokos Silentform @(84.9,80.4|Alterac Mountains)'
   - id: s3058
     k: G
     class: [rogue]
     en: back to Southshore
     it: torna a Southshore
     de: 'zurück nach Southshore'
+    fr: 'retourne à Southshore'
   - id: s3040
     k: G
     en: fly from Southshore to Ironforge
     it: vola da Southshore a Ironforge
     de: 'flieg von Southshore nach Ironforge'
+    fr: 'vole de Southshore jusqu''à Ironforge'
   - id: s3041
     k: T
     en: '**Findings for the Explorer''s League** to Historian Karnik in the Hall of Explorers: choose the blue reward'
     it: '**Findings for the Explorer''s League** a Historian Karnik nella Hall of Explorers: scegli la reward blu'
     de: '**Findings for the Explorer''s League** bei Historian Karnik in der Hall of Explorers abgeben: Wähl die blaue Belohnung'
+    fr: '**Findings for the Explorer''s League** à Historian Karnik dans le Hall of Explorers : choisis la récompense bleue'
   - id: s3042
     k: TR
     class: [priest]
     en: train your 40 ranks with High Priestess Mims @(24.8,10.0|Ironforge), and respec for Shadowform (see *Leveling talents* in the overview)
     it: i rank del 40 da High Priestess Mims @(24.8,10.0|Ironforge), e respec per Shadowform (vedi *Leveling talents* nella panoramica)
     de: 'lern deine Ränge von Level 40 bei High Priestess Mims @(24.8,10.0|Ironforge), und mach einen Respec auf Shadowform (siehe *Leveling talents* in der Übersicht)'
+    fr: 'apprends tes rangs de niveau 40 auprès de High Priestess Mims @(24.8,10.0|Ironforge), et refais ta spécialisation pour Shadowform (voir *Leveling talents* dans l''aperçu)'
   - id: s3043
     k: TR
     class: [warrior]
     en: train your 40 ranks with Kelv Sternhammer @(70.3,90.6|Ironforge)
     it: i rank del 40 da Kelv Sternhammer @(70.3,90.6|Ironforge)
     de: 'lern deine Ränge von Level 40 bei Kelv Sternhammer @(70.3,90.6|Ironforge)'
+    fr: 'apprends tes rangs de niveau 40 auprès de Kelv Sternhammer @(70.3,90.6|Ironforge)'
   - id: s3059
     k: TR
     class: [hunter]
     en: Volley, Aspect of the Pack, Track Giants and Mail, plus Freezing Trap (Rank 2), Hunter's Mark (Rank 3), Raptor Strike (Rank 6) and Distracting Shot (Rank 3), at 40 from Olmin Burningbeard @(70.9,83.6|Ironforge). From now on you can wear mail.
     it: Volley, Aspect of the Pack, Track Giants e Mail, più Freezing Trap (Rank 2), Hunter's Mark (Rank 3), Raptor Strike (Rank 6) e Distracting Shot (Rank 3), al 40 da Olmin Burningbeard @(70.9,83.6|Ironforge). Da ora puoi indossare il mail.
     de: 'Volley, Aspect of the Pack, Track Giants und Mail, dazu Freezing Trap (Rank 2), Hunter''s Mark (Rank 3), Raptor Strike (Rank 6) und Distracting Shot (Rank 3), auf Level 40 bei Olmin Burningbeard @(70.9,83.6|Ironforge). Ab jetzt kannst du Mail tragen.'
+    fr: 'Volley, Aspect of the Pack, Track Giants et Mail, plus Freezing Trap (Rank 2), Hunter''s Mark (Rank 3), Raptor Strike (Rank 6) et Distracting Shot (Rank 3), au niveau 40 auprès d''Olmin Burningbeard @(70.9,83.6|Ironforge). Dès maintenant tu peux porter de la maille.'
   - id: s3060
     k: TR
     class: [rogue]
     en: Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) and Feint (Rank 3) at 40 from Fenthwick @(51.5,15.3|Ironforge)
     it: Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) e Feint (Rank 3) al 40 da Fenthwick @(51.5,15.3|Ironforge)
     de: 'Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) und Feint (Rank 3) auf Level 40 bei Fenthwick @(51.5,15.3|Ironforge)'
+    fr: 'Safe Fall, Wound Poison II, Stealth (Rank 3), Eviscerate (Rank 6) et Feint (Rank 3) au niveau 40 auprès de Fenthwick @(51.5,15.3|Ironforge)'
   - id: s3061
     k: TR
     class: [shaman]
     en: Chain Heal, Call of the Spirits and Mail at 40 from Eldrun Stormbreaker @(47.1,13.8|Ironforge). From now on you can wear mail.
     it: Chain Heal, Call of the Spirits e Mail al 40 da Eldrun Stormbreaker @(47.1,13.8|Ironforge). Da ora puoi indossare il mail.
     de: 'Chain Heal, Call of the Spirits und Mail auf Level 40 bei Eldrun Stormbreaker @(47.1,13.8|Ironforge). Ab jetzt kannst du Mail tragen.'
+    fr: 'Chain Heal, Call of the Spirits et Mail au niveau 40 auprès d''Eldrun Stormbreaker @(47.1,13.8|Ironforge). Dès maintenant tu peux porter de la maille.'
   - id: s3068
     k: TR
     class: [paladin]
     en: Hammer of the Righteous at 40; plus your other 40 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
     it: Hammer of the Righteous al 40; più gli altri rank del 40, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
     de: 'Hammer of the Righteous auf 40; dazu deine anderen Ränge von 40, bei Brandur Ironhammer im Mystic Ward @(23.1,6.1|Ironforge)'
+    fr: 'Hammer of the Righteous au niveau 40 ; plus tes autres rangs de niveau 40, auprès de Brandur Ironhammer dans le Mystic Ward @(23.1,6.1|Ironforge)'
   - id: s3069
     k: A
     class: [paladin]
     en: '**The Tome of Nobility** from Brandur Ironhammer, at 40: Duthorian Rall in Stormwind takes it, on your Stormwind stop in *Riverglades II*'
     it: '**The Tome of Nobility** da Brandur Ironhammer, al 40: la prende Duthorian Rall a Stormwind, alla tappa di Stormwind in *Riverglades II*'
     de: '**The Tome of Nobility** von Brandur Ironhammer, auf 40: Duthorian Rall in Stormwind nimmt sie an, bei deinem Halt in Stormwind in *Riverglades II*'
+    fr: '**The Tome of Nobility** auprès de Brandur Ironhammer, au niveau 40 : Duthorian Rall à Stormwind la prend, à ton arrêt à Stormwind dans *Riverglades II*'
   - id: s3066
     k: TR
     class: [warlock]
     en: Howl of Terror at 40; plus your other 40 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
     it: Howl of Terror al 40; più gli altri rank del 40, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
     de: 'Howl of Terror auf 40; dazu deine anderen Ränge von 40, bei Briarthorn in der Forlorn Cavern @(50.3,5.6|Ironforge)'
+    fr: 'Howl of Terror au niveau 40 ; plus tes autres rangs de niveau 40, auprès de Briarthorn dans la Forlorn Cavern @(50.3,5.6|Ironforge)'
   - id: s3067
     k: A
     class: [warlock]
     en: '**Summon Felsteed** from Briarthorn, at 40. Strahad Farsan in Ratchet takes it: the route passes Ratchet at 49, in *Un''Goro Crater*. Your first mount from Apprentice Riding carries you until then'
     it: '**Summon Felsteed** da Briarthorn, al 40. La prende Strahad Farsan a Ratchet: il percorso passa da Ratchet al 49, in *Un''Goro Crater*. Fino ad allora ti porta la prima cavalcatura di Apprentice Riding'
     de: '**Summon Felsteed** von Briarthorn, auf 40. Strahad Farsan in Ratchet nimmt sie an: Die Route kommt mit 49 in Ratchet vorbei, in *Un''Goro Crater*. Dein erstes Reittier von Apprentice Riding trägt dich bis dahin'
+    fr: '**Summon Felsteed** auprès de Briarthorn, au niveau 40. Strahad Farsan à Ratchet la prend : la route passe par Ratchet au niveau 49, dans *Un''Goro Crater*. Ta première monture de l''Apprentice Riding te porte d''ici là'
   - id: s3064
     k: TR
     class: [mage]
     en: Frostfire Bolt at 40; plus your other 40 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
     it: Frostfire Bolt al 40; più gli altri rank del 40, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
     de: 'Frostfire Bolt auf 40; dazu deine anderen Ränge von 40, bei Juli Stormkettle in der Hall of Mysteries @(26.3,6.8|Ironforge)'
+    fr: 'Frostfire Bolt au niveau 40 ; plus tes autres rangs de niveau 40, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: s3065
     k: TR
     class: [mage]
     en: 'Portal: Ironforge at 40 from Milstaff Stormeye @(25.5,7.1|Ironforge)'
     it: 'Portal: Ironforge al 40 da Milstaff Stormeye @(25.5,7.1|Ironforge)'
     de: 'Portal: Ironforge auf 40 bei Milstaff Stormeye @(25.5,7.1|Ironforge)'
+    fr: 'Portal: Ironforge au niveau 40 auprès de Milstaff Stormeye @(25.5,7.1|Ironforge)'
   - id: s3044
     k: D
     en: 'learn Apprentice Riding and buy your first mount in Dun Morogh: 100 gold. Then set up your dual spec.'
     it: 'impara Apprentice Riding e compra la prima cavalcatura a Dun Morogh: 100 gold. Poi imposta la dual spec.'
     de: 'lern Apprentice Riding und kauf dein erstes Reittier in Dun Morogh: 100 Gold. Richte dann deine Dual-Skillung ein.'
+    fr: 'apprends Apprentice Riding et achète ta première monture à Dun Morogh : 100 pièces d''or. Puis configure ta double spécialisation.'
   - id: s3062
     k: G
     class: [druid]
     en: take the Deeprun Tram to Stormwind
     it: prendi il Deeprun Tram per Stormwind
     de: 'nimm die Deeprun Tram nach Stormwind'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind'
   - id: s3063
     k: TR
     class: [druid]
     en: Dire Bear Form, Hurricane, Feline Grace and Innervate at 40, plus the 38 ranks, from Sheldras Moontree @(35.9,67.4|Stormwind City). For the Riverglades, fly from Stormwind to Lakeshire instead of from Ironforge.
     it: Dire Bear Form, Hurricane, Feline Grace e Innervate al 40, più i rank del 38, da Sheldras Moontree @(35.9,67.4|Stormwind City). Per le Riverglades vola da Stormwind a Lakeshire invece che da Ironforge.
     de: 'Dire Bear Form, Hurricane, Feline Grace und Innervate auf 40, dazu die Ränge von 38, bei Sheldras Moontree @(35.9,67.4|Stormwind City). Für die Riverglades flieg von Stormwind nach Lakeshire statt von Ironforge.'
+    fr: 'Dire Bear Form, Hurricane, Feline Grace et Innervate au niveau 40, plus les rangs de niveau 38, auprès de Sheldras Moontree @(35.9,67.4|Stormwind City). Pour les Riverglades, vole de Stormwind jusqu''à Lakeshire plutôt que depuis Ironforge.'
   - k: N
     en: 'Level 40: the route goes on to the Riverglades (chapter *The Riverglades I*).'
     it: 'Livello 40: il percorso continua nelle Riverglades (capitolo *The Riverglades I*).'
     de: 'Level 40: Die Route führt weiter in die Riverglades (Kapitel *The Riverglades I*).'
+    fr: 'Niveau 40 : la route continue vers les Riverglades (chapitre *The Riverglades I*).'

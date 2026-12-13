@@ -38,6 +38,7 @@ python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
 ```sh
 lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise enUS
 lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise deDE
+lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise frFR
 lua -e "table.unpack=table.unpack or unpack" tools/harness.lua Stepwise itIT
 ```
 

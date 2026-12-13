@@ -6,7 +6,7 @@ zone: Silverpine Forest
 levels: 18–25
 faction: horde
 sections:
-- title: {en: 1 · Before the run (18+), it: 1 · Prima della run (18+), de: '1 · Vor dem Run (18+)'}
+- title: {en: 1 · Before the run (18+), it: 1 · Prima della run (18+), de: '1 · Vor dem Run (18+)', fr: '1 · Avant le donjon (18+)'}
   steps:
   - id: ysf001
     k: A
@@ -14,31 +14,36 @@ sections:
     en: '**The Book of Ur** from Keeper Bel''dugur, in the Apothecarium @(53.7,54.5|Undercity)'
     it: '**The Book of Ur** dal Keeper Bel''dugur, nell''Apothecarium @(53.7,54.5|Undercity)'
     de: '**The Book of Ur** von Keeper Bel''dugur, im Apothecarium @(53.7,54.5|Undercity)'
+    fr: '**The Book of Ur** auprès de Keeper Bel''dugur, dans l''Apothecarium @(53.7,54.5|Undercity)'
   - id: ysf002
     k: G
     loc: out
     en: out of the Undercity and south along the road into Silverpine Forest, to the Sepulcher
     it: esci da Undercity e vai a sud lungo la strada fino a Silverpine Forest, al Sepulcher
     de: 'aus der Undercity und südlich die Straße entlang in den Silverpine Forest, zum Sepulcher'
+    fr: 'sors de l''Undercity et va vers le sud par la route jusqu''à Silverpine Forest, au Sepulcher'
   - id: ysf003
     k: A
     loc: out
     en: '**Deathstalkers in Shadowfang** from High Executor Hadrec @(43.4,40.9|Silverpine Forest)'
     it: '**Deathstalkers in Shadowfang** dall''High Executor Hadrec @(43.4,40.9|Silverpine Forest)'
     de: '**Deathstalkers in Shadowfang** von High Executor Hadrec @(43.4,40.9|Silverpine Forest)'
+    fr: '**Deathstalkers in Shadowfang** auprès de High Executor Hadrec @(43.4,40.9|Silverpine Forest)'
   - id: ysf004
     k: A
     loc: out
     en: '**Arugal Must Die** from Dalar Dawnweaver, beside him @(44.2,39.8|Silverpine Forest)'
     it: '**Arugal Must Die** da Dalar Dawnweaver, accanto a lui @(44.2,39.8|Silverpine Forest)'
     de: '**Arugal Must Die** von Dalar Dawnweaver, direkt daneben @(44.2,39.8|Silverpine Forest)'
+    fr: '**Arugal Must Die** auprès de Dalar Dawnweaver, juste à côté @(44.2,39.8|Silverpine Forest)'
   - id: ysf005
     k: G
     loc: out
     en: south along the road to Shadowfang Keep, on the hill above Pyrewood Village @(45.0,67.8|Silverpine Forest)
     it: a sud lungo la strada fino a Shadowfang Keep, sulla collina sopra Pyrewood Village @(45.0,67.8|Silverpine Forest)
     de: 'südlich die Straße entlang nach Shadowfang Keep, auf dem Hügel über Pyrewood Village @(45.0,67.8|Silverpine Forest)'
-- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen'}
+    fr: 'va vers le sud par la route jusqu''à Shadowfang Keep, sur la colline au-dessus de Pyrewood Village @(45.0,67.8|Silverpine Forest)'
+- title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: ysf006
     k: T
@@ -46,19 +51,22 @@ sections:
     en: '**Deathstalkers in Shadowfang**: free Deathstalker Adamant from his cell in the first courtyard, after Rethilgore, then find Deathstalker Vincent further into the courtyard. The quest ends with Vincent.'
     it: '**Deathstalkers in Shadowfang**: libera il Deathstalker Adamant dalla sua cella nel primo cortile, dopo Rethilgore, poi trova il Deathstalker Vincent più avanti nel cortile. La quest finisce da Vincent.'
     de: '**Deathstalkers in Shadowfang**: Befreie Deathstalker Adamant aus seiner Zelle im ersten Innenhof, nach Rethilgore, und such dann Deathstalker Vincent weiter hinten im Hof. Die Quest endet bei Vincent.'
+    fr: '**Deathstalkers in Shadowfang** : libère Deathstalker Adamant de sa cellule dans la première cour, après Rethilgore, puis trouve Deathstalker Vincent plus loin dans la cour. La quête se termine avec Vincent.'
   - id: ysf007
     k: D
     loc: in
     en: '**The Book of Ur**: the book on a shelf in Fenrus the Devourer''s round room. Easy to forget after the fight: every player on the quest loots it.'
     it: '**The Book of Ur**: il libro su uno scaffale nella stanza rotonda di Fenrus the Devourer. Facile da dimenticare dopo lo scontro: ogni giocatore con la quest lo raccoglie.'
     de: '**The Book of Ur**: das Buch liegt auf einem Regal in Fenrus the Devourers rundem Raum. Nach dem Kampf leicht zu vergessen: Jeder Spieler mit der Quest lootet es.'
+    fr: '**The Book of Ur** : le livre est sur une étagère dans la salle ronde de Fenrus the Devourer. Facile à oublier après le combat : chaque joueur qui a la quête doit le looter.'
   - id: ysf008
     k: D
     loc: in
     en: '**Arugal Must Die**: the Head of Arugal from Archmage Arugal, the last boss'
     it: '**Arugal Must Die**: la Head of Arugal dall''Archmage Arugal, l''ultimo boss'
     de: '**Arugal Must Die**: der Head of Arugal von Archmage Arugal, dem letzten Boss'
-- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run'}
+    fr: '**Arugal Must Die** : la Head of Arugal, sur Archmage Arugal, le dernier boss'
+- title: {en: 3 · After the run, it: 3 · Dopo la run, de: '3 · Nach dem Run', fr: '3 · Après le donjon'}
   steps:
   - id: ysf009
     k: T
@@ -66,9 +74,11 @@ sections:
     en: '**Arugal Must Die** to Dalar Dawnweaver, at the Sepulcher @(44.2,39.8|Silverpine Forest)'
     it: '**Arugal Must Die** a Dalar Dawnweaver, al Sepulcher @(44.2,39.8|Silverpine Forest)'
     de: '**Arugal Must Die** bei Dalar Dawnweaver abgeben, am Sepulcher @(44.2,39.8|Silverpine Forest)'
+    fr: '**Arugal Must Die** à Dalar Dawnweaver, au Sepulcher @(44.2,39.8|Silverpine Forest)'
   - id: ysf010
     k: T
     loc: out
     en: '**The Book of Ur** to Keeper Bel''dugur, in the Apothecarium @(53.7,54.5|Undercity)'
     it: '**The Book of Ur** al Keeper Bel''dugur, nell''Apothecarium @(53.7,54.5|Undercity)'
     de: '**The Book of Ur** bei Keeper Bel''dugur abgeben, im Apothecarium @(53.7,54.5|Undercity)'
+    fr: '**The Book of Ur** à Keeper Bel''dugur, dans l''Apothecarium @(53.7,54.5|Undercity)'

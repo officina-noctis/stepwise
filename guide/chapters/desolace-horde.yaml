@@ -6,83 +6,98 @@ zone: Desolace
 levels: 33–35
 provisional: true
 sections:
-- title: {en: 1 · Through the Charred Vale (33), it: 1 · Attraverso la Charred Vale (33), de: '1 · Durch das Charred Vale (33)'}
+- title: {en: 1 · Through the Charred Vale (33), it: 1 · Attraverso la Charred Vale (33), de: '1 · Durch das Charred Vale (33)', fr: '1 · À travers la Charred Vale (33)'}
   steps:
   - id: dh051
     k: G
     en: 'north-west from Sun Rock Retreat, up to the abandoned camp on the hill @(40.6,52.4|Stonetalon Mountains)'
     it: 'a nord-ovest da Sun Rock Retreat, fino all''accampamento abbandonato sulla collina @(40.6,52.4|Stonetalon Mountains)'
     de: 'nordwestlich von Sun Rock Retreat, hoch zum verlassenen Lager auf dem Hügel @(40.6,52.4|Stonetalon Mountains)'
+    fr: 'va vers le nord-ouest depuis Sun Rock Retreat, jusqu''au camp abandonné sur la colline @(40.6,52.4|Stonetalon Mountains)'
   - id: dh052
     k: T
     en: '**Stepping Stones** at the Pocket Litter, on top of a box in the abandoned camp @(40.6,52.4|Stonetalon Mountains)'
     it: '**Stepping Stones** alla Pocket Litter, sopra una cassa nell''accampamento abbandonato @(40.6,52.4|Stonetalon Mountains)'
     de: '**Stepping Stones** am Pocket Litter, auf einer Kiste im verlassenen Lager @(40.6,52.4|Stonetalon Mountains)'
+    fr: '**Stepping Stones** au Pocket Litter, sur une caisse dans le camp abandonné @(40.6,52.4|Stonetalon Mountains)'
   - id: dh053
     k: A
     en: '**Scramble** from the same Pocket Litter'
     it: '**Scramble** dalla stessa Pocket Litter'
     de: '**Scramble** vom selben Pocket Litter'
+    fr: '**Scramble** auprès du même Pocket Litter'
   - id: dh054
     k: T
     en: '**Scramble** at the Mound of Dirt on the hillside: from the camp go north up the hill, and the mound is below you on the slope. Jump down onto it without falling too far. @(39.6,49.9|Stonetalon Mountains)'
     it: '**Scramble** al Mound of Dirt sul pendio: dall''accampamento sali a nord sulla collina, e il cumulo è sotto di te sul pendio. Salta giù senza cadere troppo in basso. @(39.6,49.9|Stonetalon Mountains)'
     de: '**Scramble** am Mound of Dirt am Hang: Geh vom Lager nördlich den Hügel hinauf, der Hügel liegt unter dir am Hang. Spring darauf hinunter, ohne zu tief zu fallen. @(39.6,49.9|Stonetalon Mountains)'
+    fr: '**Scramble** au Mound of Dirt sur le flanc de colline : depuis le camp, monte vers le nord sur la colline, et le tas est sous toi sur la pente. Saute dessus sans tomber de trop haut. @(39.6,49.9|Stonetalon Mountains)'
   - id: dh055
     k: A
     en: '**Wet Job** from the Mound of Dirt. The next step is on the Loch Modan dam, at the end of the Arathi chapter.'
     it: '**Wet Job** dal Mound of Dirt. Il prossimo passo è sulla diga di Loch Modan, alla fine del capitolo di Arathi.'
     de: '**Wet Job** vom Mound of Dirt. Der nächste Schritt ist am Damm von Loch Modan, am Ende des Arathi-Kapitels.'
+    fr: '**Wet Job** auprès du Mound of Dirt. L''étape suivante est sur le barrage de Loch Modan, à la fin du chapitre Arathi.'
   - id: dh001
     k: G
     en: 'back past Sun Rock Retreat and south along the road, through the Charred Vale and into Desolace'
     it: 'torna oltre Sun Rock Retreat e a sud lungo la strada, attraverso la Charred Vale fino a Desolace'
     de: 'zurück an Sun Rock Retreat vorbei und südlich die Straße entlang, durch das Charred Vale nach Desolace'
+    fr: 'repasse devant Sun Rock Retreat et va vers le sud par la route, à travers la Charred Vale jusqu''à Desolace'
   - id: dh002
     k: G
     en: 'south along the road to Ghost Walker Post, in the middle of the zone @(56.2,59.6)'
     it: 'a sud lungo la strada fino a Ghost Walker Post, al centro della zona @(56.2,59.6)'
     de: 'südlich die Straße entlang zum Ghost Walker Post, in der Mitte der Zone @(56.2,59.6)'
+    fr: 'va vers le sud par la route jusqu''à Ghost Walker Post, au milieu de la zone @(56.2,59.6)'
   - k: N
     en: 'Keep away from Nijel''s Point, the Alliance town in the north-east.'
     it: 'Stai lontano da Nijel''s Point, la città dell''Alleanza a nord-est.'
     de: 'Halte dich von Nijel''s Point fern, der Allianz-Stadt im Nordosten.'
-- title: {en: 2 · Ghost Walker Post and the kodos (33), it: 2 · Ghost Walker Post e i kodo (33), de: '2 · Ghost Walker Post und die Kodos (33)'}
+    fr: 'Évite Nijel''s Point, la ville de l''Alliance au nord-est.'
+- title: {en: 2 · Ghost Walker Post and the kodos (33), it: 2 · Ghost Walker Post e i kodo (33), de: '2 · Ghost Walker Post und die Kodos (33)', fr: '2 · Ghost Walker Post et les kodos (33)'}
   steps:
   - id: dh003
     k: T
     en: '**Family Tree** to Nataka Longhorn, at the north end of the post @(55.4,55.8)'
     it: '**Family Tree** a Nataka Longhorn, all''estremità nord dell''avamposto @(55.4,55.8)'
     de: '**Family Tree** bei Nataka Longhorn abgeben, am Nordende des Postens @(55.4,55.8)'
+    fr: '**Family Tree** à Nataka Longhorn, à l''extrémité nord du poste @(55.4,55.8)'
   - id: dh004
     k: A
     en: '**Catch of the Day** from Nataka Longhorn'
     it: '**Catch of the Day** da Nataka Longhorn'
     de: '**Catch of the Day** von Nataka Longhorn'
+    fr: '**Catch of the Day** auprès de Nataka Longhorn'
   - id: dh005
     k: A
     en: '**Khan Dez''hepah** from Felgur Twocuts @(56.2,59.6)'
     it: '**Khan Dez''hepah** da Felgur Twocuts @(56.2,59.6)'
     de: '**Khan Dez''hepah** von Felgur Twocuts @(56.2,59.6)'
+    fr: '**Khan Dez''hepah** auprès de Felgur Twocuts @(56.2,59.6)'
   - k: N
     en: 'Skip Gurda Wildmane''s Magram and Gelkis quests: they need Friendly standing with a centaur clan, a long grind.'
     it: 'Salta le missioni Magram e Gelkis di Gurda Wildmane: chiedono la reputazione Friendly con un clan di centauri, un grind lungo.'
     de: 'Überspring Gurda Wildmanes Magram- und Gelkis-Quests: Sie brauchen Freundlich-Ansehen bei einem Centaur-Clan, ein langer Grind.'
+    fr: 'Ignore les quêtes Magram et Gelkis de Gurda Wildmane : elles demandent la réputation Amical avec un clan de centaures, un long farm.'
   - id: dh006
     k: A
     en: '**Kodo Roundup** from Smeed Scrabblescrew, east of the post @(60.9,61.9)'
     it: '**Kodo Roundup** da Smeed Scrabblescrew, a est dell''avamposto @(60.9,61.9)'
     de: '**Kodo Roundup** von Smeed Scrabblescrew, östlich des Postens @(60.9,61.9)'
+    fr: '**Kodo Roundup** auprès de Smeed Scrabblescrew, à l''est du poste @(60.9,61.9)'
   - id: dh007
     k: D
     en: '**Kodo Roundup**: use the Kodo Kombobulator on the kodos in the Kodo Graveyard and walk each one back to Smeed, five in all @(51.0,58.0)'
     it: '**Kodo Roundup**: usa il Kodo Kombobulator sui kodo del Kodo Graveyard e riporta ognuno da Smeed, cinque in tutto @(51.0,58.0)'
     de: '**Kodo Roundup**: Benutze den Kodo Kombobulator an den Kodos im Kodo Graveyard und führe jeden zurück zu Smeed, insgesamt fünf @(51.0,58.0)'
+    fr: '**Kodo Roundup** : utilise le Kodo Kombobulator sur les kodos du Kodo Graveyard et ramène-les un par un à Smeed, cinq en tout @(51.0,58.0)'
   - id: dh008
     k: T
     en: '**Kodo Roundup** to Smeed Scrabblescrew @(60.9,61.9)'
     it: '**Kodo Roundup** a Smeed Scrabblescrew @(60.9,61.9)'
     de: '**Kodo Roundup** bei Smeed Scrabblescrew abgeben @(60.9,61.9)'
+    fr: '**Kodo Roundup** à Smeed Scrabblescrew @(60.9,61.9)'
 - title: 3 · Shadowprey Village (33)
   steps:
   - id: dh009
@@ -90,88 +105,105 @@ sections:
     en: 'west along the road to Shadowprey Village, on the south-west coast @(24.1,68.2)'
     it: 'a ovest lungo la strada fino a Shadowprey Village, sulla costa sud-ovest @(24.1,68.2)'
     de: 'westlich die Straße entlang nach Shadowprey Village, an der Südwestküste @(24.1,68.2)'
+    fr: 'va vers l''ouest par la route jusqu''à Shadowprey Village, sur la côte sud-ouest @(24.1,68.2)'
   - id: dh010
     k: D
     en: 'learn the Shadowprey Village flight path from Thalon @(21.6,74.1)'
     it: 'impara il flight path di Shadowprey Village da Thalon @(21.6,74.1)'
     de: 'lern den Flugpunkt Shadowprey Village bei Thalon @(21.6,74.1)'
+    fr: 'apprends le point de vol de Shadowprey Village auprès de Thalon @(21.6,74.1)'
   - id: dh011
     k: H
     en: 'set your hearthstone with Innkeeper Sikewa @(24.1,68.2)'
     it: 'imposta l''hearthstone da Innkeeper Sikewa @(24.1,68.2)'
     de: 'setz deinen Ruhestein bei Innkeeper Sikewa @(24.1,68.2)'
+    fr: 'définis ta pierre de foyer auprès d''Innkeeper Sikewa @(24.1,68.2)'
   - id: dh012
     k: A
     en: '**Hate the Hatefury** from Aka''rai @(25.3,67.1)'
     it: '**Hate the Hatefury** da Aka''rai @(25.3,67.1)'
     de: '**Hate the Hatefury** von Aka''rai @(25.3,67.1)'
+    fr: '**Hate the Hatefury** auprès d''Aka''rai @(25.3,67.1)'
   - id: dh013
     k: A
     en: '**Hand of Iruxos** from Taiga Wisemane @(25.8,68.2)'
     it: '**Hand of Iruxos** da Taiga Wisemane @(25.8,68.2)'
     de: '**Hand of Iruxos** von Taiga Wisemane @(25.8,68.2)'
+    fr: '**Hand of Iruxos** auprès de Taiga Wisemane @(25.8,68.2)'
   - id: dh014
     k: A
     en: '**Hunting in Stranglethorn** from Roon Wildmane @(25.1,72.3). Keep it for the next visit to Stranglethorn.'
     it: '**Hunting in Stranglethorn** da Roon Wildmane @(25.1,72.3). Tienila per la prossima visita a Stranglethorn.'
     de: '**Hunting in Stranglethorn** von Roon Wildmane @(25.1,72.3). Heb sie für den nächsten Besuch in Stranglethorn auf.'
+    fr: '**Hunting in Stranglethorn** auprès de Roon Wildmane @(25.1,72.3). Garde-la pour la prochaine visite à Stranglethorn.'
   - id: dh015
     k: A
     en: '**Clam Bait** from Mai''Lahii @(22.6,72.0)'
     it: '**Clam Bait** da Mai''Lahii @(22.6,72.0)'
     de: '**Clam Bait** von Mai''Lahii @(22.6,72.0)'
+    fr: '**Clam Bait** auprès de Mai''Lahii @(22.6,72.0)'
   - id: dh016
     k: A
     en: '**Other Fish to Fry** from Drulzegar Skraghook @(23.3,72.9)'
     it: '**Other Fish to Fry** da Drulzegar Skraghook @(23.3,72.9)'
     de: '**Other Fish to Fry** von Drulzegar Skraghook @(23.3,72.9)'
+    fr: '**Other Fish to Fry** auprès de Drulzegar Skraghook @(23.3,72.9)'
   - id: dh017
     k: D
     en: '**Catch of the Day**: talk to Jinar''Zillen by the docks for the Bloodbelly Fish @(22.4,73.1)'
     it: '**Catch of the Day**: parla con Jinar''Zillen vicino ai moli per i Bloodbelly Fish @(22.4,73.1)'
     de: '**Catch of the Day**: Sprich mit Jinar''Zillen an den Docks für den Bloodbelly Fish @(22.4,73.1)'
-- title: {en: 4 · The coast and the naga (34), it: 4 · La costa e i naga (34), de: '4 · Die Küste und die Naga (34)'}
+    fr: '**Catch of the Day** : parle à Jinar''Zillen près des quais pour le Bloodbelly Fish @(22.4,73.1)'
+- title: {en: 4 · The coast and the naga (34), it: 4 · La costa e i naga (34), de: '4 · Die Küste und die Naga (34)', fr: '4 · La côte et les nagas (34)'}
   steps:
   - id: dh018
     k: G
     en: 'north along the coast to the Karnitol wreck, on the beach below the tower of Ethel Rethor @(36.1,30.4)'
     it: 'a nord lungo la costa fino al relitto della Karnitol, sulla spiaggia sotto la torre di Ethel Rethor @(36.1,30.4)'
     de: 'nördlich die Küste entlang zum Wrack der Karnitol, am Strand unter dem Turm von Ethel Rethor @(36.1,30.4)'
+    fr: 'va vers le nord le long de la côte jusqu''à l''épave du Karnitol, sur la plage sous la tour d''Ethel Rethor @(36.1,30.4)'
   - id: dh019
     k: A
     en: '**Claim Rackmore''s Treasure!** from Rackmore''s Log, at the wreck @(36.1,30.4)'
     it: '**Claim Rackmore''s Treasure!** dal Rackmore''s Log, al relitto @(36.1,30.4)'
     de: '**Claim Rackmore''s Treasure!** von Rackmore''s Log, am Wrack @(36.1,30.4)'
+    fr: '**Claim Rackmore''s Treasure!** auprès de Rackmore''s Log, à l''épave @(36.1,30.4)'
   - id: dh020
     k: D
     en: '**Clam Bait**: Soft-shelled Clam Meat from the Giant Softshell Clams in the shallows and the Enraged Reef Crawlers around the wreck @(33.2,29.1)'
     it: '**Clam Bait**: Soft-shelled Clam Meat dalle Giant Softshell Clam nelle acque basse e dagli Enraged Reef Crawler attorno al relitto @(33.2,29.1)'
     de: '**Clam Bait**: Soft-shelled Clam Meat von den Giant Softshell Clams in den Untiefen und den Enraged Reef Crawlers um das Wrack @(33.2,29.1)'
+    fr: '**Clam Bait** : Soft-shelled Clam Meat sur les Giant Softshell Clams dans les hauts-fonds et les Enraged Reef Crawlers autour de l''épave @(33.2,29.1)'
   - id: dh021
     k: D
     en: '**Claim Rackmore''s Treasure!**: Rackmore''s Silver Key from the Drysnap crawlers and pincers in the same shallows @(33.0,31.0)'
     it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Silver Key dai Drysnap Crawler e Pincer nelle stesse acque @(33.0,31.0)'
     de: '**Claim Rackmore''s Treasure!**: Rackmore''s Silver Key von den Drysnap Crawlers und Pincers in denselben Untiefen @(33.0,31.0)'
+    fr: '**Claim Rackmore''s Treasure!** : la Rackmore''s Silver Key sur les crabes et les pinces Drysnap dans les mêmes hauts-fonds @(33.0,31.0)'
   - id: dh022
     k: A
     en: '**Sceptre of Light** from Azore Aldamort, at the top of the tower @(38.9,27.2)'
     it: '**Sceptre of Light** da Azore Aldamort, in cima alla torre @(38.9,27.2)'
     de: '**Sceptre of Light** von Azore Aldamort, oben im Turm @(38.9,27.2)'
+    fr: '**Sceptre of Light** auprès d''Azore Aldamort, en haut de la tour @(38.9,27.2)'
   - id: dh023
     k: D
     en: '**Other Fish to Fry**: 7 Slitherblade Naga, 5 Sorceresses and 7 Myrmidons, north along the coast @(36.7,23.1) to @(32.1,14.7)'
     it: '**Other Fish to Fry**: 7 Slitherblade Naga, 5 Sorceress e 7 Myrmidon, a nord lungo la costa @(36.7,23.1) fino a @(32.1,14.7)'
     de: '**Other Fish to Fry**: 7 Slitherblade Naga, 5 Sorceresses und 7 Myrmidons, nördlich die Küste entlang @(36.7,23.1) bis @(32.1,14.7)'
+    fr: '**Other Fish to Fry** : 7 Slitherblade Naga, 5 Sorceresses et 7 Myrmidons, vers le nord le long de la côte @(36.7,23.1) jusqu''à @(32.1,14.7)'
   - id: dh024
     k: D
     en: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key from the same naga'
     it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Golden Key dagli stessi naga'
     de: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key von denselben Naga'
+    fr: '**Claim Rackmore''s Treasure!** : la Rackmore''s Golden Key sur les mêmes nagas'
   - id: dh025
     k: T
     en: '**Claim Rackmore''s Treasure!**: swim north-west to Ranazjar Isle and open Rackmore''s Chest @(30.0,8.7)'
     it: '**Claim Rackmore''s Treasure!**: nuota a nord-ovest fino a Ranazjar Isle e apri il Rackmore''s Chest @(30.0,8.7)'
     de: '**Claim Rackmore''s Treasure!**: Schwimm nordwestlich zur Ranazjar Isle und öffne Rackmore''s Chest @(30.0,8.7)'
+    fr: '**Claim Rackmore''s Treasure!** : nage vers le nord-ouest jusqu''à Ranazjar Isle et ouvre Rackmore''s Chest @(30.0,8.7)'
 - title: 5 · Thunder Axe Fortress (34)
   steps:
   - id: dh026
@@ -179,139 +211,167 @@ sections:
     en: 'east to Thunder Axe Fortress @(54.0,28.0)'
     it: 'a est fino a Thunder Axe Fortress @(54.0,28.0)'
     de: 'östlich zur Thunder Axe Fortress @(54.0,28.0)'
+    fr: 'va vers l''est jusqu''à Thunder Axe Fortress @(54.0,28.0)'
   - id: dh027
     k: D
     en: '**Sceptre of Light**: kill the Burning Blade Seer in the tower to the right of the entrance @(55.2,30.1)'
     it: '**Sceptre of Light**: uccidi il Burning Blade Seer nella torre a destra dell''ingresso @(55.2,30.1)'
     de: '**Sceptre of Light**: Töte den Burning Blade Seer im Turm rechts vom Eingang @(55.2,30.1)'
+    fr: '**Sceptre of Light** : tue le Burning Blade Seer dans la tour à droite de l''entrée @(55.2,30.1)'
   - id: dh028
     k: D
     en: '**Hand of Iruxos**: use the Demon Pick on the red crystal in the main building, then kill the level 37 Demon Spirit that comes out for the Demon Box @(55.0,26.6)'
     it: '**Hand of Iruxos**: usa la Demon Pick sul cristallo rosso nell''edificio principale, poi uccidi il Demon Spirit di livello 37 che esce per la Demon Box @(55.0,26.6)'
     de: '**Hand of Iruxos**: Benutze die Demon Pick am roten Kristall im Hauptgebäude, dann töte den Demon Spirit auf Level 37, der herauskommt, für die Demon Box @(55.0,26.6)'
+    fr: '**Hand of Iruxos** : utilise le Demon Pick sur le cristal rouge dans le bâtiment principal, puis tue le Demon Spirit de niveau 37 qui en sort pour le Demon Box @(55.0,26.6)'
   - id: dh029
     k: A
     en: '**The Corrupter** from the Flayed Demon Skin, if one dropped from the Burning Blade'
     it: '**The Corrupter** dalla Flayed Demon Skin, se è caduta da un Burning Blade'
     de: '**The Corrupter** von der Flayed Demon Skin, wenn eine von den Burning Blade gedroppt ist'
+    fr: '**The Corrupter** avec la Flayed Demon Skin, si elle est tombée d''un Burning Blade'
   - id: dh030
     k: G
     en: 'back west to the tower of Ethel Rethor @(38.9,27.2)'
     it: 'torna a ovest alla torre di Ethel Rethor @(38.9,27.2)'
     de: 'zurück nach Westen zum Turm von Ethel Rethor @(38.9,27.2)'
+    fr: 'retourne vers l''ouest jusqu''à la tour d''Ethel Rethor @(38.9,27.2)'
   - id: dh031
     k: T
     en: '**Sceptre of Light** to Azore Aldamort @(38.9,27.2)'
     it: '**Sceptre of Light** ad Azore Aldamort @(38.9,27.2)'
     de: '**Sceptre of Light** bei Azore Aldamort abgeben @(38.9,27.2)'
+    fr: '**Sceptre of Light** à Azore Aldamort @(38.9,27.2)'
   - k: N
     en: 'Skip Azore''s Book of the Ancients: Lord Kragaru is level 38.'
     it: 'Salta Book of the Ancients di Azore: Lord Kragaru è di livello 38.'
     de: 'Überspring Azores Book of the Ancients: Lord Kragaru ist Level 38.'
-- title: {en: '6 · Sargeron and Khan Dez''hepah (34–35)', it: '6 · Sargeron e Khan Dez''hepah (34–35)', de: '6 · Sargeron und Khan Dez''hepah (34–35)'}
+    fr: 'Ignore Book of the Ancients d''Azore : Lord Kragaru est de niveau 38.'
+- title: {en: '6 · Sargeron and Khan Dez''hepah (34–35)', it: '6 · Sargeron e Khan Dez''hepah (34–35)', de: '6 · Sargeron und Khan Dez''hepah (34–35)', fr: '6 · Sargeron et Khan Dez''hepah (34–35)'}
   steps:
   - id: dh032
     k: G
     en: 'east past Thunder Axe Fortress to Sargeron, the satyr camp in the north-east @(75.5,19.5)'
     it: 'a est oltre Thunder Axe Fortress fino a Sargeron, il campo dei satiri a nord-est @(75.5,19.5)'
     de: 'östlich an der Thunder Axe Fortress vorbei nach Sargeron, dem Satyrlager im Nordosten @(75.5,19.5)'
+    fr: 'va vers l''est, après Thunder Axe Fortress, jusqu''à Sargeron, le camp de satyres au nord-est @(75.5,19.5)'
   - id: dh033
     k: D
     en: '**Hate the Hatefury**: 2 each of Hatefury Tricksters, Hellcallers, Shadowstalkers, Felsworn and Rogues @(75.5,19.5)'
     it: '**Hate the Hatefury**: 2 per tipo di Hatefury Trickster, Hellcaller, Shadowstalker, Felsworn e Rogue @(75.5,19.5)'
     de: '**Hate the Hatefury**: je 2 Hatefury Tricksters, Hellcallers, Shadowstalkers, Felsworn und Rogues @(75.5,19.5)'
+    fr: '**Hate the Hatefury** : 2 de chaque : Hatefury Tricksters, Hellcallers, Shadowstalkers, Felsworn et Rogues @(75.5,19.5)'
   - id: dh034
     k: G
     en: 'south to Kolkar Village @(72.0,45.0)'
     it: 'a sud fino a Kolkar Village @(72.0,45.0)'
     de: 'südlich nach Kolkar Village @(72.0,45.0)'
+    fr: 'va vers le sud jusqu''à Kolkar Village @(72.0,45.0)'
   - id: dh035
     k: D
     en: '**Khan Dez''hepah**: Khan Dez''hepah''s Head, in the east of the village @(73.3,46.7)'
     it: '**Khan Dez''hepah**: la testa di Khan Dez''hepah, nella parte est del villaggio @(73.3,46.7)'
     de: '**Khan Dez''hepah**: Khan Dez''hepah''s Head, im Osten des Dorfes @(73.3,46.7)'
+    fr: '**Khan Dez''hepah** : Khan Dez''hepah''s Head, dans l''est du village @(73.3,46.7)'
   - id: dh036
     k: T
     en: '**Khan Dez''hepah** to Felgur Twocuts, back at Ghost Walker Post @(56.2,59.6)'
     it: '**Khan Dez''hepah** a Felgur Twocuts, di nuovo a Ghost Walker Post @(56.2,59.6)'
     de: '**Khan Dez''hepah** bei Felgur Twocuts abgeben, zurück am Ghost Walker Post @(56.2,59.6)'
+    fr: '**Khan Dez''hepah** à Felgur Twocuts, de retour à Ghost Walker Post @(56.2,59.6)'
   - id: dh037
     k: A
     en: '**Centaur Bounty** from Felgur Twocuts'
     it: '**Centaur Bounty** da Felgur Twocuts'
     de: '**Centaur Bounty** von Felgur Twocuts'
+    fr: '**Centaur Bounty** auprès de Felgur Twocuts'
   - id: dh038
     k: T
     en: '**Catch of the Day** to Nataka Longhorn @(55.4,55.8)'
     it: '**Catch of the Day** a Nataka Longhorn @(55.4,55.8)'
     de: '**Catch of the Day** bei Nataka Longhorn abgeben @(55.4,55.8)'
+    fr: '**Catch of the Day** à Nataka Longhorn @(55.4,55.8)'
   - id: dh039
     k: T
     en: '**The Corrupter** to Maurin Bonesplitter, at the edge of the Kodo Graveyard, if you have it @(52.3,53.4)'
     it: '**The Corrupter** a Maurin Bonesplitter, al bordo del Kodo Graveyard, se ce l''hai @(52.3,53.4)'
     de: '**The Corrupter** bei Maurin Bonesplitter abgeben, am Rand des Kodo Graveyard, wenn du sie hast @(52.3,53.4)'
+    fr: '**The Corrupter** à Maurin Bonesplitter, au bord du Kodo Graveyard, si tu l''as @(52.3,53.4)'
   - k: N
     en: 'Skip the rest of The Corrupter: it goes back to Sargeron and the naga, then to an elite at Mannoroc Coven.'
     it: 'Salta il resto di The Corrupter: torna a Sargeron e dai naga, poi a un élite a Mannoroc Coven.'
     de: 'Überspring den Rest von The Corrupter: Sie führt zurück nach Sargeron und zu den Naga, dann zu einem Elite am Mannoroc Coven.'
-- title: {en: 7 · The Gizelton caravan (35), it: 7 · La carovana Gizelton (35), de: '7 · Die Gizelton-Karawane (35)'}
+    fr: 'Ignore la suite de The Corrupter : elle retourne à Sargeron et chez les nagas, puis chez une élite à Mannoroc Coven.'
+- title: {en: 7 · The Gizelton caravan (35), it: 7 · La carovana Gizelton (35), de: '7 · Die Gizelton-Karawane (35)', fr: '7 · La caravane Gizelton (35)'}
   steps:
   - id: dh040
     k: G
     en: 'north-east to the Gizelton caravan, on the road north of Kolkar Village @(66.5,37.5)'
     it: 'a nord-est fino alla carovana Gizelton, sulla strada a nord di Kolkar Village @(66.5,37.5)'
     de: 'nordöstlich zur Gizelton-Karawane, an der Straße nördlich von Kolkar Village @(66.5,37.5)'
+    fr: 'va vers le nord-est jusqu''à la caravane Gizelton, sur la route au nord de Kolkar Village @(66.5,37.5)'
   - id: dh041
     k: A
     en: '**Bodyguard for Hire** from Cork Gizelton @(66.5,37.5)'
     it: '**Bodyguard for Hire** da Cork Gizelton @(66.5,37.5)'
     de: '**Bodyguard for Hire** von Cork Gizelton @(66.5,37.5)'
+    fr: '**Bodyguard for Hire** auprès de Cork Gizelton @(66.5,37.5)'
   - id: dh042
     k: D
     en: '**Bodyguard for Hire**: escort the caravan south past Kolkar Village. Kill the centaurs that attack it.'
     it: '**Bodyguard for Hire**: scorta la carovana a sud oltre Kolkar Village. Uccidi i centauri che la attaccano.'
     de: '**Bodyguard for Hire**: Eskortiere die Karawane nach Süden an Kolkar Village vorbei. Töte die Centaurs, die sie angreifen.'
+    fr: '**Bodyguard for Hire** : escorte la caravane vers le sud, après Kolkar Village. Tue les centaures qui l''attaquent.'
   - id: dh043
     k: D
     en: '**Centaur Bounty**: 15 Centaur Ears from the attackers, and from the Kolkar in the village if you need more @(70.0,46.0)'
     it: '**Centaur Bounty**: 15 Centaur Ear dagli assalitori, e dai Kolkar nel villaggio se te ne servono altre @(70.0,46.0)'
     de: '**Centaur Bounty**: 15 Centaur Ears von den Angreifern, und von den Kolkar im Dorf, wenn du mehr brauchst @(70.0,46.0)'
+    fr: '**Centaur Bounty** : 15 Centaur Ears sur les attaquants, et sur les Kolkar du village s''il t''en faut plus @(70.0,46.0)'
   - id: dh044
     k: T
     en: '**Bodyguard for Hire** to Smeed Scrabblescrew @(60.9,61.9)'
     it: '**Bodyguard for Hire** a Smeed Scrabblescrew @(60.9,61.9)'
     de: '**Bodyguard for Hire** bei Smeed Scrabblescrew abgeben @(60.9,61.9)'
+    fr: '**Bodyguard for Hire** à Smeed Scrabblescrew @(60.9,61.9)'
   - id: dh045
     k: T
     en: '**Centaur Bounty** to Felgur Twocuts @(56.2,59.6)'
     it: '**Centaur Bounty** a Felgur Twocuts @(56.2,59.6)'
     de: '**Centaur Bounty** bei Felgur Twocuts abgeben @(56.2,59.6)'
+    fr: '**Centaur Bounty** à Felgur Twocuts @(56.2,59.6)'
   - id: dh046
     k: H
     en: 'hearth to Shadowprey Village'
     it: 'hearth a Shadowprey Village'
     de: 'Ruhestein nach Shadowprey Village'
+    fr: 'utilise ta pierre de foyer pour Shadowprey Village'
   - id: dh047
     k: T
     en: '**Hate the Hatefury** to Aka''rai @(25.3,67.1)'
     it: '**Hate the Hatefury** ad Aka''rai @(25.3,67.1)'
     de: '**Hate the Hatefury** bei Aka''rai abgeben @(25.3,67.1)'
+    fr: '**Hate the Hatefury** à Aka''rai @(25.3,67.1)'
   - id: dh048
     k: T
     en: '**Hand of Iruxos** to Taiga Wisemane @(25.8,68.2)'
     it: '**Hand of Iruxos** a Taiga Wisemane @(25.8,68.2)'
     de: '**Hand of Iruxos** bei Taiga Wisemane abgeben @(25.8,68.2)'
+    fr: '**Hand of Iruxos** à Taiga Wisemane @(25.8,68.2)'
   - k: N
     en: 'Taiga then offers Portals of the Legion, at Mannoroc Coven: skip it, it''s level 38 among the demons.'
     it: 'Taiga poi offre Portals of the Legion, a Mannoroc Coven: saltala, è di livello 38 tra i demoni.'
     de: 'Taiga bietet dann Portals of the Legion an, am Mannoroc Coven: Überspring sie, sie ist Level 38 unter Dämonen.'
+    fr: 'Taiga te propose ensuite Portals of the Legion, à Mannoroc Coven : ignore-la, elle est de niveau 38 parmi les démons.'
   - id: dh049
     k: T
     en: '**Clam Bait** to Mai''Lahii @(22.6,72.0)'
     it: '**Clam Bait** a Mai''Lahii @(22.6,72.0)'
     de: '**Clam Bait** bei Mai''Lahii abgeben @(22.6,72.0)'
+    fr: '**Clam Bait** à Mai''Lahii @(22.6,72.0)'
   - id: dh050
     k: T
     en: '**Other Fish to Fry** to Drulzegar Skraghook @(23.3,72.9)'
     it: '**Other Fish to Fry** a Drulzegar Skraghook @(23.3,72.9)'
     de: '**Other Fish to Fry** bei Drulzegar Skraghook abgeben @(23.3,72.9)'
+    fr: '**Other Fish to Fry** à Drulzegar Skraghook @(23.3,72.9)'

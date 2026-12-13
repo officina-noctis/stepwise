@@ -5,47 +5,55 @@ title: Loch Modan II
 zone: Loch Modan
 levels: 19–20
 sections:
-- title: {en: 1 · Thelsamar and the loch (19), it: 1 · Thelsamar e il lago (19), de: '1 · Thelsamar und der Loch (19)'}
+- title: {en: 1 · Thelsamar and the loch (19), it: 1 · Thelsamar e il lago (19), de: '1 · Thelsamar und der Loch (19)', fr: '1 · Thelsamar et le loch (19)'}
   steps:
   - id: l2001
     k: G
     en: fly from Ironforge to Thelsamar
     it: vola da Ironforge a Thelsamar
     de: 'flieg von Ironforge nach Thelsamar'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar'
   - id: l2002
     k: A
     en: '**Mercenaries** from Magistrate Bluntnose, only if you have a group for the Mo''grosh ogres @(34.7,43.2)'
     it: '**Mercenaries** da Magistrate Bluntnose, solo se hai un gruppo per gli ogre Mo''grosh @(34.7,43.2)'
     de: '**Mercenaries** von Magistrate Bluntnose, nur wenn du eine Gruppe für die Mo''grosh-Oger hast @(34.7,43.2)'
+    fr: '**Mercenaries** auprès de Magistrate Bluntnose, seulement si tu as un groupe pour les ogres Mo''grosh @(34.7,43.2)'
   - id: l2029
     k: A
     en: '**WANTED: Chok''sul** from the poster in Thelsamar, only with your group @(37.2,46.5)'
     it: '**WANTED: Chok''sul** dal cartello a Thelsamar, solo con il tuo gruppo @(37.2,46.5)'
     de: '**WANTED: Chok''sul** vom Aushang in Thelsamar, nur mit deiner Gruppe @(37.2,46.5)'
+    fr: '**WANTED: Chok''sul** sur l''affiche de Thelsamar, seulement avec ton groupe @(37.2,46.5)'
   - id: l2037
     k: A
     en: '**Ingredients for the Forge** from Morhan Coppertongue, only if you have 10 Bronze Bars: they need Mining 65 to smelt, or the Auction House @(34.0,46.6)'
     it: '**Ingredients for the Forge** da Morhan Coppertongue, solo se hai 10 Bronze Bar: per fonderle serve Mining 65, altrimenti l''Auction House @(34.0,46.6)'
     de: '**Ingredients for the Forge** von Morhan Coppertongue, nur wenn du 10 Bronze Bars hast: Zum Schmelzen brauchen sie Bergbau 65, oder das Auktionshaus @(34.0,46.6)'
+    fr: '**Ingredients for the Forge** auprès de Morhan Coppertongue, seulement si tu as 10 Bronze Bars : il faut Minage 65 pour les fondre, ou l''hôtel des ventes @(34.0,46.6)'
   - id: l2038
     k: T
     en: '**Ingredients for the Forge** to Morhan Coppertongue: 2,450 XP and 10 Tin Bars'
     it: '**Ingredients for the Forge** a Morhan Coppertongue: 2.450 XP e 10 Tin Bar'
     de: '**Ingredients for the Forge** bei Morhan Coppertongue abgeben: 2.450 XP und 10 Tin Bars'
+    fr: '**Ingredients for the Forge** à Morhan Coppertongue : 2 450 XP et 10 Tin Bars'
   - id: l2003
     k: A
     en: '**Silver of the Waves**: swim to the bottom of the loch, east of Thelsamar, and open the Discarded Fishing Toolbox @(48.0,39.8). You get the Monogrammed Silver Hair Clip.'
     it: '**Silver of the Waves**: nuota fino al fondo del lago, a est di Thelsamar, e apri il Discarded Fishing Toolbox @(48.0,39.8). Ricevi il Monogrammed Silver Hair Clip.'
     de: '**Silver of the Waves**: Schwimm auf den Grund des Loch, östlich von Thelsamar, und öffne die Discarded Fishing Toolbox @(48.0,39.8). Du bekommst den Monogrammed Silver Hair Clip.'
+    fr: '**Silver of the Waves** : nage au fond du loch, à l''est de Thelsamar, et ouvre la Discarded Fishing Toolbox @(48.0,39.8). Tu obtiens la Monogrammed Silver Hair Clip.'
   - k: N
     en: Stay clear of the Young Threshadons (19–20) while you dive.
     it: Stai lontano dagli Young Threshadon (19–20) mentre sei sott'acqua.
     de: 'Halte dich beim Tauchen von den Young Threshadons (19–20) fern.'
+    fr: 'Reste à l''écart des Young Threshadons (19–20) pendant ta plongée.'
   - id: l2004
     k: T
     en: '**Silver of the Waves** to Khara Deepwater, the fishing supplies vendor on the shore north of Thelsamar @(39.5,39.2). Reward: Repurposed Hair Band, cloth wrists with 2 Intellect and 2 Spirit.'
     it: '**Silver of the Waves** a Khara Deepwater, la venditrice di articoli da pesca sulla riva a nord di Thelsamar @(39.5,39.2). Reward: Repurposed Hair Band, cloth wrists con 2 Intellect e 2 Spirit.'
     de: '**Silver of the Waves** bei Khara Deepwater abgeben, der Anglerbedarf-Händlerin am Ufer nördlich von Thelsamar @(39.5,39.2). Belohnung: Repurposed Hair Band, Stoff-Handgelenkschutz mit 2 Intellect und 2 Spirit.'
+    fr: '**Silver of the Waves** à Khara Deepwater, la vendeuse de matériel de pêche sur la rive au nord de Thelsamar @(39.5,39.2). Récompense : Repurposed Hair Band, poignets en tissu avec 2 Intelligence et 2 Esprit.'
 - title: 2 · Stonewrought Dam (19)
   steps:
   - id: l2005
@@ -53,53 +61,64 @@ sections:
     en: north to Stonewrought Dam
     it: a nord fino alla Stonewrought Dam
     de: 'nördlich zum Stonewrought Dam'
+    fr: 'va vers le nord jusqu''à Stonewrought Dam'
   - id: l2006
     k: A
     en: '**A Dark Threat Looms** from Chief Engineer Hinderweir VII, under the tent in the middle of the dam @(46.0,13.6)'
     it: '**A Dark Threat Looms** da Chief Engineer Hinderweir VII, sotto la tenda al centro della diga @(46.0,13.6)'
     de: '**A Dark Threat Looms** von Chief Engineer Hinderweir VII, unter dem Zelt in der Mitte des Damms @(46.0,13.6)'
+    fr: '**A Dark Threat Looms** auprès de Chief Engineer Hinderweir VII, sous la tente au milieu du barrage @(46.0,13.6)'
   - id: l2007
     k: D
     en: '**A Dark Threat Looms**: search the Suspicious Barrel at the eastern ramp of the dam @(56.1,13.2)'
     it: '**A Dark Threat Looms**: ispeziona il Suspicious Barrel alla rampa est della diga @(56.1,13.2)'
     de: '**A Dark Threat Looms**: Durchsuche das Suspicious Barrel an der östlichen Rampe des Damms @(56.1,13.2)'
+    fr: '**A Dark Threat Looms** : fouille le Suspicious Barrel à la rampe est du barrage @(56.1,13.2)'
   - k: N
     en: Two Dark Iron Sappers (17) guard the barrel, and Dark Iron Insurgents (18–19) camp just east. Pull the sappers one at a time and stay out of the camp.
     it: Due Dark Iron Sapper (17) fanno la guardia al barile, e i Dark Iron Insurgent (18–19) sono accampati subito a est. Tira i sapper uno alla volta e resta fuori dal campo.
     de: 'Zwei Dark Iron Sappers (17) bewachen das Fass, und Dark Iron Insurgents (18–19) lagern gleich östlich. Zieh die Sappers einzeln und bleib aus dem Lager heraus.'
+    fr: 'Deux Dark Iron Sappers (17) gardent le baril, et des Dark Iron Insurgents (18–19) campent juste à l''est. Pull les sappers un par un et reste hors du camp.'
   - id: l2008
     k: A
     en: the next **A Dark Threat Looms** from the barrel
     it: la **A Dark Threat Looms** successiva dal barile
     de: 'das nächste **A Dark Threat Looms** vom Fass'
+    fr: 'le **A Dark Threat Looms** suivant auprès du baril'
   - id: l2009
     k: T
     en: '**A Dark Threat Looms** to Chief Engineer Hinderweir VII'
     it: '**A Dark Threat Looms** a Chief Engineer Hinderweir VII'
     de: '**A Dark Threat Looms** bei Chief Engineer Hinderweir VII abgeben'
+    fr: '**A Dark Threat Looms** à Chief Engineer Hinderweir VII'
   - id: l2010
     k: A
     en: 'the next **A Dark Threat Looms** from Hinderweir: take the powder to Ashlan Stonesmirk in Dun Modr, in the Wetlands'
     it: 'la **A Dark Threat Looms** successiva da Hinderweir: porta la polvere ad Ashlan Stonesmirk a Dun Modr, nelle Wetlands'
     de: 'das nächste **A Dark Threat Looms** von Hinderweir: Bring das Pulver zu Ashlan Stonesmirk in Dun Modr, in den Wetlands'
+    fr: 'le **A Dark Threat Looms** suivant auprès de Hinderweir : apporte la poudre à Ashlan Stonesmirk à Dun Modr, dans les Wetlands'
   - k: N
     en: The rest of the chain sends you to Dun Modr, needs a Mo'grosh Crystal that drops only from elite ogres, and ends with two melee weapons. Unless you group for Mercenaries, you abandon it at the start of *Wetlands I*.
     it: Il resto della chain ti manda a Dun Modr, richiede un Mo'grosh Crystal che droppa solo dagli ogre elite e finisce con due armi da mischia. Se non fai Mercenaries in gruppo, la abbandoni all'inizio di *Wetlands I*.
     de: 'Der Rest der Questreihe schickt dich nach Dun Modr, braucht einen Mo''grosh Crystal, den nur Elite-Oger droppen, und endet mit zwei Nahkampfwaffen. Wenn du dich nicht für Mercenaries gruppierst, brichst du sie am Anfang von *Wetlands I* ab.'
+    fr: 'Le reste de la chaîne t''envoie à Dun Modr, demande un Mo''grosh Crystal qui ne tombe que sur les ogres élites, et finit avec deux armes de mêlée. Sauf si tu groupes pour Mercenaries, tu l''abandonnes au début de *Wetlands I*.'
   - id: l2011
     k: D
     en: '**Mercenaries**: with your group, 4 Mo''grosh Ogres, 4 Brutes and 4 Enforcers at the ogre camp northeast of the loch @(74.8,25.1). Brutes live only in the caves: hunt the two small caves and avoid the northeast one.'
     it: '**Mercenaries**: con il gruppo, 4 Mo''grosh Ogre, 4 Brute e 4 Enforcer al campo degli ogre a nord-est del lago @(74.8,25.1). I Brute stanno solo nelle grotte: cacciate nelle due grotte piccole ed evitate quella a nord-est.'
     de: '**Mercenaries**: mit deiner Gruppe 4 Mo''grosh Ogres, 4 Brutes und 4 Enforcers im Ogerlager nordöstlich des Loch @(74.8,25.1). Die Brutes leben nur in den Höhlen: Jag die zwei kleinen Höhlen und meide die im Nordosten.'
+    fr: '**Mercenaries** : avec ton groupe, 4 Mo''grosh Ogres, 4 Brutes et 4 Enforcers au camp d''ogres au nord-est du loch @(74.8,25.1). Les Brutes vivent seulement dans les grottes : fais les deux petites grottes et évite celle du nord-est.'
   - id: l2030
     k: D
     en: '**WANTED: Chok''sul**: with your group, kill Chok''sul, the ogre leader in the same camp, and take his head'
     it: '**WANTED: Chok''sul**: con il tuo gruppo, uccidi Chok''sul, il capo degli ogre nello stesso campo, e prendi la sua testa'
     de: '**WANTED: Chok''sul**: Töte mit deiner Gruppe Chok''sul, den Ogeranführer im selben Lager, und nimm seinen Kopf'
+    fr: '**WANTED: Chok''sul** : avec ton groupe, tue Chok''sul, le chef des ogres du même camp, et prends sa tête'
 - title:
     en: 3 · East shore and Ironband's Excavation (19–20)
     it: 3 · Sponda est e Ironband's Excavation (19–20)
     de: '3 · Ostufer und Ironband''s Excavation (19–20)'
+    fr: '3 · Rive est et Ironband''s Excavation (19–20)'
     _flow: false
   steps:
   - id: l2012
@@ -107,100 +126,120 @@ sections:
     en: south along the east shore to the Farstrider Lodge
     it: a sud lungo la sponda est fino alla Farstrider Lodge
     de: 'südlich am Ostufer entlang zur Farstrider Lodge'
+    fr: 'va vers le sud le long de la rive est jusqu''au Farstrider Lodge'
   - id: l2013
     k: A
     en: '**A Hunter''s Challenge** from Daryl the Youngling @(83.5,65.4)'
     it: '**A Hunter''s Challenge** da Daryl the Youngling @(83.5,65.4)'
     de: '**A Hunter''s Challenge** von Daryl the Youngling @(83.5,65.4)'
+    fr: '**A Hunter''s Challenge** auprès de Daryl the Youngling @(83.5,65.4)'
   - id: l2014
     k: D
     en: '**A Hunter''s Challenge**: 5 Elder Mountain Boars @(69.5,39.2)'
     it: '**A Hunter''s Challenge**: 5 Elder Mountain Boar @(69.5,39.2)'
     de: '**A Hunter''s Challenge**: 5 Elder Mountain Boars @(69.5,39.2)'
+    fr: '**A Hunter''s Challenge** : 5 Elder Mountain Boars @(69.5,39.2)'
   - k: N
     en: 'You have 12 minutes, return included. The boars charge for 40–100 damage: shield before they reach you.'
     it: 'Hai 12 minuti, ritorno compreso. I cinghiali caricano per 40–100 danni: metti lo shield prima che ti raggiungano.'
     de: 'Du hast 12 Minuten, Rückweg eingeschlossen. Die Eber stürmen für 40–100 Schaden: Schütz dich, bevor sie dich erreichen.'
+    fr: 'Tu as 12 minutes, retour compris. Les sangliers chargent pour 40–100 dégâts : mets ton bouclier avant qu''ils t''atteignent.'
   - id: l2015
     k: T
     en: '**A Hunter''s Challenge** to Daryl the Youngling'
     it: '**A Hunter''s Challenge** a Daryl the Youngling'
     de: '**A Hunter''s Challenge** bei Daryl the Youngling abgeben'
+    fr: '**A Hunter''s Challenge** à Daryl the Youngling'
   - id: l2016
     k: A
     en: '**Vyrin''s Revenge** from Vyrin Swiftwind, only with a group @(81.7,64.1)'
     it: '**Vyrin''s Revenge** da Vyrin Swiftwind, solo con il gruppo @(81.7,64.1)'
     de: '**Vyrin''s Revenge** von Vyrin Swiftwind, nur mit einer Gruppe @(81.7,64.1)'
+    fr: '**Vyrin''s Revenge** auprès de Vyrin Swiftwind, seulement avec un groupe @(81.7,64.1)'
   - id: l2017
     k: G
     en: Ironband's Excavation, southwest of the lodge
     it: Ironband's Excavation, a sud-ovest della lodge
     de: 'Ironband''s Excavation, südwestlich der Lodge'
+    fr: 'Ironband''s Excavation, au sud-ouest du pavillon'
   - id: l2018
     k: A
     en: '**Gathering Idols** from Magmar Fellhew @(64.9,66.7)'
     it: '**Gathering Idols** da Magmar Fellhew @(64.9,66.7)'
     de: '**Gathering Idols** von Magmar Fellhew @(64.9,66.7)'
+    fr: '**Gathering Idols** auprès de Magmar Fellhew @(64.9,66.7)'
   - id: l2019
     k: A
     en: '**Excavation Tools** at the dig, east of Magmar. It is new in Forever.'
     it: '**Excavation Tools** allo scavo, a est di Magmar. È nuova di Forever.'
     de: '**Excavation Tools** an der Grabung, östlich von Magmar. Sie ist neu in Forever.'
+    fr: '**Excavation Tools** à la fouille, à l''est de Magmar. Elle est nouvelle dans Forever.'
   - id: l2020
     k: D
     en: '**Excavation Tools**: collect the Excavation Tools at the dig @(69.8,65.0)'
     it: '**Excavation Tools**: raccogli gli Excavation Tools allo scavo @(69.8,65.0)'
     de: '**Excavation Tools**: Sammle die Excavation Tools an der Grabung @(69.8,65.0)'
+    fr: '**Excavation Tools** : ramasse les Excavation Tools à la fouille @(69.8,65.0)'
   - id: l2021
     k: D
     en: '**Gathering Idols**: 8 Carved Stone Idols from the Stonesplinter Geomancers (17–18) and Berserk Troggs (19–20) at the dig @(70.4,62.8)'
     it: '**Gathering Idols**: 8 Carved Stone Idol dagli Stonesplinter Geomancer (17–18) e dai Berserk Trogg (19–20) allo scavo @(70.4,62.8)'
     de: '**Gathering Idols**: 8 Carved Stone Idols von den Stonesplinter Geomancers (17–18) und Berserk Troggs (19–20) an der Grabung @(70.4,62.8)'
+    fr: '**Gathering Idols** : 8 Carved Stone Idols sur les Stonesplinter Geomancers (17–18) et Berserk Troggs (19–20) à la fouille @(70.4,62.8)'
   - id: l2022
     k: T
     en: '**Gathering Idols** and **Excavation Tools** to Magmar Fellhew'
     it: '**Gathering Idols** ed **Excavation Tools** a Magmar Fellhew'
     de: '**Gathering Idols** und **Excavation Tools** bei Magmar Fellhew abgeben'
+    fr: '**Gathering Idols** et **Excavation Tools** à Magmar Fellhew'
   - id: l2023
     k: D
     en: '**Vyrin''s Revenge**: with your group, kill Ol'' Sooty (20, elite) and take his head @(36.7,61.1). He often walks the trail below his cave.'
     it: '**Vyrin''s Revenge**: con il gruppo, uccidi Ol'' Sooty (20, elite) e prendi la sua testa @(36.7,61.1). Spesso cammina sul sentiero sotto la sua grotta.'
     de: '**Vyrin''s Revenge**: Töte mit deiner Gruppe Ol'' Sooty (20, Elite) und nimm seinen Kopf @(36.7,61.1). Er läuft oft den Pfad unter seiner Höhle entlang.'
+    fr: '**Vyrin''s Revenge** : avec ton groupe, tue Ol'' Sooty (20, élite) et prends sa tête @(36.7,61.1). Il se promène souvent sur le sentier sous sa grotte.'
   - k: N
     en: 'Ol'' Sooty is on the west side of the loch and both turn-ins are back at the Farstrider Lodge: the round trip is only worth it with a group.'
     it: 'Ol'' Sooty è sul lato ovest del lago e le due consegne sono alla Farstrider Lodge: l''andata e ritorno conviene solo in gruppo.'
     de: 'Ol'' Sooty ist an der Westseite des Loch und beide Abgaben sind zurück an der Farstrider Lodge: Der Hin- und Rückweg lohnt sich nur mit einer Gruppe.'
+    fr: 'Ol'' Sooty est sur la rive ouest du loch et les deux remises sont au Farstrider Lodge : l''aller-retour ne vaut le coup qu''en groupe.'
   - id: l2024
     k: T
     en: '**Vyrin''s Revenge** to Daryl the Youngling'
     it: '**Vyrin''s Revenge** a Daryl the Youngling'
     de: '**Vyrin''s Revenge** bei Daryl the Youngling abgeben'
+    fr: '**Vyrin''s Revenge** à Daryl the Youngling'
   - id: l2031
     k: A
     en: the second **Vyrin's Revenge** from Daryl the Youngling
     it: la seconda **Vyrin's Revenge** da Daryl the Youngling
     de: 'das zweite **Vyrin''s Revenge** von Daryl the Youngling'
+    fr: 'le deuxième **Vyrin''s Revenge** auprès de Daryl the Youngling'
   - id: l2032
     k: T
     en: '**Vyrin''s Revenge** to Vyrin Swiftwind'
     it: '**Vyrin''s Revenge** a Vyrin Swiftwind'
     de: '**Vyrin''s Revenge** bei Vyrin Swiftwind abgeben'
+    fr: '**Vyrin''s Revenge** à Vyrin Swiftwind'
   - id: l2025
     k: D
     en: '**In Defense of the King''s Lands**: if you left Grawmug, Gnasher and Brawler in Loch Modan I, at 19 you can do them now @(34.7,90.6)'
     it: '**In Defense of the King''s Lands**: se in Loch Modan I hai lasciato Grawmug, Gnasher e Brawler, al 19 puoi farli ora @(34.7,90.6)'
     de: '**In Defense of the King''s Lands**: Wenn du Grawmug, Gnasher und Brawler in Loch Modan I übrig gelassen hast, kannst du sie mit 19 jetzt machen @(34.7,90.6)'
+    fr: '**In Defense of the King''s Lands** : si tu as laissé Grawmug, Gnasher et Brawler dans Loch Modan I, tu peux les faire maintenant au niveau 19 @(34.7,90.6)'
   - id: l2026
     k: T
     en: '**In Defense of the King''s Lands** to Captain Rugelfuss'
     it: '**In Defense of the King''s Lands** a Captain Rugelfuss'
     de: '**In Defense of the King''s Lands** bei Captain Rugelfuss abgeben'
+    fr: '**In Defense of the King''s Lands** à Captain Rugelfuss'
   - id: l2027
     k: T
     en: '**Mercenaries** and **WANTED: Chok''sul** to Magistrate Bluntnose'
     it: '**Mercenaries** e **WANTED: Chok''sul** a Magistrate Bluntnose'
     de: '**Mercenaries** und **WANTED: Chok''sul** bei Magistrate Bluntnose abgeben'
-- title: {en: 4 · Stormwind and on to Redridge (20), it: 4 · Stormwind e verso Redridge (20), de: '4 · Stormwind und weiter nach Redridge (20)'}
+    fr: '**Mercenaries** et **WANTED: Chok''sul** à Magistrate Bluntnose'
+- title: {en: 4 · Stormwind and on to Redridge (20), it: 4 · Stormwind e verso Redridge (20), de: '4 · Stormwind und weiter nach Redridge (20)', fr: '4 · Stormwind et direction Redridge (20)'}
   steps:
   - id: l2028
     k: G
@@ -208,30 +247,35 @@ sections:
     en: fly from Thelsamar to Stormwind
     it: vola da Thelsamar a Stormwind
     de: 'flieg von Thelsamar nach Stormwind'
+    fr: 'vole de Thelsamar jusqu''à Stormwind'
   - id: l2039
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
     en: fly from Thelsamar to Ironforge
     it: vola da Thelsamar a Ironforge
     de: 'flieg von Thelsamar nach Ironforge'
+    fr: 'vole de Thelsamar jusqu''à Ironforge'
   - id: l2040
     k: TR
     class: [warrior]
     en: at level 20 Kelv Sternhammer in the Hall of Arms teaches Victory Rush, Slam, Cleave, Retaliation and Rend (Rank 3). Spend your 20th talent point. @(70.3,90.6|Ironforge)
     it: al livello 20 Kelv Sternhammer nella Hall of Arms insegna Victory Rush, Slam, Cleave, Retaliation e Rend (Rank 3). Spendi il punto talento del 20. @(70.3,90.6|Ironforge)
     de: 'auf Level 20 lehrt Kelv Sternhammer in der Hall of Arms Victory Rush, Slam, Cleave, Retaliation und Rend (Rank 3). Gib deinen 20. Talentpunkt aus. @(70.3,90.6|Ironforge)'
+    fr: 'au niveau 20, Kelv Sternhammer dans la Hall of Arms enseigne Victory Rush, Slam, Cleave, Retaliation et Rend (Rank 3). Dépense ton 20e point de talent. @(70.3,90.6|Ironforge)'
   - id: l2045
     k: TR
     class: [shaman]
     en: at level 20 Eldrun Stormbreaker in the Forlorn Cavern teaches Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall and Call of the Elements. Spend your 20th talent point. @(47.1,13.8|Ironforge)
     it: al livello 20 Eldrun Stormbreaker nella Forlorn Cavern insegna Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall e Call of the Elements. Spendi il 20° punto talento. @(47.1,13.8|Ironforge)
     de: 'auf Level 20 lehrt Eldrun Stormbreaker in der Forlorn Cavern Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall und Call of the Elements. Gib deinen 20. Talentpunkt aus. @(47.1,13.8|Ironforge)'
+    fr: 'au niveau 20, Eldrun Stormbreaker dans la Forlorn Cavern enseigne Ghost Wolf, Lesser Healing Wave, Frost Shock, Frostbrand Weapon, Totemic Recall et Call of the Elements. Dépense ton 20e point de talent. @(47.1,13.8|Ironforge)'
   - id: l2052
     k: TR
     class: [paladin]
     en: Consecration, Exorcism, Flash of Light, Voice of Truth and Blessing of Kings at 20; plus your other 20 ranks, from Brandur Ironhammer in the Mystic Ward @(23.1,6.1|Ironforge)
     it: Consecration, Exorcism, Flash of Light, Voice of Truth e Blessing of Kings al 20; più gli altri rank del 20, da Brandur Ironhammer nel Mystic Ward @(23.1,6.1|Ironforge)
     de: 'Consecration, Exorcism, Flash of Light, Voice of Truth und Blessing of Kings auf 20; dazu deine anderen Ränge von 20, bei Brandur Ironhammer im Mystic Ward @(23.1,6.1|Ironforge)'
+    fr: 'Consecration, Exorcism, Flash of Light, Voice of Truth et Blessing of Kings au niveau 20 ; plus tes autres rangs de niveau 20, auprès de Brandur Ironhammer dans le Mystic Ward @(23.1,6.1|Ironforge)'
   - id: l2053
     k: A
     class: [paladin]
@@ -239,42 +283,49 @@ sections:
     en: '**The Tome of Valor** from Tiza Battleforge, upstairs in the Hall of Mysteries: it sends you to Duthorian Rall in Stormwind, by the tram @(27.6,12.2|Ironforge)'
     it: '**The Tome of Valor** da Tiza Battleforge, al piano di sopra della Hall of Mysteries: ti manda da Duthorian Rall a Stormwind, con il tram @(27.6,12.2|Ironforge)'
     de: '**The Tome of Valor** von Tiza Battleforge, oben in der Hall of Mysteries: Sie schickt dich zu Duthorian Rall in Stormwind, bei der Tram @(27.6,12.2|Ironforge)'
+    fr: '**The Tome of Valor** auprès de Tiza Battleforge, à l''étage de la Hall of Mysteries : elle t''envoie chez Duthorian Rall à Stormwind, près du tram @(27.6,12.2|Ironforge)'
   - id: l2051
     k: TR
     class: [warlock]
     en: Curse of the Elements, Demon Armor, Ritual of Summoning and Rain of Fire at 20; plus your other 20 ranks, from Briarthorn in the Forlorn Cavern @(50.3,5.6|Ironforge)
     it: Curse of the Elements, Demon Armor, Ritual of Summoning e Rain of Fire al 20; più gli altri rank del 20, da Briarthorn nella Forlorn Cavern @(50.3,5.6|Ironforge)
     de: 'Curse of the Elements, Demon Armor, Ritual of Summoning und Rain of Fire auf 20; dazu deine anderen Ränge von 20, bei Briarthorn in der Forlorn Cavern @(50.3,5.6|Ironforge)'
+    fr: 'Curse of the Elements, Demon Armor, Ritual of Summoning et Rain of Fire au niveau 20 ; plus tes autres rangs de niveau 20, auprès de Briarthorn dans la Forlorn Cavern @(50.3,5.6|Ironforge)'
   - id: l2049
     k: TR
     class: [mage]
     en: Blink, Evocation, Mana Shield, Blizzard and Fire Ward at 20; plus your other 20 ranks, from Juli Stormkettle in the Hall of Mysteries @(26.3,6.8|Ironforge)
     it: Blink, Evocation, Mana Shield, Blizzard e Fire Ward al 20; più gli altri rank del 20, da Juli Stormkettle nella Hall of Mysteries @(26.3,6.8|Ironforge)
     de: 'Blink, Evocation, Mana Shield, Blizzard und Fire Ward auf 20; dazu deine anderen Ränge von 20, bei Juli Stormkettle in der Hall of Mysteries @(26.3,6.8|Ironforge)'
+    fr: 'Blink, Evocation, Mana Shield, Blizzard et Fire Ward au niveau 20 ; plus tes autres rangs de niveau 20, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: l2050
     k: TR
     class: [mage]
     en: 'Teleport: Ironforge at 20 from Milstaff Stormeye, the portal trainer beside the mage trainers @(25.5,7.1|Ironforge)'
     it: 'Teleport: Ironforge al 20 da Milstaff Stormeye, il portal trainer accanto ai mage trainer @(25.5,7.1|Ironforge)'
     de: 'Teleport: Ironforge auf 20 bei Milstaff Stormeye, dem Portal-Lehrer neben den Magier-Lehrern @(25.5,7.1|Ironforge)'
+    fr: 'Teleport: Ironforge au niveau 20 auprès de Milstaff Stormeye, le maître de portails à côté des maîtres mages @(25.5,7.1|Ironforge)'
   - id: l2046
     k: A
     class: [shaman]
     en: '**Call of Water** from Eldrun Stormbreaker. It opens your Water Totem chain: Norric Lochthane takes it on the way to the Wetlands, in *Wetlands I*. Keep it.'
     it: '**Call of Water** da Eldrun Stormbreaker. Apre la catena del Water Totem: la prende Norric Lochthane sulla strada per le Wetlands, in *Wetlands I*. Tienila.'
     de: '**Call of Water** von Eldrun Stormbreaker. Sie öffnet deine Water Totem-Questreihe: Norric Lochthane nimmt sie auf dem Weg in die Wetlands an, in *Wetlands I*. Heb sie auf.'
+    fr: '**Call of Water** auprès d''Eldrun Stormbreaker. Elle ouvre ta chaîne du Water Totem : Norric Lochthane la prend en route vers les Wetlands, dans *Wetlands I*. Garde-la.'
   - id: l2041
     k: A
     class: [warrior]
     en: '**Yorus Barleybrew** from Kelv Sternhammer. Yorus waits at the Lakeshire inn, where the route goes next.'
     it: '**Yorus Barleybrew** da Kelv Sternhammer. Yorus ti aspetta nella locanda di Lakeshire, la prossima tappa del percorso.'
     de: '**Yorus Barleybrew** von Kelv Sternhammer. Yorus wartet im Gasthaus von Lakeshire, wohin die Route als Nächstes führt.'
+    fr: '**Yorus Barleybrew** auprès de Kelv Sternhammer. Yorus attend à l''auberge de Lakeshire, où la route va ensuite.'
   - id: l2042
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
     en: take the Deeprun Tram from Tinker Town to Stormwind
     it: prendi il Deeprun Tram da Tinker Town per Stormwind
     de: 'nimm die Deeprun Tram von Tinker Town nach Stormwind'
+    fr: 'prends le Deeprun Tram de Tinker Town à Stormwind'
   - id: l2056
     k: A
     class: [paladin]
@@ -282,47 +333,55 @@ sections:
     en: '**The Tome of Valor** from Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City)'
     it: '**The Tome of Valor** da Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City)'
     de: '**The Tome of Valor** von Duthorian Rall in der Cathedral of Light @(50.5,47.5|Stormwind City)'
+    fr: '**The Tome of Valor** auprès de Duthorian Rall dans la Cathedral of Light @(50.5,47.5|Stormwind City)'
   - id: l2054
     k: T
     class: [paladin]
     en: '**The Tome of Valor** to Duthorian Rall in the Cathedral of Light @(50.5,47.5|Stormwind City): he hands you the Tome of Valor. Right-click it and give the quest straight back'
     it: '**The Tome of Valor** a Duthorian Rall nella Cathedral of Light @(50.5,47.5|Stormwind City): ti dà il Tome of Valor. Clic destro e riconsegnagli subito la quest'
     de: '**The Tome of Valor** bei Duthorian Rall in der Cathedral of Light abgeben @(50.5,47.5|Stormwind City): Er gibt dir den Tome of Valor. Rechtsklick darauf und gib die Quest gleich zurück'
+    fr: '**The Tome of Valor** à Duthorian Rall dans la Cathedral of Light @(50.5,47.5|Stormwind City) : il te donne le Tome of Valor. Fais un clic droit dessus et rends aussitôt la quête'
   - id: l2055
     k: A
     class: [paladin]
     en: '**The Tome of Valor** from Duthorian Rall: Daphne Stilwell in Westfall, in *Westfall II*'
     it: '**The Tome of Valor** da Duthorian Rall: Daphne Stilwell nel Westfall, in *Westfall II*'
     de: '**The Tome of Valor** von Duthorian Rall: Daphne Stilwell in Westfall, in *Westfall II*'
+    fr: '**The Tome of Valor** auprès de Duthorian Rall : Daphne Stilwell à Westfall, dans *Westfall II*'
   - id: l2033
     k: TR
     class: [priest]
     en: 'at level 20 the trainers in Stormwind Cathedral teach Flash Heal, Holy Fire, Devouring Plague and Fear Ward. Shackle Undead and Mind Soothe only matter in dungeons: skip them if you won''t run any, to save gold for the mount. Spend your 20th talent point.'
     it: 'al 20 i trainer della Stormwind Cathedral insegnano Flash Heal, Holy Fire, Devouring Plague e Fear Ward. Shackle Undead e Mind Soothe servono solo nei dungeon: saltale se non ne farai, per risparmiare gold per la mount. Spendi il punto talento del 20.'
     de: 'auf Level 20 lehren die Lehrer in der Stormwind Cathedral Flash Heal, Holy Fire, Devouring Plague und Fear Ward. Shackle Undead und Mind Soothe sind nur in Dungeons wichtig: Überspring sie, wenn du keine läufst, um Gold für das Reittier zu sparen. Gib deinen 20. Talentpunkt aus.'
+    fr: 'au niveau 20, les maîtres de la Stormwind Cathedral enseignent Flash Heal, Holy Fire, Devouring Plague et Fear Ward. Shackle Undead et Mind Soothe ne servent qu''en donjon : ignore-les si tu n''en fais aucun, pour économiser de l''or pour la monture. Dépense ton 20e point de talent.'
   - id: l2043
     k: TR
     class: [hunter]
     en: at level 20 Einris Brightspear in the Dwarven District teaches Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap and the new ranks of Arcane Shot and Mend Pet. Spend your 20th talent point. @(67.4,36.2|Stormwind City)
     it: al livello 20 Einris Brightspear nel Dwarven District insegna Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap e i nuovi rank di Arcane Shot e Mend Pet. Spendi il 20° punto talento. @(67.4,36.2|Stormwind City)
     de: 'auf Level 20 lehrt Einris Brightspear im Dwarven District Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap und die neuen Ränge von Arcane Shot und Mend Pet. Gib deinen 20. Talentpunkt aus. @(67.4,36.2|Stormwind City)'
+    fr: 'au niveau 20, Einris Brightspear dans le Dwarven District enseigne Aimed Shot, Aspect of the Cheetah, Disengage, Freezing Trap et les nouveaux rangs d''Arcane Shot et Mend Pet. Dépense ton 20e point de talent. @(67.4,36.2|Stormwind City)'
   - id: l2044
     k: TR
     class: [rogue]
     en: at level 20 Osborne the Night Man in Old Town teaches Rupture and the new ranks of Stealth and Backstab. Spend your 20th talent point. Poisons come with a class quest in *Westfall II*. @(77.4,65.3|Stormwind City)
     it: al livello 20 Osborne the Night Man a Old Town insegna Rupture e i nuovi rank di Stealth e Backstab. Spendi il 20° punto talento. I poison arrivano con una class quest in *Westfall II*. @(77.4,65.3|Stormwind City)
     de: 'auf Level 20 lehrt Osborne the Night Man in Old Town Rupture und die neuen Ränge von Stealth und Backstab. Gib deinen 20. Talentpunkt aus. Gifte kommen mit einer Klassenquest in *Westfall II*. @(77.4,65.3|Stormwind City)'
+    fr: 'au niveau 20, Osborne the Night Man dans Old Town enseigne Rupture et les nouveaux rangs de Stealth et Backstab. Dépense ton 20e point de talent. Les poisons viennent avec une quête de classe dans *Westfall II*. @(77.4,65.3|Stormwind City)'
   - id: l2047
     k: TR
     class: [druid]
     en: at level 20 Sheldras Moontree teaches Starfire, Omen of Clarity, Shred and Rebirth, plus Faerie Fire and Hibernate if you missed them at 18. Cat Form comes from a quest, in *Redridge Mountains I*. Spend your 20th talent point. @(35.9,67.4|Stormwind City)
     it: al livello 20 Sheldras Moontree insegna Starfire, Omen of Clarity, Shred e Rebirth, più Faerie Fire e Hibernate se li hai persi al 18. La Cat Form arriva da una quest, in *Redridge Mountains I*. Spendi il 20° punto talento. @(35.9,67.4|Stormwind City)
     de: 'auf Level 20 lehrt Sheldras Moontree Starfire, Omen of Clarity, Shred und Rebirth, dazu Faerie Fire und Hibernate, falls du sie mit 18 verpasst hast. Cat Form kommt von einer Quest, in *Redridge Mountains I*. Gib deinen 20. Talentpunkt aus. @(35.9,67.4|Stormwind City)'
+    fr: 'au niveau 20, Sheldras Moontree enseigne Starfire, Omen of Clarity, Shred et Rebirth, plus Faerie Fire et Hibernate si tu les as ratés au niveau 18. Cat Form vient d''une quête, dans *Redridge Mountains I*. Dépense ton 20e point de talent. @(35.9,67.4|Stormwind City)'
   - id: l2034
     k: D
     en: 'only if you plan to run The Deadmines in *Westfall II*: buy 10 Rough Dynamite at the Auction House in the Trade District while you are here. They are for A Dynamite Plan, a Deadmines quest: its text says Coarse Dynamite, but the objective asks for Rough Dynamite.'
     it: 'solo se pensi di fare i Deadmines in *Westfall II*: già che sei qui, compra 10 Rough Dynamite all''Auction House nel Trade District. Servono per A Dynamite Plan, una quest dei Deadmines: il testo dice Coarse Dynamite, ma l''obiettivo chiede Rough Dynamite.'
     de: 'nur wenn du The Deadmines in *Westfall II* laufen willst: Kauf hier 10 Rough Dynamite im Auktionshaus im Trade District. Sie sind für A Dynamite Plan, eine Deadmines-Quest: Ihr Text sagt Coarse Dynamite, aber das Ziel verlangt Rough Dynamite.'
+    fr: 'seulement si tu comptes faire The Deadmines dans *Westfall II* : achète 10 Rough Dynamite à l''hôtel des ventes du Trade District pendant que tu es là. Elles servent pour A Dynamite Plan, une quête des Deadmines : son texte dit Coarse Dynamite, mais l''objectif demande des Rough Dynamite.'
   - id: l2035
     k: A
     class: [priest]
@@ -330,6 +389,7 @@ sections:
     en: '**Contingency Plan** from the priest trainer in Stormwind Cathedral. You turn it in to High Priestess Mims in Ironforge when you pass through on the way to the Wetlands.'
     it: '**Contingency Plan** dal priest trainer della Stormwind Cathedral. La consegni a High Priestess Mims a Ironforge quando ci passi andando verso le Wetlands.'
     de: '**Contingency Plan** vom Priester-Lehrer in der Stormwind Cathedral. Du gibst sie bei High Priestess Mims in Ironforge ab, wenn du auf dem Weg in die Wetlands vorbeikommst.'
+    fr: '**Contingency Plan** auprès du maître prêtre de la Stormwind Cathedral. Tu la rends à High Priestess Mims à Ironforge en passant par là vers les Wetlands.'
   - id: l2048
     k: A
     class: [priest]
@@ -337,6 +397,7 @@ sections:
     en: '**Chastise** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City). You turn it in to High Priest Rohan in Ironforge when you pass through on the way to the Wetlands.'
     it: '**Chastise** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City). La consegni a High Priest Rohan a Ironforge quando ci passi andando verso le Wetlands.'
     de: '**Chastise** von High Priestess Laurena in der Stormwind Cathedral @(49.5,44.6|Stormwind City). Du gibst sie bei High Priest Rohan in Ironforge ab, wenn du auf dem Weg in die Wetlands vorbeikommst.'
+    fr: '**Chastise** auprès de High Priestess Laurena dans la Stormwind Cathedral @(49.5,44.6|Stormwind City). Tu la rends à High Priest Rohan à Ironforge en passant par là vers les Wetlands.'
   - id: l2057
     k: A
     class: [priest]
@@ -344,6 +405,7 @@ sections:
     en: '**Arcane Feedback** from High Priestess Laurena in Stormwind Cathedral @(49.5,44.6|Stormwind City)'
     it: '**Arcane Feedback** da High Priestess Laurena nella Stormwind Cathedral @(49.5,44.6|Stormwind City)'
     de: '**Arcane Feedback** von High Priestess Laurena in der Stormwind Cathedral @(49.5,44.6|Stormwind City)'
+    fr: '**Arcane Feedback** auprès de High Priestess Laurena dans la Stormwind Cathedral @(49.5,44.6|Stormwind City)'
   - id: l2058
     k: T
     class: [priest]
@@ -351,11 +413,13 @@ sections:
     en: '**Arcane Feedback** to High Priestess Laurena: you learn Feedback'
     it: '**Arcane Feedback** a High Priestess Laurena: impari Feedback'
     de: '**Arcane Feedback** bei High Priestess Laurena abgeben: Du lernst Feedback'
+    fr: '**Arcane Feedback** à High Priestess Laurena : tu apprends Feedback'
   - id: l2036
     k: G
     en: leave Stormwind by the main gate and follow the road east through Elwynn Forest into Redridge Mountains, to Lakeshire
     it: esci da Stormwind dal cancello principale e segui la strada verso est attraverso Elwynn Forest fino a Lakeshire, in Redridge Mountains
     de: 'verlass Stormwind durch das Haupttor und folge der Straße östlich durch Elwynn Forest nach Redridge Mountains, nach Lakeshire'
+    fr: 'quitte Stormwind par la porte principale et suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge Mountains, à Lakeshire'
   - id: l2059
     k: G
     class: [paladin]
@@ -363,6 +427,7 @@ sections:
     en: 'on the way, past the Tower of Azora, take the path north to Stone Cairn Lake: Heroes'' Vigil is the island with the stone circle'
     it: 'lungo la strada, dopo la Tower of Azora, prendi il sentiero a nord fino a Stone Cairn Lake: Heroes'' Vigil è l''isola con il cerchio di pietre'
     de: 'nimm unterwegs, hinter dem Tower of Azora, den Pfad nach Norden zum Stone Cairn Lake: Heroes'' Vigil ist die Insel mit dem Steinkreis'
+    fr: 'en chemin, après la Tower of Azora, prends le sentier vers le nord jusqu''à Stone Cairn Lake : Heroes'' Vigil est l''île avec le cercle de pierres'
   - id: l2060
     k: D
     class: [paladin]
@@ -370,6 +435,7 @@ sections:
     en: '**The Tome of Divinity**: Henze Faulk lies dead on top of one of the mounds around the stone circle. Target him, use the Symbol of Life, then talk to him. @(72.6,51.4|Elwynn Forest)'
     it: '**The Tome of Divinity**: Henze Faulk giace morto in cima a uno dei tumuli intorno al cerchio di pietre. Selezionalo, usa il Symbol of Life, poi parlagli. @(72.6,51.4|Elwynn Forest)'
     de: '**The Tome of Divinity**: Henze Faulk liegt tot auf einem der Hügel rund um den Steinkreis. Wähl ihn an, benutze das Symbol of Life und sprich dann mit ihm. @(72.6,51.4|Elwynn Forest)'
+    fr: '**The Tome of Divinity** : Henze Faulk gît mort sur l''un des monticules autour du cercle de pierres. Cible-le, utilise le Symbol of Life, puis parle-lui. @(72.6,51.4|Elwynn Forest)'
   - id: l2061
     k: T
     class: [paladin]
@@ -377,6 +443,7 @@ sections:
     en: '**The Tome of Divinity** to Henze Faulk'
     it: '**The Tome of Divinity** a Henze Faulk'
     de: '**The Tome of Divinity** bei Henze Faulk abgeben'
+    fr: '**The Tome of Divinity** à Henze Faulk'
   - id: l2062
     k: A
     class: [paladin]
@@ -384,6 +451,7 @@ sections:
     en: 'the next **The Tome of Divinity** from Henze Faulk: the Defias Script'
     it: 'la **The Tome of Divinity** successiva da Henze Faulk: il Defias Script'
     de: 'das nächste **The Tome of Divinity** von Henze Faulk: das Defias Script'
+    fr: 'le **The Tome of Divinity** suivant auprès de Henze Faulk : le Defias Script'
   - id: l2063
     k: D
     class: [paladin]
@@ -391,3 +459,4 @@ sections:
     en: '**The Tome of Divinity**: the Defias Script drops from the Defias Rogue Wizards around the big stone tablet east of Henze, about one in two. Keep it for Gazin, on your next Stormwind stop in *Westfall II*. @(74.2,52.0|Elwynn Forest)'
     it: '**The Tome of Divinity**: il Defias Script cade dai Defias Rogue Wizard intorno alla grande tavola di pietra a est di Henze, circa uno su due. Tienilo per Gazin, alla prossima tappa a Stormwind in *Westfall II*. @(74.2,52.0|Elwynn Forest)'
     de: '**The Tome of Divinity**: Das Defias Script droppt von den Defias Rogue Wizards rund um die große Steintafel östlich von Henze, etwa bei jedem zweiten. Heb es für Gazin auf, bei deinem nächsten Halt in Stormwind in *Westfall II*. @(74.2,52.0|Elwynn Forest)'
+    fr: '**The Tome of Divinity** : le Defias Script tombe sur les Defias Rogue Wizards autour de la grande tablette de pierre à l''est de Henze, environ un sur deux. Garde-le pour Gazin, à ton prochain arrêt à Stormwind dans *Westfall II*. @(74.2,52.0|Elwynn Forest)'

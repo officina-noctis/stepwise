@@ -13,270 +13,323 @@ sections:
     en: '**Unfrozen Deliveries** from Innkeeper Vizzie @(61.4,38.8|Winterspring)'
     it: '**Unfrozen Deliveries** dall''Innkeeper Vizzie @(61.4,38.8|Winterspring)'
     de: '**Unfrozen Deliveries** von Innkeeper Vizzie @(61.4,38.8|Winterspring)'
+    fr: '**Unfrozen Deliveries** auprès d''Innkeeper Vizzie @(61.4,38.8|Winterspring)'
   - id: sx002
     k: D
     en: '**Unfrozen Deliveries**: 4 Missing Mail from the Ice Thistle yetis (53–57) at the edge of the hills east of Everlook @(64.7,41.9|Winterspring)'
     it: '**Unfrozen Deliveries**: 4 Missing Mail dagli yeti Ice Thistle (53–57) ai margini delle colline a est di Everlook @(64.7,41.9|Winterspring)'
     de: '**Unfrozen Deliveries**: 4 Missing Mail von den Ice Thistle-Yetis (53–57) am Rand der Hügel östlich von Everlook @(64.7,41.9|Winterspring)'
+    fr: '**Unfrozen Deliveries** : 4 Missing Mail sur les yétis Ice Thistle (53–57) en bordure des collines à l''est d''Everlook @(64.7,41.9|Winterspring)'
   - id: sx003
     k: T
     en: '**Unfrozen Deliveries** to Innkeeper Vizzie'
     it: '**Unfrozen Deliveries** all''Innkeeper Vizzie'
     de: '**Unfrozen Deliveries** bei Innkeeper Vizzie abgeben'
-- title: {en: 2 · Into Silithus (59), it: 2 · Verso Silithus (59), de: '2 · Nach Silithus (59)'}
+    fr: '**Unfrozen Deliveries** à Innkeeper Vizzie'
+- title: {en: 2 · Into Silithus (59), it: 2 · Verso Silithus (59), de: '2 · Nach Silithus (59)', fr: '2 · Direction Silithus (59)'}
   steps:
   - id: sx004
     k: G
     en: 'fly from Everlook to Marshal''s Refuge, in Un''Goro Crater'
     it: 'vola da Everlook a Marshal''s Refuge, a Un''Goro Crater'
     de: 'flieg von Everlook zum Marshal''s Refuge, im Un''Goro Crater'
+    fr: 'vole d''Everlook jusqu''à Marshal''s Refuge, à Un''Goro Crater'
   - k: N
     en: 'The Shaper''s Terrace''s entrance is on the hill above Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): if a group forms in ten minutes, it''s a bonus run at 58–60.'
     it: 'L''ingresso di The Shaper''s Terrace è sulla collina sopra Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): se si forma un gruppo in dieci minuti, è una run extra al 58–60.'
     de: 'Der Eingang zur Shaper''s Terrace liegt auf dem Hügel über dem Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): Wenn sich in zehn Minuten eine Gruppe findet, ist es ein Bonus-Run auf 58–60.'
+    fr: 'L''entrée de la Shaper''s Terrace est sur la colline au-dessus de Marshal''s Refuge @(48.1,6.1|Un''Goro Crater) : si un groupe se forme en dix minutes, c''est un passage bonus au niveau 58–60.'
   - id: sx005
     k: G
     en: 'ride west from Marshal''s Refuge through the crater''s north-western pass into Silithus. Layo Starstrike stands at Valor''s Rest, where the pass comes out @(81.9,18.9)'
     it: 'da Marshal''s Refuge vai a ovest attraverso il passo nord-ovest del cratere fino a Silithus. Layo Starstrike è a Valor''s Rest, dove sbuca il passo @(81.9,18.9)'
     de: 'reite vom Marshal''s Refuge westlich durch den nordwestlichen Pass des Kraters nach Silithus. Layo Starstrike steht am Valor''s Rest, wo der Pass herauskommt @(81.9,18.9)'
+    fr: 'va vers l''ouest depuis Marshal''s Refuge par le col nord-ouest du cratère jusqu''à Silithus. Layo Starstrike se tient à Valor''s Rest, à la sortie du col @(81.9,18.9)'
   - id: sx006
     k: T
     en: '**Wasteland** to Layo Starstrike @(81.9,18.9)'
     it: '**Wasteland** a Layo Starstrike @(81.9,18.9)'
     de: '**Wasteland** bei Layo Starstrike abgeben @(81.9,18.9)'
+    fr: '**Wasteland** à Layo Starstrike @(81.9,18.9)'
   - id: sx007
     k: A
     en: '**The Spirits of Southwind** from Layo Starstrike'
     it: '**The Spirits of Southwind** da Layo Starstrike'
     de: '**The Spirits of Southwind** von Layo Starstrike'
-- title: {en: 3 · Cenarion Hold, first round (59), it: 3 · Cenarion Hold, primo giro (59), de: '3 · Cenarion Hold'}
+    fr: '**The Spirits of Southwind** auprès de Layo Starstrike'
+- title: {en: 3 · Cenarion Hold, first round (59), it: 3 · Cenarion Hold, primo giro (59), de: '3 · Cenarion Hold', fr: '3 · Cenarion Hold'}
   steps:
   - id: sx008
     k: G
     en: 'ride west to Cenarion Hold @(51.1,38.3)'
     it: 'vai a ovest fino a Cenarion Hold @(51.1,38.3)'
     de: 'reite westlich nach Cenarion Hold @(51.1,38.3)'
+    fr: 'va vers l''ouest jusqu''à Cenarion Hold @(51.1,38.3)'
   - id: sx009
     k: D
     en: 'learn the Cenarion Hold flight path from Cloud Skydancer @(50.6,34.4)'
     it: 'impara il flight path di Cenarion Hold da Cloud Skydancer @(50.6,34.4)'
     de: 'lern den Flugpunkt Cenarion Hold bei Cloud Skydancer @(50.6,34.4)'
+    fr: 'apprends le point de vol de Cenarion Hold auprès de Cloud Skydancer @(50.6,34.4)'
   - id: sx010
     k: A
     en: '**Deadly Desert Venom** from Beetix Ficklespragg, upstairs in his building @(51.6,38.6)'
     it: '**Deadly Desert Venom** da Beetix Ficklespragg, al piano di sopra del suo edificio @(51.6,38.6)'
     de: '**Deadly Desert Venom** von Beetix Ficklespragg, oben in seinem Gebäude @(51.6,38.6)'
+    fr: '**Deadly Desert Venom** auprès de Beetix Ficklespragg, à l''étage de son bâtiment @(51.6,38.6)'
   - id: sx011
     k: T
     en: '**Taking Back Silithus** to Windcaller Proudhorn @(51.1,38.3)'
     it: '**Taking Back Silithus** al Windcaller Proudhorn @(51.1,38.3)'
     de: '**Taking Back Silithus** bei Windcaller Proudhorn abgeben @(51.1,38.3)'
+    fr: '**Taking Back Silithus** à Windcaller Proudhorn @(51.1,38.3)'
   - id: sx012
     k: A
     en: '**Securing the Supply Lines** from Windcaller Proudhorn'
     it: '**Securing the Supply Lines** dal Windcaller Proudhorn'
     de: '**Securing the Supply Lines** von Windcaller Proudhorn'
+    fr: '**Securing the Supply Lines** auprès de Windcaller Proudhorn'
   - id: sx013
     k: A
     en: '**The Twilight Mystery** from Geologist Larksbane @(49.7,37.5)'
     it: '**The Twilight Mystery** dal Geologist Larksbane @(49.7,37.5)'
     de: '**The Twilight Mystery** von Geologist Larksbane @(49.7,37.5)'
+    fr: '**The Twilight Mystery** auprès de Geologist Larksbane @(49.7,37.5)'
   - id: sx014
     k: A
     en: '**Secret Communication** from Bor Wildmane @(48.6,37.8)'
     it: '**Secret Communication** da Bor Wildmane @(48.6,37.8)'
     de: '**Secret Communication** von Bor Wildmane @(48.6,37.8)'
+    fr: '**Secret Communication** auprès de Bor Wildmane @(48.6,37.8)'
   - id: sx015
     k: D
     en: '**Securing the Supply Lines**: 15 Dredge Strikers in the dunes north of the hold @(56.4,28.2) and @(53.3,24.8)'
     it: '**Securing the Supply Lines**: 15 Dredge Striker nelle dune a nord della roccaforte @(56.4,28.2) e @(53.3,24.8)'
     de: '**Securing the Supply Lines**: 15 Dredge Strikers in den Dünen nördlich der Hold @(56.4,28.2) und @(53.3,24.8)'
+    fr: '**Securing the Supply Lines** : 15 Dredge Strikers dans les dunes au nord du fort @(56.4,28.2) et @(53.3,24.8)'
   - id: sx016
     k: D
     en: '**Deadly Desert Venom**: 8 Sand Skitterer Fangs from the Sand Skitterers north of the hold @(52.8,26.6), and 8 Stonelash Scorpid Stingers from the Stonelash Scorpids east of it @(60.2,38.8)'
     it: '**Deadly Desert Venom**: 8 Sand Skitterer Fang dai Sand Skitterer a nord della roccaforte @(52.8,26.6), e 8 Stonelash Scorpid Stinger dagli Stonelash Scorpid a est @(60.2,38.8)'
     de: '**Deadly Desert Venom**: 8 Sand Skitterer Fangs von den Sand Skitterers nördlich der Hold @(52.8,26.6) und 8 Stonelash Scorpid Stingers von den Stonelash Scorpids östlich davon @(60.2,38.8)'
+    fr: '**Deadly Desert Venom** : 8 Sand Skitterer Fangs sur les Sand Skitterers au nord du fort @(52.8,26.6), et 8 Stonelash Scorpid Stingers sur les Stonelash Scorpids à l''est @(60.2,38.8)'
   - k: N
     en: 'The Brood of Nozdormu (elite, 62) guard the Caverns of Time''s mouth in the south-west, around 21,82: stay out of there.'
     it: 'La Brood of Nozdormu (elite, 62) sorveglia l''ingresso delle Caverns of Time a sud-ovest, intorno a 21,82: stanne fuori.'
     de: 'Die Brood of Nozdormu (Elite, 62) bewachen den Eingang zu den Caverns of Time im Südwesten, um 21,82: Bleib dort weg.'
+    fr: 'Les Brood of Nozdormu (élite, 62) gardent l''entrée des Caverns of Time au sud-ouest, vers 21,82 : reste à l''écart.'
   - id: sx017
     k: T
     en: '**Deadly Desert Venom** to Beetix Ficklespragg, upstairs @(51.6,38.6)'
     it: '**Deadly Desert Venom** a Beetix Ficklespragg, al piano di sopra @(51.6,38.6)'
     de: '**Deadly Desert Venom** bei Beetix Ficklespragg abgeben, oben @(51.6,38.6)'
+    fr: '**Deadly Desert Venom** à Beetix Ficklespragg, à l''étage @(51.6,38.6)'
   - id: sx018
     k: A
     en: '**Noggle''s Last Hope** from Beetix Ficklespragg'
     it: '**Noggle''s Last Hope** da Beetix Ficklespragg'
     de: '**Noggle''s Last Hope** von Beetix Ficklespragg'
+    fr: '**Noggle''s Last Hope** auprès de Beetix Ficklespragg'
   - id: sx019
     k: T
     en: '**Securing the Supply Lines** to Windcaller Proudhorn @(51.1,38.3)'
     it: '**Securing the Supply Lines** al Windcaller Proudhorn @(51.1,38.3)'
     de: '**Securing the Supply Lines** bei Windcaller Proudhorn abgeben @(51.1,38.3)'
+    fr: '**Securing the Supply Lines** à Windcaller Proudhorn @(51.1,38.3)'
   - id: sx020
     k: A
     en: '**Stepping Up Security** from Windcaller Proudhorn'
     it: '**Stepping Up Security** dal Windcaller Proudhorn'
     de: '**Stepping Up Security** von Windcaller Proudhorn'
-- title: {en: 4 · Cenarion Hold, second round (59), it: 4 · Cenarion Hold, secondo giro (59), de: '4 · Cenarion Hold'}
+    fr: '**Stepping Up Security** auprès de Windcaller Proudhorn'
+- title: {en: 4 · Cenarion Hold, second round (59), it: 4 · Cenarion Hold, secondo giro (59), de: '4 · Cenarion Hold', fr: '4 · Cenarion Hold'}
   steps:
   - id: sx021
     k: D
     en: '**Stepping Up Security**: 20 Dredge Crushers in the sands south of the hold @(36.7,64.1) and @(63.6,63.0)'
     it: '**Stepping Up Security**: 20 Dredge Crusher nelle sabbie a sud della roccaforte @(36.7,64.1) e @(63.6,63.0)'
     de: '**Stepping Up Security**: 20 Dredge Crushers in den Sanden südlich der Hold @(36.7,64.1) und @(63.6,63.0)'
+    fr: '**Stepping Up Security** : 20 Dredge Crushers dans les sables au sud du fort @(36.7,64.1) et @(63.6,63.0)'
   - id: sx022
     k: D
     en: '**Noggle''s Last Hope**: 3 Stonelash Pincer Stingers @(42.5,61.8), 3 Stonelash Flayer Stingers @(36.7,69.5) and 3 Rock Stalker Fangs @(41.9,67.9), from the scorpids and spiders of the same sands'
     it: '**Noggle''s Last Hope**: 3 Stonelash Pincer Stinger @(42.5,61.8), 3 Stonelash Flayer Stinger @(36.7,69.5) e 3 Rock Stalker Fang @(41.9,67.9), dagli scorpidi e dai ragni delle stesse sabbie'
     de: '**Noggle''s Last Hope**: 3 Stonelash Pincer Stingers @(42.5,61.8), 3 Stonelash Flayer Stingers @(36.7,69.5) und 3 Rock Stalker Fangs @(41.9,67.9), von den Scorpids und Spinnen in denselben Sanden'
+    fr: '**Noggle''s Last Hope** : 3 Stonelash Pincer Stingers @(42.5,61.8), 3 Stonelash Flayer Stingers @(36.7,69.5) et 3 Rock Stalker Fangs @(41.9,67.9), sur les scorpides et les araignées des mêmes sables'
   - id: sx023
     k: T
     en: '**Stepping Up Security** to Windcaller Proudhorn @(51.1,38.3)'
     it: '**Stepping Up Security** al Windcaller Proudhorn @(51.1,38.3)'
     de: '**Stepping Up Security** bei Windcaller Proudhorn abgeben @(51.1,38.3)'
+    fr: '**Stepping Up Security** à Windcaller Proudhorn @(51.1,38.3)'
   - id: sx024
     k: T
     en: '**Noggle''s Last Hope** to Beetix Ficklespragg, upstairs @(51.6,38.6)'
     it: '**Noggle''s Last Hope** a Beetix Ficklespragg, al piano di sopra @(51.6,38.6)'
     de: '**Noggle''s Last Hope** bei Beetix Ficklespragg abgeben, oben @(51.6,38.6)'
+    fr: '**Noggle''s Last Hope** à Beetix Ficklespragg, à l''étage @(51.6,38.6)'
   - id: sx025
     k: A
     en: '**Noggle''s Lost Satchel** from Noggle Ficklespragg, beside him @(51.6,38.5)'
     it: '**Noggle''s Lost Satchel** da Noggle Ficklespragg, accanto a lui @(51.6,38.5)'
     de: '**Noggle''s Lost Satchel** von Noggle Ficklespragg, direkt daneben @(51.6,38.5)'
+    fr: '**Noggle''s Lost Satchel** auprès de Noggle Ficklespragg, à côté de lui @(51.6,38.5)'
   - id: sx026
     k: A
     en: '**Dearest Natalia** from Commander Mar''alith @(49.2,34.2), at 58'
     it: '**Dearest Natalia** dal Commander Mar''alith @(49.2,34.2), al 58'
     de: '**Dearest Natalia** von Commander Mar''alith @(49.2,34.2), auf Level 58'
-- title: {en: '5 · The Twilight''s Hammer dig (59–60)', it: '5 · Lo scavo del Twilight''s Hammer (59–60)', de: '5 · Die Twilight''s Hammer-Grabung (59–60)'}
+    fr: '**Dearest Natalia** auprès de Commander Mar''alith @(49.2,34.2), au niveau 58'
+- title: {en: '5 · The Twilight''s Hammer dig (59–60)', it: '5 · Lo scavo del Twilight''s Hammer (59–60)', de: '5 · Die Twilight''s Hammer-Grabung (59–60)', fr: '5 · La fouille du Twilight''s Hammer (59–60)'}
   steps:
   - id: sx027
     k: D
     en: '**The Twilight Mystery**: 8 Twilight Tablet Fragments on the ground at the Twilight''s Hammer dig in the north-west corner, and from the Dust Stormers and Desert Rumblers there @(21.6,13.2)'
     it: '**The Twilight Mystery**: 8 Twilight Tablet Fragment a terra nello scavo del Twilight''s Hammer nell''angolo nord-ovest, e dai Dust Stormer e Desert Rumbler lì @(21.6,13.2)'
     de: '**The Twilight Mystery**: 8 Twilight Tablet Fragments am Boden bei der Twilight''s Hammer-Grabung in der Nordwestecke und von den Dust Stormers und Desert Rumblers dort @(21.6,13.2)'
+    fr: '**The Twilight Mystery** : 8 Twilight Tablet Fragments au sol à la fouille du Twilight''s Hammer dans le coin nord-ouest, et sur les Dust Stormers et Desert Rumblers là-bas @(21.6,13.2)'
   - id: sx028
     k: D
     en: '**Secret Communication**: 10 Encrypted Twilight Texts from the cultists of the dig @(20.2,16.8). Keep ten more for True Believers. Take them from the Twilight Avengers and Geolords; leave the Twilight Flamereavers (60) and stay out of the hive''s mouth, where the Hive''Ashi elites wait.'
     it: '**Secret Communication**: 10 Encrypted Twilight Text dai cultisti dello scavo @(20.2,16.8). Tienine altri dieci per True Believers. Prendili dai Twilight Avenger e dai Geolord; lascia stare i Twilight Flamereaver (60) e resta fuori dall''ingresso dell''alveare, dove aspettano gli elite Hive''Ashi.'
     de: '**Secret Communication**: 10 Encrypted Twilight Texts von den Kultisten der Grabung @(20.2,16.8). Behalte zehn weitere für True Believers. Nimm sie von den Twilight Avengers und Geolords; lass die Twilight Flamereavers (60) in Ruhe und bleib vom Eingang des Baus weg, wo die Hive''Ashi-Elites warten.'
+    fr: '**Secret Communication** : 10 Encrypted Twilight Texts sur les cultistes de la fouille @(20.2,16.8). Garde-en dix de plus pour True Believers. Prends-les sur les Twilight Avengers et Geolords ; laisse les Twilight Flamereavers (60) et reste à l''écart de l''entrée de la ruche, où attendent les élites Hive''Ashi.'
   - k: N
     en: 'The Hive''Ashi silithids sometimes drop Brann Bronzebeard''s Lost Letter: keep it for Rutgar Glyphshaper at Bronzebeard''s Encampment (8,300 XP).'
     it: 'I silitidi Hive''Ashi a volte lasciano la Brann Bronzebeard''s Lost Letter: tienila per Rutgar Glyphshaper al Bronzebeard''s Encampment (8.300 XP).'
     de: 'Die Hive''Ashi-Silithiden droppen manchmal Brann Bronzebeard''s Lost Letter: Heb ihn für Rutgar Glyphshaper am Bronzebeard''s Encampment auf (8.300 XP).'
+    fr: 'Les silithides Hive''Ashi lâchent parfois la Brann Bronzebeard''s Lost Letter : garde-la pour Rutgar Glyphshaper à Bronzebeard''s Encampment (8 300 XP).'
   - id: sx029
     k: T
     en: '**Secret Communication** to Bor Wildmane, at Cenarion Hold @(48.6,37.8)'
     it: '**Secret Communication** a Bor Wildmane, a Cenarion Hold @(48.6,37.8)'
     de: '**Secret Communication** bei Bor Wildmane abgeben, in Cenarion Hold @(48.6,37.8)'
+    fr: '**Secret Communication** à Bor Wildmane, à Cenarion Hold @(48.6,37.8)'
   - id: sx030
     k: T
     en: '**The Twilight Mystery** to Geologist Larksbane @(49.7,37.5)'
     it: '**The Twilight Mystery** al Geologist Larksbane @(49.7,37.5)'
     de: '**The Twilight Mystery** bei Geologist Larksbane abgeben @(49.7,37.5)'
+    fr: '**The Twilight Mystery** à Geologist Larksbane @(49.7,37.5)'
   - id: sx031
     k: A
     en: '**The Deserter** from Geologist Larksbane'
     it: '**The Deserter** dal Geologist Larksbane'
     de: '**The Deserter** von Geologist Larksbane'
-- title: {en: 6 · Southwind Village and Layo (60), it: 6 · Southwind Village e Layo (60), de: '6 · Southwind Village und Layo (60)'}
+    fr: '**The Deserter** auprès de Geologist Larksbane'
+- title: {en: 6 · Southwind Village and Layo (60), it: 6 · Southwind Village e Layo (60), de: '6 · Southwind Village und Layo (60)', fr: '6 · Southwind Village et Layo (60)'}
   steps:
   - id: sx032
     k: D
     en: '**The Spirits of Southwind**: 8 Tortured Druids and 8 Tortured Sentinels in the ruined village east of the hold @(61.7,49.6)'
     it: '**The Spirits of Southwind**: 8 Tortured Druid e 8 Tortured Sentinel nel villaggio in rovina a est della roccaforte @(61.7,49.6)'
     de: '**The Spirits of Southwind**: 8 Tortured Druids und 8 Tortured Sentinels im zerstörten Dorf östlich der Hold @(61.7,49.6)'
+    fr: '**The Spirits of Southwind** : 8 Tortured Druids et 8 Tortured Sentinels dans le village en ruines à l''est du fort @(61.7,49.6)'
   - id: sx033
     k: T
     en: '**The Spirits of Southwind** to Layo Starstrike, north-east at Valor''s Rest @(81.9,18.9)'
     it: '**The Spirits of Southwind** a Layo Starstrike, a nord-est a Valor''s Rest @(81.9,18.9)'
     de: '**The Spirits of Southwind** bei Layo Starstrike abgeben, im Nordosten am Valor''s Rest @(81.9,18.9)'
+    fr: '**The Spirits of Southwind** à Layo Starstrike, au nord-est à Valor''s Rest @(81.9,18.9)'
   - id: sx034
     k: A
     en: '**Hive in the Tower** from Layo Starstrike'
     it: '**Hive in the Tower** da Layo Starstrike'
     de: '**Hive in the Tower** von Layo Starstrike'
+    fr: '**Hive in the Tower** auprès de Layo Starstrike'
   - id: sx035
     k: D
     en: '**Hive in the Tower**: climb the Hive''Ashi tower in Southwind Village and kill the ambushers that rise for the Encrusted Silithid Object @(60.3,53.0)'
     it: '**Hive in the Tower**: sali sulla torre Hive''Ashi di Southwind Village e uccidi gli assalitori che spuntano per l''Encrusted Silithid Object @(60.3,53.0)'
     de: '**Hive in the Tower**: Steig auf den Hive''Ashi-Turm in Southwind Village und töte die Angreifer, die für das Encrusted Silithid Object aufsteigen @(60.3,53.0)'
+    fr: '**Hive in the Tower** : monte la tour Hive''Ashi dans Southwind Village et tue les ambushers qui surgissent pour l''Encrusted Silithid Object @(60.3,53.0)'
   - id: sx036
     k: T
     en: '**Hive in the Tower** to Layo Starstrike @(81.9,18.9)'
     it: '**Hive in the Tower** a Layo Starstrike @(81.9,18.9)'
     de: '**Hive in the Tower** bei Layo Starstrike abgeben @(81.9,18.9)'
+    fr: '**Hive in the Tower** à Layo Starstrike @(81.9,18.9)'
   - k: N
     en: 'Layo''s next task goes to Moonglade: skip it.'
     it: 'Il compito successivo di Layo va a Moonglade: saltalo.'
     de: 'Layos nächste Aufgabe führt nach Moonglade: Überspring sie.'
-- title: {en: '7 · Hermit Ortell and the Twilight Keepers (60)', it: '7 · L''Hermit Ortell e i Twilight Keeper (60)', de: '7 · Hermit Ortell und die Twilight Keepers (60)'}
+    fr: 'La tâche suivante de Layo va à Moonglade : ignore-la.'
+- title: {en: '7 · Hermit Ortell and the Twilight Keepers (60)', it: '7 · L''Hermit Ortell e i Twilight Keeper (60)', de: '7 · Hermit Ortell und die Twilight Keepers (60)', fr: '7 · Hermit Ortell et les Twilight Keepers (60)'}
   steps:
   - id: sx037
     k: T
     en: '**The Deserter** to Hermit Ortell, among the rocks south-east of Southwind Village @(67.2,69.8)'
     it: '**The Deserter** all''Hermit Ortell, tra le rocce a sud-est di Southwind Village @(67.2,69.8)'
     de: '**The Deserter** bei Hermit Ortell abgeben, zwischen den Felsen südöstlich von Southwind Village @(67.2,69.8)'
+    fr: '**The Deserter** à Hermit Ortell, parmi les rochers au sud-est de Southwind Village @(67.2,69.8)'
   - id: sx038
     k: A
     en: '**The Twilight Lexicon** from Hermit Ortell'
     it: '**The Twilight Lexicon** dall''Hermit Ortell'
     de: '**The Twilight Lexicon** von Hermit Ortell'
+    fr: '**The Twilight Lexicon** auprès de Hermit Ortell'
   - id: sx039
     k: D
     en: '**Noggle''s Lost Satchel**: the satchel in the sand south-east of Bronzebeard''s Encampment, near the southern mountains @(44.5,91.2). Deathclasp, an elite scorpid, patrols there: grab it while he''s away.'
     it: '**Noggle''s Lost Satchel**: la borsa nella sabbia a sud-est del Bronzebeard''s Encampment, vicino alle montagne a sud @(44.5,91.2). Lì pattuglia Deathclasp, uno scorpide elite: prendila mentre è lontano.'
     de: '**Noggle''s Lost Satchel**: die Tasche im Sand südöstlich des Bronzebeard''s Encampment, nahe den südlichen Bergen @(44.5,91.2). Deathclasp, ein Elite-Scorpid, patrouilliert dort: Schnapp sie dir, solange er weg ist.'
+    fr: '**Noggle''s Lost Satchel** : la sacoche dans le sable au sud-est de Bronzebeard''s Encampment, près des montagnes du sud @(44.5,91.2). Deathclasp, un scorpide élite, patrouille là : prends-la pendant qu''il est parti.'
   - id: sx040
     k: D
     en: '**Dearest Natalia**: question Frankal Stonebridge @(40.8,88.9) and Rutgar Glyphshaper @(41.3,88.5) at Bronzebeard''s Encampment'
     it: '**Dearest Natalia**: interroga Frankal Stonebridge @(40.8,88.9) e Rutgar Glyphshaper @(41.3,88.5) al Bronzebeard''s Encampment'
     de: '**Dearest Natalia**: Befrage Frankal Stonebridge @(40.8,88.9) und Rutgar Glyphshaper @(41.3,88.5) am Bronzebeard''s Encampment'
+    fr: '**Dearest Natalia** : interroge Frankal Stonebridge @(40.8,88.9) et Rutgar Glyphshaper @(41.3,88.5) à Bronzebeard''s Encampment'
   - id: sx041
     k: D
     en: '**The Twilight Lexicon**: Twilight Keeper Exeter (60) holds the cultists'' camp in the far south-west @(16.1,86.4); clear the camp and fight him at full health'
     it: '**The Twilight Lexicon**: il Twilight Keeper Exeter (60) tiene il campo dei cultisti all''estremo sud-ovest @(16.1,86.4); ripulisci il campo e combattilo con la vita piena'
     de: '**The Twilight Lexicon**: Twilight Keeper Exeter (60) hält das Lager der Kultisten im fernen Südwesten @(16.1,86.4); räum das Lager und kämpfe mit voller Gesundheit gegen ihn'
+    fr: '**The Twilight Lexicon** : Twilight Keeper Exeter (60) tient le camp des cultistes à l''extrême sud-ouest @(16.1,86.4) ; nettoie le camp et affronte-le à pleine vie'
   - id: sx042
     k: D
     en: '**The Twilight Lexicon**: Twilight Keeper Mayna (60) at her small camp, north along the west side @(26.4,36.6)'
     it: '**The Twilight Lexicon**: la Twilight Keeper Mayna (60) nel suo piccolo campo, a nord lungo il lato ovest @(26.4,36.6)'
     de: '**The Twilight Lexicon**: Twilight Keeper Mayna (60) in ihrem kleinen Lager, nördlich an der Westseite entlang @(26.4,36.6)'
+    fr: '**The Twilight Lexicon** : Twilight Keeper Mayna (60) dans son petit camp, vers le nord le long du côté ouest @(26.4,36.6)'
   - id: sx043
     k: D
     en: '**The Twilight Lexicon**: Twilight Keeper Havunth (60), whose camp sits just west of Cenarion Hold @(40.9,42.2)'
     it: '**The Twilight Lexicon**: il Twilight Keeper Havunth (60), con il campo appena a ovest di Cenarion Hold @(40.9,42.2)'
     de: '**The Twilight Lexicon**: Twilight Keeper Havunth (60), dessen Lager gleich westlich von Cenarion Hold liegt @(40.9,42.2)'
+    fr: '**The Twilight Lexicon** : Twilight Keeper Havunth (60), dont le camp est juste à l''ouest de Cenarion Hold @(40.9,42.2)'
   - id: sx044
     k: T
     en: '**The Twilight Lexicon** to Hermit Ortell @(67.2,69.8)'
     it: '**The Twilight Lexicon** all''Hermit Ortell @(67.2,69.8)'
     de: '**The Twilight Lexicon** bei Hermit Ortell abgeben @(67.2,69.8)'
+    fr: '**The Twilight Lexicon** à Hermit Ortell @(67.2,69.8)'
   - id: sx045
     k: A
     en: '**A Terrible Purpose** and **True Believers** from Hermit Ortell'
     it: '**A Terrible Purpose** e **True Believers** dall''Hermit Ortell'
     de: '**A Terrible Purpose** und **True Believers** von Hermit Ortell'
+    fr: '**A Terrible Purpose** et **True Believers** auprès de Hermit Ortell'
   - id: sx046
     k: T
     en: '**True Believers** to Hermit Ortell, with the ten texts you kept'
     it: '**True Believers** all''Hermit Ortell, con i dieci testi che hai tenuto'
     de: '**True Believers** bei Hermit Ortell abgeben, mit den zehn Texten, die du behalten hast'
+    fr: '**True Believers** à Hermit Ortell, avec les dix textes que tu as gardés'
   - id: sx047
     k: T
     en: '**Noggle''s Lost Satchel** to Noggle Ficklespragg, upstairs at Cenarion Hold @(51.6,38.5)'
     it: '**Noggle''s Lost Satchel** a Noggle Ficklespragg, al piano di sopra a Cenarion Hold @(51.6,38.5)'
     de: '**Noggle''s Lost Satchel** bei Noggle Ficklespragg abgeben, oben in Cenarion Hold @(51.6,38.5)'
+    fr: '**Noggle''s Lost Satchel** à Noggle Ficklespragg, à l''étage de Cenarion Hold @(51.6,38.5)'
   - id: sx048
     k: T
     en: '**Dearest Natalia** and **A Terrible Purpose** to Commander Mar''alith @(49.2,34.2)'
     it: '**Dearest Natalia** e **A Terrible Purpose** al Commander Mar''alith @(49.2,34.2)'
     de: '**Dearest Natalia** und **A Terrible Purpose** bei Commander Mar''alith abgeben @(49.2,34.2)'
+    fr: '**Dearest Natalia** et **A Terrible Purpose** à Commander Mar''alith @(49.2,34.2)'
   - k: N
     en: 'Still short of 60? Alone: the Twilight Avengers (57–59) and Geolords (58–60) of the north-west dig, and the Stonelash Flayers and Rock Stalkers (57–59) around Cenarion Hold, are at your level. With a group: Scholomance or Stratholme. Congratulations on 60!'
     it: 'Non sei ancora al 60? Da solo: i Twilight Avenger (57–59) e Geolord (58–60) dello scavo nord-ovest, e gli Stonelash Flayer e Rock Stalker (57–59) intorno a Cenarion Hold, sono al tuo livello. In gruppo: Scholomance o Stratholme. Complimenti per il 60!'
     de: 'Noch nicht auf 60? Allein: Die Twilight Avengers (57–59) und Geolords (58–60) der Grabung im Nordwesten sowie die Stonelash Flayers und Rock Stalkers (57–59) um Cenarion Hold sind auf deinem Level. Mit einer Gruppe: Scholomance oder Stratholme. Glückwunsch zu Level 60!'
+    fr: 'Il te manque encore le niveau 60 ? Seul : les Twilight Avengers (57–59) et Geolords (58–60) de la fouille du nord-ouest, et les Stonelash Flayers et Rock Stalkers (57–59) autour de Cenarion Hold, sont à ton niveau. En groupe : Scholomance ou Stratholme. Félicitations pour le 60 !'

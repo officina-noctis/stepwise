@@ -899,9 +899,9 @@ end
 
 -- The guide's language: the one set in the options, else the game client's when the guide
 -- has it, else English.
-FG.LANGS = { "en", "it", "de" }
-FG.LANG_NAMES = { en = "English", it = "Italiano", de = "Deutsch" }
-local CLIENT_LANG = { itIT = "it", deDE = "de" }
+FG.LANGS = { "en", "it", "de", "fr" }
+FG.LANG_NAMES = { en = "English", it = "Italiano", de = "Deutsch", fr = "Français" }
+local CLIENT_LANG = { itIT = "it", deDE = "de", frFR = "fr" }
 
 function FG:IsLang(l)
     return l ~= nil and self.LANG_NAMES[l] ~= nil
