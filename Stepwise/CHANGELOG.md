@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/officina-noctis/stepwise/compare/v1.1.5...v1.2.0) (2026-12-13)
+
+
+### Features
+
+* Horde support ([#15](https://github.com/officina-noctis/stepwise/issues/15)) ([047ce65](https://github.com/officina-noctis/stepwise/commit/047ce65024da033a7c47797264f18a873a6c7025))
+
 ## [1.1.5](https://github.com/officina-noctis/stepwise/compare/v1.1.4...v1.1.5) (2026-12-13)
 
 
