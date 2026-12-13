@@ -27,6 +27,12 @@ sections:
     k: G
     en: 'take the zeppelin to the Undercity from Frezza''s platform, then get off at the tower in Tirisfal @(60.7,58.9|Tirisfal Glades)'
     it: 'prendi lo zeppelin per Undercity dalla piattaforma di Frezza, poi scendi alla torre di Tirisfal @(60.7,58.9|Tirisfal Glades)'
+  - id: hh054
+    k: TR
+    class: [paladin]
+    race: [undead]
+    en: 'go down into the Undercity through the Ruins of Lordaeron: your level 18 and 20 spells from Garen Largo @(47.5,15.0|Undercity), then back out to the road'
+    it: 'scendi a Undercity dalle Ruins of Lordaeron: i tuoi incantesimi dei livelli 18 e 20 da Garen Largo @(47.5,15.0|Undercity), poi torna fuori sulla strada'
   - id: hh005
     k: G
     en: 'south along the road into Silverpine Forest, to the Sepulcher @(44.0,40.5|Silverpine Forest)'

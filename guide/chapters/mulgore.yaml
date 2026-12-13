@@ -853,8 +853,8 @@ sections:
   - k: N
     class: [druid]
     race: [tauren]
-    en: 'Moonglade starts the bear form quests: Teleport: Moonglade takes you there and back. Do them now or on your next visit.'
-    it: 'Moonglade fa partire le quest della forma d''orso: Teleport: Moonglade ti porta lì e indietro. Falle ora o alla prossima visita.'
+    en: 'Moonglade starts the bear form quests: Teleport: Moonglade takes you there, and Bunthen Plainswind flies you back to Thunder Bluff @(44.3,45.9|Moonglade). Do them now or on your next visit.'
+    it: 'Moonglade fa partire le quest della forma d''orso: Teleport: Moonglade ti porta lì, e Bunthen Plainswind ti riporta in volo a Thunder Bluff @(44.3,45.9|Moonglade). Falle ora o alla prossima visita.'
   - id: mu169
     k: H
     en: 'hearth to Bloodhoof Village'

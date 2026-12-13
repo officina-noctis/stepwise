@@ -21,6 +21,12 @@ sections:
     k: T
     en: '**Return to Apothecary Zinge** to Apothecary Zinge, in the Apothecarium @(50.1,68.0|Undercity)'
     it: '**Return to Apothecary Zinge** ad Apothecary Zinge, nell''Apothecarium @(50.1,68.0|Undercity)'
+  - id: hv052
+    k: TR
+    class: [paladin]
+    race: [undead]
+    en: 'your level 46 and 48 spells from Garen Largo @(47.5,15.0|Undercity)'
+    it: 'i tuoi incantesimi dei livelli 46 e 48 da Garen Largo @(47.5,15.0|Undercity)'
   - id: hv004
     k: G
     en: 'fly to Tarren Mill from Michael Garrett @(63.2,48.6|Undercity)'

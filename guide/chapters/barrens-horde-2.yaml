@@ -310,9 +310,22 @@ sections:
     it: 'vola a Orgrimmar da Devrak @(51.5,30.3)'
   - id: st065
     k: TR
+    class: [warrior, hunter, rogue, shaman, priest, mage, warlock]
     race: [orc, troll, windshaper, undead]
     en: 'your level 20 spells from your class trainer in Orgrimmar'
     it: 'i tuoi incantesimi del livello 20 dal trainer della tua classe a Orgrimmar'
+  - id: st089
+    k: G
+    class: [druid]
+    race: [windshaper]
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+  - id: st090
+    k: TR
+    class: [druid]
+    race: [windshaper]
+    en: 'your level 20 spells from Turak Runetotem, on Elder Rise @(76.5,27.2|Thunder Bluff)'
+    it: 'i tuoi incantesimi del livello 20 da Turak Runetotem, sulla Elder Rise @(76.5,27.2|Thunder Bluff)'
   - id: st066
     k: G
     race: [tauren]
