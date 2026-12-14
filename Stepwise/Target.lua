@@ -85,7 +85,7 @@ local function overlayEnter(b)
 end
 
 local function overlayLeave()
-    GameTooltip:Hide()
+    if FG.RowOnLeave then FG.RowOnLeave() else GameTooltip:Hide() end
 end
 
 local function overlay(i)

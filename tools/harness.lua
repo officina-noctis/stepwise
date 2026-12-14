@@ -55,6 +55,11 @@ UIParent.GetEffectiveScale = function() return 1 end
 local inCombat = false
 function InCombatLockdown() return inCombat end
 GameTooltip = newObj()
+local tipLines = {}
+GameTooltip.SetOwner = function() wipe(tipLines) end
+GameTooltip.AddLine = function(_, t) tipLines[#tipLines + 1] = tostring(t) end
+GameTooltip.AddDoubleLine = function(_, a, b) tipLines[#tipLines + 1] = tostring(a) .. " | " .. tostring(b) end
+local function tipText() return table.concat(tipLines, "\n") end
 GameFontNormalSmall, GameFontHighlightSmall, ChatFontNormal = {}, {}, {}
 UISpecialFrames = {}
 local uiErrors = {}
@@ -430,7 +435,7 @@ do
     realprint("ALL OK hearth-arrival")
 end
 
--- notes: no N rows any more; an "i" on the step opens the note window
+-- notes: no N rows any more; the step's tooltip shows them, a dot on its icon says it has some
 do
     local hasN = false
     for _, cid in ipairs(ns.Data.route) do
@@ -440,13 +445,35 @@ do
     local st = FG.stepById["lm040"]
     check(st.notes and st.notes.en[1]:find("Geomancers"), "lm040 carries its note")
     FG:SetChapter("loch-modan")
-    FG:ToggleNote(st)
-    check(StepwiseNote:IsShown() and StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true),
-        "note window shows the note (in the guide's language)")
-    FG:ToggleNote(st)
-    check(not StepwiseNote:IsShown(), "second click closes it")
-    FG:ShowNote(st)
-    check(StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true), "ShowNote opens it again")
+    for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    FG:Refresh()
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    FG:RenderUI()
+    FG.scroll = -4                      -- lm040 is a few steps above the current one
+    FG:RenderUI()
+    local row, plain
+    for _, r in ipairs(FG.frame.rows) do
+        if r:IsShown() and FG:StepNotes(r.step) and not row then row = r end
+        if r:IsShown() and not FG:StepNotes(r.step) then plain = r end
+    end
+    check(row and row.dot:IsShown() and row.dotRing:IsShown(), "a step with notes: a dot on its icon")
+    st = row.step
+    check(plain and not plain.dot:IsShown(), "a step without notes: no dot")
+    check(rawget(row, "note") == nil and row.clickW == row.textX + row.textW, "no i button: the text keeps the whole row")
+    FG.RowOnEnter(row)
+    local tip = tipText()
+    check(tip:find(FG:StepNotes(st)[1]:sub(1, 20), 1, true), "the tooltip shows the note (in the guide's language)")
+    check(not tip:find(st.id, 1, true) and not tip:find("/way", 1, true) and tip:find("Shift: details", 1, true),
+        "the tooltip: no IDs or /way without Shift")
+    IsShiftKeyDown = function() return true end
+    FG.modifierWatch:GetScript("OnEvent")(FG.modifierWatch, "MODIFIER_STATE_CHANGED")
+    tip = tipText()
+    check(tip:find(st.id, 1, true) and not tip:find("Shift: details", 1, true), "Shift held: the details too")
+    IsShiftKeyDown = nil
+    FG.RowOnLeave()
+    check(FG.hoverRow == nil, "leaving the step forgets it")
+    wipe(FG.CDB.done)
+    FG.scroll = 0
     realprint("ALL OK notes")
 end
 
@@ -2790,8 +2817,8 @@ do
     check(f:IsShown(), "minimap right-click: shows it")
     mb:GetScript("OnClick")(mb, "LeftButton")
     -- popups follow the style
-    FG:ShowNote(FG.stepById["lm040"])
-    check(StepwiseNote:IsShown(), "note window in the modern style")
+    FG:ShowPopup("issues", nil, "Quest log check", "", "x")
+    check(StepwiseNote:IsShown(), "popup window in the modern style")
     StepwiseNote:Hide()
     SlashCmdList.STEPWISE("style classic")
     -- every chapter of the route renders in both styles at every size
