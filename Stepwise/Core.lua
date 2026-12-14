@@ -41,6 +41,16 @@ function FG:Print(msg, ...)
     print("|cff66ccffStepwise|r: " .. msg)
 end
 
+-- The same message again within a few seconds (a step clicked over and over) stays out of the chat.
+FG.REPEAT_QUIET = 10
+function FG:PrintOnce(msg, ...)
+    if select("#", ...) > 0 then msg = format(msg, ...) end
+    local t = GetTime and GetTime() or 0
+    if self.lastPrinted == msg and t - (self.lastPrintedAt or 0) < self.REPEAT_QUIET then return end
+    self.lastPrinted, self.lastPrintedAt = msg, t
+    self:Print(msg)
+end
+
 local function npcIdFromGuid(guid)
     if type(guid) ~= "string" then return nil end
     local unitType, _, _, _, _, id = strsplit("-", guid)
@@ -1699,7 +1709,7 @@ function FG:ShowPoints(pts, title, quiet, force)
             end
         end)
         if ok then self.nativeSet = true end
-        if not ok and not quiet then self:Print("couldn't set a waypoint on map %d", p[3]) end
+        if not ok and not quiet then self:PrintOnce("couldn't set a waypoint on map %d", p[3]) end
     end
     if ok then self.shownPoints, self.shownNearest, self.shownTarget = key, nearest, pointId(pts[nearest]) end
     return ok
@@ -1714,7 +1724,7 @@ end
 function FG:SetWaypoint(step, _, quiet)
     local pts = self:StepPoints(step)
     if not pts then
-        if not quiet then self:Print("no coordinates for this step") end
+        if not quiet then self:PrintOnce("no coordinates for this step") end
         return false
     end
     self.manualStep = step.id
