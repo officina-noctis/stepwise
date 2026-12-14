@@ -12,7 +12,7 @@ Each faction has its own dungeon prep guides, 27 for the Alliance and 25 for the
 
 A character that already has some levels when the addon is first installed starts at the chapter and section of its level: the steps before it count as done. Right-click a step to change it, or `/sw reset confirm` to place the guide for your level again.
 
-Click a step to set its waypoint; right-click it to mark it done or not done. There's no check box: a step still to do is bright, a done one greyed out.
+Click a step to set its waypoint; right-click it to mark it done or not done. There's no check box: a step still to do is bright, a done one greyed out. Hover a step for its tooltip: the whole text and its notes, if any; a small dot on the step's icon tells you it has some. Hold Shift for the details, like quest IDs and coordinates.
 
 ## Overview and talents
 
