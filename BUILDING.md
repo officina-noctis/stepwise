@@ -30,7 +30,7 @@ python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
 - `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, and the zones of a few
   coordinates.
 - `out/match-report.txt` lists the quests left ambiguous or not found.
-- The German and French names of the mobs a step targets come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere).
+- The German and French names of the mobs a step targets come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere). The quest item a step can use is QuestieDB's `sourceItemId`; the addon shows it only if it has a "Use:" effect.
 
 ## Tests
 

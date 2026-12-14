@@ -920,6 +920,8 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
         # the mobs to target for each objective (the target button of a Do step)
         tg = qdb.objective_targets(qq, zone_pref)
         q["tg"] = tg if any(tg) else None
+        # the item the quest giver hands over: if it has a "Use:" effect, a Do step shows a button for it
+        q["si"] = qq.get("sourceItemId") or None
     for q in quests.values():
         q.pop("qid", None)
     return report
