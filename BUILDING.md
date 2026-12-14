@@ -30,7 +30,7 @@ python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
 - `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, and the zones of a few
   coordinates.
 - `out/match-report.txt` lists the quests left ambiguous or not found.
-- The German and French names of the mobs a step targets come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere). The quest item a step can use is QuestieDB's `sourceItemId`; the addon shows it only if it has a "Use:" effect.
+- The NPCs a step targets are the quest's objective mobs, and QuestieDB's `startedBy` and `finishedBy` NPCs for Accept and Turn in steps. An escort is a quest whose event objective, or Do step, talks of an escort and names its giver: its Do step targets the giver. The German and French names of these NPCs come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere). The quest item a step can use is QuestieDB's `sourceItemId`; the addon shows it only if it has a "Use:" effect.
 
 ## Tests
 
