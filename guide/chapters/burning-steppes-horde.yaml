@@ -277,10 +277,10 @@ sections:
     fr: 'Les autres quêtes de Kargath à ce niveau sont pour Blackrock Depths : ne les prends que si tu comptes le faire.'
   - id: bg040
     k: G
-    en: 'fly from Kargath to Flame Crest'
-    it: 'vola da Kargath a Flame Crest'
-    de: 'flieg von Kargath nach Flame Crest'
-    fr: 'vole de Kargath jusqu''à Flame Crest'
+    en: 'fly from Kargath to Flame Crest @(4.0,44.8|Badlands)'
+    it: 'vola da Kargath a Flame Crest @(4.0,44.8|Badlands)'
+    de: 'flieg von Kargath nach Flame Crest @(4.0,44.8|Badlands)'
+    fr: 'vole de Kargath jusqu''à Flame Crest @(4.0,44.8|Badlands)'
 - title: {en: 6 · Dreadmaul Rock and the broodlings (52), it: 6 · Dreadmaul Rock e i broodling (52), de: '6 · Dreadmaul Rock und die Broodlings (52)', fr: '6 · Dreadmaul Rock et les broodlings (52)'}
   steps:
   - id: bg041
@@ -344,10 +344,10 @@ sections:
     fr: '**Felnok Steelspring** auprès de Tinkee Steamboil. Felnok est à Everlook, à Winterspring : garde-la.'
   - id: bg050
     k: G
-    en: 'fly from Flame Crest to Kargath'
-    it: 'vola da Flame Crest a Kargath'
-    de: 'flieg von Flame Crest nach Kargath'
-    fr: 'vole de Flame Crest jusqu''à Kargath'
+    en: 'fly from Flame Crest to Kargath @(65.7,24.2)'
+    it: 'vola da Flame Crest a Kargath @(65.7,24.2)'
+    de: 'flieg von Flame Crest nach Kargath @(65.7,24.2)'
+    fr: 'vole de Flame Crest jusqu''à Kargath @(65.7,24.2)'
   - id: bg051
     k: T
     en: '**Krom''Grul** to Thal''trak Proudtusk @(3.4,48.1|Badlands)'
@@ -369,10 +369,10 @@ sections:
   steps:
   - id: bg053
     k: G
-    en: 'fly from Kargath to Grom''gol, then take the zeppelin to Orgrimmar'
-    it: 'vola da Kargath a Grom''gol, poi prendi lo zeppelin per Orgrimmar'
-    de: 'flieg von Kargath nach Grom''gol, dann nimm den Zeppelin nach Orgrimmar'
-    fr: 'vole de Kargath jusqu''à Grom''gol, puis prends le zeppelin pour Orgrimmar'
+    en: 'fly from Kargath to Grom''gol @(4.0,44.8|Badlands), then take the zeppelin to Orgrimmar'
+    it: 'vola da Kargath a Grom''gol @(4.0,44.8|Badlands), poi prendi lo zeppelin per Orgrimmar'
+    de: 'flieg von Kargath nach Grom''gol @(4.0,44.8|Badlands), dann nimm den Zeppelin nach Orgrimmar'
+    fr: 'vole de Kargath jusqu''à Grom''gol @(4.0,44.8|Badlands), puis prends le zeppelin pour Orgrimmar'
   - id: bg054
     k: T
     en: '**Ripple Delivery** to Dran Droffers, in the Valley of Honor @(59.5,36.6|Orgrimmar)'

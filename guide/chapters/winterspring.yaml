@@ -142,10 +142,10 @@ sections:
     fr: '**Cleansed Water Returns to Felwood** auprès d''Islen Waterseer. Elle va à Greta à Felwood : garde-la.'
   - id: ws022
     k: G
-    en: fly from Ratchet to Gadgetzan
-    it: vola da Ratchet a Gadgetzan
-    de: 'flieg von Ratchet nach Gadgetzan'
-    fr: 'vole de Ratchet jusqu''à Gadgetzan'
+    en: 'fly from Ratchet to Gadgetzan @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Gadgetzan @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Gadgetzan @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan @(63.1,37.2|The Barrens)'
   - id: ws023
     k: T
     en: '**March of the Silithid** to Alchemist Pestlezugg, inside @(50.9,27.0|Tanaris)'
@@ -201,10 +201,10 @@ sections:
     fr: 'L''escorte d''A-Me 01 à Un''Goro (Chasing A-Me 01, 6 550 XP) demande un Mithril Casing, un objet d''Ingénierie. L''hôtel des ventes de Gadgetzan est le dernier avant le cratère : n''en achète un ici que si tu le veux.'
   - id: ws031
     k: G
-    en: fly from Gadgetzan to Marshal's Refuge
-    it: vola da Gadgetzan a Marshal's Refuge
-    de: 'flieg von Gadgetzan zum Marshal''s Refuge'
-    fr: 'vole de Gadgetzan jusqu''à Marshal''s Refuge'
+    en: 'fly from Gadgetzan to Marshal''s Refuge @(51.0,29.3|Tanaris)'
+    it: 'vola da Gadgetzan a Marshal''s Refuge @(51.0,29.3|Tanaris)'
+    de: 'flieg von Gadgetzan zum Marshal''s Refuge @(51.0,29.3|Tanaris)'
+    fr: 'vole de Gadgetzan jusqu''à Marshal''s Refuge @(51.0,29.3|Tanaris)'
 - title: {en: 3 · Marshal's Refuge and the north (53–54), it: 3 · Marshal's Refuge e il nord (53–54), de: '3 · Marshal''s Refuge und der Norden (53–54)', fr: '3 · Marshal''s Refuge et le nord (53–54)'}
   steps:
   - id: ws032
@@ -606,10 +606,10 @@ sections:
   - id: ws079
     k: G
     class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
-    en: fly from Marshal's Refuge to Gadgetzan
-    it: vola da Marshal's Refuge a Gadgetzan
-    de: 'flieg vom Marshal''s Refuge nach Gadgetzan'
-    fr: 'vole de Marshal''s Refuge jusqu''à Gadgetzan'
+    en: 'fly from Marshal''s Refuge to Gadgetzan @(45.2,5.8|Un''Goro Crater)'
+    it: 'vola da Marshal''s Refuge a Gadgetzan @(45.2,5.8|Un''Goro Crater)'
+    de: 'flieg vom Marshal''s Refuge nach Gadgetzan @(45.2,5.8|Un''Goro Crater)'
+    fr: 'vole de Marshal''s Refuge jusqu''à Gadgetzan @(45.2,5.8|Un''Goro Crater)'
   - id: ws080
     k: T
     en: '**Bungle in the Jungle** to Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
@@ -629,10 +629,10 @@ sections:
     fr: '**Super Sticky** à Tran''rek @(51.6,26.8|Tanaris)'
   - id: ws082
     k: G
-    en: fly from Gadgetzan to Ratchet
-    it: vola da Gadgetzan a Ratchet
-    de: 'flieg von Gadgetzan nach Ratchet'
-    fr: 'vole de Gadgetzan jusqu''à Ratchet'
+    en: 'fly from Gadgetzan to Ratchet @(51.0,29.3|Tanaris)'
+    it: 'vola da Gadgetzan a Ratchet @(51.0,29.3|Tanaris)'
+    de: 'flieg von Gadgetzan nach Ratchet @(51.0,29.3|Tanaris)'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet @(51.0,29.3|Tanaris)'
   - id: ws083
     k: T
     en: '**Volcanic Activity** to Liv Rizzlefix @(62.5,38.7|The Barrens)'

@@ -32,10 +32,10 @@ sections:
   - id: xdm004
     k: G
     loc: out
-    en: fly from Stormwind to Sentinel Hill
-    it: vola da Stormwind a Sentinel Hill
-    de: 'flieg von Stormwind nach Sentinel Hill'
-    fr: 'vole de Stormwind jusqu''à Sentinel Hill'
+    en: 'fly from Stormwind to Sentinel Hill @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Sentinel Hill @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Sentinel Hill @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Sentinel Hill @(71.0,72.5|Stormwind City)'
 - title: {en: '2 · Westfall: Alba''s first quests and Gryan', it: '2 · Westfall: le prime quest di Alba e Gryan', de: '2 · Westfall: Albas erste Quests und Gryan', fr: '2 · Westfall : premières quêtes d''Alba et Gryan'}
   steps:
   - id: xdm005
@@ -141,10 +141,10 @@ sections:
   - id: xdm019
     k: G
     loc: out
-    en: fly from Sentinel Hill to Lakeshire
-    it: vola da Sentinel Hill a Lakeshire
-    de: 'flieg von Sentinel Hill nach Lakeshire'
-    fr: 'vole de Sentinel Hill jusqu''à Lakeshire'
+    en: 'fly from Sentinel Hill to Lakeshire @(56.6,52.7)'
+    it: 'vola da Sentinel Hill a Lakeshire @(56.6,52.7)'
+    de: 'flieg von Sentinel Hill nach Lakeshire @(56.6,52.7)'
+    fr: 'vole de Sentinel Hill jusqu''à Lakeshire @(56.6,52.7)'
   - id: xdm020
     k: T
     loc: out
@@ -162,10 +162,10 @@ sections:
   - id: xdm022
     k: G
     loc: out
-    en: fly from Lakeshire to Sentinel Hill
-    it: vola da Lakeshire a Sentinel Hill
-    de: 'flieg von Lakeshire nach Sentinel Hill'
-    fr: 'vole de Lakeshire jusqu''à Sentinel Hill'
+    en: 'fly from Lakeshire to Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Sentinel Hill @(25.3,59.0|Redridge Mountains)'
   - id: xdm023
     k: T
     loc: out
@@ -183,10 +183,10 @@ sections:
   - id: xdm025
     k: G
     loc: out
-    en: fly from Sentinel Hill to Stormwind
-    it: vola da Sentinel Hill a Stormwind
-    de: 'flieg von Sentinel Hill nach Stormwind'
-    fr: 'vole de Sentinel Hill jusqu''à Stormwind'
+    en: 'fly from Sentinel Hill to Stormwind @(56.6,52.7)'
+    it: 'vola da Sentinel Hill a Stormwind @(56.6,52.7)'
+    de: 'flieg von Sentinel Hill nach Stormwind @(56.6,52.7)'
+    fr: 'vole de Sentinel Hill jusqu''à Stormwind @(56.6,52.7)'
   - id: xdm026
     k: T
     loc: out
@@ -260,10 +260,10 @@ sections:
   - id: xdm036
     k: G
     loc: out
-    en: fly from Stormwind to Sentinel Hill
-    it: vola da Stormwind a Sentinel Hill
-    de: 'flieg von Stormwind nach Sentinel Hill'
-    fr: 'vole de Stormwind jusqu''à Sentinel Hill'
+    en: 'fly from Stormwind to Sentinel Hill @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Sentinel Hill @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Sentinel Hill @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Sentinel Hill @(71.0,72.5|Stormwind City)'
 - title: {en: '4 · Westfall: the end of the chains', it: '4 · Westfall: la fine delle catene', de: '4 · Westfall: das Ende der Questreihen', fr: '4 · Westfall : la fin des chaînes'}
   steps:
   - id: xdm037
@@ -448,10 +448,10 @@ sections:
   - id: xdm062
     k: G
     loc: out
-    en: fly from Sentinel Hill to Stormwind
-    it: vola da Sentinel Hill a Stormwind
-    de: 'flieg von Sentinel Hill nach Stormwind'
-    fr: 'vole de Sentinel Hill jusqu''à Stormwind'
+    en: 'fly from Sentinel Hill to Stormwind @(56.6,52.7)'
+    it: 'vola da Sentinel Hill a Stormwind @(56.6,52.7)'
+    de: 'flieg von Sentinel Hill nach Stormwind @(56.6,52.7)'
+    fr: 'vole de Sentinel Hill jusqu''à Stormwind @(56.6,52.7)'
   - id: xdm063
     k: T
     loc: out

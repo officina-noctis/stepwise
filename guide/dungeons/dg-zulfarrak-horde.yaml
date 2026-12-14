@@ -53,19 +53,19 @@ sections:
   - id: yzf007
     k: G
     loc: out
-    en: fly from Revantusk Village to Orgrimmar
-    it: vola da Revantusk Village a Orgrimmar
-    de: 'flieg von Revantusk Village nach Orgrimmar'
-    fr: 'vole de Revantusk Village jusqu''à Orgrimmar'
+    en: 'fly from Revantusk Village to Orgrimmar @(81.7,81.8|The Hinterlands)'
+    it: 'vola da Revantusk Village a Orgrimmar @(81.7,81.8|The Hinterlands)'
+    de: 'flieg von Revantusk Village nach Orgrimmar @(81.7,81.8|The Hinterlands)'
+    fr: 'vole de Revantusk Village jusqu''à Orgrimmar @(81.7,81.8|The Hinterlands)'
 - title: {en: 2 · Dustwallow Marsh and Tanaris, it: 2 · Dustwallow Marsh e Tanaris, de: '2 · Dustwallow Marsh und Tanaris', fr: '2 · Dustwallow Marsh et Tanaris'}
   steps:
   - id: yzf008
     k: G
     loc: out
-    en: fly from Orgrimmar to Brackenwall Village and ride south to the Quagmire
-    it: vola da Orgrimmar a Brackenwall Village e cavalca a sud fino al Quagmire
-    de: 'flieg von Orgrimmar nach Brackenwall Village und reite südlich zum Quagmire'
-    fr: 'vole d''Orgrimmar jusqu''à Brackenwall Village et va vers le sud jusqu''au Quagmire'
+    en: 'fly from Orgrimmar to Brackenwall Village @(45.1,63.9|Orgrimmar) and ride south to the Quagmire'
+    it: 'vola da Orgrimmar a Brackenwall Village @(45.1,63.9|Orgrimmar) e cavalca a sud fino al Quagmire'
+    de: 'flieg von Orgrimmar nach Brackenwall Village @(45.1,63.9|Orgrimmar) und reite südlich zum Quagmire'
+    fr: 'vole d''Orgrimmar jusqu''à Brackenwall Village @(45.1,63.9|Orgrimmar) et va vers le sud jusqu''au Quagmire'
   - id: yzf009
     k: A
     loc: out
@@ -120,10 +120,10 @@ sections:
   - id: yzf016
     k: G
     loc: out
-    en: fly from Gadgetzan to Camp Mojache and ride west into central Feralas
-    it: vola da Gadgetzan a Camp Mojache e cavalca a ovest nel centro di Feralas
-    de: 'flieg von Gadgetzan nach Camp Mojache und reite westlich ins zentrale Feralas'
-    fr: 'vole de Gadgetzan jusqu''à Camp Mojache et va vers l''ouest dans le centre de Feralas'
+    en: 'fly from Gadgetzan to Camp Mojache @(51.6,25.4) and ride west into central Feralas'
+    it: 'vola da Gadgetzan a Camp Mojache @(51.6,25.4) e cavalca a ovest nel centro di Feralas'
+    de: 'flieg von Gadgetzan nach Camp Mojache @(51.6,25.4) und reite westlich ins zentrale Feralas'
+    fr: 'vole de Gadgetzan jusqu''à Camp Mojache @(51.6,25.4) et va vers l''ouest dans le centre de Feralas'
   - id: yzf017
     k: D
     loc: out
@@ -134,10 +134,10 @@ sections:
   - id: yzf018
     k: G
     loc: out
-    en: fly from Camp Mojache to Gadgetzan and ride to Steamwheedle Port
-    it: vola da Camp Mojache a Gadgetzan e cavalca fino a Steamwheedle Port
-    de: 'flieg von Camp Mojache nach Gadgetzan und reite nach Steamwheedle Port'
-    fr: 'vole de Camp Mojache jusqu''à Gadgetzan et va jusqu''à Steamwheedle Port'
+    en: 'fly from Camp Mojache to Gadgetzan @(75.4,44.4|Feralas) and ride to Steamwheedle Port'
+    it: 'vola da Camp Mojache a Gadgetzan @(75.4,44.4|Feralas) e cavalca fino a Steamwheedle Port'
+    de: 'flieg von Camp Mojache nach Gadgetzan @(75.4,44.4|Feralas) und reite nach Steamwheedle Port'
+    fr: 'vole de Camp Mojache jusqu''à Gadgetzan @(75.4,44.4|Feralas) et va jusqu''à Steamwheedle Port'
   - id: yzf019
     k: T
     loc: out

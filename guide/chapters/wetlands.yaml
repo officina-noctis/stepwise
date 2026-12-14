@@ -81,10 +81,10 @@ sections:
     fr: 'Scorch et Frost Ward au niveau 22 ; plus tes autres rangs de niveau 22, si tu ne les as pas appris à Stormwind, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: wl003
     k: G
-    en: fly from Ironforge to Thelsamar
-    it: vola da Ironforge a Thelsamar
-    de: 'flieg von Ironforge nach Thelsamar'
-    fr: 'vole d''Ironforge jusqu''à Thelsamar'
+    en: 'fly from Ironforge to Thelsamar @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Thelsamar @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Thelsamar @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar @(55.5,47.7|Ironforge)'
   - id: wl004
     k: A
     en: '**Report to Mountaineer Rockgar** from Mountaineer Kadrell, who patrols the road through Thelsamar @(36.8,46.2|Loch Modan)'
@@ -512,10 +512,10 @@ sections:
   - id: wl056
     k: G
     class: [priest, hunter, rogue, druid]
-    en: fly from Menethil Harbor to Lakeshire for *Redridge Mountains II*
-    it: vola da Menethil Harbor a Lakeshire per *Redridge Mountains II*
-    de: 'flieg von Menethil Harbor nach Lakeshire, für *Redridge Mountains II*'
-    fr: 'vole de Menethil Harbor jusqu''à Lakeshire pour *Redridge Mountains II*'
+    en: 'fly from Menethil Harbor to Lakeshire for *Redridge Mountains II* @(9.5,59.7)'
+    it: 'vola da Menethil Harbor a Lakeshire per *Redridge Mountains II* @(9.5,59.7)'
+    de: 'flieg von Menethil Harbor nach Lakeshire @(9.5,59.7), für *Redridge Mountains II*'
+    fr: 'vole de Menethil Harbor jusqu''à Lakeshire pour *Redridge Mountains II* @(9.5,59.7)'
   - k: N
     class: [hunter]
     en: 'No stop in Ironforge at 24: Beast Lore and Track Hidden can wait for Stormwind, at the end of *Duskwood*.'
@@ -531,10 +531,10 @@ sections:
   - id: wl064
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
-    en: fly from Menethil Harbor to Ironforge
-    it: vola da Menethil Harbor a Ironforge
-    de: 'flieg von Menethil Harbor nach Ironforge'
-    fr: 'vole de Menethil Harbor jusqu''à Ironforge'
+    en: 'fly from Menethil Harbor to Ironforge @(9.5,59.7)'
+    it: 'vola da Menethil Harbor a Ironforge @(9.5,59.7)'
+    de: 'flieg von Menethil Harbor nach Ironforge @(9.5,59.7)'
+    fr: 'vole de Menethil Harbor jusqu''à Ironforge @(9.5,59.7)'
   - id: wl065
     k: TR
     class: [warrior]
@@ -573,7 +573,7 @@ sections:
   - id: wl066
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
-    en: fly from Ironforge to Lakeshire for *Redridge Mountains II*
-    it: vola da Ironforge a Lakeshire per *Redridge Mountains II*
-    de: 'flieg von Ironforge nach Lakeshire, für *Redridge Mountains II*'
-    fr: 'vole d''Ironforge jusqu''à Lakeshire pour *Redridge Mountains II*'
+    en: 'fly from Ironforge to Lakeshire for *Redridge Mountains II* @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Lakeshire per *Redridge Mountains II* @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Lakeshire @(55.5,47.7|Ironforge), für *Redridge Mountains II*'
+    fr: 'vole d''Ironforge jusqu''à Lakeshire pour *Redridge Mountains II* @(55.5,47.7|Ironforge)'

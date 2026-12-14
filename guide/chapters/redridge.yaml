@@ -642,7 +642,7 @@ sections:
   - id: rr042
     k: G
     class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
-    en: fly from Lakeshire to Sentinel Hill for *Westfall II*
-    it: vola da Lakeshire a Sentinel Hill per *Westfall II*
-    de: 'flieg von Lakeshire nach Sentinel Hill, für *Westfall II*'
-    fr: 'vole de Lakeshire jusqu''à Sentinel Hill pour *Westfall II*'
+    en: 'fly from Lakeshire to Sentinel Hill for *Westfall II* @(25.3,59.0)'
+    it: 'vola da Lakeshire a Sentinel Hill per *Westfall II* @(25.3,59.0)'
+    de: 'flieg von Lakeshire nach Sentinel Hill @(25.3,59.0), für *Westfall II*'
+    fr: 'vole de Lakeshire jusqu''à Sentinel Hill pour *Westfall II* @(25.3,59.0)'

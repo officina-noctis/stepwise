@@ -9,10 +9,10 @@ sections:
   steps:
   - id: pl001
     k: G
-    en: fly from Everlook to Rut'theran Village. The flight changes at Talonbranch Glade and Auberdine.
-    it: vola da Everlook a Rut'theran Village. Il volo fa scalo a Talonbranch Glade e ad Auberdine.
-    de: 'flieg von Everlook nach Rut''theran Village. Der Flug wechselt am Talonbranch Glade und in Auberdine.'
-    fr: 'vole d''Everlook jusqu''à Rut''theran Village. Le vol fait escale à Talonbranch Glade et Auberdine.'
+    en: 'fly from Everlook to Rut''theran Village @(62.3,36.6|Winterspring). The flight changes at Talonbranch Glade and Auberdine.'
+    it: 'vola da Everlook a Rut''theran Village @(62.3,36.6|Winterspring). Il volo fa scalo a Talonbranch Glade e ad Auberdine.'
+    de: 'flieg von Everlook nach Rut''theran Village @(62.3,36.6|Winterspring). Der Flug wechselt am Talonbranch Glade und in Auberdine.'
+    fr: 'vole d''Everlook jusqu''à Rut''theran Village @(62.3,36.6|Winterspring). Le vol fait escale à Talonbranch Glade et Auberdine.'
   - id: pl002
     k: T
     en: '**Moontouched Wildkin** to Erelas Ambersky @(55.5,92.0|Teldrassil)'
@@ -68,10 +68,10 @@ sections:
     fr: 'prends le portail pour retourner à Rut''theran Village'
   - id: pl003
     k: G
-    en: fly from Rut'theran Village to Auberdine, take the boat to Menethil Harbor (its first stop) and fly to Ironforge
-    it: vola da Rut'theran Village ad Auberdine, prendi la nave per Menethil Harbor (la sua prima fermata) e vola a Ironforge
-    de: 'flieg von Rut''theran Village nach Auberdine, nimm das Boot nach Menethil Harbor (erster Halt) und flieg nach Ironforge'
-    fr: 'vole de Rut''theran Village jusqu''à Auberdine, prends le bateau pour Menethil Harbor (son premier arrêt) et vole jusqu''à Ironforge'
+    en: 'fly from Rut''theran Village to Auberdine @(58.4,94.0|Teldrassil), take the boat to Menethil Harbor (its first stop) and fly to Ironforge'
+    it: 'vola da Rut''theran Village ad Auberdine @(58.4,94.0|Teldrassil), prendi la nave per Menethil Harbor (la sua prima fermata) e vola a Ironforge'
+    de: 'flieg von Rut''theran Village nach Auberdine @(58.4,94.0|Teldrassil), nimm das Boot nach Menethil Harbor (erster Halt) und flieg nach Ironforge'
+    fr: 'vole de Rut''theran Village jusqu''à Auberdine @(58.4,94.0|Teldrassil), prends le bateau pour Menethil Harbor (son premier arrêt) et vole jusqu''à Ironforge'
   - id: pl004
     k: T
     en: '**A Little Slime Goes a Long Way** to Laris Geardawdle, in the Hall of Explorers @(75.8,23.4|Ironforge)'
@@ -148,10 +148,10 @@ sections:
     fr: 'Arcane Brilliance au niveau 56 ; plus tes autres rangs 52, 54 et 56, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: pl009
     k: G
-    en: fly from Ironforge to Southshore
-    it: vola da Ironforge a Southshore
-    de: 'flieg von Ironforge nach Southshore'
-    fr: 'vole d''Ironforge jusqu''à Southshore'
+    en: 'fly from Ironforge to Southshore @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Southshore @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Southshore @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Southshore @(55.5,47.7|Ironforge)'
 - title: {en: 2 · Alterac and Chillwind Camp (55), it: 2 · Alterac e Chillwind Camp (55), de: '2 · Alterac und Chillwind Camp (55)', fr: '2 · Alterac et Chillwind Camp (55)'}
   steps:
   - id: pl010
@@ -610,10 +610,10 @@ sections:
   steps:
   - id: pl080
     k: G
-    en: fly from Chillwind Camp to Stormwind
-    it: vola da Chillwind Camp a Stormwind
-    de: 'flieg vom Chillwind Camp nach Stormwind'
-    fr: 'vole de Chillwind Camp jusqu''à Stormwind'
+    en: 'fly from Chillwind Camp to Stormwind @(42.9,85.1)'
+    it: 'vola da Chillwind Camp a Stormwind @(42.9,85.1)'
+    de: 'flieg vom Chillwind Camp nach Stormwind @(42.9,85.1)'
+    fr: 'vole de Chillwind Camp jusqu''à Stormwind @(42.9,85.1)'
   - id: pl081
     k: A
     en: '**The First and the Last** from Highlord Bolvar Fordragon, in Stormwind Keep @(80.2,38.3|Stormwind City)'
@@ -669,10 +669,10 @@ sections:
     fr: 'Le charme d''Emma retourne à Janice dans les Western Plaguelands : ignore-le.'
   - id: pl089
     k: G
-    en: fly from Stormwind to Chillwind Camp
-    it: vola da Stormwind a Chillwind Camp
-    de: 'flieg von Stormwind zum Chillwind Camp'
-    fr: 'vole de Stormwind jusqu''à Chillwind Camp'
+    en: 'fly from Stormwind to Chillwind Camp @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Chillwind Camp @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind zum Chillwind Camp @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Chillwind Camp @(71.0,72.5|Stormwind City)'
   - id: pl090
     k: T
     en: '**Flint Shadowmore** to Flint Shadowmore @(43.6,84.5)'
@@ -985,10 +985,10 @@ sections:
     fr: '**The Blightcaller Cometh** auprès de Flint Shadowmore'
   - id: pl139
     k: G
-    en: fly from Chillwind Camp to Stormwind
-    it: vola da Chillwind Camp a Stormwind
-    de: 'flieg vom Chillwind Camp nach Stormwind'
-    fr: 'vole de Chillwind Camp jusqu''à Stormwind'
+    en: 'fly from Chillwind Camp to Stormwind @(42.9,85.1)'
+    it: 'vola da Chillwind Camp a Stormwind @(42.9,85.1)'
+    de: 'flieg vom Chillwind Camp nach Stormwind @(42.9,85.1)'
+    fr: 'vole de Chillwind Camp jusqu''à Stormwind @(42.9,85.1)'
   - id: pl140
     k: T
     en: '**The Blightcaller Cometh** to Highlord Bolvar Fordragon @(80.2,38.3|Stormwind City)'

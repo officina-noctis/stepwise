@@ -71,10 +71,10 @@ sections:
     fr: 'pendant que tu es à Ironforge, achète 1 Bolt of Woolen Cloth, 1 Fine Thread et 1 Hillman''s Cloak à l''hôtel des ventes : tu en as besoin pour Bartolo''s Yeti Fur Cloak à Southshore'
   - id: ar003
     k: G
-    en: fly from Ironforge to Thelsamar and ride to the northern end of Stonewrought Dam
-    it: vola da Ironforge a Thelsamar e vai all'estremità nord della Stonewrought Dam
-    de: 'flieg von Ironforge nach Thelsamar und reite zum Nordende des Stonewrought Dam'
-    fr: 'vole d''Ironforge jusqu''à Thelsamar et va jusqu''à l''extrémité nord de Stonewrought Dam'
+    en: 'fly from Ironforge to Thelsamar @(55.5,47.7|Ironforge) and ride to the northern end of Stonewrought Dam'
+    it: 'vola da Ironforge a Thelsamar @(55.5,47.7|Ironforge) e vai all''estremità nord della Stonewrought Dam'
+    de: 'flieg von Ironforge nach Thelsamar @(55.5,47.7|Ironforge) und reite zum Nordende des Stonewrought Dam'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar @(55.5,47.7|Ironforge) et va jusqu''à l''extrémité nord de Stonewrought Dam'
   - id: ar004
     k: T
     en: '**Wet Job** at the Carved Figurine, a small eagle on one of the three carved dwarven heads on the north side of the dam, facing the Wetlands: drop down onto the heads from the top of the dam. Players say it''s on the easternmost head and that map markers are a little off. @(49.4,12.9|Loch Modan)'
@@ -89,10 +89,10 @@ sections:
     fr: '**Eagle''s Fist** au même endroit. Elle se termine sur Thoradin''s Wall, dans la section 4.'
   - id: ar006
     k: G
-    en: fly from Thelsamar to Southshore
-    it: vola da Thelsamar a Southshore
-    de: 'flieg von Thelsamar nach Southshore'
-    fr: 'vole de Thelsamar jusqu''à Southshore'
+    en: 'fly from Thelsamar to Southshore @(33.9,50.8|Loch Modan)'
+    it: 'vola da Thelsamar a Southshore @(33.9,50.8|Loch Modan)'
+    de: 'flieg von Thelsamar nach Southshore @(33.9,50.8|Loch Modan)'
+    fr: 'vole de Thelsamar jusqu''à Southshore @(33.9,50.8|Loch Modan)'
 - title: 2 · Southshore (37)
   steps:
   - id: ar007
@@ -622,10 +622,10 @@ sections:
     fr: 'retourne à Southshore'
   - id: ar064
     k: G
-    en: fly from Southshore to Ironforge
-    it: vola da Southshore a Ironforge
-    de: 'flieg von Southshore nach Ironforge'
-    fr: 'vole de Southshore jusqu''à Ironforge'
+    en: 'fly from Southshore to Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    it: 'vola da Southshore a Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    de: 'flieg von Southshore nach Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    fr: 'vole de Southshore jusqu''à Ironforge @(49.3,52.3|Hillsbrad Foothills)'
   - id: ar065
     k: TR
     class: [priest]
@@ -684,7 +684,7 @@ sections:
     fr: 'Conjure Mana Jade au niveau 38 ; plus tes autres rangs de niveau 38, auprès de Juli Stormkettle dans la Hall of Mysteries @(26.3,6.8|Ironforge)'
   - id: ar067
     k: G
-    en: fly from Ironforge to Menethil Harbor and take the boat to Theramore
-    it: vola da Ironforge a Menethil Harbor e prendi la nave per Theramore
-    de: 'flieg von Ironforge nach Menethil Harbor und nimm das Boot nach Theramore'
-    fr: 'vole d''Ironforge jusqu''à Menethil Harbor et prends le bateau pour Theramore'
+    en: 'fly from Ironforge to Menethil Harbor @(55.5,47.7|Ironforge) and take the boat to Theramore'
+    it: 'vola da Ironforge a Menethil Harbor @(55.5,47.7|Ironforge) e prendi la nave per Theramore'
+    de: 'flieg von Ironforge nach Menethil Harbor @(55.5,47.7|Ironforge) und nimm das Boot nach Theramore'
+    fr: 'vole d''Ironforge jusqu''à Menethil Harbor @(55.5,47.7|Ironforge) et prends le bateau pour Theramore'

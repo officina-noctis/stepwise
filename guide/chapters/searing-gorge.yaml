@@ -21,10 +21,10 @@ sections:
     fr: 'achète 15 Silk Cloth à l''hôtel des ventes, sauf si tu en as gardé autant : le prisonnier dans les latrines de Grimesilt en veut'
   - id: sg003
     k: G
-    en: fly from Ironforge to Thelsamar
-    it: vola da Ironforge a Thelsamar
-    de: 'flieg von Ironforge nach Thelsamar'
-    fr: 'vole d''Ironforge jusqu''à Thelsamar'
+    en: 'fly from Ironforge to Thelsamar @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Thelsamar @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Thelsamar @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar @(55.5,47.7|Ironforge)'
   - id: sg004
     k: G
     en: ride south into the Badlands, then west past the Horde town of Kargath (give it room) and up the trail into Searing Gorge. The Grimesilt Dig Site is just inside, in the south-east @(65.6,62.2)
@@ -247,10 +247,10 @@ sections:
   steps:
   - id: sg036
     k: G
-    en: fly from Thorium Point to Ironforge
-    it: vola da Thorium Point a Ironforge
-    de: 'flieg von Thorium Point nach Ironforge'
-    fr: 'vole de Thorium Point jusqu''à Ironforge'
+    en: 'fly from Thorium Point to Ironforge @(37.9,30.9)'
+    it: 'vola da Thorium Point a Ironforge @(37.9,30.9)'
+    de: 'flieg von Thorium Point nach Ironforge @(37.9,30.9)'
+    fr: 'vole de Thorium Point jusqu''à Ironforge @(37.9,30.9)'
   - id: sg037
     k: T
     en: '**Suntara Stones** to Curator Thorius, in the Hall of Explorers @(71.5,15.8|Ironforge)'

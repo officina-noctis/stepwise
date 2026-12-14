@@ -46,10 +46,10 @@ sections:
   - id: xdi005
     k: G
     loc: out
-    en: fly to Feathermoon Stronghold
-    it: vola a Feathermoon Stronghold
-    de: 'flieg zur Feathermoon Stronghold'
-    fr: 'vole jusqu''à Feathermoon Stronghold'
+    en: 'fly to Feathermoon Stronghold @(48.1,67.3|Moonglade)'
+    it: 'vola a Feathermoon Stronghold @(48.1,67.3|Moonglade)'
+    de: 'flieg zur Feathermoon Stronghold @(48.1,67.3|Moonglade)'
+    fr: 'vole jusqu''à Feathermoon Stronghold @(48.1,67.3|Moonglade)'
   - id: xdi006
     k: A
     loc: out

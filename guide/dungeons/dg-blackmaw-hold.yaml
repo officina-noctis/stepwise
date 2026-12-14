@@ -20,10 +20,10 @@ sections:
   - id: xbh002
     k: G
     loc: out
-    en: fly to Talrendis Point, in the south-west corner of Azshara
-    it: vola a Talrendis Point, nell'angolo sud-ovest di Azshara
-    de: 'flieg nach Talrendis Point, in der Südwestecke von Azshara'
-    fr: 'vole jusqu''à Talrendis Point, dans le coin sud-ouest d''Azshara'
+    en: 'ride back to Southshore and fly to Menethil Harbor @(49.3,52.3|Hillsbrad Foothills), take the boat to Theramore and fly to Talrendis Point, in the south-west corner of Azshara'
+    it: 'torna a Southshore e vola a Menethil Harbor @(49.3,52.3|Hillsbrad Foothills), prendi la nave per Theramore e vola a Talrendis Point, nell''angolo sud-ovest di Azshara'
+    de: 'reite zurück nach Southshore und flieg nach Menethil Harbor @(49.3,52.3|Hillsbrad Foothills), nimm das Schiff nach Theramore und flieg nach Talrendis Point, in der Südwestecke von Azshara'
+    fr: 'retourne à Southshore et vole jusqu''à Menethil Harbor @(49.3,52.3|Hillsbrad Foothills), prends le bateau pour Theramore et vole jusqu''à Talrendis Point, dans le coin sud-ouest d''Azshara'
   - id: xbh003
     k: A
     loc: out
@@ -162,10 +162,10 @@ sections:
   - id: xbh022
     k: G
     loc: out
-    en: fly to Talonbranch Glade and ride north to Timbermaw Hold
-    it: vola a Talonbranch Glade e vai a nord fino a Timbermaw Hold
-    de: 'flieg nach Talonbranch Glade und reite nach Norden zur Timbermaw Hold'
-    fr: 'vole jusqu''à Talonbranch Glade et va vers le nord jusqu''à Timbermaw Hold'
+    en: 'fly to Talonbranch Glade @(11.9,77.6) and ride north to Timbermaw Hold'
+    it: 'vola a Talonbranch Glade @(11.9,77.6) e vai a nord fino a Timbermaw Hold'
+    de: 'flieg nach Talonbranch Glade @(11.9,77.6) und reite nach Norden zur Timbermaw Hold'
+    fr: 'vole jusqu''à Talonbranch Glade @(11.9,77.6) et va vers le nord jusqu''à Timbermaw Hold'
   - id: xbh023
     k: T
     loc: out

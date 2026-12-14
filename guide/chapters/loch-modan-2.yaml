@@ -9,10 +9,10 @@ sections:
   steps:
   - id: l2001
     k: G
-    en: fly from Ironforge to Thelsamar
-    it: vola da Ironforge a Thelsamar
-    de: 'flieg von Ironforge nach Thelsamar'
-    fr: 'vole d''Ironforge jusqu''à Thelsamar'
+    en: 'fly from Ironforge to Thelsamar @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Thelsamar @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Thelsamar @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar @(55.5,47.7|Ironforge)'
   - id: l2002
     k: A
     en: '**Mercenaries** from Magistrate Bluntnose, only if you have a group for the Mo''grosh ogres @(34.7,43.2)'
@@ -244,17 +244,17 @@ sections:
   - id: l2028
     k: G
     class: [priest, hunter, rogue, druid]
-    en: fly from Thelsamar to Stormwind
-    it: vola da Thelsamar a Stormwind
-    de: 'flieg von Thelsamar nach Stormwind'
-    fr: 'vole de Thelsamar jusqu''à Stormwind'
+    en: 'fly from Thelsamar to Stormwind @(33.9,50.8)'
+    it: 'vola da Thelsamar a Stormwind @(33.9,50.8)'
+    de: 'flieg von Thelsamar nach Stormwind @(33.9,50.8)'
+    fr: 'vole de Thelsamar jusqu''à Stormwind @(33.9,50.8)'
   - id: l2039
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
-    en: fly from Thelsamar to Ironforge
-    it: vola da Thelsamar a Ironforge
-    de: 'flieg von Thelsamar nach Ironforge'
-    fr: 'vole de Thelsamar jusqu''à Ironforge'
+    en: 'fly from Thelsamar to Ironforge @(33.9,50.8)'
+    it: 'vola da Thelsamar a Ironforge @(33.9,50.8)'
+    de: 'flieg von Thelsamar nach Ironforge @(33.9,50.8)'
+    fr: 'vole de Thelsamar jusqu''à Ironforge @(33.9,50.8)'
   - id: l2040
     k: TR
     class: [warrior]

@@ -21,10 +21,10 @@ sections:
   - id: yub001
     k: G
     loc: out
-    en: 'fly to Brackenwall Village and ride south to the Wyrmbog'
-    it: 'vola a Brackenwall Village e cavalca a sud fino al Wyrmbog'
-    de: 'flieg nach Brackenwall Village und reite südlich zum Wyrmbog'
-    fr: 'vole jusqu''à Brackenwall Village et va vers le sud jusqu''au Wyrmbog'
+    en: 'fly to Brackenwall Village @(45.1,63.9|Orgrimmar) and ride south to the Wyrmbog'
+    it: 'vola a Brackenwall Village @(45.1,63.9|Orgrimmar) e cavalca a sud fino al Wyrmbog'
+    de: 'flieg nach Brackenwall Village @(45.1,63.9|Orgrimmar) und reite südlich zum Wyrmbog'
+    fr: 'vole jusqu''à Brackenwall Village @(45.1,63.9|Orgrimmar) et va vers le sud jusqu''au Wyrmbog'
   - id: yub002
     k: D
     loc: out
@@ -69,10 +69,10 @@ sections:
   - id: yub007
     k: G
     loc: out
-    en: 'fly from Everlook to Orgrimmar'
-    it: 'vola da Everlook a Orgrimmar'
-    de: 'flieg von Everlook nach Orgrimmar'
-    fr: 'vole d''Everlook jusqu''à Orgrimmar'
+    en: 'fly from Everlook to Orgrimmar @(60.5,36.3|Winterspring)'
+    it: 'vola da Everlook a Orgrimmar @(60.5,36.3|Winterspring)'
+    de: 'flieg von Everlook nach Orgrimmar @(60.5,36.3|Winterspring)'
+    fr: 'vole d''Everlook jusqu''à Orgrimmar @(60.5,36.3|Winterspring)'
   - id: yub008
     k: D
     loc: out
@@ -111,10 +111,10 @@ sections:
   - id: yub013
     k: G
     loc: out
-    en: 'fly from the Undercity to Kargath'
-    it: 'vola da Undercity a Kargath'
-    de: 'flieg von der Undercity nach Kargath'
-    fr: 'vole de l''Undercity jusqu''à Kargath'
+    en: 'fly from the Undercity to Kargath @(63.2,48.6|Undercity)'
+    it: 'vola da Undercity a Kargath @(63.2,48.6|Undercity)'
+    de: 'flieg von der Undercity nach Kargath @(63.2,48.6|Undercity)'
+    fr: 'vole de l''Undercity jusqu''à Kargath @(63.2,48.6|Undercity)'
   - id: yub014
     k: T
     loc: out
@@ -132,10 +132,10 @@ sections:
   - id: yub016
     k: G
     loc: out
-    en: 'fly from Kargath to Flame Crest'
-    it: 'vola da Kargath a Flame Crest'
-    de: 'flieg von Kargath nach Flame Crest'
-    fr: 'vole de Kargath jusqu''à Flame Crest'
+    en: 'fly from Kargath to Flame Crest @(4.0,44.8|Badlands)'
+    it: 'vola da Kargath a Flame Crest @(4.0,44.8|Badlands)'
+    de: 'flieg von Kargath nach Flame Crest @(4.0,44.8|Badlands)'
+    fr: 'vole de Kargath jusqu''à Flame Crest @(4.0,44.8|Badlands)'
   - id: yub017
     k: T
     loc: out
@@ -466,10 +466,10 @@ sections:
   - id: yub060
     k: G
     loc: out
-    en: 'fly from Flame Crest to Kargath'
-    it: 'vola da Flame Crest a Kargath'
-    de: 'flieg von Flame Crest nach Kargath'
-    fr: 'vole de Flame Crest jusqu''à Kargath'
+    en: 'fly from Flame Crest to Kargath @(65.7,24.2)'
+    it: 'vola da Flame Crest a Kargath @(65.7,24.2)'
+    de: 'flieg von Flame Crest nach Kargath @(65.7,24.2)'
+    fr: 'vole de Flame Crest jusqu''à Kargath @(65.7,24.2)'
   - id: yub061
     k: T
     loc: out

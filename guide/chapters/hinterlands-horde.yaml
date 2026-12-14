@@ -328,10 +328,10 @@ sections:
     fr: '**Witch Doctor Ti''ik** à Qujo @(78.0,77.8)'
   - id: hv048
     k: G
-    en: 'fly from Revantusk Village to the Undercity'
-    it: 'vola da Revantusk Village a Undercity'
-    de: 'flieg von Revantusk Village zur Undercity'
-    fr: 'vole de Revantusk Village jusqu''à l''Undercity'
+    en: 'fly from Revantusk Village to the Undercity @(81.7,81.8)'
+    it: 'vola da Revantusk Village a Undercity @(81.7,81.8)'
+    de: 'flieg von Revantusk Village zur Undercity @(81.7,81.8)'
+    fr: 'vole de Revantusk Village jusqu''à l''Undercity @(81.7,81.8)'
   - id: hv049
     k: T
     en: '**Rin''ji''s Secret** to Oran Snakewrithe, in the Magic Quarter @(73.1,32.9|Undercity)'

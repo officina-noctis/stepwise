@@ -297,10 +297,10 @@ sections:
   steps:
   - id: s3034
     k: G
-    en: fly from Booty Bay to Southshore
-    it: vola da Booty Bay a Southshore
-    de: 'flieg von Booty Bay nach Southshore'
-    fr: 'vole de Booty Bay jusqu''à Southshore'
+    en: 'fly from Booty Bay to Southshore @(27.5,77.8)'
+    it: 'vola da Booty Bay a Southshore @(27.5,77.8)'
+    de: 'flieg von Booty Bay nach Southshore @(27.5,77.8)'
+    fr: 'vole de Booty Bay jusqu''à Southshore @(27.5,77.8)'
   - id: s3035
     k: T
     en: '**Take Two With Water** and **Magics of the Drowned City** to Loremaster Dibbs @(50.6,57.0|Hillsbrad Foothills), if you ran the dungeon'
@@ -367,10 +367,10 @@ sections:
     fr: 'retourne à Southshore'
   - id: s3040
     k: G
-    en: fly from Southshore to Ironforge
-    it: vola da Southshore a Ironforge
-    de: 'flieg von Southshore nach Ironforge'
-    fr: 'vole de Southshore jusqu''à Ironforge'
+    en: 'fly from Southshore to Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    it: 'vola da Southshore a Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    de: 'flieg von Southshore nach Ironforge @(49.3,52.3|Hillsbrad Foothills)'
+    fr: 'vole de Southshore jusqu''à Ironforge @(49.3,52.3|Hillsbrad Foothills)'
   - id: s3041
     k: T
     en: '**Findings for the Explorer''s League** to Historian Karnik in the Hall of Explorers: choose the blue reward'

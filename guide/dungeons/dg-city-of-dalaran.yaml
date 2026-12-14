@@ -25,10 +25,10 @@ sections:
   - id: xcd003
     k: G
     loc: out
-    en: 'fly from Stormwind to Southshore. Without that flight path: tram to Ironforge, fly to Menethil Harbor and take the boat, whose first stop is Southshore.'
-    it: 'vola da Stormwind a Southshore. Senza quel flight path: tram per Ironforge, volo per Menethil Harbor e la nave, la cui prima fermata è Southshore.'
-    de: 'flieg von Stormwind nach Southshore. Ohne diesen Flugpunkt: Tram nach Ironforge, flieg nach Menethil Harbor und nimm das Schiff, dessen erster Halt Southshore ist.'
-    fr: 'vole de Stormwind jusqu''à Southshore. Sans ce point de vol : prends le tram jusqu''à Ironforge, vole jusqu''à Menethil Harbor et prends le bateau, dont la première escale est Southshore.'
+    en: 'fly from Stormwind to Southshore @(71.0,72.5|Stormwind City). Without that flight path: tram to Ironforge, fly to Menethil Harbor and take the boat, whose first stop is Southshore.'
+    it: 'vola da Stormwind a Southshore @(71.0,72.5|Stormwind City). Senza quel flight path: tram per Ironforge, volo per Menethil Harbor e la nave, la cui prima fermata è Southshore.'
+    de: 'flieg von Stormwind nach Southshore @(71.0,72.5|Stormwind City). Ohne diesen Flugpunkt: Tram nach Ironforge, flieg nach Menethil Harbor und nimm das Schiff, dessen erster Halt Southshore ist.'
+    fr: 'vole de Stormwind jusqu''à Southshore @(71.0,72.5|Stormwind City). Sans ce point de vol : prends le tram jusqu''à Ironforge, vole jusqu''à Menethil Harbor et prends le bateau, dont la première escale est Southshore.'
 - title: {en: 2 · Southshore and the sewers, it: 2 · Southshore e le fogne, de: '2 · Southshore und die Kanalisation', fr: '2 · Southshore et les égouts'}
   steps:
   - id: xcd004

@@ -18,10 +18,10 @@ sections:
   - id: ycd002
     k: G
     loc: out
-    en: fly from the Undercity to Tarren Mill
-    it: vola da Undercity a Tarren Mill
-    de: 'flieg von der Undercity nach Tarren Mill'
-    fr: 'vole de l''Undercity jusqu''à Tarren Mill'
+    en: 'fly from the Undercity to Tarren Mill @(63.2,48.6|Undercity)'
+    it: 'vola da Undercity a Tarren Mill @(63.2,48.6|Undercity)'
+    de: 'flieg von der Undercity nach Tarren Mill @(63.2,48.6|Undercity)'
+    fr: 'vole de l''Undercity jusqu''à Tarren Mill @(63.2,48.6|Undercity)'
   - id: ycd003
     k: A
     loc: out

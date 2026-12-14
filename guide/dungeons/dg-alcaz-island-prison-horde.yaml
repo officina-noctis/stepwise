@@ -18,10 +18,10 @@ sections:
   - id: yap002
     k: G
     loc: out
-    en: fly from Orgrimmar to Brackenwall Village
-    it: vola da Orgrimmar a Brackenwall Village
-    de: 'flieg von Orgrimmar nach Brackenwall Village'
-    fr: 'vole d''Orgrimmar jusqu''à Brackenwall Village'
+    en: 'fly from Orgrimmar to Brackenwall Village @(45.1,63.9|Orgrimmar)'
+    it: 'vola da Orgrimmar a Brackenwall Village @(45.1,63.9|Orgrimmar)'
+    de: 'flieg von Orgrimmar nach Brackenwall Village @(45.1,63.9|Orgrimmar)'
+    fr: 'vole d''Orgrimmar jusqu''à Brackenwall Village @(45.1,63.9|Orgrimmar)'
   - id: yap003
     k: A
     loc: out

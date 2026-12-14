@@ -719,10 +719,10 @@ sections:
   steps:
   - id: rv111
     k: G
-    en: fly from Farholde Keep to Stormwind
-    it: vola da Farholde Keep a Stormwind
-    de: 'flieg von Farholde Keep nach Stormwind'
-    fr: 'vole de Farholde Keep jusqu''à Stormwind'
+    en: 'fly from Farholde Keep to Stormwind @(60.6,81.5)'
+    it: 'vola da Farholde Keep a Stormwind @(60.6,81.5)'
+    de: 'flieg von Farholde Keep nach Stormwind @(60.6,81.5)'
+    fr: 'vole de Farholde Keep jusqu''à Stormwind @(60.6,81.5)'
   - id: rv112
     k: T
     en: '**Delivering Closure** to Abigail Lawson, in Cathedral Square @(50.1,51.6|Stormwind City)'

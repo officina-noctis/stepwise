@@ -39,15 +39,15 @@ sections:
   - id: xbd007
     k: G
     loc: out
-    en: fly from Ironforge to Morgan's Vigil
-    it: vola da Ironforge a Morgan's Vigil
-    de: 'flieg von Ironforge nach Morgan''s Vigil'
-    fr: 'vole d''Ironforge jusqu''à Morgan''s Vigil'
+    en: 'fly from Ironforge to Morgan''s Vigil @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Morgan''s Vigil @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Morgan''s Vigil @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Morgan''s Vigil @(55.5,47.7|Ironforge)'
 - title:
-    en: 2 · Burning Steppes, then the True Masters relay
-    it: 2 · Burning Steppes, poi la staffetta dei True Masters
-    de: '2 · Burning Steppes, dann die Staffette True Masters'
-    fr: '2 · Burning Steppes, puis le relais des True Masters'
+    en: '2 · Burning Steppes @(55.5,47.7|Ironforge), then the True Masters relay'
+    it: '2 · Burning Steppes @(55.5,47.7|Ironforge), poi la staffetta dei True Masters'
+    de: '2 · Burning Steppes @(55.5,47.7|Ironforge), dann die Staffette True Masters'
+    fr: '2 · Burning Steppes @(55.5,47.7|Ironforge), puis le relais des True Masters'
     _flow: false
   steps:
   - id: xbd008
@@ -102,10 +102,10 @@ sections:
   - id: xbd014
     k: G
     loc: out
-    en: fly from Morgan's Vigil to Lakeshire
-    it: vola da Morgan's Vigil a Lakeshire
-    de: 'flieg von Morgan''s Vigil nach Lakeshire'
-    fr: 'vole de Morgan''s Vigil jusqu''à Lakeshire'
+    en: 'fly from Morgan''s Vigil to Lakeshire @(84.3,68.3)'
+    it: 'vola da Morgan''s Vigil a Lakeshire @(84.3,68.3)'
+    de: 'flieg von Morgan''s Vigil nach Lakeshire @(84.3,68.3)'
+    fr: 'vole de Morgan''s Vigil jusqu''à Lakeshire @(84.3,68.3)'
   - id: xbd015
     k: T
     loc: out
@@ -123,10 +123,10 @@ sections:
   - id: xbd017
     k: G
     loc: out
-    en: fly from Lakeshire to Stormwind
-    it: vola da Lakeshire a Stormwind
-    de: 'flieg von Lakeshire nach Stormwind'
-    fr: 'vole de Lakeshire jusqu''à Stormwind'
+    en: 'fly from Lakeshire to Stormwind @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Stormwind @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Stormwind @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Stormwind @(25.3,59.0|Redridge Mountains)'
   - id: xbd018
     k: T
     loc: out
@@ -221,10 +221,10 @@ sections:
   - id: xbd026
     k: G
     loc: out
-    en: fly from Lakeshire to Morgan's Vigil
-    it: vola da Lakeshire a Morgan's Vigil
-    de: 'flieg von Lakeshire nach Morgan''s Vigil'
-    fr: 'vole de Lakeshire jusqu''à Morgan''s Vigil'
+    en: 'fly from Lakeshire to Morgan''s Vigil @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Morgan''s Vigil @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Morgan''s Vigil @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Morgan''s Vigil @(25.3,59.0|Redridge Mountains)'
   - id: xbd027
     k: T
     loc: out
@@ -479,10 +479,10 @@ sections:
   - id: xbd061
     k: G
     loc: out
-    en: fly from Morgan's Vigil to Ironforge
-    it: vola da Morgan's Vigil a Ironforge
-    de: 'flieg von Morgan''s Vigil nach Ironforge'
-    fr: 'vole de Morgan''s Vigil jusqu''à Ironforge'
+    en: 'fly from Morgan''s Vigil to Ironforge @(84.3,68.3)'
+    it: 'vola da Morgan''s Vigil a Ironforge @(84.3,68.3)'
+    de: 'flieg von Morgan''s Vigil nach Ironforge @(84.3,68.3)'
+    fr: 'vole de Morgan''s Vigil jusqu''à Ironforge @(84.3,68.3)'
   - id: xbd062
     k: T
     loc: out

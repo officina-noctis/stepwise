@@ -353,10 +353,10 @@ sections:
     fr: 'Les quêtes Muisek d''Uzer''i et celles de Talo Thornhoof sont pour plus tard, quand tu reviendras à Feralas.'
   - id: fm054
     k: G
-    en: 'fly from Camp Mojache to Gadgetzan'
-    it: 'vola da Camp Mojache a Gadgetzan'
-    de: 'flieg von Camp Mojache nach Gadgetzan'
-    fr: 'vole de Camp Mojache jusqu''à Gadgetzan'
+    en: 'fly from Camp Mojache to Gadgetzan @(75.4,44.4)'
+    it: 'vola da Camp Mojache a Gadgetzan @(75.4,44.4)'
+    de: 'flieg von Camp Mojache nach Gadgetzan @(75.4,44.4)'
+    fr: 'vole de Camp Mojache jusqu''à Gadgetzan @(75.4,44.4)'
   - k: N
     en: 'Next: Tanaris (chapter *Tanaris*).'
     it: 'Prossima tappa: Tanaris (capitolo *Tanaris*).'

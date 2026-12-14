@@ -24,10 +24,10 @@ sections:
   - id: sd039
     faction: alliance
     k: G
-    en: fly from Auberdine to Nijel's Point
-    it: vola da Auberdine a Nijel's Point
-    de: 'flieg von Auberdine nach Nijel''s Point'
-    fr: 'vole d''Auberdine jusqu''à Nijel''s Point'
+    en: 'fly from Auberdine to Nijel''s Point @(36.3,45.6|Darkshore)'
+    it: 'vola da Auberdine a Nijel''s Point @(36.3,45.6|Darkshore)'
+    de: 'flieg von Auberdine nach Nijel''s Point @(36.3,45.6|Darkshore)'
+    fr: 'vole d''Auberdine jusqu''à Nijel''s Point @(36.3,45.6|Darkshore)'
   - id: sd002
     faction: alliance
     k: G

@@ -472,10 +472,10 @@ sections:
     fr: '**Ira''s Dagger** et **Merrick''s Bow** à Sirra Von''Indi, si tu les as finies pendant ce voyage'
   - id: dw069
     k: G
-    en: fly from Darkshire to Stormwind
-    it: vola da Darkshire a Stormwind
-    de: 'flieg von Darkshire nach Stormwind'
-    fr: 'vole de Darkshire jusqu''à Stormwind'
+    en: 'fly from Darkshire to Stormwind @(77.5,44.3)'
+    it: 'vola da Darkshire a Stormwind @(77.5,44.3)'
+    de: 'flieg von Darkshire nach Stormwind @(77.5,44.3)'
+    fr: 'vole de Darkshire jusqu''à Stormwind @(77.5,44.3)'
   - id: dw070
     k: TR
     class: [priest]

@@ -41,10 +41,10 @@ sections:
   - id: xst005
     k: G
     loc: out
-    en: fly from Stormwind to Lakeshire
-    it: vola da Stormwind a Lakeshire
-    de: 'flieg von Stormwind nach Lakeshire'
-    fr: 'vole de Stormwind jusqu''à Lakeshire'
+    en: 'fly from Stormwind to Lakeshire @(71.0,72.5)'
+    it: 'vola da Stormwind a Lakeshire @(71.0,72.5)'
+    de: 'flieg von Stormwind nach Lakeshire @(71.0,72.5)'
+    fr: 'vole de Stormwind jusqu''à Lakeshire @(71.0,72.5)'
   - id: xst006
     k: A
     loc: out
@@ -55,10 +55,10 @@ sections:
   - id: xst007
     k: G
     loc: out
-    en: fly from Lakeshire to Darkshire
-    it: vola da Lakeshire a Darkshire
-    de: 'flieg von Lakeshire nach Darkshire'
-    fr: 'vole de Lakeshire jusqu''à Darkshire'
+    en: 'fly from Lakeshire to Darkshire @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Darkshire @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Darkshire @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Darkshire @(25.3,59.0|Redridge Mountains)'
   - id: xst008
     k: A
     loc: out
@@ -69,10 +69,10 @@ sections:
   - id: xst009
     k: G
     loc: out
-    en: fly from Darkshire to Stormwind
-    it: vola da Darkshire a Stormwind
-    de: 'flieg von Darkshire nach Stormwind'
-    fr: 'vole de Darkshire jusqu''à Stormwind'
+    en: 'fly from Darkshire to Stormwind @(77.5,44.3|Duskwood)'
+    it: 'vola da Darkshire a Stormwind @(77.5,44.3|Duskwood)'
+    de: 'flieg von Darkshire nach Stormwind @(77.5,44.3|Duskwood)'
+    fr: 'vole de Darkshire jusqu''à Stormwind @(77.5,44.3|Duskwood)'
 - title: 3 · Stormwind
   steps:
   - id: xst010
@@ -180,10 +180,10 @@ sections:
   - id: xst024
     k: G
     loc: out
-    en: fly from Stormwind to Darkshire
-    it: vola da Stormwind a Darkshire
-    de: 'flieg von Stormwind nach Darkshire'
-    fr: 'vole de Stormwind jusqu''à Darkshire'
+    en: 'fly from Stormwind to Darkshire @(71.0,72.5)'
+    it: 'vola da Stormwind a Darkshire @(71.0,72.5)'
+    de: 'flieg von Stormwind nach Darkshire @(71.0,72.5)'
+    fr: 'vole de Stormwind jusqu''à Darkshire @(71.0,72.5)'
   - id: xst025
     k: T
     loc: out
@@ -194,10 +194,10 @@ sections:
   - id: xst026
     k: G
     loc: out
-    en: fly from Darkshire to Lakeshire
-    it: vola da Darkshire a Lakeshire
-    de: 'flieg von Darkshire nach Lakeshire'
-    fr: 'vole de Darkshire jusqu''à Lakeshire'
+    en: 'fly from Darkshire to Lakeshire @(77.5,44.3|Duskwood)'
+    it: 'vola da Darkshire a Lakeshire @(77.5,44.3|Duskwood)'
+    de: 'flieg von Darkshire nach Lakeshire @(77.5,44.3|Duskwood)'
+    fr: 'vole de Darkshire jusqu''à Lakeshire @(77.5,44.3|Duskwood)'
   - id: xst027
     k: T
     loc: out

@@ -255,10 +255,10 @@ sections:
   steps:
   - id: dx038
     k: G
-    en: fly from Theramore to Ratchet
-    it: vola da Theramore a Ratchet
-    de: 'flieg von Theramore nach Ratchet'
-    fr: 'vole de Theramore jusqu''à Ratchet'
+    en: 'fly from Theramore to Ratchet @(67.5,51.3)'
+    it: 'vola da Theramore a Ratchet @(67.5,51.3)'
+    de: 'flieg von Theramore nach Ratchet @(67.5,51.3)'
+    fr: 'vole de Theramore jusqu''à Ratchet @(67.5,51.3)'
   - id: dx039
     k: T
     en: '**Goblin Sponsorship** at the engineers'' hut in Ratchet @(62.0,36.0|The Barrens), if you took it in the Shimmering Flats'

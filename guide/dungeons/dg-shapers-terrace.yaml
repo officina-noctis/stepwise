@@ -18,10 +18,10 @@ sections:
   - id: xsh002
     k: G
     loc: out
-    en: fly to Gadgetzan, ride into Un'Goro Crater and fly or ride to Marshal's Refuge
-    it: vola a Gadgetzan, entra a Un'Goro Crater e vola o cavalca fino al Marshal's Refuge
-    de: 'flieg nach Gadgetzan, reite in den Un''Goro Crater und flieg oder reite zum Marshal''s Refuge'
-    fr: 'vole jusqu''à Gadgetzan, va à Un''Goro Crater et vole ou va à pied jusqu''à Marshal''s Refuge'
+    en: 'fly from Ironforge to Menethil Harbor @(55.5,47.7|Ironforge), take the boat to Theramore and fly to Gadgetzan, then ride into Un''Goro Crater and fly or ride to Marshal''s Refuge'
+    it: 'vola da Ironforge a Menethil Harbor @(55.5,47.7|Ironforge), prendi la nave per Theramore e vola a Gadgetzan, poi entra a Un''Goro Crater e vola o cavalca fino al Marshal''s Refuge'
+    de: 'flieg von Ironforge nach Menethil Harbor @(55.5,47.7|Ironforge), nimm das Schiff nach Theramore und flieg nach Gadgetzan, dann reite in den Un''Goro Crater und flieg oder reite zum Marshal''s Refuge'
+    fr: 'vole d''Ironforge jusqu''à Menethil Harbor @(55.5,47.7|Ironforge), prends le bateau pour Theramore et vole jusqu''à Gadgetzan, puis va à Un''Goro Crater et vole ou va à pied jusqu''à Marshal''s Refuge'
 - title: 2 · Un'Goro Crater
   steps:
   - id: xsh003

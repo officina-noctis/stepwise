@@ -1642,10 +1642,10 @@ sections:
   - id: te197
     k: G
     class: [hunter, warrior, rogue, priest]
-    en: fly back to Rut'theran Village
-    it: torna in volo a Rut'theran Village
-    de: 'flieg zurück nach Rut''theran Village'
-    fr: 'retourne en volant à Rut''theran Village'
+    en: 'fly back to Rut''theran Village @(36.3,45.6|Darkshore)'
+    it: 'torna in volo a Rut''theran Village @(36.3,45.6|Darkshore)'
+    de: 'flieg zurück nach Rut''theran Village @(36.3,45.6|Darkshore)'
+    fr: 'retourne en volant à Rut''theran Village @(36.3,45.6|Darkshore)'
   - id: te198
     k: T
     en: '**Return to Nessa** to Nessa Shadowsong, on the dock: 1,050 XP for two short flights'
@@ -1690,10 +1690,10 @@ sections:
   - id: te224
     k: G
     class: [druid]
-    en: fly back to Rut'theran Village and take the portal up to Darnassus
-    it: torna in volo a Rut'theran Village e prendi il portale per Darnassus
-    de: 'flieg zurück nach Rut''theran Village und nimm das Portal hinauf nach Darnassus'
-    fr: 'retourne en volant à Rut''theran Village et prends le portail pour monter à Darnassus'
+    en: 'fly back to Rut''theran Village @(36.3,45.6|Darkshore) and take the portal up to Darnassus'
+    it: 'torna in volo a Rut''theran Village @(36.3,45.6|Darkshore) e prendi il portale per Darnassus'
+    de: 'flieg zurück nach Rut''theran Village @(36.3,45.6|Darkshore) und nimm das Portal hinauf nach Darnassus'
+    fr: 'retourne en volant à Rut''theran Village @(36.3,45.6|Darkshore) et prends le portail pour monter à Darnassus'
   - id: te225
     k: T
     class: [druid]
@@ -1711,10 +1711,10 @@ sections:
   - id: te199
     k: G
     class: [hunter, warrior, rogue, priest]
-    en: fly to Auberdine
-    it: vola ad Auberdine
-    de: 'flieg nach Auberdine'
-    fr: 'vole jusqu''à Auberdine'
+    en: 'fly to Auberdine @(58.4,94.0)'
+    it: 'vola ad Auberdine @(58.4,94.0)'
+    de: 'flieg nach Auberdine @(58.4,94.0)'
+    fr: 'vole jusqu''à Auberdine @(58.4,94.0)'
   - id: te200
     k: G
     en: take the boat to Stormwind Harbor, at the end of the long pier west of Auberdine @(30.8,40.9|Darkshore)

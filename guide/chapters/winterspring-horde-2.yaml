@@ -276,10 +276,10 @@ sections:
   steps:
   - id: wo039
     k: G
-    en: 'fly from Everlook to Bloodvenom Post'
-    it: 'vola da Everlook a Bloodvenom Post'
-    de: 'flieg von Everlook zum Bloodvenom Post'
-    fr: 'vole d''Everlook jusqu''à Bloodvenom Post'
+    en: 'fly from Everlook to Bloodvenom Post @(60.5,36.3|Winterspring)'
+    it: 'vola da Everlook a Bloodvenom Post @(60.5,36.3|Winterspring)'
+    de: 'flieg von Everlook zum Bloodvenom Post @(60.5,36.3|Winterspring)'
+    fr: 'vole d''Everlook jusqu''à Bloodvenom Post @(60.5,36.3|Winterspring)'
   - id: wo040
     k: T
     en: '**Wild Guardians** to Trull Failbane @(34.7,52.8)'
@@ -311,10 +311,10 @@ sections:
     fr: '**A Strange One** à Winna Hazzard @(34.2,52.3)'
   - id: wo044
     k: G
-    en: 'fly from Bloodvenom Post to Orgrimmar'
-    it: 'vola da Bloodvenom Post a Orgrimmar'
-    de: 'flieg vom Bloodvenom Post nach Orgrimmar'
-    fr: 'vole de Bloodvenom Post jusqu''à Orgrimmar'
+    en: 'fly from Bloodvenom Post to Orgrimmar @(34.4,54.0)'
+    it: 'vola da Bloodvenom Post a Orgrimmar @(34.4,54.0)'
+    de: 'flieg vom Bloodvenom Post nach Orgrimmar @(34.4,54.0)'
+    fr: 'vole de Bloodvenom Post jusqu''à Orgrimmar @(34.4,54.0)'
   - k: N
     en: 'Next: the Western and Eastern Plaguelands, by the zeppelin to the Undercity (chapter *Western & Eastern Plaguelands*).'
     it: 'Prossima tappa: Western ed Eastern Plaguelands, con lo zeppelin per Undercity (capitolo *Western & Eastern Plaguelands*).'

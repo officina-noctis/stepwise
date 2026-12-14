@@ -21,10 +21,10 @@ sections:
   - id: xub001
     k: G
     loc: out
-    en: 'fly to Theramore and ride south-west to the Wyrmbog'
-    it: 'vola a Theramore e cavalca a sud-ovest fino al Wyrmbog'
-    de: 'flieg nach Theramore und reite südwestlich zum Wyrmbog'
-    fr: 'vole jusqu''à Theramore et va vers le sud-ouest jusqu''au Wyrmbog'
+    en: 'fly to Theramore @(67.5,51.3|Dustwallow Marsh) and ride south-west to the Wyrmbog'
+    it: 'vola a Theramore @(67.5,51.3|Dustwallow Marsh) e cavalca a sud-ovest fino al Wyrmbog'
+    de: 'flieg nach Theramore @(67.5,51.3|Dustwallow Marsh) und reite südwestlich zum Wyrmbog'
+    fr: 'vole jusqu''à Theramore @(67.5,51.3|Dustwallow Marsh) et va vers le sud-ouest jusqu''au Wyrmbog'
   - id: xub002
     k: D
     loc: out
@@ -69,10 +69,10 @@ sections:
   - id: xub007
     k: G
     loc: out
-    en: 'fly from Everlook to Ironforge, take the Deeprun Tram to Stormwind'
-    it: 'vola da Everlook a Ironforge, prendi il Deeprun Tram per Stormwind'
-    de: 'flieg von Everlook nach Ironforge und nimm die Deeprun Tram nach Stormwind'
-    fr: 'vole d''Everlook jusqu''à Ironforge, prends le Deeprun Tram jusqu''à Stormwind'
+    en: 'fly from Everlook to Ironforge @(62.3,36.6|Winterspring), take the Deeprun Tram to Stormwind'
+    it: 'vola da Everlook a Ironforge @(62.3,36.6|Winterspring), prendi il Deeprun Tram per Stormwind'
+    de: 'flieg von Everlook nach Ironforge @(62.3,36.6|Winterspring) und nimm die Deeprun Tram nach Stormwind'
+    fr: 'vole d''Everlook jusqu''à Ironforge @(62.3,36.6|Winterspring), prends le Deeprun Tram jusqu''à Stormwind'
   - id: xub008
     k: A
     loc: out
@@ -83,10 +83,10 @@ sections:
   - id: xub009
     k: G
     loc: out
-    en: 'fly from Stormwind to Morgan''s Vigil'
-    it: 'vola da Stormwind a Morgan''s Vigil'
-    de: 'flieg von Stormwind nach Morgan''s Vigil'
-    fr: 'vole de Stormwind jusqu''à Morgan''s Vigil'
+    en: 'fly from Stormwind to Morgan''s Vigil @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Morgan''s Vigil @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Morgan''s Vigil @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Morgan''s Vigil @(71.0,72.5|Stormwind City)'
   - id: xub010
     k: T
     loc: out
@@ -340,10 +340,10 @@ sections:
   - id: xub042
     k: G
     loc: out
-    en: 'fly from Flame Crest to Morgan''s Vigil'
-    it: 'vola da Flame Crest a Morgan''s Vigil'
-    de: 'flieg von Flame Crest nach Morgan''s Vigil'
-    fr: 'vole de Flame Crest jusqu''à Morgan''s Vigil'
+    en: 'ride east along the road to Morgan''s Vigil @(84.3,68.3)'
+    it: 'vai a est lungo la strada fino a Morgan''s Vigil @(84.3,68.3)'
+    de: 'reite östlich die Straße entlang nach Morgan''s Vigil @(84.3,68.3)'
+    fr: 'va vers l''est par la route jusqu''à Morgan''s Vigil @(84.3,68.3)'
   - id: xub043
     k: T
     loc: out

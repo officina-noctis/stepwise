@@ -407,10 +407,10 @@ sections:
   - id: s2057
     k: G
     class: [druid]
-    en: fly from Booty Bay to Stormwind instead
-    it: vola invece da Booty Bay a Stormwind
-    de: 'flieg stattdessen von Booty Bay nach Stormwind'
-    fr: 'vole plutôt de Booty Bay jusqu''à Stormwind'
+    en: 'fly from Booty Bay to Stormwind instead @(27.5,77.8)'
+    it: 'vola invece da Booty Bay a Stormwind @(27.5,77.8)'
+    de: 'flieg stattdessen von Booty Bay nach Stormwind @(27.5,77.8)'
+    fr: 'vole plutôt de Booty Bay jusqu''à Stormwind @(27.5,77.8)'
   - id: s2058
     k: TR
     class: [druid]
@@ -428,7 +428,7 @@ sections:
   - id: s2043
     k: G
     class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
-    en: fly from Booty Bay to Ironforge
-    it: vola da Booty Bay a Ironforge
-    de: 'flieg von Booty Bay nach Ironforge'
-    fr: 'vole de Booty Bay jusqu''à Ironforge'
+    en: 'fly from Booty Bay to Ironforge @(27.5,77.8)'
+    it: 'vola da Booty Bay a Ironforge @(27.5,77.8)'
+    de: 'flieg von Booty Bay nach Ironforge @(27.5,77.8)'
+    fr: 'vole de Booty Bay jusqu''à Ironforge @(27.5,77.8)'

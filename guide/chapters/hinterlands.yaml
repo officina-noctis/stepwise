@@ -162,10 +162,10 @@ sections:
   steps:
   - id: hi023
     k: G
-    en: fly from Aerie Peak to Ironforge
-    it: vola da Aerie Peak a Ironforge
-    de: 'flieg von Aerie Peak nach Ironforge'
-    fr: 'vole d''Aerie Peak jusqu''à Ironforge'
+    en: 'fly from Aerie Peak to Ironforge @(11.1,46.1)'
+    it: 'vola da Aerie Peak a Ironforge @(11.1,46.1)'
+    de: 'flieg von Aerie Peak nach Ironforge @(11.1,46.1)'
+    fr: 'vole d''Aerie Peak jusqu''à Ironforge @(11.1,46.1)'
   - id: hi024
     k: TR
     class: [priest]

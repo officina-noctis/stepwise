@@ -10,10 +10,10 @@ sections:
   - id: w2001
     k: G
     class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
-    en: fly from Lakeshire to Sentinel Hill
-    it: vola da Lakeshire a Sentinel Hill
-    de: 'flieg von Lakeshire nach Sentinel Hill'
-    fr: 'vole de Lakeshire jusqu''à Sentinel Hill'
+    en: 'fly from Lakeshire to Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Sentinel Hill @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Sentinel Hill @(25.3,59.0|Redridge Mountains)'
   - id: w2002
     k: T
     en: '**The Defias Brotherhood** (Wiley''s note) to Gryan Stoutmantle @(56.3,47.5)'
@@ -34,10 +34,10 @@ sections:
     fr: '**Red Silk Bandanas** auprès de Scout Riell, en haut de la tour @(56.7,47.4)'
   - id: w2005
     k: G
-    en: fly to Stormwind
-    it: vola a Stormwind
-    de: 'flieg nach Stormwind'
-    fr: 'vole jusqu''à Stormwind'
+    en: 'fly to Stormwind @(56.6,52.7)'
+    it: 'vola a Stormwind @(56.6,52.7)'
+    de: 'flieg nach Stormwind @(56.6,52.7)'
+    fr: 'vole jusqu''à Stormwind @(56.6,52.7)'
 - title: {en: 2 · One round of Stormwind (21), it: 2 · Un giro di Stormwind (21), de: '2 · Eine Runde Stormwind (21)', fr: '2 · Un tour de Stormwind (21)'}
   steps:
   - id: w2006
@@ -170,10 +170,10 @@ sections:
     fr: '**Explosive Consultation** (partie 2) auprès de Sprite Jumpsprocket : tu reçois les Extra-Destructive Explosives'
   - id: w2020
     k: G
-    en: fly back to Sentinel Hill
-    it: torna in volo a Sentinel Hill
-    de: 'flieg zurück nach Sentinel Hill'
-    fr: 'retourne en volant à Sentinel Hill'
+    en: 'fly back to Sentinel Hill @(71.0,72.5|Stormwind City)'
+    it: 'torna in volo a Sentinel Hill @(71.0,72.5|Stormwind City)'
+    de: 'flieg zurück nach Sentinel Hill @(71.0,72.5|Stormwind City)'
+    fr: 'retourne en volant à Sentinel Hill @(71.0,72.5|Stormwind City)'
 - title: 3 · The Defias Brotherhood (21–22)
   steps:
   - id: w2021
@@ -429,10 +429,10 @@ sections:
     fr: '**Red Silk Bandanas** à Scout Riell'
   - id: w2049
     k: G
-    en: fly to Stormwind
-    it: vola a Stormwind
-    de: 'flieg nach Stormwind'
-    fr: 'vole jusqu''à Stormwind'
+    en: 'fly to Stormwind @(56.6,52.7)'
+    it: 'vola a Stormwind @(56.6,52.7)'
+    de: 'flieg nach Stormwind @(56.6,52.7)'
+    fr: 'vole jusqu''à Stormwind @(56.6,52.7)'
   - id: w2050
     k: T
     en: '**Collecting Memories** and **Oh Brother...** to Wilder Thistlenettle @(70.3,40.9|Stormwind City). From Collecting Memories, the Worn Miner''s Waistcord is the cloth choice.'

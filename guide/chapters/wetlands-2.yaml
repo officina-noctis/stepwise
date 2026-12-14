@@ -398,10 +398,10 @@ sections:
   - id: wt063
     k: G
     class: [shaman]
-    en: fly from Astranaar to Auberdine and take the boat back to Menethil Harbor
-    it: vola da Astranaar ad Auberdine e riprendi la nave per Menethil Harbor
-    de: 'flieg von Astranaar nach Auberdine und nimm das Boot zurück nach Menethil Harbor'
-    fr: 'vole d''Astranaar jusqu''à Auberdine et reprends le bateau jusqu''à Menethil Harbor'
+    en: 'fly from Astranaar to Auberdine @(34.4,48.0|Ashenvale) and take the boat back to Menethil Harbor'
+    it: 'vola da Astranaar ad Auberdine @(34.4,48.0|Ashenvale) e riprendi la nave per Menethil Harbor'
+    de: 'flieg von Astranaar nach Auberdine @(34.4,48.0|Ashenvale) und nimm das Boot zurück nach Menethil Harbor'
+    fr: 'vole d''Astranaar jusqu''à Auberdine @(34.4,48.0|Ashenvale) et reprends le bateau jusqu''à Menethil Harbor'
   - id: wt064
     k: G
     class: [shaman]
@@ -447,17 +447,17 @@ sections:
   - id: wt070
     k: G
     class: [shaman]
-    en: fly from Thelsamar to Ironforge
-    it: vola da Thelsamar a Ironforge
-    de: 'flieg von Thelsamar nach Ironforge'
-    fr: 'vole de Thelsamar jusqu''à Ironforge'
+    en: 'fly from Thelsamar to Ironforge @(33.9,50.8|Loch Modan)'
+    it: 'vola da Thelsamar a Ironforge @(33.9,50.8|Loch Modan)'
+    de: 'flieg von Thelsamar nach Ironforge @(33.9,50.8|Loch Modan)'
+    fr: 'vole de Thelsamar jusqu''à Ironforge @(33.9,50.8|Loch Modan)'
   - id: wt049
     k: G
     class: [priest, warrior, hunter, rogue, druid, mage, warlock, paladin]
-    en: fly from Menethil Harbor to Ironforge
-    it: vola da Menethil Harbor a Ironforge
-    de: 'flieg von Menethil Harbor nach Ironforge'
-    fr: 'vole de Menethil Harbor jusqu''à Ironforge'
+    en: 'fly from Menethil Harbor to Ironforge @(9.5,59.7)'
+    it: 'vola da Menethil Harbor a Ironforge @(9.5,59.7)'
+    de: 'flieg von Menethil Harbor nach Ironforge @(9.5,59.7)'
+    fr: 'vole de Menethil Harbor jusqu''à Ironforge @(9.5,59.7)'
   - id: wt050
     k: TR
     class: [priest]

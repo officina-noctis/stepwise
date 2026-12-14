@@ -11,10 +11,10 @@ sections:
   - id: xdc001
     k: G
     loc: out
-    en: fly to Darkshire and ride south along the road into Stranglethorn Vale, to the Rebel Camp in the north
-    it: vola a Darkshire e vai a sud lungo la strada fino a Stranglethorn Vale, al Rebel Camp nel nord
-    de: 'flieg nach Darkshire und reite südlich die Straße nach Stranglethorn Vale, zum Rebel Camp im Norden'
-    fr: 'vole jusqu''à Darkshire et va vers le sud par la route jusqu''à Stranglethorn Vale, au Rebel Camp dans le nord'
+    en: 'fly to Darkshire @(71.0,72.5|Stormwind City) and ride south along the road into Stranglethorn Vale, to the Rebel Camp in the north'
+    it: 'vola a Darkshire @(71.0,72.5|Stormwind City) e vai a sud lungo la strada fino a Stranglethorn Vale, al Rebel Camp nel nord'
+    de: 'flieg nach Darkshire @(71.0,72.5|Stormwind City) und reite südlich die Straße nach Stranglethorn Vale, zum Rebel Camp im Norden'
+    fr: 'vole jusqu''à Darkshire @(71.0,72.5|Stormwind City) et va vers le sud par la route jusqu''à Stranglethorn Vale, au Rebel Camp dans le nord'
   - id: xdc002
     k: A
     loc: out
@@ -217,10 +217,10 @@ sections:
   - id: xdc029
     k: G
     loc: out
-    en: fly from Booty Bay to Southshore
-    it: vola da Booty Bay a Southshore
-    de: 'flieg von Booty Bay nach Southshore'
-    fr: 'vole de Booty Bay jusqu''à Southshore'
+    en: 'fly from Booty Bay to Southshore @(27.5,77.8)'
+    it: 'vola da Booty Bay a Southshore @(27.5,77.8)'
+    de: 'flieg von Booty Bay nach Southshore @(27.5,77.8)'
+    fr: 'vole de Booty Bay jusqu''à Southshore @(27.5,77.8)'
   - id: xdc030
     k: T
     loc: out

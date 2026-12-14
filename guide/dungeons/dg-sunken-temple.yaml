@@ -32,10 +32,10 @@ sections:
   - id: xtt004
     k: G
     loc: out
-    en: fly to Darkshire and ride east through Deadwind Pass into the Swamp of Sorrows
-    it: vola a Darkshire e vai a est attraverso il Deadwind Pass fino alla Swamp of Sorrows
-    de: 'flieg nach Darkshire und reite östlich durch Deadwind Pass in den Swamp of Sorrows'
-    fr: 'vole jusqu''à Darkshire et va vers l''est par Deadwind Pass jusqu''au Swamp of Sorrows'
+    en: 'fly to Darkshire @(71.0,72.5|Stormwind City) and ride east through Deadwind Pass into the Swamp of Sorrows'
+    it: 'vola a Darkshire @(71.0,72.5|Stormwind City) e vai a est attraverso il Deadwind Pass fino alla Swamp of Sorrows'
+    de: 'flieg nach Darkshire @(71.0,72.5|Stormwind City) und reite östlich durch Deadwind Pass in den Swamp of Sorrows'
+    fr: 'vole jusqu''à Darkshire @(71.0,72.5|Stormwind City) et va vers l''est par Deadwind Pass jusqu''au Swamp of Sorrows'
   - id: xtt005
     k: D
     loc: out
@@ -133,10 +133,10 @@ sections:
   - id: xtt011
     k: G
     loc: out
-    en: fly from Stormwind to Aerie Peak
-    it: vola da Stormwind ad Aerie Peak
-    de: 'flieg von Stormwind nach Aerie Peak'
-    fr: 'vole de Stormwind jusqu''à Aerie Peak'
+    en: 'fly from Stormwind to Aerie Peak @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind ad Aerie Peak @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Aerie Peak @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Aerie Peak @(71.0,72.5|Stormwind City)'
   - id: xtt012
     k: T
     loc: out
@@ -189,19 +189,19 @@ sections:
   - id: xtt019
     k: G
     loc: out
-    en: fly from Aerie Peak to Menethil Harbor and take the boat to Theramore
-    it: vola da Aerie Peak a Menethil Harbor e prendi la nave per Theramore
-    de: 'flieg von Aerie Peak nach Menethil Harbor und nimm das Schiff nach Theramore'
-    fr: 'vole d''Aerie Peak jusqu''à Menethil Harbor et prends le bateau jusqu''à Theramore'
+    en: 'fly from Aerie Peak to Menethil Harbor @(11.1,46.1|The Hinterlands) and take the boat to Theramore'
+    it: 'vola da Aerie Peak a Menethil Harbor @(11.1,46.1|The Hinterlands) e prendi la nave per Theramore'
+    de: 'flieg von Aerie Peak nach Menethil Harbor @(11.1,46.1|The Hinterlands) und nimm das Schiff nach Theramore'
+    fr: 'vole d''Aerie Peak jusqu''à Menethil Harbor @(11.1,46.1|The Hinterlands) et prends le bateau jusqu''à Theramore'
 - title: 3 · Kalimdor
   steps:
   - id: xtt020
     k: G
     loc: out
-    en: fly from Theramore to Gadgetzan and ride south-west into Un'Goro Crater, to Marshal's Refuge
-    it: vola da Theramore a Gadgetzan e vai a sud-ovest fino a Un'Goro Crater, al Marshal's Refuge
-    de: 'flieg von Theramore nach Gadgetzan und reite südwestlich in den Un''Goro Crater, zum Marshal''s Refuge'
-    fr: 'vole de Theramore jusqu''à Gadgetzan et va vers le sud-ouest jusqu''à Un''Goro Crater, à Marshal''s Refuge'
+    en: 'fly from Theramore to Gadgetzan @(67.5,51.3|Dustwallow Marsh) and ride south-west into Un''Goro Crater, to Marshal''s Refuge'
+    it: 'vola da Theramore a Gadgetzan @(67.5,51.3|Dustwallow Marsh) e vai a sud-ovest fino a Un''Goro Crater, al Marshal''s Refuge'
+    de: 'flieg von Theramore nach Gadgetzan @(67.5,51.3|Dustwallow Marsh) und reite südwestlich in den Un''Goro Crater, zum Marshal''s Refuge'
+    fr: 'vole de Theramore jusqu''à Gadgetzan @(67.5,51.3|Dustwallow Marsh) et va vers le sud-ouest jusqu''à Un''Goro Crater, à Marshal''s Refuge'
   - id: xtt021
     k: A
     loc: out
@@ -233,10 +233,10 @@ sections:
   - id: xtt025
     k: G
     loc: out
-    en: fly from Marshal's Refuge to Feathermoon Stronghold
-    it: vola dal Marshal's Refuge a Feathermoon Stronghold
-    de: 'flieg vom Marshal''s Refuge nach Feathermoon Stronghold'
-    fr: 'vole de Marshal''s Refuge jusqu''à Feathermoon Stronghold'
+    en: 'fly from Marshal''s Refuge to Feathermoon Stronghold @(45.2,5.8|Un''Goro Crater)'
+    it: 'vola dal Marshal''s Refuge a Feathermoon Stronghold @(45.2,5.8|Un''Goro Crater)'
+    de: 'flieg vom Marshal''s Refuge nach Feathermoon Stronghold @(45.2,5.8|Un''Goro Crater)'
+    fr: 'vole de Marshal''s Refuge jusqu''à Feathermoon Stronghold @(45.2,5.8|Un''Goro Crater)'
   - id: xtt026
     k: A
     loc: out
@@ -275,10 +275,10 @@ sections:
   - id: xtt031
     k: G
     loc: out
-    en: fly from Feathermoon to Gadgetzan
-    it: vola da Feathermoon a Gadgetzan
-    de: 'flieg von Feathermoon nach Gadgetzan'
-    fr: 'vole de Feathermoon jusqu''à Gadgetzan'
+    en: 'fly from Feathermoon to Gadgetzan @(30.2,43.2|Feralas)'
+    it: 'vola da Feathermoon a Gadgetzan @(30.2,43.2|Feralas)'
+    de: 'flieg von Feathermoon nach Gadgetzan @(30.2,43.2|Feralas)'
+    fr: 'vole de Feathermoon jusqu''à Gadgetzan @(30.2,43.2|Feralas)'
   - id: xtt032
     k: D
     loc: out
@@ -310,10 +310,10 @@ sections:
   - id: xtt035
     k: G
     loc: out
-    en: fly from Gadgetzan to Ratchet
-    it: vola da Gadgetzan a Ratchet
-    de: 'flieg von Gadgetzan nach Ratchet'
-    fr: 'vole de Gadgetzan jusqu''à Ratchet'
+    en: 'fly from Gadgetzan to Ratchet @(51.0,29.3|Tanaris)'
+    it: 'vola da Gadgetzan a Ratchet @(51.0,29.3|Tanaris)'
+    de: 'flieg von Gadgetzan nach Ratchet @(51.0,29.3|Tanaris)'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet @(51.0,29.3|Tanaris)'
   - id: xtt036
     k: D
     loc: out
@@ -324,10 +324,10 @@ sections:
   - id: xtt037
     k: G
     loc: out
-    en: fly from Ratchet to Gadgetzan
-    it: vola da Ratchet a Gadgetzan
-    de: 'flieg von Ratchet nach Gadgetzan'
-    fr: 'vole de Ratchet jusqu''à Gadgetzan'
+    en: 'fly from Ratchet to Gadgetzan @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Gadgetzan @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Gadgetzan @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan @(63.1,37.2|The Barrens)'
   - id: xtt038
     k: T
     loc: out
@@ -345,19 +345,19 @@ sections:
   - id: xtt040
     k: G
     loc: out
-    en: fly from Gadgetzan to Theramore and take the boat to Menethil Harbor
-    it: vola da Gadgetzan a Theramore e prendi la nave per Menethil Harbor
-    de: 'flieg von Gadgetzan nach Theramore und nimm das Schiff nach Menethil Harbor'
-    fr: 'vole de Gadgetzan jusqu''à Theramore et prends le bateau jusqu''à Menethil Harbor'
+    en: 'fly from Gadgetzan to Theramore @(51.0,29.3|Tanaris) and take the boat to Menethil Harbor'
+    it: 'vola da Gadgetzan a Theramore @(51.0,29.3|Tanaris) e prendi la nave per Menethil Harbor'
+    de: 'flieg von Gadgetzan nach Theramore @(51.0,29.3|Tanaris) und nimm das Schiff nach Menethil Harbor'
+    fr: 'vole de Gadgetzan jusqu''à Theramore @(51.0,29.3|Tanaris) et prends le bateau jusqu''à Menethil Harbor'
 - title: {en: 4 · Back through the Hinterlands and Stormwind, it: 4 · Di nuovo per le Hinterlands e Stormwind, de: '4 · Zurück durch die Hinterlands und Stormwind', fr: '4 · Retour par les Hinterlands et Stormwind'}
   steps:
   - id: xtt041
     k: G
     loc: out
-    en: fly from Menethil Harbor to Aerie Peak
-    it: vola da Menethil Harbor ad Aerie Peak
-    de: 'flieg von Menethil Harbor nach Aerie Peak'
-    fr: 'vole de Menethil Harbor jusqu''à Aerie Peak'
+    en: 'fly from Menethil Harbor to Aerie Peak @(9.5,59.7|Wetlands)'
+    it: 'vola da Menethil Harbor ad Aerie Peak @(9.5,59.7|Wetlands)'
+    de: 'flieg von Menethil Harbor nach Aerie Peak @(9.5,59.7|Wetlands)'
+    fr: 'vole de Menethil Harbor jusqu''à Aerie Peak @(9.5,59.7|Wetlands)'
   - id: xtt042
     k: T
     loc: out
@@ -375,10 +375,10 @@ sections:
   - id: xtt045
     k: G
     loc: out
-    en: fly from Aerie Peak to Stormwind
-    it: vola da Aerie Peak a Stormwind
-    de: 'flieg von Aerie Peak nach Stormwind'
-    fr: 'vole d''Aerie Peak jusqu''à Stormwind'
+    en: 'fly from Aerie Peak to Stormwind @(11.1,46.1|The Hinterlands)'
+    it: 'vola da Aerie Peak a Stormwind @(11.1,46.1|The Hinterlands)'
+    de: 'flieg von Aerie Peak nach Stormwind @(11.1,46.1|The Hinterlands)'
+    fr: 'vole d''Aerie Peak jusqu''à Stormwind @(11.1,46.1|The Hinterlands)'
   - id: xtt046
     k: T
     loc: out
@@ -396,10 +396,10 @@ sections:
   - id: xtt048
     k: G
     loc: out
-    en: fly to Darkshire and ride east into the Swamp of Sorrows. The entrance is down in the sunken temple, in the lake in the east of the swamp.
-    it: vola a Darkshire e vai a est fino alla Swamp of Sorrows. L'ingresso è giù nel tempio sommerso, nel lago a est della palude.
-    de: 'flieg nach Darkshire und reite östlich in den Swamp of Sorrows. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes.'
-    fr: 'vole jusqu''à Darkshire et va vers l''est jusqu''au Swamp of Sorrows. L''entrée est en bas, dans le temple englouti, dans le lac à l''est du marais.'
+    en: 'fly to Darkshire @(71.0,72.5|Stormwind City) and ride east into the Swamp of Sorrows. The entrance is down in the sunken temple, in the lake in the east of the swamp.'
+    it: 'vola a Darkshire @(71.0,72.5|Stormwind City) e vai a est fino alla Swamp of Sorrows. L''ingresso è giù nel tempio sommerso, nel lago a est della palude.'
+    de: 'flieg nach Darkshire @(71.0,72.5|Stormwind City) und reite östlich in den Swamp of Sorrows. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes.'
+    fr: 'vole jusqu''à Darkshire @(71.0,72.5|Stormwind City) et va vers l''est jusqu''au Swamp of Sorrows. L''entrée est en bas, dans le temple englouti, dans le lac à l''est du marais.'
   - id: xtt049
     k: D
     loc: out

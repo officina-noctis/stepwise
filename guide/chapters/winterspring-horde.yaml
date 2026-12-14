@@ -199,10 +199,10 @@ sections:
   steps:
   - id: wh031
     k: G
-    en: 'fly from Bloodvenom Post to Ratchet'
-    it: 'vola da Bloodvenom Post a Ratchet'
-    de: 'flieg vom Bloodvenom Post nach Ratchet'
-    fr: 'vole de Bloodvenom Post jusqu''à Ratchet'
+    en: 'fly from Bloodvenom Post to Ratchet @(34.4,54.0|Felwood)'
+    it: 'vola da Bloodvenom Post a Ratchet @(34.4,54.0|Felwood)'
+    de: 'flieg vom Bloodvenom Post nach Ratchet @(34.4,54.0|Felwood)'
+    fr: 'vole de Bloodvenom Post jusqu''à Ratchet @(34.4,54.0|Felwood)'
   - id: wh032
     k: A
     en: '**Volcanic Activity** from Liv Rizzlefix, inside @(62.5,38.7|The Barrens)'
@@ -223,10 +223,10 @@ sections:
     fr: '**Cleansed Water Returns to Felwood** auprès d''Islen Waterseer. Elle va à Greta à Felwood : garde-la.'
   - id: wh035
     k: G
-    en: 'fly from Ratchet to Gadgetzan'
-    it: 'vola da Ratchet a Gadgetzan'
-    de: 'flieg von Ratchet nach Gadgetzan'
-    fr: 'vole de Ratchet jusqu''à Gadgetzan'
+    en: 'fly from Ratchet to Gadgetzan @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Gadgetzan @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Gadgetzan @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan @(63.1,37.2|The Barrens)'
   - id: wh036
     k: T
     en: '**March of the Silithid** to Alchemist Pestlezugg, inside @(50.9,27.0|Tanaris)'
@@ -282,10 +282,10 @@ sections:
     fr: 'L''escorte d''A-Me 01 à Un''Goro (Chasing A-Me 01, 6 550 XP) demande un Mithril Casing, un objet d''Ingénierie. L''hôtel des ventes de Gadgetzan est le dernier avant le cratère : n''en achète un ici que si tu le veux.'
   - id: wh044
     k: G
-    en: 'fly from Gadgetzan to Marshal''s Refuge'
-    it: 'vola da Gadgetzan a Marshal''s Refuge'
-    de: 'flieg von Gadgetzan zum Marshal''s Refuge'
-    fr: 'vole de Gadgetzan jusqu''à Marshal''s Refuge'
+    en: 'fly from Gadgetzan to Marshal''s Refuge @(51.6,25.4|Tanaris)'
+    it: 'vola da Gadgetzan a Marshal''s Refuge @(51.6,25.4|Tanaris)'
+    de: 'flieg von Gadgetzan zum Marshal''s Refuge @(51.6,25.4|Tanaris)'
+    fr: 'vole de Gadgetzan jusqu''à Marshal''s Refuge @(51.6,25.4|Tanaris)'
 - title: {en: '4 · Marshal''s Refuge and the north (55)', it: '4 · Marshal''s Refuge e il nord (55)', de: '4 · Marshal''s Refuge und der Norden (55)', fr: '4 · Marshal''s Refuge et le nord (55)'}
   steps:
   - id: wh045
@@ -694,10 +694,10 @@ sections:
   - id: wh106
     k: G
     class: [warrior, hunter, rogue, priest, shaman, mage, warlock, paladin]
-    en: 'fly from Marshal''s Refuge to Gadgetzan'
-    it: 'vola da Marshal''s Refuge a Gadgetzan'
-    de: 'flieg vom Marshal''s Refuge nach Gadgetzan'
-    fr: 'vole de Marshal''s Refuge jusqu''à Gadgetzan'
+    en: 'fly from Marshal''s Refuge to Gadgetzan @(45.2,5.8)'
+    it: 'vola da Marshal''s Refuge a Gadgetzan @(45.2,5.8)'
+    de: 'flieg vom Marshal''s Refuge nach Gadgetzan @(45.2,5.8)'
+    fr: 'vole de Marshal''s Refuge jusqu''à Gadgetzan @(45.2,5.8)'
   - id: wh107
     k: T
     en: '**Bungle in the Jungle** to Alchemist Pestlezugg @(50.9,27.0|Tanaris)'
@@ -717,10 +717,10 @@ sections:
     fr: '**Super Sticky** à Tran''rek @(51.6,26.8|Tanaris)'
   - id: wh109
     k: G
-    en: 'fly from Gadgetzan to Ratchet'
-    it: 'vola da Gadgetzan a Ratchet'
-    de: 'flieg von Gadgetzan nach Ratchet'
-    fr: 'vole de Gadgetzan jusqu''à Ratchet'
+    en: 'fly from Gadgetzan to Ratchet @(51.6,25.4|Tanaris)'
+    it: 'vola da Gadgetzan a Ratchet @(51.6,25.4|Tanaris)'
+    de: 'flieg von Gadgetzan nach Ratchet @(51.6,25.4|Tanaris)'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet @(51.6,25.4|Tanaris)'
   - id: wh110
     k: T
     en: '**Volcanic Activity** to Liv Rizzlefix @(62.5,38.7|The Barrens)'
@@ -742,10 +742,10 @@ sections:
   steps:
   - id: wh112
     k: G
-    en: 'fly from Ratchet to Orgrimmar'
-    it: 'vola da Ratchet a Orgrimmar'
-    de: 'flieg von Ratchet nach Orgrimmar'
-    fr: 'vole de Ratchet jusqu''à Orgrimmar'
+    en: 'fly from Ratchet to Orgrimmar @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Orgrimmar @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Orgrimmar @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Orgrimmar @(63.1,37.2|The Barrens)'
   - id: wh113
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]

@@ -655,10 +655,10 @@ sections:
   steps:
   - id: wf067
     k: G
-    en: fly from Sentinel Hill to Ironforge
-    it: vola da Sentinel Hill a Ironforge
-    de: 'flieg von Sentinel Hill nach Ironforge'
-    fr: 'vole de Sentinel Hill jusqu''à Ironforge'
+    en: 'fly from Sentinel Hill to Ironforge @(56.6,52.7)'
+    it: 'vola da Sentinel Hill a Ironforge @(56.6,52.7)'
+    de: 'flieg von Sentinel Hill nach Ironforge @(56.6,52.7)'
+    fr: 'vole de Sentinel Hill jusqu''à Ironforge @(56.6,52.7)'
   - id: wf068
     k: TR
     class: [priest]

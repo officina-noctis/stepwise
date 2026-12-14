@@ -46,10 +46,10 @@ sections:
   - id: ydi005
     k: G
     loc: out
-    en: fly to Camp Mojache
-    it: vola a Camp Mojache
-    de: 'flieg nach Camp Mojache'
-    fr: 'vole jusqu''à Camp Mojache'
+    en: 'fly to Camp Mojache @(32.1,66.6|Moonglade)'
+    it: 'vola a Camp Mojache @(32.1,66.6|Moonglade)'
+    de: 'flieg nach Camp Mojache @(32.1,66.6|Moonglade)'
+    fr: 'vole jusqu''à Camp Mojache @(32.1,66.6|Moonglade)'
   - id: ydi006
     k: A
     loc: out

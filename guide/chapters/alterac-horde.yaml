@@ -122,10 +122,10 @@ sections:
     k: G
     class: [hunter, shaman, druid]
     race: [tauren]
-    en: 'fly back to Orgrimmar from Tal'
-    it: 'torna in volo a Orgrimmar da Tal'
-    de: 'flieg mit Tal zurück nach Orgrimmar'
-    fr: 'retourne à Orgrimmar en volant avec Tal'
+    en: 'fly back to Orgrimmar from Tal @(47.0,49.8|Thunder Bluff)'
+    it: 'torna in volo a Orgrimmar da Tal @(47.0,49.8|Thunder Bluff)'
+    de: 'flieg mit Tal zurück nach Orgrimmar @(47.0,49.8|Thunder Bluff)'
+    fr: 'retourne à Orgrimmar en volant avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: ha007
     k: G
     class: [hunter, shaman, druid]

@@ -32,10 +32,10 @@ sections:
   - id: xsc004
     k: G
     loc: out
-    en: fly to Gadgetzan
-    it: vola a Gadgetzan
-    de: 'flieg nach Gadgetzan'
-    fr: 'vole jusqu''à Gadgetzan'
+    en: 'fly from Chillwind Camp to Menethil Harbor @(42.9,85.1), take the boat to Theramore and fly to Gadgetzan'
+    it: 'vola da Chillwind Camp a Menethil Harbor @(42.9,85.1), prendi la nave per Theramore e vola a Gadgetzan'
+    de: 'flieg vom Chillwind Camp nach Menethil Harbor @(42.9,85.1), nimm das Schiff nach Theramore und flieg nach Gadgetzan'
+    fr: 'vole de Chillwind Camp jusqu''à Menethil Harbor @(42.9,85.1), prends le bateau pour Theramore et vole jusqu''à Gadgetzan'
   - id: xsc005
     k: T
     loc: out
@@ -60,10 +60,10 @@ sections:
   - id: xsc008
     k: G
     loc: out
-    en: fly back to Chillwind Camp
-    it: torna in volo a Chillwind Camp
-    de: 'flieg zurück zum Chillwind Camp'
-    fr: 'retourne en volant à Chillwind Camp'
+    en: 'fly from Gadgetzan to Theramore @(51.0,29.3|Tanaris), take the boat to Menethil Harbor and fly back to Chillwind Camp'
+    it: 'vola da Gadgetzan a Theramore @(51.0,29.3|Tanaris), prendi la nave per Menethil Harbor e torna in volo a Chillwind Camp'
+    de: 'flieg von Gadgetzan nach Theramore @(51.0,29.3|Tanaris), nimm das Schiff nach Menethil Harbor und flieg zurück zum Chillwind Camp'
+    fr: 'vole de Gadgetzan jusqu''à Theramore @(51.0,29.3|Tanaris), prends le bateau pour Menethil Harbor et retourne en volant à Chillwind Camp'
   - id: xsc009
     k: T
     loc: out
