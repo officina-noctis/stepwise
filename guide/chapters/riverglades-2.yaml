@@ -9,10 +9,10 @@ sections:
   steps:
   - id: rv001
     k: G
-    en: ride east down the road from Sleebo's workshop to Powderfuse Port, the goblins' harbour
-    it: dal laboratorio di Sleebo prendi la strada verso est fino a Powderfuse Port, il porto dei goblin
-    de: 'reite östlich die Straße von Sleebos Werkstatt hinunter nach Powderfuse Port, dem Hafen der Goblins'
-    fr: 'va vers l''est par la route depuis l''atelier de Sleebo jusqu''à Powderfuse Port, le port des gobelins'
+    en: 'ride east down the road from Sleebo''s workshop to Powderfuse Port, the goblins'' harbour @(77.1,52.9)'
+    it: 'dal laboratorio di Sleebo prendi la strada verso est fino a Powderfuse Port, il porto dei goblin @(77.1,52.9)'
+    de: 'reite östlich die Straße von Sleebos Werkstatt hinunter nach Powderfuse Port, dem Hafen der Goblins @(77.1,52.9)'
+    fr: 'va vers l''est par la route depuis l''atelier de Sleebo jusqu''à Powderfuse Port, le port des gobelins @(77.1,52.9)'
   - id: rv002
     k: T
     en: '**A Few Furs for Friz** to Friz Frazzlespark, at the west end of the docks @(77.1,52.9)'
@@ -669,10 +669,10 @@ sections:
     fr: 'Krol''dok No More! se termine avec l''escorte. Aucune source n''a encore noté où elle se rend : si elle ne se termine pas toute seule, cherche le PNJ dans ton journal de quêtes.'
   - id: rv103
     k: G
-    en: ride back south-east to Farholde Keep
-    it: cavalca di nuovo verso sud-est fino a Farholde Keep
-    de: 'reite zurück nach Südosten nach Farholde Keep'
-    fr: 'retourne vers le sud-est jusqu''à Farholde Keep'
+    en: 'ride back south-east to Farholde Keep @(66.7,81.1)'
+    it: 'cavalca di nuovo verso sud-est fino a Farholde Keep @(66.7,81.1)'
+    de: 'reite zurück nach Südosten nach Farholde Keep @(66.7,81.1)'
+    fr: 'retourne vers le sud-est jusqu''à Farholde Keep @(66.7,81.1)'
   - id: rv104
     k: T
     en: '**Eye of Mugg** to Demar Brant'
@@ -829,10 +829,10 @@ sections:
   - id: rv121
     k: G
     class: [shaman]
-    en: take the Deeprun Tram back to Stormwind
-    it: riprendi il Deeprun Tram per tornare a Stormwind
-    de: 'nimm die Deeprun Tram zurück nach Stormwind'
-    fr: 'prends le Deeprun Tram pour retourner à Stormwind'
+    en: 'take the Deeprun Tram back to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'riprendi il Deeprun Tram per tornare a Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram zurück nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram pour retourner à Stormwind @(69.5,50.7|Ironforge)'
   - k: N
     en: 'Keep Vengeance of the Highborne for Ranath Nightstride in Dalaran if you killed Zalfan Moonshadow: you pass Hillsbrad again later.'
     it: 'Se hai ucciso Zalfan Moonshadow, tieni Vengeance of the Highborne per Ranath Nightstride a Dalaran: più avanti ripassi da Hillsbrad.'

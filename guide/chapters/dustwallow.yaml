@@ -235,10 +235,10 @@ sections:
     fr: 'le **The Deserters** suivant auprès de Balos Jacken'
   - id: dx035
     k: G
-    en: walk back to Theramore
-    it: torna a piedi a Theramore
-    de: 'lauf zurück nach Theramore'
-    fr: 'retourne à pied à Theramore'
+    en: 'walk back to Theramore @(66.6,45.2)'
+    it: 'torna a piedi a Theramore @(66.6,45.2)'
+    de: 'lauf zurück nach Theramore @(66.6,45.2)'
+    fr: 'retourne à pied à Theramore @(66.6,45.2)'
   - id: dx036
     k: T
     en: '**Stinky''s Escape** in the inn'
@@ -272,7 +272,7 @@ sections:
     fr: 'Le reste de la chaîne Goblin Sponsorship fait des allers-retours entre Booty Bay et les Shimmering Flats : ignore-le.'
   - id: dx041
     k: G
-    en: take the boat from Ratchet to Booty Bay
-    it: prendi la nave da Ratchet a Booty Bay
-    de: 'nimm das Schiff von Ratchet nach Booty Bay'
-    fr: 'prends le bateau de Ratchet jusqu''à Booty Bay'
+    en: 'take the boat from Ratchet to Booty Bay @(63.7,38.6|The Barrens)'
+    it: 'prendi la nave da Ratchet a Booty Bay @(63.7,38.6|The Barrens)'
+    de: 'nimm das Schiff von Ratchet nach Booty Bay @(63.7,38.6|The Barrens)'
+    fr: 'prends le bateau de Ratchet jusqu''à Booty Bay @(63.7,38.6|The Barrens)'

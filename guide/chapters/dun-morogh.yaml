@@ -519,10 +519,10 @@ sections:
     fr: 'le deuxième **Senir''s Observations** et **The Adventurer** auprès de Mountaineer Thalos'
   - id: dm037
     k: G
-    en: through Coldridge Pass to Kharanos
-    it: attraversa Coldridge Pass fino a Kharanos
-    de: 'durch den Coldridge Pass nach Kharanos'
-    fr: 'traverse Coldridge Pass jusqu''à Kharanos'
+    en: 'through Coldridge Pass to Kharanos @(46.7,53.8)'
+    it: 'attraversa Coldridge Pass fino a Kharanos @(46.7,53.8)'
+    de: 'durch den Coldridge Pass nach Kharanos @(46.7,53.8)'
+    fr: 'traverse Coldridge Pass jusqu''à Kharanos @(46.7,53.8)'
 - title: 3 · Kharanos (5–6)
   steps:
   - id: dm038
@@ -694,10 +694,10 @@ sections:
     fr: '**Beer Basted Boar Ribs** auprès de Ragnar Thunderbrew. Achète un Rhapsody Malt à l''auberge.'
   - id: dm055
     k: G
-    en: Steelgrill's Depot, east of Kharanos
-    it: Steelgrill's Depot, a est di Kharanos
-    de: 'Steelgrill''s Depot, östlich von Kharanos'
-    fr: 'Steelgrill''s Depot, à l''est de Kharanos'
+    en: 'Steelgrill''s Depot, east of Kharanos @(50.4,49.1)'
+    it: 'Steelgrill''s Depot, a est di Kharanos @(50.4,49.1)'
+    de: 'Steelgrill''s Depot, östlich von Kharanos @(50.4,49.1)'
+    fr: 'Steelgrill''s Depot, à l''est de Kharanos @(50.4,49.1)'
   - id: dm056
     k: T
     en: '**Tools for Steelgrill** to Beldin Steelgrill @(50.4,49.1)'
@@ -840,10 +840,10 @@ sections:
     fr: '**Operation Recombobulation** auprès de Razzle Sprysprocket @(45.9,49.4)'
   - id: dm074
     k: G
-    en: Brewnall Village, to the west
-    it: Brewnall Village, a ovest
-    de: 'Brewnall Village, im Westen'
-    fr: 'Brewnall Village, à l''ouest'
+    en: 'Brewnall Village, to the west @(30.2,45.7)'
+    it: 'Brewnall Village, a ovest @(30.2,45.7)'
+    de: 'Brewnall Village, im Westen @(30.2,45.7)'
+    fr: 'Brewnall Village, à l''ouest @(30.2,45.7)'
   - id: dm075
     k: T
     en: '**Evershine** to Rejold Barleybrew @(30.2,45.7)'
@@ -1072,10 +1072,10 @@ sections:
   steps:
   - id: dm098
     k: G
-    en: Ironforge, northeast of Kharanos
-    it: Ironforge, a nord-est di Kharanos
-    de: 'Ironforge, nordöstlich von Kharanos'
-    fr: 'Ironforge, au nord-est de Kharanos'
+    en: 'Ironforge, northeast of Kharanos @(53.4,35.5)'
+    it: 'Ironforge, a nord-est di Kharanos @(53.4,35.5)'
+    de: 'Ironforge, nordöstlich von Kharanos @(53.4,35.5)'
+    fr: 'Ironforge, au nord-est de Kharanos @(53.4,35.5)'
   - id: dm099
     k: T
     en: '**The Reports** to Senator Barin Redstone @(39.5,57.5|Ironforge)'
@@ -1228,10 +1228,10 @@ sections:
   - id: dm220
     k: G
     class: [warlock]
-    en: 'take the Deeprun Tram from Tinker Town to Stormwind: your Voidwalker is there and in Elwynn Forest, about 25 minutes there and back'
-    it: 'prendi il Deeprun Tram da Tinker Town per Stormwind: il tuo Voidwalker è lì e nell''Elwynn Forest, circa 25 minuti andata e ritorno'
-    de: 'nimm die Deeprun Tram von Tinker Town nach Stormwind: Dein Voidwalker ist dort und im Elwynn Forest, etwa 25 Minuten hin und zurück'
-    fr: 'prends le Deeprun Tram depuis Tinker Town jusqu''à Stormwind : ton Voidwalker est là et dans Elwynn Forest, environ 25 minutes aller-retour'
+    en: 'take the Deeprun Tram from Tinker Town to Stormwind @(69.5,50.7|Ironforge): your Voidwalker is there and in Elwynn Forest, about 25 minutes there and back'
+    it: 'prendi il Deeprun Tram da Tinker Town per Stormwind @(69.5,50.7|Ironforge): il tuo Voidwalker è lì e nell''Elwynn Forest, circa 25 minuti andata e ritorno'
+    de: 'nimm die Deeprun Tram von Tinker Town nach Stormwind @(69.5,50.7|Ironforge): Dein Voidwalker ist dort und im Elwynn Forest, etwa 25 Minuten hin und zurück'
+    fr: 'prends le Deeprun Tram depuis Tinker Town jusqu''à Stormwind @(69.5,50.7|Ironforge) : ton Voidwalker est là et dans Elwynn Forest, environ 25 minutes aller-retour'
   - id: dm221
     k: T
     class: [warlock]
@@ -1249,10 +1249,10 @@ sections:
   - id: dm223
     k: G
     class: [warlock]
-    en: out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch, by the road to Redridge
-    it: esci da Stormwind e vai a est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch, vicino alla strada per Redridge
-    de: 'raus aus Stormwind und östlich die Straße an Goldshire vorbei zum Brackwell Pumpkin Patch, an der Straße nach Redridge'
-    fr: 'sors de Stormwind et va vers l''est par la route, après Goldshire, jusqu''au Brackwell Pumpkin Patch, près de la route vers Redridge'
+    en: 'out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch, by the road to Redridge @(71.0,80.8|Elwynn Forest)'
+    it: 'esci da Stormwind e vai a est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch, vicino alla strada per Redridge @(71.0,80.8|Elwynn Forest)'
+    de: 'raus aus Stormwind und östlich die Straße an Goldshire vorbei zum Brackwell Pumpkin Patch, an der Straße nach Redridge @(71.0,80.8|Elwynn Forest)'
+    fr: 'sors de Stormwind et va vers l''est par la route, après Goldshire, jusqu''au Brackwell Pumpkin Patch, près de la route vers Redridge @(71.0,80.8|Elwynn Forest)'
   - id: dm224
     k: D
     class: [warlock]
@@ -1263,10 +1263,10 @@ sections:
   - id: dm225
     k: G
     class: [warlock]
-    en: back to Stormwind and down to Gakin
-    it: torna a Stormwind e scendi da Gakin
-    de: 'zurück nach Stormwind und hinunter zu Gakin'
-    fr: 'retourne à Stormwind et descends voir Gakin'
+    en: 'back to Stormwind and down to Gakin @(39.2,85.2|Stormwind City)'
+    it: 'torna a Stormwind e scendi da Gakin @(39.2,85.2|Stormwind City)'
+    de: 'zurück nach Stormwind und hinunter zu Gakin @(39.2,85.2|Stormwind City)'
+    fr: 'retourne à Stormwind et descends voir Gakin @(39.2,85.2|Stormwind City)'
   - id: dm226
     k: T
     class: [warlock]
@@ -1298,10 +1298,10 @@ sections:
   - id: dm230
     k: G
     class: [warlock]
-    en: take the tram back to Ironforge, then go on east to Misty Pine Refuge
-    it: riprendi il tram per Ironforge, poi prosegui a est fino a Misty Pine Refuge
-    de: 'nimm die Tram zurück nach Ironforge, dann weiter nach Osten zum Misty Pine Refuge'
-    fr: 'reprends le tram pour retourner à Ironforge, puis continue vers l''est jusqu''à Misty Pine Refuge'
+    en: 'take the tram back to Ironforge, then go on east to Misty Pine Refuge @(57.7,44.9)'
+    it: 'riprendi il tram per Ironforge, poi prosegui a est fino a Misty Pine Refuge @(57.7,44.9)'
+    de: 'nimm die Tram zurück nach Ironforge, dann weiter nach Osten zum Misty Pine Refuge @(57.7,44.9)'
+    fr: 'reprends le tram pour retourner à Ironforge, puis continue vers l''est jusqu''à Misty Pine Refuge @(57.7,44.9)'
   - id: dm189
     k: G
     class: [hunter]
@@ -1389,10 +1389,10 @@ sections:
   steps:
   - id: dm103
     k: G
-    en: Misty Pine Refuge, east of Kharanos
-    it: Misty Pine Refuge, a est di Kharanos
-    de: 'Misty Pine Refuge, östlich von Kharanos'
-    fr: 'Misty Pine Refuge, à l''est de Kharanos'
+    en: 'Misty Pine Refuge, east of Kharanos @(57.7,44.9)'
+    it: 'Misty Pine Refuge, a est di Kharanos @(57.7,44.9)'
+    de: 'Misty Pine Refuge, östlich von Kharanos @(57.7,44.9)'
+    fr: 'Misty Pine Refuge, à l''est de Kharanos @(57.7,44.9)'
   - id: dm104
     k: T
     en: '**Dawn in the Mountains** to Father Gavin @(57.6,44.8)'
@@ -1437,10 +1437,10 @@ sections:
     fr: 'le deuxième **Rime''s Wrath** auprès de Father Gavin : tue Avala et prends son noyau. Si tu ne peux pas la finir maintenant, rends-la quand tu reviens au niveau 16.'
   - id: dm111
     k: G
-    en: Amberstill Ranch
-    it: Amberstill Ranch
-    de: 'Amberstill Ranch'
-    fr: 'Amberstill Ranch'
+    en: 'Amberstill Ranch @(63.1,49.9)'
+    it: 'Amberstill Ranch @(63.1,49.9)'
+    de: 'Amberstill Ranch @(63.1,49.9)'
+    fr: 'Amberstill Ranch @(63.1,49.9)'
   - id: dm112
     k: A
     en: '**Never Saddle on Quality** and **Protecting the Herd** from Rudra Amberstill'
@@ -1466,10 +1466,10 @@ sections:
     fr: 'Vagash est un élite de niveau 11-12 et étourdit tous ceux qui sont proches avec Glacial Roar. Combats-le à côté des gardes du ranch ou avec un groupe. En solo en dessous du niveau 11, ignore-le.'
   - id: dm115
     k: G
-    en: Gol'Bolar Quarry
-    it: Gol'Bolar Quarry
-    de: 'Gol''Bolar Quarry'
-    fr: 'Gol''Bolar Quarry'
+    en: 'Gol''Bolar Quarry @(64.8,58.4)'
+    it: 'Gol''Bolar Quarry @(64.8,58.4)'
+    de: 'Gol''Bolar Quarry @(64.8,58.4)'
+    fr: 'Gol''Bolar Quarry @(64.8,58.4)'
   - id: dm116
     k: A
     en: '**Those Blasted Troggs!** from Foreman Stonebrow'
@@ -1537,10 +1537,10 @@ sections:
     fr: 'Ce sont des quêtes de niveau 13. Si les Dark Iron Spies sont trop durs au niveau 11, laisse-les pour le chapitre *Dun Morogh II · Hall of Thanes*. Les spies lâchent la Underground Map (niveau 15), qui lance la quête de donjon.'
   - id: dm126
     k: G
-    en: North Gate Outpost
-    it: North Gate Outpost
-    de: 'North Gate Outpost'
-    fr: 'North Gate Outpost'
+    en: 'North Gate Outpost @(83.9,39.2)'
+    it: 'North Gate Outpost @(83.9,39.2)'
+    de: 'North Gate Outpost @(83.9,39.2)'
+    fr: 'North Gate Outpost @(83.9,39.2)'
   - id: dm127
     k: A
     en: '**The Lost Pilot** from Pilot Hammerfoot'

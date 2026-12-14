@@ -1325,10 +1325,10 @@ sections:
   steps:
   - id: el204
     k: G
-    en: follow the road north from Westbrook to Stormwind's main gate
-    it: segui la strada verso nord da Westbrook fino alla porta principale di Stormwind
-    de: 'folge der Straße von Westbrook nach Norden zum Haupttor von Stormwind'
-    fr: 'suis la route vers le nord depuis Westbrook jusqu''à la porte principale de Stormwind'
+    en: 'follow the road north from Westbrook to Stormwind''s main gate @(73.6,91.1|Stormwind City)'
+    it: 'segui la strada verso nord da Westbrook fino alla porta principale di Stormwind @(73.6,91.1|Stormwind City)'
+    de: 'folge der Straße von Westbrook nach Norden zum Haupttor von Stormwind @(73.6,91.1|Stormwind City)'
+    fr: 'suis la route vers le nord depuis Westbrook jusqu''à la porte principale de Stormwind @(73.6,91.1|Stormwind City)'
   - id: el205
     k: D
     en: learn the Stormwind flight path from Dungar Longdrink, at the Gryphon Roost next to the Trade District @(71.0,72.5|Stormwind City)
@@ -1449,10 +1449,10 @@ sections:
   - id: el222
     k: G
     class: [warlock]
-    en: out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch
-    it: fuori da Stormwind e verso est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch
-    de: 'raus aus Stormwind und östlich die Straße an Goldshire vorbei zum Brackwell Pumpkin Patch'
-    fr: 'sors de Stormwind et va vers l''est par la route, après Goldshire, jusqu''au Brackwell Pumpkin Patch'
+    en: 'out of Stormwind and east along the road past Goldshire to the Brackwell Pumpkin Patch @(71.0,80.8)'
+    it: 'fuori da Stormwind e verso est lungo la strada oltre Goldshire fino al Brackwell Pumpkin Patch @(71.0,80.8)'
+    de: 'raus aus Stormwind und östlich die Straße an Goldshire vorbei zum Brackwell Pumpkin Patch @(71.0,80.8)'
+    fr: 'sors de Stormwind et va vers l''est par la route, après Goldshire, jusqu''au Brackwell Pumpkin Patch @(71.0,80.8)'
   - id: el223
     k: D
     class: [warlock]

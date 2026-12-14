@@ -39,10 +39,10 @@ sections:
   - id: yks005
     k: G
     loc: out
-    en: ride west to Da'grosh's camp, south-west of the stronghold
-    it: cavalca a ovest fino al campo di Da'grosh, a sud-ovest della fortezza
-    de: 'reite nach Westen zu Da''groshs Lager, südwestlich der Festung'
-    fr: 'va vers l''ouest jusqu''au camp de Da''grosh, au sud-ouest de la forteresse'
+    en: 'ride west to Da''grosh''s camp, south-west of the stronghold @(33.5,37.9)'
+    it: 'cavalca a ovest fino al campo di Da''grosh, a sud-ovest della fortezza @(33.5,37.9)'
+    de: 'reite nach Westen zu Da''groshs Lager, südwestlich der Festung @(33.5,37.9)'
+    fr: 'va vers l''ouest jusqu''au camp de Da''grosh, au sud-ouest de la forteresse @(33.5,37.9)'
   - id: yks006
     k: A
     loc: out
@@ -118,10 +118,10 @@ sections:
   - id: yks015
     k: G
     loc: out
-    en: ride east back to Rog'mar
-    it: torna a est verso Rog'mar
-    de: 'reite nach Osten zurück nach Rog''mar'
-    fr: 'retourne vers l''est jusqu''à Rog''mar'
+    en: 'ride east back to Rog''mar @(59.4,45.6)'
+    it: 'torna a est verso Rog''mar @(59.4,45.6)'
+    de: 'reite nach Osten zurück nach Rog''mar @(59.4,45.6)'
+    fr: 'retourne vers l''est jusqu''à Rog''mar @(59.4,45.6)'
   - id: yks016
     k: T
     loc: out

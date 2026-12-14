@@ -110,10 +110,10 @@ sections:
   - id: xtt008
     k: G
     loc: out
-    en: back to Darkshire and fly to Stormwind
-    it: torna a Darkshire e vola a Stormwind
-    de: 'zurück nach Darkshire und flieg nach Stormwind'
-    fr: 'retourne à Darkshire et vole jusqu''à Stormwind'
+    en: 'back to Darkshire @(77.5,44.3|Duskwood) and fly to Stormwind'
+    it: 'torna a Darkshire @(77.5,44.3|Duskwood) e vola a Stormwind'
+    de: 'zurück nach Darkshire @(77.5,44.3|Duskwood) und flieg nach Stormwind'
+    fr: 'retourne à Darkshire @(77.5,44.3|Duskwood) et vole jusqu''à Stormwind'
   - id: xtt009
     k: T
     loc: out
@@ -247,10 +247,10 @@ sections:
   - id: xtt027
     k: G
     loc: out
-    en: take the boat to the mainland and ride north to the Twin Colossals
-    it: prendi la barca per la terraferma e vai a nord fino ai Twin Colossals
-    de: 'nimm das Boot zum Festland und reite nördlich zu den Twin Colossals'
-    fr: 'prends le bateau jusqu''au continent et va vers le nord jusqu''aux Twin Colossals'
+    en: 'take the boat to the mainland and ride north to the Twin Colossals @(45.1,25.6|Feralas)'
+    it: 'prendi la barca per la terraferma e vai a nord fino ai Twin Colossals @(45.1,25.6|Feralas)'
+    de: 'nimm das Boot zum Festland und reite nördlich zu den Twin Colossals @(45.1,25.6|Feralas)'
+    fr: 'prends le bateau jusqu''au continent et va vers le nord jusqu''aux Twin Colossals @(45.1,25.6|Feralas)'
   - id: xtt028
     k: T
     loc: out

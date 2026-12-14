@@ -255,10 +255,10 @@ sections:
   steps:
   - id: ds040
     k: G
-    en: walk back northeast along the road to Nijel's Point
-    it: torna a piedi verso nord-est lungo la strada fino a Nijel's Point
-    de: 'geh zurück nach Nordosten die Straße entlang nach Nijel''s Point'
-    fr: 'retourne à pied vers le nord-est par la route jusqu''à Nijel''s Point'
+    en: 'walk back northeast along the road to Nijel''s Point @(66.2,9.6)'
+    it: 'torna a piedi verso nord-est lungo la strada fino a Nijel''s Point @(66.2,9.6)'
+    de: 'geh zurück nach Nordosten die Straße entlang nach Nijel''s Point @(66.2,9.6)'
+    fr: 'retourne à pied vers le nord-est par la route jusqu''à Nijel''s Point @(66.2,9.6)'
   - id: ds041
     k: T
     en: '**Reagents for Reclaimers Inc.** and **The Karnitol Shipwreck** to Kreldig Ungor'

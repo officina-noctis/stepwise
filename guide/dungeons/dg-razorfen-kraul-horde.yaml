@@ -47,10 +47,10 @@ sections:
   - id: yrk006
     k: G
     loc: out
-    en: ride south along the Southern Gold Road. Just before the Great Lift, go west along the brambles to the Razorfen Kraul entrance.
-    it: cavalca a sud lungo la Southern Gold Road. Poco prima del Great Lift, vai a ovest lungo i rovi fino all'ingresso di Razorfen Kraul.
-    de: 'reite südlich die Southern Gold Road entlang. Kurz vor dem Great Lift geh westlich an den Dornenranken entlang zum Eingang von Razorfen Kraul.'
-    fr: 'va vers le sud par la Southern Gold Road. Juste avant le Great Lift, va vers l''ouest le long des ronces jusqu''à l''entrée de Razorfen Kraul.'
+    en: 'ride south along the Southern Gold Road. Just before the Great Lift, go west along the brambles to the Razorfen Kraul entrance @(43.7,90.0).'
+    it: 'cavalca a sud lungo la Southern Gold Road. Poco prima del Great Lift, vai a ovest lungo i rovi fino all''ingresso di Razorfen Kraul @(43.7,90.0).'
+    de: 'reite südlich die Southern Gold Road entlang. Kurz vor dem Great Lift geh westlich an den Dornenranken entlang zum Eingang von Razorfen Kraul @(43.7,90.0).'
+    fr: 'va vers le sud par la Southern Gold Road. Juste avant le Great Lift, va vers l''ouest le long des ronces jusqu''à l''entrée de Razorfen Kraul @(43.7,90.0).'
 - title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: yrk007
@@ -115,10 +115,10 @@ sections:
   - id: yrk014
     k: G
     loc: out
-    en: back north along the Southern Gold Road to Ratchet
-    it: torna a nord lungo la Southern Gold Road fino a Ratchet
-    de: 'zurück nach Norden die Southern Gold Road entlang nach Ratchet'
-    fr: 'retourne vers le nord par la Southern Gold Road jusqu''à Ratchet'
+    en: 'back north along the Southern Gold Road to Ratchet @(62.4,37.6)'
+    it: 'torna a nord lungo la Southern Gold Road fino a Ratchet @(62.4,37.6)'
+    de: 'zurück nach Norden die Southern Gold Road entlang nach Ratchet @(62.4,37.6)'
+    fr: 'retourne vers le nord par la Southern Gold Road jusqu''à Ratchet @(62.4,37.6)'
   - id: yrk015
     k: T
     loc: out

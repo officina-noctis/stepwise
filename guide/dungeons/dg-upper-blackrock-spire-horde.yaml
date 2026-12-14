@@ -97,10 +97,10 @@ sections:
   - id: yub011
     k: G
     loc: out
-    en: 'take the zeppelin to the Undercity'
-    it: 'prendi lo zeppelin per Undercity'
-    de: 'nimm den Zeppelin zur Undercity'
-    fr: 'prends le zeppelin jusqu''à l''Undercity'
+    en: 'take the zeppelin to the Undercity @(50.8,13.5|Durotar)'
+    it: 'prendi lo zeppelin per Undercity @(50.8,13.5|Durotar)'
+    de: 'nimm den Zeppelin zur Undercity @(50.8,13.5|Durotar)'
+    fr: 'prends le zeppelin jusqu''à l''Undercity @(50.8,13.5|Durotar)'
   - id: yub012
     k: A
     loc: out
@@ -153,10 +153,10 @@ sections:
   - id: yub019
     k: G
     loc: out
-    en: 'west into Blackrock Mountain and up to Blackrock Spire'
-    it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire'
-    de: 'westlich in den Blackrock Mountain und hoch zur Blackrock Spire'
-    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Blackrock Spire'
+    en: 'west into Blackrock Mountain and up to Blackrock Spire @(29.0,28.9)'
+    it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire @(29.0,28.9)'
+    de: 'westlich in den Blackrock Mountain und hoch zur Blackrock Spire @(29.0,28.9)'
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Blackrock Spire @(29.0,28.9)'
   - id: yub020
     k: A
     loc: out

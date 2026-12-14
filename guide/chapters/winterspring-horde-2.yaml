@@ -71,10 +71,10 @@ sections:
     fr: '**Rescue From Jaedenar** : fais-la sortir de Shadow Hold et garde-la en vie jusqu''à ce qu''elle soit dehors. Nettoie d''abord le chemin du retour.'
   - id: wo010
     k: G
-    en: 'ride back south-east to the Emerald Sanctuary'
-    it: 'torna a sud-est all''Emerald Sanctuary'
-    de: 'reite zurück nach Südosten zum Emerald Sanctuary'
-    fr: 'retourne vers le sud-est jusqu''à l''Emerald Sanctuary'
+    en: 'ride back south-east to the Emerald Sanctuary @(51.2,82.1)'
+    it: 'torna a sud-est all''Emerald Sanctuary @(51.2,82.1)'
+    de: 'reite zurück nach Südosten zum Emerald Sanctuary @(51.2,82.1)'
+    fr: 'retourne vers le sud-est jusqu''à l''Emerald Sanctuary @(51.2,82.1)'
   - id: wo011
     k: T
     en: '**Dousing the Flames of Protection** to Greta Mosshoof @(51.2,82.1)'
@@ -118,10 +118,10 @@ sections:
     fr: '**The Remains of Trey Lightforge** auprès des Remains of Trey Lightforge'
   - id: wo017
     k: G
-    en: 'ride back south-east to the Emerald Sanctuary'
-    it: 'torna a sud-est all''Emerald Sanctuary'
-    de: 'reite zurück nach Südosten zum Emerald Sanctuary'
-    fr: 'retourne vers le sud-est jusqu''à l''Emerald Sanctuary'
+    en: 'ride back south-east to the Emerald Sanctuary @(51.4,82.0)'
+    it: 'torna a sud-est all''Emerald Sanctuary @(51.4,82.0)'
+    de: 'reite zurück nach Südosten zum Emerald Sanctuary @(51.4,82.0)'
+    fr: 'retourne vers le sud-est jusqu''à l''Emerald Sanctuary @(51.4,82.0)'
   - id: wo018
     k: T
     en: '**The Remains of Trey Lightforge** to Jessir Moonbow @(51.4,82.0)'
@@ -137,10 +137,10 @@ sections:
   steps:
   - id: wo019
     k: G
-    en: 'ride north up the road to Timbermaw Hold and through its tunnel to Winterspring'
-    it: 'sali la strada verso nord fino a Timbermaw Hold e attraversa il tunnel fino a Winterspring'
-    de: 'reite die Straße nach Norden zur Timbermaw Hold und durch den Tunnel nach Winterspring'
-    fr: 'va vers le nord par la route jusqu''à Timbermaw Hold et traverse son tunnel jusqu''à Winterspring'
+    en: 'ride north up the road to Timbermaw Hold and through its tunnel to Winterspring @(27.7,34.5|Winterspring)'
+    it: 'sali la strada verso nord fino a Timbermaw Hold e attraversa il tunnel fino a Winterspring @(27.7,34.5|Winterspring)'
+    de: 'reite die Straße nach Norden zur Timbermaw Hold und durch den Tunnel nach Winterspring @(27.7,34.5|Winterspring)'
+    fr: 'va vers le nord par la route jusqu''à Timbermaw Hold et traverse son tunnel jusqu''à Winterspring @(27.7,34.5|Winterspring)'
   - id: wo020
     k: T
     en: '**The New Springs** and **Mystery Goo** to Donova Snowden @(31.3,45.2|Winterspring)'
@@ -155,10 +155,10 @@ sections:
     fr: '**Toxic Horrors** auprès de Donova Snowden'
   - id: wo022
     k: G
-    en: 'back through the tunnel to Felwood and south past Talonbranch Glade'
-    it: 'torna attraverso il tunnel a Felwood e a sud oltre Talonbranch Glade'
-    de: 'zurück durch den Tunnel nach Felwood und südlich an Talonbranch Glade vorbei'
-    fr: 'retourne par le tunnel jusqu''à Felwood et va vers le sud en passant Talonbranch Glade'
+    en: 'back through the tunnel to Felwood and south past Talonbranch Glade @(62.5,24.2)'
+    it: 'torna attraverso il tunnel a Felwood e a sud oltre Talonbranch Glade @(62.5,24.2)'
+    de: 'zurück durch den Tunnel nach Felwood und südlich an Talonbranch Glade vorbei @(62.5,24.2)'
+    fr: 'retourne par le tunnel jusqu''à Felwood et va vers le sud en passant Talonbranch Glade @(62.5,24.2)'
   - id: wo023
     k: D
     en: '**Toxic Horrors**: 3 Toxic Horror Droplets from the Toxic Horrors (53) at the north-eastern tip of Irontree Woods @(50.6,22.4). Ancient Irontree Walkers (elite, 59) stand among them: look for one before each pull.'
@@ -167,10 +167,10 @@ sections:
     fr: '**Toxic Horrors** : 3 Toxic Horror Droplets sur les Toxic Horrors (53) à la pointe nord-est d''Irontree Woods @(50.6,22.4). Des Ancient Irontree Walkers (élite, 59) se tiennent parmi eux : repère-en un avant chaque pull.'
   - id: wo024
     k: G
-    en: 'back north through the tunnel to Donova'
-    it: 'torna a nord attraverso il tunnel fino a Donova'
-    de: 'zurück nördlich durch den Tunnel zu Donova'
-    fr: 'retourne vers le nord par le tunnel jusqu''à Donova'
+    en: 'back north through the tunnel to Donova @(31.3,45.2|Winterspring)'
+    it: 'torna a nord attraverso il tunnel fino a Donova @(31.3,45.2|Winterspring)'
+    de: 'zurück nördlich durch den Tunnel zu Donova @(31.3,45.2|Winterspring)'
+    fr: 'retourne vers le nord par le tunnel jusqu''à Donova @(31.3,45.2|Winterspring)'
   - id: wo025
     k: T
     en: '**Toxic Horrors** to Donova Snowden @(31.3,45.2|Winterspring)'

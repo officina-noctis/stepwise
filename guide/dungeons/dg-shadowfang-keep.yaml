@@ -18,10 +18,10 @@ sections:
   - id: ysf002
     k: G
     loc: out
-    en: out of the Undercity and south along the road into Silverpine Forest, to the Sepulcher
-    it: esci da Undercity e vai a sud lungo la strada fino a Silverpine Forest, al Sepulcher
-    de: 'aus der Undercity und südlich die Straße entlang in den Silverpine Forest, zum Sepulcher'
-    fr: 'sors de l''Undercity et va vers le sud par la route jusqu''à Silverpine Forest, au Sepulcher'
+    en: 'out of the Undercity and south along the road into Silverpine Forest, to the Sepulcher @(43.4,40.9)'
+    it: 'esci da Undercity e vai a sud lungo la strada fino a Silverpine Forest, al Sepulcher @(43.4,40.9)'
+    de: 'aus der Undercity und südlich die Straße entlang in den Silverpine Forest, zum Sepulcher @(43.4,40.9)'
+    fr: 'sors de l''Undercity et va vers le sud par la route jusqu''à Silverpine Forest, au Sepulcher @(43.4,40.9)'
   - id: ysf003
     k: A
     loc: out

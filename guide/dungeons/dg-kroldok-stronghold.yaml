@@ -146,10 +146,10 @@ sections:
   - id: xks019
     k: G
     loc: out
-    en: back east to Farholde Keep
-    it: torna a est a Farholde Keep
-    de: 'zurück nach Osten zur Farholde Keep'
-    fr: 'retourne vers l''est jusqu''à Farholde Keep'
+    en: 'back east to Farholde Keep @(66.7,81.1)'
+    it: 'torna a est a Farholde Keep @(66.7,81.1)'
+    de: 'zurück nach Osten zur Farholde Keep @(66.7,81.1)'
+    fr: 'retourne vers l''est jusqu''à Farholde Keep @(66.7,81.1)'
   - id: xks020
     k: T
     loc: out
@@ -248,10 +248,10 @@ sections:
   - id: xks033
     k: G
     loc: out
-    en: east to Farholde Keep
-    it: a est fino a Farholde Keep
-    de: 'nach Osten zur Farholde Keep'
-    fr: 'va vers l''est jusqu''à Farholde Keep'
+    en: 'east to Farholde Keep @(66.7,81.1)'
+    it: 'a est fino a Farholde Keep @(66.7,81.1)'
+    de: 'nach Osten zur Farholde Keep @(66.7,81.1)'
+    fr: 'va vers l''est jusqu''à Farholde Keep @(66.7,81.1)'
   - id: xks034
     k: T
     loc: out

@@ -121,10 +121,10 @@ sections:
     fr: 'Furen te propose ensuite Fire Hardened Mail : ignore-la pour l''instant. Elle est élite et ses matériaux viennent de Razorfen Kraul et de Kalimdor ; la chaîne sera examinée dans la révision après le niveau 30.'
   - id: w2013
     k: G
-    en: Old Town, east of the Dwarven District, to the SI:7 building
-    it: Old Town, a est del Dwarven District, fino all'edificio dello SI:7
-    de: 'Old Town, östlich des Dwarven District, zum SI:7-Gebäude'
-    fr: 'Old Town, à l''est du Dwarven District, jusqu''au bâtiment du SI:7'
+    en: 'Old Town, east of the Dwarven District, to the SI:7 building @(78.3,70.7|Stormwind City)'
+    it: 'Old Town, a est del Dwarven District, fino all''edificio dello SI:7 @(78.3,70.7|Stormwind City)'
+    de: 'Old Town, östlich des Dwarven District, zum SI:7-Gebäude @(78.3,70.7|Stormwind City)'
+    fr: 'Old Town, à l''est du Dwarven District, jusqu''au bâtiment du SI:7 @(78.3,70.7|Stormwind City)'
   - id: w2014
     k: T
     en: '**The Defias Brotherhood** to Master Mathias Shaw in SI:7'
@@ -527,10 +527,10 @@ sections:
   - id: w2064
     k: G
     class: [druid]
-    en: 'cast Teleport: Moonglade'
-    it: 'lancia Teleport: Moonglade'
-    de: 'wirke Teleport: Moonglade'
-    fr: 'lance Teleport: Moonglade'
+    en: 'cast Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    it: 'lancia Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    de: 'wirke Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    fr: 'lance Teleport: Moonglade @(56.2,30.6|Moonglade)'
   - id: w2065
     k: D
     class: [druid]

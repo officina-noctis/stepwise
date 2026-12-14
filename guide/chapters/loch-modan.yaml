@@ -14,10 +14,10 @@ sections:
   steps:
   - id: lm001
     k: G
-    en: from South Gate Pass, follow the road east to Thelsamar
-    it: da South Gate Pass segui la strada verso est fino a Thelsamar
-    de: 'folge von South Gate Pass der Straße nach Osten bis Thelsamar'
-    fr: 'depuis South Gate Pass, suis la route vers l''est jusqu''à Thelsamar'
+    en: 'from South Gate Pass, follow the road east to Thelsamar @(37.0,47.8)'
+    it: 'da South Gate Pass segui la strada verso est fino a Thelsamar @(37.0,47.8)'
+    de: 'folge von South Gate Pass der Straße nach Osten bis Thelsamar @(37.0,47.8)'
+    fr: 'depuis South Gate Pass, suis la route vers l''est jusqu''à Thelsamar @(37.0,47.8)'
   - id: lm002
     k: A
     race: [gnome, dwarf]
@@ -134,10 +134,10 @@ sections:
     fr: 'définis ta pierre de foyer auprès d''Innkeeper Hearthstove @(35.5,48.4)'
   - id: lm018
     k: G
-    en: the southern guard tower, west of Thelsamar
-    it: la torre di guardia a sud, a ovest di Thelsamar
-    de: 'der südliche Wachturm, westlich von Thelsamar'
-    fr: 'la tour de garde du sud, à l''ouest de Thelsamar'
+    en: 'the southern guard tower, west of Thelsamar @(23.2,73.7)'
+    it: 'la torre di guardia a sud, a ovest di Thelsamar @(23.2,73.7)'
+    de: 'der südliche Wachturm, westlich von Thelsamar @(23.2,73.7)'
+    fr: 'la tour de garde du sud, à l''ouest de Thelsamar @(23.2,73.7)'
   - id: lm019
     k: A
     en: '**The Trogg Threat** from Captain Rugelfuss, at the top of the tower @(23.2,73.7)'
@@ -688,10 +688,10 @@ sections:
     fr: '**Protecting the Shipment** à Prospector Ironband'
   - id: lm057
     k: G
-    en: the Farstrider Lodge, on the east shore
-    it: la Farstrider Lodge, sulla sponda est
-    de: 'die Farstrider Lodge, am Ostufer'
-    fr: 'le Farstrider Lodge, sur la rive est'
+    en: 'the Farstrider Lodge, on the east shore @(81.8,61.7)'
+    it: 'la Farstrider Lodge, sulla sponda est @(81.8,61.7)'
+    de: 'die Farstrider Lodge, am Ostufer @(81.8,61.7)'
+    fr: 'le Farstrider Lodge, sur la rive est @(81.8,61.7)'
   - id: lm058
     k: A
     en: '**Crocolisk Hunting** and **Twisting the Knife** from Marek Ironheart @(81.8,61.7). Twisting the Knife is new in Forever.'

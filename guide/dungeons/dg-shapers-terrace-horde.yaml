@@ -25,10 +25,10 @@ sections:
   - id: ysh003
     k: G
     loc: out
-    en: take the zeppelin to Orgrimmar and fly to Thunder Bluff
-    it: prendi lo zeppelin per Orgrimmar e vola a Thunder Bluff
-    de: 'nimm den Zeppelin nach Orgrimmar und flieg nach Thunder Bluff'
-    fr: 'prends le zeppelin jusqu''à Orgrimmar et vole jusqu''à Thunder Bluff'
+    en: 'take the zeppelin to Orgrimmar @(60.9,58.9|Tirisfal Glades) and fly to Thunder Bluff'
+    it: 'prendi lo zeppelin per Orgrimmar @(60.9,58.9|Tirisfal Glades) e vola a Thunder Bluff'
+    de: 'nimm den Zeppelin nach Orgrimmar @(60.9,58.9|Tirisfal Glades) und flieg nach Thunder Bluff'
+    fr: 'prends le zeppelin jusqu''à Orgrimmar @(60.9,58.9|Tirisfal Glades) et vole jusqu''à Thunder Bluff'
   - id: ysh004
     k: A
     loc: out
@@ -39,10 +39,10 @@ sections:
   - id: ysh005
     k: G
     loc: out
-    en: back to Thunder Bluff and fly to Marshal's Refuge, in Un'Goro Crater
-    it: torna a Thunder Bluff e vola a Marshal's Refuge, nell'Un'Goro Crater
-    de: 'zurück nach Thunder Bluff und flieg zum Marshal''s Refuge im Un''Goro Crater'
-    fr: 'retourne à Thunder Bluff et vole jusqu''à Marshal''s Refuge, à Un''Goro Crater'
+    en: 'back to Thunder Bluff @(47.0,49.8|Thunder Bluff) and fly to Marshal''s Refuge, in Un''Goro Crater'
+    it: 'torna a Thunder Bluff @(47.0,49.8|Thunder Bluff) e vola a Marshal''s Refuge, nell''Un''Goro Crater'
+    de: 'zurück nach Thunder Bluff @(47.0,49.8|Thunder Bluff) und flieg zum Marshal''s Refuge im Un''Goro Crater'
+    fr: 'retourne à Thunder Bluff @(47.0,49.8|Thunder Bluff) et vole jusqu''à Marshal''s Refuge, à Un''Goro Crater'
 - title: {en: 2 · Un'Goro Crater, it: 2 · Un'Goro Crater, de: '2 · Un''Goro Crater', fr: '2 · Un''Goro Crater'}
   steps:
   - id: ysh006

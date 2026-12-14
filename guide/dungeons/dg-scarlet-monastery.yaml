@@ -18,10 +18,10 @@ sections:
   - id: xsm002
     k: G
     loc: out
-    en: take the Deeprun Tram to Stormwind
-    it: prendi il Deeprun Tram per Stormwind
-    de: 'nimm die Deeprun Tram nach Stormwind'
-    fr: 'prends le Deeprun Tram jusqu''à Stormwind'
+    en: 'take the Deeprun Tram to Stormwind @(69.2,50.5|Ironforge)'
+    it: 'prendi il Deeprun Tram per Stormwind @(69.2,50.5|Ironforge)'
+    de: 'nimm die Deeprun Tram nach Stormwind @(69.2,50.5|Ironforge)'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind @(69.2,50.5|Ironforge)'
   - id: xsm003
     k: A
     loc: out
@@ -32,10 +32,10 @@ sections:
   - id: xsm004
     k: G
     loc: out
-    en: take the boat from Stormwind Harbor to Auberdine and fly to Nijel's Point
-    it: prendi la nave da Stormwind Harbor per Auberdine e vola a Nijel's Point
-    de: 'nimm das Schiff von Stormwind Harbor nach Auberdine und flieg nach Nijel''s Point'
-    fr: 'prends le bateau de Stormwind Harbor jusqu''à Auberdine et vole jusqu''à Nijel''s Point'
+    en: 'take the boat from Stormwind Harbor to Auberdine @(22.7,56.7|Stormwind City) and fly to Nijel''s Point'
+    it: 'prendi la nave da Stormwind Harbor per Auberdine @(22.7,56.7|Stormwind City) e vola a Nijel''s Point'
+    de: 'nimm das Schiff von Stormwind Harbor nach Auberdine @(22.7,56.7|Stormwind City) und flieg nach Nijel''s Point'
+    fr: 'prends le bateau de Stormwind Harbor jusqu''à Auberdine @(22.7,56.7|Stormwind City) et vole jusqu''à Nijel''s Point'
 - title: 2 · Desolace
   steps:
   - id: xsm005
@@ -99,10 +99,10 @@ sections:
   - id: xsm013
     k: G
     loc: out
-    en: ride north-west to Dalaran, on the shore of Lordamere Lake
-    it: vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake
-    de: 'reite nach Nordwesten nach Dalaran, am Ufer des Lordamere Lake'
-    fr: 'va vers le nord-ouest jusqu''à Dalaran, sur la rive de Lordamere Lake'
+    en: 'ride north-west to Dalaran, on the shore of Lordamere Lake @(69.8,47.5|Silverpine Forest)'
+    it: 'vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake @(69.8,47.5|Silverpine Forest)'
+    de: 'reite nach Nordwesten nach Dalaran, am Ufer des Lordamere Lake @(69.8,47.5|Silverpine Forest)'
+    fr: 'va vers le nord-ouest jusqu''à Dalaran, sur la rive de Lordamere Lake @(69.8,47.5|Silverpine Forest)'
   - id: xsm014
     k: A
     loc: out
@@ -113,10 +113,10 @@ sections:
   - id: xsm015
     k: G
     loc: out
-    en: north through Silverpine Forest into Tirisfal Glades, then east along the road to the Scarlet Monastery, in the north-east corner of Tirisfal
-    it: a nord attraverso Silverpine Forest fino a Tirisfal Glades, poi a est lungo la strada fino allo Scarlet Monastery, nell'angolo nord-est di Tirisfal
-    de: 'nördlich durch den Silverpine Forest in die Tirisfal Glades, dann östlich die Straße entlang zum Scarlet Monastery, in der Nordostecke von Tirisfal'
-    fr: 'va vers le nord par Silverpine Forest jusqu''à Tirisfal Glades, puis vers l''est par la route jusqu''au Scarlet Monastery, dans le coin nord-est de Tirisfal'
+    en: 'north through Silverpine Forest into Tirisfal Glades, then east along the road to the Scarlet Monastery, in the north-east corner of Tirisfal @(82.1,39.2)'
+    it: 'a nord attraverso Silverpine Forest fino a Tirisfal Glades, poi a est lungo la strada fino allo Scarlet Monastery, nell''angolo nord-est di Tirisfal @(82.1,39.2)'
+    de: 'nördlich durch den Silverpine Forest in die Tirisfal Glades, dann östlich die Straße entlang zum Scarlet Monastery, in der Nordostecke von Tirisfal @(82.1,39.2)'
+    fr: 'va vers le nord par Silverpine Forest jusqu''à Tirisfal Glades, puis vers l''est par la route jusqu''au Scarlet Monastery, dans le coin nord-est de Tirisfal @(82.1,39.2)'
 - title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xsm016

@@ -55,10 +55,10 @@ sections:
   - id: ymr007
     k: G
     loc: out
-    en: east along the southern road
-    it: a est lungo la strada del sud
-    de: 'östlich die südliche Straße entlang'
-    fr: 'va vers l''est par la route du sud'
+    en: 'east along the southern road @(50.4,86.6)'
+    it: 'a est lungo la strada del sud @(50.4,86.6)'
+    de: 'östlich die südliche Straße entlang @(50.4,86.6)'
+    fr: 'va vers l''est par la route du sud @(50.4,86.6)'
   - id: ymr008
     k: A
     loc: out
@@ -69,10 +69,10 @@ sections:
   - id: ymr009
     k: G
     loc: out
-    en: north to Kormek's Hut, near Thunder Axe Fortress
-    it: a nord fino a Kormek's Hut, vicino a Thunder Axe Fortress
-    de: 'nach Norden zu Kormek''s Hut, nahe der Thunder Axe Fortress'
-    fr: 'va vers le nord jusqu''à Kormek''s Hut, près de Thunder Axe Fortress'
+    en: 'north to Kormek''s Hut, near Thunder Axe Fortress @(62.2,39.6)'
+    it: 'a nord fino a Kormek''s Hut, vicino a Thunder Axe Fortress @(62.2,39.6)'
+    de: 'nach Norden zu Kormek''s Hut, nahe der Thunder Axe Fortress @(62.2,39.6)'
+    fr: 'va vers le nord jusqu''à Kormek''s Hut, près de Thunder Axe Fortress @(62.2,39.6)'
   - id: ymr010
     k: A
     loc: out
@@ -83,10 +83,10 @@ sections:
   - id: ymr011
     k: G
     loc: out
-    en: west to the Maraudon caves, in the canyon on the west side of Desolace
-    it: a ovest fino alle grotte di Maraudon, nel canyon sul lato ovest di Desolace
-    de: 'westlich zu den Maraudon-Höhlen, im Canyon auf der Westseite von Desolace'
-    fr: 'va vers l''ouest jusqu''aux grottes de Maraudon, dans le canyon à l''ouest de Desolace'
+    en: 'west to the Maraudon caves, in the canyon on the west side of Desolace @(31.9,63.8)'
+    it: 'a ovest fino alle grotte di Maraudon, nel canyon sul lato ovest di Desolace @(31.9,63.8)'
+    de: 'westlich zu den Maraudon-Höhlen, im Canyon auf der Westseite von Desolace @(31.9,63.8)'
+    fr: 'va vers l''ouest jusqu''aux grottes de Maraudon, dans le canyon à l''ouest de Desolace @(31.9,63.8)'
 - title: {en: 3 · Outside the portal, it: 3 · Fuori dal portale, de: '3 · Vor dem Portal', fr: '3 · Devant le portail'}
   steps:
   - id: ymr012

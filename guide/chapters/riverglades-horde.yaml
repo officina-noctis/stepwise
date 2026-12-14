@@ -103,10 +103,10 @@ sections:
     fr: 'vole jusqu''à Freewind Post avec Tal @(47.0,49.8|Thunder Bluff)'
   - id: rh009
     k: G
-    en: 'east from Freewind Post down into the Shimmering Flats, then south along the road into Tanaris, to Gadgetzan'
-    it: 'a est da Freewind Post giù nelle Shimmering Flats, poi a sud lungo la strada fino a Tanaris, a Gadgetzan'
-    de: 'östlich von Freewind Post hinunter in die Shimmering Flats, dann südlich die Straße nach Tanaris, nach Gadgetzan'
-    fr: 'va vers l''est depuis Freewind Post, descends dans les Shimmering Flats, puis vers le sud par la route dans Tanaris, jusqu''à Gadgetzan'
+    en: 'east from Freewind Post down into the Shimmering Flats, then south along the road into Tanaris, to Gadgetzan @(51.6,25.4|Tanaris)'
+    it: 'a est da Freewind Post giù nelle Shimmering Flats, poi a sud lungo la strada fino a Tanaris, a Gadgetzan @(51.6,25.4|Tanaris)'
+    de: 'östlich von Freewind Post hinunter in die Shimmering Flats, dann südlich die Straße nach Tanaris, nach Gadgetzan @(51.6,25.4|Tanaris)'
+    fr: 'va vers l''est depuis Freewind Post, descends dans les Shimmering Flats, puis vers le sud par la route dans Tanaris, jusqu''à Gadgetzan @(51.6,25.4|Tanaris)'
   - id: rh010
     k: D
     en: 'learn the Gadgetzan flight path from Bulkrek Ragefist @(51.6,25.4|Tanaris)'
@@ -250,10 +250,10 @@ sections:
     fr: '**A Message in Blood** et **Food for the Taking** : 12 Meadowsbrook Farmhands et 6 Feed Satchels à la ferme de Meadowsbrook, au sud le long de la rivière @(45.6,81.1)'
   - id: rh028
     k: G
-    en: 'back north to Rog''mar'
-    it: 'torna a nord a Rog''mar'
-    de: 'zurück nach Norden nach Rog''mar'
-    fr: 'retourne vers le nord jusqu''à Rog''mar'
+    en: 'back north to Rog''mar @(59.9,46.0)'
+    it: 'torna a nord a Rog''mar @(59.9,46.0)'
+    de: 'zurück nach Norden nach Rog''mar @(59.9,46.0)'
+    fr: 'retourne vers le nord jusqu''à Rog''mar @(59.9,46.0)'
 - title: {en: '5 · Rog''mar and the training grounds (41)', it: '5 · Rog''mar e il campo di addestramento (41)', de: '5 · Rog''mar und die Trainingsgelände (41)', fr: '5 · Rog''mar et le terrain d''entraînement (41)'}
   steps:
   - id: rh029

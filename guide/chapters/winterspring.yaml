@@ -98,10 +98,10 @@ sections:
     fr: '**Falling to Corruption** auprès de Donova Snowden'
   - id: ws015
     k: G
-    en: walk through Timbermaw Hold's tunnel, just north of Donova, to Felwood
-    it: attraversa il tunnel di Timbermaw Hold, appena a nord di Donova, fino a Felwood
-    de: 'geh durch den Tunnel von Timbermaw Hold, direkt nördlich von Donova, nach Felwood'
-    fr: 'traverse le tunnel de Timbermaw Hold, juste au nord de Donova, jusqu''à Felwood'
+    en: 'walk through Timbermaw Hold''s tunnel, just north of Donova, to Felwood @(60.2,5.8|Felwood)'
+    it: 'attraversa il tunnel di Timbermaw Hold, appena a nord di Donova, fino a Felwood @(60.2,5.8|Felwood)'
+    de: 'geh durch den Tunnel von Timbermaw Hold, direkt nördlich von Donova, nach Felwood @(60.2,5.8|Felwood)'
+    fr: 'traverse le tunnel de Timbermaw Hold, juste au nord de Donova, jusqu''à Felwood @(60.2,5.8|Felwood)'
   - id: ws016
     k: T
     en: '**Falling to Corruption** at the Deadwood Cauldron, at the top of Felpaw Village just west of the cave mouth @(60.2,5.8|Felwood)'
@@ -118,10 +118,10 @@ sections:
   steps:
   - id: ws018
     k: G
-    en: ride south to Talonbranch Glade and fly to Ratchet
-    it: vai a sud fino a Talonbranch Glade e vola a Ratchet
-    de: 'reite südlich zum Talonbranch Glade und flieg nach Ratchet'
-    fr: 'va vers le sud jusqu''à Talonbranch Glade et vole jusqu''à Ratchet'
+    en: 'ride south to Talonbranch Glade @(62.5,24.2|Felwood) and fly to Ratchet'
+    it: 'vai a sud fino a Talonbranch Glade @(62.5,24.2|Felwood) e vola a Ratchet'
+    de: 'reite südlich zum Talonbranch Glade @(62.5,24.2|Felwood) und flieg nach Ratchet'
+    fr: 'va vers le sud jusqu''à Talonbranch Glade @(62.5,24.2|Felwood) et vole jusqu''à Ratchet'
   - id: ws019
     k: A
     en: '**Volcanic Activity** from Liv Rizzlefix, inside @(62.5,38.7|The Barrens)'
@@ -499,10 +499,10 @@ sections:
   - id: ws093
     k: G
     class: [druid]
-    en: back north-west to Ringo on Fire Plume Ridge
-    it: torna a nord-ovest da Ringo su Fire Plume Ridge
-    de: 'zurück nach Nordwesten zu Ringo auf dem Fire Plume Ridge'
-    fr: 'retourne vers le nord-ouest jusqu''à Ringo sur Fire Plume Ridge'
+    en: 'back north-west to Ringo on Fire Plume Ridge @(51.9,49.9)'
+    it: 'torna a nord-ovest da Ringo su Fire Plume Ridge @(51.9,49.9)'
+    de: 'zurück nach Nordwesten zu Ringo auf dem Fire Plume Ridge @(51.9,49.9)'
+    fr: 'retourne vers le nord-ouest jusqu''à Ringo sur Fire Plume Ridge @(51.9,49.9)'
   - id: ws068
     k: T
     en: '**Lost!** to Ringo, on the south-east slope of Fire Plume Ridge @(51.9,49.9)'

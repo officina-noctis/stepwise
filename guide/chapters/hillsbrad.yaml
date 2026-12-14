@@ -9,10 +9,10 @@ sections:
   steps:
   - id: hb001
     k: G
-    en: take the Deeprun Tram from Ironforge to Stormwind
-    it: prendi il Deeprun Tram da Ironforge a Stormwind
-    de: 'nimm die Deeprun Tram von Ironforge nach Stormwind'
-    fr: 'prends le Deeprun Tram d''Ironforge à Stormwind'
+    en: 'take the Deeprun Tram from Ironforge to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram da Ironforge a Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram von Ironforge nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram d''Ironforge à Stormwind @(69.5,50.7|Ironforge)'
   - id: hb002
     k: A
     en: '**Power Overwhelming** from High Sorcerer Andromath in the Wizard''s Sanctum, for the City of Dalaran @(48.9,87.7|Stormwind City)'
@@ -113,10 +113,10 @@ sections:
     fr: 'vole de Lakeshire jusqu''à Menethil Harbor @(25.3,59.0|Redridge Mountains)'
   - id: hb008
     k: G
-    en: take the boat from Menethil Harbor to Southshore. It's new in Forever.
-    it: prendi la nave da Menethil Harbor a Southshore. È nuova di Forever.
-    de: 'nimm das Boot von Menethil Harbor nach Southshore. Es ist neu in Forever.'
-    fr: 'prends le bateau de Menethil Harbor à Southshore. Il est nouveau dans Forever.'
+    en: 'take the boat from Menethil Harbor to Southshore @(5.3,57.0|Wetlands). It''s new in Forever.'
+    it: 'prendi la nave da Menethil Harbor a Southshore @(5.3,57.0|Wetlands). È nuova di Forever.'
+    de: 'nimm das Boot von Menethil Harbor nach Southshore @(5.3,57.0|Wetlands). Es ist neu in Forever.'
+    fr: 'prends le bateau de Menethil Harbor à Southshore @(5.3,57.0|Wetlands). Il est nouveau dans Forever.'
 - title: 2 · Southshore (30)
   steps:
   - id: hb009
@@ -268,10 +268,10 @@ sections:
   steps:
   - id: hb031
     k: G
-    en: take the north road out of Southshore, turn east at the first fork and go north past the tower into Alterac Mountains
-    it: prendi la strada a nord di Southshore, al primo bivio gira a est e prosegui a nord oltre la torre fino alle Alterac Mountains
-    de: 'nimm die Nordstraße aus Southshore, biege an der ersten Gabelung nach Osten ab und geh nördlich am Turm vorbei in die Alterac Mountains'
-    fr: 'prends la route du nord hors de Southshore, tourne à l''est à la première fourche et va vers le nord, après la tour, jusqu''aux Alterac Mountains'
+    en: 'take the north road out of Southshore, turn east at the first fork and go north past the tower into Alterac Mountains @(64.0,38.0|Alterac Mountains)'
+    it: 'prendi la strada a nord di Southshore, al primo bivio gira a est e prosegui a nord oltre la torre fino alle Alterac Mountains @(64.0,38.0|Alterac Mountains)'
+    de: 'nimm die Nordstraße aus Southshore, biege an der ersten Gabelung nach Osten ab und geh nördlich am Turm vorbei in die Alterac Mountains @(64.0,38.0|Alterac Mountains)'
+    fr: 'prends la route du nord hors de Southshore, tourne à l''est à la première fourche et va vers le nord, après la tour, jusqu''aux Alterac Mountains @(64.0,38.0|Alterac Mountains)'
   - id: hb032
     k: D
     en: '**Costly Menace**: 8 Mountain Lions and 10 Hulking Mountain Lions on the plateaus of Gavin''s Naze and The Headland, along the southern edge of the zone @(64.0,38.0|Alterac Mountains)'
@@ -304,10 +304,10 @@ sections:
     fr: '**Heart of Disruption** et **Starving Arcane** auprès de l''Image of Archmage Modera, si tu comptes faire le donjon'
   - id: hb037
     k: G
-    en: with your group, go into the City of Dalaran through the sewers
-    it: con il tuo gruppo entra nella City of Dalaran dalle fogne
-    de: 'geh mit deiner Gruppe durch die Kanalisation in die City of Dalaran'
-    fr: 'avec ton groupe, entre dans la City of Dalaran par les égouts'
+    en: 'with your group, go into the City of Dalaran through the sewers @(68.6,45.1|Silverpine Forest)'
+    it: 'con il tuo gruppo entra nella City of Dalaran dalle fogne @(68.6,45.1|Silverpine Forest)'
+    de: 'geh mit deiner Gruppe durch die Kanalisation in die City of Dalaran @(68.6,45.1|Silverpine Forest)'
+    fr: 'avec ton groupe, entre dans la City of Dalaran par les égouts @(68.6,45.1|Silverpine Forest)'
   - id: hb038
     k: D
     en: '**Starving Arcane**: 8 Seeking Remnants, 8 Saturated Remnants and 8 Mana Echoes. One run often isn''t enough: finish what you can.'

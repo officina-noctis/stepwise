@@ -46,10 +46,10 @@ sections:
   - id: ysr006
     k: G
     loc: out
-    en: ride west along the northern road to Terrordale
-    it: a ovest lungo la strada del nord fino a Terrordale
-    de: 'reite westlich die nördliche Straße entlang nach Terrordale'
-    fr: 'va vers l''ouest par la route du nord jusqu''à Terrordale'
+    en: 'ride west along the northern road to Terrordale @(11.4,26.6)'
+    it: 'a ovest lungo la strada del nord fino a Terrordale @(11.4,26.6)'
+    de: 'reite westlich die nördliche Straße entlang nach Terrordale @(11.4,26.6)'
+    fr: 'va vers l''ouest par la route du nord jusqu''à Terrordale @(11.4,26.6)'
   - id: ysr007
     k: T
     loc: out
@@ -137,10 +137,10 @@ sections:
   - id: ysr018
     k: G
     loc: out
-    en: 'north to Stratholme, at the north edge of the Eastern Plaguelands: the main gate for the living side, the service gate around the back for the undead side'
-    it: 'a nord fino a Stratholme, al bordo nord delle Eastern Plaguelands: il cancello principale per il lato vivo, quello di servizio sul retro per il lato non morto'
-    de: 'nördlich nach Stratholme, am Nordrand der Eastern Plaguelands: das Haupttor für die Seite der Lebenden, das Dienstor hinten herum für die Seite der Untoten'
-    fr: 'va vers le nord jusqu''à Stratholme, au bord nord d''Eastern Plaguelands : la porte principale pour le côté des vivants, la porte de service à l''arrière pour le côté des morts-vivants'
+    en: 'north to Stratholme, at the north edge of the Eastern Plaguelands @(26.1,11.1): the main gate for the living side, the service gate around the back for the undead side'
+    it: 'a nord fino a Stratholme, al bordo nord delle Eastern Plaguelands @(26.1,11.1): il cancello principale per il lato vivo, quello di servizio sul retro per il lato non morto'
+    de: 'nördlich nach Stratholme, am Nordrand der Eastern Plaguelands @(26.1,11.1): das Haupttor für die Seite der Lebenden, das Dienstor hinten herum für die Seite der Untoten'
+    fr: 'va vers le nord jusqu''à Stratholme, au bord nord d''Eastern Plaguelands @(26.1,11.1) : la porte principale pour le côté des vivants, la porte de service à l''arrière pour le côté des morts-vivants'
 - title:
     en: 3 · Nathanos's chain, for Ramstein (with a group)
     it: 3 · La catena di Nathanos, per Ramstein (con un gruppo)
@@ -305,10 +305,10 @@ sections:
   - id: ysr040
     k: G
     loc: out
-    en: back north to Stratholme, round the back to the service gate
-    it: di nuovo a nord a Stratholme, sul retro fino al cancello di servizio
-    de: 'zurück nach Norden nach Stratholme, hinten herum zum Dienstor'
-    fr: 'retourne vers le nord jusqu''à Stratholme, en contournant par l''arrière jusqu''à la porte de service'
+    en: 'back north to Stratholme, round the back to the service gate @(43.0,18.0)'
+    it: 'di nuovo a nord a Stratholme, sul retro fino al cancello di servizio @(43.0,18.0)'
+    de: 'zurück nach Norden nach Stratholme, hinten herum zum Dienstor @(43.0,18.0)'
+    fr: 'retourne vers le nord jusqu''à Stratholme, en contournant par l''arrière jusqu''à la porte de service @(43.0,18.0)'
 - title: {en: 6 · Service gate (undead side), it: 6 · Cancello di servizio (lato non morto), de: '6 · Dienstor (Seite der Untoten)', fr: '6 · Porte de service (côté des morts-vivants)'}
   steps:
   - id: ysr027

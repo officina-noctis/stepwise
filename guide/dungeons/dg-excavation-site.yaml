@@ -236,10 +236,10 @@ sections:
   - id: xes032
     k: G
     loc: out
-    en: west along the road to Menethil Harbor
-    it: a ovest lungo la strada fino a Menethil Harbor
-    de: 'westlich die Straße entlang nach Menethil Harbor'
-    fr: 'va vers l''ouest par la route jusqu''à Menethil Harbor'
+    en: 'west along the road to Menethil Harbor @(8.6,55.7)'
+    it: 'a ovest lungo la strada fino a Menethil Harbor @(8.6,55.7)'
+    de: 'westlich die Straße entlang nach Menethil Harbor @(8.6,55.7)'
+    fr: 'va vers l''ouest par la route jusqu''à Menethil Harbor @(8.6,55.7)'
   - id: xes033
     k: T
     loc: out

@@ -18,10 +18,10 @@ sections:
   - id: ydc002
     k: G
     loc: out
-    en: take the zeppelin from Orgrimmar or the Undercity to Grom'gol Base Camp
-    it: prendi lo zeppelin da Orgrimmar o da Undercity fino a Grom'gol Base Camp
-    de: 'nimm den Zeppelin von Orgrimmar oder der Undercity zum Grom''gol Base Camp'
-    fr: 'prends le zeppelin d''Orgrimmar ou de l''Undercity jusqu''à Grom''gol Base Camp'
+    en: 'take the zeppelin from Orgrimmar or the Undercity to Grom''gol Base Camp @(31.5,29.4)'
+    it: 'prendi lo zeppelin da Orgrimmar o da Undercity fino a Grom''gol Base Camp @(31.5,29.4)'
+    de: 'nimm den Zeppelin von Orgrimmar oder der Undercity zum Grom''gol Base Camp @(31.5,29.4)'
+    fr: 'prends le zeppelin d''Orgrimmar ou de l''Undercity jusqu''à Grom''gol Base Camp @(31.5,29.4)'
 - title: {en: 2 · Grom'gol and the Vile Reef, it: 2 · Grom'gol e il Vile Reef, de: '2 · Grom''gol und das Vile Reef', fr: '2 · Grom''gol et le Vile Reef'}
   steps:
   - id: ydc003
@@ -62,10 +62,10 @@ sections:
   - id: ydc008
     k: G
     loc: out
-    en: west to the Vile Reef, off the coast
-    it: a ovest fino al Vile Reef, al largo della costa
-    de: 'nach Westen zum Vile Reef, vor der Küste'
-    fr: 'va vers l''ouest jusqu''au Vile Reef, au large de la côte'
+    en: 'west to the Vile Reef, off the coast @(20.3,26.8)'
+    it: 'a ovest fino al Vile Reef, al largo della costa @(20.3,26.8)'
+    de: 'nach Westen zum Vile Reef, vor der Küste @(20.3,26.8)'
+    fr: 'va vers l''ouest jusqu''au Vile Reef, au large de la côte @(20.3,26.8)'
   - id: ydc009
     k: D
     loc: out
@@ -83,10 +83,10 @@ sections:
   - id: ydc011
     k: G
     loc: out
-    en: back east to Grom'gol
-    it: torna a est verso Grom'gol
-    de: 'zurück nach Osten nach Grom''gol'
-    fr: 'retourne vers l''est jusqu''à Grom''gol'
+    en: 'back east to Grom''gol @(32.3,27.7)'
+    it: 'torna a est verso Grom''gol @(32.3,27.7)'
+    de: 'zurück nach Osten nach Grom''gol @(32.3,27.7)'
+    fr: 'retourne vers l''est jusqu''à Grom''gol @(32.3,27.7)'
   - id: ydc012
     k: T
     loc: out
@@ -171,10 +171,10 @@ sections:
   - id: ydc023
     k: G
     loc: out
-    en: back east to Grom'gol
-    it: torna a est verso Grom'gol
-    de: 'zurück nach Osten nach Grom''gol'
-    fr: 'retourne vers l''est jusqu''à Grom''gol'
+    en: 'back east to Grom''gol @(32.3,27.7)'
+    it: 'torna a est verso Grom''gol @(32.3,27.7)'
+    de: 'zurück nach Osten nach Grom''gol @(32.3,27.7)'
+    fr: 'retourne vers l''est jusqu''à Grom''gol @(32.3,27.7)'
   - id: ydc024
     k: T
     loc: out

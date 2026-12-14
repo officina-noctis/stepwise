@@ -110,10 +110,10 @@ sections:
   - id: ytt014
     k: G
     loc: out
-    en: back east to Revantusk Village and fly to Stonard
-    it: torna a est a Revantusk Village e vola a Stonard
-    de: 'zurück nach Osten nach Revantusk Village und flieg nach Stonard'
-    fr: 'retourne vers l''est jusqu''à Revantusk Village et vole jusqu''à Stonard'
+    en: 'back east to Revantusk Village @(81.7,81.8|The Hinterlands) and fly to Stonard'
+    it: 'torna a est a Revantusk Village @(81.7,81.8|The Hinterlands) e vola a Stonard'
+    de: 'zurück nach Osten nach Revantusk Village @(81.7,81.8|The Hinterlands) und flieg nach Stonard'
+    fr: 'retourne vers l''est jusqu''à Revantusk Village @(81.7,81.8|The Hinterlands) et vole jusqu''à Stonard'
   - id: ytt015
     k: T
     loc: out
@@ -131,10 +131,10 @@ sections:
   - id: ytt017
     k: G
     loc: out
-    en: east to the lake. The entrance is down in the sunken temple, in the lake in the east of the swamp.
-    it: a est fino al lago. L'ingresso è giù nel tempio sommerso, nel lago a est della palude.
-    de: 'nach Osten zum See. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes.'
-    fr: 'va vers l''est jusqu''au lac. L''entrée est en bas, dans le temple englouti, dans le lac à l''est du marais.'
+    en: 'east to the lake. The entrance is down in the sunken temple, in the lake in the east of the swamp @(70.2,52.3).'
+    it: 'a est fino al lago. L''ingresso è giù nel tempio sommerso, nel lago a est della palude @(70.2,52.3).'
+    de: 'nach Osten zum See. Der Eingang liegt unten im versunkenen Tempel, im See im Osten des Sumpfes @(70.2,52.3).'
+    fr: 'va vers l''est jusqu''au lac. L''entrée est en bas, dans le temple englouti, dans le lac à l''est du marais @(70.2,52.3).'
   - id: ytt018
     k: D
     loc: both

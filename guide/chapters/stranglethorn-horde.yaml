@@ -158,10 +158,10 @@ sections:
     fr: 'prends le zeppelin pour Orgrimmar à la tour de Grom''gol, puis descends à la tour de Durotar @(50.8,13.5|Durotar)'
   - id: sv019
     k: G
-    en: 'into Orgrimmar through the main gate'
-    it: 'entra a Orgrimmar dal cancello principale'
-    de: 'durch das Haupttor nach Orgrimmar'
-    fr: 'entre dans Orgrimmar par la porte principale'
+    en: 'into Orgrimmar through the main gate @(50.5,13.4|Durotar)'
+    it: 'entra a Orgrimmar dal cancello principale @(50.5,13.4|Durotar)'
+    de: 'durch das Haupttor nach Orgrimmar @(50.5,13.4|Durotar)'
+    fr: 'entre dans Orgrimmar par la porte principale @(50.5,13.4|Durotar)'
   - id: sv020
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]

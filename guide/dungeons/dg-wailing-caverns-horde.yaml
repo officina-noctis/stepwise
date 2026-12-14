@@ -67,10 +67,10 @@ sections:
   - id: ywc007
     k: G
     loc: out
-    en: west along the road to the Wailing Caverns, in the hills south-west of the Crossroads
-    it: a ovest lungo la strada fino alle Wailing Caverns, sulle colline a sud-ovest del Crossroads
-    de: 'westlich die Straße entlang zu den Wailing Caverns, in den Hügeln südwestlich der Crossroads'
-    fr: 'va vers l''ouest par la route jusqu''aux Wailing Caverns, dans les collines au sud-ouest du Crossroads'
+    en: 'west along the road to the Wailing Caverns, in the hills south-west of the Crossroads @(46.5,35.5)'
+    it: 'a ovest lungo la strada fino alle Wailing Caverns, sulle colline a sud-ovest del Crossroads @(46.5,35.5)'
+    de: 'westlich die Straße entlang zu den Wailing Caverns, in den Hügeln südwestlich der Crossroads @(46.5,35.5)'
+    fr: 'va vers l''ouest par la route jusqu''aux Wailing Caverns, dans les collines au sud-ouest du Crossroads @(46.5,35.5)'
   - id: ywc008
     k: A
     loc: out
@@ -141,10 +141,10 @@ sections:
   - id: ywc015
     k: G
     loc: out
-    en: back east to Ratchet
-    it: torna a est verso Ratchet
-    de: 'zurück nach Osten nach Ratchet'
-    fr: 'retourne vers l''est jusqu''à Ratchet'
+    en: 'back east to Ratchet @(62.4,37.6)'
+    it: 'torna a est verso Ratchet @(62.4,37.6)'
+    de: 'zurück nach Osten nach Ratchet @(62.4,37.6)'
+    fr: 'retourne vers l''est jusqu''à Ratchet @(62.4,37.6)'
   - id: ywc016
     k: T
     loc: out

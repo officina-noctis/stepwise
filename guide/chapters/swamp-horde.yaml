@@ -10,10 +10,10 @@ sections:
   steps:
   - id: ss001
     k: G
-    en: 'ride north out of Grom''gol on the jungle road into Duskwood, then east along the main road and through Deadwind Pass into the Swamp of Sorrows. Darkshire, on the way, is an Alliance town: go around it.'
-    it: 'cavalca a nord fuori da Grom''gol sulla strada della giungla fino a Duskwood, poi a est lungo la strada principale e attraverso Deadwind Pass fino a Swamp of Sorrows. Darkshire, lungo la strada, è una città dell''Alleanza: aggirala.'
-    de: 'reite nördlich aus Grom''gol auf der Dschungelstraße nach Duskwood, dann östlich die Hauptstraße entlang und durch Deadwind Pass in den Swamp of Sorrows. Darkshire auf dem Weg ist eine Allianz-Stadt: Geh drumherum.'
-    fr: 'va vers le nord depuis Grom''gol par la route de la jungle jusqu''à Duskwood, puis vers l''est par la route principale et par Deadwind Pass jusqu''au Swamp of Sorrows. Darkshire, sur le chemin, est une ville de l''Alliance : contourne-la.'
+    en: 'ride north out of Grom''gol on the jungle road into Duskwood, then east along the main road and through Deadwind Pass into the Swamp of Sorrows @(34.3,66.1). Darkshire, on the way, is an Alliance town: go around it.'
+    it: 'cavalca a nord fuori da Grom''gol sulla strada della giungla fino a Duskwood, poi a est lungo la strada principale e attraverso Deadwind Pass fino a Swamp of Sorrows @(34.3,66.1). Darkshire, lungo la strada, è una città dell''Alleanza: aggirala.'
+    de: 'reite nördlich aus Grom''gol auf der Dschungelstraße nach Duskwood, dann östlich die Hauptstraße entlang und durch Deadwind Pass in den Swamp of Sorrows @(34.3,66.1). Darkshire auf dem Weg ist eine Allianz-Stadt: Geh drumherum.'
+    fr: 'va vers le nord depuis Grom''gol par la route de la jungle jusqu''à Duskwood, puis vers l''est par la route principale et par Deadwind Pass jusqu''au Swamp of Sorrows @(34.3,66.1). Darkshire, sur le chemin, est une ville de l''Alliance : contourne-la.'
   - id: ss002
     k: A
     en: '**Fall From Grace** from the Fallen Hero of the Horde, beside the road south to the Blasted Lands @(34.3,66.1)'

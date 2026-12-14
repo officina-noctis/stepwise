@@ -97,10 +97,10 @@ sections:
   - id: xdc013
     k: G
     loc: out
-    en: ride north to Darkshire and fly to Southshore
-    it: torna a nord a Darkshire e vola a Southshore
-    de: 'reite nach Norden nach Darkshire und flieg nach Southshore'
-    fr: 'va vers le nord jusqu''à Darkshire et vole jusqu''à Southshore'
+    en: 'ride north to Darkshire @(77.5,44.3|Duskwood) and fly to Southshore'
+    it: 'torna a nord a Darkshire @(77.5,44.3|Duskwood) e vola a Southshore'
+    de: 'reite nach Norden nach Darkshire @(77.5,44.3|Duskwood) und flieg nach Southshore'
+    fr: 'va vers le nord jusqu''à Darkshire @(77.5,44.3|Duskwood) et vole jusqu''à Southshore'
   - id: xdc014
     k: T
     loc: out
@@ -120,10 +120,10 @@ sections:
   - id: xdc016
     k: G
     loc: out
-    en: ride north-west to Dalaran, on the shore of Lordamere Lake
-    it: vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake
-    de: 'reite nach Nordwesten nach Dalaran, am Ufer des Lordamere Lake'
-    fr: 'va vers le nord-ouest jusqu''à Dalaran, sur la rive de Lordamere Lake'
+    en: 'ride north-west to Dalaran, on the shore of Lordamere Lake @(15.4,74.1|Alterac Mountains)'
+    it: 'vai a nord-ovest fino a Dalaran, sulla riva del Lordamere Lake @(15.4,74.1|Alterac Mountains)'
+    de: 'reite nach Nordwesten nach Dalaran, am Ufer des Lordamere Lake @(15.4,74.1|Alterac Mountains)'
+    fr: 'va vers le nord-ouest jusqu''à Dalaran, sur la rive de Lordamere Lake @(15.4,74.1|Alterac Mountains)'
   - id: xdc017
     k: A
     loc: out
@@ -134,10 +134,10 @@ sections:
   - id: xdc018
     k: G
     loc: out
-    en: back to Southshore and fly to Booty Bay
-    it: torna a Southshore e vola a Booty Bay
-    de: 'zurück nach Southshore und flieg nach Booty Bay'
-    fr: 'retourne à Southshore et vole jusqu''à Booty Bay'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills) and fly to Booty Bay'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills) e vola a Booty Bay'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills) und flieg nach Booty Bay'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills) et vole jusqu''à Booty Bay'
 - title: 4 · Booty Bay
   steps:
   - id: xdc019
@@ -238,10 +238,10 @@ sections:
   - id: xdc032
     k: G
     loc: out
-    en: ride north-west to Dalaran
-    it: vai a nord-ovest fino a Dalaran
-    de: 'reite nach Nordwesten nach Dalaran'
-    fr: 'va vers le nord-ouest jusqu''à Dalaran'
+    en: 'ride north-west to Dalaran @(15.4,74.1|Alterac Mountains)'
+    it: 'vai a nord-ovest fino a Dalaran @(15.4,74.1|Alterac Mountains)'
+    de: 'reite nach Nordwesten nach Dalaran @(15.4,74.1|Alterac Mountains)'
+    fr: 'va vers le nord-ouest jusqu''à Dalaran @(15.4,74.1|Alterac Mountains)'
   - id: xdc033
     k: T
     loc: out

@@ -30,10 +30,10 @@ sections:
     fr: 'sors de l''Undercity jusqu''à la tour des zeppelins @(60.7,58.9|Tirisfal Glades), puis prends le zeppelin pour Orgrimmar'
   - id: bw003
     k: G
-    en: 'into Orgrimmar through the main gate'
-    it: 'entra a Orgrimmar dal cancello principale'
-    de: 'durch das Haupttor nach Orgrimmar'
-    fr: 'entre dans Orgrimmar par la porte principale'
+    en: 'into Orgrimmar through the main gate @(50.5,13.4|Durotar)'
+    it: 'entra a Orgrimmar dal cancello principale @(50.5,13.4|Durotar)'
+    de: 'durch das Haupttor nach Orgrimmar @(50.5,13.4|Durotar)'
+    fr: 'entre dans Orgrimmar par la porte principale @(50.5,13.4|Durotar)'
   - id: bw004
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]

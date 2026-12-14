@@ -175,10 +175,10 @@ sections:
   steps:
   - id: bg025
     k: G
-    en: 'ride back up to Thorium Point'
-    it: 'torna su a Thorium Point'
-    de: 'reite zurück hinauf nach Thorium Point'
-    fr: 'remonte jusqu''à Thorium Point'
+    en: 'ride back up to Thorium Point @(38.6,28.4|Searing Gorge)'
+    it: 'torna su a Thorium Point @(38.6,28.4|Searing Gorge)'
+    de: 'reite zurück hinauf nach Thorium Point @(38.6,28.4|Searing Gorge)'
+    fr: 'remonte jusqu''à Thorium Point @(38.6,28.4|Searing Gorge)'
   - id: bg026
     k: T
     en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** to Taskmaster Scrange @(39.0,27.5|Searing Gorge)'
@@ -320,10 +320,10 @@ sections:
     fr: '**Broodling Essence** : utilise le Draco-Incarcinatrix 900 sur un Black Broodling juste avant sa mort, puis loote l''essence qu''il laisse ; 8 en tout, sur les pentes à l''est de Flame Crest @(80.2,29.0) et plus à l''est @(89.2,32.3). Les Black Dragonspawn et Wyrmkin y sont élites, et Volchan (60) rôde dans les collines : prends les broodlings en bordure.'
   - id: bg046
     k: G
-    en: 'back west to Flame Crest'
-    it: 'torna a ovest a Flame Crest'
-    de: 'zurück nach Westen nach Flame Crest'
-    fr: 'retourne vers l''ouest jusqu''à Flame Crest'
+    en: 'back west to Flame Crest @(65.2,24.0)'
+    it: 'torna a ovest a Flame Crest @(65.2,24.0)'
+    de: 'zurück nach Westen nach Flame Crest @(65.2,24.0)'
+    fr: 'retourne vers l''ouest jusqu''à Flame Crest @(65.2,24.0)'
   - id: bg047
     k: T
     en: '**Broodling Essence** to Tinkee Steamboil @(65.2,24.0)'

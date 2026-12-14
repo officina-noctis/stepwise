@@ -25,10 +25,10 @@ sections:
   - id: xgn003
     k: G
     loc: out
-    en: take the Deeprun Tram to Ironforge and walk into Tinker Town
-    it: prendi il Deeprun Tram per Ironforge ed entra a Tinker Town
-    de: 'nimm die Deeprun Tram nach Ironforge und geh nach Tinker Town'
-    fr: 'prends le Deeprun Tram jusqu''à Ironforge et marche jusqu''à Tinker Town'
+    en: 'take the Deeprun Tram to Ironforge and walk into Tinker Town @(69.6,50.4|Ironforge)'
+    it: 'prendi il Deeprun Tram per Ironforge ed entra a Tinker Town @(69.6,50.4|Ironforge)'
+    de: 'nimm die Deeprun Tram nach Ironforge und geh nach Tinker Town @(69.6,50.4|Ironforge)'
+    fr: 'prends le Deeprun Tram jusqu''à Ironforge et marche jusqu''à Tinker Town @(69.6,50.4|Ironforge)'
   - id: xgn004
     k: T
     loc: out
@@ -74,10 +74,10 @@ sections:
   - id: xgn010
     k: G
     loc: out
-    en: ride out of Ironforge to Kharanos
-    it: esci da Ironforge fino a Kharanos
-    de: 'reite aus Ironforge nach Kharanos'
-    fr: 'sors d''Ironforge jusqu''à Kharanos'
+    en: 'ride out of Ironforge to Kharanos @(45.9,49.4)'
+    it: 'esci da Ironforge fino a Kharanos @(45.9,49.4)'
+    de: 'reite aus Ironforge nach Kharanos @(45.9,49.4)'
+    fr: 'sors d''Ironforge jusqu''à Kharanos @(45.9,49.4)'
 - title: {en: 2 · Kharanos and the Gnomeregan approach, it: 2 · Kharanos e l'avvicinamento a Gnomeregan, de: '2 · Kharanos und der Gnomeregan-Zugang', fr: '2 · Kharanos et l''approche de Gnomeregan'}
   steps:
   - id: xgn011
@@ -97,10 +97,10 @@ sections:
   - id: xgn013
     k: G
     loc: out
-    en: west along the road to the Gnomeregan approach, past the troggs at the airfield
-    it: a ovest lungo la strada fino all'avvicinamento a Gnomeregan, oltre i troggs dell'aeroporto
-    de: 'westlich die Straße entlang zum Gnomeregan-Zugang, vorbei an den Troggs am Flugplatz'
-    fr: 'va vers l''ouest par la route jusqu''à l''approche de Gnomeregan, en passant les troggs à l''aérodrome'
+    en: 'west along the road to the Gnomeregan approach, past the troggs at the airfield @(24.3,40.4)'
+    it: 'a ovest lungo la strada fino all''avvicinamento a Gnomeregan, oltre i troggs dell''aeroporto @(24.3,40.4)'
+    de: 'westlich die Straße entlang zum Gnomeregan-Zugang, vorbei an den Troggs am Flugplatz @(24.3,40.4)'
+    fr: 'va vers l''ouest par la route jusqu''à l''approche de Gnomeregan, en passant les troggs à l''aérodrome @(24.3,40.4)'
   - id: xgn014
     k: D
     loc: out
@@ -125,10 +125,10 @@ sections:
   - id: xgn017
     k: G
     loc: out
-    en: back east to Kharanos
-    it: torna a est verso Kharanos
-    de: 'zurück nach Osten nach Kharanos'
-    fr: 'retourne vers l''est jusqu''à Kharanos'
+    en: 'back east to Kharanos @(45.9,49.4)'
+    it: 'torna a est verso Kharanos @(45.9,49.4)'
+    de: 'zurück nach Osten nach Kharanos @(45.9,49.4)'
+    fr: 'retourne vers l''est jusqu''à Kharanos @(45.9,49.4)'
   - id: xgn018
     k: T
     loc: out
@@ -146,10 +146,10 @@ sections:
   - id: xgn020
     k: G
     loc: out
-    en: back west to the Gnomeregan portal
-    it: di nuovo a ovest fino al portale di Gnomeregan
-    de: 'zurück nach Westen zum Gnomeregan-Portal'
-    fr: 'retourne vers l''ouest jusqu''au portail de Gnomeregan'
+    en: 'back west to the Gnomeregan portal @(24.3,40.4)'
+    it: 'di nuovo a ovest fino al portale di Gnomeregan @(24.3,40.4)'
+    de: 'zurück nach Westen zum Gnomeregan-Portal @(24.3,40.4)'
+    fr: 'retourne vers l''ouest jusqu''au portail de Gnomeregan @(24.3,40.4)'
 - title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xgn021
@@ -227,10 +227,10 @@ sections:
   - id: xgn031
     k: G
     loc: out
-    en: 'straight back to Kharanos: the fallout timer is running'
-    it: 'dritto a Kharanos: il timer del fallout corre'
-    de: 'direkt zurück nach Kharanos: Der Timer für den Fallout läuft'
-    fr: 'retourne directement à Kharanos : le compte à rebours du fallout tourne'
+    en: 'straight back to Kharanos @(45.9,49.4): the fallout timer is running'
+    it: 'dritto a Kharanos @(45.9,49.4): il timer del fallout corre'
+    de: 'direkt zurück nach Kharanos @(45.9,49.4): Der Timer für den Fallout läuft'
+    fr: 'retourne directement à Kharanos @(45.9,49.4) : le compte à rebours du fallout tourne'
   - id: xgn032
     k: T
     loc: out
@@ -241,10 +241,10 @@ sections:
   - id: xgn033
     k: G
     loc: out
-    en: ride to Ironforge
-    it: vai a Ironforge
-    de: 'reite nach Ironforge'
-    fr: 'va jusqu''à Ironforge'
+    en: 'ride to Ironforge @(69.6,50.4|Ironforge)'
+    it: 'vai a Ironforge @(69.6,50.4|Ironforge)'
+    de: 'reite nach Ironforge @(69.6,50.4|Ironforge)'
+    fr: 'va jusqu''à Ironforge @(69.6,50.4|Ironforge)'
   - id: xgn034
     k: T
     loc: out

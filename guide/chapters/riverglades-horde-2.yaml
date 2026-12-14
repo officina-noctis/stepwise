@@ -16,10 +16,10 @@ sections:
     fr: '**WANTED: Ghostmaw** et **WANTED: Scoutmaster Vargas** sur les affiches de Rog''mar, avec ton groupe : les deux sont des élites (42) @(59.5,47.0)'
   - id: rj002
     k: G
-    en: 'north up the road to Bolder''ok, the ogre town that sides with the Horde'
-    it: 'a nord lungo la strada fino a Bolder''ok, la città degli ogre alleata dell''Orda'
-    de: 'nördlich die Straße hinauf nach Bolder''ok, der Ogerstadt, die zur Horde hält'
-    fr: 'va vers le nord par la route jusqu''à Bolder''ok, la ville des ogres alliée à la Horde'
+    en: 'north up the road to Bolder''ok, the ogre town that sides with the Horde @(64.5,14.7)'
+    it: 'a nord lungo la strada fino a Bolder''ok, la città degli ogre alleata dell''Orda @(64.5,14.7)'
+    de: 'nördlich die Straße hinauf nach Bolder''ok, der Ogerstadt, die zur Horde hält @(64.5,14.7)'
+    fr: 'va vers le nord par la route jusqu''à Bolder''ok, la ville des ogres alliée à la Horde @(64.5,14.7)'
   - id: rj003
     k: T
     en: '**Land of Giants** to Clugfist, on his hill in the middle of town @(64.5,14.7)'
@@ -802,10 +802,10 @@ sections:
     fr: '**A Token of Vengeance** à Da''grosh, au sud-ouest du donjon @(33.5,37.9)'
   - id: rj121
     k: G
-    en: 'ride east back to Rog''mar'
-    it: 'torna a est a Rog''mar'
-    de: 'reite östlich zurück nach Rog''mar'
-    fr: 'retourne vers l''est jusqu''à Rog''mar'
+    en: 'ride east back to Rog''mar @(59.4,45.6)'
+    it: 'torna a est a Rog''mar @(59.4,45.6)'
+    de: 'reite östlich zurück nach Rog''mar @(59.4,45.6)'
+    fr: 'retourne vers l''est jusqu''à Rog''mar @(59.4,45.6)'
   - id: rj122
     k: T
     en: '**Eye of Mugg** to Krom''rosh @(59.4,45.6)'
@@ -896,10 +896,10 @@ sections:
     fr: 'sors de l''Undercity jusqu''à la tour des zeppelins @(60.7,58.9|Tirisfal Glades), puis prends le zeppelin pour Orgrimmar'
   - id: rj134
     k: G
-    en: 'into Orgrimmar through the main gate'
-    it: 'entra a Orgrimmar dal cancello principale'
-    de: 'durch das Haupttor nach Orgrimmar hinein'
-    fr: 'entre dans Orgrimmar par la porte principale'
+    en: 'into Orgrimmar through the main gate @(50.5,13.4|Durotar)'
+    it: 'entra a Orgrimmar dal cancello principale @(50.5,13.4|Durotar)'
+    de: 'durch das Haupttor nach Orgrimmar hinein @(50.5,13.4|Durotar)'
+    fr: 'entre dans Orgrimmar par la porte principale @(50.5,13.4|Durotar)'
   - id: rj135
     k: TR
     class: [warrior, hunter, rogue, shaman, priest, mage, warlock]

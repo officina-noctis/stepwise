@@ -11,17 +11,17 @@ sections:
   - id: xrl001
     k: G
     loc: out
-    en: take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop
-    it: prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata
-    de: 'nimm das Schiff von Menethil Harbor Richtung Auberdine und steig in Southshore aus, dem ersten Halt'
-    fr: 'prends le bateau de Menethil Harbor vers Auberdine et descends à Southshore, la première escale'
+    en: 'take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop @(5.3,57.0|Wetlands)'
+    it: 'prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata @(5.3,57.0|Wetlands)'
+    de: 'nimm das Schiff von Menethil Harbor Richtung Auberdine und steig in Southshore aus, dem ersten Halt @(5.3,57.0|Wetlands)'
+    fr: 'prends le bateau de Menethil Harbor vers Auberdine et descends à Southshore, la première escale @(5.3,57.0|Wetlands)'
   - id: xrl002
     k: G
     loc: out
-    en: from Southshore, follow the road west into Silverpine Forest, then north into Tirisfal Glades, to the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.
-    it: da Southshore segui la strada verso ovest fino a Silverpine Forest, poi a nord fino a Tirisfal Glades, alla città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.
-    de: 'folge von Southshore der Straße nach Westen in den Silverpine Forest, dann nach Norden in die Tirisfal Glades, zur zerstörten Stadt über der Undercity. Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
-    fr: 'depuis Southshore, suis la route vers l''ouest jusqu''à Silverpine Forest, puis vers le nord jusqu''à Tirisfal Glades, à la cité en ruines au-dessus d''Undercity. Entre par la porte principale et, avant la salle du trône, monte l''escalier à gauche jusqu''au portail du donjon.'
+    en: 'from Southshore, follow the road west into Silverpine Forest, then north into Tirisfal Glades, to the ruined city above Undercity @(61.9,64.7). Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.'
+    it: 'da Southshore segui la strada verso ovest fino a Silverpine Forest, poi a nord fino a Tirisfal Glades, alla città in rovina sopra Undercity @(61.9,64.7). Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.'
+    de: 'folge von Southshore der Straße nach Westen in den Silverpine Forest, dann nach Norden in die Tirisfal Glades, zur zerstörten Stadt über der Undercity @(61.9,64.7). Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
+    fr: 'depuis Southshore, suis la route vers l''ouest jusqu''à Silverpine Forest, puis vers le nord jusqu''à Tirisfal Glades, à la cité en ruines au-dessus d''Undercity @(61.9,64.7). Entre par la porte principale et, avant la salle du trône, monte l''escalier à gauche jusqu''au portail du donjon.'
   - k: N
     en: 'Hearth to Stormwind or Ironforge before you leave, if you can: the turn-ins are all there and in Darkshire.'
     it: 'Se puoi, imposta la hearthstone a Stormwind o Ironforge prima di partire: le consegne sono tutte lì e a Darkshire.'

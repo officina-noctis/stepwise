@@ -9,10 +9,10 @@ sections:
   steps:
   - id: ht001
     k: G
-    en: from Thelsamar, take the road west through South Gate Pass back into Dun Morogh
-    it: da Thelsamar prendi la strada verso ovest per South Gate Pass e rientra in Dun Morogh
-    de: 'nimm von Thelsamar die Straße nach Westen durch South Gate Pass zurück nach Dun Morogh'
-    fr: 'depuis Thelsamar, prends la route vers l''ouest par South Gate Pass pour retourner à Dun Morogh'
+    en: 'from Thelsamar, take the road west through South Gate Pass back into Dun Morogh @(64.8,58.4)'
+    it: 'da Thelsamar prendi la strada verso ovest per South Gate Pass e rientra in Dun Morogh @(64.8,58.4)'
+    de: 'nimm von Thelsamar die Straße nach Westen durch South Gate Pass zurück nach Dun Morogh @(64.8,58.4)'
+    fr: 'depuis Thelsamar, prends la route vers l''ouest par South Gate Pass pour retourner à Dun Morogh @(64.8,58.4)'
   - id: ht002
     k: A
     en: '**Farsen''s Watch** and **Nip ''Em in the Bud** from Earthseer Farsen, on the hillside above Gol''Bolar Quarry, if you didn''t take them at 11 @(64.8,58.4)'
@@ -123,10 +123,10 @@ sections:
     fr: 'le deuxième **Rime''s Wrath** à Father Gavin, si tu ne l''as pas rendu au niveau 11 @(57.6,44.8)'
   - id: ht012
     k: G
-    en: Ironforge, along the road west and then north
-    it: Ironforge, seguendo la strada verso ovest e poi a nord
-    de: 'Ironforge, die Straße nach Westen und dann nach Norden'
-    fr: 'Ironforge, par la route vers l''ouest puis vers le nord'
+    en: 'Ironforge, along the road west and then north @(24.8,10.0|Ironforge)'
+    it: 'Ironforge, seguendo la strada verso ovest e poi a nord @(24.8,10.0|Ironforge)'
+    de: 'Ironforge, die Straße nach Westen und dann nach Norden @(24.8,10.0|Ironforge)'
+    fr: 'Ironforge, par la route vers l''ouest puis vers le nord @(24.8,10.0|Ironforge)'
 - title: {en: '2 · Ironforge: getting ready (16)', it: '2 · Ironforge: preparazione (16)', de: '2 · Ironforge: Vorbereitung (16)', fr: '2 · Ironforge : préparatifs (16)'}
   steps:
   - id: ht013
@@ -390,7 +390,7 @@ sections:
     fr: '**The Restless Dead** à Afadra Dunwall. Choisis la récompense avec Intelligence ou Esprit si tu es Prêtre, Force ou Endurance si tu es Guerrier.'
   - id: ht031
     k: G
-    en: Tinker Town, where *Westfall I* starts with the Deeprun Tram to Stormwind
-    it: Tinker Town, dove inizia *Westfall I* con il Deeprun Tram per Stormwind
-    de: 'Tinker Town, wo *Westfall I* mit der Deeprun Tram nach Stormwind beginnt'
-    fr: 'Tinker Town, où *Westfall I* commence avec le Deeprun Tram jusqu''à Stormwind'
+    en: 'Tinker Town, where *Westfall I* starts with the Deeprun Tram to Stormwind @(69.2,50.5|Ironforge)'
+    it: 'Tinker Town, dove inizia *Westfall I* con il Deeprun Tram per Stormwind @(69.2,50.5|Ironforge)'
+    de: 'Tinker Town, wo *Westfall I* mit der Deeprun Tram nach Stormwind beginnt @(69.2,50.5|Ironforge)'
+    fr: 'Tinker Town, où *Westfall I* commence avec le Deeprun Tram jusqu''à Stormwind @(69.2,50.5|Ironforge)'

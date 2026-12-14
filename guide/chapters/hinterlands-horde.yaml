@@ -211,10 +211,10 @@ sections:
     fr: '**Stalking the Stalkers** : 10 Silvermane Stalkers, les loups un peu plus à l''est @(66.8,53.5) ; les Howlers sont à l''ouest'
   - id: hv030
     k: G
-    en: 'back west to Quel''Danil Lodge'
-    it: 'torna a ovest a Quel''Danil Lodge'
-    de: 'zurück nach Westen zur Quel''Danil Lodge'
-    fr: 'retourne vers l''ouest jusqu''à Quel''Danil Lodge'
+    en: 'back west to Quel''Danil Lodge @(26.7,48.6)'
+    it: 'torna a ovest a Quel''Danil Lodge @(26.7,48.6)'
+    de: 'zurück nach Westen zur Quel''Danil Lodge @(26.7,48.6)'
+    fr: 'retourne vers l''ouest jusqu''à Quel''Danil Lodge @(26.7,48.6)'
   - id: hv031
     k: T
     en: '**A Sticky Situation** to Gilveradin Sunchaser @(26.7,48.6)'
@@ -273,10 +273,10 @@ sections:
     fr: '**Rin''ji''s Secret** au même endroit. Garde-la : Oran Snakewrithe est à l''Undercity.'
   - id: hv040
     k: G
-    en: 'south along the coast to Revantusk Village'
-    it: 'a sud lungo la costa fino a Revantusk Village'
-    de: 'südlich die Küste entlang nach Revantusk Village'
-    fr: 'va vers le sud le long de la côte jusqu''à Revantusk Village'
+    en: 'south along the coast to Revantusk Village @(78.1,81.4)'
+    it: 'a sud lungo la costa fino a Revantusk Village @(78.1,81.4)'
+    de: 'südlich die Küste entlang nach Revantusk Village @(78.1,81.4)'
+    fr: 'va vers le sud le long de la côte jusqu''à Revantusk Village @(78.1,81.4)'
 - title: {en: 7 · Revantusk turn-ins (49), it: 7 · Consegne a Revantusk (49), de: '7 · Abgaben in Revantusk (49)', fr: '7 · Remises de quêtes à Revantusk (49)'}
   steps:
   - id: hv041

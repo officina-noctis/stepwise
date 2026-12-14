@@ -188,10 +188,10 @@ sections:
   - id: wt060
     k: G
     class: [shaman]
-    en: back north to the chapter, at Howin Kindfeather
-    it: torna a nord nel capitolo, da Howin Kindfeather
-    de: 'zurück nach Norden zum Kapitel, bei Howin Kindfeather'
-    fr: 'retourne vers le nord jusqu''au chapitre, chez Howin Kindfeather'
+    en: 'back north to the chapter, at Howin Kindfeather @(49.4,42.1)'
+    it: 'torna a nord nel capitolo, da Howin Kindfeather @(49.4,42.1)'
+    de: 'zurück nach Norden zum Kapitel, bei Howin Kindfeather @(49.4,42.1)'
+    fr: 'retourne vers le nord jusqu''au chapitre, chez Howin Kindfeather @(49.4,42.1)'
 - title: {en: 4 · Green Belt and Raptor Ridge (29), it: 4 · Green Belt e Raptor Ridge (29), de: '4 · Green Belt und Raptor Ridge (29)', fr: '4 · Green Belt et Raptor Ridge (29)'}
   steps:
   - id: wt023
@@ -263,10 +263,10 @@ sections:
   steps:
   - id: wt034
     k: G
-    en: 'with your group, follow the path up to the Excavation Site entrance. A Highland Lurker (29, elite) stands just outside: pull it with the group.'
-    it: 'con il tuo gruppo, segui il sentiero fino all''ingresso dell''Excavation Site. Appena fuori c''è un Highland Lurker (29, elite): pullalo con il gruppo.'
-    de: 'folge mit deiner Gruppe dem Pfad hinauf zum Eingang der Excavation Site. Ein Highland Lurker (29, Elite) steht direkt davor: Zieh ihn mit der Gruppe.'
-    fr: 'avec ton groupe, suis le chemin jusqu''à l''entrée de l''Excavation Site. Un Highland Lurker (29, élite) se tient juste devant : pull-le avec le groupe.'
+    en: 'with your group, follow the path up to the Excavation Site entrance @(48.2,56.5). A Highland Lurker (29, elite) stands just outside: pull it with the group.'
+    it: 'con il tuo gruppo, segui il sentiero fino all''ingresso dell''Excavation Site @(48.2,56.5). Appena fuori c''è un Highland Lurker (29, elite): pullalo con il gruppo.'
+    de: 'folge mit deiner Gruppe dem Pfad hinauf zum Eingang der Excavation Site @(48.2,56.5). Ein Highland Lurker (29, Elite) steht direkt davor: Zieh ihn mit der Gruppe.'
+    fr: 'avec ton groupe, suis le chemin jusqu''à l''entrée de l''Excavation Site @(48.2,56.5). Un Highland Lurker (29, élite) se tient juste devant : pull-le avec le groupe.'
   - id: wt035
     k: D
     en: '**Highland Hides**: 4 Thicket Raptor Hides from the Thicket raptors in Stalker''s Thicket, around Shadetooth'
@@ -384,10 +384,10 @@ sections:
   - id: wt061
     k: G
     class: [shaman]
-    en: take the boat from Menethil Harbor to Auberdine, then follow the road south through Darkshore into Ashenvale and east to Astranaar
-    it: prendi la nave da Menethil Harbor per Auberdine, poi segui la strada a sud attraverso Darkshore fino ad Ashenvale e a est fino ad Astranaar
-    de: 'nimm das Boot von Menethil Harbor nach Auberdine, dann folge der Straße südlich durch Darkshore nach Ashenvale und östlich nach Astranaar'
-    fr: 'prends le bateau de Menethil Harbor à Auberdine, puis suis la route vers le sud à travers Darkshore jusqu''à Ashenvale et vers l''est jusqu''à Astranaar'
+    en: 'take the boat from Menethil Harbor to Auberdine @(5.3,57.0), then follow the road south through Darkshore into Ashenvale and east to Astranaar'
+    it: 'prendi la nave da Menethil Harbor per Auberdine @(5.3,57.0), poi segui la strada a sud attraverso Darkshore fino ad Ashenvale e a est fino ad Astranaar'
+    de: 'nimm das Boot von Menethil Harbor nach Auberdine @(5.3,57.0), dann folge der Straße südlich durch Darkshore nach Ashenvale und östlich nach Astranaar'
+    fr: 'prends le bateau de Menethil Harbor à Auberdine @(5.3,57.0), puis suis la route vers le sud à travers Darkshore jusqu''à Ashenvale et vers l''est jusqu''à Astranaar'
   - id: wt062
     k: D
     class: [shaman]

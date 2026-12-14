@@ -381,10 +381,10 @@ sections:
     fr: '**Raleigh and the Undercity** auprès de Magistrate Sevren'
   - id: sp054
     k: G
-    en: 'south to the Ruins of Lordaeron and down the lift into the Undercity'
-    it: 'a sud fino alle Ruins of Lordaeron e giù con l''ascensore fino a Undercity'
-    de: 'südlich zu den Ruins of Lordaeron und mit dem Aufzug hinunter in die Undercity'
-    fr: 'va vers le sud jusqu''aux Ruins of Lordaeron et descends par l''ascenseur jusque dans l''Undercity'
+    en: 'south to the Ruins of Lordaeron and down the lift into the Undercity @(61.9,64.7|Tirisfal Glades)'
+    it: 'a sud fino alle Ruins of Lordaeron e giù con l''ascensore fino a Undercity @(61.9,64.7|Tirisfal Glades)'
+    de: 'südlich zu den Ruins of Lordaeron und mit dem Aufzug hinunter in die Undercity @(61.9,64.7|Tirisfal Glades)'
+    fr: 'va vers le sud jusqu''aux Ruins of Lordaeron et descends par l''ascenseur jusque dans l''Undercity @(61.9,64.7|Tirisfal Glades)'
   - id: sp055
     k: T
     race: [undead]
@@ -558,10 +558,10 @@ sections:
     fr: 'Des Conjurors et Warders de niveau 16 à 18 tiennent l''extrémité est d''Ambermill : reste du côté ouest.'
   - id: sp078
     k: G
-    en: 'back north along the road to the Sepulcher'
-    it: 'torna a nord lungo la strada fino al Sepulcher'
-    de: 'zurück nach Norden die Straße entlang zum Sepulcher'
-    fr: 'retourne vers le nord par la route jusqu''au Sepulcher'
+    en: 'back north along the road to the Sepulcher @(44.2,39.8)'
+    it: 'torna a nord lungo la strada fino al Sepulcher @(44.2,39.8)'
+    de: 'zurück nach Norden die Straße entlang zum Sepulcher @(44.2,39.8)'
+    fr: 'retourne vers le nord par la route jusqu''au Sepulcher @(44.2,39.8)'
   - id: sp079
     k: T
     en: '**Arugal''s Folly** to Dalar Dawnweaver @(44.2,39.8)'

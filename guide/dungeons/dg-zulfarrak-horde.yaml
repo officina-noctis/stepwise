@@ -25,10 +25,10 @@ sections:
   - id: yzf003
     k: G
     loc: out
-    en: 'for Gahz''rilla, someone in your group needs the Mallet of Zul''Farrak. If nobody has it, fly to Revantusk Village in the Hinterlands with your group'
-    it: 'per Gahz''rilla, a qualcuno del gruppo serve il Mallet of Zul''Farrak. Se nessuno ce l''ha, vola a Revantusk Village nelle Hinterlands con il gruppo'
-    de: 'für Gahz''rilla braucht jemand in deiner Gruppe den Mallet of Zul''Farrak. Wenn ihn niemand hat, flieg mit deiner Gruppe nach Revantusk Village in den Hinterlands'
-    fr: 'pour Gahz''rilla, quelqu''un de ton groupe a besoin du Mallet of Zul''Farrak. Si personne ne l''a, vole avec ton groupe jusqu''à Revantusk Village dans les Hinterlands'
+    en: 'for Gahz''rilla, someone in your group needs the Mallet of Zul''Farrak. If nobody has it, fly to Revantusk Village in the Hinterlands with your group @(81.7,81.8|The Hinterlands)'
+    it: 'per Gahz''rilla, a qualcuno del gruppo serve il Mallet of Zul''Farrak. Se nessuno ce l''ha, vola a Revantusk Village nelle Hinterlands con il gruppo @(81.7,81.8|The Hinterlands)'
+    de: 'für Gahz''rilla braucht jemand in deiner Gruppe den Mallet of Zul''Farrak. Wenn ihn niemand hat, flieg mit deiner Gruppe nach Revantusk Village in den Hinterlands @(81.7,81.8|The Hinterlands)'
+    fr: 'pour Gahz''rilla, quelqu''un de ton groupe a besoin du Mallet of Zul''Farrak. Si personne ne l''a, vole avec ton groupe jusqu''à Revantusk Village dans les Hinterlands @(81.7,81.8|The Hinterlands)'
   - id: yzf004
     k: D
     loc: out
@@ -76,10 +76,10 @@ sections:
   - id: yzf010
     k: G
     loc: out
-    en: back to Brackenwall Village and fly to Gadgetzan
-    it: torna a Brackenwall Village e vola a Gadgetzan
-    de: 'zurück nach Brackenwall Village und flieg nach Gadgetzan'
-    fr: 'retourne à Brackenwall Village et vole jusqu''à Gadgetzan'
+    en: 'back to Brackenwall Village @(35.6,31.9|Dustwallow Marsh) and fly to Gadgetzan'
+    it: 'torna a Brackenwall Village @(35.6,31.9|Dustwallow Marsh) e vola a Gadgetzan'
+    de: 'zurück nach Brackenwall Village @(35.6,31.9|Dustwallow Marsh) und flieg nach Gadgetzan'
+    fr: 'retourne à Brackenwall Village @(35.6,31.9|Dustwallow Marsh) et vole jusqu''à Gadgetzan'
   - id: yzf011
     k: A
     loc: out
@@ -104,10 +104,10 @@ sections:
   - id: yzf014
     k: G
     loc: out
-    en: ride east to Steamwheedle Port
-    it: vai a est fino a Steamwheedle Port
-    de: 'reite östlich nach Steamwheedle Port'
-    fr: 'va vers l''est jusqu''à Steamwheedle Port'
+    en: 'ride east to Steamwheedle Port @(67.0,22.4)'
+    it: 'vai a est fino a Steamwheedle Port @(67.0,22.4)'
+    de: 'reite östlich nach Steamwheedle Port @(67.0,22.4)'
+    fr: 'va vers l''est jusqu''à Steamwheedle Port @(67.0,22.4)'
   - id: yzf015
     k: A
     loc: out
@@ -155,10 +155,10 @@ sections:
   - id: yzf021
     k: G
     loc: out
-    en: north from Gadgetzan into Thousand Needles, to the Shimmering Flats
-    it: a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats
-    de: 'nördlich von Gadgetzan nach Thousand Needles, zu den Shimmering Flats'
-    fr: 'va vers le nord depuis Gadgetzan jusqu''à Thousand Needles, aux Shimmering Flats'
+    en: 'north from Gadgetzan into Thousand Needles, to the Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    it: 'a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    de: 'nördlich von Gadgetzan nach Thousand Needles, zu den Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    fr: 'va vers le nord depuis Gadgetzan jusqu''à Thousand Needles, aux Shimmering Flats @(78.1,77.1|Thousand Needles)'
   - id: yzf022
     k: A
     loc: out

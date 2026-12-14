@@ -111,10 +111,10 @@ sections:
   - id: xub013
     k: G
     loc: out
-    en: 'west along the road to Flame Crest'
-    it: 'a ovest lungo la strada fino a Flame Crest'
-    de: 'westlich die Straße entlang nach Flame Crest'
-    fr: 'va vers l''ouest par la route jusqu''à Flame Crest'
+    en: 'west along the road to Flame Crest @(65.9,21.9)'
+    it: 'a ovest lungo la strada fino a Flame Crest @(65.9,21.9)'
+    de: 'westlich die Straße entlang nach Flame Crest @(65.9,21.9)'
+    fr: 'va vers l''ouest par la route jusqu''à Flame Crest @(65.9,21.9)'
   - id: xub014
     k: T
     loc: out
@@ -132,10 +132,10 @@ sections:
   - id: xub016
     k: G
     loc: out
-    en: 'west into Blackrock Mountain and up to Blackrock Spire'
-    it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire'
-    de: 'westlich in den Blackrock Mountain und hoch nach Blackrock Spire'
-    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Blackrock Spire'
+    en: 'west into Blackrock Mountain and up to Blackrock Spire @(32.8,30.4)'
+    it: 'a ovest in Blackrock Mountain e su fino a Blackrock Spire @(32.8,30.4)'
+    de: 'westlich in den Blackrock Mountain und hoch nach Blackrock Spire @(32.8,30.4)'
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Blackrock Spire @(32.8,30.4)'
   - id: xub017
     k: A
     loc: out

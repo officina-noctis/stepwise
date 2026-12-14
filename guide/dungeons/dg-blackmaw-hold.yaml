@@ -34,10 +34,10 @@ sections:
   - id: xbh004
     k: G
     loc: out
-    en: east along the road
-    it: a est lungo la strada
-    de: 'östlich die Straße entlang'
-    fr: 'va vers l''est par la route'
+    en: 'east along the road @(42.4,42.6)'
+    it: 'a est lungo la strada @(42.4,42.6)'
+    de: 'östlich die Straße entlang @(42.4,42.6)'
+    fr: 'va vers l''est par la route @(42.4,42.6)'
   - id: xbh005
     k: A
     loc: out
@@ -183,10 +183,10 @@ sections:
   - id: xbh025
     k: G
     loc: out
-    en: back to Talonbranch Glade and fly to Rut'theran Village, then the portal up to Darnassus
-    it: torna a Talonbranch Glade e vola a Rut'theran Village, poi il portale per Darnassus
-    de: 'zurück nach Talonbranch Glade und flieg nach Rut''theran Village, dann das Portal hoch nach Darnassus'
-    fr: 'retourne à Talonbranch Glade et vole jusqu''à Rut''theran Village, puis prends le portail jusqu''à Darnassus'
+    en: 'back to Talonbranch Glade @(62.5,24.2|Felwood) and fly to Rut''theran Village, then the portal up to Darnassus'
+    it: 'torna a Talonbranch Glade @(62.5,24.2|Felwood) e vola a Rut''theran Village, poi il portale per Darnassus'
+    de: 'zurück nach Talonbranch Glade @(62.5,24.2|Felwood) und flieg nach Rut''theran Village, dann das Portal hoch nach Darnassus'
+    fr: 'retourne à Talonbranch Glade @(62.5,24.2|Felwood) et vole jusqu''à Rut''theran Village, puis prends le portail jusqu''à Darnassus'
   - id: xbh026
     k: T
     loc: out
@@ -204,10 +204,10 @@ sections:
   - id: xbh028
     k: G
     loc: out
-    en: back to Rut'theran and fly to Talrendis Point
-    it: torna a Rut'theran e vola a Talrendis Point
-    de: 'zurück nach Rut''theran und flieg nach Talrendis Point'
-    fr: 'retourne à Rut''theran et vole jusqu''à Talrendis Point'
+    en: 'back to Rut''theran @(29.1,41.2|Darnassus) and fly to Talrendis Point'
+    it: 'torna a Rut''theran @(29.1,41.2|Darnassus) e vola a Talrendis Point'
+    de: 'zurück nach Rut''theran @(29.1,41.2|Darnassus) und flieg nach Talrendis Point'
+    fr: 'retourne à Rut''theran @(29.1,41.2|Darnassus) et vole jusqu''à Talrendis Point'
 - title: {en: 4 · Back in Azshara, it: 4 · Di nuovo ad Azshara, de: '4 · Zurück in Azshara', fr: '4 · De retour à Azshara'}
   steps:
   - id: xbh029
@@ -234,10 +234,10 @@ sections:
   - id: xbh032
     k: G
     loc: out
-    en: the Furbolg Gate in northern Azshara, which leads into Blackmaw Hold
-    it: il Furbolg Gate nel nord di Azshara, che porta a Blackmaw Hold
-    de: 'das Furbolg Gate im Norden von Azshara, das nach Blackmaw Hold führt'
-    fr: 'la Furbolg Gate dans le nord d''Azshara, qui mène à Blackmaw Hold'
+    en: 'the Furbolg Gate in northern Azshara, which leads into Blackmaw Hold @(42.4,20.2)'
+    it: 'il Furbolg Gate nel nord di Azshara, che porta a Blackmaw Hold @(42.4,20.2)'
+    de: 'das Furbolg Gate im Norden von Azshara, das nach Blackmaw Hold führt @(42.4,20.2)'
+    fr: 'la Furbolg Gate dans le nord d''Azshara, qui mène à Blackmaw Hold @(42.4,20.2)'
 - title: {en: 5 · Inside, it: 5 · Dentro, de: '5 · Drinnen', fr: '5 · À l''intérieur'}
   steps:
   - id: xbh033

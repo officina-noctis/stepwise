@@ -126,10 +126,10 @@ sections:
   steps:
   - id: s3049
     k: G
-    en: take the road north into Duskwood and east to Darkshire, then fly from Darkshire to Southshore
-    it: prendi la strada a nord verso Duskwood e poi a est fino a Darkshire, poi vola da Darkshire a Southshore
-    de: 'nimm die Straße nach Norden nach Duskwood und östlich nach Darkshire, dann flieg von Darkshire nach Southshore'
-    fr: 'prends la route vers le nord jusqu''à Duskwood et vers l''est jusqu''à Darkshire, puis vole de Darkshire jusqu''à Southshore'
+    en: 'take the road north into Duskwood and east to Darkshire, then fly from Darkshire to Southshore @(77.5,44.3|Duskwood)'
+    it: 'prendi la strada a nord verso Duskwood e poi a est fino a Darkshire, poi vola da Darkshire a Southshore @(77.5,44.3|Duskwood)'
+    de: 'nimm die Straße nach Norden nach Duskwood und östlich nach Darkshire, dann flieg von Darkshire nach Southshore @(77.5,44.3|Duskwood)'
+    fr: 'prends la route vers le nord jusqu''à Duskwood et vers l''est jusqu''à Darkshire, puis vole de Darkshire jusqu''à Southshore @(77.5,44.3|Duskwood)'
   - id: s3050
     k: T
     en: '**An Acquaintance in Southshore** to Loremaster Dibbs, in the house north of the inn @(50.6,57.0|Hillsbrad Foothills)'
@@ -283,10 +283,10 @@ sections:
   steps:
   - id: s3053
     k: G
-    en: 'go back to Booty Bay: hearth if it''s ready, otherwise swim east to the shore and follow the coast south'
-    it: 'torna a Booty Bay: con la hearthstone se è pronta, altrimenti nuota a est fino alla riva e segui la costa verso sud'
-    de: 'geh zurück nach Booty Bay: Ruhestein, wenn er bereit ist, sonst schwimm östlich zum Ufer und folge der Küste nach Süden'
-    fr: 'retourne à Booty Bay : utilise ta pierre de foyer si elle est prête, sinon nage vers l''est jusqu''au rivage et suis la côte vers le sud'
+    en: 'go back to Booty Bay @(27.0,77.2): hearth if it''s ready, otherwise swim east to the shore and follow the coast south'
+    it: 'torna a Booty Bay @(27.0,77.2): con la hearthstone se è pronta, altrimenti nuota a est fino alla riva e segui la costa verso sud'
+    de: 'geh zurück nach Booty Bay @(27.0,77.2): Ruhestein, wenn er bereit ist, sonst schwimm östlich zum Ufer und folge der Küste nach Süden'
+    fr: 'retourne à Booty Bay @(27.0,77.2) : utilise ta pierre de foyer si elle est prête, sinon nage vers l''est jusqu''au rivage et suis la côte vers le sud'
   - id: s3023
     k: T
     en: '**Shady Saltseers** and **The Saltseer Captain** to Krazek, if you ran the dungeon'
@@ -315,10 +315,10 @@ sections:
     fr: '**Findings for the Explorer''s League** et **The Web of Magic** auprès de Loremaster Dibbs'
   - id: s3037
     k: G
-    en: go north into Alterac Mountains and to Dalaran
-    it: vai a nord nelle Alterac Mountains fino a Dalaran
-    de: 'geh nördlich in die Alterac Mountains und nach Dalaran'
-    fr: 'va vers le nord dans les Alterac Mountains et jusqu''à Dalaran'
+    en: 'go north into Alterac Mountains and to Dalaran @(15.4,74.1|Alterac Mountains)'
+    it: 'vai a nord nelle Alterac Mountains fino a Dalaran @(15.4,74.1|Alterac Mountains)'
+    de: 'geh nördlich in die Alterac Mountains und nach Dalaran @(15.4,74.1|Alterac Mountains)'
+    fr: 'va vers le nord dans les Alterac Mountains et jusqu''à Dalaran @(15.4,74.1|Alterac Mountains)'
   - id: s3055
     k: D
     class: [rogue]
@@ -347,10 +347,10 @@ sections:
   - id: s3056
     k: G
     class: [rogue]
-    en: ride back east through Alterac and up the trail behind Durnholde Keep to Ravenholdt Manor
-    it: torna a est attraverso Alterac e su per il sentiero dietro Durnholde Keep fino a Ravenholdt Manor
-    de: 'reite östlich zurück durch Alterac und den Pfad hinter Durnholde Keep hinauf zum Ravenholdt Manor'
-    fr: 'retourne vers l''est par Alterac et monte le sentier derrière Durnholde Keep jusqu''à Ravenholdt Manor'
+    en: 'ride back east through Alterac and up the trail behind Durnholde Keep to Ravenholdt Manor @(84.9,80.4|Alterac Mountains)'
+    it: 'torna a est attraverso Alterac e su per il sentiero dietro Durnholde Keep fino a Ravenholdt Manor @(84.9,80.4|Alterac Mountains)'
+    de: 'reite östlich zurück durch Alterac und den Pfad hinter Durnholde Keep hinauf zum Ravenholdt Manor @(84.9,80.4|Alterac Mountains)'
+    fr: 'retourne vers l''est par Alterac et monte le sentier derrière Durnholde Keep jusqu''à Ravenholdt Manor @(84.9,80.4|Alterac Mountains)'
   - id: s3057
     k: T
     class: [rogue]
@@ -361,10 +361,10 @@ sections:
   - id: s3058
     k: G
     class: [rogue]
-    en: back to Southshore
-    it: torna a Southshore
-    de: 'zurück nach Southshore'
-    fr: 'retourne à Southshore'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills)'
   - id: s3040
     k: G
     en: 'fly from Southshore to Ironforge @(49.3,52.3|Hillsbrad Foothills)'
@@ -463,10 +463,10 @@ sections:
   - id: s3062
     k: G
     class: [druid]
-    en: take the Deeprun Tram to Stormwind
-    it: prendi il Deeprun Tram per Stormwind
-    de: 'nimm die Deeprun Tram nach Stormwind'
-    fr: 'prends le Deeprun Tram jusqu''à Stormwind'
+    en: 'take the Deeprun Tram to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram per Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind @(69.5,50.7|Ironforge)'
   - id: s3063
     k: TR
     class: [druid]

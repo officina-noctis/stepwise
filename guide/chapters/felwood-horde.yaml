@@ -95,10 +95,10 @@ sections:
     fr: '**Forces of Jaedenar** : 4 Jaedenar Hounds, 4 Jaedenar Guardians, 6 Jaedenar Adepts et 6 Jaedenar Cultists à Jaedenar, le temple en ruine au nord du vallon @(38.1,60.5). L''Spirit of Trey Lightforge (élite, 53) hante son extrémité ouest vers 35,60.'
   - id: fh014
     k: G
-    en: 'ride back to the Emerald Sanctuary'
-    it: 'torna all''Emerald Sanctuary'
-    de: 'reite zurück zum Emerald Sanctuary'
-    fr: 'retourne à l''Emerald Sanctuary'
+    en: 'ride back to the Emerald Sanctuary @(51.2,82.1)'
+    it: 'torna all''Emerald Sanctuary @(51.2,82.1)'
+    de: 'reite zurück zum Emerald Sanctuary @(51.2,82.1)'
+    fr: 'retourne à l''Emerald Sanctuary @(51.2,82.1)'
   - id: fh015
     k: T
     en: '**Forces of Jaedenar** to Greta Mosshoof @(51.2,82.1)'
@@ -207,10 +207,10 @@ sections:
     fr: '**Cleansing Felwood** : 15 Blood Amber sur les treants Warpwood d''Irontree Woods, au nord-est, près du camp de l''Alliance à Talonbranch Glade @(57.2,18.6)'
   - id: fh032
     k: G
-    en: 'north along the road to the cave mouth of Timbermaw Hold'
-    it: 'a nord lungo la strada fino all''ingresso della grotta di Timbermaw Hold'
-    de: 'nördlich die Straße entlang zum Höhleneingang von Timbermaw Hold'
-    fr: 'va vers le nord par la route jusqu''à l''entrée de la grotte de Timbermaw Hold'
+    en: 'north along the road to the cave mouth of Timbermaw Hold @(64.8,8.2)'
+    it: 'a nord lungo la strada fino all''ingresso della grotta di Timbermaw Hold @(64.8,8.2)'
+    de: 'nördlich die Straße entlang zum Höhleneingang von Timbermaw Hold @(64.8,8.2)'
+    fr: 'va vers le nord par la route jusqu''à l''entrée de la grotte de Timbermaw Hold @(64.8,8.2)'
   - id: fh033
     k: T
     en: '**Speak to Nafien** to Nafien, who guards the cave mouth @(64.8,8.2)'
@@ -255,10 +255,10 @@ sections:
   steps:
   - id: fh038
     k: G
-    en: 'walk through Timbermaw Hold''s tunnel to its Winterspring end'
-    it: 'attraversa il tunnel di Timbermaw Hold fino all''uscita su Winterspring'
-    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring'
-    fr: 'traverse le tunnel de Timbermaw Hold jusqu''à son extrémité Winterspring'
+    en: 'walk through Timbermaw Hold''s tunnel to its Winterspring end @(27.7,34.5|Winterspring)'
+    it: 'attraversa il tunnel di Timbermaw Hold fino all''uscita su Winterspring @(27.7,34.5|Winterspring)'
+    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring @(27.7,34.5|Winterspring)'
+    fr: 'traverse le tunnel de Timbermaw Hold jusqu''à son extrémité Winterspring @(27.7,34.5|Winterspring)'
   - id: fh039
     k: T
     en: '**Speak to Salfa** to Salfa, right at the tunnel''s exit @(27.7,34.5|Winterspring)'

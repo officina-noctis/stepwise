@@ -53,10 +53,10 @@ sections:
   - id: xul007
     k: G
     loc: out
-    en: south through the Loch Modan pass into the Badlands
-    it: a sud attraverso il passo di Loch Modan fino alle Badlands
-    de: 'südlich durch den Pass von Loch Modan in die Badlands'
-    fr: 'va vers le sud par le col de Loch Modan jusqu''aux Badlands'
+    en: 'south through the Loch Modan pass into the Badlands @(37.9,10.6)'
+    it: 'a sud attraverso il passo di Loch Modan fino alle Badlands @(37.9,10.6)'
+    de: 'südlich durch den Pass von Loch Modan in die Badlands @(37.9,10.6)'
+    fr: 'va vers le sud par le col de Loch Modan jusqu''aux Badlands @(37.9,10.6)'
 - title: {en: '2 · Badlands, first round', it: '2 · Badlands, primo giro', de: '2 · Badlands, erste Runde', fr: '2 · Badlands, premier tour'}
   steps:
   - id: xul008
@@ -118,10 +118,10 @@ sections:
   - id: xul016
     k: G
     loc: out
-    en: north to the excavation in the north of the Badlands
-    it: a nord fino allo scavo nel nord delle Badlands
-    de: 'nördlich zur Ausgrabung im Norden der Badlands'
-    fr: 'va vers le nord jusqu''à l''excavation dans le nord des Badlands'
+    en: 'north to the excavation in the north of the Badlands @(37.9,10.6)'
+    it: 'a nord fino allo scavo nel nord delle Badlands @(37.9,10.6)'
+    de: 'nördlich zur Ausgrabung im Norden der Badlands @(37.9,10.6)'
+    fr: 'va vers le nord jusqu''à l''excavation dans le nord des Badlands @(37.9,10.6)'
   - id: xul017
     k: T
     loc: out
@@ -181,10 +181,10 @@ sections:
   - id: xul025
     k: G
     loc: out
-    en: north through the pass back into Loch Modan
-    it: a nord attraverso il passo di nuovo a Loch Modan
-    de: 'nördlich durch den Pass zurück nach Loch Modan'
-    fr: 'va vers le nord par le col pour retourner à Loch Modan'
+    en: 'north through the pass back into Loch Modan @(23.2,73.7|Loch Modan)'
+    it: 'a nord attraverso il passo di nuovo a Loch Modan @(23.2,73.7|Loch Modan)'
+    de: 'nördlich durch den Pass zurück nach Loch Modan @(23.2,73.7|Loch Modan)'
+    fr: 'va vers le nord par le col pour retourner à Loch Modan @(23.2,73.7|Loch Modan)'
 - title: {en: 3 · Loch Modan and Ironforge, it: 3 · Loch Modan e Ironforge, de: '3 · Loch Modan und Ironforge', fr: '3 · Loch Modan et Ironforge'}
   steps:
   - id: xul026

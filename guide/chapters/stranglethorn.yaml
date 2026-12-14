@@ -9,10 +9,10 @@ sections:
   steps:
   - id: s1001
     k: G
-    en: take the Deeprun Tram from Ironforge to Stormwind
-    it: prendi il Deeprun Tram da Ironforge a Stormwind
-    de: 'nimm die Deeprun Tram von Ironforge nach Stormwind'
-    fr: 'prends le Deeprun Tram d''Ironforge à Stormwind'
+    en: 'take the Deeprun Tram from Ironforge to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram da Ironforge a Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram von Ironforge nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram d''Ironforge à Stormwind @(69.5,50.7|Ironforge)'
   - id: s1002
     k: T
     en: '**Reassignment** to Major Samuelson in Stormwind Keep'
@@ -174,10 +174,10 @@ sections:
   steps:
   - id: s1025
     k: G
-    en: follow the road south to Booty Bay, at the southern tip of the zone
-    it: segui la strada a sud fino a Booty Bay, sulla punta meridionale della zona
-    de: 'folge der Straße nach Süden bis Booty Bay, an der Südspitze der Zone'
-    fr: 'suis la route vers le sud jusqu''à Booty Bay, à la pointe sud de la zone'
+    en: 'follow the road south to Booty Bay, at the southern tip of the zone @(27.5,77.8)'
+    it: 'segui la strada a sud fino a Booty Bay, sulla punta meridionale della zona @(27.5,77.8)'
+    de: 'folge der Straße nach Süden bis Booty Bay, an der Südspitze der Zone @(27.5,77.8)'
+    fr: 'suis la route vers le sud jusqu''à Booty Bay, à la pointe sud de la zone @(27.5,77.8)'
   - id: s1026
     k: D
     en: learn the Booty Bay flight path from Gyll @(27.5,77.8)
@@ -216,7 +216,7 @@ sections:
     fr: 'définis ta pierre de foyer à l''auberge de Booty Bay : tu reviendras avec depuis Desolace'
   - id: s1030
     k: G
-    en: take the boat from Booty Bay to Ratchet, at the end of the docks
-    it: prendi la nave da Booty Bay a Ratchet, in fondo ai moli
-    de: 'nimm das Schiff von Booty Bay nach Ratchet, am Ende der Docks'
-    fr: 'prends le bateau de Booty Bay à Ratchet, au bout des quais'
+    en: 'take the boat from Booty Bay to Ratchet, at the end of the docks @(26.4,73.6)'
+    it: 'prendi la nave da Booty Bay a Ratchet, in fondo ai moli @(26.4,73.6)'
+    de: 'nimm das Schiff von Booty Bay nach Ratchet, am Ende der Docks @(26.4,73.6)'
+    fr: 'prends le bateau de Booty Bay à Ratchet, au bout des quais @(26.4,73.6)'

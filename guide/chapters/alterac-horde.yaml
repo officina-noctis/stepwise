@@ -66,10 +66,10 @@ sections:
   - id: ha002
     k: G
     class: [hunter, shaman, druid]
-    en: 'take the zeppelin to Orgrimmar from the Grom''gol tower, then into Orgrimmar through the main gate'
-    it: 'prendi lo zeppelin per Orgrimmar dalla torre di Grom''gol, poi entra a Orgrimmar dal cancello principale'
-    de: 'nimm den Zeppelin vom Turm in Grom''gol nach Orgrimmar, dann durch das Haupttor nach Orgrimmar'
-    fr: 'prends le zeppelin pour Orgrimmar à la tour de Grom''gol, puis entre dans Orgrimmar par la porte principale'
+    en: 'take the zeppelin to Orgrimmar from the Grom''gol tower, then into Orgrimmar through the main gate @(50.5,13.4|Durotar)'
+    it: 'prendi lo zeppelin per Orgrimmar dalla torre di Grom''gol, poi entra a Orgrimmar dal cancello principale @(50.5,13.4|Durotar)'
+    de: 'nimm den Zeppelin vom Turm in Grom''gol nach Orgrimmar, dann durch das Haupttor nach Orgrimmar @(50.5,13.4|Durotar)'
+    fr: 'prends le zeppelin pour Orgrimmar à la tour de Grom''gol, puis entre dans Orgrimmar par la porte principale @(50.5,13.4|Durotar)'
   - id: ha003
     k: TR
     class: [hunter, shaman]
