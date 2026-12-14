@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.4](https://github.com/officina-noctis/stepwise/compare/v1.4.3...v1.4.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* add destination coordinates to the Go steps without them ([#88](https://github.com/officina-noctis/stepwise/issues/88)) ([cdde81b](https://github.com/officina-noctis/stepwise/commit/cdde81ba474463e372e3d87a138820b6abc8815a))
+* add the flight master coordinates to the flight steps ([#87](https://github.com/officina-noctis/stepwise/issues/87)) ([c487554](https://github.com/officina-noctis/stepwise/commit/c4875548e430fe8d74caba783a1d15d5cc998479))
+
 ## [1.4.3](https://github.com/officina-noctis/stepwise/compare/v1.4.2...v1.4.3) (2026-12-13)
 
 
