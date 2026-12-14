@@ -44,10 +44,10 @@ sections:
     de: 'flieg von Ironforge nach Morgan''s Vigil @(55.5,47.7|Ironforge)'
     fr: 'vole d''Ironforge jusqu''à Morgan''s Vigil @(55.5,47.7|Ironforge)'
 - title:
-    en: '2 · Burning Steppes @(55.5,47.7|Ironforge), then the True Masters relay'
-    it: '2 · Burning Steppes @(55.5,47.7|Ironforge), poi la staffetta dei True Masters'
-    de: '2 · Burning Steppes @(55.5,47.7|Ironforge), dann die Staffette True Masters'
-    fr: '2 · Burning Steppes @(55.5,47.7|Ironforge), puis le relais des True Masters'
+    en: 2 · Burning Steppes, then the True Masters relay
+    it: 2 · Burning Steppes, poi la staffetta dei True Masters
+    de: '2 · Burning Steppes, dann die Staffette True Masters'
+    fr: '2 · Burning Steppes, puis le relais des True Masters'
     _flow: false
   steps:
   - id: xbd008
