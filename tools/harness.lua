@@ -43,6 +43,8 @@ function CreateFrame(kind, name, parent, template)
     f.SetAttribute = function(self, k, v) local a = rawget(self, "_attr") or {}; rawset(self, "_attr", a); a[k] = v end
     f.GetAttribute = function(self, k) local a = rawget(self, "_attr") return a and a[k] end
     f.GetCenter = function() return 100, 200 end
+    f.GetLeft = function() return 10 end
+    f.GetTop = function() return 300 end
     f.GetEffectiveScale = function() return 1 end
     frames[#frames + 1] = f
     if name then _G[name] = f end
@@ -981,25 +983,44 @@ do
         "rr025 targets the boars first, then the spiders, not the condors (" .. LOCALE .. ": " .. tostring(BOAR) .. ")")
     local row
     for _, r in ipairs(FG.frame.rows) do if r.step == gs and r:IsShown() then row = r end end
-    check(row and row.tgt:IsShown() and row.tgtNames, "the row of rr025 shows the target mark")
-    -- other rows: a mark only on a Do step of a quest in the log (the condors, rr034, if it is shown)
+    check(row and type(row.tgtNames) == "table", "the row of rr025 has mobs to target")
+    -- other rows: targets only on a Do step of a quest in the log (the condors, rr034, if it is shown)
     local stray = {}
     for _, r in ipairs(FG.frame.rows) do
-        if r:IsShown() and r.step ~= gs and r.tgt:IsShown() and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
+        if r:IsShown() and r.step ~= gs and type(r.tgtNames) == "table" and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
             stray[#stray + 1] = r.step.id
         end
         if r:IsShown() and r.step == FG.stepById["rr034"] then
-            check(r.tgt:IsShown() and r.tgtNames[1] == CONDOR, "rr034 shown: its mark targets the condors")
+            check(type(r.tgtNames) == "table" and r.tgtNames[1] == CONDOR, "rr034 shown: its row targets the condors")
         end
     end
-    check(#stray == 0, "no target mark on the other steps shown " .. table.concat(stray, ","))
+    check(#stray == 0, "no targets on the other steps shown " .. table.concat(stray, ","))
+    check(rawget(row, "tgt") == nil, "no target mark: the row itself is the button")
     local b = StepwiseTarget1
     local macro = b and b:GetAttribute("macrotext1") or ""
     check(b and b:IsShown() and b:GetAttribute("type1") == "macro" and macro:find("/targetexact " .. BOAR, 1, true)
         and macro:find("/targetexact [noexists][dead] " .. SPIDER, 1, true) and macro:find("^/cleartarget\n"),
-        "a secure button over the mark: its macro targets the boars, then the spiders")
-    check(StepwiseTargetCurrent:GetAttribute("macrotext1") == macro, "the key binding targets the current step's mobs")
-    check(_G["BINDING_NAME_CLICK StepwiseTargetCurrent:LeftButton"] ~= nil and BINDING_HEADER_STEPWISE == "Stepwise", "the key binding has a name")
+        "a secure button over the row: its macro targets the boars, then the spiders")
+    check(b.row == row and type(row.clickW) == "number" and row.clickW > row.textX, "the button covers the row up to the marks")
+    -- its clicks are the row's: left, the waypoint too; right, done or not done; the press alone does nothing
+    local realWay, wayStep = FG.SetWaypoint, nil
+    FG.SetWaypoint = function(_, st) wayStep = st end
+    b:GetScript("PostClick")(b, "LeftButton", true)
+    check(wayStep == nil, "a press alone: nothing yet")
+    b:GetScript("PostClick")(b, "LeftButton", false)
+    check(wayStep == gs, "left click on the row: the waypoint of rr025")
+    FG.SetWaypoint = realWay
+    b:GetScript("PostClick")(b, "RightButton", false)
+    check(FG:IsDone(gs), "right click on the row: rr025 done")
+    check(not (b:IsShown() and b.step == gs), "rr025 done: no more targets, the button leaves its row")
+    local doneRow
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step == gs then doneRow = r end end
+    check(doneRow and doneRow.isDone, "rr025 still shown, greyed out")
+    doneRow:GetScript("OnClick")(doneRow, "RightButton")
+    local back = false
+    for _, pb in ipairs(FG.targetPool) do if pb:IsShown() and pb.step == gs then back = true end end
+    check(not FG:IsDone(gs) and back, "right click on the row itself: rr025 to do, a button is back over it")
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step == gs then row = r end end
     have[1] = 5
     fire("QUEST_LOG_UPDATE")
     check(not has(FG:StepTargets(gs), BOAR) and not b:GetAttribute("macrotext1"):find(BOAR, 1, true), "snouts done: the boars leave the macro")
@@ -1033,7 +1054,7 @@ do
     have = { 5, 0, 5 }
     fire("QUEST_LOG_UPDATE")
     check(FG:IsDone(gs) and FG:TargetsLocked() and rowSteps() == beforeRows, "in combat, rr025 done: the rows hold still")
-    check(row.step == gs and row.check:GetChecked() == true, "in combat: the check box of rr025 still updates")
+    check(row.step == gs and row.isDone == true, "in combat: rr025 still greys out")
     FG.frame:GetScript("OnMouseWheel")(FG.frame, -1)
     check(rowSteps() == beforeRows and (FG.scroll or 0) == 0, "in combat: the mouse wheel waits too")
     inCombat = false
@@ -1046,6 +1067,14 @@ do
     C_QuestLog.GetQuestObjectives = nil
     wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
     realprint("ALL OK target button")
+end
+
+-- a step clicked over and over: the same chat message once
+do
+    local n0 = #printed
+    for _ = 1, 5 do FG:PrintOnce("no coordinates for this step") end
+    check(#printed - n0 <= 1, "the same message, clicked five times: once in the chat")
+    realprint("ALL OK quiet repeats")
 end
 
 -- Wetlands I: the flight path step is not skipped by quests turned in after it; the waypoint
@@ -2901,16 +2930,17 @@ do
     TomTom = nil
     FG:ClearWaypoint()
 
-    -- step icons: left of the text in classic (the current step's edge doesn't run under the
-    -- check box), right of the text in modern
+    -- step icons: left of the text in both styles, where the check box used to be (the current
+    -- step's edge doesn't run under the icon)
     if not FG.frame:IsShown() then FG:ToggleUI() end
     FG:HideOverview()
     FG:SetStyle("classic")
     local row = FG.frame.rows[1]
-    check(row.icon:IsShown() and row.textX >= 42, "classic: the icon left of the text, after the check box")
+    check(row.icon:IsShown() and row.textX == 24 and rawget(row, "check") == nil, "classic: the icon left of the text, no check box")
     FG:SetStyle("modern")
     row = FG.frame.rows[1]
-    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27, "modern: the step kind's icon too, on the right")
+    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27 and rawget(row, "check") == nil,
+        "modern: the step kind's icon left of the text too, no check box")
     FG:SetStyle("classic")
 
     -- options: Overview, Dungeon prep and Quest log check are not in the footer any more

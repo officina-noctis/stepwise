@@ -1,10 +1,8 @@
--- Stepwise: targeting the mobs of a Do step. A step with mobs still to kill (or that drop what it
--- still needs) shows a target mark in the guide; a click on it targets the nearest of them. A key
--- binding (Key Bindings > Stepwise) does the same for the current step.
+-- Stepwise: targeting the mobs of a Do step. A click on a step with mobs still to kill (or that
+-- drop what it still needs) targets the nearest of them, besides setting the waypoint as on any row.
 -- Targeting needs secure buttons: the game lets an addon change them only out of combat. So the
--- buttons sit on UIParent over the marks, placed out of combat, and in combat the guide keeps its
--- rows still. A mark whose button no longer lies over it (the window hidden or collapsed in a
--- fight) fades until the fight is over.
+-- buttons sit on UIParent over the rows, placed out of combat, and in combat the guide keeps its
+-- rows still.
 local _, ns = ...
 local FG = ns.FG
 local Data = ns.Data
@@ -12,9 +10,6 @@ local format = string.format
 
 local MAX_NAMES = 10            -- names one button tries, in order
 local LANG = { deDE = "de", frFR = "fr" }
-
-BINDING_HEADER_STEPWISE = "Stepwise"
-_G["BINDING_NAME_CLICK StepwiseTargetCurrent:LeftButton"] = "Target the mobs of the current step"
 
 -- The name the client shows for an NPC: learned in game, else the guide's data in the client's
 -- language, else English.
@@ -57,22 +52,6 @@ function FG:StepTargets(step)
     return #out > 0 and out or nil
 end
 
--- The mobs of the current step, or of the first step after it that has some.
-function FG:CurrentTargets()
-    local ch = self:Chapter()
-    local cur = self:CurrentStep(ch)
-    if not cur then return nil end
-    local started = false
-    for _, step in ipairs(ch.steps) do
-        if step == cur then started = true end
-        if started and self:IsVisible(step) and not self:IsDone(step) then
-            local names = self:StepTargets(step)
-            if names then return names, step end
-        end
-    end
-    return nil
-end
-
 -- The macro: the first name found alive wins; a later name is tried only while there's no target,
 -- or a dead one.
 function FG:TargetMacro(names)
@@ -89,25 +68,20 @@ local function newSecureButton(name)
     -- the click fires on press or release, whichever the game's key-down setting uses
     b:RegisterForClicks("AnyUp", "AnyDown")
     b:SetAttribute("type1", "macro")
-    b:SetAttribute("macrotext1", "")
     return b
 end
 
--- the key binding's button: never shown, the binding clicks it
-local current = newSecureButton("StepwiseTargetCurrent")
-current:Hide()
-
 local pool = {}
 
+-- The row's own click, after the secure one: left, the waypoint; right, done or not done. A mouse
+-- click comes down and up: only the release counts.
+local function overlayPostClick(b, button, down)
+    if down or type(b.row) ~= "table" or b.row.step ~= b.step or not FG.RowOnClick then return end
+    FG.RowOnClick(b.row, button)
+end
+
 local function overlayEnter(b)
-    if type(b.names) ~= "table" then return end
-    GameTooltip:SetOwner(b, "ANCHOR_RIGHT")
-    GameTooltip:AddLine("Target")
-    GameTooltip:AddLine(table.concat(b.names, ", "), 1, 1, 1, true)
-    GameTooltip:AddLine(" ")
-    GameTooltip:AddLine("Click: the nearest one alive. A key can do it for the current step: Key Bindings, under Stepwise.",
-        0.6, 0.6, 0.6, true)
-    GameTooltip:Show()
+    if type(b.row) == "table" and FG.RowOnEnter then FG.RowOnEnter(b.row) end
 end
 
 local function overlayLeave()
@@ -118,17 +92,16 @@ local function overlay(i)
     local b = pool[i]
     if b then return b end
     b = newSecureButton("StepwiseTarget" .. i)
-    b.hl = b:CreateTexture(nil, "HIGHLIGHT")
-    b.hl:SetAllPoints()
-    b.hl:SetColorTexture(1, 1, 1, 0.2)
+    b:SetScript("PostClick", overlayPostClick)
     b:SetScript("OnEnter", overlayEnter)
     b:SetScript("OnLeave", overlayLeave)
     b:Hide()
     pool[i] = b
     return b
 end
+FG.targetPool = pool
 
--- In combat with target buttons out: the guide keeps its rows still (UI.lua) and can't be
+-- In combat with secure buttons out: the guide keeps its rows still (UI.lua) and can't be
 -- dragged or resized, so every button stays over its step.
 function FG:TargetsLocked()
     if not InCombatLockdown() then return false end
@@ -138,30 +111,10 @@ function FG:TargetsLocked()
     return false
 end
 
-local function near(a, b) return a and b and math.abs(a - b) < 1 end
-
--- Fade the marks with no button over them (in combat, after the list or the window moved).
-function FG:MarkTargets()
-    local f = self.frame
-    if not f then return end
-    for _, row in ipairs(f.rows) do
-        if type(row.tgtNames) == "table" and row.tgt:IsShown() then
-            local cx, cy = row.tgt:GetCenter()
-            local ok = false
-            for _, b in ipairs(pool) do
-                if b:IsShown() and b.step == row.step and near(b.cx, cx) and near(b.cy, cy) then ok = true break end
-            end
-            row.tgt.icon:SetDesaturated(not ok)
-            row.tgt:SetAlpha(ok and 1 or 0.4)
-        end
-    end
-end
-
--- Lay the secure buttons over the marks of the rows shown, and set the key binding's macro.
+-- Lay a secure button over each shown row with mobs to target.
 function FG:PlaceTargets()
     if InCombatLockdown() then
         self.targetsDirty = true
-        self:MarkTargets()
         return
     end
     self.targetsDirty = nil
@@ -171,19 +124,20 @@ function FG:PlaceTargets()
     if f and f:IsShown() and not self.targetsMoving then
         local ui = UIParent:GetEffectiveScale()
         for _, row in ipairs(f.rows) do
-            if row:IsShown() and row.step and type(row.tgtNames) == "table" and row.tgt:IsShown() then
-                local cx, cy = row.tgt:GetCenter()
-                if cx and cy then
+            local s = row:GetEffectiveScale() / ui
+            if row:IsShown() and row.step and type(row.tgtNames) == "table" then
+                -- the row from its left edge to the "i", which keeps its own click
+                local x, y, h, w = row:GetLeft(), row:GetTop(), row.rowH, row.clickW
+                if x and y and type(h) == "number" and type(w) == "number" then
                     used = used + 1
                     local b = overlay(used)
-                    local s = row.tgt:GetEffectiveScale() / ui
                     b:SetAttribute("macrotext1", self:TargetMacro(row.tgtNames))
                     b:SetFrameStrata(f:GetFrameStrata())
-                    b:SetFrameLevel((row.tgt:GetFrameLevel() or 1) + 20)
+                    b:SetFrameLevel((row:GetFrameLevel() or 1) + 20)
                     b:ClearAllPoints()
-                    b:SetPoint("CENTER", UIParent, "BOTTOMLEFT", cx * s, cy * s)
-                    b:SetSize(16 * s, 16 * s)
-                    b.row, b.step, b.names, b.cx, b.cy = row, row.step, row.tgtNames, cx, cy
+                    b:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", x * s, y * s)
+                    b:SetSize(w * s, h * s)
+                    b.row, b.step, b.names, b.x, b.y = row, row.step, row.tgtNames, x, y
                     b:Show()
                 end
             end
@@ -193,9 +147,6 @@ function FG:PlaceTargets()
         pool[i]:Hide()
         pool[i].row, pool[i].step, pool[i].names = nil, nil, nil
     end
-    local names = self.ready and self:CurrentTargets()
-    current:SetAttribute("macrotext1", names and self:TargetMacro(names) or "")
-    self:MarkTargets()
 end
 
 -- The window moves: the buttons wait for it to stop (out of combat), then follow it.
