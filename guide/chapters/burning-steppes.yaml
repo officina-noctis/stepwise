@@ -104,10 +104,10 @@ sections:
     fr: '**A Call to Arms: The Plaguelands!** auprès de Courier Hammerfall, qui fait le tour de l''anneau de la ville sur son bélier : attrape-le quand il passe @(55.9,81.4|Ironforge)'
   - id: bs006
     k: G
-    en: fly from Ironforge to Southshore
-    it: vola da Ironforge a Southshore
-    de: 'flieg von Ironforge nach Southshore'
-    fr: 'vole d''Ironforge jusqu''à Southshore'
+    en: 'fly from Ironforge to Southshore @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Southshore @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Southshore @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Southshore @(55.5,47.7|Ironforge)'
   - id: bs059
     k: G
     class: [rogue]

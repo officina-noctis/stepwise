@@ -24,10 +24,10 @@ sections:
   - id: ytt002
     k: G
     loc: out
-    en: fly from Ratchet to Gadgetzan
-    it: vola da Ratchet a Gadgetzan
-    de: 'flieg von Ratchet nach Gadgetzan'
-    fr: 'vole de Ratchet jusqu''à Gadgetzan'
+    en: 'fly from Ratchet to Gadgetzan @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Gadgetzan @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Gadgetzan @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan @(63.1,37.2|The Barrens)'
   - id: ytt003
     k: A
     loc: out
@@ -45,10 +45,10 @@ sections:
   - id: ytt005
     k: G
     loc: out
-    en: fly to Orgrimmar, take the zeppelin to Grom'gol and fly to Stonard
-    it: vola a Orgrimmar, prendi lo zeppelin per Grom'gol e vola a Stonard
-    de: 'flieg nach Orgrimmar, nimm den Zeppelin nach Grom''gol und flieg nach Stonard'
-    fr: 'vole jusqu''à Orgrimmar, prends le zeppelin jusqu''à Grom''gol et vole jusqu''à Stonard'
+    en: 'fly to Orgrimmar @(51.6,25.4|Tanaris), take the zeppelin to Grom''gol and fly to Stonard'
+    it: 'vola a Orgrimmar @(51.6,25.4|Tanaris), prendi lo zeppelin per Grom''gol e vola a Stonard'
+    de: 'flieg nach Orgrimmar @(51.6,25.4|Tanaris), nimm den Zeppelin nach Grom''gol und flieg nach Stonard'
+    fr: 'vole jusqu''à Orgrimmar @(51.6,25.4|Tanaris), prends le zeppelin jusqu''à Grom''gol et vole jusqu''à Stonard'
 - title: {en: 2 · Stonard and the Hinterlands, it: 2 · Stonard e le Hinterlands, de: '2 · Stonard und die Hinterlands', fr: '2 · Stonard et les Hinterlands'}
   steps:
   - id: ytt006
@@ -89,10 +89,10 @@ sections:
   - id: ytt011
     k: G
     loc: out
-    en: fly from Stonard to Revantusk Village and ride west to Shadra'Alor
-    it: vola da Stonard a Revantusk Village e cavalca a ovest fino a Shadra'Alor
-    de: 'flieg von Stonard nach Revantusk Village und reite nach Westen nach Shadra''Alor'
-    fr: 'vole de Stonard jusqu''à Revantusk Village et va vers l''ouest jusqu''à Shadra''Alor'
+    en: 'fly from Stonard to Revantusk Village @(46.1,54.8) and ride west to Shadra''Alor'
+    it: 'vola da Stonard a Revantusk Village @(46.1,54.8) e cavalca a ovest fino a Shadra''Alor'
+    de: 'flieg von Stonard nach Revantusk Village @(46.1,54.8) und reite nach Westen nach Shadra''Alor'
+    fr: 'vole de Stonard jusqu''à Revantusk Village @(46.1,54.8) et va vers l''ouest jusqu''à Shadra''Alor'
   - id: ytt012
     k: T
     loc: out

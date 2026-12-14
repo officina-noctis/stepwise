@@ -613,10 +613,10 @@ sections:
     fr: 'La quête suivante de Jorn, Mahren Skyseer, est pour le niveau 27 : laisse-la pour plus tard.'
   - id: st084
     k: G
-    en: 'fly to the Crossroads'
-    it: 'vola alle Crossroads'
-    de: 'flieg zu den Crossroads'
-    fr: 'vole jusqu''aux Crossroads'
+    en: 'fly to the Crossroads @(44.5,59.1)'
+    it: 'vola alle Crossroads @(44.5,59.1)'
+    de: 'flieg zu den Crossroads @(44.5,59.1)'
+    fr: 'vole jusqu''aux Crossroads @(44.5,59.1)'
   - id: st085
     k: D
     en: '**Serena Bloodfeather**: her head from Serena, among the Witchwing Slayers at the far north-west of the harpy hills @(39.2,12.2)'

@@ -34,10 +34,10 @@ sections:
   - id: xrd004
     k: G
     loc: out
-    en: fly to Booty Bay and take the boat to Ratchet
-    it: vola a Booty Bay e prendi la nave per Ratchet
-    de: 'flieg nach Booty Bay und nimm das Schiff nach Ratchet'
-    fr: 'vole jusqu''à Booty Bay et prends le bateau jusqu''à Ratchet'
+    en: 'fly to Booty Bay @(71.0,72.5|Stormwind City) and take the boat to Ratchet'
+    it: 'vola a Booty Bay @(71.0,72.5|Stormwind City) e prendi la nave per Ratchet'
+    de: 'flieg nach Booty Bay @(71.0,72.5|Stormwind City) und nimm das Schiff nach Ratchet'
+    fr: 'vole jusqu''à Booty Bay @(71.0,72.5|Stormwind City) et prends le bateau jusqu''à Ratchet'
   - id: xrd005
     k: G
     loc: out

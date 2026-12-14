@@ -22,10 +22,10 @@ sections:
     fr: '**Remote Contact** auprès de Jes''rimon @(55.5,34.1|Orgrimmar)'
   - id: zh003
     k: G
-    en: 'fly from Orgrimmar to Splintertree Post'
-    it: 'vola da Orgrimmar a Splintertree Post'
-    de: 'flieg von Orgrimmar nach Splintertree Post'
-    fr: 'vole d''Orgrimmar jusqu''à Splintertree Post'
+    en: 'fly from Orgrimmar to Splintertree Post @(45.1,63.9|Orgrimmar)'
+    it: 'vola da Orgrimmar a Splintertree Post @(45.1,63.9|Orgrimmar)'
+    de: 'flieg von Orgrimmar nach Splintertree Post @(45.1,63.9|Orgrimmar)'
+    fr: 'vole d''Orgrimmar jusqu''à Splintertree Post @(45.1,63.9|Orgrimmar)'
   - id: zh004
     k: G
     en: 'ride east along the road out of Splintertree Post into Azshara. Valormok, the Horde camp, sits on the hillside north of the road @(21.9,49.6)'

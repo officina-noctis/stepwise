@@ -150,10 +150,10 @@ sections:
   - id: ysm021
     k: G
     loc: out
-    en: 'fly from the Undercity to Tarren Mill and ride north-west into the Alterac Mountains'
-    it: 'vola da Undercity a Tarren Mill e cavalca a nord-ovest nelle Alterac Mountains'
-    de: 'flieg von der Undercity nach Tarren Mill und reite nach Nordwesten in die Alterac Mountains'
-    fr: 'vole de l''Undercity jusqu''à Tarren Mill et va vers le nord-ouest jusqu''aux Alterac Mountains'
+    en: 'fly from the Undercity to Tarren Mill @(63.2,48.6|Undercity) and ride north-west into the Alterac Mountains'
+    it: 'vola da Undercity a Tarren Mill @(63.2,48.6|Undercity) e cavalca a nord-ovest nelle Alterac Mountains'
+    de: 'flieg von der Undercity nach Tarren Mill @(63.2,48.6|Undercity) und reite nach Nordwesten in die Alterac Mountains'
+    fr: 'vole de l''Undercity jusqu''à Tarren Mill @(63.2,48.6|Undercity) et va vers le nord-ouest jusqu''aux Alterac Mountains'
   - id: ysm022
     k: D
     loc: out

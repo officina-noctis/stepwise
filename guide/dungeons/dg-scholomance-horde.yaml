@@ -60,10 +60,10 @@ sections:
   - id: ysc008
     k: G
     loc: out
-    en: fly to Orgrimmar, take the zeppelin to the Undercity and ride east to the Bulwark
-    it: vola a Orgrimmar, prendi lo zeppelin per Undercity e cavalca a est fino al Bulwark
-    de: 'flieg nach Orgrimmar, nimm den Zeppelin zur Undercity und reite nach Osten zum Bulwark'
-    fr: 'vole jusqu''à Orgrimmar, prends le zeppelin jusqu''à l''Undercity et va vers l''est jusqu''au Bulwark'
+    en: 'fly to Orgrimmar @(51.6,25.4|Tanaris), take the zeppelin to the Undercity and ride east to the Bulwark'
+    it: 'vola a Orgrimmar @(51.6,25.4|Tanaris), prendi lo zeppelin per Undercity e cavalca a est fino al Bulwark'
+    de: 'flieg nach Orgrimmar @(51.6,25.4|Tanaris), nimm den Zeppelin zur Undercity und reite nach Osten zum Bulwark'
+    fr: 'vole jusqu''à Orgrimmar @(51.6,25.4|Tanaris), prends le zeppelin jusqu''à l''Undercity et va vers l''est jusqu''au Bulwark'
   - id: ysc009
     k: T
     loc: out

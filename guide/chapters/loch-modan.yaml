@@ -55,10 +55,10 @@ sections:
   - id: lm007
     k: G
     race: [gnome, dwarf]
-    en: fly to Ironforge
-    it: vola a Ironforge
-    de: 'flieg nach Ironforge'
-    fr: 'vole jusqu''à Ironforge'
+    en: 'fly to Ironforge @(33.9,50.8)'
+    it: 'vola a Ironforge @(33.9,50.8)'
+    de: 'flieg nach Ironforge @(33.9,50.8)'
+    fr: 'vole jusqu''à Ironforge @(33.9,50.8)'
   - id: lm008
     k: T
     race: [gnome, dwarf]
@@ -90,10 +90,10 @@ sections:
   - id: lm012
     k: G
     race: [gnome, dwarf]
-    en: fly back to Thelsamar
-    it: torna in volo a Thelsamar
-    de: 'flieg zurück nach Thelsamar'
-    fr: 'retourne en volant à Thelsamar'
+    en: 'fly back to Thelsamar @(55.5,47.7|Ironforge)'
+    it: 'torna in volo a Thelsamar @(55.5,47.7|Ironforge)'
+    de: 'flieg zurück nach Thelsamar @(55.5,47.7|Ironforge)'
+    fr: 'retourne en volant à Thelsamar @(55.5,47.7|Ironforge)'
   - id: lm013
     k: T
     race: [gnome, dwarf]
@@ -387,10 +387,10 @@ sections:
     fr: '**Report to Ironforge** auprès de Jern Hornhelm'
   - id: lm044
     k: G
-    en: fly to Ironforge
-    it: vola a Ironforge
-    de: 'flieg nach Ironforge'
-    fr: 'vole jusqu''à Ironforge'
+    en: 'fly to Ironforge @(33.9,50.8)'
+    it: 'vola a Ironforge @(33.9,50.8)'
+    de: 'flieg nach Ironforge @(33.9,50.8)'
+    fr: 'vole jusqu''à Ironforge @(33.9,50.8)'
   - id: lm045
     k: T
     en: '**Report to Ironforge** to Prospector Stormpike in the Hall of Explorers'

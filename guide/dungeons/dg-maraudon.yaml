@@ -18,10 +18,10 @@ sections:
   - id: xmr002
     k: G
     loc: out
-    en: fly from Theramore to Nijel's Point
-    it: vola da Theramore a Nijel's Point
-    de: 'flieg von Theramore nach Nijel''s Point'
-    fr: 'vole de Theramore jusqu''à Nijel''s Point'
+    en: 'fly from Theramore to Nijel''s Point @(67.5,51.3|Dustwallow Marsh)'
+    it: 'vola da Theramore a Nijel''s Point @(67.5,51.3|Dustwallow Marsh)'
+    de: 'flieg von Theramore nach Nijel''s Point @(67.5,51.3|Dustwallow Marsh)'
+    fr: 'vole de Theramore jusqu''à Nijel''s Point @(67.5,51.3|Dustwallow Marsh)'
   - id: xmr003
     k: A
     loc: out

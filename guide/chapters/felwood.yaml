@@ -341,10 +341,10 @@ sections:
   steps:
   - id: fw052
     k: G
-    en: fly from Everlook to Rut'theran Village. The flight changes at Talonbranch Glade and Auberdine.
-    it: vola da Everlook a Rut'theran Village. Il volo fa scalo a Talonbranch Glade e ad Auberdine.
-    de: 'flieg von Everlook nach Rut''theran Village. Der Flug wechselt am Talonbranch Glade und in Auberdine.'
-    fr: 'vole d''Everlook jusqu''à Rut''theran Village. Le vol fait escale à Talonbranch Glade et Auberdine.'
+    en: 'fly from Everlook to Rut''theran Village @(62.3,36.6|Winterspring). The flight changes at Talonbranch Glade and Auberdine.'
+    it: 'vola da Everlook a Rut''theran Village @(62.3,36.6|Winterspring). Il volo fa scalo a Talonbranch Glade e ad Auberdine.'
+    de: 'flieg von Everlook nach Rut''theran Village @(62.3,36.6|Winterspring). Der Flug wechselt am Talonbranch Glade und in Auberdine.'
+    fr: 'vole d''Everlook jusqu''à Rut''theran Village @(62.3,36.6|Winterspring). Le vol fait escale à Talonbranch Glade et Auberdine.'
   - id: fw053
     k: T
     en: '**Favored of Elune?** to Erelas Ambersky @(55.5,92.0|Teldrassil)'

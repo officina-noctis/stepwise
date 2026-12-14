@@ -25,10 +25,10 @@ sections:
   - id: xul003
     k: G
     loc: out
-    en: fly from Ironforge to Thelsamar
-    it: vola da Ironforge a Thelsamar
-    de: 'flieg von Ironforge nach Thelsamar'
-    fr: 'vole d''Ironforge jusqu''à Thelsamar'
+    en: 'fly from Ironforge to Thelsamar @(55.5,47.7|Ironforge)'
+    it: 'vola da Ironforge a Thelsamar @(55.5,47.7|Ironforge)'
+    de: 'flieg von Ironforge nach Thelsamar @(55.5,47.7|Ironforge)'
+    fr: 'vole d''Ironforge jusqu''à Thelsamar @(55.5,47.7|Ironforge)'
   - id: xul004
     k: A
     loc: out
@@ -218,10 +218,10 @@ sections:
   - id: xul030
     k: G
     loc: out
-    en: fly from Thelsamar to Ironforge
-    it: vola da Thelsamar a Ironforge
-    de: 'flieg von Thelsamar nach Ironforge'
-    fr: 'vole de Thelsamar jusqu''à Ironforge'
+    en: 'fly from Thelsamar to Ironforge @(33.9,50.8|Loch Modan)'
+    it: 'vola da Thelsamar a Ironforge @(33.9,50.8|Loch Modan)'
+    de: 'flieg von Thelsamar nach Ironforge @(33.9,50.8|Loch Modan)'
+    fr: 'vole de Thelsamar jusqu''à Ironforge @(33.9,50.8|Loch Modan)'
   - id: xul031
     k: T
     loc: out
@@ -281,10 +281,10 @@ sections:
   - id: xul039
     k: G
     loc: out
-    en: fly to Thelsamar and ride back south into the Badlands
-    it: vola a Thelsamar e torna a sud nelle Badlands
-    de: 'flieg nach Thelsamar und reite zurück nach Süden in die Badlands'
-    fr: 'vole jusqu''à Thelsamar et retourne vers le sud dans les Badlands'
+    en: 'fly to Thelsamar @(55.5,47.7|Ironforge) and ride back south into the Badlands'
+    it: 'vola a Thelsamar @(55.5,47.7|Ironforge) e torna a sud nelle Badlands'
+    de: 'flieg nach Thelsamar @(55.5,47.7|Ironforge) und reite zurück nach Süden in die Badlands'
+    fr: 'vole jusqu''à Thelsamar @(55.5,47.7|Ironforge) et retourne vers le sud dans les Badlands'
 - title: {en: '4 · Badlands, second round', it: '4 · Badlands, secondo giro', de: '4 · Badlands, zweite Runde', fr: '4 · Badlands, deuxième tour'}
   steps:
   - id: xul040
@@ -325,10 +325,10 @@ sections:
   - id: xul045
     k: G
     loc: out
-    en: fly to Thelsamar and ride to the Uldaman entrance, through the outer caves past Hammertoe's excavation
-    it: vola a Thelsamar e vai all'ingresso di Uldaman, attraverso le grotte esterne oltre lo scavo di Hammertoe
-    de: 'flieg nach Thelsamar und reite zum Eingang von Uldaman, durch die äußeren Höhlen an Hammertoes Ausgrabung vorbei'
-    fr: 'vole jusqu''à Thelsamar et va jusqu''à l''entrée d''Uldaman, par les grottes extérieures après l''excavation de Hammertoe'
+    en: 'fly to Thelsamar @(55.5,47.7|Ironforge) and ride to the Uldaman entrance, through the outer caves past Hammertoe''s excavation'
+    it: 'vola a Thelsamar @(55.5,47.7|Ironforge) e vai all''ingresso di Uldaman, attraverso le grotte esterne oltre lo scavo di Hammertoe'
+    de: 'flieg nach Thelsamar @(55.5,47.7|Ironforge) und reite zum Eingang von Uldaman, durch die äußeren Höhlen an Hammertoes Ausgrabung vorbei'
+    fr: 'vole jusqu''à Thelsamar @(55.5,47.7|Ironforge) et va jusqu''à l''entrée d''Uldaman, par les grottes extérieures après l''excavation de Hammertoe'
   - k: N
     en: 'Short on time? Drop The Lost Tablets of Will and skip the hearth: you save about 25 minutes and lose about 20,000 XP.'
     it: 'Poco tempo? Lascia The Lost Tablets of Will e salta la hearthstone: risparmi circa 25 minuti e perdi circa 20.000 XP.'
@@ -425,10 +425,10 @@ sections:
   - id: xul058
     k: G
     loc: out
-    en: fly from Thelsamar to Ironforge
-    it: vola da Thelsamar a Ironforge
-    de: 'flieg von Thelsamar nach Ironforge'
-    fr: 'vole de Thelsamar jusqu''à Ironforge'
+    en: 'fly from Thelsamar to Ironforge @(33.9,50.8|Loch Modan)'
+    it: 'vola da Thelsamar a Ironforge @(33.9,50.8|Loch Modan)'
+    de: 'flieg von Thelsamar nach Ironforge @(33.9,50.8|Loch Modan)'
+    fr: 'vole de Thelsamar jusqu''à Ironforge @(33.9,50.8|Loch Modan)'
   - id: xul059
     k: T
     loc: out

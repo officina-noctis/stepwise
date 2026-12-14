@@ -884,10 +884,10 @@ sections:
   steps:
   - id: hk142
     k: G
-    en: fly from the Summit of Eternity to the Tainted Foothills
-    it: vola dal Summit of Eternity alle Tainted Foothills
-    de: 'flieg vom Summit of Eternity zu den Tainted Foothills'
-    fr: 'vole du Summit of Eternity jusqu''aux Tainted Foothills'
+    en: 'fly from the Summit of Eternity to the Tainted Foothills @(68.7,46.8)'
+    it: 'vola dal Summit of Eternity alle Tainted Foothills @(68.7,46.8)'
+    de: 'flieg vom Summit of Eternity zu den Tainted Foothills @(68.7,46.8)'
+    fr: 'vole du Summit of Eternity jusqu''aux Tainted Foothills @(68.7,46.8)'
   - id: hk143
     k: T
     en: '**Rubble Rummage** to Kaylaena Springwhisper, north of Bluebell @(60.1,61.2)'
@@ -943,10 +943,10 @@ sections:
     fr: 'Tiala propose ensuite Paying Back the Pact, parmi les élites Blackthorne : avec un groupe seulement.'
   - id: hk151
     k: G
-    en: fly from the Summit of Eternity to Everlook
-    it: vola dal Summit of Eternity a Everlook
-    de: 'flieg vom Summit of Eternity nach Everlook'
-    fr: 'vole du Summit of Eternity jusqu''à Everlook'
+    en: 'fly from the Summit of Eternity to Everlook @(68.7,46.8)'
+    it: 'vola dal Summit of Eternity a Everlook @(68.7,46.8)'
+    de: 'flieg vom Summit of Eternity nach Everlook @(68.7,46.8)'
+    fr: 'vole du Summit of Eternity jusqu''à Everlook @(68.7,46.8)'
   - id: hk152
     k: T
     en: '**Mending Communications** to Innkeeper Vizzie, in Everlook''s inn @(61.4,38.8|Winterspring)'

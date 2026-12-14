@@ -9,10 +9,10 @@ sections:
   steps:
   - id: r2001
     k: G
-    en: fly from Menethil Harbor to Lakeshire
-    it: vola da Menethil Harbor a Lakeshire
-    de: 'flieg von Menethil Harbor nach Lakeshire'
-    fr: 'vole de Menethil Harbor jusqu''à Lakeshire'
+    en: 'fly from Menethil Harbor to Lakeshire @(9.5,59.7|Wetlands)'
+    it: 'vola da Menethil Harbor a Lakeshire @(9.5,59.7|Wetlands)'
+    de: 'flieg von Menethil Harbor nach Lakeshire @(9.5,59.7|Wetlands)'
+    fr: 'vole de Menethil Harbor jusqu''à Lakeshire @(9.5,59.7|Wetlands)'
   - id: r2002
     k: A
     en: '**Solomon''s Law** from Bailiff Conacher, in the Town Hall @(24.6,44.3)'

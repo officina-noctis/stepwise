@@ -46,10 +46,10 @@ sections:
   - id: ylb006
     k: G
     loc: out
-    en: fly from Kargath to Flame Crest
-    it: vola da Kargath a Flame Crest
-    de: 'flieg von Kargath nach Flame Crest'
-    fr: 'vole de Kargath jusqu''à Flame Crest'
+    en: 'fly from Kargath to Flame Crest @(4.0,44.8|Badlands)'
+    it: 'vola da Kargath a Flame Crest @(4.0,44.8|Badlands)'
+    de: 'flieg von Kargath nach Flame Crest @(4.0,44.8|Badlands)'
+    fr: 'vole de Kargath jusqu''à Flame Crest @(4.0,44.8|Badlands)'
   - id: ylb007
     k: A
     loc: out
@@ -215,10 +215,10 @@ sections:
   - id: ylb025
     k: G
     loc: out
-    en: fly from Flame Crest to Kargath
-    it: vola da Flame Crest a Kargath
-    de: 'flieg von Flame Crest nach Kargath'
-    fr: 'vole de Flame Crest jusqu''à Kargath'
+    en: 'fly from Flame Crest to Kargath @(65.7,24.2)'
+    it: 'vola da Flame Crest a Kargath @(65.7,24.2)'
+    de: 'flieg von Flame Crest nach Kargath @(65.7,24.2)'
+    fr: 'vole de Flame Crest jusqu''à Kargath @(65.7,24.2)'
   - id: ylb026
     k: T
     loc: out

@@ -25,10 +25,10 @@ sections:
   - id: ymr003
     k: G
     loc: out
-    en: fly to Shadowprey Village, on the south-west coast of Desolace
-    it: vola a Shadowprey Village, sulla costa sud-ovest di Desolace
-    de: 'flieg nach Shadowprey Village, an der Südwestküste von Desolace'
-    fr: 'vole jusqu''à Shadowprey Village, sur la côte sud-ouest de Desolace'
+    en: 'fly to Shadowprey Village @(45.1,63.9|Orgrimmar), on the south-west coast of Desolace'
+    it: 'vola a Shadowprey Village @(45.1,63.9|Orgrimmar), sulla costa sud-ovest di Desolace'
+    de: 'flieg nach Shadowprey Village @(45.1,63.9|Orgrimmar), an der Südwestküste von Desolace'
+    fr: 'vole jusqu''à Shadowprey Village @(45.1,63.9|Orgrimmar), sur la côte sud-ouest de Desolace'
 - title: {en: 2 · Desolace, it: 2 · Desolace, de: '2 · Desolace', fr: '2 · Desolace'}
   steps:
   - id: ymr004

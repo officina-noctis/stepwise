@@ -40,10 +40,10 @@ sections:
   - id: hb060
     k: G
     class: [shaman]
-    en: fly from Stormwind to Sentinel Hill and ride south to Stendel's Pond, just north of Moonbrook
-    it: vola da Stormwind a Sentinel Hill e cavalca a sud fino allo Stendel's Pond, appena a nord di Moonbrook
-    de: 'flieg von Stormwind nach Sentinel Hill und reite südlich zu Stendel''s Pond, gleich nördlich von Moonbrook'
-    fr: 'vole de Stormwind jusqu''à Sentinel Hill et va vers le sud jusqu''à Stendel''s Pond, juste au nord de Moonbrook'
+    en: 'fly from Stormwind to Sentinel Hill @(71.0,72.5|Stormwind City) and ride south to Stendel''s Pond, just north of Moonbrook'
+    it: 'vola da Stormwind a Sentinel Hill @(71.0,72.5|Stormwind City) e cavalca a sud fino allo Stendel''s Pond, appena a nord di Moonbrook'
+    de: 'flieg von Stormwind nach Sentinel Hill @(71.0,72.5|Stormwind City) und reite südlich zu Stendel''s Pond, gleich nördlich von Moonbrook'
+    fr: 'vole de Stormwind jusqu''à Sentinel Hill @(71.0,72.5|Stormwind City) et va vers le sud jusqu''à Stendel''s Pond, juste au nord de Moonbrook'
   - id: hb061
     k: D
     class: [shaman]
@@ -82,17 +82,17 @@ sections:
   - id: hb065
     k: G
     class: [shaman]
-    en: fly from Sentinel Hill to Lakeshire
-    it: vola da Sentinel Hill a Lakeshire
-    de: 'flieg von Sentinel Hill nach Lakeshire'
-    fr: 'vole de Sentinel Hill jusqu''à Lakeshire'
+    en: 'fly from Sentinel Hill to Lakeshire @(56.6,52.7|Westfall)'
+    it: 'vola da Sentinel Hill a Lakeshire @(56.6,52.7|Westfall)'
+    de: 'flieg von Sentinel Hill nach Lakeshire @(56.6,52.7|Westfall)'
+    fr: 'vole de Sentinel Hill jusqu''à Lakeshire @(56.6,52.7|Westfall)'
   - id: hb004
     k: G
     class: [priest, warrior, hunter, rogue, druid, mage, warlock, paladin]
-    en: fly from Stormwind to Lakeshire
-    it: vola da Stormwind a Lakeshire
-    de: 'flieg von Stormwind nach Lakeshire'
-    fr: 'vole de Stormwind jusqu''à Lakeshire'
+    en: 'fly from Stormwind to Lakeshire @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Lakeshire @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Lakeshire @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Lakeshire @(71.0,72.5|Stormwind City)'
   - id: hb005
     k: T
     en: '**Fallen in the Fen** to Dorin Songblade @(25.6,46.6|Redridge Mountains)'
@@ -107,10 +107,10 @@ sections:
     fr: '**What Comes Around...** à Guard Berton, si tu as fait The Stockade @(21.2,46.6|Redridge Mountains)'
   - id: hb007
     k: G
-    en: fly from Lakeshire to Menethil Harbor
-    it: vola da Lakeshire a Menethil Harbor
-    de: 'flieg von Lakeshire nach Menethil Harbor'
-    fr: 'vole de Lakeshire jusqu''à Menethil Harbor'
+    en: 'fly from Lakeshire to Menethil Harbor @(25.3,59.0|Redridge Mountains)'
+    it: 'vola da Lakeshire a Menethil Harbor @(25.3,59.0|Redridge Mountains)'
+    de: 'flieg von Lakeshire nach Menethil Harbor @(25.3,59.0|Redridge Mountains)'
+    fr: 'vole de Lakeshire jusqu''à Menethil Harbor @(25.3,59.0|Redridge Mountains)'
   - id: hb008
     k: G
     en: take the boat from Menethil Harbor to Southshore. It's new in Forever.
@@ -394,10 +394,10 @@ sections:
     fr: '**Costly Menace** à Darren Malvew'
   - id: hb050
     k: G
-    en: fly from Southshore to Ironforge
-    it: vola da Southshore a Ironforge
-    de: 'flieg von Southshore nach Ironforge'
-    fr: 'vole de Southshore jusqu''à Ironforge'
+    en: 'fly from Southshore to Ironforge @(49.3,52.3)'
+    it: 'vola da Southshore a Ironforge @(49.3,52.3)'
+    de: 'flieg von Southshore nach Ironforge @(49.3,52.3)'
+    fr: 'vole de Southshore jusqu''à Ironforge @(49.3,52.3)'
   - id: hb051
     k: T
     en: '**Letter to Stormpike** to Prospector Stormpike in the Hall of Explorers'
@@ -489,10 +489,10 @@ sections:
   - id: hb069
     k: G
     class: [shaman]
-    en: fly back from Thelsamar to Ironforge. If you'd rather save these ten minutes, *Alterac · Arathi Highlands* passes Stonewrought Dam at 36.
-    it: torna in volo da Thelsamar a Ironforge. Se preferisci risparmiare questi dieci minuti, *Alterac · Arathi Highlands* passa dalla Stonewrought Dam al 36.
-    de: 'flieg von Thelsamar zurück nach Ironforge. Wenn du dir diese zehn Minuten sparen willst: *Alterac · Arathi Highlands* kommt mit 36 am Stonewrought Dam vorbei.'
-    fr: 'retourne en volant de Thelsamar à Ironforge. Si tu préfères économiser ces dix minutes, *Alterac · Arathi Highlands* passe par Stonewrought Dam au niveau 36.'
+    en: 'fly back from Thelsamar to Ironforge @(33.9,50.8|Loch Modan). If you''d rather save these ten minutes, *Alterac · Arathi Highlands* passes Stonewrought Dam at 36.'
+    it: 'torna in volo da Thelsamar a Ironforge @(33.9,50.8|Loch Modan). Se preferisci risparmiare questi dieci minuti, *Alterac · Arathi Highlands* passa dalla Stonewrought Dam al 36.'
+    de: 'flieg von Thelsamar zurück nach Ironforge @(33.9,50.8|Loch Modan). Wenn du dir diese zehn Minuten sparen willst: *Alterac · Arathi Highlands* kommt mit 36 am Stonewrought Dam vorbei.'
+    fr: 'retourne en volant de Thelsamar à Ironforge @(33.9,50.8|Loch Modan). Si tu préfères économiser ces dix minutes, *Alterac · Arathi Highlands* passe par Stonewrought Dam au niveau 36.'
   - id: hb056
     k: A
     class: [warrior]

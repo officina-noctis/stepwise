@@ -58,10 +58,10 @@ sections:
     fr: 'apprends le point de vol de l''Undercity auprès de Michael Garrett @(63.2,48.6|Undercity)'
   - id: hn007
     k: G
-    en: 'fly to Tarren Mill from Michael Garrett'
-    it: 'vola a Tarren Mill da Michael Garrett'
-    de: 'flieg mit Michael Garrett nach Tarren Mill'
-    fr: 'vole jusqu''à Tarren Mill avec Michael Garrett'
+    en: 'fly to Tarren Mill from Michael Garrett @(63.2,48.6|Undercity)'
+    it: 'vola a Tarren Mill da Michael Garrett @(63.2,48.6|Undercity)'
+    de: 'flieg mit Michael Garrett nach Tarren Mill @(63.2,48.6|Undercity)'
+    fr: 'vole jusqu''à Tarren Mill avec Michael Garrett @(63.2,48.6|Undercity)'
   - id: hn008
     k: H
     en: 'set your hearthstone with Innkeeper Shay @(62.8,19.1)'

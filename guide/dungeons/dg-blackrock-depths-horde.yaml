@@ -25,10 +25,10 @@ sections:
   - id: ybd003
     k: G
     loc: out
-    en: fly to Kargath, in the Badlands
-    it: vola a Kargath, nelle Badlands
-    de: 'flieg nach Kargath, in den Badlands'
-    fr: 'vole jusqu''à Kargath, dans les Badlands'
+    en: 'fly to Kargath @(63.2,48.6|Undercity), in the Badlands'
+    it: 'vola a Kargath @(63.2,48.6|Undercity), nelle Badlands'
+    de: 'flieg nach Kargath @(63.2,48.6|Undercity), in den Badlands'
+    fr: 'vole jusqu''à Kargath @(63.2,48.6|Undercity), dans les Badlands'
 - title: {en: 2 · Kargath and Lotwil, it: 2 · Kargath e Lotwil, de: '2 · Kargath und Lotwil', fr: '2 · Kargath et Lotwil'}
   steps:
   - id: ybd004
@@ -183,10 +183,10 @@ sections:
   - id: ybd025
     k: G
     loc: out
-    en: fly to Flame Crest, then west into Blackrock Mountain and through the portal
-    it: vola a Flame Crest, poi a ovest in Blackrock Mountain e attraverso il portale
-    de: 'flieg nach Flame Crest, dann westlich in den Blackrock Mountain und durch das Portal'
-    fr: 'vole jusqu''à Flame Crest, puis va vers l''ouest dans Blackrock Mountain et passe le portail'
+    en: 'fly to Flame Crest @(4.0,44.8|Badlands), then west into Blackrock Mountain and through the portal'
+    it: 'vola a Flame Crest @(4.0,44.8|Badlands), poi a ovest in Blackrock Mountain e attraverso il portale'
+    de: 'flieg nach Flame Crest @(4.0,44.8|Badlands), dann westlich in den Blackrock Mountain und durch das Portal'
+    fr: 'vole jusqu''à Flame Crest @(4.0,44.8|Badlands), puis va vers l''ouest dans Blackrock Mountain et passe le portail'
 - title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: ybd026
@@ -313,10 +313,10 @@ sections:
   - id: ybd043
     k: G
     loc: out
-    en: fly from Flame Crest to Kargath
-    it: vola da Flame Crest a Kargath
-    de: 'flieg von Flame Crest nach Kargath'
-    fr: 'vole de Flame Crest jusqu''à Kargath'
+    en: 'fly from Flame Crest to Kargath @(65.7,24.2)'
+    it: 'vola da Flame Crest a Kargath @(65.7,24.2)'
+    de: 'flieg von Flame Crest nach Kargath @(65.7,24.2)'
+    fr: 'vole de Flame Crest jusqu''à Kargath @(65.7,24.2)'
   - id: ybd044
     k: T
     loc: out

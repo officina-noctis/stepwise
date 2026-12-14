@@ -11,10 +11,10 @@ sections:
   - id: ybh001
     k: G
     loc: out
-    en: fly to Valormok, in the west of Azshara
-    it: vola a Valormok, nell'ovest di Azshara
-    de: 'flieg nach Valormok, im Westen von Azshara'
-    fr: 'vole jusqu''à Valormok, dans l''ouest d''Azshara'
+    en: 'fly to Valormok @(45.1,63.9|Orgrimmar), in the west of Azshara'
+    it: 'vola a Valormok @(45.1,63.9|Orgrimmar), nell''ovest di Azshara'
+    de: 'flieg nach Valormok @(45.1,63.9|Orgrimmar), im Westen von Azshara'
+    fr: 'vole jusqu''à Valormok @(45.1,63.9|Orgrimmar), dans l''ouest d''Azshara'
   - id: ybh002
     k: A
     loc: out
@@ -153,10 +153,10 @@ sections:
   - id: ybh021
     k: G
     loc: out
-    en: fly from Valormok to Bloodvenom Post and ride north to Timbermaw Hold
-    it: vola da Valormok a Bloodvenom Post e cavalca a nord fino a Timbermaw Hold
-    de: 'flieg von Valormok zum Bloodvenom Post und reite nach Norden zur Timbermaw Hold'
-    fr: 'vole de Valormok jusqu''à Bloodvenom Post et va vers le nord jusqu''à Timbermaw Hold'
+    en: 'fly from Valormok to Bloodvenom Post @(22.0,49.6) and ride north to Timbermaw Hold'
+    it: 'vola da Valormok a Bloodvenom Post @(22.0,49.6) e cavalca a nord fino a Timbermaw Hold'
+    de: 'flieg von Valormok zum Bloodvenom Post @(22.0,49.6) und reite nach Norden zur Timbermaw Hold'
+    fr: 'vole de Valormok jusqu''à Bloodvenom Post @(22.0,49.6) et va vers le nord jusqu''à Timbermaw Hold'
   - id: ybh022
     k: T
     loc: out

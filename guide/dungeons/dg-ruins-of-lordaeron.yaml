@@ -118,10 +118,10 @@ sections:
   - id: xrl015
     k: G
     loc: out
-    en: fly from Stormwind to Darkshire
-    it: vola da Stormwind a Darkshire
-    de: 'flieg von Stormwind nach Darkshire'
-    fr: 'vole de Stormwind jusqu''à Darkshire'
+    en: 'fly from Stormwind to Darkshire @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Darkshire @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Darkshire @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Darkshire @(71.0,72.5|Stormwind City)'
   - id: xrl016
     k: T
     loc: out

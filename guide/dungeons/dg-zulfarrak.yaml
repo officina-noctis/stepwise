@@ -25,10 +25,10 @@ sections:
   - id: xzf003
     k: G
     loc: out
-    en: fly to Southshore and ride north-west to Dalaran
-    it: vola a Southshore e vai a nord-ovest fino a Dalaran
-    de: 'flieg nach Southshore und reite nach Nordwesten nach Dalaran'
-    fr: 'vole jusqu''à Southshore et va vers le nord-ouest jusqu''à Dalaran'
+    en: 'fly to Southshore @(55.5,47.7|Ironforge) and ride north-west to Dalaran'
+    it: 'vola a Southshore @(55.5,47.7|Ironforge) e vai a nord-ovest fino a Dalaran'
+    de: 'flieg nach Southshore @(55.5,47.7|Ironforge) und reite nach Nordwesten nach Dalaran'
+    fr: 'vole jusqu''à Southshore @(55.5,47.7|Ironforge) et va vers le nord-ouest jusqu''à Dalaran'
   - id: xzf004
     k: A
     loc: out
@@ -123,10 +123,10 @@ sections:
   - id: xzf013
     k: G
     loc: out
-    en: fly from Aerie Peak to Nethergarde Keep
-    it: vola da Aerie Peak a Nethergarde Keep
-    de: 'flieg von Aerie Peak nach Nethergarde Keep'
-    fr: 'vole d''Aerie Peak jusqu''à Nethergarde Keep'
+    en: 'fly from Aerie Peak to Nethergarde Keep @(11.1,46.1|The Hinterlands)'
+    it: 'vola da Aerie Peak a Nethergarde Keep @(11.1,46.1|The Hinterlands)'
+    de: 'flieg von Aerie Peak nach Nethergarde Keep @(11.1,46.1|The Hinterlands)'
+    fr: 'vole d''Aerie Peak jusqu''à Nethergarde Keep @(11.1,46.1|The Hinterlands)'
   - id: xzf014
     k: T
     loc: out
@@ -144,10 +144,10 @@ sections:
   - id: xzf016
     k: G
     loc: out
-    en: fly to Menethil Harbor and take the boat to Theramore
-    it: vola a Menethil Harbor e prendi la nave per Theramore
-    de: 'flieg nach Menethil Harbor und nimm das Schiff nach Theramore'
-    fr: 'vole jusqu''à Menethil Harbor et prends le bateau jusqu''à Theramore'
+    en: 'fly to Menethil Harbor @(65.5,24.4|Blasted Lands) and take the boat to Theramore'
+    it: 'vola a Menethil Harbor @(65.5,24.4|Blasted Lands) e prendi la nave per Theramore'
+    de: 'flieg nach Menethil Harbor @(65.5,24.4|Blasted Lands) und nimm das Schiff nach Theramore'
+    fr: 'vole jusqu''à Menethil Harbor @(65.5,24.4|Blasted Lands) et prends le bateau jusqu''à Theramore'
 - title: {en: 2 · Dustwallow Marsh and Tanaris, it: 2 · Dustwallow Marsh e Tanaris, de: '2 · Dustwallow Marsh und Tanaris', fr: '2 · Dustwallow Marsh et Tanaris'}
   steps:
   - id: xzf017
@@ -167,10 +167,10 @@ sections:
   - id: xzf019
     k: G
     loc: out
-    en: fly from Theramore to Gadgetzan
-    it: vola da Theramore a Gadgetzan
-    de: 'flieg von Theramore nach Gadgetzan'
-    fr: 'vole de Theramore jusqu''à Gadgetzan'
+    en: 'fly from Theramore to Gadgetzan @(67.5,51.3|Dustwallow Marsh)'
+    it: 'vola da Theramore a Gadgetzan @(67.5,51.3|Dustwallow Marsh)'
+    de: 'flieg von Theramore nach Gadgetzan @(67.5,51.3|Dustwallow Marsh)'
+    fr: 'vole de Theramore jusqu''à Gadgetzan @(67.5,51.3|Dustwallow Marsh)'
   - id: xzf020
     k: A
     loc: out
@@ -211,10 +211,10 @@ sections:
   - id: xzf025
     k: G
     loc: out
-    en: fly from Gadgetzan to Thalanaar and ride west into central Feralas
-    it: vola da Gadgetzan a Thalanaar e vai a ovest nel centro di Feralas
-    de: 'flieg von Gadgetzan nach Thalanaar und reite westlich ins zentrale Feralas'
-    fr: 'vole de Gadgetzan jusqu''à Thalanaar et va vers l''ouest dans le centre de Feralas'
+    en: 'fly from Gadgetzan to Thalanaar @(51.0,29.3) and ride west into central Feralas'
+    it: 'vola da Gadgetzan a Thalanaar @(51.0,29.3) e vai a ovest nel centro di Feralas'
+    de: 'flieg von Gadgetzan nach Thalanaar @(51.0,29.3) und reite westlich ins zentrale Feralas'
+    fr: 'vole de Gadgetzan jusqu''à Thalanaar @(51.0,29.3) et va vers l''ouest dans le centre de Feralas'
   - id: xzf026
     k: D
     loc: out
@@ -225,10 +225,10 @@ sections:
   - id: xzf027
     k: G
     loc: out
-    en: fly from Thalanaar to Gadgetzan and ride to Steamwheedle Port
-    it: vola da Thalanaar a Gadgetzan e vai a Steamwheedle Port
-    de: 'flieg von Thalanaar nach Gadgetzan und reite nach Steamwheedle Port'
-    fr: 'vole de Thalanaar jusqu''à Gadgetzan et va jusqu''à Steamwheedle Port'
+    en: 'fly from Thalanaar to Gadgetzan @(89.5,45.9|Feralas) and ride to Steamwheedle Port'
+    it: 'vola da Thalanaar a Gadgetzan @(89.5,45.9|Feralas) e vai a Steamwheedle Port'
+    de: 'flieg von Thalanaar nach Gadgetzan @(89.5,45.9|Feralas) und reite nach Steamwheedle Port'
+    fr: 'vole de Thalanaar jusqu''à Gadgetzan @(89.5,45.9|Feralas) et va jusqu''à Steamwheedle Port'
   - id: xzf028
     k: T
     loc: out

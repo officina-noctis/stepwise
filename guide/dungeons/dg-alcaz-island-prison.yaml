@@ -25,10 +25,10 @@ sections:
   - id: xap003
     k: G
     loc: out
-    en: fly from Stormwind to Southshore and ride north-west to Dalaran
-    it: vola da Stormwind a Southshore e vai a nord-ovest fino a Dalaran
-    de: 'flieg von Stormwind nach Southshore und reite nach Nordwesten nach Dalaran'
-    fr: 'vole de Stormwind jusqu''à Southshore et va vers le nord-ouest jusqu''à Dalaran'
+    en: 'fly from Stormwind to Southshore @(71.0,72.5|Stormwind City) and ride north-west to Dalaran'
+    it: 'vola da Stormwind a Southshore @(71.0,72.5|Stormwind City) e vai a nord-ovest fino a Dalaran'
+    de: 'flieg von Stormwind nach Southshore @(71.0,72.5|Stormwind City) und reite nach Nordwesten nach Dalaran'
+    fr: 'vole de Stormwind jusqu''à Southshore @(71.0,72.5|Stormwind City) et va vers le nord-ouest jusqu''à Dalaran'
   - id: xap004
     k: A
     loc: out
@@ -213,10 +213,10 @@ sections:
   - id: xap029
     k: G
     loc: out
-    en: fly to Sentinel Hill and ride to Moonbrook
-    it: vola a Sentinel Hill e vai a Moonbrook
-    de: 'flieg nach Sentinel Hill und reite nach Moonbrook'
-    fr: 'vole jusqu''à Sentinel Hill et va à Moonbrook'
+    en: 'fly to Sentinel Hill @(71.0,72.5|Stormwind City) and ride to Moonbrook'
+    it: 'vola a Sentinel Hill @(71.0,72.5|Stormwind City) e vai a Moonbrook'
+    de: 'flieg nach Sentinel Hill @(71.0,72.5|Stormwind City) und reite nach Moonbrook'
+    fr: 'vole jusqu''à Sentinel Hill @(71.0,72.5|Stormwind City) et va à Moonbrook'
   - id: xap030
     k: T
     loc: out

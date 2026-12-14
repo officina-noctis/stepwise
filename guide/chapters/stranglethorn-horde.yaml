@@ -204,10 +204,10 @@ sections:
   - id: sv022
     k: G
     race: [tauren]
-    en: 'fly to Thunder Bluff from Doras'
-    it: 'vola a Thunder Bluff da Doras'
-    de: 'flieg mit Doras nach Thunder Bluff'
-    fr: 'vole jusqu''à Thunder Bluff avec Doras'
+    en: 'fly to Thunder Bluff from Doras @(45.1,63.9|Orgrimmar)'
+    it: 'vola a Thunder Bluff da Doras @(45.1,63.9|Orgrimmar)'
+    de: 'flieg mit Doras nach Thunder Bluff @(45.1,63.9|Orgrimmar)'
+    fr: 'vole jusqu''à Thunder Bluff avec Doras @(45.1,63.9|Orgrimmar)'
   - id: sv023
     k: TR
     race: [tauren]

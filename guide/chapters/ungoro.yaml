@@ -21,10 +21,10 @@ sections:
     fr: '**Akiris by the Bundle** à Privateer Groy, sur les quais où le bateau accoste @(68.8,53.2|Dustwallow Marsh)'
   - id: ug003
     k: G
-    en: fly from Theramore to Ratchet
-    it: vola da Theramore a Ratchet
-    de: 'flieg von Theramore nach Ratchet'
-    fr: 'vole de Theramore jusqu''à Ratchet'
+    en: 'fly from Theramore to Ratchet @(67.5,51.3|Dustwallow Marsh)'
+    it: 'vola da Theramore a Ratchet @(67.5,51.3|Dustwallow Marsh)'
+    de: 'flieg von Theramore nach Ratchet @(67.5,51.3|Dustwallow Marsh)'
+    fr: 'vole de Theramore jusqu''à Ratchet @(67.5,51.3|Dustwallow Marsh)'
   - id: ug059
     k: T
     class: [warlock]
@@ -47,10 +47,10 @@ sections:
     fr: '**The Stone Circle** : le Stone Circle sur la colline juste au sud-ouest du maître de vol de Ratchet @(62.5,38.5|The Barrens)'
   - id: ug005
     k: G
-    en: fly from Ratchet to Gadgetzan
-    it: vola da Ratchet a Gadgetzan
-    de: 'flieg von Ratchet nach Gadgetzan'
-    fr: 'vole de Ratchet jusqu''à Gadgetzan'
+    en: 'fly from Ratchet to Gadgetzan @(63.1,37.2|The Barrens)'
+    it: 'vola da Ratchet a Gadgetzan @(63.1,37.2|The Barrens)'
+    de: 'flieg von Ratchet nach Gadgetzan @(63.1,37.2|The Barrens)'
+    fr: 'vole de Ratchet jusqu''à Gadgetzan @(63.1,37.2|The Barrens)'
 - title: 2 · Gadgetzan (49)
   steps:
   - id: ug006

@@ -10,10 +10,10 @@ sections:
   steps:
   - id: fh001
     k: G
-    en: 'fly from Orgrimmar to Splintertree Post'
-    it: 'vola da Orgrimmar a Splintertree Post'
-    de: 'flieg von Orgrimmar nach Splintertree Post'
-    fr: 'vole d''Orgrimmar jusqu''à Splintertree Post'
+    en: 'fly from Orgrimmar to Splintertree Post @(45.1,63.9|Orgrimmar)'
+    it: 'vola da Orgrimmar a Splintertree Post @(45.1,63.9|Orgrimmar)'
+    de: 'flieg von Orgrimmar nach Splintertree Post @(45.1,63.9|Orgrimmar)'
+    fr: 'vole d''Orgrimmar jusqu''à Splintertree Post @(45.1,63.9|Orgrimmar)'
   - id: fh002
     k: G
     en: 'ride west along the road out of Splintertree Post, then take the road north into Felwood. Grazle, a friendly furbolg, stands by the road just past the border @(50.9,85.0)'
@@ -317,10 +317,10 @@ sections:
   steps:
   - id: fh048
     k: G
-    en: 'fly from Everlook to Camp Mojache'
-    it: 'vola da Everlook a Camp Mojache'
-    de: 'flieg von Everlook nach Camp Mojache'
-    fr: 'vole d''Everlook jusqu''à Camp Mojache'
+    en: 'fly from Everlook to Camp Mojache @(60.5,36.3|Winterspring)'
+    it: 'vola da Everlook a Camp Mojache @(60.5,36.3|Winterspring)'
+    de: 'flieg von Everlook nach Camp Mojache @(60.5,36.3|Winterspring)'
+    fr: 'vole d''Everlook jusqu''à Camp Mojache @(60.5,36.3|Winterspring)'
   - id: fh049
     k: T
     en: '**Return to Witch Doctor Uzer''i** to Witch Doctor Uzer''i @(74.4,43.4|Feralas)'

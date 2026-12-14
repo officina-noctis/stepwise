@@ -34,10 +34,10 @@ sections:
     fr: '**Power Overwhelming** et **A Green Sample**, si tu les as finies dans la City of Dalaran : la première à High Sorcerer Andromath @(48.9,87.7|Stormwind City), la seconde à Shylamiir @(31.4,63.0|Stormwind City)'
   - id: s1004
     k: G
-    en: fly from Stormwind to Darkshire
-    it: vola da Stormwind a Darkshire
-    de: 'flieg von Stormwind nach Darkshire'
-    fr: 'vole de Stormwind jusqu''à Darkshire'
+    en: 'fly from Stormwind to Darkshire @(71.0,72.5|Stormwind City)'
+    it: 'vola da Stormwind a Darkshire @(71.0,72.5|Stormwind City)'
+    de: 'flieg von Stormwind nach Darkshire @(71.0,72.5|Stormwind City)'
+    fr: 'vole de Stormwind jusqu''à Darkshire @(71.0,72.5|Stormwind City)'
   - id: s1005
     k: S
     en: 'abandon **Finding the Shadowy Figure**: the rest of the chain is worth too little at this level and goes back to the far west of Duskwood'

@@ -482,10 +482,10 @@ sections:
     fr: 'apprends le point de vol de Moonglade auprès de Faustron, à l''ouest du lac @(32.1,66.6|Moonglade)'
   - id: hx077
     k: G
-    en: 'fly from Moonglade to Everlook'
-    it: 'vola da Moonglade a Everlook'
-    de: 'flieg von Moonglade nach Everlook'
-    fr: 'vole de Moonglade jusqu''à Everlook'
+    en: 'fly from Moonglade to Everlook @(32.1,66.6|Moonglade)'
+    it: 'vola da Moonglade a Everlook @(32.1,66.6|Moonglade)'
+    de: 'flieg von Moonglade nach Everlook @(32.1,66.6|Moonglade)'
+    fr: 'vole de Moonglade jusqu''à Everlook @(32.1,66.6|Moonglade)'
   - id: hx078
     k: T
     en: '**Premiere Parts** to Nami, between Everlook''s flight masters @(61.3,36.9|Winterspring)'
@@ -506,10 +506,10 @@ sections:
     fr: '**Crate Expectations** auprès de Nami. Les cellules de sa caisse s''épuisent avec le temps et les chocs : vole directement jusqu''aux Tainted Foothills et apporte-la à Kaylaena, sans détour ni combat (environ quatre minutes).'
   - id: hx081
     k: G
-    en: 'fly from Everlook to the Tainted Foothills'
-    it: 'vola da Everlook alle Tainted Foothills'
-    de: 'flieg von Everlook zu den Tainted Foothills'
-    fr: 'vole d''Everlook jusqu''aux Tainted Foothills'
+    en: 'fly from Everlook to the Tainted Foothills @(60.5,36.3|Winterspring)'
+    it: 'vola da Everlook alle Tainted Foothills @(60.5,36.3|Winterspring)'
+    de: 'flieg von Everlook zu den Tainted Foothills @(60.5,36.3|Winterspring)'
+    fr: 'vole d''Everlook jusqu''aux Tainted Foothills @(60.5,36.3|Winterspring)'
   - id: hx082
     k: T
     en: '**Crate Expectations** and **Kindling, Kinda** to Kaylaena Springwhisper, north of Bluebell @(60.1,61.2)'

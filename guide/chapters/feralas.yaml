@@ -404,10 +404,10 @@ sections:
     fr: '**The Sunken Temple** auprès d''Angelas Moonbreeze, si tu es niveau 46. Elle va à Marvon Rivetseeker à Tanaris : garde-la.'
   - id: fe061
     k: G
-    en: fly from Feathermoon Stronghold to Thalanaar
-    it: vola da Feathermoon Stronghold a Thalanaar
-    de: 'flieg von Feathermoon Stronghold nach Thalanaar'
-    fr: 'vole de Feathermoon Stronghold jusqu''à Thalanaar'
+    en: 'fly from Feathermoon Stronghold to Thalanaar @(30.2,43.2)'
+    it: 'vola da Feathermoon Stronghold a Thalanaar @(30.2,43.2)'
+    de: 'flieg von Feathermoon Stronghold nach Thalanaar @(30.2,43.2)'
+    fr: 'vole de Feathermoon Stronghold jusqu''à Thalanaar @(30.2,43.2)'
   - k: N
     en: 'Next: east into Thousand Needles and south to Tanaris (chapter *Tanaris*).'
     it: 'Prossima tappa: a est in Thousand Needles e poi a sud verso Tanaris (capitolo *Tanaris*).'

@@ -30,10 +30,10 @@ sections:
   steps:
   - id: sx004
     k: G
-    en: 'fly from Everlook to Marshal''s Refuge, in Un''Goro Crater'
-    it: 'vola da Everlook a Marshal''s Refuge, a Un''Goro Crater'
-    de: 'flieg von Everlook zum Marshal''s Refuge, im Un''Goro Crater'
-    fr: 'vole d''Everlook jusqu''à Marshal''s Refuge, à Un''Goro Crater'
+    en: 'fly from Everlook to Marshal''s Refuge @(60.5,36.3|Winterspring), in Un''Goro Crater'
+    it: 'vola da Everlook a Marshal''s Refuge @(60.5,36.3|Winterspring), a Un''Goro Crater'
+    de: 'flieg von Everlook zum Marshal''s Refuge @(60.5,36.3|Winterspring), im Un''Goro Crater'
+    fr: 'vole d''Everlook jusqu''à Marshal''s Refuge @(60.5,36.3|Winterspring), à Un''Goro Crater'
   - k: N
     en: 'The Shaper''s Terrace''s entrance is on the hill above Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): if a group forms in ten minutes, it''s a bonus run at 58–60.'
     it: 'L''ingresso di The Shaper''s Terrace è sulla collina sopra Marshal''s Refuge @(48.1,6.1|Un''Goro Crater): se si forma un gruppo in dieci minuti, è una run extra al 58–60.'

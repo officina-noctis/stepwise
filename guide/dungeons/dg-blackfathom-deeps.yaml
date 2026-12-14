@@ -62,10 +62,10 @@ sections:
   - id: xbf008
     k: G
     loc: out
-    en: fly from Auberdine to Rut'theran Village and take the portal up to Darnassus
-    it: vola da Auberdine a Rut'theran Village e prendi il portale per Darnassus
-    de: 'flieg von Auberdine nach Rut''theran Village und nimm das Portal hoch nach Darnassus'
-    fr: 'vole d''Auberdine jusqu''à Rut''theran Village et prends le portail jusqu''à Darnassus'
+    en: 'fly from Auberdine to Rut''theran Village @(36.3,45.6|Darkshore) and take the portal up to Darnassus'
+    it: 'vola da Auberdine a Rut''theran Village @(36.3,45.6|Darkshore) e prendi il portale per Darnassus'
+    de: 'flieg von Auberdine nach Rut''theran Village @(36.3,45.6|Darkshore) und nimm das Portal hoch nach Darnassus'
+    fr: 'vole d''Auberdine jusqu''à Rut''theran Village @(36.3,45.6|Darkshore) et prends le portail jusqu''à Darnassus'
   - id: xbf009
     k: A
     loc: out
@@ -164,10 +164,10 @@ sections:
   - id: xbf022
     k: G
     loc: out
-    en: fly from Auberdine to Rut'theran Village and take the portal up to Darnassus
-    it: vola da Auberdine a Rut'theran Village e prendi il portale per Darnassus
-    de: 'flieg von Auberdine nach Rut''theran Village und nimm das Portal hoch nach Darnassus'
-    fr: 'vole d''Auberdine jusqu''à Rut''theran Village et prends le portail jusqu''à Darnassus'
+    en: 'fly from Auberdine to Rut''theran Village @(36.3,45.6|Darkshore) and take the portal up to Darnassus'
+    it: 'vola da Auberdine a Rut''theran Village @(36.3,45.6|Darkshore) e prendi il portale per Darnassus'
+    de: 'flieg von Auberdine nach Rut''theran Village @(36.3,45.6|Darkshore) und nimm das Portal hoch nach Darnassus'
+    fr: 'vole d''Auberdine jusqu''à Rut''theran Village @(36.3,45.6|Darkshore) et prends le portail jusqu''à Darnassus'
   - id: xbf023
     k: T
     loc: out

@@ -320,10 +320,10 @@ sections:
   steps:
   - id: tn047
     k: G
-    en: fly from Gadgetzan to Auberdine. The flight changes at Theramore.
-    it: vola da Gadgetzan ad Auberdine. Il volo fa scalo a Theramore.
-    de: 'flieg von Gadgetzan nach Auberdine. Der Flug wechselt in Theramore.'
-    fr: 'vole de Gadgetzan jusqu''à Auberdine. Le vol fait escale à Theramore.'
+    en: 'fly from Gadgetzan to Auberdine @(51.0,29.3). The flight changes at Theramore.'
+    it: 'vola da Gadgetzan ad Auberdine @(51.0,29.3). Il volo fa scalo a Theramore.'
+    de: 'flieg von Gadgetzan nach Auberdine @(51.0,29.3). Der Flug wechselt in Theramore.'
+    fr: 'vole de Gadgetzan jusqu''à Auberdine @(51.0,29.3). Le vol fait escale à Theramore.'
   - id: tn049
     k: G
     en: take the boat from Auberdine's dock to Rut'theran Village

@@ -76,10 +76,10 @@ sections:
   - id: xsm010
     k: G
     loc: out
-    en: fly from Nijel's Point to Auberdine, take the boat to Menethil Harbor, then the boat to Southshore, its first stop
-    it: vola da Nijel's Point ad Auberdine, prendi la nave per Menethil Harbor, poi quella per Southshore, la prima fermata
-    de: 'flieg von Nijel''s Point nach Auberdine, nimm das Schiff nach Menethil Harbor, dann das Schiff nach Southshore, dem ersten Halt'
-    fr: 'vole de Nijel''s Point jusqu''à Auberdine, prends le bateau jusqu''à Menethil Harbor, puis le bateau jusqu''à Southshore, la première escale'
+    en: 'fly from Nijel''s Point to Auberdine @(64.7,10.5|Desolace), take the boat to Menethil Harbor, then the boat to Southshore, its first stop'
+    it: 'vola da Nijel''s Point ad Auberdine @(64.7,10.5|Desolace), prendi la nave per Menethil Harbor, poi quella per Southshore, la prima fermata'
+    de: 'flieg von Nijel''s Point nach Auberdine @(64.7,10.5|Desolace), nimm das Schiff nach Menethil Harbor, dann das Schiff nach Southshore, dem ersten Halt'
+    fr: 'vole de Nijel''s Point jusqu''à Auberdine @(64.7,10.5|Desolace), prends le bateau jusqu''à Menethil Harbor, puis le bateau jusqu''à Southshore, la première escale'
 - title: {en: 3 · Southshore and Dalaran, it: 3 · Southshore e Dalaran, de: '3 · Southshore und Dalaran', fr: '3 · Southshore et Dalaran'}
   steps:
   - id: xsm011
