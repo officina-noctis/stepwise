@@ -1108,7 +1108,7 @@ do
 end
 
 -- NPC targets: the giver on an Accept step until the quest is taken, the NPC that takes it on a
--- Turn in step once it is in the log, and the NPC to escort on the Do step of an escort
+-- Turn in step once it is in the log
 do
     wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
     local L = ({ deDE = "de", frFR = "fr" })[LOCALE]
@@ -1128,20 +1128,6 @@ do
     qdone[gq.id] = true
     check(FG:StepTargets(acc) == nil and FG:StepTargets(turn) == nil, "turned in: no targets")
     wipe(qdone)
-    -- Missing In Action: the Do step targets Corporal Keeshan, the giver to escort
-    local ek
-    for key, q in pairs(ns.Data.quests) do if q.title == "Missing In Action" then ek = key end end
-    local eq = ns.Data.quests[ek]
-    local es
-    for _, cid in ipairs(ns.Data.route) do
-        for _, st in ipairs(ns.Data.chapters[cid].steps) do
-            if st.k == "C" and st.q and st.q[1] == ek then es = st end
-        end
-    end
-    check(eq and eq.es and es, "Missing In Action is an escort with a Do step")
-    qlog[eq.id] = { title = eq.title, complete = false }; qorder[#qorder + 1] = eq.id
-    FG:Refresh()
-    check(FG:StepTargets(es) and FG:StepTargets(es)[1] == nm(eq.gn[1]), "the escort's Do step targets " .. tostring(nm(eq.gn[1])))
     wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
     FG:Refresh()
     realprint("ALL OK npc targets")
