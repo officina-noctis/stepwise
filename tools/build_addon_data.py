@@ -668,25 +668,6 @@ class Questie:
         ids = ids if isinstance(ids, list) else []
         return [int(i) for i in ids if isinstance(i, (int, float)) and int(i) in self.npcs][:MAX_TARGETS]
 
-    def escorts(self, q, givers, texts):
-        """Whether the quest's event objective is about its giver: an escort or a giver to protect.
-        True when the text of the objective or of a Do step talks of an escort and names the giver,
-        not as the place to go ("to Spraggle Frock")."""
-        te = q.get("triggerEnd")
-        te = as_list(te, 2) if te else None
-        if not te or not isinstance(te[0], str):
-            return False
-        hay = " ".join([te[0]] + list(texts)).lower()
-        if not ESCORT_WORDS.search(hay):
-            return False
-        for nid in givers:
-            name = (self.npcs[nid].get("name") or "").lower()
-            text = re.sub(r"\b(to|at) " + re.escape(name), " ", hay)
-            for w in re.findall(r"[\w'-]+", name):
-                if len(w) >= 4 and w not in GENERIC_WORDS and w not in ESCORT_SKIP and re.search(r"(?<!to )(?<!at )\b" + re.escape(w) + r"\b", text):
-                    return True
-        return False
-
     def objective_list(self, q):
         """[(name, points)] for each objective, in quest order: creatures, objects, items, kill credit."""
         obj = as_list(q.get("objectives"), 6)
@@ -777,9 +758,6 @@ class Questie:
 
 # the most mobs one objective's target button tries: a common drop has dozens
 MAX_TARGETS = 5
-# name words that don't make the giver the one to escort
-ESCORT_WORDS = re.compile(r"\b(escort\w*|protect\w*|rescue\w*|escap\w*|free|freed|save|safety|safely|follow\w*|lead|march|jail)\b")
-ESCORT_SKIP = {"captured", "sentinel", "lost", "marshal", "warlord", "high", "executor", "gryphon", "master"}
 
 
 def npc_name_lookup(folder):
@@ -953,9 +931,6 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
         # the NPCs that give and take the quest: a click on its Accept or Turn in step targets them
         q["gn"] = qdb.npc_ids(qq.get("startedBy")) or None
         q["fn"] = qdb.npc_ids(qq.get("finishedBy")) or None
-        # an escort: the Do step targets the NPC to escort, the giver named in the objective or the step
-        if q["gn"] and qdb.escorts(qq, q["gn"], [t for k, t, z in steps if k == "C"]):
-            q["es"] = True
     for q in quests.values():
         q.pop("qid", None)
     return report

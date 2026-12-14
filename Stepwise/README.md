@@ -31,7 +31,7 @@ under them gives the XP ready to turn in for quests of other chapters. The skull
 
 Clicking a step with mobs still to kill, or mobs that drop what it still needs, targets the nearest of those mobs, alive, besides setting the waypoint; when an objective is done its mobs leave the list. Several steps open at once each target their own mobs, so you can switch from one quest's mobs to another's. The step's tooltip names them.
 
-The other quest steps target their NPC the same way: an Accept step the quest giver, until you take the quest; a Turn in step the NPC that takes it. On an escort the Do step targets the NPC to escort, handy when other players crowd it.
+The other quest steps target their NPC the same way: an Accept step the quest giver, until you take the quest; a Turn in step the NPC that takes it. So on a busy escort you spot its NPC as soon as it's back.
 
 A step whose quest item has a "Use:" effect, like the Draco-Incarcinatrix 900, shows that item on its right while it's in your bags: click it to use it. Only that step gives up some width for it.
 
