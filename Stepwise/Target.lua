@@ -1,8 +1,11 @@
--- Stepwise: targeting the mobs of a Do step. A click on a step with mobs still to kill (or that
--- drop what it still needs) targets the nearest of them, besides setting the waypoint as on any row.
--- Targeting needs secure buttons: the game lets an addon change them only out of combat. So the
--- buttons sit on UIParent over the rows, placed out of combat, and in combat the guide keeps its
--- rows still.
+-- Stepwise: targeting the mobs of a Do step, and using its quest item. A click on a step with mobs
+-- still to kill (or that drop what it still needs) targets the nearest of them, besides setting the
+-- waypoint as on any row. A step whose quest item has a "Use:" effect shows it on the right; a click
+-- uses it.
+-- Targeting and items need secure buttons: the game lets an addon change them only out of combat.
+-- So the buttons sit on UIParent over the rows, placed out of combat, and in combat the guide keeps
+-- its rows still. An item whose button no longer lies over it (the window hidden or collapsed in a
+-- fight) fades until the fight is over.
 local _, ns = ...
 local FG = ns.FG
 local Data = ns.Data
@@ -63,15 +66,50 @@ function FG:TargetMacro(names)
     return table.concat(lines, "\n")
 end
 
-local function newSecureButton(name)
+local function newSecureButton(name, kind)
     local b = CreateFrame("Button", name, UIParent, "SecureActionButtonTemplate")
     -- the click fires on press or release, whichever the game's key-down setting uses
     b:RegisterForClicks("AnyUp", "AnyDown")
-    b:SetAttribute("type1", "macro")
+    b:SetAttribute("type1", kind or "macro")
     return b
 end
 
-local pool = {}
+-- Item API: the classic globals, or the C_Item / C_Container ones of newer clients.
+local function api(global, ns, fn)
+    return function(...)
+        local f = _G[global] or (_G[ns] and _G[ns][fn])
+        if f then return f(...) end
+    end
+end
+local getItemCount = api("GetItemCount", "C_Item", "GetItemCount")
+local getItemSpell = api("GetItemSpell", "C_Item", "GetItemSpell")
+local getItemIcon = api("GetItemIcon", "C_Item", "GetItemIconByID")
+local getItemCooldown = api("GetItemCooldown", "C_Container", "GetItemCooldown")
+
+-- The quest item a Do step needs used: the one the quest giver handed over, if it is in your bags
+-- and has a "Use:" effect. nil when there's none.
+function FG:StepItem(step)
+    if not step or step.k ~= "C" or not step.q then return nil end
+    for _, key in ipairs(step.q) do
+        local q = Data.quests[key]
+        local id = q and q.si
+        if id and self:QuestState(key) == 1 and (getItemCount(id) or 0) > 0 and getItemSpell(id) then
+            return id
+        end
+    end
+    return nil
+end
+
+-- The item's picture in a row: icon, count past 1, cooldown.
+function FG:SkinItem(f, id)
+    f.icon:SetTexture(getItemIcon(id) or "Interface\\Icons\\INV_Misc_QuestionMark")
+    local n = getItemCount(id) or 0
+    f.count:SetText(n > 1 and n or "")
+    local start, dur, on = getItemCooldown(id)
+    if start and dur and dur > 0 and on ~= 0 and on ~= false then f.cd:SetCooldown(start, dur) else f.cd:SetCooldown(0, 0) end
+end
+
+local pool, items = {}, {}
 
 -- The row's own click, after the secure one: left, the waypoint; right, done or not done. A mouse
 -- click comes down and up: only the release counts.
@@ -101,32 +139,78 @@ local function overlay(i)
 end
 FG.targetPool = pool
 
+local function itemEnter(b)
+    if type(b.itemId) ~= "number" then return end
+    GameTooltip:SetOwner(b, "ANCHOR_RIGHT")
+    GameTooltip:SetItemByID(b.itemId)
+    GameTooltip:AddLine(" ")
+    GameTooltip:AddLine("Click: use it", 0.6, 0.6, 0.6)
+    GameTooltip:Show()
+end
+
+local function itemButton(i)
+    local b = items[i]
+    if b then return b end
+    b = newSecureButton("StepwiseItem" .. i, "item")
+    b.hl = b:CreateTexture(nil, "HIGHLIGHT")
+    b.hl:SetAllPoints()
+    b.hl:SetColorTexture(1, 1, 1, 0.2)
+    b:SetScript("OnEnter", itemEnter)
+    b:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    b:Hide()
+    items[i] = b
+    return b
+end
+FG.itemPool = items
+
 -- In combat with secure buttons out: the guide keeps its rows still (UI.lua) and can't be
 -- dragged or resized, so every button stays over its step.
 function FG:TargetsLocked()
     if not InCombatLockdown() then return false end
-    for _, b in ipairs(pool) do
-        if b:IsShown() then return true end
+    for _, list in ipairs({ pool, items }) do
+        for _, b in ipairs(list) do
+            if b:IsShown() then return true end
+        end
     end
     return false
 end
 
--- Lay a secure button over each shown row with mobs to target.
+local function near(a, b) return a and b and math.abs(a - b) < 1 end
+
+-- Fade the items with no button over them (in combat, after the window moved or was hidden).
+function FG:MarkItems()
+    local f = self.frame
+    if not f then return end
+    for _, row in ipairs(f.rows) do
+        if type(row.itemId) == "number" and row.item:IsShown() then
+            local x, y = row.item:GetLeft(), row.item:GetTop()
+            local ok = false
+            for _, b in ipairs(items) do
+                if b:IsShown() and b.itemId == row.itemId and near(b.x, x) and near(b.y, y) then ok = true break end
+            end
+            row.item.icon:SetDesaturated(not ok)
+            row.item:SetAlpha(ok and 1 or 0.4)
+        end
+    end
+end
+
+-- Lay a secure button over each shown row with mobs to target, and over each item.
 function FG:PlaceTargets()
     if InCombatLockdown() then
         self.targetsDirty = true
+        self:MarkItems()
         return
     end
     self.targetsDirty = nil
     self:HookTargetFrame()
     local f = self.frame
-    local used = 0
+    local used, usedItems = 0, 0
     if f and f:IsShown() and not self.targetsMoving then
         local ui = UIParent:GetEffectiveScale()
         for _, row in ipairs(f.rows) do
             local s = row:GetEffectiveScale() / ui
             if row:IsShown() and row.step and type(row.tgtNames) == "table" then
-                -- the row from its left edge to the "i", which keeps its own click
+                -- the row up to the item, which keeps its own click
                 local x, y, h, w = row:GetLeft(), row:GetTop(), row.rowH, row.clickW
                 if x and y and type(h) == "number" and type(w) == "number" then
                     used = used + 1
@@ -141,11 +225,40 @@ function FG:PlaceTargets()
                     b:Show()
                 end
             end
+            if row:IsShown() and row.step and type(row.itemId) == "number" and row.item:IsShown() then
+                local x, y = row.item:GetLeft(), row.item:GetTop()
+                if x and y then
+                    usedItems = usedItems + 1
+                    local b = itemButton(usedItems)
+                    b:SetAttribute("item1", "item:" .. row.itemId)
+                    b:SetFrameStrata(f:GetFrameStrata())
+                    b:SetFrameLevel((row:GetFrameLevel() or 1) + 21)
+                    b:ClearAllPoints()
+                    b:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", x * s, y * s)
+                    b:SetSize(18 * s, 18 * s)
+                    b.row, b.step, b.itemId, b.x, b.y = row, row.step, row.itemId, x, y
+                    b:Show()
+                end
+            end
         end
     end
     for i = used + 1, #pool do
         pool[i]:Hide()
         pool[i].row, pool[i].step, pool[i].names = nil, nil, nil
+    end
+    for i = usedItems + 1, #items do
+        items[i]:Hide()
+        items[i].row, items[i].step, items[i].itemId = nil, nil, nil
+    end
+    self:MarkItems()
+end
+
+-- Cooldowns tick on their own; a new one (the item just used) is picked up here.
+function FG:UpdateItemCooldowns()
+    local f = self.frame
+    if not f then return end
+    for _, row in ipairs(f.rows) do
+        if row:IsShown() and type(row.itemId) == "number" and row.item:IsShown() then self:SkinItem(row.item, row.itemId) end
     end
 end
 
@@ -202,9 +315,15 @@ events:SetScript("OnEvent", function(_, event, unit)
         learn(unit)
     elseif event == "UI_SCALE_CHANGED" or event == "DISPLAY_SIZE_CHANGED" then
         FG:PlaceTargets()
+    elseif event == "BAG_UPDATE_DELAYED" then
+        -- a quest item arrived or ran out
+        if FG.RenderUI then FG:RenderUI() end
+    elseif event == "BAG_UPDATE_COOLDOWN" then
+        FG:UpdateItemCooldowns()
     end
 end)
 for _, ev in ipairs({ "PLAYER_REGEN_ENABLED", "UPDATE_MOUSEOVER_UNIT", "PLAYER_TARGET_CHANGED",
-                      "NAME_PLATE_UNIT_ADDED", "UI_SCALE_CHANGED", "DISPLAY_SIZE_CHANGED" }) do
+                      "NAME_PLATE_UNIT_ADDED", "UI_SCALE_CHANGED", "DISPLAY_SIZE_CHANGED",
+                      "BAG_UPDATE_DELAYED", "BAG_UPDATE_COOLDOWN" }) do
     pcall(events.RegisterEvent, events, ev)
 end

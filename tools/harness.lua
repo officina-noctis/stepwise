@@ -1096,6 +1096,50 @@ do
     realprint("ALL OK target button")
 end
 
+-- Quest items: a Do step whose quest item has a "Use:" effect shows it on the right, with a secure
+-- button over it; only that row gives the item room
+do
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    local st = FG.stepById["bs025"]
+    local key = st.q[1]
+    local q = ns.Data.quests[key]
+    check(q.si == 12284, "Broodling Essence hands over the Draco-Incarcinatrix 900")
+    FG:SetChapter(st.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    local bag, spell = {}, {}
+    GetItemCount = function(id) return bag[id] or 0 end
+    GetItemSpell = function(id) return spell[id] end
+    GetItemIcon = function() return 134400 end
+    qlog[q.id] = { title = q.title, complete = false }; qorder[#qorder + 1] = q.id
+    FG:Refresh()
+    check(FG:StepItem(st) == nil, "the item not in the bags: no button")
+    bag[12284] = 1
+    check(FG:StepItem(st) == nil, "an item with no Use: effect: no button")
+    spell[12284] = "Draco-Incarcinatrix 900"
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "BAG_UPDATE_DELAYED")
+    check(FG:StepItem(st) == 12284, "in the bags with a Use: effect: bs025 uses it")
+    local row
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step == st then row = r end end
+    check(row and row.itemId == 12284 and row.item:IsShown(), "the row of bs025 shows the item")
+    local b = StepwiseItem1
+    check(b and b:IsShown() and b:GetAttribute("type1") == "item" and b:GetAttribute("item1") == "item:12284",
+        "a secure button over the item uses it")
+    check(row.clickW == row.textX + row.textW - 20, "the text of bs025 gives the item room")
+    for _, r in ipairs(FG.frame.rows) do
+        if r:IsShown() and r ~= row then
+            check(not r.item:IsShown() and r.clickW == r.textX + r.textW, "no item and the full width on " .. r.step.id)
+        end
+    end
+    inCombat = true
+    check(FG:TargetsLocked(), "in combat with an item button out: the rows hold still")
+    inCombat = false
+    complete(q.id)
+    check(not b:IsShown() and FG:StepItem(st) == nil, "quest complete: the item leaves the row")
+    GetItemCount, GetItemSpell, GetItemIcon = nil, nil, nil
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK quest item button")
+end
+
 -- a step clicked over and over: the same chat message once
 do
     local n0 = #printed

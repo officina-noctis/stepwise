@@ -19,6 +19,7 @@ local tinsert = table.insert
 local PAD = 8
 local WHITE = "Interface\\Buttons\\WHITE8X8"
 local ROUND = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"   -- a white disc
+local ITEM_ROOM = 20             -- the text's room given up to a quest item on the right
 local MAX_LINES = 3          -- a step shows at most 3 lines; the tooltip has the whole text
 
 FG.SIZES = { small = { 300, 250 }, medium = { 340, 330 }, large = { 400, 450 } }
@@ -424,6 +425,20 @@ local function createRow(parent)
     row.dot:SetPoint("CENTER", row.dotRing, "CENTER", 0, 0)
     row.dotRing:Hide()
     row.dot:Hide()
+
+    -- the quest item to use, on the right of the rows that have one: only its picture, count and
+    -- cooldown. The click goes to a secure button laid over it (Target.lua), since a secure button
+    -- can't be a child of the row
+    row.item = CreateFrame("Frame", nil, row)
+    row.item:SetSize(18, 18)
+    row.item.icon = row.item:CreateTexture(nil, "ARTWORK")
+    row.item.icon:SetAllPoints()
+    row.item.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    row.item.count = row.item:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    row.item.count:SetPoint("BOTTOMRIGHT", 2, -2)
+    row.item.cd = CreateFrame("Cooldown", nil, row.item, "CooldownFrameTemplate")
+    row.item.cd:SetAllPoints()
+    row.item:Hide()
 
 
     row:SetScript("OnEnter", rowOnEnter)
@@ -1150,8 +1165,19 @@ function FG:RenderUI()
             row.dotRing:Hide()
             row.dot:Hide()
         end
-        local tw = row.textW
-        row.clickW = row.textX + tw        -- the target button covers the whole row
+        -- the quest item to use: on the right, the text gives it room on this row only
+        local item = not isDone and self.StepItem and self:StepItem(step) or nil
+        row.itemId = item
+        if item then
+            row.item:ClearAllPoints()
+            row.item:SetPoint("TOPRIGHT", 0, -1)
+            self:SkinItem(row.item, item)
+            row.item:Show()
+        else
+            row.item:Hide()
+        end
+        local tw = row.textW - (item and ITEM_ROOM or 0)
+        row.clickW = row.textX + tw        -- the target button covers the row up to the item
         row.text:SetWidth(tw)
         row.tag:SetWidth(tw)
         row:SetAlpha(isDone and 0.45 or 1)
@@ -1162,11 +1188,11 @@ function FG:RenderUI()
             row.bg:Hide()
         end
         local th = math.min(row.text:GetStringHeight() or 12, maxText)
-        local rh = math.max(20, tagH + th + 8)
+        local rh = math.max(item and 22 or 20, tagH + th + 8)
         -- a fixed window: a step that doesn't fit isn't shown (the first one always is)
         if shown > 0 and y - rh < bottom then
             row:Hide()
-            row.step, row.tgtNames = nil, nil
+            row.step, row.tgtNames, row.itemId = nil, nil, nil
             break
         end
         row:SetHeight(rh)
@@ -1179,7 +1205,7 @@ function FG:RenderUI()
     end
     for k = shown + 1, #f.rows do
         f.rows[k]:Hide()
-        f.rows[k].step, f.rows[k].tgtNames = nil, nil
+        f.rows[k].step, f.rows[k].tgtNames, f.rows[k].itemId = nil, nil, nil
     end
     self.rowsShown = shown
     if compact then
