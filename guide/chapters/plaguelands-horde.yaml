@@ -378,10 +378,10 @@ sections:
     fr: '**Little Pamela** auprès de Marlene Redpath, dans sa ferme @(49.2,78.6)'
   - id: pz061
     k: G
-    en: 'follow the southern road east into the Eastern Plaguelands. The ruins of Darrowshire lie south of the road.'
-    it: 'segui la strada sud verso est fino alle Eastern Plaguelands. Le rovine di Darrowshire sono a sud della strada.'
-    de: 'folge der südlichen Straße nach Osten in die Eastern Plaguelands. Die Ruinen von Darrowshire liegen südlich der Straße.'
-    fr: 'suis la route sud vers l''est jusque dans les Eastern Plaguelands. Les ruines de Darrowshire sont au sud de la route.'
+    en: 'follow the southern road east into the Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). The ruins of Darrowshire lie south of the road.'
+    it: 'segui la strada sud verso est fino alle Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Le rovine di Darrowshire sono a sud della strada.'
+    de: 'folge der südlichen Straße nach Osten in die Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Die Ruinen von Darrowshire liegen südlich der Straße.'
+    fr: 'suis la route sud vers l''est jusque dans les Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Les ruines de Darrowshire sont au sud de la route.'
   - id: pz062
     k: T
     en: '**Little Pamela** to Pamela Redpath''s ghost, by the ruined house at the south end @(31.2,78.0|Eastern Plaguelands)'
@@ -414,10 +414,10 @@ sections:
     fr: '**Auntie Marlene** et **Uncle Carlin** auprès de Pamela Redpath. Carlin est à Light''s Hope Chapel, plus tard : garde-la.'
   - id: pz067
     k: G
-    en: 'ride back west along the road to Marlene''s farmhouse'
-    it: 'torna a ovest lungo la strada fino alla fattoria di Marlene'
-    de: 'reite die Straße zurück nach Westen zu Marlenes Bauernhaus'
-    fr: 'retourne vers l''ouest par la route jusqu''à la ferme de Marlene'
+    en: 'ride back west along the road to Marlene''s farmhouse @(49.2,78.6)'
+    it: 'torna a ovest lungo la strada fino alla fattoria di Marlene @(49.2,78.6)'
+    de: 'reite die Straße zurück nach Westen zu Marlenes Bauernhaus @(49.2,78.6)'
+    fr: 'retourne vers l''ouest par la route jusqu''à la ferme de Marlene @(49.2,78.6)'
   - id: pz068
     k: T
     en: '**Auntie Marlene** to Marlene Redpath, upstairs @(49.2,78.6)'
@@ -438,10 +438,10 @@ sections:
     fr: '**A Strange Historian** : la Joseph''s Wedding Ring, au Joseph Redpath''s Monument juste au nord de la ferme @(49.7,76.8)'
   - id: pz071
     k: G
-    en: 'ride north-west to Andorhal'
-    it: 'vai a nord-ovest fino ad Andorhal'
-    de: 'reite nordwestlich nach Andorhal'
-    fr: 'va vers le nord-ouest jusqu''à Andorhal'
+    en: 'ride north-west to Andorhal @(39.5,66.8)'
+    it: 'vai a nord-ovest fino ad Andorhal @(39.5,66.8)'
+    de: 'reite nordwestlich nach Andorhal @(39.5,66.8)'
+    fr: 'va vers le nord-ouest jusqu''à Andorhal @(39.5,66.8)'
   - id: pz072
     k: T
     en: '**A Strange Historian** to Chromie, upstairs in the ruined inn on the west side of Andorhal @(39.5,66.8)'
@@ -781,10 +781,10 @@ sections:
     fr: '**Augustus'' Receipt Book** à Augustus the Touched'
   - id: pz125
     k: G
-    en: 'cross the river west to Tirion''s hut. The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
-    it: 'attraversa il fiume verso ovest fino alla capanna di Tirion. La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
-    de: 'überquere den Fluss nach Westen zu Tirions Hütte. Der Terrorweb Tunnel ist der kurze Weg, mit Crypt Fiends und Horrors (53–58) dicht beieinander drinnen: Zieh sie einzeln, oder reite außen herum.'
-    fr: 'traverse la rivière vers l''ouest jusqu''à la hutte de Tirion. Le Terrorweb Tunnel est le chemin court, avec des Crypt Fiends et Horrors (53–58) très proches à l''intérieur : pull-les un par un, ou contourne.'
+    en: 'cross the river west to Tirion''s hut @(5.2,35.6|Eastern Plaguelands). The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
+    it: 'attraversa il fiume verso ovest fino alla capanna di Tirion @(5.2,35.6|Eastern Plaguelands). La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
+    de: 'überquere den Fluss nach Westen zu Tirions Hütte @(5.2,35.6|Eastern Plaguelands). Der Terrorweb Tunnel ist der kurze Weg, mit Crypt Fiends und Horrors (53–58) dicht beieinander drinnen: Zieh sie einzeln, oder reite außen herum.'
+    fr: 'traverse la rivière vers l''ouest jusqu''à la hutte de Tirion @(5.2,35.6|Eastern Plaguelands). Le Terrorweb Tunnel est le chemin court, avec des Crypt Fiends et Horrors (53–58) très proches à l''intérieur : pull-les un par un, ou contourne.'
   - id: pz126
     k: T
     en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
@@ -898,10 +898,10 @@ sections:
   steps:
   - id: pz143
     k: G
-    en: 'ride west along the road back to the Undercity'
-    it: 'torna a ovest lungo la strada fino a Undercity'
-    de: 'reite die Straße nach Westen zurück zur Undercity'
-    fr: 'va vers l''ouest par la route pour retourner à l''Undercity'
+    en: 'ride west along the road back to the Undercity @(61.9,64.7|Tirisfal Glades)'
+    it: 'torna a ovest lungo la strada fino a Undercity @(61.9,64.7|Tirisfal Glades)'
+    de: 'reite die Straße nach Westen zurück zur Undercity @(61.9,64.7|Tirisfal Glades)'
+    fr: 'va vers l''ouest par la route pour retourner à l''Undercity @(61.9,64.7|Tirisfal Glades)'
   - id: pz144
     k: T
     en: '**Better Late Than Never** to Royal Overseer Bauhaus, in the Trade Quarter @(69.8,43.2|Undercity)'

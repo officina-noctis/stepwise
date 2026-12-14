@@ -39,10 +39,10 @@ sections:
   - id: xzf005
     k: G
     loc: out
-    en: back to Southshore and fly to Aerie Peak
-    it: torna a Southshore e vola ad Aerie Peak
-    de: 'zurück nach Southshore und flieg nach Aerie Peak'
-    fr: 'retourne à Southshore et vole jusqu''à Aerie Peak'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills) and fly to Aerie Peak'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills) e vola ad Aerie Peak'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills) und flieg nach Aerie Peak'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills) et vole jusqu''à Aerie Peak'
   - id: xzf006
     k: A
     loc: out
@@ -102,10 +102,10 @@ sections:
   - id: xzf053
     k: G
     loc: out
-    en: back down Jintha'Alor and west to Aerie Peak
-    it: scendi da Jintha'Alor e torna a ovest fino ad Aerie Peak
-    de: 'zurück hinunter durch Jintha''Alor und nach Westen nach Aerie Peak'
-    fr: 'redescends Jintha''Alor et va vers l''ouest jusqu''à Aerie Peak'
+    en: 'back down Jintha''Alor and west to Aerie Peak @(9.8,44.5|The Hinterlands)'
+    it: 'scendi da Jintha''Alor e torna a ovest fino ad Aerie Peak @(9.8,44.5|The Hinterlands)'
+    de: 'zurück hinunter durch Jintha''Alor und nach Westen nach Aerie Peak @(9.8,44.5|The Hinterlands)'
+    fr: 'redescends Jintha''Alor et va vers l''ouest jusqu''à Aerie Peak @(9.8,44.5|The Hinterlands)'
   - id: xzf011
     k: T
     loc: out
@@ -195,10 +195,10 @@ sections:
   - id: xzf023
     k: G
     loc: out
-    en: ride east to Steamwheedle Port
-    it: vai a est fino a Steamwheedle Port
-    de: 'reite östlich nach Steamwheedle Port'
-    fr: 'va vers l''est jusqu''à Steamwheedle Port'
+    en: 'ride east to Steamwheedle Port @(67.0,22.4)'
+    it: 'vai a est fino a Steamwheedle Port @(67.0,22.4)'
+    de: 'reite östlich nach Steamwheedle Port @(67.0,22.4)'
+    fr: 'va vers l''est jusqu''à Steamwheedle Port @(67.0,22.4)'
   - id: xzf024
     k: A
     loc: out
@@ -246,10 +246,10 @@ sections:
   - id: xzf030
     k: G
     loc: out
-    en: north from Gadgetzan into Thousand Needles, to the Shimmering Flats
-    it: a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats
-    de: 'nördlich von Gadgetzan nach Thousand Needles, zu den Shimmering Flats'
-    fr: 'va vers le nord depuis Gadgetzan jusqu''à Thousand Needles, aux Shimmering Flats'
+    en: 'north from Gadgetzan into Thousand Needles, to the Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    it: 'a nord da Gadgetzan fino a Thousand Needles, alle Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    de: 'nördlich von Gadgetzan nach Thousand Needles, zu den Shimmering Flats @(78.1,77.1|Thousand Needles)'
+    fr: 'va vers le nord depuis Gadgetzan jusqu''à Thousand Needles, aux Shimmering Flats @(78.1,77.1|Thousand Needles)'
   - id: xzf031
     k: T
     loc: out

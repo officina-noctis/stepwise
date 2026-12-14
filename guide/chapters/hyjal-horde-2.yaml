@@ -214,10 +214,10 @@ sections:
     fr: '**Anywhere But Here** auprès du Veteran of the Third War fantomatique, qui erre à Mourning''s Rest de son bord ouest jusqu''à environ 25,51 @(20.4,59.4)'
   - id: hy033
     k: G
-    en: 'ride west to the Horde outpost at Elderwild'
-    it: 'torna a ovest all''avamposto Horde di Elderwild'
-    de: 'reite westlich zum Horde-Außenposten in Elderwild'
-    fr: 'va vers l''ouest jusqu''à l''avant-poste de la Horde à Elderwild'
+    en: 'ride west to the Horde outpost at Elderwild @(13.8,54.8)'
+    it: 'torna a ovest all''avamposto Horde di Elderwild @(13.8,54.8)'
+    de: 'reite westlich zum Horde-Außenposten in Elderwild @(13.8,54.8)'
+    fr: 'va vers l''ouest jusqu''à l''avant-poste de la Horde à Elderwild @(13.8,54.8)'
   - id: hy034
     k: T
     en: '**Feathers in Flight**, **Blight No More** and **Final Death** to Zet''gan @(13.8,54.8)'
@@ -269,10 +269,10 @@ sections:
   steps:
   - id: hy041
     k: G
-    en: 'ride east past Mourning''s Rest into the Cradle of Tranquility'
-    it: 'vai a est oltre Mourning''s Rest fino al Cradle of Tranquility'
-    de: 'reite östlich an Mourning''s Rest vorbei in die Cradle of Tranquility'
-    fr: 'va vers l''est, après Mourning''s Rest, jusqu''à la Cradle of Tranquility'
+    en: 'ride east past Mourning''s Rest into the Cradle of Tranquility @(31.3,50.3)'
+    it: 'vai a est oltre Mourning''s Rest fino al Cradle of Tranquility @(31.3,50.3)'
+    de: 'reite östlich an Mourning''s Rest vorbei in die Cradle of Tranquility @(31.3,50.3)'
+    fr: 'va vers l''est, après Mourning''s Rest, jusqu''à la Cradle of Tranquility @(31.3,50.3)'
   - id: hy042
     k: A
     en: '**Kits and Cats** from Shalla''kal, the great cat by the path @(31.3,50.3)'
@@ -420,10 +420,10 @@ sections:
   steps:
   - id: hy065
     k: G
-    en: 'ride east from the Cradle towards the Shrine of Aviana, where the Wormwing harpies nest'
-    it: 'vai a est dal Cradle verso lo Shrine of Aviana, dove nidificano le arpie Wormwing'
-    de: 'reite östlich von der Cradle zum Shrine of Aviana, wo die Wormwing-Harpyien nisten'
-    fr: 'va vers l''est depuis la Cradle en direction du Shrine of Aviana, où nichent les harpies Wormwing'
+    en: 'ride east from the Cradle towards the Shrine of Aviana, where the Wormwing harpies nest @(54.3,63.9)'
+    it: 'vai a est dal Cradle verso lo Shrine of Aviana, dove nidificano le arpie Wormwing @(54.3,63.9)'
+    de: 'reite östlich von der Cradle zum Shrine of Aviana, wo die Wormwing-Harpyien nisten @(54.3,63.9)'
+    fr: 'va vers l''est depuis la Cradle en direction du Shrine of Aviana, où nichent les harpies Wormwing @(54.3,63.9)'
   - id: hy066
     k: A
     en: '**Fetid Corruption** from the Corrupted Growth on the shrine''s western slope @(48.5,56.3)'
@@ -506,10 +506,10 @@ sections:
   steps:
   - id: hy079
     k: G
-    en: 'ride round to the mouth of Malorne''s Retreat in the south-east and follow the valley in: there''s no way down into it from Mourning''s Rest'
-    it: 'fai il giro fino all''imbocco di Malorne''s Retreat a sud-est e segui la valle verso l''interno: da Mourning''s Rest non c''è modo di scendere'
-    de: 'reite außen herum zur Mündung von Malorne''s Retreat im Südosten und folge dem Tal hinein: Von Mourning''s Rest gibt es keinen Weg hinunter'
-    fr: 'contourne jusqu''à l''entrée de Malorne''s Retreat au sud-est et suis la vallée vers l''intérieur : il n''y a aucun moyen d''y descendre depuis Mourning''s Rest'
+    en: 'ride round to the mouth of Malorne''s Retreat in the south-east and follow the valley in @(23.6,65.5): there''s no way down into it from Mourning''s Rest'
+    it: 'fai il giro fino all''imbocco di Malorne''s Retreat a sud-est e segui la valle verso l''interno @(23.6,65.5): da Mourning''s Rest non c''è modo di scendere'
+    de: 'reite außen herum zur Mündung von Malorne''s Retreat im Südosten und folge dem Tal hinein @(23.6,65.5): Von Mourning''s Rest gibt es keinen Weg hinunter'
+    fr: 'contourne jusqu''à l''entrée de Malorne''s Retreat au sud-est et suis la vallée vers l''intérieur @(23.6,65.5) : il n''y a aucun moyen d''y descendre depuis Mourning''s Rest'
   - id: hy080
     k: D
     en: '**Deal Dread to Deadwood**: 8 Deadwood Totemics and 8 Deadwood Fel-Tenders in the camps on the slopes east of Barkskin Burrow @(23.6,65.5) and @(23.9,68.5). Head Scratcher, an elite (60), may roam the camps'' eastern end.'
@@ -536,10 +536,10 @@ sections:
     fr: '**Windswept Wards** à Thobon Sapclaw @(18.5,78.6)'
   - id: hy084
     k: G
-    en: 'ride north up the valley to Elderwild'
-    it: 'risali la valle a nord fino a Elderwild'
-    de: 'reite nördlich das Tal hinauf nach Elderwild'
-    fr: 'va vers le nord par la vallée jusqu''à Elderwild'
+    en: 'ride north up the valley to Elderwild @(12.9,52.9)'
+    it: 'risali la valle a nord fino a Elderwild @(12.9,52.9)'
+    de: 'reite nördlich das Tal hinauf nach Elderwild @(12.9,52.9)'
+    fr: 'va vers le nord par la vallée jusqu''à Elderwild @(12.9,52.9)'
   - id: hy085
     k: T
     en: '**Herbs for the Bruised and Weary** to Ortak Lomgok @(12.9,52.9)'
@@ -566,10 +566,10 @@ sections:
     fr: '**A Rest Without Pain** à Ortak Lomgok @(12.9,52.9)'
   - id: hy089
     k: G
-    en: 'ride east past Mourning''s Rest to the old bridge over the Cradle'
-    it: 'vai a est oltre Mourning''s Rest fino al vecchio ponte sopra il Cradle'
-    de: 'reite östlich an Mourning''s Rest vorbei zur alten Brücke über die Cradle'
-    fr: 'va vers l''est, après Mourning''s Rest, jusqu''au vieux pont au-dessus de la Cradle'
+    en: 'ride east past Mourning''s Rest to the old bridge over the Cradle @(41.3,45.3)'
+    it: 'vai a est oltre Mourning''s Rest fino al vecchio ponte sopra il Cradle @(41.3,45.3)'
+    de: 'reite östlich an Mourning''s Rest vorbei zur alten Brücke über die Cradle @(41.3,45.3)'
+    fr: 'va vers l''est, après Mourning''s Rest, jusqu''au vieux pont au-dessus de la Cradle @(41.3,45.3)'
 - title: '6 · Dae''gun (60)'
   steps:
   - id: hy090

@@ -111,10 +111,10 @@ sections:
   - id: bs059
     k: G
     class: [rogue]
-    en: first ride east from Southshore to Durnholde Keep and up the trail behind it to Ravenholdt Manor
-    it: prima cavalca a est da Southshore fino a Durnholde Keep e su per il sentiero alle sue spalle fino a Ravenholdt Manor
-    de: 'reite von Southshore zuerst östlich nach Durnholde Keep und den Pfad dahinter hinauf zum Ravenholdt Manor'
-    fr: 'va d''abord vers l''est depuis Southshore jusqu''à Durnholde Keep et monte le sentier derrière jusqu''à Ravenholdt Manor'
+    en: 'first ride east from Southshore to Durnholde Keep and up the trail behind it to Ravenholdt Manor @(86.0,78.9|Alterac Mountains)'
+    it: 'prima cavalca a est da Southshore fino a Durnholde Keep e su per il sentiero alle sue spalle fino a Ravenholdt Manor @(86.0,78.9|Alterac Mountains)'
+    de: 'reite von Southshore zuerst östlich nach Durnholde Keep und den Pfad dahinter hinauf zum Ravenholdt Manor @(86.0,78.9|Alterac Mountains)'
+    fr: 'va d''abord vers l''est depuis Southshore jusqu''à Durnholde Keep et monte le sentier derrière jusqu''à Ravenholdt Manor @(86.0,78.9|Alterac Mountains)'
   - id: bs060
     k: T
     class: [rogue]
@@ -140,10 +140,10 @@ sections:
   steps:
   - id: bs007
     k: G
-    en: ride north from Southshore into the Alterac Mountains, then west to the walls of Dalaran
-    it: da Southshore vai a nord nelle Alterac Mountains, poi a ovest fino alle mura di Dalaran
-    de: 'reite von Southshore nördlich in die Alterac Mountains, dann westlich zu den Mauern von Dalaran'
-    fr: 'va vers le nord depuis Southshore jusqu''aux Alterac Mountains, puis vers l''ouest jusqu''aux murs de Dalaran'
+    en: 'ride north from Southshore into the Alterac Mountains, then west to the walls of Dalaran @(21.6,73.2|Alterac Mountains)'
+    it: 'da Southshore vai a nord nelle Alterac Mountains, poi a ovest fino alle mura di Dalaran @(21.6,73.2|Alterac Mountains)'
+    de: 'reite von Southshore nördlich in die Alterac Mountains, dann westlich zu den Mauern von Dalaran @(21.6,73.2|Alterac Mountains)'
+    fr: 'va vers le nord depuis Southshore jusqu''aux Alterac Mountains, puis vers l''ouest jusqu''aux murs de Dalaran @(21.6,73.2|Alterac Mountains)'
   - id: bs008
     k: A
     en: '**The Orphan** from Orphan Matron Aria, outside the walls of Dalaran @(21.6,73.2|Alterac Mountains). It goes to Lieutenant Connar in Nethergarde Keep, at the end of this chapter.'
@@ -280,10 +280,10 @@ sections:
   steps:
   - id: bs028
     k: G
-    en: ride back east to Morgan's Vigil and fly to Darkshire
-    it: torna a est a Morgan's Vigil e vola a Darkshire
-    de: 'reite östlich zurück nach Morgan''s Vigil und flieg nach Darkshire'
-    fr: 'retourne vers l''est jusqu''à Morgan''s Vigil et vole jusqu''à Darkshire'
+    en: 'ride back east to Morgan''s Vigil @(84.3,68.3) and fly to Darkshire'
+    it: 'torna a est a Morgan''s Vigil @(84.3,68.3) e vola a Darkshire'
+    de: 'reite östlich zurück nach Morgan''s Vigil @(84.3,68.3) und flieg nach Darkshire'
+    fr: 'retourne vers l''est jusqu''à Morgan''s Vigil @(84.3,68.3) et vole jusqu''à Darkshire'
   - id: bs029
     k: G
     en: ride east out of Darkshire through Deadwind Pass into the Swamp of Sorrows, then south on the road into the Blasted Lands. Keep clear of Stonard, the Horde town in the east of the swamp. Nethergarde Keep is at the end of the road @(66.1,19.4|Blasted Lands)

@@ -41,10 +41,10 @@ sections:
     fr: '**Headhunting** : 20 Shrunken Heads sur les Bloodscalp Headhunters (36–37) dans les ruines trolls de Zul''Kunda, au nord-ouest de Grom''gol @(23.3,10.2)'
   - id: sw005
     k: G
-    en: 'back to Grom''gol'
-    it: 'torna a Grom''gol'
-    de: 'zurück nach Grom''gol'
-    fr: 'retourne à Grom''gol'
+    en: 'back to Grom''gol @(32.2,27.7)'
+    it: 'torna a Grom''gol @(32.2,27.7)'
+    de: 'zurück nach Grom''gol @(32.2,27.7)'
+    fr: 'retourne à Grom''gol @(32.2,27.7)'
   - id: sw006
     k: T
     en: '**Headhunting** to Nimboya @(32.2,27.7)'
@@ -65,10 +65,10 @@ sections:
     fr: '**Bloodscalp Clan Heads** : la Gan''zulah''s Head sur Gan''zulah (41) @(23.4,8.1) et la Nezzliok''s Head sur Nezzliok the Dire (40) @(23.5,9.5), en haut de Zul''Kunda'
   - id: sw009
     k: G
-    en: 'back to Grom''gol'
-    it: 'torna a Grom''gol'
-    de: 'zurück nach Grom''gol'
-    fr: 'retourne à Grom''gol'
+    en: 'back to Grom''gol @(32.2,27.7)'
+    it: 'torna a Grom''gol @(32.2,27.7)'
+    de: 'zurück nach Grom''gol @(32.2,27.7)'
+    fr: 'retourne à Grom''gol @(32.2,27.7)'
   - id: sw010
     k: T
     en: '**Bloodscalp Clan Heads** at the Bubbling Cauldron, beside Nimboya @(32.2,27.6)'
@@ -159,10 +159,10 @@ sections:
     fr: '**The Offense of Grom''gol**, avec ton groupe : les ogres Mosh''Ogg au Mosh''Ogg Ogre Mound, à l''est des Balia''mah Ruins @(49.5,28.5)'
   - id: sw024
     k: G
-    en: 'back to Grom''gol'
-    it: 'torna a Grom''gol'
-    de: 'zurück nach Grom''gol'
-    fr: 'retourne à Grom''gol'
+    en: 'back to Grom''gol @(32.3,27.7)'
+    it: 'torna a Grom''gol @(32.3,27.7)'
+    de: 'zurück nach Grom''gol @(32.3,27.7)'
+    fr: 'retourne à Grom''gol @(32.3,27.7)'
   - id: sw025
     k: T
     en: '**The Singing Crystals** to Kin''weelay @(32.3,27.7)'
@@ -189,10 +189,10 @@ sections:
     fr: '**The Mind''s Eye**, avec ton groupe : le Mind''s Eye sur Mai''Zoth, un ogre mage élite (47) en haut du Mosh''Ogg Ogre Mound @(52.9,27.6)'
   - id: sw029
     k: G
-    en: 'back to Grom''gol'
-    it: 'torna a Grom''gol'
-    de: 'zurück nach Grom''gol'
-    fr: 'retourne à Grom''gol'
+    en: 'back to Grom''gol @(32.3,27.7)'
+    it: 'torna a Grom''gol @(32.3,27.7)'
+    de: 'zurück nach Grom''gol @(32.3,27.7)'
+    fr: 'retourne à Grom''gol @(32.3,27.7)'
   - id: sw030
     k: T
     en: '**The Mind''s Eye** to Kin''weelay, if you got it @(32.3,27.7)'

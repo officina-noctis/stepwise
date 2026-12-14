@@ -69,10 +69,10 @@ sections:
     fr: '**Speak with Shoni** auprès de Gnoarn à Tinker Town, à côté du tram @(69.5,50.7|Ironforge). Elle ouvre Underground Assault, une quête des Deadmines.'
   - id: wf002
     k: G
-    en: take the Deeprun Tram to Stormwind
-    it: prendi il Deeprun Tram per Stormwind
-    de: 'nimm die Deeprun Tram nach Stormwind'
-    fr: 'prends le Deeprun Tram jusqu''à Stormwind'
+    en: 'take the Deeprun Tram to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram per Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind @(69.5,50.7|Ironforge)'
   - id: wf003
     k: T
     en: '**Stormpike''s Order** to Furen Longbeard in the Dwarven District of Stormwind'
@@ -223,10 +223,10 @@ sections:
     fr: 'apprends le point de vol de Stormwind auprès de Dungar Longdrink, au Gryphon Roost à côté du Trade District @(71.0,72.5|Stormwind City). Sans lui, Sentinel Hill et Lakeshire n''ont pas de vol vers Stormwind ou Ironforge.'
   - id: wf004
     k: G
-    en: leave Stormwind by the main gate and follow the road south through Goldshire, then west into Westfall. You arrive at the Jansen Stead in the northeast.
-    it: esci da Stormwind dal cancello principale e segui la strada verso sud fino a Goldshire, poi a ovest in Westfall. Arrivi alla Jansen Stead, a nord-est.
-    de: 'verlass Stormwind durch das Haupttor und folge der Straße südlich durch Goldshire, dann westlich nach Westfall. Du kommst am Jansen Stead im Nordosten an.'
-    fr: 'quitte Stormwind par la porte principale et suis la route vers le sud par Goldshire, puis vers l''ouest jusqu''à Westfall. Tu arrives au Jansen Stead au nord-est.'
+    en: 'leave Stormwind by the main gate and follow the road south through Goldshire, then west into Westfall @(60.0,19.4). You arrive at the Jansen Stead in the northeast.'
+    it: 'esci da Stormwind dal cancello principale e segui la strada verso sud fino a Goldshire, poi a ovest in Westfall @(60.0,19.4). Arrivi alla Jansen Stead, a nord-est.'
+    de: 'verlass Stormwind durch das Haupttor und folge der Straße südlich durch Goldshire, dann westlich nach Westfall @(60.0,19.4). Du kommst am Jansen Stead im Nordosten an.'
+    fr: 'quitte Stormwind par la porte principale et suis la route vers le sud par Goldshire, puis vers l''ouest jusqu''à Westfall @(60.0,19.4). Tu arrives au Jansen Stead au nord-est.'
 - title: {en: 2 · Furlbrow's and Saldean's farms (17), it: 2 · Le fattorie di Furlbrow e Saldean (17), de: '2 · Die Farmen von Furlbrow und Saldean (17)', fr: '2 · Les fermes de Furlbrow et de Saldean (17)'}
   steps:
   - id: wf005

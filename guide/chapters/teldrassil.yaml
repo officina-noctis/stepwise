@@ -1342,10 +1342,10 @@ sections:
   - id: te264
     k: G
     class: [warrior]
-    en: back out of the city gate and east along the road to Ban'ethil Hollow
-    it: esci di nuovo dal cancello della città e vai a est lungo la strada fino a Ban'ethil Hollow
-    de: 'zurück durch das Stadttor und östlich die Straße entlang zum Ban''ethil Hollow'
-    fr: 'ressors par la porte de la ville et va vers l''est par la route jusqu''à Ban''ethil Hollow'
+    en: 'back out of the city gate and east along the road to Ban''ethil Hollow @(47.2,63.6)'
+    it: 'esci di nuovo dal cancello della città e vai a est lungo la strada fino a Ban''ethil Hollow @(47.2,63.6)'
+    de: 'zurück durch das Stadttor und östlich die Straße entlang zum Ban''ethil Hollow @(47.2,63.6)'
+    fr: 'ressors par la porte de la ville et va vers l''est par la route jusqu''à Ban''ethil Hollow @(47.2,63.6)'
   - id: te265
     k: D
     class: [warrior]
@@ -1559,10 +1559,10 @@ sections:
     fr: '**Flight to Auberdine** auprès de Vesprystus'
   - id: te193
     k: G
-    en: 'talk to Vesprystus again and fly to Auberdine: the flight is free with the quest'
-    it: 'parla di nuovo con Vesprystus e vola ad Auberdine: con la quest il volo è gratis'
-    de: 'sprich Vesprystus noch einmal an und flieg nach Auberdine: Der Flug ist mit der Quest gratis'
-    fr: 'parle encore à Vesprystus et vole jusqu''à Auberdine : le vol est gratuit avec la quête'
+    en: 'talk to Vesprystus again and fly to Auberdine @(58.4,94.0): the flight is free with the quest'
+    it: 'parla di nuovo con Vesprystus e vola ad Auberdine @(58.4,94.0): con la quest il volo è gratis'
+    de: 'sprich Vesprystus noch einmal an und flieg nach Auberdine @(58.4,94.0): Der Flug ist mit der Quest gratis'
+    fr: 'parle encore à Vesprystus et vole jusqu''à Auberdine @(58.4,94.0) : le vol est gratuit avec la quête'
 - title: {en: 8 · To the Eastern Kingdoms (12), it: 8 · Verso gli Eastern Kingdoms (12), de: '8 · Zu den Eastern Kingdoms (12)', fr: '8 · Vers les Eastern Kingdoms (12)'}
   steps:
   - id: te194
@@ -1586,10 +1586,10 @@ sections:
   - id: te211
     k: G
     class: [druid]
-    en: 'cast Teleport: Moonglade. You land in Nighthaven, beside Dendrite Starblaze''s building.'
-    it: 'lancia Teleport: Moonglade. Atterri a Nighthaven, accanto all''edificio di Dendrite Starblaze.'
-    de: 'wirk Teleport: Moonglade. Du landest in Nighthaven, neben Dendrite Starblazes Gebäude.'
-    fr: 'lance Teleport: Moonglade. Tu atterris à Nighthaven, à côté du bâtiment de Dendrite Starblaze.'
+    en: 'cast Teleport: Moonglade. You land in Nighthaven, beside Dendrite Starblaze''s building @(56.2,30.6|Moonglade).'
+    it: 'lancia Teleport: Moonglade. Atterri a Nighthaven, accanto all''edificio di Dendrite Starblaze @(56.2,30.6|Moonglade).'
+    de: 'wirk Teleport: Moonglade. Du landest in Nighthaven, neben Dendrite Starblazes Gebäude @(56.2,30.6|Moonglade).'
+    fr: 'lance Teleport: Moonglade. Tu atterris à Nighthaven, à côté du bâtiment de Dendrite Starblaze @(56.2,30.6|Moonglade).'
   - id: te212
     k: T
     class: [druid]
@@ -1655,10 +1655,10 @@ sections:
   - id: te219
     k: G
     class: [druid]
-    en: take the portal up to Darnassus
-    it: prendi il portale per salire a Darnassus
-    de: 'nimm das Portal hinauf nach Darnassus'
-    fr: 'prends le portail pour monter à Darnassus'
+    en: 'take the portal up to Darnassus @(55.9,89.3)'
+    it: 'prendi il portale per salire a Darnassus @(55.9,89.3)'
+    de: 'nimm das Portal hinauf nach Darnassus @(55.9,89.3)'
+    fr: 'prends le portail pour monter à Darnassus @(55.9,89.3)'
   - id: te220
     k: T
     class: [druid]
@@ -1676,10 +1676,10 @@ sections:
   - id: te222
     k: G
     class: [druid]
-    en: portal down to Rut'theran Village and fly to Auberdine
-    it: scendi con il portale a Rut'theran Village e vola ad Auberdine
-    de: 'Portal hinunter nach Rut''theran Village und flieg nach Auberdine'
-    fr: 'prends le portail pour descendre à Rut''theran Village et vole jusqu''à Auberdine'
+    en: 'portal down to Rut''theran Village @(29.1,41.2|Darnassus) and fly to Auberdine'
+    it: 'scendi con il portale a Rut''theran Village @(29.1,41.2|Darnassus) e vola ad Auberdine'
+    de: 'Portal hinunter nach Rut''theran Village @(29.1,41.2|Darnassus) und flieg nach Auberdine'
+    fr: 'prends le portail pour descendre à Rut''theran Village @(29.1,41.2|Darnassus) et vole jusqu''à Auberdine'
   - id: te223
     k: D
     class: [druid]
@@ -1704,10 +1704,10 @@ sections:
   - id: te226
     k: G
     class: [druid]
-    en: portal down to Rut'theran Village and fly to Auberdine
-    it: scendi con il portale a Rut'theran Village e vola ad Auberdine
-    de: 'Portal hinunter nach Rut''theran Village und flieg nach Auberdine'
-    fr: 'prends le portail pour descendre à Rut''theran Village et vole jusqu''à Auberdine'
+    en: 'portal down to Rut''theran Village @(29.1,41.2|Darnassus) and fly to Auberdine'
+    it: 'scendi con il portale a Rut''theran Village @(29.1,41.2|Darnassus) e vola ad Auberdine'
+    de: 'Portal hinunter nach Rut''theran Village @(29.1,41.2|Darnassus) und flieg nach Auberdine'
+    fr: 'prends le portail pour descendre à Rut''theran Village @(29.1,41.2|Darnassus) et vole jusqu''à Auberdine'
   - id: te199
     k: G
     class: [hunter, warrior, rogue, priest]

@@ -71,10 +71,10 @@ sections:
     fr: '**Troll Necklace Bounty** : 5 Troll Tribal Necklaces sur n''importe quel troll Witherbark des deux villages @(24.3,57.9). Witch Doctor Ti''ik (49) et ses Hexed Larvae restent dans les huttes du village ouest, vers 25,64 : attire tes trolls à l''extérieur.'
   - id: hi011
     k: G
-    en: ride back to Aerie Peak
-    it: torna ad Aerie Peak
-    de: 'reite zurück nach Aerie Peak'
-    fr: 'retourne à Aerie Peak'
+    en: 'ride back to Aerie Peak @(9.8,44.5)'
+    it: 'torna ad Aerie Peak @(9.8,44.5)'
+    de: 'reite zurück nach Aerie Peak @(9.8,44.5)'
+    fr: 'retourne à Aerie Peak @(9.8,44.5)'
   - id: hi012
     k: T
     en: '**Witherbark Cages** to Gryphon Master Talonaxe @(9.8,44.5)'
@@ -230,10 +230,10 @@ sections:
     fr: 'définis ta pierre de foyer auprès d''Innkeeper Firebrew, dans la Stonefire Tavern @(18.1,51.4|Ironforge). *Searing Gorge* commence avec la pierre de foyer jusqu''ici.'
   - id: hi027
     k: G
-    en: take the Deeprun Tram to Stormwind, then fly from Stormwind to Booty Bay
-    it: prendi il Deeprun Tram per Stormwind, poi vola da Stormwind a Booty Bay
-    de: 'nimm die Deeprun Tram nach Stormwind, dann flieg von Stormwind nach Booty Bay'
-    fr: 'prends le Deeprun Tram jusqu''à Stormwind, puis vole de Stormwind jusqu''à Booty Bay'
+    en: 'take the Deeprun Tram to Stormwind @(69.5,50.7|Ironforge), then fly from Stormwind to Booty Bay'
+    it: 'prendi il Deeprun Tram per Stormwind @(69.5,50.7|Ironforge), poi vola da Stormwind a Booty Bay'
+    de: 'nimm die Deeprun Tram nach Stormwind @(69.5,50.7|Ironforge), dann flieg von Stormwind nach Booty Bay'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind @(69.5,50.7|Ironforge), puis vole de Stormwind jusqu''à Booty Bay'
 - title: {en: '5 · Booty Bay: the Bloodsail ships (48)', it: '5 · Booty Bay: le navi Bloodsail (48)', de: '5 · Booty Bay: die Bloodsail-Schiffe (48)', fr: '5 · Booty Bay : les navires Bloodsail (48)'}
   steps:
   - id: hi028
@@ -346,10 +346,10 @@ sections:
     fr: '**Stranglethorn Fever**, avec ton groupe : 10 Gorilla Fangs sur les Elder Mistvale Gorillas dans les collines au-dessus de Booty Bay, puis donne-les à Witch Doctor Unbagwa dans la Spirit Den @(35.3,60.4|Stranglethorn Vale) et combats les vagues jusqu''à ce que Mokk the Savage lâche son cœur'
   - id: hi044
     k: G
-    en: ride back to Booty Bay
-    it: torna a Booty Bay
-    de: 'reite zurück nach Booty Bay'
-    fr: 'retourne à Booty Bay'
+    en: 'ride back to Booty Bay @(26.8,76.4|Stranglethorn Vale)'
+    it: 'torna a Booty Bay @(26.8,76.4|Stranglethorn Vale)'
+    de: 'reite zurück nach Booty Bay @(26.8,76.4|Stranglethorn Vale)'
+    fr: 'retourne à Booty Bay @(26.8,76.4|Stranglethorn Vale)'
   - id: hi045
     k: T
     en: '**Akiris by the Bundle** to Privateer Bloads @(26.8,76.4|Stranglethorn Vale)'

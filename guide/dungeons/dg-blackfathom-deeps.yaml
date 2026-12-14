@@ -18,10 +18,10 @@ sections:
   - id: xbf002
     k: G
     loc: out
-    en: take the Deeprun Tram to Stormwind
-    it: prendi il Deeprun Tram per Stormwind
-    de: 'nimm die Deeprun Tram nach Stormwind'
-    fr: 'prends le Deeprun Tram jusqu''à Stormwind'
+    en: 'take the Deeprun Tram to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram per Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram jusqu''à Stormwind @(69.5,50.7|Ironforge)'
   - id: xbf003
     k: A
     loc: out
@@ -32,10 +32,10 @@ sections:
   - id: xbf004
     k: G
     loc: out
-    en: take the boat from Stormwind Harbor to Auberdine
-    it: prendi la nave da Stormwind Harbor ad Auberdine
-    de: 'nimm das Schiff von Stormwind Harbor nach Auberdine'
-    fr: 'prends le bateau de Stormwind Harbor jusqu''à Auberdine'
+    en: 'take the boat from Stormwind Harbor to Auberdine @(22.7,56.7|Stormwind City)'
+    it: 'prendi la nave da Stormwind Harbor ad Auberdine @(22.7,56.7|Stormwind City)'
+    de: 'nimm das Schiff von Stormwind Harbor nach Auberdine @(22.7,56.7|Stormwind City)'
+    fr: 'prends le bateau de Stormwind Harbor jusqu''à Auberdine @(22.7,56.7|Stormwind City)'
 - title: {en: 2 · Auberdine and Darnassus, it: 2 · Auberdine e Darnassus, de: '2 · Auberdine und Darnassus', fr: '2 · Auberdine et Darnassus'}
   steps:
   - id: xbf005
@@ -83,10 +83,10 @@ sections:
   - id: xbf011
     k: G
     loc: out
-    en: back down to Rut'theran and fly to Auberdine
-    it: torna giù a Rut'theran e vola ad Auberdine
-    de: 'zurück nach Rut''theran und flieg nach Auberdine'
-    fr: 'redescends à Rut''theran et vole jusqu''à Auberdine'
+    en: 'back down to Rut''theran @(29.1,41.2|Darnassus) and fly to Auberdine'
+    it: 'torna giù a Rut''theran @(29.1,41.2|Darnassus) e vola ad Auberdine'
+    de: 'zurück nach Rut''theran @(29.1,41.2|Darnassus) und flieg nach Auberdine'
+    fr: 'redescends à Rut''theran @(29.1,41.2|Darnassus) et vole jusqu''à Auberdine'
   - id: xbf012
     k: H
     loc: out
@@ -97,10 +97,10 @@ sections:
   - id: xbf013
     k: G
     loc: out
-    en: ride south along the coast into Ashenvale, to the sunken temple off the Zoram Strand, in the north-west corner of the zone
-    it: vai a sud lungo la costa fino ad Ashenvale, al tempio sommerso al largo della Zoram Strand, nell'angolo nord-ovest della zona
-    de: 'reite südlich die Küste entlang nach Ashenvale, zum versunkenen Tempel vor dem Zoram Strand, in der Nordwestecke der Zone'
-    fr: 'va vers le sud le long de la côte jusqu''à Ashenvale, au temple englouti au large de Zoram Strand, dans le coin nord-ouest de la zone'
+    en: 'ride south along the coast into Ashenvale, to the sunken temple off the Zoram Strand, in the north-west corner of the zone @(14.2,14.3)'
+    it: 'vai a sud lungo la costa fino ad Ashenvale, al tempio sommerso al largo della Zoram Strand, nell''angolo nord-ovest della zona @(14.2,14.3)'
+    de: 'reite südlich die Küste entlang nach Ashenvale, zum versunkenen Tempel vor dem Zoram Strand, in der Nordwestecke der Zone @(14.2,14.3)'
+    fr: 'va vers le sud le long de la côte jusqu''à Ashenvale, au temple englouti au large de Zoram Strand, dans le coin nord-ouest de la zone @(14.2,14.3)'
 - title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xbf014

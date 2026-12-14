@@ -9,10 +9,10 @@ sections:
   steps:
   - id: dw001
     k: G
-    en: from Three Corners, follow the road into Duskwood to Darkshire
-    it: da Three Corners, segui la strada che entra in Duskwood fino a Darkshire
-    de: 'folge von Three Corners der Straße nach Duskwood bis Darkshire'
-    fr: 'depuis Three Corners, suis la route jusqu''à Duskwood et Darkshire'
+    en: 'from Three Corners, follow the road into Duskwood to Darkshire @(77.5,44.3)'
+    it: 'da Three Corners, segui la strada che entra in Duskwood fino a Darkshire @(77.5,44.3)'
+    de: 'folge von Three Corners der Straße nach Duskwood bis Darkshire @(77.5,44.3)'
+    fr: 'depuis Three Corners, suis la route jusqu''à Duskwood et Darkshire @(77.5,44.3)'
   - id: dw002
     k: D
     en: learn the Darkshire flight path from Felicia Maline @(77.5,44.3)
@@ -178,10 +178,10 @@ sections:
     fr: '**Merrick''s Bow** : fais un clic droit sur l''arc'
   - id: dw024
     k: G
-    en: go northwest to Sven's camp
-    it: vai a nord-ovest fino al campo di Sven
-    de: 'geh nordwestlich zu Svens Lager'
-    fr: 'va vers le nord-ouest jusqu''au camp de Sven'
+    en: 'go northwest to Sven''s camp @(7.8,34.1)'
+    it: 'vai a nord-ovest fino al campo di Sven @(7.8,34.1)'
+    de: 'geh nordwestlich zu Svens Lager @(7.8,34.1)'
+    fr: 'va vers le nord-ouest jusqu''au camp de Sven @(7.8,34.1)'
   - id: dw025
     k: T
     en: '**Deliveries to Sven** to Sven Yorgen @(7.8,34.1)'
@@ -236,10 +236,10 @@ sections:
     fr: '**Merrick''s Bow** : 8 Splinter Fist Warriors et 4 Splinter Fist Taskmasters au monticule des ogres au sud de Raven Hill @(33.8,68.2)'
   - id: dw032
     k: G
-    en: go back east along the road toward Darkshire
-    it: torna a est lungo la strada verso Darkshire
-    de: 'geh zurück nach Osten die Straße entlang Richtung Darkshire'
-    fr: 'retourne vers l''est par la route en direction de Darkshire'
+    en: 'go back east along the road toward Darkshire @(49.9,77.7)'
+    it: 'torna a est lungo la strada verso Darkshire @(49.9,77.7)'
+    de: 'geh zurück nach Osten die Straße entlang Richtung Darkshire @(49.9,77.7)'
+    fr: 'retourne vers l''est par la route en direction de Darkshire @(49.9,77.7)'
   - id: dw033
     k: T
     en: '**Sven''s Revenge** at the mound of loose dirt behind the old stump at the Yorgen Farmstead @(49.9,77.7)'
@@ -335,10 +335,10 @@ sections:
   steps:
   - id: dw051
     k: G
-    en: take the road west to Raven Hill again
-    it: riprendi la strada verso ovest fino a Raven Hill
-    de: 'nimm die Straße nach Westen wieder nach Raven Hill'
-    fr: 'reprends la route vers l''ouest jusqu''à Raven Hill'
+    en: 'take the road west to Raven Hill again @(18.4,56.4)'
+    it: 'riprendi la strada verso ovest fino a Raven Hill @(18.4,56.4)'
+    de: 'nimm die Straße nach Westen wieder nach Raven Hill @(18.4,56.4)'
+    fr: 'reprends la route vers l''ouest jusqu''à Raven Hill @(18.4,56.4)'
   - id: dw052
     k: D
     en: '**Ira''s Dagger**: the Black Ravagers on the way, if you got the dagger now and not before'
@@ -383,10 +383,10 @@ sections:
     fr: '**Zombie Juice** auprès d''Abercrombie'
   - id: dw063
     k: G
-    en: take the road east toward Darkshire
-    it: prendi la strada verso est in direzione di Darkshire
-    de: 'nimm die Straße nach Osten Richtung Darkshire'
-    fr: 'prends la route vers l''est en direction de Darkshire'
+    en: 'take the road east toward Darkshire @(75.8,45.3)'
+    it: 'prendi la strada verso est in direzione di Darkshire @(75.8,45.3)'
+    de: 'nimm die Straße nach Osten Richtung Darkshire @(75.8,45.3)'
+    fr: 'prends la route vers l''est en direction de Darkshire @(75.8,45.3)'
   - id: dw064
     k: D
     en: '**Worgen in the Woods**: 6 Nightbane Shadow Weavers in Brightwood Grove, west of Darkshire @(63.6,41.2)'
@@ -620,10 +620,10 @@ sections:
     fr: 'Magma Totem, Mana Spring Totem et Far Sight au niveau 26, et Fire Resistance Totem, Flametongue Totem et Water Walking si tu es niveau 28, auprès d''Eldrun Stormbreaker @(47.1,13.8|Ironforge). Le vol de Crime and Punishment et la pierre de foyer marchent aussi depuis Ironforge.'
   - id: dw082
     k: G
-    en: 'if you finished Crime and Punishment, fly back to Darkshire: it''s worth the short flight'
-    it: 'se hai finito Crime and Punishment, vola di nuovo a Darkshire: il volo breve vale la consegna'
-    de: 'wenn du Crime and Punishment beendet hast, flieg zurück nach Darkshire: Der kurze Flug lohnt sich'
-    fr: 'si tu as fini Crime and Punishment, retourne en volant à Darkshire : ça vaut le court vol'
+    en: 'if you finished Crime and Punishment, fly back to Darkshire @(71.0,72.5|Stormwind City): it''s worth the short flight'
+    it: 'se hai finito Crime and Punishment, vola di nuovo a Darkshire @(71.0,72.5|Stormwind City): il volo breve vale la consegna'
+    de: 'wenn du Crime and Punishment beendet hast, flieg zurück nach Darkshire @(71.0,72.5|Stormwind City): Der kurze Flug lohnt sich'
+    fr: 'si tu as fini Crime and Punishment, retourne en volant à Darkshire @(71.0,72.5|Stormwind City) : ça vaut le court vol'
   - id: dw083
     k: T
     en: '**Crime and Punishment** to Councilman Millstipe'

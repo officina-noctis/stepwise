@@ -155,10 +155,10 @@ sections:
     fr: '**The Bounty of Nature** : 6 Scarlet Dart Tubers en terrain découvert dans le champ d''arbustes, la plupart dans sa moitié ouest @(59.5,73.5)'
   - id: hx024
     k: G
-    en: 'ride south-east back to the Hermit''s Abode'
-    it: 'torna a sud-est all''Hermit''s Abode'
-    de: 'reite südöstlich zurück zum Hermit''s Abode'
-    fr: 'retourne vers le sud-est jusqu''à l''Hermit''s Abode'
+    en: 'ride south-east back to the Hermit''s Abode @(73.3,81.9)'
+    it: 'torna a sud-est all''Hermit''s Abode @(73.3,81.9)'
+    de: 'reite südöstlich zurück zum Hermit''s Abode @(73.3,81.9)'
+    fr: 'retourne vers le sud-est jusqu''à l''Hermit''s Abode @(73.3,81.9)'
   - id: hx025
     k: T
     en: '**Violence Into Verdure** and **The Bounty of Nature** to Ketharas @(73.3,81.9)'

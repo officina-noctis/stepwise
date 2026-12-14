@@ -58,10 +58,10 @@ sections:
   steps:
   - id: l2005
     k: G
-    en: north to Stonewrought Dam
-    it: a nord fino alla Stonewrought Dam
-    de: 'nördlich zum Stonewrought Dam'
-    fr: 'va vers le nord jusqu''à Stonewrought Dam'
+    en: 'north to Stonewrought Dam @(46.0,13.6)'
+    it: 'a nord fino alla Stonewrought Dam @(46.0,13.6)'
+    de: 'nördlich zum Stonewrought Dam @(46.0,13.6)'
+    fr: 'va vers le nord jusqu''à Stonewrought Dam @(46.0,13.6)'
   - id: l2006
     k: A
     en: '**A Dark Threat Looms** from Chief Engineer Hinderweir VII, under the tent in the middle of the dam @(46.0,13.6)'
@@ -123,10 +123,10 @@ sections:
   steps:
   - id: l2012
     k: G
-    en: south along the east shore to the Farstrider Lodge
-    it: a sud lungo la sponda est fino alla Farstrider Lodge
-    de: 'südlich am Ostufer entlang zur Farstrider Lodge'
-    fr: 'va vers le sud le long de la rive est jusqu''au Farstrider Lodge'
+    en: 'south along the east shore to the Farstrider Lodge @(83.5,65.4)'
+    it: 'a sud lungo la sponda est fino alla Farstrider Lodge @(83.5,65.4)'
+    de: 'südlich am Ostufer entlang zur Farstrider Lodge @(83.5,65.4)'
+    fr: 'va vers le sud le long de la rive est jusqu''au Farstrider Lodge @(83.5,65.4)'
   - id: l2013
     k: A
     en: '**A Hunter''s Challenge** from Daryl the Youngling @(83.5,65.4)'
@@ -158,10 +158,10 @@ sections:
     fr: '**Vyrin''s Revenge** auprès de Vyrin Swiftwind, seulement avec un groupe @(81.7,64.1)'
   - id: l2017
     k: G
-    en: Ironband's Excavation, southwest of the lodge
-    it: Ironband's Excavation, a sud-ovest della lodge
-    de: 'Ironband''s Excavation, südwestlich der Lodge'
-    fr: 'Ironband''s Excavation, au sud-ouest du pavillon'
+    en: 'Ironband''s Excavation, southwest of the lodge @(65.9,65.6)'
+    it: 'Ironband''s Excavation, a sud-ovest della lodge @(65.9,65.6)'
+    de: 'Ironband''s Excavation, südwestlich der Lodge @(65.9,65.6)'
+    fr: 'Ironband''s Excavation, au sud-ouest du pavillon @(65.9,65.6)'
   - id: l2018
     k: A
     en: '**Gathering Idols** from Magmar Fellhew @(64.9,66.7)'
@@ -322,10 +322,10 @@ sections:
   - id: l2042
     k: G
     class: [warrior, shaman, mage, warlock, paladin]
-    en: take the Deeprun Tram from Tinker Town to Stormwind
-    it: prendi il Deeprun Tram da Tinker Town per Stormwind
-    de: 'nimm die Deeprun Tram von Tinker Town nach Stormwind'
-    fr: 'prends le Deeprun Tram de Tinker Town à Stormwind'
+    en: 'take the Deeprun Tram from Tinker Town to Stormwind @(69.5,50.7|Ironforge)'
+    it: 'prendi il Deeprun Tram da Tinker Town per Stormwind @(69.5,50.7|Ironforge)'
+    de: 'nimm die Deeprun Tram von Tinker Town nach Stormwind @(69.5,50.7|Ironforge)'
+    fr: 'prends le Deeprun Tram de Tinker Town à Stormwind @(69.5,50.7|Ironforge)'
   - id: l2056
     k: A
     class: [paladin]
@@ -416,18 +416,18 @@ sections:
     fr: '**Arcane Feedback** à High Priestess Laurena : tu apprends Feedback'
   - id: l2036
     k: G
-    en: leave Stormwind by the main gate and follow the road east through Elwynn Forest into Redridge Mountains, to Lakeshire
-    it: esci da Stormwind dal cancello principale e segui la strada verso est attraverso Elwynn Forest fino a Lakeshire, in Redridge Mountains
-    de: 'verlass Stormwind durch das Haupttor und folge der Straße östlich durch Elwynn Forest nach Redridge Mountains, nach Lakeshire'
-    fr: 'quitte Stormwind par la porte principale et suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge Mountains, à Lakeshire'
+    en: 'leave Stormwind by the main gate and follow the road east through Elwynn Forest into Redridge Mountains, to Lakeshire @(28.4,49.0|Redridge Mountains)'
+    it: 'esci da Stormwind dal cancello principale e segui la strada verso est attraverso Elwynn Forest fino a Lakeshire, in Redridge Mountains @(28.4,49.0|Redridge Mountains)'
+    de: 'verlass Stormwind durch das Haupttor und folge der Straße östlich durch Elwynn Forest nach Redridge Mountains, nach Lakeshire @(28.4,49.0|Redridge Mountains)'
+    fr: 'quitte Stormwind par la porte principale et suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge Mountains, à Lakeshire @(28.4,49.0|Redridge Mountains)'
   - id: l2059
     k: G
     class: [paladin]
     race: [human]
-    en: 'on the way, past the Tower of Azora, take the path north to Stone Cairn Lake: Heroes'' Vigil is the island with the stone circle'
-    it: 'lungo la strada, dopo la Tower of Azora, prendi il sentiero a nord fino a Stone Cairn Lake: Heroes'' Vigil è l''isola con il cerchio di pietre'
-    de: 'nimm unterwegs, hinter dem Tower of Azora, den Pfad nach Norden zum Stone Cairn Lake: Heroes'' Vigil ist die Insel mit dem Steinkreis'
-    fr: 'en chemin, après la Tower of Azora, prends le sentier vers le nord jusqu''à Stone Cairn Lake : Heroes'' Vigil est l''île avec le cercle de pierres'
+    en: 'on the way, past the Tower of Azora, take the path north to Stone Cairn Lake @(72.6,51.4|Elwynn Forest): Heroes'' Vigil is the island with the stone circle'
+    it: 'lungo la strada, dopo la Tower of Azora, prendi il sentiero a nord fino a Stone Cairn Lake @(72.6,51.4|Elwynn Forest): Heroes'' Vigil è l''isola con il cerchio di pietre'
+    de: 'nimm unterwegs, hinter dem Tower of Azora, den Pfad nach Norden zum Stone Cairn Lake @(72.6,51.4|Elwynn Forest): Heroes'' Vigil ist die Insel mit dem Steinkreis'
+    fr: 'en chemin, après la Tower of Azora, prends le sentier vers le nord jusqu''à Stone Cairn Lake @(72.6,51.4|Elwynn Forest) : Heroes'' Vigil est l''île avec le cercle de pierres'
   - id: l2060
     k: D
     class: [paladin]

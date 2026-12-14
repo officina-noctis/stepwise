@@ -203,10 +203,10 @@ sections:
   steps:
   - id: sg029
     k: G
-    en: ride back up to Thorium Point
-    it: torna su a Thorium Point
-    de: 'reite zurück hoch zum Thorium Point'
-    fr: 'remonte jusqu''à Thorium Point'
+    en: 'ride back up to Thorium Point @(38.6,28.4)'
+    it: 'torna su a Thorium Point @(38.6,28.4)'
+    de: 'reite zurück hoch zum Thorium Point @(38.6,28.4)'
+    fr: 'remonte jusqu''à Thorium Point @(38.6,28.4)'
   - id: sg030
     k: T
     en: '**STOLEN: Smithing Tuyere and Lookout''s Spyglass** to Taskmaster Scrange @(39.0,27.5)'

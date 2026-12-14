@@ -67,10 +67,10 @@ sections:
   - id: ylb009
     k: G
     loc: out
-    en: west into Blackrock Mountain and up to Lower Blackrock Spire
-    it: a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire
-    de: 'westlich in den Blackrock Mountain und hoch nach Lower Blackrock Spire'
-    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Lower Blackrock Spire'
+    en: 'west into Blackrock Mountain and up to Lower Blackrock Spire @(29.0,28.9)'
+    it: 'a ovest dentro Blackrock Mountain e su fino a Lower Blackrock Spire @(29.0,28.9)'
+    de: 'westlich in den Blackrock Mountain und hoch nach Lower Blackrock Spire @(29.0,28.9)'
+    fr: 'va vers l''ouest dans Blackrock Mountain et monte jusqu''à Lower Blackrock Spire @(29.0,28.9)'
 - title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: ylb030

@@ -112,10 +112,10 @@ sections:
     fr: '**A Sampling of Putrescence** : 8 Putrescent Bear Organs et 10 Putrescent Wolf Organs sur les ours Angerclaw et les loups Felpaw que tu croises le long de la route @(45.3,84.3) et @(50.8,86.4)'
   - id: fw016
     k: G
-    en: ride back to the Emerald Sanctuary
-    it: torna all'Emerald Sanctuary
-    de: 'reite zurück zum Emerald Sanctuary'
-    fr: 'retourne à l''Emerald Sanctuary'
+    en: 'ride back to the Emerald Sanctuary @(51.2,82.1)'
+    it: 'torna all''Emerald Sanctuary @(51.2,82.1)'
+    de: 'reite zurück zum Emerald Sanctuary @(51.2,82.1)'
+    fr: 'retourne à l''Emerald Sanctuary @(51.2,82.1)'
   - id: fw017
     k: T
     en: '**Forces of Jaedenar** to Greta Mosshoof @(51.2,82.1)'
@@ -192,10 +192,10 @@ sections:
     fr: '**Collection of the Corrupt Water** : utilise la Empty Canteen au puits de lune corrompu au milieu de Jaedenar @(35.2,59.8)'
   - id: fw029
     k: G
-    en: ride south-east to the Emerald Sanctuary
-    it: torna a sud-est all'Emerald Sanctuary
-    de: 'reite südöstlich zum Emerald Sanctuary'
-    fr: 'va vers le sud-est jusqu''à l''Emerald Sanctuary'
+    en: 'ride south-east to the Emerald Sanctuary @(50.9,81.6)'
+    it: 'torna a sud-est all''Emerald Sanctuary @(50.9,81.6)'
+    de: 'reite südöstlich zum Emerald Sanctuary @(50.9,81.6)'
+    fr: 'va vers le sud-est jusqu''à l''Emerald Sanctuary @(50.9,81.6)'
   - id: fw030
     k: T
     en: '**Verifying the Corruption** to Taronn Redfeather @(50.9,81.6)'
@@ -236,10 +236,10 @@ sections:
   steps:
   - id: fw036
     k: G
-    en: ride north up the road from the Sanctuary, all the way to the cave mouth of Timbermaw Hold
-    it: dal Sanctuary sali la strada verso nord fino all'ingresso della grotta di Timbermaw Hold
-    de: 'reite nördlich die Straße vom Sanctuary hinauf, bis zum Höhleneingang von Timbermaw Hold'
-    fr: 'va vers le nord par la route depuis le Sanctuary, jusqu''à l''entrée de la grotte de Timbermaw Hold'
+    en: 'ride north up the road from the Sanctuary, all the way to the cave mouth of Timbermaw Hold @(64.8,8.2)'
+    it: 'dal Sanctuary sali la strada verso nord fino all''ingresso della grotta di Timbermaw Hold @(64.8,8.2)'
+    de: 'reite nördlich die Straße vom Sanctuary hinauf, bis zum Höhleneingang von Timbermaw Hold @(64.8,8.2)'
+    fr: 'va vers le nord par la route depuis le Sanctuary, jusqu''à l''entrée de la grotte de Timbermaw Hold @(64.8,8.2)'
   - id: fw037
     k: T
     en: '**Speak to Nafien** to Nafien, who guards the cave mouth @(64.8,8.2)'
@@ -279,10 +279,10 @@ sections:
   steps:
   - id: fw042
     k: G
-    en: walk through Timbermaw Hold's tunnel to its Winterspring end
-    it: attraversa il tunnel di Timbermaw Hold fino all'uscita su Winterspring
-    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring'
-    fr: 'traverse le tunnel de Timbermaw Hold jusqu''à son extrémité Winterspring'
+    en: 'walk through Timbermaw Hold''s tunnel to its Winterspring end @(27.7,34.5|Winterspring)'
+    it: 'attraversa il tunnel di Timbermaw Hold fino all''uscita su Winterspring @(27.7,34.5|Winterspring)'
+    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring @(27.7,34.5|Winterspring)'
+    fr: 'traverse le tunnel de Timbermaw Hold jusqu''à son extrémité Winterspring @(27.7,34.5|Winterspring)'
   - id: fw043
     k: T
     en: '**Speak to Salfa** to Salfa, right at the tunnel''s exit @(27.7,34.5|Winterspring)'
@@ -450,10 +450,10 @@ sections:
   steps:
   - id: fw064
     k: G
-    en: take the portal back to Rut'theran Village and fly to Feathermoon Stronghold, then take the boat to the Forgotten Coast
-    it: prendi il portale per tornare a Rut'theran Village e vola a Feathermoon Stronghold, poi prendi la barca per la Forgotten Coast
-    de: 'nimm das Portal zurück nach Rut''theran Village und flieg nach Feathermoon Stronghold, dann nimm das Boot zur Forgotten Coast'
-    fr: 'prends le portail de retour vers Rut''theran Village et vole jusqu''à Feathermoon Stronghold, puis prends le bateau jusqu''à la Forgotten Coast'
+    en: 'take the portal back to Rut''theran Village @(29.1,41.2|Darnassus) and fly to Feathermoon Stronghold, then take the boat to the Forgotten Coast'
+    it: 'prendi il portale per tornare a Rut''theran Village @(29.1,41.2|Darnassus) e vola a Feathermoon Stronghold, poi prendi la barca per la Forgotten Coast'
+    de: 'nimm das Portal zurück nach Rut''theran Village @(29.1,41.2|Darnassus) und flieg nach Feathermoon Stronghold, dann nimm das Boot zur Forgotten Coast'
+    fr: 'prends le portail de retour vers Rut''theran Village @(29.1,41.2|Darnassus) et vole jusqu''à Feathermoon Stronghold, puis prends le bateau jusqu''à la Forgotten Coast'
   - id: fw065
     k: A
     en: '**Zapped Giants** and **Fuel for the Zapping** from Zorbin Fandazzle, on the dock where the boat lands @(44.8,43.4|Feralas)'

@@ -113,10 +113,10 @@ sections:
     fr: 'le **Call of Water** suivant auprès de Norric : Hervdana Saegrund la prend, du côté Wetlands de Dun Algaz'
   - id: wl006
     k: G
-    en: follow the road north out of Thelsamar to the Dun Algaz gate
-    it: segui la strada a nord di Thelsamar fino al cancello di Dun Algaz
-    de: 'folge der Straße nördlich aus Thelsamar zum Tor von Dun Algaz'
-    fr: 'suis la route vers le nord hors de Thelsamar jusqu''à la porte de Dun Algaz'
+    en: 'follow the road north out of Thelsamar to the Dun Algaz gate @(25.4,10.4|Loch Modan)'
+    it: 'segui la strada a nord di Thelsamar fino al cancello di Dun Algaz @(25.4,10.4|Loch Modan)'
+    de: 'folge der Straße nördlich aus Thelsamar zum Tor von Dun Algaz @(25.4,10.4|Loch Modan)'
+    fr: 'suis la route vers le nord hors de Thelsamar jusqu''à la porte de Dun Algaz @(25.4,10.4|Loch Modan)'
   - id: wl007
     k: T
     en: '**Report to Mountaineer Rockgar** to Mountaineer Rockgar at the Loch Modan end of Dun Algaz'
@@ -138,10 +138,10 @@ sections:
   - id: wl072
     k: G
     class: [shaman]
-    en: at the Wetlands end of the pass, leave the road east to the cave beneath the southern falls
-    it: all'uscita del passo nelle Wetlands, lascia la strada verso est fino alla grotta sotto le cascate meridionali
-    de: 'verlass am Wetlands-Ende des Passes die Straße nach Osten zur Höhle unter den südlichen Fällen'
-    fr: 'du côté Wetlands du passage, quitte la route vers l''est jusqu''à la grotte sous les chutes du sud'
+    en: 'at the Wetlands end of the pass, leave the road east to the cave beneath the southern falls @(65.8,76.5)'
+    it: 'all''uscita del passo nelle Wetlands, lascia la strada verso est fino alla grotta sotto le cascate meridionali @(65.8,76.5)'
+    de: 'verlass am Wetlands-Ende des Passes die Straße nach Osten zur Höhle unter den südlichen Fällen @(65.8,76.5)'
+    fr: 'du côté Wetlands du passage, quitte la route vers l''est jusqu''à la grotte sous les chutes du sud @(65.8,76.5)'
   - id: wl073
     k: T
     class: [shaman]
@@ -186,10 +186,10 @@ sections:
     fr: 'retourne à la route et continue le chapitre'
   - id: wl010
     k: G
-    en: follow the road through Dun Algaz to the crossroads in the middle of the Wetlands
-    it: segui la strada attraverso Dun Algaz fino all'incrocio al centro delle Wetlands
-    de: 'folge der Straße durch Dun Algaz zur Kreuzung in der Mitte der Wetlands'
-    fr: 'suis la route à travers Dun Algaz jusqu''au carrefour au milieu des Wetlands'
+    en: 'follow the road through Dun Algaz to the crossroads in the middle of the Wetlands @(49.9,39.4)'
+    it: 'segui la strada attraverso Dun Algaz fino all''incrocio al centro delle Wetlands @(49.9,39.4)'
+    de: 'folge der Straße durch Dun Algaz zur Kreuzung in der Mitte der Wetlands @(49.9,39.4)'
+    fr: 'suis la route à travers Dun Algaz jusqu''au carrefour au milieu des Wetlands @(49.9,39.4)'
   - k: N
     en: Stay on the road. Angerfang Encampment (Dragonmaw 28–29) and the Highland Spiders (28) are close to it, and the Rotheaps are elite.
     it: Resta sulla strada. L'Angerfang Encampment (Dragonmaw 28–29) e gli Highland Spider (28) sono lì vicino, e i Rotheap sono elite.
@@ -208,10 +208,10 @@ sections:
     fr: 'Prends-la maintenant, avant Young Crocolisk Skins. Un bug signalé en novembre et toujours ouvert en décembre : une fois que tu as Young Crocolisk Skins, Einar ne propose plus Daily Delivery, ou elle ne peut pas être complétée. L''étape de la section 4 est seulement pour un personnage qui l''a ratée ici et n''a pas encore pris Young Crocolisk Skins.'
   - id: wl059
     k: G
-    en: follow the road west to Menethil Harbor
-    it: segui la strada verso ovest fino a Menethil Harbor
-    de: 'folge der Straße nach Westen nach Menethil Harbor'
-    fr: 'suis la route vers l''ouest jusqu''à Menethil Harbor'
+    en: 'follow the road west to Menethil Harbor @(9.5,59.7)'
+    it: 'segui la strada verso ovest fino a Menethil Harbor @(9.5,59.7)'
+    de: 'folge der Straße nach Westen nach Menethil Harbor @(9.5,59.7)'
+    fr: 'suis la route vers l''ouest jusqu''à Menethil Harbor @(9.5,59.7)'
 - title: 2 · Menethil Harbor (23)
   steps:
   - id: wl011

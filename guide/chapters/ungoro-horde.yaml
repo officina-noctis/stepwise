@@ -101,10 +101,10 @@ sections:
     fr: '**Thistleshrub Valley** : 8 Gnarled Thistleshrubs et 8 Thistleshrub Rootshapers dans la même vallée @(29.2,65.7|Tanaris). Ils se déplacent beaucoup : fais attention aux pulls en plus.'
   - id: uh014
     k: G
-    en: 'ride back north-east to Gadgetzan'
-    it: 'torna a nord-est a Gadgetzan'
-    de: 'reite zurück nach Nordosten nach Gadgetzan'
-    fr: 'retourne vers le nord-est jusqu''à Gadgetzan'
+    en: 'ride back north-east to Gadgetzan @(52.8,27.4|Tanaris)'
+    it: 'torna a nord-est a Gadgetzan @(52.8,27.4|Tanaris)'
+    de: 'reite zurück nach Nordosten nach Gadgetzan @(52.8,27.4|Tanaris)'
+    fr: 'retourne vers le nord-est jusqu''à Gadgetzan @(52.8,27.4|Tanaris)'
   - id: uh015
     k: T
     en: '**The Dunemaul Compound** to Andi Lynn @(52.8,27.4|Tanaris)'
@@ -325,10 +325,10 @@ sections:
     fr: '**Crystals of Power** : 7 de chaque entre Red, Yellow, Green et Blue Power Crystals, sur les amas de cristaux au bord nord-est de la jungle @(68.3,25.5) et autour du pied de Fire Plume Ridge @(53.8,38.7). Les Living Blazes (54–55) au sommet de la crête sont trop forts pour toi : prends les amas à son pied.'
   - id: uh048
     k: G
-    en: 'ride back to Marshal''s Refuge'
-    it: 'torna a Marshal''s Refuge'
-    de: 'reite zurück zum Marshal''s Refuge'
-    fr: 'retourne à Marshal''s Refuge'
+    en: 'ride back to Marshal''s Refuge @(43.6,8.5)'
+    it: 'torna a Marshal''s Refuge @(43.6,8.5)'
+    de: 'reite zurück zum Marshal''s Refuge @(43.6,8.5)'
+    fr: 'retourne à Marshal''s Refuge @(43.6,8.5)'
   - id: uh049
     k: T
     en: '**Crystals of Power** to J.D. Collie @(41.9,2.7)'

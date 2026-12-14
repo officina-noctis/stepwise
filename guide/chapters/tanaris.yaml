@@ -326,10 +326,10 @@ sections:
     fr: 'vole de Gadgetzan jusqu''à Auberdine @(51.0,29.3). Le vol fait escale à Theramore.'
   - id: tn049
     k: G
-    en: take the boat from Auberdine's dock to Rut'theran Village
-    it: prendi la barca dal molo di Auberdine per Rut'theran Village
-    de: 'nimm das Boot vom Dock von Auberdine nach Rut''theran Village'
-    fr: 'prends le bateau depuis le quai d''Auberdine jusqu''à Rut''theran Village'
+    en: 'take the boat from Auberdine''s dock to Rut''theran Village @(32.7,41.8|Darkshore)'
+    it: 'prendi la barca dal molo di Auberdine per Rut''theran Village @(32.7,41.8|Darkshore)'
+    de: 'nimm das Boot vom Dock von Auberdine nach Rut''theran Village @(32.7,41.8|Darkshore)'
+    fr: 'prends le bateau depuis le quai d''Auberdine jusqu''à Rut''theran Village @(32.7,41.8|Darkshore)'
   - id: tn050
     k: D
     en: learn the Rut'theran Village flight path from Vesprystus, on the rise east of the landing @(58.4,94.0|Teldrassil)
@@ -410,10 +410,10 @@ sections:
     fr: '**Un''Goro Soil** auprès d''Arch Druid Fandral Staghelm. La terre est à Un''Goro Crater : garde-la.'
   - id: tn063
     k: G
-    en: 'take the portal back to Rut''theran Village, fly to Auberdine and take the boat to Southshore. It calls at Menethil Harbor first: stay on board.'
-    it: 'prendi il portale per tornare a Rut''theran Village, vola ad Auberdine e prendi la nave per Southshore. Prima fa scalo a Menethil Harbor: resta a bordo.'
-    de: 'nimm das Portal zurück nach Rut''theran Village, flieg nach Auberdine und nimm das Boot nach Southshore. Es hält zuerst in Menethil Harbor: Bleib an Bord.'
-    fr: 'prends le portail de retour pour Rut''theran Village, vole jusqu''à Auberdine et prends le bateau pour Southshore. Il fait d''abord escale à Menethil Harbor : reste à bord.'
+    en: 'take the portal back to Rut''theran Village @(29.1,41.2|Darnassus), fly to Auberdine and take the boat to Southshore. It calls at Menethil Harbor first: stay on board.'
+    it: 'prendi il portale per tornare a Rut''theran Village @(29.1,41.2|Darnassus), vola ad Auberdine e prendi la nave per Southshore. Prima fa scalo a Menethil Harbor: resta a bordo.'
+    de: 'nimm das Portal zurück nach Rut''theran Village @(29.1,41.2|Darnassus), flieg nach Auberdine und nimm das Boot nach Southshore. Es hält zuerst in Menethil Harbor: Bleib an Bord.'
+    fr: 'prends le portail de retour pour Rut''theran Village @(29.1,41.2|Darnassus), vole jusqu''à Auberdine et prends le bateau pour Southshore. Il fait d''abord escale à Menethil Harbor : reste à bord.'
   - id: tn064
     k: TR
     class: [priest]

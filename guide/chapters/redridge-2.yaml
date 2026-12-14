@@ -76,10 +76,10 @@ sections:
   - id: r2025
     k: G
     class: [shaman]
-    en: 'east along the north shore of the lake to Stonewatch Falls, where Lake Everstill pours out at the east end of Redridge. Murloc Nightcrawlers gather at its foot, and Stonewatch Keep''s orcs stand above: stay by the water.'
-    it: 'a est lungo la riva nord del lago fino alle Stonewatch Falls, dove il Lake Everstill si getta all''estremità est di Redridge. Ai piedi della cascata si radunano i Murloc Nightcrawler, e sopra ci sono gli orchi di Stonewatch Keep: resta vicino all''acqua.'
-    de: 'östlich am Nordufer des Sees entlang zu den Stonewatch Falls, wo der Lake Everstill am Ostende von Redridge abfließt. Murloc Nightcrawlers sammeln sich an ihrem Fuß, und die Orcs von Stonewatch Keep stehen darüber: Bleib am Wasser.'
-    fr: 'va vers l''est le long de la rive nord du lac jusqu''à Stonewatch Falls, où Lake Everstill se déverse à l''extrémité est de Redridge. Des Murloc Nightcrawlers se rassemblent au pied, et les orcs de Stonewatch Keep se tiennent au-dessus : reste près de l''eau.'
+    en: 'east along the north shore of the lake to Stonewatch Falls, where Lake Everstill pours out at the east end of Redridge @(71.9,60.3). Murloc Nightcrawlers gather at its foot, and Stonewatch Keep''s orcs stand above: stay by the water.'
+    it: 'a est lungo la riva nord del lago fino alle Stonewatch Falls, dove il Lake Everstill si getta all''estremità est di Redridge @(71.9,60.3). Ai piedi della cascata si radunano i Murloc Nightcrawler, e sopra ci sono gli orchi di Stonewatch Keep: resta vicino all''acqua.'
+    de: 'östlich am Nordufer des Sees entlang zu den Stonewatch Falls, wo der Lake Everstill am Ostende von Redridge abfließt @(71.9,60.3). Murloc Nightcrawlers sammeln sich an ihrem Fuß, und die Orcs von Stonewatch Keep stehen darüber: Bleib am Wasser.'
+    fr: 'va vers l''est le long de la rive nord du lac jusqu''à Stonewatch Falls, où Lake Everstill se déverse à l''extrémité est de Redridge @(71.9,60.3). Des Murloc Nightcrawlers se rassemblent au pied, et les orcs de Stonewatch Keep se tiennent au-dessus : reste près de l''eau.'
   - id: r2026
     k: D
     class: [shaman]
@@ -115,10 +115,10 @@ sections:
   steps:
   - id: r2010
     k: G
-    en: go back west along the north shore of the lake and take the road north to Render's Rock, the cave at the top of the zone
-    it: torna a ovest lungo la riva nord del lago e prendi la strada a nord fino a Render's Rock, la grotta in cima alla zona
-    de: 'geh zurück nach Westen am Nordufer des Sees entlang und nimm die Straße nach Norden zum Render''s Rock, der Höhle am oberen Ende der Zone'
-    fr: 'retourne vers l''ouest le long de la rive nord du lac et prends la route vers le nord jusqu''à Render''s Rock, la grotte tout en haut de la zone'
+    en: 'go back west along the north shore of the lake and take the road north to Render''s Rock, the cave at the top of the zone @(24.5,14.1)'
+    it: 'torna a ovest lungo la riva nord del lago e prendi la strada a nord fino a Render''s Rock, la grotta in cima alla zona @(24.5,14.1)'
+    de: 'geh zurück nach Westen am Nordufer des Sees entlang und nimm die Straße nach Norden zum Render''s Rock, der Höhle am oberen Ende der Zone @(24.5,14.1)'
+    fr: 'retourne vers l''ouest le long de la rive nord du lac et prends la route vers le nord jusqu''à Render''s Rock, la grotte tout en haut de la zone @(24.5,14.1)'
   - id: r2011
     k: D
     en: '**Blackrock Bounty**: 15 Blackrock Champions in the cave. Kill them on the way down, which also clears the path for the escort.'
@@ -168,10 +168,10 @@ sections:
     fr: 'Si l''escorte échoue, Keeshan réapparaît au fond de la grotte au bout de quelques minutes.'
   - id: r2014
     k: G
-    en: follow the road south back to Lakeshire
-    it: segui la strada verso sud fino a Lakeshire
-    de: 'folge der Straße nach Süden zurück nach Lakeshire'
-    fr: 'suis la route vers le sud pour retourner à Lakeshire'
+    en: 'follow the road south back to Lakeshire @(28.4,49.0)'
+    it: 'segui la strada verso sud fino a Lakeshire @(28.4,49.0)'
+    de: 'folge der Straße nach Süden zurück nach Lakeshire @(28.4,49.0)'
+    fr: 'suis la route vers le sud pour retourner à Lakeshire @(28.4,49.0)'
 - title: {en: 4 · Turn-ins and out to Duskwood (25–26), it: 4 · Consegne e via verso Duskwood (25–26), de: '4 · Abgaben und weiter nach Duskwood (25–26)', fr: '4 · Remises de quêtes et départ vers Duskwood (25–26)'}
   steps:
   - id: r2015
@@ -218,7 +218,7 @@ sections:
     fr: '**An Unwelcome Guest** à Martie Jainrose'
   - id: r2022
     k: G
-    en: walk west to Three Corners and take the road south into Duskwood, to Darkshire, for *Duskwood*
-    it: cammina a ovest fino a Three Corners e prendi la strada a sud per Duskwood, fino a Darkshire, per *Duskwood*
-    de: 'geh nach Westen nach Three Corners und nimm die Straße nach Süden in den Duskwood, nach Darkshire, weiter mit *Duskwood*'
-    fr: 'marche vers l''ouest jusqu''à Three Corners et prends la route vers le sud jusqu''à Duskwood, à Darkshire, pour *Duskwood*'
+    en: 'walk west to Three Corners and take the road south into Duskwood, to Darkshire, for *Duskwood* @(77.5,44.3|Duskwood)'
+    it: 'cammina a ovest fino a Three Corners e prendi la strada a sud per Duskwood, fino a Darkshire, per *Duskwood* @(77.5,44.3|Duskwood)'
+    de: 'geh nach Westen nach Three Corners und nimm die Straße nach Süden in den Duskwood, nach Darkshire, weiter mit *Duskwood* @(77.5,44.3|Duskwood)'
+    fr: 'marche vers l''ouest jusqu''à Three Corners et prends la route vers le sud jusqu''à Duskwood, à Darkshire, pour *Duskwood* @(77.5,44.3|Duskwood)'

@@ -11,10 +11,10 @@ sections:
   - id: cx001
     k: G
     race: [undead]
-    en: 'off the zeppelin, into Orgrimmar through the main gate'
-    it: 'scendi dallo zeppelin ed entra a Orgrimmar dal cancello principale'
-    de: 'vom Zeppelin runter, durch das Haupttor nach Orgrimmar'
-    fr: 'descends du zeppelin, entre dans Orgrimmar par la porte principale'
+    en: 'off the zeppelin, into Orgrimmar through the main gate @(50.5,13.4|Durotar)'
+    it: 'scendi dallo zeppelin ed entra a Orgrimmar dal cancello principale @(50.5,13.4|Durotar)'
+    de: 'vom Zeppelin runter, durch das Haupttor nach Orgrimmar @(50.5,13.4|Durotar)'
+    fr: 'descends du zeppelin, entre dans Orgrimmar par la porte principale @(50.5,13.4|Durotar)'
   - id: cx002
     k: D
     race: [undead]
@@ -370,10 +370,10 @@ sections:
   - id: cx049
     k: G
     race: [windshaper]
-    en: 'east over the bridge into Durotar, then north to Orgrimmar'
-    it: 'a est oltre il ponte in Durotar, poi a nord fino a Orgrimmar'
-    de: 'östlich über die Brücke nach Durotar, dann nördlich nach Orgrimmar'
-    fr: 'va vers l''est sur le pont jusqu''à Durotar, puis vers le nord jusqu''à Orgrimmar'
+    en: 'east over the bridge into Durotar, then north to Orgrimmar @(31.7,37.8|Orgrimmar)'
+    it: 'a est oltre il ponte in Durotar, poi a nord fino a Orgrimmar @(31.7,37.8|Orgrimmar)'
+    de: 'östlich über die Brücke nach Durotar, dann nördlich nach Orgrimmar @(31.7,37.8|Orgrimmar)'
+    fr: 'va vers l''est sur le pont jusqu''à Durotar, puis vers le nord jusqu''à Orgrimmar @(31.7,37.8|Orgrimmar)'
   - id: cx050
     k: T
     race: [windshaper]

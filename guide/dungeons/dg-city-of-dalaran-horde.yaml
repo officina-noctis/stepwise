@@ -39,10 +39,10 @@ sections:
   - id: ycd005
     k: G
     loc: out
-    en: ride north-west into the Alterac Mountains, to the ruins outside the east wall of Dalaran
-    it: cavalca a nord-ovest nelle Alterac Mountains, fino alle rovine fuori dal muro est di Dalaran
-    de: 'reite nach Nordwesten in die Alterac Mountains, zu den Ruinen vor der Ostmauer von Dalaran'
-    fr: 'va vers le nord-ouest dans les Alterac Mountains, jusqu''aux ruines devant le mur est de Dalaran'
+    en: 'ride north-west into the Alterac Mountains, to the ruins outside the east wall of Dalaran @(24.6,57.9)'
+    it: 'cavalca a nord-ovest nelle Alterac Mountains, fino alle rovine fuori dal muro est di Dalaran @(24.6,57.9)'
+    de: 'reite nach Nordwesten in die Alterac Mountains, zu den Ruinen vor der Ostmauer von Dalaran @(24.6,57.9)'
+    fr: 'va vers le nord-ouest dans les Alterac Mountains, jusqu''aux ruines devant le mur est de Dalaran @(24.6,57.9)'
   - id: ycd006
     k: D
     loc: out
@@ -53,10 +53,10 @@ sections:
   - id: ycd007
     k: G
     loc: out
-    en: back to Tarren Mill
-    it: torna a Tarren Mill
-    de: 'zurück nach Tarren Mill'
-    fr: 'retourne à Tarren Mill'
+    en: 'back to Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    it: 'torna a Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    de: 'zurück nach Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    fr: 'retourne à Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
   - id: ycd008
     k: T
     loc: out
@@ -74,10 +74,10 @@ sections:
   - id: ycd010
     k: G
     loc: out
-    en: ride west to Lordamere Lake and follow its shore round to the Dalaran sewer entrance, below the walls on the west shore
-    it: cavalca a ovest fino al Lordamere Lake e seguine la riva fino all'ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest
-    de: 'reite nach Westen zum Lordamere Lake und folge seinem Ufer bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer'
-    fr: 'va vers l''ouest jusqu''à Lordamere Lake et suis sa rive jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest'
+    en: 'ride west to Lordamere Lake and follow its shore round to the Dalaran sewer entrance, below the walls on the west shore @(68.6,45.1|Silverpine Forest)'
+    it: 'cavalca a ovest fino al Lordamere Lake e seguine la riva fino all''ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest @(68.6,45.1|Silverpine Forest)'
+    de: 'reite nach Westen zum Lordamere Lake und folge seinem Ufer bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer @(68.6,45.1|Silverpine Forest)'
+    fr: 'va vers l''ouest jusqu''à Lordamere Lake et suis sa rive jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest @(68.6,45.1|Silverpine Forest)'
   - id: ycd011
     k: T
     loc: out
@@ -141,10 +141,10 @@ sections:
   - id: ycd019
     k: G
     loc: out
-    en: back east to Tarren Mill
-    it: torna a est verso Tarren Mill
-    de: 'zurück nach Osten nach Tarren Mill'
-    fr: 'retourne vers l''est jusqu''à Tarren Mill'
+    en: 'back east to Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    it: 'torna a est verso Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    de: 'zurück nach Osten nach Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
+    fr: 'retourne vers l''est jusqu''à Tarren Mill @(61.6,20.9|Hillsbrad Foothills)'
   - id: ycd020
     k: T
     loc: out

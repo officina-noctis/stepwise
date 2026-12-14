@@ -25,10 +25,10 @@ sections:
   - id: xrk003
     k: G
     loc: out
-    en: ride south along the Southern Gold Road to the Great Lift, at the bottom of The Barrens
-    it: vai a sud lungo la Southern Gold Road fino al Great Lift, in fondo alle Barrens
-    de: 'reite südlich die Southern Gold Road entlang zum Great Lift, am unteren Ende von The Barrens'
-    fr: 'va vers le sud par la Southern Gold Road jusqu''au Great Lift, au bas de The Barrens'
+    en: 'ride south along the Southern Gold Road to the Great Lift, at the bottom of The Barrens @(31.9,21.7|Thousand Needles)'
+    it: 'vai a sud lungo la Southern Gold Road fino al Great Lift, in fondo alle Barrens @(31.9,21.7|Thousand Needles)'
+    de: 'reite südlich die Southern Gold Road entlang zum Great Lift, am unteren Ende von The Barrens @(31.9,21.7|Thousand Needles)'
+    fr: 'va vers le sud par la Southern Gold Road jusqu''au Great Lift, au bas de The Barrens @(31.9,21.7|Thousand Needles)'
 - title: {en: 2 · The Great Lift and Thalanaar (29+), it: 2 · Il Great Lift e Thalanaar (29+), de: '2 · Der Great Lift und Thalanaar (29+)', fr: '2 · Le Great Lift et Thalanaar (29+)'}
   steps:
   - id: xrk004
@@ -41,10 +41,10 @@ sections:
   - id: xrk005
     k: G
     loc: out
-    en: ride west through Thousand Needles to Thalanaar, on the border with Feralas
-    it: vai a ovest attraverso Thousand Needles fino a Thalanaar, al confine con Feralas
-    de: 'reite westlich durch Thousand Needles nach Thalanaar, an der Grenze zu Feralas'
-    fr: 'va vers l''ouest à travers Thousand Needles jusqu''à Thalanaar, à la frontière de Feralas'
+    en: 'ride west through Thousand Needles to Thalanaar, on the border with Feralas @(89.6,46.6|Feralas)'
+    it: 'vai a ovest attraverso Thousand Needles fino a Thalanaar, al confine con Feralas @(89.6,46.6|Feralas)'
+    de: 'reite westlich durch Thousand Needles nach Thalanaar, an der Grenze zu Feralas @(89.6,46.6|Feralas)'
+    fr: 'va vers l''ouest à travers Thousand Needles jusqu''à Thalanaar, à la frontière de Feralas @(89.6,46.6|Feralas)'
   - id: xrk006
     k: T
     loc: out
@@ -62,10 +62,10 @@ sections:
   - id: xrk008
     k: G
     loc: out
-    en: back east through Thousand Needles, up the Great Lift, and west along the brambles to the Razorfen Kraul entrance
-    it: torna a est attraverso Thousand Needles, risali il Great Lift e vai a ovest lungo i rovi fino all'ingresso di Razorfen Kraul
-    de: 'zurück nach Osten durch Thousand Needles, mit dem Great Lift hoch und westlich an den Dornenranken entlang zum Eingang von Razorfen Kraul'
-    fr: 'retourne vers l''est à travers Thousand Needles, remonte le Great Lift et va vers l''ouest le long des ronces jusqu''à l''entrée de Razorfen Kraul'
+    en: 'back east through Thousand Needles, up the Great Lift, and west along the brambles to the Razorfen Kraul entrance @(43.7,90.0)'
+    it: 'torna a est attraverso Thousand Needles, risali il Great Lift e vai a ovest lungo i rovi fino all''ingresso di Razorfen Kraul @(43.7,90.0)'
+    de: 'zurück nach Osten durch Thousand Needles, mit dem Great Lift hoch und westlich an den Dornenranken entlang zum Eingang von Razorfen Kraul @(43.7,90.0)'
+    fr: 'retourne vers l''est à travers Thousand Needles, remonte le Great Lift et va vers l''ouest le long des ronces jusqu''à l''entrée de Razorfen Kraul @(43.7,90.0)'
   - id: xrk009
     k: A
     class: [warrior]
@@ -138,10 +138,10 @@ sections:
   - id: xrk018
     k: G
     loc: out
-    en: back along the Southern Gold Road to Ratchet
-    it: torna lungo la Southern Gold Road fino a Ratchet
-    de: 'zurück die Southern Gold Road entlang nach Ratchet'
-    fr: 'retourne par la Southern Gold Road jusqu''à Ratchet'
+    en: 'back along the Southern Gold Road to Ratchet @(62.4,37.6)'
+    it: 'torna lungo la Southern Gold Road fino a Ratchet @(62.4,37.6)'
+    de: 'zurück die Southern Gold Road entlang nach Ratchet @(62.4,37.6)'
+    fr: 'retourne par la Southern Gold Road jusqu''à Ratchet @(62.4,37.6)'
   - id: xrk019
     k: T
     loc: out

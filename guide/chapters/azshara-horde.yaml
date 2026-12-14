@@ -234,10 +234,10 @@ sections:
     fr: '**The Legashi Threat** à Ekkal, sur la route du retour vers le sud @(42.0,38.9)'
   - id: zh035
     k: G
-    en: 'south-west along the road to Valormok'
-    it: 'a sud-ovest lungo la strada fino a Valormok'
-    de: 'südwestlich die Straße entlang nach Valormok'
-    fr: 'va vers le sud-ouest par la route jusqu''à Valormok'
+    en: 'south-west along the road to Valormok @(22.6,51.4)'
+    it: 'a sud-ovest lungo la strada fino a Valormok @(22.6,51.4)'
+    de: 'südwestlich die Straße entlang nach Valormok @(22.6,51.4)'
+    fr: 'va vers le sud-ouest par la route jusqu''à Valormok @(22.6,51.4)'
   - id: zh036
     k: T
     en: '**Stealing Knowledge** to Jediga @(22.6,51.4)'
@@ -299,10 +299,10 @@ sections:
     fr: '**Xylem''s Payment to Jediga** auprès d''Archmage Xylem'
   - id: zh045
     k: G
-    en: 'back to Sanath Lim-yo and down to Valormok'
-    it: 'torna da Sanath Lim-yo e scendi a Valormok'
-    de: 'zurück zu Sanath Lim-yo und hinunter nach Valormok'
-    fr: 'retourne à Sanath Lim-yo et redescends à Valormok'
+    en: 'back to Sanath Lim-yo and down to Valormok @(22.6,51.4)'
+    it: 'torna da Sanath Lim-yo e scendi a Valormok @(22.6,51.4)'
+    de: 'zurück zu Sanath Lim-yo und hinunter nach Valormok @(22.6,51.4)'
+    fr: 'retourne à Sanath Lim-yo et redescends à Valormok @(22.6,51.4)'
   - id: zh046
     k: T
     en: '**Xylem''s Payment to Jediga** to Jediga @(22.6,51.4)'
@@ -319,10 +319,10 @@ sections:
     fr: '**Ley of the Land** : va vers le sud jusqu''à Lake Mennar et utilise la baguette sur la Leyline Rift au-dessus de l''eau. Celegosa, un dragon, vient la garder : tue-la et prends la Tear of Mennar @(38.3,81.4). Ni Wowhead ni la quête ne donnent son niveau : regarde-la d''abord, et laisse la quête si elle est élite.'
   - id: zh048
     k: G
-    en: 'back north to Valormok'
-    it: 'torna a nord a Valormok'
-    de: 'zurück nach Norden nach Valormok'
-    fr: 'retourne vers le nord jusqu''à Valormok'
+    en: 'back north to Valormok @(22.6,51.4)'
+    it: 'torna a nord a Valormok @(22.6,51.4)'
+    de: 'zurück nach Norden nach Valormok @(22.6,51.4)'
+    fr: 'retourne vers le nord jusqu''à Valormok @(22.6,51.4)'
   - id: zh049
     k: T
     en: '**Ley of the Land** to Izvi Gildfizz, if you did it @(22.5,51.9)'

@@ -32,10 +32,10 @@ sections:
   - id: ysc004
     k: G
     loc: out
-    en: ride back to the Undercity, take the zeppelin to Orgrimmar and fly to Gadgetzan
-    it: torna a Undercity, prendi lo zeppelin per Orgrimmar e vola a Gadgetzan
-    de: 'reite zurück zur Undercity, nimm den Zeppelin nach Orgrimmar und flieg nach Gadgetzan'
-    fr: 'retourne à l''Undercity, prends le zeppelin jusqu''à Orgrimmar et vole jusqu''à Gadgetzan'
+    en: 'ride back to the Undercity @(60.9,58.9|Tirisfal Glades), take the zeppelin to Orgrimmar and fly to Gadgetzan'
+    it: 'torna a Undercity @(60.9,58.9|Tirisfal Glades), prendi lo zeppelin per Orgrimmar e vola a Gadgetzan'
+    de: 'reite zurück zur Undercity @(60.9,58.9|Tirisfal Glades), nimm den Zeppelin nach Orgrimmar und flieg nach Gadgetzan'
+    fr: 'retourne à l''Undercity @(60.9,58.9|Tirisfal Glades), prends le zeppelin jusqu''à Orgrimmar et vole jusqu''à Gadgetzan'
   - id: ysc005
     k: T
     loc: out
@@ -125,10 +125,10 @@ sections:
   - id: ysc017
     k: G
     loc: out
-    en: south-east through the Western Plaguelands to Caer Darrow, the island in the lake in the south-east
-    it: a sud-est attraverso le Western Plaguelands fino a Caer Darrow, l'isola nel lago a sud-est
-    de: 'südöstlich durch die Western Plaguelands nach Caer Darrow, der Insel im See im Südosten'
-    fr: 'va vers le sud-est à travers Western Plaguelands jusqu''à Caer Darrow, l''île dans le lac au sud-est'
+    en: 'south-east through the Western Plaguelands to Caer Darrow, the island in the lake in the south-east @(70.2,73.7)'
+    it: 'a sud-est attraverso le Western Plaguelands fino a Caer Darrow, l''isola nel lago a sud-est @(70.2,73.7)'
+    de: 'südöstlich durch die Western Plaguelands nach Caer Darrow, der Insel im See im Südosten @(70.2,73.7)'
+    fr: 'va vers le sud-est à travers Western Plaguelands jusqu''à Caer Darrow, l''île dans le lac au sud-est @(70.2,73.7)'
   - id: ysc018
     k: A
     loc: out
@@ -139,10 +139,10 @@ sections:
   - id: ysc019
     k: G
     loc: out
-    en: the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it
-    it: la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key
-    de: 'die Tür nach Scholomance, hinten auf Caer Darrow; der Skeleton Key öffnet sie'
-    fr: 'la porte de Scholomance, au fond de Caer Darrow ; la Skeleton Key l''ouvre'
+    en: 'the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it @(70.2,73.7)'
+    it: 'la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key @(70.2,73.7)'
+    de: 'die Tür nach Scholomance, hinten auf Caer Darrow; der Skeleton Key öffnet sie @(70.2,73.7)'
+    fr: 'la porte de Scholomance, au fond de Caer Darrow ; la Skeleton Key l''ouvre @(70.2,73.7)'
 - title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: ysc020

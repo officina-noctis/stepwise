@@ -32,10 +32,10 @@ sections:
   - id: yap004
     k: G
     loc: out
-    en: east to the north-east tip of Dustwallow, to Sergeant Ulka's camp facing Alcaz Island
-    it: a est fino alla punta nord-est di Dustwallow, all'accampamento del Sergeant Ulka davanti ad Alcaz Island
-    de: 'östlich zur Nordostspitze von Dustwallow, zum Lager von Sergeant Ulka gegenüber von Alcaz Island'
-    fr: 'va vers l''est jusqu''à la pointe nord-est de Dustwallow, au camp de Sergeant Ulka face à Alcaz Island'
+    en: 'east to the north-east tip of Dustwallow, to Sergeant Ulka''s camp facing Alcaz Island @(70.3,18.9)'
+    it: 'a est fino alla punta nord-est di Dustwallow, all''accampamento del Sergeant Ulka davanti ad Alcaz Island @(70.3,18.9)'
+    de: 'östlich zur Nordostspitze von Dustwallow, zum Lager von Sergeant Ulka gegenüber von Alcaz Island @(70.3,18.9)'
+    fr: 'va vers l''est jusqu''à la pointe nord-est de Dustwallow, au camp de Sergeant Ulka face à Alcaz Island @(70.3,18.9)'
   - id: yap005
     k: T
     loc: out
@@ -67,10 +67,10 @@ sections:
   - id: yap009
     k: G
     loc: out
-    en: swim across to Alcaz Island
-    it: nuota fino ad Alcaz Island
-    de: 'schwimm hinüber nach Alcaz Island'
-    fr: 'traverse à la nage jusqu''à Alcaz Island'
+    en: 'swim across to Alcaz Island @(75.7,22.1)'
+    it: 'nuota fino ad Alcaz Island @(75.7,22.1)'
+    de: 'schwimm hinüber nach Alcaz Island @(75.7,22.1)'
+    fr: 'traverse à la nage jusqu''à Alcaz Island @(75.7,22.1)'
 - title: {en: 2 · Alcaz Island and inside, it: 2 · Alcaz Island e dentro, de: '2 · Alcaz Island und drinnen', fr: '2 · Alcaz Island et l''intérieur'}
   steps:
   - id: yap010
@@ -190,10 +190,10 @@ sections:
   - id: yap026
     k: G
     loc: out
-    en: back west to Brackenwall Village and fly to Orgrimmar
-    it: torna a ovest a Brackenwall Village e vola a Orgrimmar
-    de: 'zurück nach Westen zum Brackenwall Village und flieg nach Orgrimmar'
-    fr: 'retourne vers l''ouest jusqu''à Brackenwall Village et vole jusqu''à Orgrimmar'
+    en: 'back west to Brackenwall Village @(35.6,31.9) and fly to Orgrimmar'
+    it: 'torna a ovest a Brackenwall Village @(35.6,31.9) e vola a Orgrimmar'
+    de: 'zurück nach Westen zum Brackenwall Village @(35.6,31.9) und flieg nach Orgrimmar'
+    fr: 'retourne vers l''ouest jusqu''à Brackenwall Village @(35.6,31.9) et vole jusqu''à Orgrimmar'
   - id: yap027
     k: T
     loc: out

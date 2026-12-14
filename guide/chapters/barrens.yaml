@@ -58,10 +58,10 @@ sections:
   steps:
   - id: bn007
     k: G
-    en: take the road southwest from Ratchet toward Camp Taurajo, and leave it before the Horde camp
-    it: prendi la strada a sud-ovest da Ratchet verso Camp Taurajo, e lasciala prima del campo Horde
-    de: 'nimm die Straße von Ratchet nach Südwesten Richtung Camp Taurajo und verlass sie vor dem Horde-Lager'
-    fr: 'prends la route au sud-ouest depuis Ratchet vers Camp Taurajo, et quitte-la avant le camp de la Horde'
+    en: 'take the road southwest from Ratchet toward Camp Taurajo, and leave it before the Horde camp @(46.1,74.3)'
+    it: 'prendi la strada a sud-ovest da Ratchet verso Camp Taurajo, e lasciala prima del campo Horde @(46.1,74.3)'
+    de: 'nimm die Straße von Ratchet nach Südwesten Richtung Camp Taurajo und verlass sie vor dem Horde-Lager @(46.1,74.3)'
+    fr: 'prends la route au sud-ouest depuis Ratchet vers Camp Taurajo, et quitte-la avant le camp de la Horde @(46.1,74.3)'
   - id: bn008
     k: T
     en: '**…and that note you found** at the Burned-out Corpse in the burned tower, south of Camp Taurajo @(46.1,74.3|The Barrens)'
@@ -76,10 +76,10 @@ sections:
     fr: '**Stepping Stones** auprès du Burned-out Corpse. Elle continue à Stonetalon Mountains, à la fin de ce chapitre.'
   - id: bn010
     k: G
-    en: go south to the Great Lift at the end of the Barrens road and ride it down into Thousand Needles
-    it: vai a sud fino al Great Lift in fondo alla strada delle Barrens e scendi con esso nelle Thousand Needles
-    de: 'geh nach Süden zum Great Lift am Ende der Barrens-Straße und fahr ihn hinunter nach Thousand Needles'
-    fr: 'va vers le sud jusqu''au Great Lift au bout de la route de The Barrens et descends-le jusqu''à Thousand Needles'
+    en: 'go south to the Great Lift at the end of the Barrens road and ride it down into Thousand Needles @(31.9,21.7|Thousand Needles)'
+    it: 'vai a sud fino al Great Lift in fondo alla strada delle Barrens e scendi con esso nelle Thousand Needles @(31.9,21.7|Thousand Needles)'
+    de: 'geh nach Süden zum Great Lift am Ende der Barrens-Straße und fahr ihn hinunter nach Thousand Needles @(31.9,21.7|Thousand Needles)'
+    fr: 'va vers le sud jusqu''au Great Lift au bout de la route de The Barrens et descends-le jusqu''à Thousand Needles @(31.9,21.7|Thousand Needles)'
   - k: N
     en: 'If Horde players wait at the lift, jump off before the bottom: the lift platform is a common ambush spot.'
     it: 'Se ci sono giocatori Horde ad aspettare all''ascensore, salta giù prima del fondo: la piattaforma è un posto classico per le imboscate.'

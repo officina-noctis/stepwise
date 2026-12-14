@@ -41,10 +41,10 @@ sections:
   - id: xcd005
     k: G
     loc: out
-    en: ride north-west out of Hillsbrad and follow the shore of Lordamere Lake round to the Dalaran sewer entrance, below the walls on the west shore
-    it: esci da Hillsbrad a nord-ovest e segui la riva del Lordamere Lake fino all'ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest
-    de: 'reite nach Nordwesten aus Hillsbrad und folge dem Ufer des Lordamere Lake bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer'
-    fr: 'va vers le nord-ouest hors de Hillsbrad et suis la rive de Lordamere Lake jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest'
+    en: 'ride north-west out of Hillsbrad and follow the shore of Lordamere Lake round to the Dalaran sewer entrance, below the walls on the west shore @(68.6,45.1|Silverpine Forest)'
+    it: 'esci da Hillsbrad a nord-ovest e segui la riva del Lordamere Lake fino all''ingresso delle fogne di Dalaran, sotto le mura sulla riva ovest @(68.6,45.1|Silverpine Forest)'
+    de: 'reite nach Nordwesten aus Hillsbrad und folge dem Ufer des Lordamere Lake bis zum Kanaleingang von Dalaran, unter den Mauern am Westufer @(68.6,45.1|Silverpine Forest)'
+    fr: 'va vers le nord-ouest hors de Hillsbrad et suis la rive de Lordamere Lake jusqu''à l''entrée des égouts de Dalaran, sous les murs sur la rive ouest @(68.6,45.1|Silverpine Forest)'
   - id: xcd006
     k: T
     loc: out

@@ -39,10 +39,10 @@ sections:
   - id: xap005
     k: G
     loc: out
-    en: back to Southshore, fly to Menethil Harbor and take the boat to Theramore
-    it: torna a Southshore, vola a Menethil Harbor e prendi la nave per Theramore
-    de: 'zurück nach Southshore, flieg nach Menethil Harbor und nimm das Schiff nach Theramore'
-    fr: 'retourne à Southshore, vole jusqu''à Menethil Harbor et prends le bateau jusqu''à Theramore'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills), fly to Menethil Harbor and take the boat to Theramore'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills), vola a Menethil Harbor e prendi la nave per Theramore'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills), flieg nach Menethil Harbor und nimm das Schiff nach Theramore'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills), vole jusqu''à Menethil Harbor et prends le bateau jusqu''à Theramore'
 - title: 2 · Theramore
   steps:
   - id: xap006
@@ -90,10 +90,10 @@ sections:
   - id: xap012
     k: G
     loc: out
-    en: north along the coast to the north-east tip of Dustwallow and swim across to Alcaz Island
-    it: a nord lungo la costa fino alla punta nord-est di Dustwallow e nuota fino ad Alcaz Island
-    de: 'nördlich die Küste entlang zur Nordostspitze von Dustwallow und schwimm hinüber nach Alcaz Island'
-    fr: 'va vers le nord le long de la côte jusqu''à la pointe nord-est de Dustwallow et traverse à la nage jusqu''à Alcaz Island'
+    en: 'north along the coast to the north-east tip of Dustwallow and swim across to Alcaz Island @(75.3,14.1)'
+    it: 'a nord lungo la costa fino alla punta nord-est di Dustwallow e nuota fino ad Alcaz Island @(75.3,14.1)'
+    de: 'nördlich die Küste entlang zur Nordostspitze von Dustwallow und schwimm hinüber nach Alcaz Island @(75.3,14.1)'
+    fr: 'va vers le nord le long de la côte jusqu''à la pointe nord-est de Dustwallow et traverse à la nage jusqu''à Alcaz Island @(75.3,14.1)'
 - title: {en: 3 · Alcaz Island and inside, it: 3 · Alcaz Island e dentro, de: '3 · Alcaz Island und drinnen', fr: '3 · Alcaz Island et l''intérieur'}
   steps:
   - id: xap013
@@ -192,10 +192,10 @@ sections:
   - id: xap026
     k: G
     loc: out
-    en: boat from Theramore to Menethil Harbor and fly to Stormwind
-    it: nave da Theramore a Menethil Harbor e volo per Stormwind
-    de: 'Schiff von Theramore nach Menethil Harbor und flieg nach Stormwind'
-    fr: 'prends le bateau de Theramore jusqu''à Menethil Harbor et vole jusqu''à Stormwind'
+    en: 'boat from Theramore to Menethil Harbor @(71.5,55.5) and fly to Stormwind'
+    it: 'nave da Theramore a Menethil Harbor @(71.5,55.5) e volo per Stormwind'
+    de: 'Schiff von Theramore nach Menethil Harbor @(71.5,55.5) und flieg nach Stormwind'
+    fr: 'prends le bateau de Theramore jusqu''à Menethil Harbor @(71.5,55.5) et vole jusqu''à Stormwind'
   - id: xap027
     k: T
     loc: out

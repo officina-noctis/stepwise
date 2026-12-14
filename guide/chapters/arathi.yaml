@@ -175,10 +175,10 @@ sections:
   - id: ar075
     k: G
     class: [rogue]
-    en: back down the trail and west to the yeti cave north of Southshore
-    it: torna giù per il sentiero e vai a ovest fino alla grotta degli yeti a nord di Southshore
-    de: 'zurück den Pfad hinunter und westlich zur Yeti-Höhle nördlich von Southshore'
-    fr: 'redescends le sentier et va vers l''ouest jusqu''à la grotte des yétis au nord de Southshore'
+    en: 'back down the trail and west to the yeti cave north of Southshore @(44.5,32.5|Hillsbrad Foothills)'
+    it: 'torna giù per il sentiero e vai a ovest fino alla grotta degli yeti a nord di Southshore @(44.5,32.5|Hillsbrad Foothills)'
+    de: 'zurück den Pfad hinunter und westlich zur Yeti-Höhle nördlich von Southshore @(44.5,32.5|Hillsbrad Foothills)'
+    fr: 'redescends le sentier et va vers l''ouest jusqu''à la grotte des yétis au nord de Southshore @(44.5,32.5|Hillsbrad Foothills)'
   - id: ar015
     k: D
     en: '**Bartolo''s Yeti Fur Cloak**: 10 Yeti Fur from the Cave Yetis and Ferocious Yetis (30–32) in the yeti cave just north of Southshore, on your way into Alterac @(44.5,32.5|Hillsbrad Foothills). Don''t go to the big yetis in Alterac: they''re farther away.'
@@ -433,10 +433,10 @@ sections:
   - id: ar079
     k: G
     class: [rogue]
-    en: 'first to Stromgarde Keep, west of the Stone of Inner Binding. Put on the Syndicate Uniform: the Prowlers and Conjurors there are elite (35–36), and the uniform lets you pass as one of them. Stealth or a suspicious act can break it.'
-    it: 'prima a Stromgarde Keep, a ovest della Stone of Inner Binding. Indossa la Syndicate Uniform: i Prowler e i Conjuror lì sono elite (35–36), e l''uniforme ti fa passare per uno di loro. Lo Stealth o un gesto sospetto possono romperla.'
-    de: 'zuerst zu Stromgarde Keep, westlich des Stone of Inner Binding. Zieh die Syndicate Uniform an: Die Prowlers und Conjurors dort sind Elites (35–36), und die Uniform lässt dich als einer von ihnen durchgehen. Schleichen oder eine verdächtige Handlung kann sie brechen.'
-    fr: 'va d''abord à Stromgarde Keep, à l''ouest de la Stone of Inner Binding. Mets le Syndicate Uniform : les Prowlers et Conjurors de là sont élites (35–36), et l''uniforme te fait passer pour l''un des leurs. Le Stealth ou un acte suspect peut le briser.'
+    en: 'first to Stromgarde Keep, west of the Stone of Inner Binding @(26.8,64.4). Put on the Syndicate Uniform: the Prowlers and Conjurors there are elite (35–36), and the uniform lets you pass as one of them. Stealth or a suspicious act can break it.'
+    it: 'prima a Stromgarde Keep, a ovest della Stone of Inner Binding @(26.8,64.4). Indossa la Syndicate Uniform: i Prowler e i Conjuror lì sono elite (35–36), e l''uniforme ti fa passare per uno di loro. Lo Stealth o un gesto sospetto possono romperla.'
+    de: 'zuerst zu Stromgarde Keep, westlich des Stone of Inner Binding @(26.8,64.4). Zieh die Syndicate Uniform an: Die Prowlers und Conjurors dort sind Elites (35–36), und die Uniform lässt dich als einer von ihnen durchgehen. Schleichen oder eine verdächtige Handlung kann sie brechen.'
+    fr: 'va d''abord à Stromgarde Keep, à l''ouest de la Stone of Inner Binding @(26.8,64.4). Mets le Syndicate Uniform : les Prowlers et Conjurors de là sont élites (35–36), et l''uniforme te fait passer pour l''un des leurs. Le Stealth ou un acte suspect peut le briser.'
   - id: ar080
     k: T
     class: [rogue]
@@ -595,10 +595,10 @@ sections:
   - id: ar086
     k: G
     class: [rogue]
-    en: ride back to Ravenholdt Manor, by the trail behind Durnholde Keep
-    it: torna a cavallo a Ravenholdt Manor, per il sentiero dietro Durnholde Keep
-    de: 'reite zurück zum Ravenholdt Manor, auf dem Pfad hinter Durnholde Keep'
-    fr: 'retourne à Ravenholdt Manor, par le sentier derrière Durnholde Keep'
+    en: 'ride back to Ravenholdt Manor, by the trail behind Durnholde Keep @(84.9,80.4|Alterac Mountains)'
+    it: 'torna a cavallo a Ravenholdt Manor, per il sentiero dietro Durnholde Keep @(84.9,80.4|Alterac Mountains)'
+    de: 'reite zurück zum Ravenholdt Manor, auf dem Pfad hinter Durnholde Keep @(84.9,80.4|Alterac Mountains)'
+    fr: 'retourne à Ravenholdt Manor, par le sentier derrière Durnholde Keep @(84.9,80.4|Alterac Mountains)'
   - id: ar087
     k: T
     class: [rogue]
@@ -616,10 +616,10 @@ sections:
   - id: ar089
     k: G
     class: [rogue]
-    en: back to Southshore
-    it: torna a Southshore
-    de: 'zurück nach Southshore'
-    fr: 'retourne à Southshore'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills)'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills)'
   - id: ar064
     k: G
     en: 'fly from Southshore to Ironforge @(49.3,52.3|Hillsbrad Foothills)'

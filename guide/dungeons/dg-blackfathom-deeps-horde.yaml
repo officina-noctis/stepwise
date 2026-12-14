@@ -32,10 +32,10 @@ sections:
   - id: ybf004
     k: G
     loc: out
-    en: north along the coast to the Zoram Strand, to the sunken temple in the north-west corner of the zone
-    it: a nord lungo la costa fino allo Zoram Strand, al tempio sommerso nell'angolo nord-ovest della zona
-    de: 'nördlich die Küste entlang zum Zoram Strand, zum versunkenen Tempel in der Nordwestecke der Zone'
-    fr: 'va vers le nord le long de la côte jusqu''à Zoram Strand, au temple englouti dans le coin nord-ouest de la zone'
+    en: 'north along the coast to the Zoram Strand, to the sunken temple in the north-west corner of the zone @(14.2,14.3)'
+    it: 'a nord lungo la costa fino allo Zoram Strand, al tempio sommerso nell''angolo nord-ovest della zona @(14.2,14.3)'
+    de: 'nördlich die Küste entlang zum Zoram Strand, zum versunkenen Tempel in der Nordwestecke der Zone @(14.2,14.3)'
+    fr: 'va vers le nord le long de la côte jusqu''à Zoram Strand, au temple englouti dans le coin nord-ouest de la zone @(14.2,14.3)'
   - id: ybf005
     k: A
     loc: out
@@ -106,10 +106,10 @@ sections:
   - id: ybf014
     k: G
     loc: out
-    en: back south along the coast to Zoram'gar Outpost
-    it: torna a sud lungo la costa fino a Zoram'gar Outpost
-    de: 'zurück nach Süden die Küste entlang zum Zoram''gar Outpost'
-    fr: 'retourne vers le sud le long de la côte jusqu''à Zoram''gar Outpost'
+    en: 'back south along the coast to Zoram''gar Outpost @(11.6,34.3)'
+    it: 'torna a sud lungo la costa fino a Zoram''gar Outpost @(11.6,34.3)'
+    de: 'zurück nach Süden die Küste entlang zum Zoram''gar Outpost @(11.6,34.3)'
+    fr: 'retourne vers le sud le long de la côte jusqu''à Zoram''gar Outpost @(11.6,34.3)'
   - id: ybf015
     k: T
     loc: out

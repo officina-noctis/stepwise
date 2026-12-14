@@ -125,10 +125,10 @@ sections:
   - id: xsc017
     k: G
     loc: out
-    en: south to Caer Darrow, the island in the lake east of Chillwind Camp
-    it: a sud fino a Caer Darrow, l'isola nel lago a est di Chillwind Camp
-    de: 'südlich nach Caer Darrow, der Insel im See östlich vom Chillwind Camp'
-    fr: 'va vers le sud jusqu''à Caer Darrow, l''île dans le lac à l''est de Chillwind Camp'
+    en: 'south to Caer Darrow, the island in the lake east of Chillwind Camp @(70.2,73.7)'
+    it: 'a sud fino a Caer Darrow, l''isola nel lago a est di Chillwind Camp @(70.2,73.7)'
+    de: 'südlich nach Caer Darrow, der Insel im See östlich vom Chillwind Camp @(70.2,73.7)'
+    fr: 'va vers le sud jusqu''à Caer Darrow, l''île dans le lac à l''est de Chillwind Camp @(70.2,73.7)'
   - id: xsc018
     k: A
     loc: out
@@ -139,10 +139,10 @@ sections:
   - id: xsc019
     k: G
     loc: out
-    en: the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it
-    it: la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key
-    de: 'die Tür nach Scholomance, hinten auf Caer Darrow; der Skeleton Key öffnet sie'
-    fr: 'la porte de Scholomance, au fond de Caer Darrow ; la Skeleton Key l''ouvre'
+    en: 'the Scholomance door, at the back of Caer Darrow; the Skeleton Key opens it @(70.2,73.7)'
+    it: 'la porta di Scholomance, in fondo a Caer Darrow; la apre la Skeleton Key @(70.2,73.7)'
+    de: 'die Tür nach Scholomance, hinten auf Caer Darrow; der Skeleton Key öffnet sie @(70.2,73.7)'
+    fr: 'la porte de Scholomance, au fond de Caer Darrow ; la Skeleton Key l''ouvre @(70.2,73.7)'
 - title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xsc020

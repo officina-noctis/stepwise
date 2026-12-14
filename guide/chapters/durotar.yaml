@@ -1265,10 +1265,10 @@ sections:
     fr: 'Elle a un chrono de 45 minutes, et Kor''ghan ne propose Finding the Antidote que tant qu''elle est dans ton journal. Si elle expire, abandonne-la et reprends-la auprès de Rhinag quand tu apportes l''antidote.'
   - id: du179
     k: G
-    en: Orgrimmar, through the main gate to the north
-    it: Orgrimmar, dal portone principale a nord
-    de: 'Orgrimmar, durch das Haupttor im Norden'
-    fr: 'Orgrimmar, par la porte principale au nord'
+    en: 'Orgrimmar, through the main gate to the north @(50.5,13.4)'
+    it: 'Orgrimmar, dal portone principale a nord @(50.5,13.4)'
+    de: 'Orgrimmar, durch das Haupttor im Norden @(50.5,13.4)'
+    fr: 'Orgrimmar, par la porte principale au nord @(50.5,13.4)'
   - id: du180
     k: D
     en: learn the Orgrimmar flight path from Doras, on top of the tower @(45.1,63.9|Orgrimmar)
@@ -1343,10 +1343,10 @@ sections:
     fr: '**Training the Beast** à Ormak Grimshot, dans la Valley of Honor @(66.0,18.5|Orgrimmar)'
   - id: du190
     k: G
-    en: back to Durotar through the main gate
-    it: torna a Durotar dal portone principale
-    de: 'zurück nach Durotar durch das Haupttor'
-    fr: 'retourne à Durotar par la porte principale'
+    en: 'back to Durotar through the main gate @(50.5,13.4)'
+    it: 'torna a Durotar dal portone principale @(50.5,13.4)'
+    de: 'zurück nach Durotar durch das Haupttor @(50.5,13.4)'
+    fr: 'retourne à Durotar par la porte principale @(50.5,13.4)'
   - id: du191
     k: D
     en: '**Finding the Antidote**: 4 Venomtail Poison Sacs from the Venomtail Scorpids around Rhinag @(39.6,20.3)'
@@ -1374,10 +1374,10 @@ sections:
     fr: 'Gazz''uz, un démoniste de niveau 14 avec un Voidwalker, garde le fond de la grotte. Il lâche l''Eye of Burning Shadow, qui lance Burning Shadows pour Neeru. Laisse-le sauf si tu peux gérer les deux.'
   - id: du193
     k: G
-    en: back to Orgrimmar
-    it: torna a Orgrimmar
-    de: 'zurück nach Orgrimmar'
-    fr: 'retourne à Orgrimmar'
+    en: 'back to Orgrimmar @(50.5,13.4)'
+    it: 'torna a Orgrimmar @(50.5,13.4)'
+    de: 'zurück nach Orgrimmar @(50.5,13.4)'
+    fr: 'retourne à Orgrimmar @(50.5,13.4)'
   - id: du194
     k: T
     en: '**Hidden Enemies** to Thrall'
@@ -1435,7 +1435,7 @@ sections:
     fr: '**Lost But Not Forgotten** à Misha Tor''kren, si l''amulette est tombée'
   - id: du205
     k: G
-    en: 'west over the bridge into the Barrens, to Far Watch Post: **Conscript of the Horde** goes there'
-    it: 'a ovest oltre il ponte nelle Barrens, fino a Far Watch Post: **Conscript of the Horde** va lì'
-    de: 'westlich über die Brücke in die Barrens, zum Far Watch Post: **Conscript of the Horde** geht dorthin'
-    fr: 'va vers l''ouest sur le pont jusqu''aux Barrens, à Far Watch Post : **Conscript of the Horde** va là-bas'
+    en: 'west over the bridge into the Barrens, to Far Watch Post @(62.3,19.4|The Barrens): **Conscript of the Horde** goes there'
+    it: 'a ovest oltre il ponte nelle Barrens, fino a Far Watch Post @(62.3,19.4|The Barrens): **Conscript of the Horde** va lì'
+    de: 'westlich über die Brücke in die Barrens, zum Far Watch Post @(62.3,19.4|The Barrens): **Conscript of the Horde** geht dorthin'
+    fr: 'va vers l''ouest sur le pont jusqu''aux Barrens, à Far Watch Post @(62.3,19.4|The Barrens) : **Conscript of the Horde** va là-bas'

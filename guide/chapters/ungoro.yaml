@@ -121,10 +121,10 @@ sections:
     fr: '**Thistleshrub Valley** : 8 Gnarled Thistleshrubs et 8 Thistleshrub Rootshapers dans la même vallée @(29.2,65.7). Ils se déplacent beaucoup : fais attention aux pulls en plus.'
   - id: ug015
     k: G
-    en: ride back north-east to Gadgetzan
-    it: torna a nord-est a Gadgetzan
-    de: 'reite zurück nach Nordosten nach Gadgetzan'
-    fr: 'retourne vers le nord-est jusqu''à Gadgetzan'
+    en: 'ride back north-east to Gadgetzan @(52.8,27.4|Tanaris)'
+    it: 'torna a nord-est a Gadgetzan @(52.8,27.4|Tanaris)'
+    de: 'reite zurück nach Nordosten nach Gadgetzan @(52.8,27.4|Tanaris)'
+    fr: 'retourne vers le nord-est jusqu''à Gadgetzan @(52.8,27.4|Tanaris)'
   - id: ug016
     k: T
     en: '**The Dunemaul Compound** to Andi Lynn @(52.8,27.4)'
@@ -193,10 +193,10 @@ sections:
     fr: '**The Scrimshank Redemption** : le Scrimshank''s Surveying Gear, au fond du Gaping Chasm, les tunnels Hazzali au sud du Broken Pillar @(56.0,71.2). Un insecte garde l''équipement ; beaucoup patrouillent dans les tunnels, certains au niveau 50, donc les combats attirent des adds en plus.'
   - id: ug025
     k: G
-    en: ride back to Gadgetzan
-    it: torna a Gadgetzan
-    de: 'reite zurück nach Gadgetzan'
-    fr: 'retourne à Gadgetzan'
+    en: 'ride back to Gadgetzan @(50.2,27.5|Tanaris)'
+    it: 'torna a Gadgetzan @(50.2,27.5|Tanaris)'
+    de: 'reite zurück nach Gadgetzan @(50.2,27.5|Tanaris)'
+    fr: 'retourne à Gadgetzan @(50.2,27.5|Tanaris)'
   - id: ug026
     k: T
     en: '**The Scrimshank Redemption** to Senior Surveyor Fizzledowser @(50.2,27.5)'
@@ -391,10 +391,10 @@ sections:
     fr: '**Un''Goro Soil** : 20 Un''Goro Soil sur les Bloodpetal Threshers et les Un''Goro Dirt Piles de la jungle @(57.4,35.1|Un''Goro Crater). Jenal à Darnassus la prend plus tard : garde-la.'
   - id: ug054
     k: G
-    en: ride back to Marshal's Refuge
-    it: torna a Marshal's Refuge
-    de: 'reite zurück zum Marshal''s Refuge'
-    fr: 'retourne à Marshal''s Refuge'
+    en: 'ride back to Marshal''s Refuge @(42.9,9.6)'
+    it: 'torna a Marshal''s Refuge @(42.9,9.6)'
+    de: 'reite zurück zum Marshal''s Refuge @(42.9,9.6)'
+    fr: 'retourne à Marshal''s Refuge @(42.9,9.6)'
   - id: ug055
     k: T
     en: '**Crystals of Power** to J.D. Collie @(41.9,2.7|Un''Goro Crater)'

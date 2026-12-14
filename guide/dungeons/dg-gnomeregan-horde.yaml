@@ -25,10 +25,10 @@ sections:
   - id: ygn003
     k: G
     loc: out
-    en: take the zeppelin to Grom'gol and ride south along the road to Booty Bay, or fly if you have the flight path
-    it: prendi lo zeppelin per Grom'gol e cavalca a sud lungo la strada fino a Booty Bay, o vola se hai il flight path
-    de: 'nimm den Zeppelin nach Grom''gol und reite südlich die Straße nach Booty Bay, oder flieg, wenn du den Flugpunkt hast'
-    fr: 'prends le zeppelin jusqu''à Grom''gol et va vers le sud par la route jusqu''à Booty Bay, ou vole si tu as le point de vol'
+    en: 'take the zeppelin to Grom''gol @(50.6,13.5|Durotar) and ride south along the road to Booty Bay, or fly if you have the flight path'
+    it: 'prendi lo zeppelin per Grom''gol @(50.6,13.5|Durotar) e cavalca a sud lungo la strada fino a Booty Bay, o vola se hai il flight path'
+    de: 'nimm den Zeppelin nach Grom''gol @(50.6,13.5|Durotar) und reite südlich die Straße nach Booty Bay, oder flieg, wenn du den Flugpunkt hast'
+    fr: 'prends le zeppelin jusqu''à Grom''gol @(50.6,13.5|Durotar) et va vers le sud par la route jusqu''à Booty Bay, ou vole si tu as le point de vol'
   - id: ygn004
     k: T
     loc: out
@@ -53,10 +53,10 @@ sections:
   - id: ygn007
     k: G
     loc: out
-    en: 'step on the transporter: it sends you to the Gnomeregan approach, in Dun Morogh. Walk west to the portal.'
-    it: 'sali sul teletrasporto: ti manda all''avvicinamento di Gnomeregan, a Dun Morogh. Vai a ovest fino al portale.'
-    de: 'tritt auf den Transporter: Er bringt dich zum Gnomeregan-Zugang in Dun Morogh. Lauf nach Westen zum Portal.'
-    fr: 'monte sur le téléporteur : il t''envoie à l''approche de Gnomeregan, à Dun Morogh. Marche vers l''ouest jusqu''au portail.'
+    en: 'step on the transporter: it sends you to the Gnomeregan approach, in Dun Morogh. Walk west to the portal @(24.3,40.4).'
+    it: 'sali sul teletrasporto: ti manda all''avvicinamento di Gnomeregan, a Dun Morogh. Vai a ovest fino al portale @(24.3,40.4).'
+    de: 'tritt auf den Transporter: Er bringt dich zum Gnomeregan-Zugang in Dun Morogh. Lauf nach Westen zum Portal @(24.3,40.4).'
+    fr: 'monte sur le téléporteur : il t''envoie à l''approche de Gnomeregan, à Dun Morogh. Marche vers l''ouest jusqu''au portail @(24.3,40.4).'
 - title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: ygn008
@@ -106,10 +106,10 @@ sections:
   - id: ygn014
     k: G
     loc: out
-    en: hearth, or ride back to the transporter and return to Booty Bay
-    it: usa la pietra del ritorno, o torna al teletrasporto per Booty Bay
-    de: 'benutz den Ruhestein oder reite zurück zum Transporter und kehre nach Booty Bay zurück'
-    fr: 'utilise ta pierre de foyer, ou retourne au téléporteur et reviens à Booty Bay'
+    en: 'hearth, or ride back to the transporter and return to Booty Bay @(27.6,77.5|Stranglethorn Vale)'
+    it: 'usa la pietra del ritorno, o torna al teletrasporto per Booty Bay @(27.6,77.5|Stranglethorn Vale)'
+    de: 'benutz den Ruhestein oder reite zurück zum Transporter und kehre nach Booty Bay zurück @(27.6,77.5|Stranglethorn Vale)'
+    fr: 'utilise ta pierre de foyer, ou retourne au téléporteur et reviens à Booty Bay @(27.6,77.5|Stranglethorn Vale)'
   - id: ygn015
     k: T
     loc: out

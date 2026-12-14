@@ -62,10 +62,10 @@ sections:
     fr: '**Rabine Saturna** auprès de Mathrengyl Bearwalker. Rabine est à Moonglade, où *Mount Hyjal* t''emmène : garde-la. Sa quête suivante ouvre la chaîne de Layo Starstrike à Silithus.'
   - id: pl148
     k: G
-    en: take the portal back to Rut'theran Village
-    it: prendi il portale per tornare a Rut'theran Village
-    de: 'nimm das Portal zurück nach Rut''theran Village'
-    fr: 'prends le portail pour retourner à Rut''theran Village'
+    en: 'take the portal back to Rut''theran Village @(29.1,41.2|Darnassus)'
+    it: 'prendi il portale per tornare a Rut''theran Village @(29.1,41.2|Darnassus)'
+    de: 'nimm das Portal zurück nach Rut''theran Village @(29.1,41.2|Darnassus)'
+    fr: 'prends le portail pour retourner à Rut''theran Village @(29.1,41.2|Darnassus)'
   - id: pl003
     k: G
     en: 'fly from Rut''theran Village to Auberdine @(58.4,94.0|Teldrassil), take the boat to Menethil Harbor (its first stop) and fly to Ironforge'
@@ -156,10 +156,10 @@ sections:
   steps:
   - id: pl010
     k: G
-    en: ride north into the Alterac Mountains and west to the walls of Dalaran
-    it: vai a nord nelle Alterac Mountains e a ovest fino alle mura di Dalaran
-    de: 'reite nördlich in die Alterac Mountains und westlich bis zu den Mauern von Dalaran'
-    fr: 'va vers le nord dans les Alterac Mountains puis vers l''ouest jusqu''aux murs de Dalaran'
+    en: 'ride north into the Alterac Mountains and west to the walls of Dalaran @(21.6,73.2|Alterac Mountains)'
+    it: 'vai a nord nelle Alterac Mountains e a ovest fino alle mura di Dalaran @(21.6,73.2|Alterac Mountains)'
+    de: 'reite nördlich in die Alterac Mountains und westlich bis zu den Mauern von Dalaran @(21.6,73.2|Alterac Mountains)'
+    fr: 'va vers le nord dans les Alterac Mountains puis vers l''ouest jusqu''aux murs de Dalaran @(21.6,73.2|Alterac Mountains)'
   - id: pl011
     k: T
     en: '**Thicker Than Water** to Orphan Matron Aria @(21.6,73.2|Alterac Mountains)'
@@ -260,10 +260,10 @@ sections:
     fr: 'le **Better Late Than Never** suivant avec le Janice''s Parcel. Il va à Stormwind : garde-le.'
   - id: pl026
     k: G
-    en: ride back south to Chillwind Camp
-    it: torna a sud a Chillwind Camp
-    de: 'reite zurück nach Süden zum Chillwind Camp'
-    fr: 'retourne vers le sud jusqu''à Chillwind Camp'
+    en: 'ride back south to Chillwind Camp @(43.0,84.5)'
+    it: 'torna a sud a Chillwind Camp @(43.0,84.5)'
+    de: 'reite zurück nach Süden zum Chillwind Camp @(43.0,84.5)'
+    fr: 'retourne vers le sud jusqu''à Chillwind Camp @(43.0,84.5)'
   - id: pl027
     k: T
     en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
@@ -315,10 +315,10 @@ sections:
     fr: '**Little Pamela** auprès de Marlene Redpath, dans sa ferme sur Sorrow Hill, à l''est du camp @(49.2,78.6)'
   - id: pl034
     k: G
-    en: follow the southern road east into the Eastern Plaguelands. The ruins of Darrowshire lie south of the road.
-    it: segui la strada sud verso est fino alle Eastern Plaguelands. Le rovine di Darrowshire sono a sud della strada.
-    de: 'folge der südlichen Straße nach Osten in die Eastern Plaguelands. Die Ruinen von Darrowshire liegen südlich der Straße.'
-    fr: 'suis la route sud vers l''est jusque dans les Eastern Plaguelands. Les ruines de Darrowshire sont au sud de la route.'
+    en: 'follow the southern road east into the Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). The ruins of Darrowshire lie south of the road.'
+    it: 'segui la strada sud verso est fino alle Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Le rovine di Darrowshire sono a sud della strada.'
+    de: 'folge der südlichen Straße nach Osten in die Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Die Ruinen von Darrowshire liegen südlich der Straße.'
+    fr: 'suis la route sud vers l''est jusque dans les Eastern Plaguelands @(31.2,78.0|Eastern Plaguelands). Les ruines de Darrowshire sont au sud de la route.'
   - id: pl035
     k: T
     en: '**Little Pamela** to Pamela Redpath''s ghost, by the ruined house at the south end @(31.2,78.0|Eastern Plaguelands)'
@@ -351,10 +351,10 @@ sections:
     fr: '**Auntie Marlene** et **Uncle Carlin** auprès de Pamela Redpath. Carlin est à Light''s Hope Chapel, plus tard : garde-la.'
   - id: pl040
     k: G
-    en: ride back west along the road to Marlene's farmhouse
-    it: torna a ovest lungo la strada fino alla fattoria di Marlene
-    de: 'reite die Straße zurück nach Westen zu Marlenes Bauernhaus'
-    fr: 'retourne vers l''ouest par la route jusqu''à la ferme de Marlene'
+    en: 'ride back west along the road to Marlene''s farmhouse @(49.2,78.6)'
+    it: 'torna a ovest lungo la strada fino alla fattoria di Marlene @(49.2,78.6)'
+    de: 'reite die Straße zurück nach Westen zu Marlenes Bauernhaus @(49.2,78.6)'
+    fr: 'retourne vers l''ouest par la route jusqu''à la ferme de Marlene @(49.2,78.6)'
   - id: pl041
     k: T
     en: '**Auntie Marlene** to Marlene Redpath, upstairs @(49.2,78.6)'
@@ -476,10 +476,10 @@ sections:
     fr: '**Return to Chillwind Camp** avec le Scourge Cauldron'
   - id: pl060
     k: G
-    en: ride back south to Chillwind Camp
-    it: torna a sud a Chillwind Camp
-    de: 'reite zurück nach Süden zum Chillwind Camp'
-    fr: 'retourne vers le sud jusqu''à Chillwind Camp'
+    en: 'ride back south to Chillwind Camp @(43.0,84.5)'
+    it: 'torna a sud a Chillwind Camp @(43.0,84.5)'
+    de: 'reite zurück nach Süden zum Chillwind Camp @(43.0,84.5)'
+    fr: 'retourne vers le sud jusqu''à Chillwind Camp @(43.0,84.5)'
   - id: pl061
     k: T
     en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
@@ -579,10 +579,10 @@ sections:
     fr: '**Return to Chillwind Camp** avec le Scourge Cauldron'
   - id: pl076
     k: G
-    en: ride back south to Chillwind Camp
-    it: torna a sud a Chillwind Camp
-    de: 'reite zurück nach Süden zum Chillwind Camp'
-    fr: 'retourne vers le sud jusqu''à Chillwind Camp'
+    en: 'ride back south to Chillwind Camp @(43.0,84.5)'
+    it: 'torna a sud a Chillwind Camp @(43.0,84.5)'
+    de: 'reite zurück nach Süden zum Chillwind Camp @(43.0,84.5)'
+    fr: 'retourne vers le sud jusqu''à Chillwind Camp @(43.0,84.5)'
   - id: pl077
     k: T
     en: '**Return to Chillwind Camp** to High Priestess MacDonnell @(43.0,84.5)'
@@ -906,10 +906,10 @@ sections:
     fr: '**Augustus'' Receipt Book** à Augustus the Touched'
   - id: pl127
     k: G
-    en: 'cross the river west to Tirion''s hut. The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
-    it: 'attraversa il fiume verso ovest fino alla capanna di Tirion. La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
-    de: 'überquere den Fluss nach Westen zu Tirions Hütte. Der Terrorweb Tunnel ist der kurze Weg, mit Crypt Fiends und Horrors (53–58) dicht beieinander drinnen: Zieh sie einzeln, oder reite außen herum.'
-    fr: 'traverse la rivière vers l''ouest jusqu''à la hutte de Tirion. Le Terrorweb Tunnel est le chemin court, avec des Crypt Fiends et Horrors (53–58) très proches à l''intérieur : pull-les un par un, ou contourne.'
+    en: 'cross the river west to Tirion''s hut @(5.2,35.6|Eastern Plaguelands). The Terrorweb Tunnel is the short way, with Crypt Fiends and Horrors (53–58) close together inside: pull them one at a time, or ride round.'
+    it: 'attraversa il fiume verso ovest fino alla capanna di Tirion @(5.2,35.6|Eastern Plaguelands). La via breve è il Terrorweb Tunnel, con Crypt Fiend e Horror (53–58) vicini tra loro all''interno: tirali uno alla volta, o fai il giro.'
+    de: 'überquere den Fluss nach Westen zu Tirions Hütte @(5.2,35.6|Eastern Plaguelands). Der Terrorweb Tunnel ist der kurze Weg, mit Crypt Fiends und Horrors (53–58) dicht beieinander drinnen: Zieh sie einzeln, oder reite außen herum.'
+    fr: 'traverse la rivière vers l''ouest jusqu''à la hutte de Tirion @(5.2,35.6|Eastern Plaguelands). Le Terrorweb Tunnel est le chemin court, avec des Crypt Fiends et Horrors (53–58) très proches à l''intérieur : pull-les un par un, ou contourne.'
   - id: pl128
     k: T
     en: '**Demon Dogs**, **Blood Tinged Skies** and **Carrion Grubbage** to Tirion Fordring @(5.2,35.6|Eastern Plaguelands)'
@@ -943,10 +943,10 @@ sections:
   steps:
   - id: pl132
     k: G
-    en: ride south-west through the Western Plaguelands to Chillwind Camp
-    it: vai a sud-ovest attraverso le Western Plaguelands fino a Chillwind Camp
-    de: 'reite südwestlich durch die Western Plaguelands zum Chillwind Camp'
-    fr: 'va vers le sud-ouest à travers les Western Plaguelands jusqu''à Chillwind Camp'
+    en: 'ride south-west through the Western Plaguelands to Chillwind Camp @(43.0,84.5)'
+    it: 'vai a sud-ovest attraverso le Western Plaguelands fino a Chillwind Camp @(43.0,84.5)'
+    de: 'reite südwestlich durch die Western Plaguelands zum Chillwind Camp @(43.0,84.5)'
+    fr: 'va vers le sud-ouest à travers les Western Plaguelands jusqu''à Chillwind Camp @(43.0,84.5)'
   - id: pl133
     k: T
     en: '**A Plague Upon Thee** to Nathaniel Dumah @(43.4,84.8)'

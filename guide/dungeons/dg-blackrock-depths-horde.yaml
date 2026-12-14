@@ -69,10 +69,10 @@ sections:
   - id: ybd009
     k: G
     loc: out
-    en: east along the road to Lotwil Veriatus's camp
-    it: a est lungo la strada fino all'accampamento di Lotwil Veriatus
-    de: 'östlich die Straße entlang zu Lotwil Veriatus'' Lager'
-    fr: 'va vers l''est par la route jusqu''au camp de Lotwil Veriatus'
+    en: 'east along the road to Lotwil Veriatus''s camp @(26.0,44.9|Badlands)'
+    it: 'a est lungo la strada fino all''accampamento di Lotwil Veriatus @(26.0,44.9|Badlands)'
+    de: 'östlich die Straße entlang zu Lotwil Veriatus'' Lager @(26.0,44.9|Badlands)'
+    fr: 'va vers l''est par la route jusqu''au camp de Lotwil Veriatus @(26.0,44.9|Badlands)'
   - id: ybd010
     k: T
     loc: out
@@ -90,10 +90,10 @@ sections:
   - id: ybd012
     k: G
     loc: out
-    en: back west to Kargath and fly to Flame Crest
-    it: torna a ovest a Kargath e vola a Flame Crest
-    de: 'zurück nach Westen nach Kargath und flieg nach Flame Crest'
-    fr: 'retourne vers l''ouest jusqu''à Kargath et vole jusqu''à Flame Crest'
+    en: 'back west to Kargath @(4.0,44.8|Badlands) and fly to Flame Crest'
+    it: 'torna a ovest a Kargath @(4.0,44.8|Badlands) e vola a Flame Crest'
+    de: 'zurück nach Westen nach Kargath @(4.0,44.8|Badlands) und flieg nach Flame Crest'
+    fr: 'retourne vers l''ouest jusqu''à Kargath @(4.0,44.8|Badlands) et vole jusqu''à Flame Crest'
   - id: ybd013
     k: A
     loc: out
@@ -113,10 +113,10 @@ sections:
   - id: ybd015
     k: G
     loc: out
-    en: west into Blackrock Mountain
-    it: a ovest dentro Blackrock Mountain
-    de: 'westlich in den Blackrock Mountain'
-    fr: 'va vers l''ouest dans Blackrock Mountain'
+    en: 'west into Blackrock Mountain @(29.0,28.9)'
+    it: 'a ovest dentro Blackrock Mountain @(29.0,28.9)'
+    de: 'westlich in den Blackrock Mountain @(29.0,28.9)'
+    fr: 'va vers l''ouest dans Blackrock Mountain @(29.0,28.9)'
   - id: ybd016
     k: A
     loc: out
@@ -148,10 +148,10 @@ sections:
   - id: ybd020
     k: G
     loc: out
-    en: 'back east to Flame Crest and fly to Kargath: Disharmony of Fire and Commander Gor''shak are dungeon quests'
-    it: 'torna a est a Flame Crest e vola a Kargath: Disharmony of Fire e Commander Gor''shak sono quest del dungeon'
-    de: 'zurück nach Osten nach Flame Crest und flieg nach Kargath: Disharmony of Fire und Commander Gor''shak sind Dungeon-Quests'
-    fr: 'retourne vers l''est jusqu''à Flame Crest et vole jusqu''à Kargath : Disharmony of Fire et Commander Gor''shak sont des quêtes de donjon'
+    en: 'back east to Flame Crest @(65.7,24.2) and fly to Kargath: Disharmony of Fire and Commander Gor''shak are dungeon quests'
+    it: 'torna a est a Flame Crest @(65.7,24.2) e vola a Kargath: Disharmony of Fire e Commander Gor''shak sono quest del dungeon'
+    de: 'zurück nach Osten nach Flame Crest @(65.7,24.2) und flieg nach Kargath: Disharmony of Fire und Commander Gor''shak sind Dungeon-Quests'
+    fr: 'retourne vers l''est jusqu''à Flame Crest @(65.7,24.2) et vole jusqu''à Kargath : Disharmony of Fire et Commander Gor''shak sont des quêtes de donjon'
   - id: ybd021
     k: T
     loc: out

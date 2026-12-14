@@ -96,10 +96,10 @@ sections:
     fr: '**The Gordunni Scroll** avec un Gordunni Scroll, posé par terre dans le camp @(75.1,29.7)'
   - id: fm015
     k: G
-    en: 'back south to Camp Mojache'
-    it: 'torna a sud a Camp Mojache'
-    de: 'zurück nach Süden zum Camp Mojache'
-    fr: 'retourne vers le sud jusqu''à Camp Mojache'
+    en: 'back south to Camp Mojache @(75.8,43.6)'
+    it: 'torna a sud a Camp Mojache @(75.8,43.6)'
+    de: 'zurück nach Süden zum Camp Mojache @(75.8,43.6)'
+    fr: 'retourne vers le sud jusqu''à Camp Mojache @(75.8,43.6)'
   - id: fm016
     k: T
     en: '**The Ogres of Feralas** and **The Gordunni Scroll** to Rok Orhan @(75.8,43.6)'
@@ -146,10 +146,10 @@ sections:
     fr: '**The Old Key** à l''Old Chest, dans l''eau à l''est @(79.2,49.4)'
   - id: fm023
     k: G
-    en: 'back to Camp Mojache'
-    it: 'torna a Camp Mojache'
-    de: 'zurück zum Camp Mojache'
-    fr: 'retourne à Camp Mojache'
+    en: 'back to Camp Mojache @(74.9,42.5)'
+    it: 'torna a Camp Mojache @(74.9,42.5)'
+    de: 'zurück zum Camp Mojache @(74.9,42.5)'
+    fr: 'retourne à Camp Mojache @(74.9,42.5)'
   - id: fm024
     k: T
     en: '**War on the Woodpaw** to Hadoken Swiftstrider @(74.9,42.5)'
@@ -196,10 +196,10 @@ sections:
     fr: '**Alpha Strike** : 5 Woodpaw Alphas dans les camps sud des gnolls @(70.2,55.3)'
   - id: fm031
     k: G
-    en: 'back to Camp Mojache'
-    it: 'torna a Camp Mojache'
-    de: 'zurück zum Camp Mojache'
-    fr: 'retourne à Camp Mojache'
+    en: 'back to Camp Mojache @(74.9,42.5)'
+    it: 'torna a Camp Mojache @(74.9,42.5)'
+    de: 'zurück zum Camp Mojache @(74.9,42.5)'
+    fr: 'retourne à Camp Mojache @(74.9,42.5)'
   - id: fm032
     k: T
     en: '**Alpha Strike** to Hadoken Swiftstrider @(74.9,42.5)'
@@ -324,10 +324,10 @@ sections:
     fr: '**Stinglasher** : les Stinglasher''s Glands sur Stinglasher (47), dans la ruche @(75.6,60.9)'
   - id: fm050
     k: G
-    en: 'back north to Camp Mojache'
-    it: 'torna a nord a Camp Mojache'
-    de: 'zurück nach Norden zum Camp Mojache'
-    fr: 'retourne vers le nord jusqu''à Camp Mojache'
+    en: 'back north to Camp Mojache @(74.9,42.5)'
+    it: 'torna a nord a Camp Mojache @(74.9,42.5)'
+    de: 'zurück nach Norden zum Camp Mojache @(74.9,42.5)'
+    fr: 'retourne vers le nord jusqu''à Camp Mojache @(74.9,42.5)'
   - id: fm051
     k: T
     en: '**Zukk''ash Infestation** and **Stinglasher** to Hadoken Swiftstrider @(74.9,42.5)'

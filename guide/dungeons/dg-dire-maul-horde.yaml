@@ -67,10 +67,10 @@ sections:
   - id: ydi008
     k: G
     loc: out
-    en: north to Lariss Pavilion
-    it: a nord fino a Lariss Pavilion
-    de: 'nach Norden zum Lariss Pavilion'
-    fr: 'va vers le nord jusqu''à Lariss Pavilion'
+    en: 'north to Lariss Pavilion @(76.9,37.3)'
+    it: 'a nord fino a Lariss Pavilion @(76.9,37.3)'
+    de: 'nach Norden zum Lariss Pavilion @(76.9,37.3)'
+    fr: 'va vers le nord jusqu''à Lariss Pavilion @(76.9,37.3)'
   - id: ydi009
     k: A
     loc: out
@@ -81,10 +81,10 @@ sections:
   - id: ydi010
     k: G
     loc: out
-    en: west along the road to Dire Maul, the ruined city in the middle of Feralas
-    it: a ovest lungo la strada fino a Dire Maul, la città in rovina al centro di Feralas
-    de: 'westlich die Straße entlang nach Dire Maul, der zerstörten Stadt mitten in Feralas'
-    fr: 'va vers l''ouest par la route jusqu''à Dire Maul, la cité en ruines au milieu de Feralas'
+    en: 'west along the road to Dire Maul, the ruined city in the middle of Feralas @(58.0,44.5)'
+    it: 'a ovest lungo la strada fino a Dire Maul, la città in rovina al centro di Feralas @(58.0,44.5)'
+    de: 'westlich die Straße entlang nach Dire Maul, der zerstörten Stadt mitten in Feralas @(58.0,44.5)'
+    fr: 'va vers l''ouest par la route jusqu''à Dire Maul, la cité en ruines au milieu de Feralas @(58.0,44.5)'
 - title: 3 · East
   steps:
   - id: ydi011

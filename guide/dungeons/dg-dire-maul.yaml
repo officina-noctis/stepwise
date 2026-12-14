@@ -67,10 +67,10 @@ sections:
   - id: xdi008
     k: G
     loc: out
-    en: take the boat to the mainland and ride east past Dire Maul to Lariss Pavilion
-    it: prendi la barca per la terraferma e vai a est oltre Dire Maul fino al Lariss Pavilion
-    de: 'nimm das Schiff zum Festland und reite östlich an Dire Maul vorbei zum Lariss Pavilion'
-    fr: 'prends le bateau jusqu''au continent et va vers l''est, en passant devant Dire Maul, jusqu''à Lariss Pavilion'
+    en: 'take the boat to the mainland and ride east past Dire Maul to Lariss Pavilion @(76.9,37.3)'
+    it: 'prendi la barca per la terraferma e vai a est oltre Dire Maul fino al Lariss Pavilion @(76.9,37.3)'
+    de: 'nimm das Schiff zum Festland und reite östlich an Dire Maul vorbei zum Lariss Pavilion @(76.9,37.3)'
+    fr: 'prends le bateau jusqu''au continent et va vers l''est, en passant devant Dire Maul, jusqu''à Lariss Pavilion @(76.9,37.3)'
   - id: xdi009
     k: A
     loc: out
@@ -81,10 +81,10 @@ sections:
   - id: xdi010
     k: G
     loc: out
-    en: back west to Dire Maul, the ruined city in the middle of Feralas
-    it: torna a ovest fino a Dire Maul, la città in rovina al centro di Feralas
-    de: 'zurück nach Westen nach Dire Maul, der zerstörten Stadt mitten in Feralas'
-    fr: 'retourne vers l''ouest jusqu''à Dire Maul, la cité en ruines au milieu de Feralas'
+    en: 'back west to Dire Maul, the ruined city in the middle of Feralas @(58.0,44.5)'
+    it: 'torna a ovest fino a Dire Maul, la città in rovina al centro di Feralas @(58.0,44.5)'
+    de: 'zurück nach Westen nach Dire Maul, der zerstörten Stadt mitten in Feralas @(58.0,44.5)'
+    fr: 'retourne vers l''ouest jusqu''à Dire Maul, la cité en ruines au milieu de Feralas @(58.0,44.5)'
 - title: 3 · East
   steps:
   - id: xdi011

@@ -103,10 +103,10 @@ sections:
   steps:
   - id: sd009
     k: G
-    en: ride north out of the valley into Desolace
-    it: esci dalla valle verso nord, in Desolace
-    de: 'reite nördlich aus dem Tal nach Desolace'
-    fr: 'va vers le nord hors de la vallée jusqu''à Desolace'
+    en: 'ride north out of the valley into Desolace @(68.1,79.0|Desolace)'
+    it: 'esci dalla valle verso nord, in Desolace @(68.1,79.0|Desolace)'
+    de: 'reite nördlich aus dem Tal nach Desolace @(68.1,79.0|Desolace)'
+    fr: 'va vers le nord hors de la vallée jusqu''à Desolace @(68.1,79.0|Desolace)'
   - id: sd010
     k: D
     en: '**Fragments of the Pylons**: the Pylon Fragment at the western edge of Magram Village @(68.1,79.0|Desolace). The Magram Guardians (39–41) leave you alone if you haven''t fought the Magram: pick it up without a fight.'

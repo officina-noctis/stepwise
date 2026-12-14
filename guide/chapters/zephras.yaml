@@ -2224,10 +2224,10 @@ sections:
   - id: zi204
     k: G
     faction: alliance
-    en: take the Skyborne Portal to Stormwind
-    it: prendi il Skyborne Portal per Stormwind
-    de: 'nimm das Skyborne Portal nach Stormwind'
-    fr: 'prends le Skyborne Portal pour Stormwind'
+    en: 'take the Skyborne Portal to Stormwind @(12.0,56.2|Alterac Mountains)'
+    it: 'prendi il Skyborne Portal per Stormwind @(12.0,56.2|Alterac Mountains)'
+    de: 'nimm das Skyborne Portal nach Stormwind @(12.0,56.2|Alterac Mountains)'
+    fr: 'prends le Skyborne Portal pour Stormwind @(12.0,56.2|Alterac Mountains)'
   - id: zi344
     k: T
     faction: horde
@@ -2397,10 +2397,10 @@ sections:
     k: G
     class: [druid]
     race: [windshaper]
-    en: 'Thunder Bluff, south of the plateau, up the lift'
-    it: 'Thunder Bluff, a sud dell''altopiano, con l''ascensore'
-    de: 'Thunder Bluff, südlich des Plateaus, den Lift hinauf'
-    fr: 'Thunder Bluff, au sud du plateau, en haut de l''ascenseur'
+    en: 'Thunder Bluff, south of the plateau, up the lift @(76.5,27.2|Thunder Bluff)'
+    it: 'Thunder Bluff, a sud dell''altopiano, con l''ascensore @(76.5,27.2|Thunder Bluff)'
+    de: 'Thunder Bluff, südlich des Plateaus, den Lift hinauf @(76.5,27.2|Thunder Bluff)'
+    fr: 'Thunder Bluff, au sud du plateau, en haut de l''ascenseur @(76.5,27.2|Thunder Bluff)'
   - id: zi351
     k: T
     class: [druid]

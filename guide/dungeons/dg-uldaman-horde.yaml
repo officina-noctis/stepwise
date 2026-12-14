@@ -25,10 +25,10 @@ sections:
   - id: yul003
     k: G
     loc: out
-    en: 'get to Kargath, in the far west of the Badlands. The first time, fly to Hammerfall in the Arathi Highlands and ride south over Thandol Span, through the Wetlands and Loch Modan, then through the pass into the Badlands. These are Alliance lands: stay off the roads near their towns.'
-    it: 'raggiungi Kargath, all''estremo ovest delle Badlands. La prima volta, vola a Hammerfall nelle Arathi Highlands e cavalca a sud oltre il Thandol Span, attraverso le Wetlands e Loch Modan, poi oltre il passo nelle Badlands. Sono terre dell''Alleanza: stai lontano dalle strade vicino alle loro città.'
-    de: 'geh nach Kargath, ganz im Westen der Badlands. Beim ersten Mal flieg nach Hammerfall in den Arathi Highlands und reite südlich über die Thandol Span, durch die Wetlands und Loch Modan, dann durch den Pass in die Badlands. Das ist Allianz-Gebiet: Halte dich von den Straßen bei ihren Städten fern.'
-    fr: 'va à Kargath, à l''extrême ouest des Badlands. La première fois, vole jusqu''à Hammerfall dans les Arathi Highlands et va vers le sud par le Thandol Span, à travers les Wetlands et Loch Modan, puis par le col jusqu''aux Badlands. Ce sont des terres de l''Alliance : reste à l''écart des routes près de leurs villes.'
+    en: 'get to Kargath, in the far west of the Badlands @(4.0,44.8). The first time, fly to Hammerfall in the Arathi Highlands and ride south over Thandol Span, through the Wetlands and Loch Modan, then through the pass into the Badlands. These are Alliance lands: stay off the roads near their towns.'
+    it: 'raggiungi Kargath, all''estremo ovest delle Badlands @(4.0,44.8). La prima volta, vola a Hammerfall nelle Arathi Highlands e cavalca a sud oltre il Thandol Span, attraverso le Wetlands e Loch Modan, poi oltre il passo nelle Badlands. Sono terre dell''Alleanza: stai lontano dalle strade vicino alle loro città.'
+    de: 'geh nach Kargath, ganz im Westen der Badlands @(4.0,44.8). Beim ersten Mal flieg nach Hammerfall in den Arathi Highlands und reite südlich über die Thandol Span, durch die Wetlands und Loch Modan, dann durch den Pass in die Badlands. Das ist Allianz-Gebiet: Halte dich von den Straßen bei ihren Städten fern.'
+    fr: 'va à Kargath, à l''extrême ouest des Badlands @(4.0,44.8). La première fois, vole jusqu''à Hammerfall dans les Arathi Highlands et va vers le sud par le Thandol Span, à travers les Wetlands et Loch Modan, puis par le col jusqu''aux Badlands. Ce sont des terres de l''Alliance : reste à l''écart des routes près de leurs villes.'
   - id: yul004
     k: D
     loc: out
@@ -62,10 +62,10 @@ sections:
   - id: yul008
     k: G
     loc: out
-    en: back west to Kargath
-    it: torna a ovest verso Kargath
-    de: 'zurück nach Westen nach Kargath'
-    fr: 'retourne vers l''ouest jusqu''à Kargath'
+    en: 'back west to Kargath @(2.4,46.1)'
+    it: 'torna a ovest verso Kargath @(2.4,46.1)'
+    de: 'zurück nach Westen nach Kargath @(2.4,46.1)'
+    fr: 'retourne vers l''ouest jusqu''à Kargath @(2.4,46.1)'
   - id: yul009
     k: T
     loc: out
@@ -83,10 +83,10 @@ sections:
   - id: yul011
     k: G
     loc: out
-    en: north-east to the excavation in the north of the Badlands. The dungeon portal is at the back of the outer caves, past Hammertoe's excavation.
-    it: a nord-est fino allo scavo nel nord delle Badlands. Il portale del dungeon è in fondo alle grotte esterne, dopo lo scavo di Hammertoe.
-    de: 'nordöstlich zur Ausgrabung im Norden der Badlands. Das Dungeonportal liegt hinten in den äußeren Höhlen, hinter Hammertoes Ausgrabung.'
-    fr: 'va vers le nord-est jusqu''à l''excavation dans le nord des Badlands. Le portail du donjon est au fond des grottes extérieures, après l''excavation de Hammertoe.'
+    en: 'north-east to the excavation in the north of the Badlands @(37.9,10.6). The dungeon portal is at the back of the outer caves, past Hammertoe''s excavation.'
+    it: 'a nord-est fino allo scavo nel nord delle Badlands @(37.9,10.6). Il portale del dungeon è in fondo alle grotte esterne, dopo lo scavo di Hammertoe.'
+    de: 'nordöstlich zur Ausgrabung im Norden der Badlands @(37.9,10.6). Das Dungeonportal liegt hinten in den äußeren Höhlen, hinter Hammertoes Ausgrabung.'
+    fr: 'va vers le nord-est jusqu''à l''excavation dans le nord des Badlands @(37.9,10.6). Le portail du donjon est au fond des grottes extérieures, après l''excavation de Hammertoe.'
   - id: yul012
     k: D
     loc: both
@@ -201,10 +201,10 @@ sections:
   - id: yul027
     k: G
     loc: out
-    en: 'leave the dungeon and ride to Kargath: the gems only drop once Jarkal has read the journal. Your group keeps the same instance.'
-    it: 'esci dal dungeon e cavalca fino a Kargath: le gemme droppano solo dopo che Jarkal ha letto il diario. Il gruppo mantiene la stessa istanza.'
-    de: 'verlass den Dungeon und reite nach Kargath: Die Edelsteine droppen erst, wenn Jarkal das Journal gelesen hat. Deine Gruppe behält dieselbe Instanz.'
-    fr: 'quitte le donjon et va à Kargath : les gemmes ne tombent qu''une fois que Jarkal a lu le journal. Ton groupe garde la même instance.'
+    en: 'leave the dungeon and ride to Kargath @(2.4,46.1): the gems only drop once Jarkal has read the journal. Your group keeps the same instance.'
+    it: 'esci dal dungeon e cavalca fino a Kargath @(2.4,46.1): le gemme droppano solo dopo che Jarkal ha letto il diario. Il gruppo mantiene la stessa istanza.'
+    de: 'verlass den Dungeon und reite nach Kargath @(2.4,46.1): Die Edelsteine droppen erst, wenn Jarkal das Journal gelesen hat. Deine Gruppe behält dieselbe Instanz.'
+    fr: 'quitte le donjon et va à Kargath @(2.4,46.1) : les gemmes ne tombent qu''une fois que Jarkal a lu le journal. Ton groupe garde la même instance.'
   - id: yul028
     k: T
     loc: out

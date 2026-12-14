@@ -39,10 +39,10 @@ sections:
   - id: yrf005
     k: G
     loc: out
-    en: the dungeon portal is in the Cleft of Shadow, a short walk from Neeru
-    it: il portale del dungeon è nel Cleft of Shadow, a pochi passi da Neeru
-    de: 'das Dungeonportal liegt im Cleft of Shadow, ein kurzes Stück von Neeru entfernt'
-    fr: 'le portail du donjon est dans la Cleft of Shadow, à quelques pas de Neeru'
+    en: 'the dungeon portal is in the Cleft of Shadow, a short walk from Neeru @(49.5,50.6)'
+    it: 'il portale del dungeon è nel Cleft of Shadow, a pochi passi da Neeru @(49.5,50.6)'
+    de: 'das Dungeonportal liegt im Cleft of Shadow, ein kurzes Stück von Neeru entfernt @(49.5,50.6)'
+    fr: 'le portail du donjon est dans la Cleft of Shadow, à quelques pas de Neeru @(49.5,50.6)'
 - title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: yrf006

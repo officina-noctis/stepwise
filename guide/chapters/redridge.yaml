@@ -9,10 +9,10 @@ sections:
   steps:
   - id: rr001
     k: G
-    en: from Stormwind, follow the road east through Elwynn Forest into Redridge
-    it: da Stormwind segui la strada verso est attraverso Elwynn Forest fino a Redridge
-    de: 'folge von Stormwind der Straße östlich durch Elwynn Forest nach Redridge'
-    fr: 'depuis Stormwind, suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge'
+    en: 'from Stormwind, follow the road east through Elwynn Forest into Redridge @(10.4,71.3)'
+    it: 'da Stormwind segui la strada verso est attraverso Elwynn Forest fino a Redridge @(10.4,71.3)'
+    de: 'folge von Stormwind der Straße östlich durch Elwynn Forest nach Redridge @(10.4,71.3)'
+    fr: 'depuis Stormwind, suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge @(10.4,71.3)'
   - id: rr002
     k: A
     en: '**Encroaching Gnolls** from Guard Parker, on the road at the west edge of Redridge @(10.4,71.3)'
@@ -21,10 +21,10 @@ sections:
     fr: '**Encroaching Gnolls** auprès de Guard Parker, sur la route au bord ouest de Redridge @(10.4,71.3)'
   - id: rr003
     k: G
-    en: follow the road east to Lakeshire
-    it: segui la strada verso est fino a Lakeshire
-    de: 'folge der Straße östlich nach Lakeshire'
-    fr: 'suis la route vers l''est jusqu''à Lakeshire'
+    en: 'follow the road east to Lakeshire @(25.6,60.0)'
+    it: 'segui la strada verso est fino a Lakeshire @(25.6,60.0)'
+    de: 'folge der Straße östlich nach Lakeshire @(25.6,60.0)'
+    fr: 'suis la route vers l''est jusqu''à Lakeshire @(25.6,60.0)'
   - id: rr004
     k: T
     en: '**Encroaching Gnolls** to Deputy Feldon @(25.6,60.0)'
@@ -380,10 +380,10 @@ sections:
   - id: rr056
     k: G
     class: [druid]
-    en: 'cast Teleport: Moonglade again'
-    it: 'lancia di nuovo Teleport: Moonglade'
-    de: 'wirke noch einmal Teleport: Moonglade'
-    fr: 'lance encore Teleport: Moonglade'
+    en: 'cast Teleport: Moonglade again @(56.2,30.6|Moonglade)'
+    it: 'lancia di nuovo Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    de: 'wirke noch einmal Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    fr: 'lance encore Teleport: Moonglade @(56.2,30.6|Moonglade)'
   - id: rr057
     k: T
     class: [druid]
@@ -591,10 +591,10 @@ sections:
   - id: rr076
     k: G
     class: [druid]
-    en: 'cast Teleport: Moonglade'
-    it: 'lancia Teleport: Moonglade'
-    de: 'wirke Teleport: Moonglade'
-    fr: 'lance Teleport: Moonglade'
+    en: 'cast Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    it: 'lancia Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    de: 'wirke Teleport: Moonglade @(56.2,30.6|Moonglade)'
+    fr: 'lance Teleport: Moonglade @(56.2,30.6|Moonglade)'
   - id: rr089
     k: T
     class: [druid]

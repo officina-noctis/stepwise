@@ -341,10 +341,10 @@ sections:
     fr: '**Encoded Fragments** à Archmage Xylem. Sa tâche suivante, The Azure Key, concerne Morphaz dans le Sunken Temple : ignore-la sauf si tu fais le temple en groupe. @(29.3,40.2)'
   - id: az037
     k: G
-    en: ride back south-west to Talrendis Point
-    it: torna a sud-ovest a Talrendis Point
-    de: 'reite zurück nach Südwesten nach Talrendis Point'
-    fr: 'retourne vers le sud-ouest jusqu''à Talrendis Point'
+    en: 'ride back south-west to Talrendis Point @(11.8,78.4)'
+    it: 'torna a sud-ovest a Talrendis Point @(11.8,78.4)'
+    de: 'reite zurück nach Südwesten nach Talrendis Point @(11.8,78.4)'
+    fr: 'retourne vers le sud-ouest jusqu''à Talrendis Point @(11.8,78.4)'
   - id: az038
     k: T
     en: '**Preserving Eldarath** to Commander Truesong @(11.8,78.4)'

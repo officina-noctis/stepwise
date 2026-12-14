@@ -46,10 +46,10 @@ sections:
   - id: yrl006
     k: G
     loc: out
-    en: go up into the ruined city above Undercity. Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.
-    it: sali nella città in rovina sopra Undercity. Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.
-    de: 'geh hoch in die zerstörte Stadt über der Undercity. Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
-    fr: 'monte dans la cité en ruines au-dessus d''Undercity. Entre par la porte principale et, avant la salle du trône, monte l''escalier à gauche jusqu''au portail du donjon.'
+    en: 'go up into the ruined city above Undercity @(61.9,64.7). Go in through the front gate and, before the throne room, climb the stairs on the left to the dungeon portal.'
+    it: 'sali nella città in rovina sopra Undercity @(61.9,64.7). Entra dal cancello principale e, prima della sala del trono, sali le scale a sinistra fino al portale.'
+    de: 'geh hoch in die zerstörte Stadt über der Undercity @(61.9,64.7). Geh durch das Haupttor und steig vor dem Thronsaal die Treppe links hoch zum Dungeonportal.'
+    fr: 'monte dans la cité en ruines au-dessus d''Undercity @(61.9,64.7). Entre par la porte principale et, avant la salle du trône, monte l''escalier à gauche jusqu''au portail du donjon.'
 - title: {en: 2 · Inside, it: 2 · Dentro, de: '2 · Drinnen', fr: '2 · À l''intérieur'}
   steps:
   - id: yrl007
@@ -99,10 +99,10 @@ sections:
   - id: yrl013
     k: G
     loc: out
-    en: go down into the Undercity
-    it: scendi a Undercity
-    de: 'geh hinunter in die Undercity'
-    fr: 'redescends dans l''Undercity'
+    en: 'go down into the Undercity @(61.9,64.7)'
+    it: 'scendi a Undercity @(61.9,64.7)'
+    de: 'geh hinunter in die Undercity @(61.9,64.7)'
+    fr: 'redescends dans l''Undercity @(61.9,64.7)'
   - id: yrl014
     k: T
     loc: out

@@ -259,10 +259,10 @@ sections:
   steps:
   - id: fe038
     k: G
-    en: take the boat back to the coast and ride east along the road, past Feral Scar Vale
-    it: prendi la barca per tornare sulla costa e vai a est lungo la strada, oltre Feral Scar Vale
-    de: 'nimm das Boot zurück zur Küste und reite östlich die Straße entlang, an Feral Scar Vale vorbei'
-    fr: 'reprends le bateau jusqu''à la côte et va vers l''est par la route, après Feral Scar Vale'
+    en: 'take the boat back to the coast and ride east along the road, past Feral Scar Vale @(65.9,45.7)'
+    it: 'prendi la barca per tornare sulla costa e vai a est lungo la strada, oltre Feral Scar Vale @(65.9,45.7)'
+    de: 'nimm das Boot zurück zur Küste und reite östlich die Straße entlang, an Feral Scar Vale vorbei @(65.9,45.7)'
+    fr: 'reprends le bateau jusqu''à la côte et va vers l''est par la route, après Feral Scar Vale @(65.9,45.7)'
   - id: fe039
     k: A
     en: '**Freedom for All Creatures** from Kindal Moonweaver, outside the Grimtotem camp north of the road @(65.9,45.7)'

@@ -10,10 +10,10 @@ sections:
   steps:
   - id: hf001
     k: G
-    en: 'east along the road from Tarren Mill, through the gate in Thoradin''s Wall into the Arathi Highlands'
-    it: 'a est lungo la strada da Tarren Mill, attraverso la porta nel Thoradin''s Wall fino agli Arathi Highlands'
-    de: 'östlich die Straße aus Tarren Mill, durch das Tor in Thoradin''s Wall in die Arathi Highlands'
-    fr: 'va vers l''est par la route depuis Tarren Mill, par la porte de Thoradin''s Wall, jusqu''aux Arathi Highlands'
+    en: 'east along the road from Tarren Mill, through the gate in Thoradin''s Wall into the Arathi Highlands @(87.4,49.6|Hillsbrad Foothills)'
+    it: 'a est lungo la strada da Tarren Mill, attraverso la porta nel Thoradin''s Wall fino agli Arathi Highlands @(87.4,49.6|Hillsbrad Foothills)'
+    de: 'östlich die Straße aus Tarren Mill, durch das Tor in Thoradin''s Wall in die Arathi Highlands @(87.4,49.6|Hillsbrad Foothills)'
+    fr: 'va vers l''est par la route depuis Tarren Mill, par la porte de Thoradin''s Wall, jusqu''aux Arathi Highlands @(87.4,49.6|Hillsbrad Foothills)'
   - id: hf002
     k: D
     en: '**The Hammer May Fall**: 8 Boulderfist Ogres and 10 Boulderfist Enforcers at Boulder''gor, south of the road @(34.6,45.3)'
@@ -394,10 +394,10 @@ sections:
     fr: 'va vers le sud à travers Arathi jusqu''au Thandol Span, le grand pont vers les Wetlands, et traverse-le'
   - id: hf049
     k: G
-    en: 'south along the road through the Wetlands, east through Dun Algaz into Loch Modan, then north-east along the road to the northern end of Stonewrought Dam'
-    it: 'a sud lungo la strada attraverso le Wetlands, a est attraverso Dun Algaz fino a Loch Modan, poi a nord-est lungo la strada fino all''estremità nord della Stonewrought Dam'
-    de: 'südlich die Straße durch die Wetlands, östlich durch Dun Algaz nach Loch Modan, dann nordöstlich die Straße entlang zum Nordende des Stonewrought Dam'
-    fr: 'va vers le sud par la route à travers les Wetlands, vers l''est par Dun Algaz jusqu''à Loch Modan, puis vers le nord-est par la route jusqu''à l''extrémité nord de Stonewrought Dam'
+    en: 'south along the road through the Wetlands, east through Dun Algaz into Loch Modan, then north-east along the road to the northern end of Stonewrought Dam @(49.4,12.9|Loch Modan)'
+    it: 'a sud lungo la strada attraverso le Wetlands, a est attraverso Dun Algaz fino a Loch Modan, poi a nord-est lungo la strada fino all''estremità nord della Stonewrought Dam @(49.4,12.9|Loch Modan)'
+    de: 'südlich die Straße durch die Wetlands, östlich durch Dun Algaz nach Loch Modan, dann nordöstlich die Straße entlang zum Nordende des Stonewrought Dam @(49.4,12.9|Loch Modan)'
+    fr: 'va vers le sud par la route à travers les Wetlands, vers l''est par Dun Algaz jusqu''à Loch Modan, puis vers le nord-est par la route jusqu''à l''extrémité nord de Stonewrought Dam @(49.4,12.9|Loch Modan)'
   - k: N
     en: 'The Mountaineers (30) at Algaz Station and on the dam are Alliance guards: pass Algaz Station without stopping, and don''t linger on the dam.'
     it: 'I Mountaineer (30) ad Algaz Station e sulla diga sono guardie dell''Alleanza: passa Algaz Station senza fermarti, e non restare sulla diga.'
@@ -417,10 +417,10 @@ sections:
     fr: '**Eagle''s Fist** au même endroit'
   - id: hf052
     k: G
-    en: 'back the way you came: west through Dun Algaz, north through the Wetlands and over the Thandol Span, then north-west across Arathi to the gate in Thoradin''s Wall, on the road to Tarren Mill'
-    it: 'torna da dove sei venuto: a ovest attraverso Dun Algaz, a nord attraverso le Wetlands e oltre il Thandol Span, poi a nord-ovest attraverso Arathi fino al cancello di Thoradin''s Wall, sulla strada per Tarren Mill'
-    de: 'zurück, wie du gekommen bist: westlich durch Dun Algaz, nördlich durch die Wetlands und über die Thandol Span, dann nordwestlich über Arathi zum Tor in Thoradin''s Wall, an der Straße nach Tarren Mill'
-    fr: 'retourne par le même chemin : vers l''ouest par Dun Algaz, vers le nord par les Wetlands et le Thandol Span, puis vers le nord-ouest à travers Arathi jusqu''à la porte de Thoradin''s Wall, sur la route de Tarren Mill'
+    en: 'back the way you came @(87.4,49.6|Hillsbrad Foothills): west through Dun Algaz, north through the Wetlands and over the Thandol Span, then north-west across Arathi to the gate in Thoradin''s Wall, on the road to Tarren Mill'
+    it: 'torna da dove sei venuto @(87.4,49.6|Hillsbrad Foothills): a ovest attraverso Dun Algaz, a nord attraverso le Wetlands e oltre il Thandol Span, poi a nord-ovest attraverso Arathi fino al cancello di Thoradin''s Wall, sulla strada per Tarren Mill'
+    de: 'zurück, wie du gekommen bist @(87.4,49.6|Hillsbrad Foothills): westlich durch Dun Algaz, nördlich durch die Wetlands und über die Thandol Span, dann nordwestlich über Arathi zum Tor in Thoradin''s Wall, an der Straße nach Tarren Mill'
+    fr: 'retourne par le même chemin @(87.4,49.6|Hillsbrad Foothills) : vers l''ouest par Dun Algaz, vers le nord par les Wetlands et le Thandol Span, puis vers le nord-ouest à travers Arathi jusqu''à la porte de Thoradin''s Wall, sur la route de Tarren Mill'
   - id: hf053
     k: G
     en: 'through the gate into Hillsbrad, turn left and follow Thoradin''s Wall south to a broken cart beside a damaged section. Use the cart to jump onto the wall. @(87.4,49.6|Hillsbrad Foothills)'

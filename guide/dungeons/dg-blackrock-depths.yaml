@@ -186,10 +186,10 @@ sections:
   - id: xbd005
     k: G
     loc: out
-    en: ride out to Kharanos
-    it: esci a cavallo fino a Kharanos
-    de: 'reite hinaus nach Kharanos'
-    fr: 'va jusqu''à Kharanos'
+    en: 'ride out to Kharanos @(46.8,52.4|Dun Morogh)'
+    it: 'esci a cavallo fino a Kharanos @(46.8,52.4|Dun Morogh)'
+    de: 'reite hinaus nach Kharanos @(46.8,52.4|Dun Morogh)'
+    fr: 'va jusqu''à Kharanos @(46.8,52.4|Dun Morogh)'
   - id: xbd006
     k: A
     loc: out
@@ -200,10 +200,10 @@ sections:
   - id: xbd023
     k: G
     loc: out
-    en: back to Ironforge and fly to Lakeshire
-    it: torna a Ironforge e vola a Lakeshire
-    de: 'zurück nach Ironforge und flieg nach Lakeshire'
-    fr: 'retourne à Ironforge et vole jusqu''à Lakeshire'
+    en: 'back to Ironforge @(55.5,47.7|Ironforge) and fly to Lakeshire'
+    it: 'torna a Ironforge @(55.5,47.7|Ironforge) e vola a Lakeshire'
+    de: 'zurück nach Ironforge @(55.5,47.7|Ironforge) und flieg nach Lakeshire'
+    fr: 'retourne à Ironforge @(55.5,47.7|Ironforge) et vole jusqu''à Lakeshire'
   - id: xbd024
     k: T
     loc: out
@@ -263,10 +263,10 @@ sections:
   - id: xbd033
     k: G
     loc: out
-    en: west along the road to Flame Crest
-    it: a ovest lungo la strada fino a Flame Crest
-    de: 'westlich die Straße entlang nach Flame Crest'
-    fr: 'va vers l''ouest par la route jusqu''à Flame Crest'
+    en: 'west along the road to Flame Crest @(65.1,23.9)'
+    it: 'a ovest lungo la strada fino a Flame Crest @(65.1,23.9)'
+    de: 'westlich die Straße entlang nach Flame Crest @(65.1,23.9)'
+    fr: 'va vers l''ouest par la route jusqu''à Flame Crest @(65.1,23.9)'
   - id: xbd034
     k: A
     loc: out
@@ -286,10 +286,10 @@ sections:
   - id: xbd036
     k: G
     loc: out
-    en: west into Blackrock Mountain
-    it: a ovest dentro Blackrock Mountain
-    de: 'westlich in den Blackrock Mountain'
-    fr: 'va vers l''ouest dans Blackrock Mountain'
+    en: 'west into Blackrock Mountain @(29.0,28.9)'
+    it: 'a ovest dentro Blackrock Mountain @(29.0,28.9)'
+    de: 'westlich in den Blackrock Mountain @(29.0,28.9)'
+    fr: 'va vers l''ouest dans Blackrock Mountain @(29.0,28.9)'
   - id: xbd037
     k: A
     loc: out
@@ -321,10 +321,10 @@ sections:
   - id: xbd041
     k: G
     loc: out
-    en: 'back to Morgan''s Vigil, about four minutes: Incendius! is a dungeon quest'
-    it: 'torna a Morgan''s Vigil, circa quattro minuti: Incendius! è una quest del dungeon'
-    de: 'zurück nach Morgan''s Vigil, etwa vier Minuten: Incendius! ist eine Dungeon-Quest'
-    fr: 'retourne à Morgan''s Vigil, environ quatre minutes : Incendius! est une quête de donjon'
+    en: 'back to Morgan''s Vigil, about four minutes @(85.4,70.1): Incendius! is a dungeon quest'
+    it: 'torna a Morgan''s Vigil, circa quattro minuti @(85.4,70.1): Incendius! è una quest del dungeon'
+    de: 'zurück nach Morgan''s Vigil, etwa vier Minuten @(85.4,70.1): Incendius! ist eine Dungeon-Quest'
+    fr: 'retourne à Morgan''s Vigil, environ quatre minutes @(85.4,70.1) : Incendius! est une quête de donjon'
   - id: xbd042
     k: T
     loc: out
@@ -342,10 +342,10 @@ sections:
   - id: xbd044
     k: G
     loc: out
-    en: back to Blackrock Mountain and through the portal
-    it: di nuovo a Blackrock Mountain e dentro il portale
-    de: 'zurück zum Blackrock Mountain und durch das Portal'
-    fr: 'retourne à Blackrock Mountain et passe le portail'
+    en: 'back to Blackrock Mountain and through the portal @(29.0,28.9)'
+    it: 'di nuovo a Blackrock Mountain e dentro il portale @(29.0,28.9)'
+    de: 'zurück zum Blackrock Mountain und durch das Portal @(29.0,28.9)'
+    fr: 'retourne à Blackrock Mountain et passe le portail @(29.0,28.9)'
 - title: {en: 4 · Inside, it: 4 · Dentro, de: '4 · Drinnen', fr: '4 · À l''intérieur'}
   steps:
   - id: xbd045

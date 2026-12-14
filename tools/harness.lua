@@ -685,9 +685,11 @@ do
     fire("PLAYER_ENTERING_WORLD")
     check(FG:IsDone(st), "done on entering the instance")
     inInstanceNow = false
-    -- lm018: no place name and no coordinates: done at the next step's NPC (lm019, the tower)
+    -- a Go with no place name and no coordinates is done at the next step's place: lm018 without its own
     st = upTo("lm018")
-    check(FG:CurrentStep() == st and not st.dest and not st.c, "current is lm018 (Go with no place)")
+    local ownC = st.c
+    st.c = nil
+    check(FG:CurrentStep() == st and not st.dest, "current is lm018 (Go with no place)")
     local c = FG.stepById["lm019"].c[1]
     local mapOf = FG:MapIdFor(c[3])
     C_Map.GetBestMapForUnit = function() return mapOf end
@@ -696,7 +698,8 @@ do
     check(not FG:IsDone(st), "not done 5 units away")
     C_Map.GetPlayerMapPosition = function() return { GetXY = function() return (c[1] + 0.5) / 100, c[2] / 100 end } end
     FG:TickWaypoint()
-    check(FG:IsDone(st), "done at the tower")
+    check(FG:IsDone(st), "done at the next step's place")
+    st.c = ownC
     -- a Go step with its own coordinates: ht014 is also done at the entrance
     st = upTo("ht014")
     c = st.c[1]

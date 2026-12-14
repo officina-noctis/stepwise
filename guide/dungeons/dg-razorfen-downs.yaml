@@ -18,10 +18,10 @@ sections:
   - id: xrd002
     k: G
     loc: out
-    en: back to Southshore and fly to Stormwind
-    it: torna a Southshore e vola a Stormwind
-    de: 'zurück nach Southshore und flieg nach Stormwind'
-    fr: 'retourne à Southshore et vole jusqu''à Stormwind'
+    en: 'back to Southshore @(49.3,52.3|Hillsbrad Foothills) and fly to Stormwind'
+    it: 'torna a Southshore @(49.3,52.3|Hillsbrad Foothills) e vola a Stormwind'
+    de: 'zurück nach Southshore @(49.3,52.3|Hillsbrad Foothills) und flieg nach Stormwind'
+    fr: 'retourne à Southshore @(49.3,52.3|Hillsbrad Foothills) et vole jusqu''à Stormwind'
 - title: 2 · Stormwind (39+)
   steps:
   - id: xrd003
@@ -41,10 +41,10 @@ sections:
   - id: xrd005
     k: G
     loc: out
-    en: ride south along the Southern Gold Road to the bottom of The Barrens. Razorfen Downs is on the hill just west of the Great Lift.
-    it: vai a sud lungo la Southern Gold Road fino in fondo alle Barrens. Razorfen Downs è sulla collina appena a ovest del Great Lift.
-    de: 'reite südlich die Southern Gold Road entlang bis zum unteren Ende von The Barrens. Razorfen Downs liegt auf dem Hügel westlich des Great Lift.'
-    fr: 'va vers le sud par la Southern Gold Road jusqu''au bas de The Barrens. Razorfen Downs est sur la colline juste à l''ouest du Great Lift.'
+    en: 'ride south along the Southern Gold Road to the bottom of The Barrens. Razorfen Downs is on the hill just west of the Great Lift @(49.0,94.9).'
+    it: 'vai a sud lungo la Southern Gold Road fino in fondo alle Barrens. Razorfen Downs è sulla collina appena a ovest del Great Lift @(49.0,94.9).'
+    de: 'reite südlich die Southern Gold Road entlang bis zum unteren Ende von The Barrens. Razorfen Downs liegt auf dem Hügel westlich des Great Lift @(49.0,94.9).'
+    fr: 'va vers le sud par la Southern Gold Road jusqu''au bas de The Barrens. Razorfen Downs est sur la colline juste à l''ouest du Great Lift @(49.0,94.9).'
 - title: {en: 3 · Outside the dungeon, it: 3 · Fuori dal dungeon, de: '3 · Vor dem Dungeon', fr: '3 · Devant le donjon'}
   steps:
   - id: xrd006
