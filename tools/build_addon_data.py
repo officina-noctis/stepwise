@@ -491,6 +491,11 @@ def load_overview(path, problems):
 
     for lang in LANGS:
         pages = [(render(pg, None, lang), None) for pg in doc.get("pages") or []]
+        # the Help tab's pages: how the addon works
+        for pg in doc.get("help") or []:
+            hp = render(pg, None, lang)
+            hp["help"] = True
+            pages.append((hp, None))
         for cls, cpages in (doc.get("classes") or {}).items():
             pages += [(render(pg, cls, lang), cls) for pg in cpages or []]
         # a class's "Spec: ..." goes on top of its talents page
@@ -501,7 +506,8 @@ def load_overview(path, problems):
                     tal["lines"][:0] = [{"en": "|cffffd100%s|r" % p["title"]}] + p["lines"] + [{"en": ""}]
                     pages.remove((p, cls))
         # the character's own pages first: talents, then the rest of the class notes, racials, the guide
-        order = {id(p): (0 if cls else 1 if p["id"] == "racials" else 2, 0 if p["id"] == "leveling-talents" else 1, i)
+        order = {id(p): (0 if cls else 1 if p["id"] == "racials" else 3 if p.get("help") else 2,
+                         0 if p["id"] == "leveling-talents" else 1, i)
                  for i, (p, cls) in enumerate(pages)}
         out[lang] = sorted((p for p, _ in pages if p["lines"]), key=lambda p: order[id(p)])
     return out, talents

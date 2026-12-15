@@ -109,6 +109,9 @@ pages:                          # general pages, in order
       rows:
       - ['10', Shoot]           # a row starting with levels is shown from those levels
       - {race: [dwarf], cells: ['12', Fear Ward]}
+help:                           # the Help tab's pages: how the addon works, same format
+- title: {en: Steps, it: Gli step}
+  blocks: [...]
 classes:
   priest:                       # the class's pages, shown first to a character of that class
   - title: Training

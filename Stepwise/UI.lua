@@ -608,11 +608,26 @@ function FG:CreateUI()
     f.title = f:CreateFontString(nil, "OVERLAY", "GameFontNormal")
     f.title:SetJustifyH("LEFT")
     f.title:SetWordWrap(false)
+    -- the chapter's title opens the list of chapters (the dungeon preps, in a prep)
+    f.titleBtn = CreateFrame("Button", nil, f)
+    f.titleBtn.hl = f.titleBtn:CreateTexture(nil, "HIGHLIGHT")
+    f.titleBtn.hl:SetAllPoints()
+    f.titleBtn.hl:SetColorTexture(1, 1, 1, 0.08)
+    f.titleArrow = f.titleBtn:CreateTexture(nil, "OVERLAY")
+    f.titleArrow:SetTexture("Interface\\Buttons\\Arrow-Down-Up")
+    f.titleArrow:SetSize(12, 12)
+    f.titleBtn:SetScript("OnClick", function()
+        if FG.CDB.prep then FG:TogglePrepMenu() else FG:ToggleChapterMenu() end
+    end)
+    f.titleBtn:SetScript("OnEnter", function(s)
+        tooltip(s, "ANCHOR_BOTTOMLEFT", FG.CDB.prep and { "Dungeon preps", "Click for the list." }
+            or { "Chapters", "Click for the list of your route's chapters, with their levels." })
+    end)
+    f.titleBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
-    f.close = glyphButton(f, "x", function() FG:ToggleUI() end, { "Hide the guide", "/sw show or right-click the minimap button to show it again." })
-    f.collapse = glyphButton(f, "-", function() FG:SetCompact(not FG.CDB.collapsed) end, { "Compact", "Only the current step." })
-    f.nextBtn = glyphButton(f, ">", function() FG:ShiftChapter(1) end, { "Next chapter" })
-    f.prevBtn = glyphButton(f, "<", function() FG:ShiftChapter(-1) end, { "Previous chapter" })
+    -- help: how the guide works, in the Overview window
+    f.helpBtn = glyphButton(f, "?", function() FG:ToggleHelp() end,
+        { "Help", "How the guide works: clicks, targeting, quest items and the windows." })
     -- Overview: talents, training, gear, racials and the guide's tips, in a window of its own
     f.ovBtn = iconButton(f, "Interface\\Icons\\INV_Misc_Book_11", function() FG:ToggleOverview() end,
         { "Overview", "Talents, training, gear and tips for your character, in a window of their own." })
@@ -685,26 +700,21 @@ function FG:LayoutMain()
         f.headerLine:Hide()
     end
 
-    -- header: title on the left, buttons on the right
-    f.close:ClearAllPoints()
-    f.close:SetPoint("TOPRIGHT", -6, t.titleY + 3)
-    f.collapse:ClearAllPoints()
-    f.collapse:SetPoint("RIGHT", f.close, "LEFT", -1, 0)
-    f.nextBtn:ClearAllPoints()
-    f.nextBtn:SetPoint("RIGHT", f.collapse, "LEFT", -4, 0)
-    f.prevBtn:ClearAllPoints()
-    f.prevBtn:SetPoint("RIGHT", f.nextBtn, "LEFT", -1, 0)
+    -- header: the title on the left, opening the chapters; Overview, dungeon prep and help on the right
+    f.helpBtn:ClearAllPoints()
+    f.helpBtn:SetPoint("TOPRIGHT", -6, t.titleY + 3)
     f.prepBtn:ClearAllPoints()
-    f.prepBtn:SetPoint("RIGHT", f.prevBtn, "LEFT", -6, 0)
+    f.prepBtn:SetPoint("RIGHT", f.helpBtn, "LEFT", -4, 0)
     f.ovBtn:ClearAllPoints()
     f.ovBtn:SetPoint("RIGHT", f.prepBtn, "LEFT", -4, 0)
-    for _, b in ipairs({ f.close, f.collapse, f.nextBtn, f.prevBtn, f.prepBtn, f.ovBtn }) do b:Skin() end
+    for _, b in ipairs({ f.helpBtn, f.prepBtn, f.ovBtn }) do b:Skin() end
 
     f.title:ClearAllPoints()
     f.title:SetPoint("TOPLEFT", PAD + 2, t.titleY)
-    f.title:SetPoint("RIGHT", f.ovBtn, "LEFT", -4, 0)
+    f.title:SetPoint("RIGHT", f.ovBtn, "LEFT", -18, 0)   -- room for the arrow
     setFont(f.title, t.titleSize)
     color(f.title, "SetTextColor", t.title)
+    color(f.titleArrow, "SetVertexColor", t.glyph)
 
     f.progress:ClearAllPoints()
     f.progress:SetPoint("TOPRIGHT", -PAD - 2, t.subY)
@@ -745,11 +755,23 @@ function FG:LayoutMain()
     for _, row in ipairs(f.rows) do skinRow(row, contentWidth(w)) end
 end
 
+-- The title's button covers the title's text and the arrow after it.
+function FG:PlaceTitleButton()
+    local f = self.frame
+    local tw = math.min(f.title:GetStringWidth() or 0, f.title:GetWidth() or 0)
+    f.titleArrow:ClearAllPoints()
+    f.titleArrow:SetPoint("LEFT", f.title, "LEFT", tw + 3, 0)
+    f.titleBtn:ClearAllPoints()
+    f.titleBtn:SetPoint("TOPLEFT", f.title, "TOPLEFT", -3, 3)
+    f.titleBtn:SetSize(tw + 20, (f.title:GetStringHeight() or 14) + 6)
+end
+
 function FG:ToggleUI()
     if not self.frame then return end
     if self.frame:IsShown() then
         self.frame:Hide()
         self.CDB.shown = false
+        if self.chapterMenu then self.chapterMenu:Hide() end
     else
         self.frame:Show()
         self.CDB.shown = true
@@ -1018,7 +1040,7 @@ function FG:RenderUI()
     local mutedHex = format("%02x%02x%02x", t.muted[1] * 255, t.muted[2] * 255, t.muted[3] * 255)
     f.title:SetText(format("%s%s |cff%s%s|r%s", ch.prep and "|cff66aaffPrep:|r " or "", title, mutedHex, ch.levels or "",
         ch.provisional and " |cffff5555(draft)|r" or ""))
-    if ch.prep then f.prevBtn:Hide() f.nextBtn:Hide() else f.prevBtn:Show() f.nextBtn:Show() end
+    self:PlaceTitleButton()
     local done, total = self:Progress(ch)
     f.progress:SetText(format("%d/%d", done, total))
     f.bar:SetValue(total > 0 and done / total or 0)
@@ -1627,6 +1649,112 @@ function FG:ShowPrepMenu()
     else
         m:SetPoint("CENTER")
     end
+    m:Show()
+end
+
+-- ---------------------------------------------------------------------------
+-- Chapter list: the route's chapters with their levels, under the chapter's title
+-- ---------------------------------------------------------------------------
+
+local CHAPTER_ROWS = 18          -- rows shown at once; the mouse wheel scrolls the rest
+
+function FG:ToggleChapterMenu()
+    local m = self.chapterMenu
+    if m and m:IsShown() then m:Hide() return end
+    self.chapterMenuTop = nil
+    self:ShowChapterMenu()
+end
+
+local function chapterRow(m)
+    local row = CreateFrame("Button", nil, m)
+    row:SetSize(MENU_WIDTH - 2 * PAD - 6, MENU_ROW)
+    row.bg = row:CreateTexture(nil, "BACKGROUND")
+    row.bg:SetAllPoints()
+    row.hl = row:CreateTexture(nil, "HIGHLIGHT")
+    row.hl:SetAllPoints()
+    row.hl:SetColorTexture(1, 1, 1, 0.08)
+    row.lv = row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    row.lv:SetPoint("RIGHT", -2, 0)
+    row.lv:SetJustifyH("RIGHT")
+    row.name = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    row.name:SetPoint("LEFT", 2, 0)
+    row.name:SetPoint("RIGHT", row.lv, "LEFT", -6, 0)
+    row.name:SetJustifyH("LEFT")
+    row.name:SetWordWrap(false)
+    row:SetScript("OnClick", function(r)
+        m:Hide()
+        if r.cid ~= FG:MainChapter().id then FG:SetChapter(r.cid) end
+    end)
+    return row
+end
+
+function FG:ShowChapterMenu()
+    local f = self.frame
+    if not f then return end
+    local m = self.chapterMenu
+    if not m then
+        m = CreateFrame("Frame", "StepwiseChapterMenu", UIParent, "BackdropTemplate")
+        self.chapterMenu = m
+        m:SetWidth(MENU_WIDTH)
+        m:SetFrameStrata("DIALOG")
+        m:SetClampedToScreen(true)
+        m:EnableMouse(true)
+        m:EnableMouseWheel(true)
+        m:SetScript("OnMouseWheel", function(_, delta)
+            FG.chapterMenuTop = (FG.chapterMenuTop or 1) - delta
+            FG:ShowChapterMenu()
+        end)
+        m.rows = {}
+        m.thumb = m:CreateTexture(nil, "ARTWORK")
+        m.thumb:SetWidth(3)
+        tinsert(UISpecialFrames, "StepwiseChapterMenu")
+    end
+    local t = T()
+    skinPanel(m)
+    local route = Data.route
+    local cur = self:MainChapter()
+    local n = math.min(CHAPTER_ROWS, #route)
+    -- the first time: the current chapter a few rows from the top
+    local top = self.chapterMenuTop or (cur.index - 3)
+    top = math.max(1, math.min(top, #route - n + 1))
+    self.chapterMenuTop = top
+    local y = -PAD
+    for i = 1, n do
+        local row = m.rows[i] or chapterRow(m)
+        m.rows[i] = row
+        local cid = route[top + i - 1]
+        local ch = Data.chapters[cid]
+        row.cid = cid
+        setFont(row.name, t.smallSize)
+        setFont(row.lv, t.smallSize)
+        row.name:SetText(self:ChapterTitle(ch))
+        row.lv:SetText(ch.levels or "")
+        local isCur = cid == cur.id
+        local before = ch.index < cur.index
+        color(row.name, "SetTextColor", isCur and t.title or (before and t.muted or t.text))
+        color(row.lv, "SetTextColor", isCur and t.title or t.muted)
+        color(row.bg, "SetColorTexture", t.current)
+        if isCur then row.bg:Show() else row.bg:Hide() end
+        row:ClearAllPoints()
+        row:SetPoint("TOPLEFT", m, "TOPLEFT", PAD, y)
+        row:Show()
+        y = y - MENU_ROW
+    end
+    for i = n + 1, #m.rows do m.rows[i]:Hide() end
+    m:SetHeight(-y + PAD)
+    -- where the list is in the route: a thin bar on the right, when it doesn't all fit
+    if #route > n then
+        local track = n * MENU_ROW
+        m.thumb:ClearAllPoints()
+        m.thumb:SetPoint("TOPRIGHT", m, "TOPRIGHT", -PAD + 4, -PAD - track * (top - 1) / #route)
+        m.thumb:SetHeight(math.max(8, track * n / #route))
+        color(m.thumb, "SetColorTexture", { t.muted[1], t.muted[2], t.muted[3], 0.6 })
+        m.thumb:Show()
+    else
+        m.thumb:Hide()
+    end
+    m:ClearAllPoints()
+    m:SetPoint("TOPLEFT", f.title, "BOTTOMLEFT", -PAD + 2, -6)
     m:Show()
 end
 

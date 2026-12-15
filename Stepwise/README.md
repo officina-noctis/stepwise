@@ -16,7 +16,7 @@ Click a step to set its waypoint; right-click it to mark it done or not done. Th
 
 ## Overview and talents
 
-The book button in the guide window opens the Overview, a window of its own in the middle of the screen. Its tabs, under the window, are your class (leveling talents, training, class quests, rotation and gear), your race (its racials), the guide (the general pages) and, on the right, Settings. Talents, training and the route read as a timeline: what you already have, your level, what comes next. At each level-up from 10 the chat tells you where the new talent point goes.
+The book button in the guide window opens the Overview, a window of its own in the middle of the screen. Its tabs, under the window, are your class (leveling talents, training, class quests, rotation and gear), your race (its racials), the guide (the general pages) and, on the right, Help and Settings. Help, also opened by the guide window's `?` button and `/sw help`, explains in the guide's language how the addon works: the clicks on a step, targeting, quest items and the windows. Talents, training and the route read as a timeline: what you already have, your level, what comes next. At each level-up from 10 the chat tells you where the new talent point goes.
 
 ## XP recap
 
@@ -25,7 +25,7 @@ in, the XP ready to turn in now, and the XP still to do. They count the quests t
 steps turn in, so they change with the chapter; a step checked by hand, or skipped by the start
 at your level, is not counted as to do. Hover the line for the recap panel, with the quests of
 each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
-under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options are the Settings tab of the Overview window, opened by the minimap button or `/sw`.
+under them gives the XP ready to turn in for quests of other chapters. Click the chapter's title for the list of your route's chapters with their levels, and jump to another one. The skull button opens the dungeon prep guides; the options are the Settings tab of the Overview window, opened by the minimap button or `/sw`. Hiding the guide and the compact mode are there too, and a right-click on the minimap button shows or hides the guide.
 
 ## Targeting NPCs and using quest items
 
@@ -48,11 +48,12 @@ without it the addon uses the game's own waypoint.
 | Command | What it does |
 | --- | --- |
 | `/sw` | Options: the Settings tab of the Overview window |
+| `/sw help` | How the guide works: the Help tab of the Overview window |
 | `/sw show` | Show or hide the guide window (`/sw hide` only hides it) |
 | `/sw style classic \| modern` | Look of the addon (`/sw style` alone switches) |
 | `/sw size small \| medium \| large` | Size of the guide window |
 | `/sw minimap` | Show or hide the minimap button |
-| `/sw next \| prev`, `/sw goto <chapter>` | Change chapter |
+| `/sw next \| prev`, `/sw goto <chapter>` | Change chapter (or click the chapter's title) |
 | `/sw lang en \| it \| de \| fr \| auto` | Language of the guide (auto: the game client's) |
 | `/sw font 90 \| 100 \| 115 \| 130` | Text size of the guide windows |
 | `/sw overview [page]` | Overview: talents, training, gear, racials, tips (the book button) |
