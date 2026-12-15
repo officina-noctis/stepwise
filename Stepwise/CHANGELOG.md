@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/officina-noctis/stepwise/compare/v1.5.0...v1.6.0) (2026-12-15)
+
+
+### Features
+
+* chapter list on the title, Help tab, simpler header ([#95](https://github.com/officina-noctis/stepwise/issues/95)) ([c227d2c](https://github.com/officina-noctis/stepwise/commit/c227d2c2348f5ec4af36fbe855378d150a39499b))
+
 ## [1.5.0](https://github.com/officina-noctis/stepwise/compare/v1.4.4...v1.5.0) (2026-12-15)
 
 
