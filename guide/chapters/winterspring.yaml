@@ -599,10 +599,10 @@ sections:
   - id: ws094
     k: G
     class: [druid]
-    en: ride up the ramp behind Torwa and east to Gadgetzan @(51.0,29.3|Tanaris)
-    it: sali la rampa dietro Torwa e vai a est fino a Gadgetzan @(51.0,29.3|Tanaris)
-    de: 'reite die Rampe hinter Torwa hinauf und östlich nach Gadgetzan @(51.0,29.3|Tanaris)'
-    fr: 'monte la rampe derrière Torwa et va vers l''est jusqu''à Gadgetzan @(51.0,29.3|Tanaris)'
+    en: 'go to Gadgetzan: from Torwa ride up the ramp behind him and east, from Marshal''s Refuge fly @(51.0,29.3|Tanaris)'
+    it: 'vai a Gadgetzan: da Torwa sali la rampa dietro di lui e vai a est, da Marshal''s Refuge vola @(51.0,29.3|Tanaris)'
+    de: 'geh nach Gadgetzan: von Torwa reite die Rampe hinter ihm hinauf und nach Osten, vom Marshal''s Refuge flieg @(51.0,29.3|Tanaris)'
+    fr: 'va à Gadgetzan : depuis Torwa, monte la rampe derrière lui et va vers l''est ; depuis Marshal''s Refuge, vole @(51.0,29.3|Tanaris)'
   - id: ws079
     k: G
     class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
@@ -629,10 +629,10 @@ sections:
     fr: '**Super Sticky** à Tran''rek @(51.6,26.8|Tanaris)'
   - id: ws082
     k: G
-    en: 'fly from Gadgetzan to Ratchet @(51.0,29.3|Tanaris)'
-    it: 'vola da Gadgetzan a Ratchet @(51.0,29.3|Tanaris)'
-    de: 'flieg von Gadgetzan nach Ratchet @(51.0,29.3|Tanaris)'
-    fr: 'vole de Gadgetzan jusqu''à Ratchet @(51.0,29.3|Tanaris)'
+    en: 'fly from Gadgetzan to Ratchet @(51.0,29.3|Tanaris); still at Marshal''s Refuge with nothing for Gadgetzan, fly to Ratchet from there'
+    it: 'vola da Gadgetzan a Ratchet @(51.0,29.3|Tanaris); se sei ancora a Marshal''s Refuge e non hai niente per Gadgetzan, vola a Ratchet da lì'
+    de: 'flieg von Gadgetzan nach Ratchet @(51.0,29.3|Tanaris); bist du noch am Marshal''s Refuge und hast nichts für Gadgetzan, flieg von dort nach Ratchet'
+    fr: 'vole de Gadgetzan jusqu''à Ratchet @(51.0,29.3|Tanaris) ; si tu es encore à Marshal''s Refuge sans rien pour Gadgetzan, vole jusqu''à Ratchet depuis là'
   - id: ws083
     k: T
     en: '**Volcanic Activity** to Liv Rizzlefix @(62.5,38.7|The Barrens)'
