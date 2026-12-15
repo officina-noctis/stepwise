@@ -24,7 +24,7 @@ local LV_W = 50                  -- the timeline's level column
 local MARK_W = 16                -- its marker column
 local ROUND = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"
 
-FG.OVERVIEW_TABS = { "class", "race", "guide", "settings" }
+FG.OVERVIEW_TABS = { "class", "race", "guide", "help", "settings" }
 
 -- timeline colours of each style: done, now, still to come, a respec
 local TIMELINE = {
@@ -54,6 +54,7 @@ local function tabName(id)
     if id == "class" then return (UnitClass("player")) or "Class" end
     if id == "race" then return (UnitRace("player")) or "Race" end
     if id == "guide" then return "Guide" end
+    if id == "help" then return "Help" end
     return "Settings"
 end
 
@@ -61,11 +62,14 @@ end
 -- Opening and closing
 -- ---------------------------------------------------------------------------
 
--- The window is open; pagesOnly: on one of the Overview's tabs, not Settings.
+-- The window is open; pagesOnly: on one of the Overview's tabs, not Help or Settings.
 function FG:OverviewShown(pagesOnly)
     local w = self.ovWindow
     if not (w and w:IsShown()) then return false end
-    if pagesOnly then return (self.CDB.ovTab or "class") ~= "settings" end
+    if pagesOnly then
+        local tab = self.CDB.ovTab or "class"
+        return tab ~= "settings" and tab ~= "help"
+    end
     return true
 end
 
@@ -108,6 +112,12 @@ function FG:ToggleOverview(page)
     end
     if self:OverviewShown(true) then return self:HideOverview() end
     self:ShowOverview("class")
+end
+
+-- /sw help, the guide window's "?": the Help tab; again to close.
+function FG:ToggleHelp()
+    if self:OverviewShown() and self.CDB.ovTab == "help" then return self:HideOverview() end
+    self:ShowOverview("help")
 end
 
 -- /sw, the minimap button: the Settings tab; again to close.
@@ -294,7 +304,7 @@ function FG:CreateOverviewWindow()
     return w
 end
 
--- The tabs under the window: the Overview's on the left, Settings on the right.
+-- The tabs under the window: the Overview's on the left, Help and Settings on the right.
 function FG:LayoutOverviewTabs(tab)
     local w = self.ovWindow
     local x = 14
@@ -309,6 +319,9 @@ function FG:LayoutOverviewTabs(tab)
             b:Hide()
         elseif id == "settings" then
             b:SetPoint("TOPRIGHT", w, "BOTTOMRIGHT", -14, 4)
+            b:Show()
+        elseif id == "help" then
+            b:SetPoint("TOPRIGHT", w.tabs.settings, "TOPLEFT", -4, 0)
             b:Show()
         else
             b:SetPoint("TOPLEFT", w, "BOTTOMLEFT", x, 4)
@@ -487,7 +500,7 @@ function FG:RenderOverviewWindow()
     if pages and #pages == 0 then
         -- a tab with nothing for this character: the first one that has pages
         for _, id in ipairs(FG.OVERVIEW_TABS) do
-            if id ~= "settings" and #self:OverviewTabPages(id) > 0 then tab = id break end
+            if id ~= "settings" and id ~= "help" and #self:OverviewTabPages(id) > 0 then tab = id break end
         end
         self.CDB.ovTab = tab
         pages = self:OverviewTabPages(tab)

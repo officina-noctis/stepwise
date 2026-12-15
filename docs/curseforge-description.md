@@ -24,6 +24,7 @@ Stepwise puts a complete 1-60 route for WoW: Forever right inside your game. Rea
 | Command | What it does |
 | --- | --- |
 | `/sw` | Options |
+| `/sw help` | How the guide works |
 | `/sw show` | Show or hide the guide window |
 | `/sw style classic` or `modern` | Look of the addon |
 | `/sw size small`, `medium` or `large` | Size of the guide window |

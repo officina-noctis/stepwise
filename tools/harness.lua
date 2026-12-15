@@ -1502,7 +1502,11 @@ do
     check(FG:StartPrep("dg-deadmines"), "prep opened")
     check(FG:InPrep() and FG:Chapter().id == "dg-deadmines" and FG:MainChapter().id == "westfall", "showing the prep, the route stays at Westfall I")
     check(FG:CurrentStep() == sa, "current step is the prep's first: xdm001")
-    check(StepwiseFrame.back:IsShown() and not StepwiseFrame.prevBtn:IsShown(), "window: Back to route line, no chapter arrows")
+    check(StepwiseFrame.back:IsShown(), "window: Back to route line")
+    StepwiseFrame.titleBtn:GetScript("OnClick")(StepwiseFrame.titleBtn)
+    check(StepwisePrepMenu:IsShown() and not (StepwiseChapterMenu and StepwiseChapterMenu:IsShown()),
+        "in a prep the title opens the list of preps")
+    StepwisePrepMenu:Hide()
     -- taking the quest checks the prep step and the route's Accept of the same quest
     accept(2040, "Underground Assault")
     check(FG:IsDone(sa), "xdm001 done")
@@ -1524,7 +1528,30 @@ do
     local prepAt = FG:CurrentStep().id
     check(FG:EndPrep("left"), "Back to route")
     check(not FG:InPrep() and FG:Chapter().id == "westfall", "the guide shows the route again")
-    check(not StepwiseFrame.back:IsShown() and StepwiseFrame.prevBtn:IsShown(), "window: route again")
+    check(not StepwiseFrame.back:IsShown(), "window: route again")
+    -- on the route the title opens the chapters, with their levels; a click goes there
+    StepwiseFrame.titleBtn:GetScript("OnClick")(StepwiseFrame.titleBtn)
+    local cm = StepwiseChapterMenu
+    check(cm and cm:IsShown(), "the title opens the list of chapters")
+    local curRow, nextRow
+    for _, r in ipairs(cm.rows) do
+        if r:IsShown() and r.cid == "westfall" then curRow = r end
+        if r:IsShown() and r.cid == D.route[D.chapters.westfall.index + 1] then nextRow = r end
+    end
+    check(curRow and curRow.bg:IsShown() and curRow.lv:GetText() == D.chapters.westfall.levels, "Westfall I marked, with its levels")
+    local shownRows = 0
+    for _, r in ipairs(cm.rows) do if r:IsShown() then shownRows = shownRows + 1 end end
+    check(shownRows == math.min(18, #D.route), "the list shows " .. shownRows .. " chapters at once")
+    cm:GetScript("OnMouseWheel")(cm, -1)
+    check(FG.chapterMenuTop > 1 or #D.route <= 18, "the mouse wheel scrolls the list")
+    cm:GetScript("OnMouseWheel")(cm, 1)
+    for _, r in ipairs(cm.rows) do if r:IsShown() and r.cid == D.route[D.chapters.westfall.index + 1] then nextRow = r end end
+    nextRow:GetScript("OnClick")(nextRow)
+    check(not cm:IsShown() and FG:MainChapter().id == nextRow.cid, "a click goes to " .. nextRow.cid)
+    FG:SetChapter("westfall")
+    StepwiseFrame.titleBtn:GetScript("OnClick")(StepwiseFrame.titleBtn)
+    StepwiseFrame.titleBtn:GetScript("OnClick")(StepwiseFrame.titleBtn)
+    check(not cm:IsShown(), "a second click closes it")
     check(not FG.CDB.prepDone["dg-deadmines"], "left, not done")
     FG:StartPrep("dg-deadmines")
     check(FG:CurrentStep().id == prepAt, "opened again: carries on at " .. prepAt)
@@ -2346,6 +2373,19 @@ do
     check(ow:IsShown() and FG.CDB.ovTab == "class" and not StepwiseOptions:IsShown(), "the book button from Settings: the class tab")
     FG:ToggleOverview()
     check(not ow:IsShown(), "/fg overview again closes it")
+    -- the "?" of the guide window: the Help tab, beside Settings, in the guide's language
+    FG.frame.helpBtn:GetScript("OnClick")(FG.frame.helpBtn)
+    local helpPages = FG:OverviewTabPages("help")
+    check(ow:IsShown() and FG.CDB.ovTab == "help" and #helpPages == 4 and FG.CDB.ovPage == helpPages[1].id
+        and not FG.frame.ovBtn.active and ow.tabs.help:IsShown(), "the ? opens the Help tab on its first page, not the book")
+    local want = ({ en = "Left-click", it = "Clic sinistro", de = "Linksklick", fr = "Clic gauche" })[FG:Lang()]
+    check(ow.text:GetText():find(want, 1, true), "the help speaks the guide's language (" .. FG:Lang() .. ")")
+    for _, pg in ipairs(FG:OverviewTabPages("guide")) do check(pg.group == "guide", "no help page in the Guide tab") end
+    SlashCmdList.STEPWISE("help")
+    check(not ow:IsShown(), "/sw help again closes it")
+    SlashCmdList.STEPWISE("help")
+    check(ow:IsShown() and FG.CDB.ovTab == "help", "/sw help opens it")
+    FG:HideOverview()
     -- talent point in chat
     printed = {}
     level = 13

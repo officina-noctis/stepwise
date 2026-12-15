@@ -1704,3 +1704,112 @@ classes:
         it: '**Equipaggiamento**: prima un''arma a due mani lenta, poi Strength e Stamina. Impara dal weapon master le skill a due mani che ti mancano.'
         de: '**Ausrüstung**: Zuerst eine langsame Zweihandwaffe, dann Stärke und Ausdauer. Lern die Zweihandfertigkeiten, die dir fehlen, beim Waffenmeister.'
         fr: '**Équipement** : une arme à deux mains lente d''abord, puis Force et Endurance. Apprends les compétences à deux mains qui te manquent chez le maître d''armes.'
+help:
+- title: {en: Steps, it: Gli step, de: Schritte, fr: Les étapes}
+  blocks:
+  - list:
+    - en: '**Left-click** a step: the arrow points to it, and if the step is about someone you target them. The quest giver on an Accept step, the NPC who takes the quest on a Turn in step, the nearest mob you still need on a Do step.'
+      it: '**Clic sinistro** su uno step: la freccia punta lì e, se lo step riguarda qualcuno, lo prendi come bersaglio. Chi dà la quest su uno step Accept, l''NPC che la riceve su uno step Turn in, il mob più vicino che ti serve ancora su uno step Do.'
+      de: '**Linksklick** auf einen Schritt: Der Pfeil zeigt dorthin, und wenn es im Schritt um jemanden geht, nimmst du ihn ins Ziel. Den Questgeber bei einem Accept-Schritt, den NPC, der die Quest annimmt, bei einem Turn-in-Schritt, den nächsten Mob, den du noch brauchst, bei einem Do-Schritt.'
+      fr: '**Clic gauche** sur une étape : la flèche pointe dessus et, si l''étape concerne quelqu''un, tu le prends pour cible. Le donneur de quête sur une étape Accept, le PNJ qui reçoit la quête sur une étape Turn in, le mob le plus proche dont tu as encore besoin sur une étape Do.'
+    - en: '**Right-click** a step: mark it done, or not done again. A done step is greyed out. Most steps check themselves off when you accept, complete or turn in their quests.'
+      it: '**Clic destro** su uno step: lo segni come fatto, o di nuovo da fare. Uno step fatto è in grigio. Quasi tutti gli step si spuntano da soli quando accetti, completi o consegni le loro quest.'
+      de: '**Rechtsklick** auf einen Schritt: Du markierst ihn als erledigt oder wieder als offen. Ein erledigter Schritt ist ausgegraut. Die meisten Schritte haken sich selbst ab, wenn du ihre Quests annimmst, abschließt oder abgibst.'
+      fr: '**Clic droit** sur une étape : tu la marques comme faite, ou de nouveau à faire. Une étape faite est grisée. La plupart des étapes se cochent seules quand tu acceptes, termines ou rends leurs quêtes.'
+    - en: '**Hover** a step for its whole text and its notes. A small dot on the step''s icon means it has notes. Hold **Shift** for the details: quest IDs and coordinates.'
+      it: '**Passa il mouse** su uno step per leggere tutto il testo e le note. Un pallino sull''icona dello step vuol dire che ha delle note. Tieni premuto **Shift** per i dettagli: ID delle quest e coordinate.'
+      de: '**Fahr mit der Maus** über einen Schritt, um den ganzen Text und die Notizen zu sehen. Ein kleiner Punkt auf dem Symbol des Schritts heißt, dass er Notizen hat. Halte **Shift** gedrückt für die Details: Quest-IDs und Koordinaten.'
+      fr: '**Survole** une étape pour lire tout son texte et ses notes. Un petit point sur l''icône de l''étape veut dire qu''elle a des notes. Maintiens **Maj** pour les détails : les ID de quête et les coordonnées.'
+    - en: '**Mouse wheel** over the list: scroll back or ahead.'
+      it: '**Rotellina** sulla lista: scorri indietro o avanti.'
+      de: '**Mausrad** über der Liste: zurück- oder vorblättern.'
+      fr: '**Molette** sur la liste : fais défiler en arrière ou en avant.'
+  - heading: {en: The step's icon, it: L'icona dello step, de: Das Symbol des Schritts, fr: L'icône de l'étape}
+  - list:
+    - en: 'Yellow **!**: accept a quest'
+      it: '**!** giallo: accetta una quest'
+      de: 'Gelbes **!**: eine Quest annehmen'
+      fr: '**!** jaune : accepter une quête'
+    - en: 'Yellow **?**: turn in a quest'
+      it: '**?** giallo: consegna una quest'
+      de: 'Gelbes **?**: eine Quest abgeben'
+      fr: '**?** jaune : rendre une quête'
+    - en: '**Sword**: do what a quest asks'
+      it: '**Spada**: fai quello che chiede una quest'
+      de: '**Schwert**: tun, was eine Quest verlangt'
+      fr: '**Épée** : faire ce que demande une quête'
+    - en: '**Running figure**: go somewhere'
+      it: '**Figura che corre**: vai in un posto'
+      de: '**Laufende Figur**: irgendwohin gehen'
+      fr: '**Silhouette qui court** : aller quelque part'
+    - en: '**Rune**: hearth'
+      it: '**Runa**: usa la hearthstone'
+      de: '**Rune**: den Ruhestein benutzen'
+      fr: '**Rune** : utiliser la pierre de foyer'
+    - en: '**Book**: train'
+      it: '**Libro**: vai dal trainer'
+      de: '**Buch**: zum Lehrer'
+      fr: '**Livre** : aller chez le maître'
+    - en: '**Red cross**: a quest to skip or abandon'
+      it: '**Croce rossa**: una quest da saltare o abbandonare'
+      de: '**Rotes Kreuz**: eine Quest zum Überspringen oder Abbrechen'
+      fr: '**Croix rouge** : une quête à ignorer ou abandonner'
+- title: {en: Targeting and quest items, it: Bersagli e oggetti di quest, de: Ziele und Questgegenstände, fr: Cibles et objets de quête}
+  blocks:
+  - list:
+    - en: '**The click clears your target first**, then looks for the step''s names in order. If nobody is in range, you end up with no target: the waypoint is set all the same.'
+      it: '**Il click toglie prima il tuo bersaglio**, poi cerca i nomi dello step in ordine. Se non c''è nessuno a portata, resti senza bersaglio: il waypoint viene impostato lo stesso.'
+      de: '**Der Klick löscht zuerst dein Ziel**, dann sucht er die Namen des Schritts der Reihe nach. Ist niemand in Reichweite, hast du kein Ziel: Der Wegpunkt wird trotzdem gesetzt.'
+      fr: '**Le clic efface d''abord ta cible**, puis cherche les noms de l''étape dans l''ordre. Si personne n''est à portée, tu restes sans cible : le point de passage est placé quand même.'
+    - en: '**Names**: English, German and French game clients know them from the start. In other languages the addon learns a name the first time you hover or target that NPC.'
+      it: '**Nomi**: i client del gioco in inglese, tedesco e francese li conoscono da subito. Nelle altre lingue l''addon impara un nome la prima volta che passi il mouse su quell''NPC o lo prendi come bersaglio.'
+      de: '**Namen**: Englische, deutsche und französische Spielclients kennen sie von Anfang an. In anderen Sprachen lernt das Addon einen Namen, wenn du zum ersten Mal mit der Maus über diesen NPC fährst oder ihn ins Ziel nimmst.'
+      fr: '**Noms** : les clients du jeu en anglais, allemand et français les connaissent dès le départ. Dans les autres langues, l''addon apprend un nom la première fois que tu survoles ce PNJ ou que tu le prends pour cible.'
+    - en: '**Quest items**: a Do step whose quest item has a "Use:" effect shows it on the right while it''s in your bags. Click it to use it; its cooldown shows on it.'
+      it: '**Oggetti di quest**: uno step Do il cui oggetto di quest ha un effetto "Use:" lo mostra a destra finché è nelle tue borse. Cliccalo per usarlo; il tempo di ricarica si vede sopra.'
+      de: '**Questgegenstände**: Ein Do-Schritt, dessen Questgegenstand einen "Use:"-Effekt hat, zeigt ihn rechts, solange er in deinen Taschen ist. Klick ihn an, um ihn zu benutzen; seine Abklingzeit siehst du darauf.'
+      fr: '**Objets de quête** : une étape Do dont l''objet de quête a un effet "Use:" l''affiche à droite tant qu''il est dans tes sacs. Clique dessus pour l''utiliser ; son temps de recharge s''affiche dessus.'
+    - en: '**In combat** the game doesn''t let an addon move these buttons, so the list holds still during a fight. Done steps grey out at once, and the list moves on when the fight is over. An item whose button has moved fades until then.'
+      it: '**In combattimento** il gioco non lascia spostare questi pulsanti a un addon, quindi durante uno scontro la lista resta ferma. Gli step fatti diventano grigi subito, e la lista va avanti quando lo scontro finisce. Un oggetto il cui pulsante si è spostato resta sbiadito fino ad allora.'
+      de: '**Im Kampf** lässt das Spiel ein Addon diese Schaltflächen nicht verschieben, deshalb bleibt die Liste während eines Kampfs stehen. Erledigte Schritte werden sofort grau, und die Liste geht weiter, wenn der Kampf vorbei ist. Ein Gegenstand, dessen Schaltfläche sich verschoben hat, bleibt bis dahin blass.'
+      fr: '**En combat**, le jeu ne laisse pas un addon déplacer ces boutons, donc la liste reste immobile pendant un combat. Les étapes faites deviennent grises tout de suite, et la liste avance à la fin du combat. Un objet dont le bouton s''est déplacé reste pâle jusque-là.'
+- title: {en: The guide window, it: La finestra della guida, de: Das Guide-Fenster, fr: La fenêtre du guide}
+  blocks:
+  - list:
+    - en: '**The chapter''s title**: click it for your route''s chapters with their levels, and jump to another one. In a dungeon prep it lists the preps.'
+      it: '**Il titolo del capitolo**: cliccalo per vedere i capitoli del tuo percorso con i loro livelli, e passare a un altro. In una prep di dungeon mostra le prep.'
+      de: '**Der Titel des Kapitels**: Klick ihn an für die Kapitel deiner Route mit ihren Leveln, und spring zu einem anderen. In einer Dungeon-Vorbereitung zeigt er die Vorbereitungen.'
+      fr: '**Le titre du chapitre** : clique dessus pour voir les chapitres de ta route avec leurs niveaux, et passer à un autre. Dans une préparation de donjon, il liste les préparations.'
+    - en: '**Book**: the Overview, with talents, training, gear and tips for your character. **Skull**: the dungeon prep guides, a detour that brings you back to the route. **?**: this help.'
+      it: '**Libro**: l''Overview, con talenti, training, equipaggiamento e consigli per il tuo personaggio. **Teschio**: le guide di preparazione ai dungeon, una deviazione che poi ti riporta al percorso. **?**: questo aiuto.'
+      de: '**Buch**: die Übersicht mit Talenten, Training, Ausrüstung und Tipps für deinen Charakter. **Schädel**: die Dungeon-Vorbereitungen, ein Umweg, der dich danach zur Route zurückbringt. **?**: diese Hilfe.'
+      fr: '**Livre** : la vue d''ensemble, avec talents, entraînement, équipement et conseils pour ton personnage. **Crâne** : les guides de préparation de donjon, un détour qui te ramène ensuite à la route. **?** : cette aide.'
+    - en: '**Red line**: something in your quest log to fix; click it for the details. **Green line**: the chapter''s XP recap, with what you turned in, what''s ready to turn in and what''s still to do; hover it for the details.'
+      it: '**Riga rossa**: c''è qualcosa da sistemare nel log delle quest; cliccala per i dettagli. **Riga verde**: il riepilogo XP del capitolo, con quello che hai consegnato, quello pronto da consegnare e quello ancora da fare; passaci sopra col mouse per i dettagli.'
+      de: '**Rote Zeile**: In deinem Questlog gibt es etwas zu korrigieren; klick sie an für die Details. **Grüne Zeile**: die XP-Übersicht des Kapitels, mit dem, was du abgegeben hast, was zur Abgabe bereit ist und was noch offen ist; fahr mit der Maus darüber für die Details.'
+      fr: '**Ligne rouge** : il y a quelque chose à corriger dans ton journal de quêtes ; clique dessus pour les détails. **Ligne verte** : le récapitulatif d''XP du chapitre, avec ce que tu as rendu, ce qui est prêt à rendre et ce qui reste à faire ; survole-la pour les détails.'
+    - en: '**Drag** the window to move it, and its bottom right corner to resize it. The Settings tab can lock it, make it compact (only the current step) or hide it.'
+      it: '**Trascina** la finestra per spostarla, e il suo angolo in basso a destra per ridimensionarla. Dalla scheda Settings puoi bloccarla, renderla compatta (solo lo step corrente) o nasconderla.'
+      de: '**Zieh** das Fenster, um es zu verschieben, und seine untere rechte Ecke, um die Größe zu ändern. Im Tab Settings kannst du es sperren, kompakt machen (nur der aktuelle Schritt) oder ausblenden.'
+      fr: '**Fais glisser** la fenêtre pour la déplacer, et son coin en bas à droite pour la redimensionner. L''onglet Settings permet de la verrouiller, de la rendre compacte (seulement l''étape en cours) ou de la masquer.'
+    - en: '**Minimap button**: left-click for the Settings, right-click to show or hide the guide.'
+      it: '**Pulsante della minimappa**: clic sinistro per i Settings, clic destro per mostrare o nascondere la guida.'
+      de: '**Minimap-Button**: Linksklick für die Settings, Rechtsklick, um den Guide ein- oder auszublenden.'
+      fr: '**Bouton de la minicarte** : clic gauche pour les Settings, clic droit pour afficher ou masquer le guide.'
+- title: {en: Commands, it: Comandi, de: Befehle, fr: Commandes}
+  blocks:
+  - table:
+      head: [{en: Command, it: Comando, de: Befehl, fr: Commande}, {en: What it does, it: Cosa fa, de: Was er macht, fr: Ce qu'elle fait}]
+      rows:
+      - [/sw, {en: The Settings, it: I Settings, de: Die Settings, fr: Les Settings}]
+      - [/sw help, {en: This help, it: Questo aiuto, de: Diese Hilfe, fr: Cette aide}]
+      - [/sw show, {en: Show or hide the guide window, it: Mostra o nascondi la finestra della guida, de: Guide-Fenster ein- oder ausblenden, fr: Afficher ou masquer la fenêtre du guide}]
+      - [/sw next · /sw prev, {en: Next or previous chapter, it: Capitolo successivo o precedente, de: Nächstes oder vorheriges Kapitel, fr: Chapitre suivant ou précédent}]
+      - [/sw overview, {en: The Overview, it: L'Overview, de: Die Übersicht, fr: La vue d'ensemble}]
+      - [/sw talent, {en: Where this level's talent point goes, it: Dove va il punto talento di questo livello, de: Wohin der Talentpunkt dieses Levels geht, fr: Où va le point de talent de ce niveau}]
+      - [/sw prep, {en: The dungeon prep guides, it: Le guide di preparazione ai dungeon, de: Die Dungeon-Vorbereitungen, fr: Les guides de préparation de donjon}]
+      - [/sw check, {en: Your quest log against the route, it: Il log delle quest confrontato col percorso, de: Dein Questlog im Vergleich zur Route, fr: Ton journal de quêtes comparé à la route}]
+      - [/sw route, {en: The route you follow, it: Il percorso che segui, de: Die Route, der du folgst, fr: La route que tu suis}]
+      - [/sw style · /sw size · /sw font, {en: 'Look, window size and text size', it: 'Aspetto, dimensione della finestra e del testo', de: 'Aussehen, Fenster- und Textgröße', fr: 'Apparence, taille de la fenêtre et du texte'}]
+      - [/sw lang, {en: Language of the guide, it: Lingua della guida, de: Sprache des Guides, fr: Langue du guide}]
+      - [/sw reset confirm, {en: 'Clear this character''s checks and start again at your level', it: 'Cancella le spunte di questo personaggio e riparti dal tuo livello', de: 'Die Haken dieses Charakters löschen und bei deinem Level neu anfangen', fr: 'Effacer les coches de ce personnage et repartir à ton niveau'}]

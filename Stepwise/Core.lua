@@ -2163,7 +2163,7 @@ function FG:OverviewPages()
                 if self:IsVisible(l) then lines[#lines + 1] = l end
             end
             if #lines > 0 then
-                local group = (p.f and p.f.class) and "class" or (p.id == "racials" and "race" or "guide")
+                local group = p.help and "help" or (p.f and p.f.class) and "class" or (p.id == "racials" and "race" or "guide")
                 pages[#pages + 1] = { id = p.id, title = p.title, lines = lines, group = group }
             end
         end
@@ -2495,11 +2495,12 @@ end
 
 local HELP = {
     "/sw  options (the Settings tab of the Overview window)",
+    "/sw help  how the guide works (the ? button)",
     "/sw show  show or hide the guide window",
     "/sw style classic | modern  look of the addon (no name: switch)",
     "/sw size small | medium | large  size of the guide window",
     "/sw minimap  show or hide the minimap button",
-    "/sw next | prev  change chapter",
+    "/sw next | prev  change chapter (or click the chapter's title)",
     "/sw goto <chapter>  e.g. /sw goto loch-modan",
     "/sw route  the route you follow (from your race) · /sw route <name> | auto  to change it",
     "/sw overview [page]  talents, training, gear and tips for your character (the book button)",
@@ -2558,6 +2559,8 @@ SlashCmdList.STEPWISE = function(msg)
     cmd = (cmd or ""):lower()
     if cmd == "" or cmd == "options" or cmd == "config" then
         if FG.ToggleOptions then FG:ToggleOptions() end
+    elseif cmd == "help" or cmd == "?" then
+        if FG.ToggleHelp then FG:ToggleHelp() end
     elseif cmd == "show" or cmd == "hide" then
         -- /sw show shows or hides the guide window; /sw hide only hides it
         local shown = FG.frame and FG.frame:IsShown()
