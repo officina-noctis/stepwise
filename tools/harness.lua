@@ -40,12 +40,26 @@ function CreateFrame(kind, name, parent, template)
     f.SetHeight = function(self, h) self._h = h end
     f.RegisterEvent = function(self, ev) local e = rawget(self, "_events") or {}; rawset(self, "_events", e); e[ev] = true end
     f.RegisterUnitEvent = f.RegisterEvent
+    f.SetAttribute = function(self, k, v) local a = rawget(self, "_attr") or {}; rawset(self, "_attr", a); a[k] = v end
+    f.GetAttribute = function(self, k) local a = rawget(self, "_attr") return a and a[k] end
+    f.GetCenter = function() return 100, 200 end
+    f.GetLeft = function() return 10 end
+    f.GetTop = function() return 300 end
+    f.GetEffectiveScale = function() return 1 end
     frames[#frames + 1] = f
     if name then _G[name] = f end
     return f
 end
 UIParent = newObj()
+UIParent.GetEffectiveScale = function() return 1 end
+local inCombat = false
+function InCombatLockdown() return inCombat end
 GameTooltip = newObj()
+local tipLines = {}
+GameTooltip.SetOwner = function() wipe(tipLines) end
+GameTooltip.AddLine = function(_, t) tipLines[#tipLines + 1] = tostring(t) end
+GameTooltip.AddDoubleLine = function(_, a, b) tipLines[#tipLines + 1] = tostring(a) .. " | " .. tostring(b) end
+local function tipText() return table.concat(tipLines, "\n") end
 GameFontNormalSmall, GameFontHighlightSmall, ChatFontNormal = {}, {}, {}
 UISpecialFrames = {}
 local uiErrors = {}
@@ -145,7 +159,7 @@ local function flush() while #timers > 0 do local t = timers; timers = {}; for _
 
 -- ---- load addon ---------------------------------------------------------------
 local ns = {}
-for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua", "Overview.lua" }) do
+for _, file in ipairs({ "Data.lua", "Core.lua", "Check.lua", "Verify.lua", "UI.lua", "Overview.lua", "Target.lua" }) do
     local chunk = assert(loadfile(dir .. "/" .. file))
     chunk("Stepwise", ns)
 end
@@ -421,7 +435,7 @@ do
     realprint("ALL OK hearth-arrival")
 end
 
--- notes: no N rows any more; an "i" on the step opens the note window
+-- notes: no N rows any more; the step's tooltip shows them, a dot on its icon says it has some
 do
     local hasN = false
     for _, cid in ipairs(ns.Data.route) do
@@ -431,13 +445,35 @@ do
     local st = FG.stepById["lm040"]
     check(st.notes and st.notes.en[1]:find("Geomancers"), "lm040 carries its note")
     FG:SetChapter("loch-modan")
-    FG:ToggleNote(st)
-    check(StepwiseNote:IsShown() and StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true),
-        "note window shows the note (in the guide's language)")
-    FG:ToggleNote(st)
-    check(not StepwiseNote:IsShown(), "second click closes it")
-    FG:ShowNote(st)
-    check(StepwiseNote.body:GetText():find(FG:StepNotes(st)[1]:sub(1, 20), 1, true), "ShowNote opens it again")
+    for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    FG:Refresh()
+    if not FG.frame:IsShown() then FG:ToggleUI() end
+    FG:RenderUI()
+    FG.scroll = -4                      -- lm040 is a few steps above the current one
+    FG:RenderUI()
+    local row, plain
+    for _, r in ipairs(FG.frame.rows) do
+        if r:IsShown() and FG:StepNotes(r.step) and not row then row = r end
+        if r:IsShown() and not FG:StepNotes(r.step) then plain = r end
+    end
+    check(row and row.dot:IsShown() and row.dotRing:IsShown(), "a step with notes: a dot on its icon")
+    st = row.step
+    check(plain and not plain.dot:IsShown(), "a step without notes: no dot")
+    check(rawget(row, "note") == nil and row.clickW == row.textX + row.textW, "no i button: the text keeps the whole row")
+    FG.RowOnEnter(row)
+    local tip = tipText()
+    check(tip:find(FG:StepNotes(st)[1]:sub(1, 20), 1, true), "the tooltip shows the note (in the guide's language)")
+    check(not tip:find(st.id, 1, true) and not tip:find("/way", 1, true) and tip:find("Shift: details", 1, true),
+        "the tooltip: no IDs or /way without Shift")
+    IsShiftKeyDown = function() return true end
+    FG.modifierWatch:GetScript("OnEvent")(FG.modifierWatch, "MODIFIER_STATE_CHANGED")
+    tip = tipText()
+    check(tip:find(st.id, 1, true) and not tip:find("Shift: details", 1, true), "Shift held: the details too")
+    IsShiftKeyDown = nil
+    FG.RowOnLeave()
+    check(FG.hoverRow == nil, "leaving the step forgets it")
+    wipe(FG.CDB.done)
+    FG.scroll = 0
     realprint("ALL OK notes")
 end
 
@@ -947,6 +983,128 @@ do
     C_QuestLog.GetQuestObjectives = nil
     wipe(qlog) wipe(qorder)
     realprint("ALL OK written spots")
+end
+
+-- Target button: the mobs a Do step still needs, in the client's language; in combat it waits
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local gk = "rr014:redridge-goulash"
+    local gq = ns.Data.quests[gk]
+    local gs = FG.stepById["rr025"]           -- snouts and spider meat; the condors are rr034
+    FG:SetChapter(gs.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[gs.chapter].steps) do if s2.index < gs.index then FG.CDB.done[s2.id] = true end end
+    local L = ({ deDE = "de", frFR = "fr" })[LOCALE]
+    local function nm(id) return (L and ns.Data.npcNames[L][id]) or ns.Data.npcNames.en[id] end
+    local BOAR, CONDOR, SPIDER = nm(547), nm(428), nm(442)
+    check(FG:StepTargets(gs) == nil, "quest not in the log: no targets")
+    qlog[gq.id] = { title = gq.title, complete = false }; qorder[#qorder + 1] = gq.id
+    local have = { 0, 0, 0 }
+    C_QuestLog.GetQuestObjectives = function(qid)
+        if qid ~= gq.id then return nil end
+        local out = {}
+        for i = 1, 3 do out[i] = { text = "x: " .. have[i] .. "/5", type = "item", numFulfilled = have[i], numRequired = 5, finished = have[i] >= 5 } end
+        return out
+    end
+    FG:Refresh()
+    check(FG:CurrentStep() == gs, "current step is rr025")
+    local function has(list, name) for _, n in ipairs(list or {}) do if n == name then return true end end return false end
+    local names = FG:StepTargets(gs)
+    check(names and names[1] == BOAR and has(names, SPIDER) and not has(names, CONDOR),
+        "rr025 targets the boars first, then the spiders, not the condors (" .. LOCALE .. ": " .. tostring(BOAR) .. ")")
+    local row
+    for _, r in ipairs(FG.frame.rows) do if r.step == gs and r:IsShown() then row = r end end
+    check(row and type(row.tgtNames) == "table", "the row of rr025 has mobs to target")
+    -- other rows: targets only on a Do step of a quest in the log (the condors, rr034, if it is shown)
+    local stray = {}
+    for _, r in ipairs(FG.frame.rows) do
+        if r:IsShown() and r.step ~= gs and type(r.tgtNames) == "table" and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
+            stray[#stray + 1] = r.step.id
+        end
+        if r:IsShown() and r.step == FG.stepById["rr034"] then
+            check(type(r.tgtNames) == "table" and r.tgtNames[1] == CONDOR, "rr034 shown: its row targets the condors")
+        end
+    end
+    check(#stray == 0, "no targets on the other steps shown " .. table.concat(stray, ","))
+    check(rawget(row, "tgt") == nil, "no target mark: the row itself is the button")
+    local b = StepwiseTarget1
+    local macro = b and b:GetAttribute("macrotext1") or ""
+    check(b and b:IsShown() and b:GetAttribute("type1") == "macro" and macro:find("/targetexact " .. BOAR, 1, true)
+        and macro:find("/targetexact [noexists][dead] " .. SPIDER, 1, true) and macro:find("^/cleartarget\n"),
+        "a secure button over the row: its macro targets the boars, then the spiders")
+    check(b.row == row and type(row.clickW) == "number" and row.clickW > row.textX, "the button covers the row up to the marks")
+    -- its clicks are the row's: left, the waypoint too; right, done or not done; the press alone does nothing
+    local realWay, wayStep = FG.SetWaypoint, nil
+    FG.SetWaypoint = function(_, st) wayStep = st end
+    b:GetScript("PostClick")(b, "LeftButton", true)
+    check(wayStep == nil, "a press alone: nothing yet")
+    b:GetScript("PostClick")(b, "LeftButton", false)
+    check(wayStep == gs, "left click on the row: the waypoint of rr025")
+    FG.SetWaypoint = realWay
+    b:GetScript("PostClick")(b, "RightButton", false)
+    check(FG:IsDone(gs), "right click on the row: rr025 done")
+    check(not (b:IsShown() and b.step == gs), "rr025 done: no more targets, the button leaves its row")
+    local doneRow
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step == gs then doneRow = r end end
+    check(doneRow and doneRow.isDone, "rr025 still shown, greyed out")
+    doneRow:GetScript("OnClick")(doneRow, "RightButton")
+    local back = false
+    for _, pb in ipairs(FG.targetPool) do if pb:IsShown() and pb.step == gs then back = true end end
+    check(not FG:IsDone(gs) and back, "right click on the row itself: rr025 to do, a button is back over it")
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step == gs then row = r end end
+    have[1] = 5
+    fire("QUEST_LOG_UPDATE")
+    check(not has(FG:StepTargets(gs), BOAR) and not b:GetAttribute("macrotext1"):find(BOAR, 1, true), "snouts done: the boars leave the macro")
+    -- in combat the buttons can't change: they wait for the fight to end
+    inCombat = true
+    local before = b:GetAttribute("macrotext1")
+    have[1] = 0
+    fire("QUEST_LOG_UPDATE")
+    check(b:GetAttribute("macrotext1") == before and FG.targetsDirty, "in combat: the macro waits")
+    inCombat = false
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "PLAYER_REGEN_ENABLED")
+    check(b:GetAttribute("macrotext1"):find(BOAR, 1, true) and not FG.targetsDirty, "after the fight: the macro is updated")
+    -- a name learned from the mob in game wins (another client language, or a name the server changed)
+    local realGUID, realName = UnitGUID, UnitName
+    UnitGUID = function(u) if u == "mouseover" then return "Creature-0-1-2-3-547-0" end end
+    UnitName = function(u) if u == "mouseover" then return "Cinghiale Zannagrossa" end return realName(u) end
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "UPDATE_MOUSEOVER_UNIT")
+    UnitGUID, UnitName = realGUID, realName
+    check(FG:StepTargets(gs)[1] == "Cinghiale Zannagrossa" and b:GetAttribute("macrotext1"):find("Cinghiale Zannagrossa", 1, true),
+        "a name learned on mouseover goes in the macro")
+    StepwiseDB.npcNames = nil
+    FG:RenderUI()
+    -- in combat the rows hold still, so each button stays over its step
+    local function rowSteps()
+        local t = {}
+        for _, r in ipairs(FG.frame.rows) do if r:IsShown() then t[#t + 1] = r.step.id end end
+        return table.concat(t, ",")
+    end
+    local beforeRows = rowSteps()
+    inCombat = true
+    have = { 5, 0, 5 }
+    fire("QUEST_LOG_UPDATE")
+    check(FG:IsDone(gs) and FG:TargetsLocked() and rowSteps() == beforeRows, "in combat, rr025 done: the rows hold still")
+    check(row.step == gs and row.isDone == true, "in combat: rr025 still greys out")
+    FG.frame:GetScript("OnMouseWheel")(FG.frame, -1)
+    check(rowSteps() == beforeRows and (FG.scroll or 0) == 0, "in combat: the mouse wheel waits too")
+    inCombat = false
+    FG.targetEvents:GetScript("OnEvent")(FG.targetEvents, "PLAYER_REGEN_ENABLED")
+    check(rowSteps() ~= beforeRows and not FG:TargetsLocked(), "after the fight: the list moves on")
+    -- the quest complete: nothing left to target
+    have = { 5, 5, 5 }
+    complete(gq.id)
+    check(not b:IsShown() and FG:StepTargets(gs) == nil, "quest complete: no target button")
+    C_QuestLog.GetQuestObjectives = nil
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    realprint("ALL OK target button")
+end
+
+-- a step clicked over and over: the same chat message once
+do
+    local n0 = #printed
+    for _ = 1, 5 do FG:PrintOnce("no coordinates for this step") end
+    check(#printed - n0 <= 1, "the same message, clicked five times: once in the chat")
+    realprint("ALL OK quiet repeats")
 end
 
 -- Wetlands I: the flight path step is not skipped by quests turned in after it; the waypoint
@@ -2662,8 +2820,8 @@ do
     check(f:IsShown(), "minimap right-click: shows it")
     mb:GetScript("OnClick")(mb, "LeftButton")
     -- popups follow the style
-    FG:ShowNote(FG.stepById["lm040"])
-    check(StepwiseNote:IsShown(), "note window in the modern style")
+    FG:ShowPopup("issues", nil, "Quest log check", "", "x")
+    check(StepwiseNote:IsShown(), "popup window in the modern style")
     StepwiseNote:Hide()
     SlashCmdList.STEPWISE("style classic")
     -- every chapter of the route renders in both styles at every size
@@ -2802,16 +2960,17 @@ do
     TomTom = nil
     FG:ClearWaypoint()
 
-    -- step icons: left of the text in classic (the current step's edge doesn't run under the
-    -- check box), right of the text in modern
+    -- step icons: left of the text in both styles, where the check box used to be (the current
+    -- step's edge doesn't run under the icon)
     if not FG.frame:IsShown() then FG:ToggleUI() end
     FG:HideOverview()
     FG:SetStyle("classic")
     local row = FG.frame.rows[1]
-    check(row.icon:IsShown() and row.textX >= 42, "classic: the icon left of the text, after the check box")
+    check(row.icon:IsShown() and row.textX == 24 and rawget(row, "check") == nil, "classic: the icon left of the text, no check box")
     FG:SetStyle("modern")
     row = FG.frame.rows[1]
-    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27, "modern: the step kind's icon too, on the right")
+    check(row.icon:IsShown() and row.stripe:IsShown() and row.textX == 27 and rawget(row, "check") == nil,
+        "modern: the step kind's icon left of the text too, no check box")
     FG:SetStyle("classic")
 
     -- options: Overview, Dungeon prep and Quest log check are not in the footer any more

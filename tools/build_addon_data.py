@@ -687,6 +687,49 @@ class Questie:
                     out.append(((e or {}).get("name"), self.entity_points(0, kc[0]), "monster", int(base or 0)))
         return out
 
+    def objective_targets(self, q, zone_pref=None):
+        """[[NPC IDs]] to target for each objective, in objective_list order: the mob to kill, or
+        the mobs that drop the item. An object can't be targeted: its list is empty."""
+        obj = as_list(q.get("objectives"), 6)
+        out = []
+
+        def ids_of(group):
+            return [o[0] for o in as_list(group, 0) if isinstance(o, list) and o]
+
+        for gi in (0, 1, 2):
+            for i in (ids_of(obj[gi]) if obj[gi] else []):
+                if not isinstance(i, (int, float)):
+                    continue
+                if gi == 0:
+                    out.append([int(i)] if int(i) in self.npcs else [])
+                elif gi == 1:
+                    out.append([])
+                else:
+                    out.append(self.droppers(int(i), zone_pref))
+        if obj[4]:
+            for kc in as_list(obj[4], 0):
+                if isinstance(kc, list) and kc and isinstance(kc[0], list):
+                    ids = [int(x) for x in kc[0] if isinstance(x, (int, float)) and int(x) in self.npcs]
+                    out.append(ids[:MAX_TARGETS])
+        return out
+
+    def droppers(self, item, zone_pref=None):
+        """The mobs that drop an item, those of the quest's zone first, most spawns first."""
+        it = self.items.get(item) or {}
+        ranked = []
+        for n in it.get("npcDrops") or []:
+            if not isinstance(n, (int, float)) or int(n) not in self.npcs:
+                continue
+            pts = self.points(self.npcs[int(n)].get("spawns"))
+            if not pts:
+                continue
+            here = sum(1 for p in pts if p[2] == zone_pref)
+            ranked.append((here, len(pts), int(n)))
+        if any(r[0] for r in ranked):
+            ranked = [r for r in ranked if r[0]]
+        ranked.sort(key=lambda r: (-r[0], -r[1], r[2]))
+        return [r[2] for r in ranked[:MAX_TARGETS]]
+
     def objective_points(self, q):
         obj = as_list(q.get("objectives"), 6)
         pts = []
@@ -705,6 +748,26 @@ class Questie:
         if te and te[1]:
             pts += self.points(te[1])
         return pts
+
+
+# the most mobs one objective's target button tries: a common drop has dozens
+MAX_TARGETS = 5
+
+
+def npc_name_lookup(folder):
+    """{locale: {NPC ID: name}} from QuestieDB's l10n lookupNpcs files (and their traces), for the
+    clients whose names differ from English: the target button needs the name the client shows."""
+    out = {}
+    folder = Path(folder)
+    for loc, lang in (("deDE", "de"), ("frFR", "fr")):
+        names = {}
+        for f in (folder / "lookupNpcs" / ("%s.lua" % loc), folder / "traces" / "lookupNpcs" / ("%s.lua" % loc)):
+            if not f.exists():
+                continue
+            for m in re.finditer(r'^\[(\d+)\] = \{"((?:[^"\\]|\\.)*)"', f.read_text(encoding="utf-8"), re.M):
+                names[int(m.group(1))] = re.sub(r"\\(.)", r"\1", m.group(2))
+        out[lang] = names
+    return out
 
 
 def as_list(v, n):
@@ -854,6 +917,9 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
             q["oi"] = [o[3] for o in objs]        # item IDs give the localized name in game
             q["_opts"] = [set(o[1]) for o in objs]
         q["lvl"] = qq.get("questLevel") or None
+        # the mobs to target for each objective (the target button of a Do step)
+        tg = qdb.objective_targets(qq, zone_pref)
+        q["tg"] = tg if any(tg) else None
     for q in quests.values():
         q.pop("qid", None)
     return report
@@ -910,6 +976,7 @@ def main():
     ap.add_argument("--zones")
     ap.add_argument("--report")
     ap.add_argument("--overrides", help="JSON {step id: [quest IDs]} for steps the guide simplifies")
+    ap.add_argument("--l10n", help="QuestieDB l10n folder of the flavor (default: QuestieDB/l10n/Forever beside --questie)")
     args = ap.parse_args()
     guide = Path(args.guide)
     out = Path(args.out)
@@ -1417,6 +1484,19 @@ def main():
     for q in quests.values():
         q.pop("_opts", None)
 
+    # names of the mobs the target buttons look for: English, and German and French where they differ
+    npc_names = {"en": {}, "de": {}, "fr": {}}
+    if args.questie:
+        l10n = Path(args.l10n) if args.l10n else Path(args.questie).parent / "QuestieDB" / "l10n" / "Forever"
+        loc = npc_name_lookup(l10n) if l10n.exists() else {}
+        for nid in sorted({n for q in quests.values() for ids in (q.get("tg") or []) for n in ids}):
+            en = qdb.npcs[nid].get("name")
+            npc_names["en"][nid] = en
+            for lang in ("de", "fr"):
+                name = (loc.get(lang) or {}).get(nid)
+                if name and name != en:
+                    npc_names[lang][nid] = name
+
     lines = [
         "-- Generated by tools/build_addon_data.py from guide/. Do not edit by hand.",
         "local _, ns = ...",
@@ -1439,6 +1519,7 @@ def main():
         "  races = %s," % lua_val(CLASS_RACES),
         "  raceNames = %s," % lua_val({r: m.get("name") or r for r, m in route.get("races", {}).items()}),
         "  zoneMaps = %s," % lua_val({k: v for k, v in sorted(zone_maps.items()) if v}),
+        "  npcNames = %s," % lua_val(npc_names),
         "  quests = {",
     ]
     for key, q in quests.items():

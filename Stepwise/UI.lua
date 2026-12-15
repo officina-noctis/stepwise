@@ -18,6 +18,7 @@ local tinsert = table.insert
 
 local PAD = 8
 local WHITE = "Interface\\Buttons\\WHITE8X8"
+local ROUND = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"   -- a white disc
 local MAX_LINES = 3          -- a step shows at most 3 lines; the tooltip has the whole text
 
 FG.SIZES = { small = { 300, 250 }, medium = { 340, 330 }, large = { 400, 450 } }
@@ -45,11 +46,6 @@ local function hexColor(hex)
     return tonumber(hex:sub(1, 2), 16) / 255, tonumber(hex:sub(3, 4), 16) / 255, tonumber(hex:sub(5, 6), 16) / 255
 end
 
-local function kindLabel(k)
-    local d = KIND[k]
-    return d and format("|cff%s%s|r", d.hex, FG.KindLetter(k)) or k
-end
-
 local function isFlight(step)
     if step.k == "C" and FG.IsFlightStep and FG.IsFlightStep(step) then return true end
     return step.k == "G" and (step.en or ""):lower():find("^fly") ~= nil
@@ -75,10 +71,10 @@ FG.THEMES = {
         bar = "Interface\\TargetingFrame\\UI-StatusBar", barColor = { 0.72, 0.53, 0.04 },
         barBg = { 0, 0, 0, 0.8 }, barEdge = { 0.35, 0.29, 0.16, 1 }, barH = 6,
         titleY = -10, subY = -31, barY = -46, top = -58,
-        icons = true, blizzardBoxes = true, rowIcon = "left",
+        icons = true, blizzardBoxes = true,
         btnBg = { 0.24, 0.17, 0.07, 1 }, btnHover = { 0.35, 0.25, 0.10, 1 }, btnSel = { 0.55, 0.40, 0.08, 1 },
         btnEdge = { 0.55, 0.43, 0.23, 1 }, btnText = { 1, 0.82, 0 }, btnSelText = { 1, 1, 1 },
-        noteBg = { 1, 0.82, 0, 0.25 }, banner = { 1, 0.2, 0.1, 0.18 }, back = { 0.25, 0.55, 1, 0.18 },
+        noteDot = { 1, 0.82, 0 }, banner = { 1, 0.2, 0.1, 0.18 }, back = { 0.25, 0.55, 1, 0.18 },
         ready = { 0.25, 0.85, 0.3, 0.16 },
     },
     modern = {
@@ -92,11 +88,11 @@ FG.THEMES = {
         current = { 0.09, 0.11, 0.16, 1 }, currentEdge = { 0.18, 0.29, 0.45, 1 },
         bar = WHITE, barColor = { 0.31, 0.63, 1 }, barBg = { 0.11, 0.13, 0.16, 1 }, barH = 2,
         titleY = -9, subY = -29, barY = -44, top = -52,
-        icons = false, blizzardBoxes = false, rowIcon = "right",
+        icons = false, blizzardBoxes = false,
         boxBorder = { 0.32, 0.36, 0.44, 1 }, boxBg = { 0.08, 0.09, 0.12, 1 }, boxMark = { 0.30, 0.85, 0.40 },
         btnBg = { 0.12, 0.14, 0.18, 1 }, btnHover = { 0.17, 0.20, 0.26, 1 }, btnSel = { 0.18, 0.32, 0.55, 1 },
         btnEdge = { 0.20, 0.23, 0.29, 1 }, btnText = { 0.85, 0.87, 0.90 }, btnSelText = { 1, 1, 1 },
-        noteBg = { 0.31, 0.63, 1, 0.20 }, banner = { 1, 0.25, 0.2, 0.16 }, back = { 0.31, 0.63, 1, 0.16 },
+        noteDot = { 0.31, 0.63, 1 }, banner = { 1, 0.25, 0.2, 0.16 }, back = { 0.31, 0.63, 1, 0.16 },
         ready = { 0.25, 0.85, 0.3, 0.14 },
     },
 }
@@ -270,58 +266,98 @@ end
 -- Step rows
 -- ---------------------------------------------------------------------------
 
+-- The step's tooltip: the whole text, its notes, the mobs a click targets and what the clicks do.
+-- Holding Shift adds the details: step and quest IDs, quest states, /way lines, where the points
+-- come from.
 local function rowOnEnter(row)
     local step = row.step
     if not step then return end
+    FG.hoverRow = row
+    local kd = KIND[step.k]
+    local details = IsShiftKeyDown and IsShiftKeyDown()
     GameTooltip:SetOwner(row, "ANCHOR_LEFT")
-    GameTooltip:AddLine(format("%s  |cff888888%s|r", (KIND[step.k] and KIND[step.k].name) or step.k, step.id))
+    local r, g, b = hexColor(kd and kd.hex or "888888")
+    if details then
+        GameTooltip:AddDoubleLine((kd and kd.name) or step.k, step.id, r, g, b, 0.53, 0.53, 0.53)
+    else
+        GameTooltip:AddLine((kd and kd.name) or step.k, r, g, b)
+    end
     GameTooltip:AddLine(FG:StepText(step), 1, 1, 1, true)
-    if step.c then
-        for _, c in ipairs(step.c) do
-            GameTooltip:AddLine(format("/way %s %s %s", c[3], c[1], c[2]), 0.4, 0.8, 1)
+    local notes = FG:StepNotes(step)
+    if notes then
+        for _, n in ipairs(notes) do
+            GameTooltip:AddLine(" ")
+            GameTooltip:AddLine(n, 1, 0.82, 0.5, true)
         end
     end
-    if step.q then
+    local targets = type(row.tgtNames) == "table" and row.tgtNames or nil
+    if targets then
         GameTooltip:AddLine(" ")
-        for _, key in ipairs(step.q) do
-            local id = FG.idByKey[key]
-            local st = FG:QuestState(key)
-            if id then
-                GameTooltip:AddDoubleLine(FG.titleByKey[key], format("%d (%s) · %s", id, FG.srcByKey[key] or "?",
-                    STATE_NAME[st] or "?"), 1, 0.82, 0, 0.7, 0.7, 0.7)
+        GameTooltip:AddLine("Target: " .. table.concat(targets, ", "), 1, 0.82, 0, true)
+    end
+    local pts, src = FG:StepPoints(step)
+    if details then
+        GameTooltip:AddLine(" ")
+        if step.c then
+            for _, c in ipairs(step.c) do
+                GameTooltip:AddLine(format("/way %s %s %s", c[3], c[1], c[2]), 0.4, 0.8, 1)
+            end
+        end
+        if step.q then
+            for _, key in ipairs(step.q) do
+                local id = FG.idByKey[key]
+                local st = FG:QuestState(key)
+                if id then
+                    GameTooltip:AddDoubleLine(FG.titleByKey[key], format("%d (%s) · %s", id, FG.srcByKey[key] or "?",
+                        STATE_NAME[st] or "?"), 1, 0.82, 0, 0.7, 0.7, 0.7)
+                else
+                    GameTooltip:AddDoubleLine(FG.titleByKey[key], "ID not learned yet", 1, 0.82, 0, 1, 0.4, 0.4)
+                end
+            end
+        end
+        if pts and src ~= "text" then
+            local from = src == "game" and "the game's quest map" or "QuestieDB"
+            if #pts > 1 then
+                GameTooltip:AddLine(format("%d spawn points from %s: the arrow goes to the nearest one not cleared yet",
+                    #pts, from), 0.4, 0.8, 1, true)
             else
-                GameTooltip:AddDoubleLine(FG.titleByKey[key], "ID not learned yet", 1, 0.82, 0, 1, 0.4, 0.4)
+                GameTooltip:AddLine(format("%d point(s) from %s", #pts, from), 0.4, 0.8, 1)
             end
         end
     end
-    local pts, src = FG:StepPoints(step)
-    if pts and src ~= "text" then
-        local from = src == "game" and "the game's quest map" or "QuestieDB"
-        if #pts > 1 then
-            GameTooltip:AddLine(format("%d spawn points from %s: the arrow goes to the nearest one not cleared yet", #pts, from),
-                0.4, 0.8, 1)
-        else
-            GameTooltip:AddLine(format("%d point(s) from %s", #pts, from), 0.4, 0.8, 1)
-        end
-    end
-    local notes = FG:StepNotes(step)
-    if notes then
-        GameTooltip:AddLine(format("|cffffd100i|r  %d note(s): click the i to read", #notes), 0.9, 0.9, 0.9)
-    end
     GameTooltip:AddLine(" ")
-    GameTooltip:AddLine(pts and "Click: waypoint · Right-click: check" or "Right-click: check", 0.6, 0.6, 0.6)
+    local left = targets and (pts and "Click: waypoint and target" or "Click: target") or (pts and "Click: waypoint")
+    local right = step.k == "N" and "" or (FG:IsDone(step) and "Right-click: not done" or "Right-click: done")
+    GameTooltip:AddLine(left and right ~= "" and (left .. " · " .. right) or left or right, 0.6, 0.6, 0.6)
+    if not details then GameTooltip:AddLine("Shift: details", 0.45, 0.45, 0.45) end
     GameTooltip:Show()
 end
+
+local function rowOnLeave()
+    FG.hoverRow = nil
+    GameTooltip:Hide()
+end
+
+-- Shift pressed or released over a step: the tooltip shows or hides the details.
+local modifierWatch = CreateFrame("Frame")
+modifierWatch:SetScript("OnEvent", function()
+    local row = FG.hoverRow
+    if row and row:IsShown() and row.step and GameTooltip:IsShown() then rowOnEnter(row) end
+end)
+pcall(modifierWatch.RegisterEvent, modifierWatch, "MODIFIER_STATE_CHANGED")
+FG.modifierWatch = modifierWatch
 
 local function rowOnClick(row, button)
     local step = row.step
     if not step then return end
     if button == "RightButton" then
-        FG:ToggleStep(step)
+        if step.k ~= "N" then FG:ToggleStep(step) end
     else
         FG:SetWaypoint(step, 1, false)
     end
 end
+-- the secure button laid over a row with mobs to target (Target.lua) passes its clicks and hover here
+FG.RowOnEnter, FG.RowOnLeave, FG.RowOnClick = rowOnEnter, rowOnLeave, rowOnClick
 
 -- Place and skin a row for the current style and window width.
 local function skinRow(row, width)
@@ -329,37 +365,23 @@ local function skinRow(row, width)
     row:SetWidth(width)
     setFont(row.text, t.textSize)
     setFont(row.tag, t.tagSize)
-    setFont(row.note.label, t.textSize)
-    row.check:ClearAllPoints()
     row.icon:ClearAllPoints()
-    row.note:ClearAllPoints()
-    local right = 20                      -- room on the right of the text: the "i" of the notes
+    local right = 4
     if t.icons then
-        -- the current step's gold edge (row.stripe, 3 px) is left of the check box, not under it
-        row.check:Skin(18)
-        row.check:SetPoint("TOPLEFT", 4, 1)
+        -- the current step's gold edge (row.stripe, 3 px) is left of the icon, not under it
         row.icon:SetSize(14, 14)
-        row.icon:SetPoint("TOPLEFT", 24, -2)
-        row.textX = 42
-        row.note:SetPoint("TOPRIGHT", 0, -1)
+        row.icon:SetPoint("TOPLEFT", 6, -2)
+        row.textX = 24
         row.stripe:Hide()
-        color(row.note.ring, "SetColorTexture", t.noteBg)
-        color(row.note.label, "SetTextColor", { 1, 0.82, 0 })
     else
-        row.check:Skin(12)
-        row.check:SetPoint("TOPLEFT", 9, -4)
-        row.textX = 27
-        -- the step kind's icon in its own column on the right, the "i" just left of it
-        -- (row.icon is placed in RenderUI: below the tag of the current step)
         row.icon:SetSize(13, 13)
-        row.note:SetPoint("TOPRIGHT", -17, -1)
-        right = 38
+        row.icon:SetPoint("TOPLEFT", 8, -3)
+        row.textX = 27
         row.stripe:Show()
-        color(row.note.ring, "SetColorTexture", t.noteBg)
-        color(row.note.label, "SetTextColor", t.muted)
     end
-    row.text:SetWidth(width - row.textX - right)
-    row.tag:SetWidth(width - row.textX - right)
+    row.textW = width - row.textX - right
+    row.text:SetWidth(row.textW)
+    row.tag:SetWidth(row.textW)
 end
 
 local function createRow(parent)
@@ -374,9 +396,6 @@ local function createRow(parent)
     row.stripe:SetPoint("TOPLEFT", 0, 0)
     row.stripe:SetPoint("BOTTOMLEFT", 0, 0)
     row.stripe:SetWidth(3)
-
-    row.check = checkBox(row)
-    row.check:SetScript("OnClick", function() if row.step then FG:ToggleStep(row.step) end end)
 
     row.icon = row:CreateTexture(nil, "ARTWORK")
     row.icon:SetSize(14, 14)
@@ -393,28 +412,22 @@ local function createRow(parent)
     row.text:SetWordWrap(true)
     if row.text.SetMaxLines then row.text:SetMaxLines(MAX_LINES) end
 
-    -- "i" marker: the step has notes; click opens the note window (placed by skinRow)
-    row.note = CreateFrame("Button", nil, row)
-    row.note:SetSize(16, 16)
-    row.note.ring = row.note:CreateTexture(nil, "BACKGROUND")
-    row.note.ring:SetAllPoints()
-    row.note.label = row.note:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-    row.note.label:SetPoint("CENTER", 0, 0)
-    row.note.label:SetText("i")
-    row.note:SetScript("OnClick", function() if row.step then FG:ToggleNote(row.step) end end)
-    row.note:SetScript("OnEnter", function(b)
-        local c = T().noteBg
-        b.ring:SetColorTexture(c[1], c[2], c[3], math.min(1, c[4] * 2))
-        tooltip(b, "ANCHOR_RIGHT", { "Note: click to read" })
-    end)
-    row.note:SetScript("OnLeave", function(b)
-        color(b.ring, "SetColorTexture", T().noteBg)
-        GameTooltip:Hide()
-    end)
-    row.note:Hide()
+    -- the step has notes (read in its tooltip): a dot on the corner of the kind's icon, cut out of
+    -- the icon by a ring of the window's colour; it takes no room in the row
+    row.dotRing = row:CreateTexture(nil, "OVERLAY", nil, 6)
+    row.dotRing:SetTexture(ROUND)
+    row.dotRing:SetSize(8, 8)
+    row.dotRing:SetPoint("CENTER", row.icon, "TOPRIGHT", -1, -1)
+    row.dot = row:CreateTexture(nil, "OVERLAY", nil, 7)
+    row.dot:SetTexture(ROUND)
+    row.dot:SetSize(5, 5)
+    row.dot:SetPoint("CENTER", row.dotRing, "CENTER", 0, 0)
+    row.dotRing:Hide()
+    row.dot:Hide()
+
 
     row:SetScript("OnEnter", rowOnEnter)
-    row:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    row:SetScript("OnLeave", rowOnLeave)
     row:SetScript("OnClick", rowOnClick)
     return row
 end
@@ -476,7 +489,7 @@ function FG:CreateUI()
     f:EnableMouse(true)
     f:RegisterForDrag("LeftButton")
     f:SetScript("OnDragStart", function(frame)
-        if not FG.DB.ui.locked then frame:StartMoving() end
+        if not FG.DB.ui.locked and not (FG.TargetsLocked and FG:TargetsLocked()) then frame:StartMoving() end
     end)
     f:SetScript("OnDragStop", function(frame)
         frame:StopMovingOrSizing()
@@ -510,7 +523,7 @@ function FG:CreateUI()
         for _, dot in ipairs(g.dots) do color(dot, "SetColorTexture", { c[1], c[2], c[3], hot and 1 or 0.8 }) end
     end
     f.grip:SetScript("OnMouseDown", function(_, button)
-        if button ~= "LeftButton" or FG.DB.ui.locked then return end
+        if button ~= "LeftButton" or FG.DB.ui.locked or (FG.TargetsLocked and FG:TargetsLocked()) then return end
         FG.sizing = true
         f:StartSizing("BOTTOMRIGHT")
     end)
@@ -624,6 +637,7 @@ function FG:CreateUI()
     f.rows = {}
     f:EnableMouseWheel(true)
     f:SetScript("OnMouseWheel", function(_, delta)
+        if FG.TargetsLocked and FG:TargetsLocked() then return end
         FG.scroll = (FG.scroll or 0) - delta
         FG:RenderUI()
     end)
@@ -972,7 +986,11 @@ end
 
 function FG:RenderUI()
     local f = self.frame
-    if not f or not f:IsShown() then return end
+    if not f or not f:IsShown() then
+        -- the window hidden: its target buttons go too
+        if self.PlaceTargets then self:PlaceTargets() end
+        return
+    end
     local t = T()
     local w, h = self:WindowSize()
     f:SetHeight(h)                 -- fixed: the content never changes it
@@ -995,6 +1013,21 @@ function FG:RenderUI()
     local secStep = cur or ch.steps[#ch.steps]
     f.section:SetText(cur and (sections[secStep.sec] or "")
         or (ch.prep and "|cff40ff40Prep complete|r" or "|cff40ff40Chapter complete|r"))
+
+    -- in combat, with target buttons over the list: the rows stay where they are, so each button
+    -- stays over its step; done steps grey out now, the rest waits for the fight to end
+    if self.TargetsLocked and self:TargetsLocked() then
+        for _, row in ipairs(f.rows) do
+            local step = row:IsShown() and type(row.step) == "table" and row.step or nil
+            if step and step.k ~= "N" then
+                local isDone = self:IsDone(step)
+                row.isDone = isDone
+                row:SetAlpha(isDone and 0.45 or 1)
+            end
+        end
+        self:PlaceTargets()
+        return
+    end
 
     -- visible steps of this chapter
     local vis, curPos = {}, nil
@@ -1075,7 +1108,7 @@ function FG:RenderUI()
         local isDone = step.k ~= "N" and self:IsDone(step)
         local isCur = step == cur
         row.text:SetText(self:StepText(step))
-        -- the step kind's icon: left of the text (classic), right of it (modern)
+        -- the step kind's icon, left of the text
         local tex = isFlight(step) and FLIGHT_ICON or (kd and kd.icon)
         row.icon:SetTexture(tex)
         if kd and kd.crop and tex ~= FLIGHT_ICON then row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) else row.icon:SetTexCoord(0, 1, 0, 1) end
@@ -1100,19 +1133,27 @@ function FG:RenderUI()
         end
         row.text:ClearAllPoints()
         row.text:SetPoint("TOPLEFT", row.textX, -4 - tagH)
-        if t.rowIcon == "right" then
-            row.icon:ClearAllPoints()
-            row.icon:SetPoint("TOPRIGHT", -1, -3 - tagH)
-        end
-        if step.k == "N" then
-            row.check:Hide()
-            color(row.text, "SetTextColor", t.muted)
+        -- no check box: a step to do is bright, a done one greyed out; right-click switches it
+        row.isDone = isDone
+        color(row.text, "SetTextColor", step.k == "N" and t.muted or t.text)
+        local hasNote = self:StepNotes(step) and true or false
+        -- the mobs this step still needs: a click on the row targets them (Target.lua)
+        row.tgtNames = not isDone and self.StepTargets and self:StepTargets(step) or nil
+        row.hasNote = hasNote
+        if hasNote and tex then
+            color(row.dot, "SetVertexColor", t.noteDot)
+            local under = isCur and t.current or t.bg           -- the ring matches what's behind the row
+            row.dotRing:SetVertexColor(under[1], under[2], under[3], 1)
+            row.dotRing:Show()
+            row.dot:Show()
         else
-            row.check:Show()
-            row.check:SetChecked(isDone)
-            color(row.text, "SetTextColor", t.text)
+            row.dotRing:Hide()
+            row.dot:Hide()
         end
-        if self:StepNotes(step) then row.note:Show() else row.note:Hide() end
+        local tw = row.textW
+        row.clickW = row.textX + tw        -- the target button covers the whole row
+        row.text:SetWidth(tw)
+        row.tag:SetWidth(tw)
         row:SetAlpha(isDone and 0.45 or 1)
         if isCur then
             color(row.bg, "SetColorTexture", t.current)
@@ -1125,10 +1166,11 @@ function FG:RenderUI()
         -- a fixed window: a step that doesn't fit isn't shown (the first one always is)
         if shown > 0 and y - rh < bottom then
             row:Hide()
-            row.step = nil
+            row.step, row.tgtNames = nil, nil
             break
         end
         row:SetHeight(rh)
+        row.rowH = rh
         row:ClearAllPoints()
         row:SetPoint("TOPLEFT", f, "TOPLEFT", PAD, y)
         row:Show()
@@ -1137,7 +1179,7 @@ function FG:RenderUI()
     end
     for k = shown + 1, #f.rows do
         f.rows[k]:Hide()
-        f.rows[k].step = nil
+        f.rows[k].step, f.rows[k].tgtNames = nil, nil
     end
     self.rowsShown = shown
     if compact then
@@ -1148,6 +1190,7 @@ function FG:RenderUI()
     f.contentBottom = -y
     self.sbState = { mode = "steps", base = base, n = #vis, shown = shown }
     self:PlaceScrollBar(rowsTop, -(h - PAD), first - 1, math.max(0, #vis - shown), shown, #vis)
+    if self.PlaceTargets then self:PlaceTargets() end
 end
 
 -- The scroll bar beside the steps or the Overview text: pos out of max, view out of total.
@@ -1403,22 +1446,6 @@ function FG:ShowPopup(kind, id, title, subtitle, body, small)
         n:SetPoint("CENTER")
     end
     n:Show()
-end
-
-function FG:ToggleNote(step)
-    local n = self.popup
-    if n and n:IsShown() and n.kind == "note" and n.stepId == step.id then
-        n:Hide()
-        return
-    end
-    self:ShowNote(step)
-end
-
-function FG:ShowNote(step)
-    local notes = self:StepNotes(step)
-    if not notes then return end
-    self:ShowPopup("note", step.id, "Note", format("%s  %s", kindLabel(step.k), self:StepText(step)),
-        table.concat(notes, "\n\n"))
 end
 
 -- Quest log check report, opened from the banner or /sw check.
