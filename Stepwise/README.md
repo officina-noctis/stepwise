@@ -27,13 +27,15 @@ at your level, is not counted as to do. Hover the line for the recap panel, with
 each group (click a group to fold or unfold it) and where to turn in the ready ones. A line
 under them gives the XP ready to turn in for quests of other chapters. The skull button opens the dungeon prep guides; the options are the Settings tab of the Overview window, opened by the minimap button or `/sw`.
 
-## Targeting mobs and quest items
+## Targeting NPCs and using quest items
 
 Clicking a step with mobs still to kill, or mobs that drop what it still needs, targets the nearest of those mobs, alive, besides setting the waypoint; when an objective is done its mobs leave the list. Several steps open at once each target their own mobs, so you can switch from one quest's mobs to another's. The step's tooltip names them.
 
+The other quest steps target their NPC the same way: an Accept step the quest giver, until you take the quest; a Turn in step the NPC that takes it. So on a busy escort you spot its NPC as soon as it's back.
+
 A step whose quest item has a "Use:" effect, like the Draco-Incarcinatrix 900, shows that item on its right while it's in your bags: click it to use it. Only that step gives up some width for it.
 
-The game lets an addon change targeting and item buttons only out of combat. So in a fight, while such buttons are out, the step list holds still: done steps grey out at once, but the list moves on, scrolls and lets you drag or resize the window only when the fight is over. The buttons keep the mobs and items they had when it started. Mob names come in English, German and French; in other client languages the addon learns them from the mobs you see.
+The game lets an addon change targeting and item buttons only out of combat. So in a fight, while such buttons are out, the step list holds still: done steps grey out at once, but the list moves on, scrolls and lets you drag or resize the window only when the fight is over. The buttons keep the NPCs and items they had when it started. NPC names come in English, German and French; in other client languages the addon learns them from the NPCs you see.
 
 ## Install
 

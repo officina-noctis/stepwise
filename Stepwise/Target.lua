@@ -1,7 +1,7 @@
--- Stepwise: targeting the mobs of a Do step, and using its quest item. A click on a step with mobs
--- still to kill (or that drop what it still needs) targets the nearest of them, besides setting the
--- waypoint as on any row. A step whose quest item has a "Use:" effect shows it on the right; a click
--- uses it.
+-- Stepwise: targeting the NPCs of a step, and using its quest item. A click on a step targets, besides
+-- setting the waypoint as on any row: the quest giver on an Accept step, the NPC that takes the quest
+-- on a Turn in step, and on a Do step the nearest mob it still needs. A step whose quest item has a
+-- "Use:" effect shows it on the right; a click uses it.
 -- Targeting and items need secure buttons: the game lets an addon change them only out of combat.
 -- So the buttons sit on UIParent over the rows, placed out of combat, and in combat the guide keeps
 -- its rows still. An item whose button no longer lies over it (the window hidden or collapsed in a
@@ -25,10 +25,29 @@ function FG:NpcName(id)
     return (lang and names[lang] and names[lang][id]) or (names.en and names.en[id])
 end
 
--- Names of the mobs a Do step still needs, in objective order; nil when there are none.
+-- Names of the NPCs a step is about, nil when there are none: the quest giver of an Accept step,
+-- the NPC that takes a Turn in step, and the mobs a Do step still needs.
 function FG:StepTargets(step)
-    if not step or step.k ~= "C" or not step.q then return nil end
+    if not step or not step.q then return nil end
     local out, seen = {}, {}
+    local function add(ids)
+        for _, id in ipairs(ids) do
+            local name = self:NpcName(id)
+            if name and not seen[name] and #out < MAX_NAMES then
+                seen[name] = true
+                out[#out + 1] = name
+            end
+        end
+    end
+    if step.k == "A" or step.k == "T" then
+        for _, key in ipairs(step.q) do
+            local q, st = Data.quests[key], self:QuestState(key)
+            if q and step.k == "A" and st == 0 and q.gn then add(q.gn) end
+            if q and step.k == "T" and (st == 1 or st == 2) and q.fn then add(q.fn) end
+        end
+        return #out > 0 and out or nil
+    end
+    if step.k ~= "C" then return nil end
     for _, key in ipairs(step.q) do
         local q = Data.quests[key]
         if q and q.tg and self:QuestState(key) == 1 then
@@ -40,15 +59,7 @@ function FG:StepTargets(step)
             end
             local open = self:OpenObjectives(step, key)
             for n, ids in ipairs(q.tg) do
-                if (not only or only[n]) and (not open or open[n]) then
-                    for _, id in ipairs(ids) do
-                        local name = self:NpcName(id)
-                        if name and not seen[name] and #out < MAX_NAMES then
-                            seen[name] = true
-                            out[#out + 1] = name
-                        end
-                    end
-                end
+                if (not only or only[n]) and (not open or open[n]) then add(ids) end
             end
         end
     end

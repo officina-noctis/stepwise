@@ -662,6 +662,12 @@ class Questie:
                 pts += self.item_points(ids)
         return names, pts
 
+    def npc_ids(self, groups):
+        """The NPCs of a startedBy / finishedBy group, without objects and items."""
+        ids = as_list(groups, 3)[0]
+        ids = ids if isinstance(ids, list) else []
+        return [int(i) for i in ids if isinstance(i, (int, float)) and int(i) in self.npcs][:MAX_TARGETS]
+
     def objective_list(self, q):
         """[(name, points)] for each objective, in quest order: creatures, objects, items, kill credit."""
         obj = as_list(q.get("objectives"), 6)
@@ -922,6 +928,9 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
         q["tg"] = tg if any(tg) else None
         # the item the quest giver hands over: if it has a "Use:" effect, a Do step shows a button for it
         q["si"] = qq.get("sourceItemId") or None
+        # the NPCs that give and take the quest: a click on its Accept or Turn in step targets them
+        q["gn"] = qdb.npc_ids(qq.get("startedBy")) or None
+        q["fn"] = qdb.npc_ids(qq.get("finishedBy")) or None
     for q in quests.values():
         q.pop("qid", None)
     return report
@@ -1491,7 +1500,9 @@ def main():
     if args.questie:
         l10n = Path(args.l10n) if args.l10n else Path(args.questie).parent / "QuestieDB" / "l10n" / "Forever"
         loc = npc_name_lookup(l10n) if l10n.exists() else {}
-        for nid in sorted({n for q in quests.values() for ids in (q.get("tg") or []) for n in ids}):
+        wanted = {n for q in quests.values() for ids in (q.get("tg") or []) for n in ids}
+        wanted |= {n for q in quests.values() for f in ("gn", "fn") for n in (q.get(f) or [])}
+        for nid in sorted(wanted):
             en = qdb.npcs[nid].get("name")
             npc_names["en"][nid] = en
             for lang in ("de", "fr"):

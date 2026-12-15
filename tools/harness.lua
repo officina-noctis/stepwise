@@ -1014,11 +1014,17 @@ do
     local row
     for _, r in ipairs(FG.frame.rows) do if r.step == gs and r:IsShown() then row = r end end
     check(row and type(row.tgtNames) == "table", "the row of rr025 has mobs to target")
-    -- other rows: targets only on a Do step of a quest in the log (the condors, rr034, if it is shown)
+    -- other rows: on Do steps, targets only for a quest in the log (the condors, rr034, if it is shown);
+    -- an Accept step targets its quest giver
     local stray = {}
     for _, r in ipairs(FG.frame.rows) do
-        if r:IsShown() and r.step ~= gs and type(r.tgtNames) == "table" and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
+        if r:IsShown() and r.step ~= gs and type(r.tgtNames) == "table" and r.step.k ~= "A"
+            and not (r.step.k == "C" and r.step.q and r.step.q[1] == gk) then
             stray[#stray + 1] = r.step.id
+        end
+        if r:IsShown() and r.step == FG.stepById["rr027"] then
+            check(type(r.tgtNames) == "table" and r.tgtNames[1] == nm(ns.Data.quests["rr027:delivering-daffodils"].gn[1]),
+                "rr027 shown: its row targets the quest giver")
         end
         if r:IsShown() and r.step == FG.stepById["rr034"] then
             check(type(r.tgtNames) == "table" and r.tgtNames[1] == CONDOR, "rr034 shown: its row targets the condors")
@@ -1093,10 +1099,38 @@ do
     -- the quest complete: nothing left to target
     have = { 5, 5, 5 }
     complete(gq.id)
-    check(not b:IsShown() and FG:StepTargets(gs) == nil, "quest complete: no target button")
+    local over = false
+    for _, pb in ipairs(FG.targetPool) do if pb:IsShown() and pb.step == gs then over = true end end
+    check(not over and FG:StepTargets(gs) == nil, "quest complete: no target button over rr025")
     C_QuestLog.GetQuestObjectives = nil
     wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
     realprint("ALL OK target button")
+end
+
+-- NPC targets: the giver on an Accept step until the quest is taken, the NPC that takes it on a
+-- Turn in step once it is in the log
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local L = ({ deDE = "de", frFR = "fr" })[LOCALE]
+    local function nm(id) return (L and ns.Data.npcNames[L][id]) or ns.Data.npcNames.en[id] end
+    local gk = "rr014:redridge-goulash"
+    local gq = ns.Data.quests[gk]
+    local acc, turn = FG.stepById["rr014"], FG.stepById["rr040"]
+    check(gq.gn and gq.fn, "Redridge Goulash has its giver and the NPC that takes it")
+    local giver, taker = nm(gq.gn[1]), nm(gq.fn[1])
+    check(FG:StepTargets(acc)[1] == giver and FG:StepTargets(turn) == nil, "not taken: the Accept step targets the giver")
+    qlog[gq.id] = { title = gq.title, complete = false }; qorder[#qorder + 1] = gq.id
+    FG:Refresh()
+    check(FG:StepTargets(acc) == nil and FG:StepTargets(turn)[1] == taker, "in the log: the Turn in step targets who takes it")
+    complete(gq.id)
+    check(FG:StepTargets(turn)[1] == taker, "complete: still the NPC that takes it")
+    wipe(qlog) wipe(qorder)
+    qdone[gq.id] = true
+    check(FG:StepTargets(acc) == nil and FG:StepTargets(turn) == nil, "turned in: no targets")
+    wipe(qdone)
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    FG:Refresh()
+    realprint("ALL OK npc targets")
 end
 
 -- Quest items: a Do step whose quest item has a "Use:" effect shows it on the right, with a secure
