@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.5.0](https://github.com/officina-noctis/stepwise/compare/v1.4.4...v1.5.0) (2026-12-15)
+
+
+### Features
+
+* click a step to target its mobs, right-click to mark it done ([#90](https://github.com/officina-noctis/stepwise/issues/90)) ([84dc14c](https://github.com/officina-noctis/stepwise/commit/84dc14c139e258a8e680b93ab4e0973cdd341788))
+* show a step's quest item on its row, ready to use ([#91](https://github.com/officina-noctis/stepwise/issues/91)) ([f76afe5](https://github.com/officina-noctis/stepwise/commit/f76afe5293e6fd04fd5fa5cfcc2e8b1b603ab3c7))
+* target the quest NPCs on Accept and Turn in steps ([#92](https://github.com/officina-noctis/stepwise/issues/92)) ([7922cb5](https://github.com/officina-noctis/stepwise/commit/7922cb518de6992b09b9ea9d2d90787383e702c8))
+
+
+### Bug Fixes
+
+* Un'Goro's way out to Ratchet works from Marshal's Refuge too ([#93](https://github.com/officina-noctis/stepwise/issues/93)) ([b70adff](https://github.com/officina-noctis/stepwise/commit/b70adff2da6862e6359b1c244a38277c410a27a5))
+
 ## [1.4.4](https://github.com/officina-noctis/stepwise/compare/v1.4.3...v1.4.4) (2026-12-14)
 
 
