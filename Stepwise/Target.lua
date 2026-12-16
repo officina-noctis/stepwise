@@ -97,15 +97,30 @@ local getItemSpell = api("GetItemSpell", "C_Item", "GetItemSpell")
 local getItemIcon = api("GetItemIcon", "C_Item", "GetItemIconByID")
 local getItemCooldown = api("GetItemCooldown", "C_Container", "GetItemCooldown")
 
--- The quest item a Do step needs used: the one the quest giver handed over, if it is in your bags
--- and has a "Use:" effect. nil when there's none.
+-- The quest item a Do step needs used, if it is in your bags; nil when there's none. As in Questie:
+-- the quest log's own item first, then the one QuestieDB says the quest giver hands over, if it
+-- has a "Use:" effect.
+-- The quest log's own item for a quest, on clients that have it (GetQuestLogSpecialItemInfo):
+-- it covers the quests whose item QuestieDB doesn't know (Bark Bite's Herbal Soil Poultice).
+local function logItem(key)
+    local qid = FG.idByKey[key]
+    local get = _G.GetQuestLogSpecialItemInfo
+    if not qid or not get or not (C_QuestLog and C_QuestLog.GetLogIndexForQuestID) then return nil end
+    local index = C_QuestLog.GetLogIndexForQuestID(qid)
+    if not index then return nil end
+    local ok, link = pcall(get, index)
+    return ok and type(link) == "string" and tonumber(link:match("item:(%d+)")) or nil
+end
+
 function FG:StepItem(step)
     if not step or step.k ~= "C" or not step.q then return nil end
     for _, key in ipairs(step.q) do
-        local q = Data.quests[key]
-        local id = q and q.si
-        if id and self:QuestState(key) == 1 and (getItemCount(id) or 0) > 0 and getItemSpell(id) then
-            return id
+        if self:QuestState(key) == 1 then
+            local native = logItem(key)
+            if native and (getItemCount(native) or 0) > 0 then return native end
+            local q = Data.quests[key]
+            local id = q and q.si
+            if id and (getItemCount(id) or 0) > 0 and getItemSpell(id) then return id end
         end
     end
     return nil

@@ -1172,6 +1172,26 @@ do
     inCombat = false
     complete(q.id)
     check(not b:IsShown() and FG:StepItem(st) == nil, "quest complete: the item leaves the row")
+    -- a quest with no item in the data (like Bark Bite's poultice): the quest log's own item,
+    -- where the client has it, as in Questie
+    local nk
+    for key, q2 in pairs(ns.Data.quests) do if q2.id == 92819 then nk = key end end
+    local ns2
+    for _, cid in pairs(ns.Data.route) do
+        for _, s2 in ipairs(ns.Data.chapters[cid].steps) do if s2.k == "C" and s2.q and s2.q[1] == nk then ns2 = s2 end end
+    end
+    check(nk and ns2, "Destruction in Deadmines has a Do step on the route")
+    if nk and ns2 then
+        local kq = ns.Data.quests[nk]
+        FG.idByKey[nk] = FG.idByKey[nk] or kq.id
+        qlog[kq.id] = { title = kq.title, complete = false }; qorder[#qorder + 1] = kq.id
+        FG:Refresh()
+        bag[33009] = 1; spell[33009] = "Feed"
+        check(FG:StepItem(ns2) == nil, "no item in the data and no quest log API: no button")
+        GetQuestLogSpecialItemInfo = function() return "|cffffffff|Hitem:33009::::::::|h[Detonator]|h|r" end
+        check(FG:StepItem(ns2) == 33009, "the quest log's special item when the data has none")
+        GetQuestLogSpecialItemInfo = nil
+    end
     GetItemCount, GetItemSpell, GetItemIcon = nil, nil, nil
     wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
     realprint("ALL OK quest item button")

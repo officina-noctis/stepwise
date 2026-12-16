@@ -277,12 +277,18 @@ sections:
     fr: 'N''importe quel Deadwood ici peut lâcher un Deadwood Ritual Totem : sa quête demande d''être Neutre avec les Timbermaw, donc laisse-la sauf si tu l''es.'
 - title: {en: 5 · Western Winterspring and Everlook (53), it: 5 · Winterspring ovest ed Everlook (53), de: '5 · Westliches Winterspring und Everlook (53)', fr: '5 · L''ouest de Winterspring et Everlook (53)'}
   steps:
+  - id: fw085
+    k: D
+    en: 'in the tunnel, take its Moonglade branch down to Moonglade and learn the Moonglade flight path from Sindrayl, south of the lake @(48.1,67.3|Moonglade). In Mount Hyjal it turns the trip to Moonglade into a flight.'
+    it: 'nel tunnel prendi il ramo che scende a Moonglade e impara il flight path di Moonglade da Sindrayl, a sud del lago @(48.1,67.3|Moonglade). A Mount Hyjal il viaggio per Moonglade diventa così un volo.'
+    de: 'nimm im Tunnel die Abzweigung hinunter nach Moonglade und lern den Flugpunkt Moonglade bei Sindrayl, südlich des Sees @(48.1,67.3|Moonglade). Im Mount Hyjal wird die Reise nach Moonglade so zu einem Flug.'
+    fr: 'dans le tunnel, prends la branche qui descend à Moonglade et apprends le point de vol de Moonglade auprès de Sindrayl, au sud du lac @(48.1,67.3|Moonglade). Dans Mount Hyjal, le trajet jusqu''à Moonglade devient ainsi un vol.'
   - id: fw042
     k: G
-    en: 'walk through Timbermaw Hold''s tunnel to its Winterspring end @(27.7,34.5|Winterspring)'
-    it: 'attraversa il tunnel di Timbermaw Hold fino all''uscita su Winterspring @(27.7,34.5|Winterspring)'
-    de: 'geh durch den Tunnel von Timbermaw Hold bis zu seinem Ende in Winterspring @(27.7,34.5|Winterspring)'
-    fr: 'traverse le tunnel de Timbermaw Hold jusqu''à son extrémité Winterspring @(27.7,34.5|Winterspring)'
+    en: 'walk back up into the tunnel and through it to its Winterspring end @(27.7,34.5|Winterspring)'
+    it: 'risali nel tunnel e attraversalo fino all''uscita su Winterspring @(27.7,34.5|Winterspring)'
+    de: 'geh zurück hinauf in den Tunnel und durch ihn bis zu seinem Ende in Winterspring @(27.7,34.5|Winterspring)'
+    fr: 'remonte dans le tunnel et traverse-le jusqu''à son extrémité Winterspring @(27.7,34.5|Winterspring)'
   - id: fw043
     k: T
     en: '**Speak to Salfa** to Salfa, right at the tunnel''s exit @(27.7,34.5|Winterspring)'

@@ -8,6 +8,24 @@ provisional: true
 sections:
 - title: {en: 1 · Into Mount Hyjal (58), it: 1 · Ingresso a Mount Hyjal (58), de: '1 · In den Mount Hyjal (58)', fr: '1 · Direction Mount Hyjal (58)'}
   steps:
+  - id: hx086
+    k: A
+    en: '**Shroud of the Winter Wilds** from Evie Whirlbrew, the alchemy supplier in Everlook @(60.8,37.8|Winterspring)'
+    it: '**Shroud of the Winter Wilds** da Evie Whirlbrew, la venditrice di alchimia di Everlook @(60.8,37.8|Winterspring)'
+    de: '**Shroud of the Winter Wilds** von Evie Whirlbrew, der Alchemiehändlerin in Everlook @(60.8,37.8|Winterspring)'
+    fr: '**Shroud of the Winter Wilds** auprès d''Evie Whirlbrew, la marchande d''alchimie d''Everlook @(60.8,37.8|Winterspring)'
+  - id: hx087
+    k: D
+    en: '**Shroud of the Winter Wilds**: 5 Chillwind Chimaera Fur from the Chillwind Chimaeras on both sides of the road south of Everlook @(57.5,44.0|Winterspring) and @(67.0,52.0|Winterspring), and 5 Winterspring Owl Feathers from the Winterspring Screechers further down the road @(62.0,58.0|Winterspring). Not every one drops them.'
+    it: '**Shroud of the Winter Wilds**: 5 Chillwind Chimaera Fur dalle Chillwind Chimaera ai due lati della strada a sud di Everlook @(57.5,44.0|Winterspring) e @(67.0,52.0|Winterspring), e 5 Winterspring Owl Feather dai Winterspring Screecher più giù lungo la strada @(62.0,58.0|Winterspring). Non tutti li lasciano.'
+    de: '**Shroud of the Winter Wilds**: 5 Chillwind Chimaera Fur von den Chillwind Chimaeras zu beiden Seiten der Straße südlich von Everlook @(57.5,44.0|Winterspring) und @(67.0,52.0|Winterspring), und 5 Winterspring Owl Feathers von den Winterspring Screechers weiter die Straße hinunter @(62.0,58.0|Winterspring). Nicht jeder droppt sie.'
+    fr: '**Shroud of the Winter Wilds** : 5 Chillwind Chimaera Fur sur les Chillwind Chimaeras des deux côtés de la route au sud d''Everlook @(57.5,44.0|Winterspring) et @(67.0,52.0|Winterspring), et 5 Winterspring Owl Feathers sur les Winterspring Screechers plus bas sur la route @(62.0,58.0|Winterspring). Tous ne les lâchent pas.'
+  - id: hx088
+    k: T
+    en: '**Shroud of the Winter Wilds** to Evie Whirlbrew @(60.8,37.8|Winterspring). She gives 3 Potions of Winterspring Shrouding.'
+    it: '**Shroud of the Winter Wilds** a Evie Whirlbrew @(60.8,37.8|Winterspring). Ti dà 3 Potion of Winterspring Shrouding.'
+    de: '**Shroud of the Winter Wilds** bei Evie Whirlbrew abgeben @(60.8,37.8|Winterspring). Sie gibt dir 3 Potions of Winterspring Shrouding.'
+    fr: '**Shroud of the Winter Wilds** à Evie Whirlbrew @(60.8,37.8|Winterspring). Elle te donne 3 Potions of Winterspring Shrouding.'
   - id: hx001
     k: G
     en: 'from Everlook, ride south down the road through Frostwhisper Gorge @(62.3,67.0|Winterspring) to the mouth of Darkwhisper Gorge @(60.3,73.0|Winterspring)'
@@ -16,10 +34,10 @@ sections:
     fr: 'depuis Everlook, va vers le sud par la route à travers Frostwhisper Gorge @(62.3,67.0|Winterspring) jusqu''à l''entrée de Darkwhisper Gorge @(60.3,73.0|Winterspring)'
   - id: hx002
     k: G
-    en: 'follow Darkwhisper Gorge south to its bend @(58.3,82.2|Winterspring), turn west @(53.5,84.6|Winterspring) and ride on into Mount Hyjal @(50.5,83.2|Winterspring). Elites line the whole way: full speed, no stops.'
-    it: 'segui la Darkwhisper Gorge verso sud fino alla curva @(58.3,82.2|Winterspring), gira a ovest @(53.5,84.6|Winterspring) e prosegui fino a Mount Hyjal @(50.5,83.2|Winterspring). Gli elite sono lungo tutta la strada: massima velocità, nessuna sosta.'
-    de: 'folge Darkwhisper Gorge nach Süden bis zur Biegung @(58.3,82.2|Winterspring), biege nach Westen ab @(53.5,84.6|Winterspring) und reite weiter in den Mount Hyjal @(50.5,83.2|Winterspring). Elites säumen den ganzen Weg: Volle Geschwindigkeit, keine Stopps.'
-    fr: 'suis Darkwhisper Gorge vers le sud jusqu''à son coude @(58.3,82.2|Winterspring), tourne vers l''ouest @(53.5,84.6|Winterspring) et continue jusque dans Mount Hyjal @(50.5,83.2|Winterspring). Des élites bordent tout le chemin : pleine vitesse, aucun arrêt.'
+    en: 'drink a Potion of Winterspring Shrouding at the mouth: for 10 minutes Winterspring''s mobs notice you only up close, so keep your distance. Then follow Darkwhisper Gorge south to its bend @(58.3,82.2|Winterspring), turn west @(53.5,84.6|Winterspring) and ride on into Mount Hyjal @(50.5,83.2|Winterspring). Elites line the whole way: full speed, no stops.'
+    it: 'bevi una Potion of Winterspring Shrouding all''imbocco: per 10 minuti i mob di Winterspring ti notano solo da vicino, quindi tieniti a distanza. Poi segui la Darkwhisper Gorge verso sud fino alla curva @(58.3,82.2|Winterspring), gira a ovest @(53.5,84.6|Winterspring) e prosegui fino a Mount Hyjal @(50.5,83.2|Winterspring). Gli elite sono lungo tutta la strada: massima velocità, nessuna sosta.'
+    de: 'trink an der Mündung eine Potion of Winterspring Shrouding: 10 Minuten lang bemerken dich die Mobs von Winterspring nur aus der Nähe, also halt Abstand. Dann folge Darkwhisper Gorge nach Süden bis zur Biegung @(58.3,82.2|Winterspring), biege nach Westen ab @(53.5,84.6|Winterspring) und reite weiter in den Mount Hyjal @(50.5,83.2|Winterspring). Elites säumen den ganzen Weg: Volle Geschwindigkeit, keine Stopps.'
+    fr: 'bois une Potion of Winterspring Shrouding à l''entrée : pendant 10 minutes, les mobs de Winterspring ne te remarquent que de près, alors garde tes distances. Puis suis Darkwhisper Gorge vers le sud jusqu''à son coude @(58.3,82.2|Winterspring), tourne vers l''ouest @(53.5,84.6|Winterspring) et continue jusque dans Mount Hyjal @(50.5,83.2|Winterspring). Des élites bordent tout le chemin : pleine vitesse, aucun arrêt.'
   - id: hx003
     k: T
     en: '**A Cousin Abroad** to Thark Gorax, by the road a little inside the zone @(79.9,70.7)'
@@ -409,17 +427,11 @@ sections:
 - title: {en: 4 · Moonglade and Everlook (59), it: 4 · Moonglade ed Everlook (59), de: '4 · Moonglade und Everlook (59)', fr: '4 · Moonglade et Everlook (59)'}
   steps:
   - id: hx065
-    k: H
-    en: 'hearth to Everlook'
-    it: 'hearthstone per Everlook'
-    de: 'Ruhestein nach Everlook'
-    fr: 'utilise ta pierre de foyer pour Everlook'
-  - id: hx066
     k: G
-    en: 'ride west along the road to the Timbermaw Hold tunnel at Winterspring''s western end, where Salfa stands @(27.7,34.5|Winterspring), and take the tunnel''s Moonglade branch down to Moonglade'
-    it: 'vai a ovest lungo la strada fino al tunnel di Timbermaw Hold all''estremità ovest di Winterspring, dove sta Salfa @(27.7,34.5|Winterspring), e prendi il ramo del tunnel che scende a Moonglade'
-    de: 'reite westlich die Straße entlang zum Tunnel von Timbermaw Hold am Westende von Winterspring, wo Salfa steht @(27.7,34.5|Winterspring), und nimm die Moonglade-Abzweigung des Tunnels hinunter nach Moonglade'
-    fr: 'va vers l''ouest par la route jusqu''au tunnel de Timbermaw Hold à l''extrémité ouest de Winterspring, où se tient Salfa @(27.7,34.5|Winterspring), et prends la branche Moonglade du tunnel jusqu''à Moonglade'
+    en: 'fly from the Tainted Foothills to Moonglade, from Bluebell west of the Hermit''s Abode @(55.0,82.8). No Moonglade flight path yet? Fly to Everlook and take the Timbermaw Hold tunnel''s Moonglade branch, at Winterspring''s western end.'
+    it: 'vola dalle Tainted Foothills a Moonglade, da Bluebell a ovest dell''Hermit''s Abode @(55.0,82.8). Non hai ancora il flight path di Moonglade? Vola a Everlook e prendi il ramo per Moonglade del tunnel di Timbermaw Hold, all''estremità ovest di Winterspring.'
+    de: 'flieg von den Tainted Foothills nach Moonglade, bei Bluebell westlich vom Hermit''s Abode @(55.0,82.8). Noch keinen Flugpunkt Moonglade? Flieg nach Everlook und nimm die Moonglade-Abzweigung des Tunnels von Timbermaw Hold am Westende von Winterspring.'
+    fr: 'vole des Tainted Foothills jusqu''à Moonglade, depuis Bluebell à l''ouest de l''Hermit''s Abode @(55.0,82.8). Pas encore le point de vol de Moonglade ? Vole jusqu''à Everlook et prends la branche Moonglade du tunnel de Timbermaw Hold, à l''extrémité ouest de Winterspring.'
   - id: hx067
     k: T
     en: '**Aid from Moonglade** to Dendrite Starblaze, upstairs in his building in the north-east of Nighthaven @(56.2,30.6|Moonglade)'
