@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.1](https://github.com/officina-noctis/stepwise/compare/v1.6.0...v1.6.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* Mount Hyjal shroud potion, flight to Moonglade, quest log items ([#97](https://github.com/officina-noctis/stepwise/issues/97)) ([1fa0e1c](https://github.com/officina-noctis/stepwise/commit/1fa0e1cbfe41356a28d75792d0ba7daedaa1fc79))
+
 ## [1.6.0](https://github.com/officina-noctis/stepwise/compare/v1.5.0...v1.6.0) (2026-12-15)
 
 
