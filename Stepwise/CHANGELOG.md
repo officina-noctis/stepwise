@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.4](https://github.com/officina-noctis/stepwise/compare/v1.6.3...v1.6.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* offer chained quests only after their prerequisite is turned in ([#103](https://github.com/officina-noctis/stepwise/issues/103)) ([fe22bd2](https://github.com/officina-noctis/stepwise/commit/fe22bd2d734c8b67867dc9df5deabdbd2e90b928))
+
 ## [1.6.3](https://github.com/officina-noctis/stepwise/compare/v1.6.2...v1.6.3) (2026-12-18)
 
 
