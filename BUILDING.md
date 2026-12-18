@@ -30,7 +30,7 @@ python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
 - `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, and the zones of a few
   coordinates.
 - `out/match-report.txt` lists the quests left ambiguous or not found.
-- The NPCs a step targets are the quest's objective mobs, and QuestieDB's `startedBy` and `finishedBy` NPCs for Accept and Turn in steps. The German and French names of these NPCs come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere). The quest item a step can use is, as in Questie, the quest log's own item (`GetQuestLogSpecialItemInfo`) first, then QuestieDB's `sourceItemId`, shown only if it has a "Use:" effect.
+- The NPCs a step targets are the quest's objective mobs, and QuestieDB's `startedBy` and `finishedBy` NPCs for Accept and Turn in steps. The German and French names of these NPCs come from QuestieDB's `l10n/Forever` folder, beside `--questie` (`--l10n` to point elsewhere). A Train step points to, and targets, your class trainer: the build takes the class trainers from QuestieDB's `subName` and picks, per class, the one the step names, else the one in the city it names or nearest the steps around it. The quest item a step can use is, as in Questie, the quest log's own item (`GetQuestLogSpecialItemInfo`) first, then QuestieDB's `sourceItemId`, shown only if it has a "Use:" effect.
 
 ## Tests
 

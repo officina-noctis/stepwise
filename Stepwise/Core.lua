@@ -200,6 +200,19 @@ function FG:RelinkFromLog()
     return changed
 end
 
+-- Train steps with no written spot point to your class's trainer the build found for them.
+function FG:PlaceTrainSteps()
+    for _, ch in pairs(Data.chapters) do
+        for _, st in ipairs(ch.steps) do
+            if st.k == "TR" and st.tc and (not st.c or st.trainSpot) then
+                local t = st.tc[self.classToken]
+                st.c = t and { { t[1], t[2], t[3] } } or nil
+                st.trainSpot = t and true or nil
+            end
+        end
+    end
+end
+
 function FG:BuildIndexes()
     self.keySteps = nil    -- rebuilt from the route on the next quest log check
     self.idByKey, self.keyById = {}, {}
@@ -2274,6 +2287,7 @@ function handlers.PLAYER_LOGIN()
     FG.classToken = (select(2, UnitClass("player")) or ""):lower()
     FG.factionToken = (UnitFactionGroup and UnitFactionGroup("player") or "Alliance"):lower()
     FG.raceToken = FG.NormRace(select(2, UnitRace("player")), FG.factionToken)
+    FG:PlaceTrainSteps()
     FG:ApplyRoute()
     FG:BuildIndexes()
     FG:MarkFlightChecksForReview()
@@ -2462,8 +2476,76 @@ function handlers.LOOT_OPENED()
     FG:ClearNearbySpawns()
 end
 
+-- Train steps: done when you close your class trainer having learned something there, or with
+-- nothing left to learn. A profession or riding trainer, or a look without training, isn't it.
+local trainerVisit
+
+local function trainerAvailable()
+    if not GetNumTrainerServices or not GetTrainerServiceInfo then return nil end
+    -- the "available" filter off: the list doesn't tell
+    if GetTrainerServiceTypeFilter and not GetTrainerServiceTypeFilter("available") then return nil end
+    local n = 0
+    for i = 1, GetNumTrainerServices() or 0 do
+        local _, _, kind = GetTrainerServiceInfo(i)
+        if kind == "available" then n = n + 1 end
+    end
+    return n
+end
+
+-- true: a trainer of your class; false: another class's; nil: not one QuestieDB knows.
+function FG:IsMyClassTrainer(npc, step)
+    if not npc then return nil end
+    local t = step and step.tc and step.tc[self.classToken]
+    if t and t[4] == npc then return true end
+    if not self.trainerClass then
+        self.trainerClass = {}
+        for cls, ids in pairs(Data.trainers or {}) do
+            for _, id in ipairs(ids) do
+                self.trainerClass[id] = self.trainerClass[id] or {}
+                self.trainerClass[id][cls] = true
+            end
+        end
+    end
+    local c = self.trainerClass[npc]
+    if not c then return nil end
+    return c[self.classToken] == true
+end
+
+function FG:TrainVisitDone(v, step)
+    if not v or v.trade then return false end
+    local mine = self:IsMyClassTrainer(v.npc, step)
+    if mine == false then return false end
+    if v.learned then return true end
+    return mine == true and v.avail == 0
+end
+
+function handlers.TRAINER_SHOW()
+    trainerVisit = {
+        npc = npcIdFromGuid(safe(UnitGUID("npc"))),
+        trade = IsTradeskillTrainer and IsTradeskillTrainer() and true or false,
+        avail = trainerAvailable(),
+    }
+end
+
+function handlers.TRAINER_UPDATE()
+    if not trainerVisit then return end
+    local n = trainerAvailable()
+    -- fewer spells to learn than before: one was just learned
+    if n and trainerVisit.avail and n < trainerVisit.avail then trainerVisit.learned = true end
+    trainerVisit.avail = n
+end
+
+function handlers.LEARNED_SPELL_IN_TAB()
+    if trainerVisit then trainerVisit.learned = true end
+end
+
 function handlers.TRAINER_CLOSED()
-    if FG.ready then FG:CheckCurrentKind("TR") end
+    -- the game can send it twice: the second finds no visit
+    local v = trainerVisit
+    trainerVisit = nil
+    if not FG.ready or not v then return end
+    local cur = FG:CurrentStep()
+    if cur and cur.k == "TR" and FG:TrainVisitDone(v, cur) then FG:MarkDone(cur) end
 end
 
 function handlers.TAXIMAP_OPENED()

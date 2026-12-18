@@ -3160,3 +3160,54 @@ do
     firstLogin(1)
     realprint("ALL OK first start for your level, TomTom at login, icons, options")
 end
+
+-- Train steps: your class's trainer as the spot and the target; done only at a class trainer of
+-- yours, having learned something or with nothing left
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    local ts
+    for _, cid in ipairs(ns.Data.route) do
+        for _, s2 in ipairs(ns.Data.chapters[cid].steps) do
+            if not ts and s2.k == "TR" and s2.trainSpot and FG:IsVisible(s2) then ts = s2 end
+        end
+    end
+    check(ts, "a priest's Train step with no written spot")
+    local t = ts.tc.priest
+    check(ts.c and ts.c[1][1] == t[1] and ts.c[1][3] == t[3], "the step points to the trainer: " .. ts.id .. " " .. t[3])
+    local names = FG:StepTargets(ts)
+    check(names and names[1] == FG:NpcName(t[4]), "the row targets the trainer: " .. tostring(names and names[1]))
+    FG:SetChapter(ts.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[ts.chapter].steps) do if s2.index < ts.index then FG.CDB.done[s2.id] = true end end
+    FG:Refresh()
+    check(FG:CurrentStep() == ts, "the Train step is current")
+    local services, trade = {}, false
+    GetNumTrainerServices = function() return #services end
+    GetTrainerServiceInfo = function(i) return "Spell " .. i, "", services[i] end
+    IsTradeskillTrainer = function() return trade end
+    local function visit(npc, before, after, learnedEvent)
+        npcGuid = npc and ("Creature-0-1-2-3-" .. npc .. "-0") or nil
+        services = before
+        fire("TRAINER_SHOW")
+        if after then services = after fire("TRAINER_UPDATE") end
+        if learnedEvent then fire("LEARNED_SPELL_IN_TAB") end
+        fire("TRAINER_CLOSED")
+        fire("TRAINER_CLOSED")
+        return FG:IsDone(ts)
+    end
+    local other
+    for cls, ids in pairs(ns.Data.trainers) do if cls == "warrior" then other = ids[1] end end
+    trade = true
+    check(not visit(4000001, { "available" }, {}, true), "a profession trainer: not done")
+    trade = false
+    check(not visit(other, { "available" }, {}, true), "a warrior trainer: not done")
+    check(not visit(t[4], { "available", "available", "unavailable" }), "your trainer, nothing learned: not done")
+    check(not visit(4000002, { "available" }), "a trainer QuestieDB doesn't know, nothing learned: not done")
+    check(visit(t[4], { "available", "available" }, { "available", "used" }), "your trainer, a spell learned: done")
+    FG.CDB.done[ts.id] = nil
+    check(visit(t[4], { "unavailable", "used" }), "your trainer with nothing left to learn: done")
+    FG.CDB.done[ts.id] = nil
+    check(visit(4000002, { "available" }, nil, true), "a trainer QuestieDB doesn't know, a spell learned: done")
+    GetNumTrainerServices, GetTrainerServiceInfo, IsTradeskillTrainer, npcGuid = nil, nil, nil, nil
+    wipe(FG.CDB.done)
+    realprint("ALL OK train steps")
+end
