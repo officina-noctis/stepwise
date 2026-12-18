@@ -2782,7 +2782,27 @@ do
     FG:ToggleOptions()
     FG:ToggleOptions()
     local lockBox = FG.optionsFrame.controls.locked
+    -- unlocked by default: a drag on a row or on the title moves the window, until the button is up
+    check(FG.DB.ui.locked == false, "the window is unlocked by default")
+    local dragRow
+    for _, r in ipairs(FG.frame.rows) do if r:IsShown() and r.step then dragRow = r break end end
+    local mouseDown = true
+    IsMouseButtonDown = function() return mouseDown end
+    for _, src in ipairs({ dragRow, FG.frame.titleBtn }) do
+        src:GetScript("OnDragStart")(src)
+        check(FG.windowDragging and FG.targetsMoving, "drag from a row or the title: the window moves")
+        FG.frame:GetScript("OnUpdate")(FG.frame, 0.1)
+        check(FG.windowDragging, "the button still down: the window keeps moving")
+        mouseDown = false
+        FG.frame:GetScript("OnUpdate")(FG.frame, 0.1)
+        check(not FG.windowDragging and not FG.targetsMoving and FG.frame:GetScript("OnUpdate") == nil,
+            "the button released: the drag ends")
+        mouseDown = true
+    end
     lockBox:GetScript("OnClick")(lockBox)
+    dragRow:GetScript("OnDragStart")(dragRow)
+    check(not FG.windowDragging, "locked: a drag doesn't move the window")
+    IsMouseButtonDown = nil
     check(FG.DB.ui.locked and not FG.frame.grip:IsShown(), "lock in the options: the resize grip goes at once")
     lockBox:GetScript("OnClick")(lockBox)
     check(not FG.DB.ui.locked and FG.frame.grip:IsShown() and #FG.frame.grip.dots == 6,
@@ -2804,6 +2824,23 @@ do
     check(rowXP and rowXP:find(FG.FormatNumber(xp) .. " XP", 1, true), "prep menu: the dungeon's XP on its line")
     check(rawget(FG.prepMenu, "hint") == nil, "prep menu: no subtitle")
     FG.prepMenu:Hide()
+    -- the game says 0 XP for a quest not in the log: unknown, not 0 (Alcaz Island's quests with
+    -- no XP in QuestieDB)
+    local nox
+    for key, q2 in pairs(ns.Data.quests) do
+        if q2.id and not (ns.Data.questXP and ns.Data.questXP[q2.id]) then nox = q2.id break end
+    end
+    GetQuestLogRewardXP = function(id) return qlog[id] and 1234 or 0 end
+    local x1, s1 = FG:LogQuestXP(nox)
+    check(x1 == nil and s1 == nil, "not in the log and no XP in the data: unknown, not the game's 0")
+    qlog[nox] = { title = "x", complete = false }; qorder[#qorder + 1] = nox
+    check(FG:LogQuestXP(nox) == 1234, "in the log: the game's figure")
+    qlog[nox] = nil; qorder[#qorder] = nil
+    local lv0 = level
+    level = 60
+    check(FG:LogQuestXP(nox) == 0, "level 60: no XP, not unknown")
+    level = lv0
+    GetQuestLogRewardXP = nil
     level = 1
     FG:SetWindowSize("medium")
     realprint("ALL OK 0.9.9 scroll bar, resize, prep XP")
