@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.2](https://github.com/officina-noctis/stepwise/compare/v1.6.1...v1.6.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* drag the window from its title and rows, unknown XP for quests not in the log ([#99](https://github.com/officina-noctis/stepwise/issues/99)) ([cffeb9c](https://github.com/officina-noctis/stepwise/commit/cffeb9c3c1f56c8e5190501ecf58ffc4f9378cab))
+
 ## [1.6.1](https://github.com/officina-noctis/stepwise/compare/v1.6.0...v1.6.1) (2026-12-16)
 
 
