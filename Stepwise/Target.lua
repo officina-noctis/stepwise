@@ -1,6 +1,6 @@
 -- Stepwise: targeting the NPCs of a step, and using its quest item. A click on a step targets, besides
 -- setting the waypoint as on any row: the quest giver on an Accept step, the NPC that takes the quest
--- on a Turn in step, and on a Do step the nearest mob it still needs. A step whose quest item has a
+-- on a Turn in step, on a Do step the nearest mob it still needs, and on a Train step your trainer. A step whose quest item has a
 -- "Use:" effect shows it on the right; a click uses it.
 -- Targeting and items need secure buttons: the game lets an addon change them only out of combat.
 -- So the buttons sit on UIParent over the rows, placed out of combat, and in combat the guide keeps
@@ -26,9 +26,17 @@ function FG:NpcName(id)
 end
 
 -- Names of the NPCs a step is about, nil when there are none: the quest giver of an Accept step,
--- the NPC that takes a Turn in step, and the mobs a Do step still needs.
+-- the NPC that takes a Turn in step, the mobs a Do step still needs, your class's trainer on a
+-- Train step.
 function FG:StepTargets(step)
-    if not step or not step.q then return nil end
+    if not step then return nil end
+    -- a Train step: your class's trainer
+    if step.k == "TR" then
+        local t = step.tc and step.tc[self.classToken]
+        local name = t and self:NpcName(t[4])
+        return name and { name } or nil
+    end
+    if not step.q then return nil end
     local out, seen = {}, {}
     local function add(ids)
         for _, id in ipairs(ids) do

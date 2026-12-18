@@ -26,6 +26,7 @@ import argparse
 import json
 import math
 import re
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -558,6 +559,98 @@ GUIDE_CLASSES = ["priest"]   # replaced by the classes route.yaml lists for the 
 CLASS_RACES = {"priest": ["gnome"]}  # class -> races the guide is written for (route.yaml races)
 MAX_OBJECTIVE_POINTS = None  # keep every spawn: the addon picks the nearest ones in game
 MAX_NPC_POINTS = 3
+
+
+def class_trainers(qdb):
+    """class -> {"ids": every trainer of the class, "spots": [(npc, x, y, uiMap, name)] of those
+    with a spawn}. A mage's portal trainers teach the teleports and portals."""
+    out = {}
+    for nid, e in qdb.npcs.items():
+        sub = (e.get("subName") or "").strip()
+        m = re.fullmatch(r"(\w+) Trainer", sub)
+        cls = m and m.group(1).lower()
+        if sub.startswith("Portal") and sub.endswith("Trainer"):
+            cls = "mage"
+        if cls not in GUIDE_CLASSES:
+            continue
+        t = out.setdefault(cls, {"ids": set(), "spots": []})
+        t["ids"].add(nid)
+        for x, y, ui in qdb.points(e.get("spawns")):
+            t["spots"].append((nid, x, y, ui, e.get("name") or ""))
+    return out
+
+
+def place_trainers(chapters_out, cids, trainers, zone_maps):
+    """st.tc on each Train step: {class: [x, y, zone, npc]}, the trainer the step means."""
+    zone_of = {}
+    for name, ui in sorted(zone_maps.items(), key=lambda kv: -len(kv[0])):
+        if ui:
+            zone_of.setdefault(ui, name)
+    plain = lambda t: re.sub(r"\|c[0-9a-fA-F]{8}|\|r", "", t or "")
+    # a place by its name ("the Cathedral of Light"): the zone of the steps that name it with a spot
+    PLACE_RE = re.compile(r"\b(?:in|on|at) the ((?:[A-Z][\w']+)(?: (?:of|the|[A-Z][\w']+))*)")
+    place_zones = {}
+    for cid in cids:
+        for st in chapters_out[cid]["steps"]:
+            c = st.get("c")
+            if c and zone_maps.get(c[0][2]):
+                for m in PLACE_RE.finditer(plain(st.get("en"))):
+                    place_zones.setdefault(m.group(1), Counter())[zone_maps[c[0][2]]] += 1
+    for cid in cids:
+        steps = chapters_out[cid]["steps"]
+        for i, st in enumerate(steps):
+            if st["k"] != "TR":
+                continue
+            text = plain(st.get("en"))
+            classes = (st.get("f") or {}).get("class")
+            classes = classes.split(",") if classes else GUIDE_CLASSES
+            # where the step is: its written spot, else the nearest step with one (back first)
+            anchor = None
+            for j in [i] + list(range(i - 1, -1, -1)) + list(range(i + 1, len(steps))):
+                c, dest = steps[j].get("c"), steps[j].get("dest")
+                if j < i and steps[j]["k"] in ("G", "H") and zone_maps.get(dest):
+                    anchor = (None, None, zone_maps[dest])     # "fly from Southshore to Ironforge"
+                    break
+                if c and zone_maps.get(c[0][2]):
+                    anchor = (c[0][0], c[0][1], zone_maps[c[0][2]])
+                    break
+            # a city named in the text ("from your class trainer in Thunder Bluff")
+            named_zone = None
+            for name, ui in zone_maps.items():
+                if ui and re.search(r"\bin (the )?%s\b" % re.escape(name), text):
+                    if not named_zone or len(name) > len(named_zone[0]):
+                        named_zone = (name, ui)
+            if not named_zone:
+                for m in PLACE_RE.finditer(text):
+                    z = place_zones.get(m.group(1))
+                    if z:
+                        named_zone = (m.group(1), z.most_common(1)[0][0])
+                        break
+            tc = {}
+            for cls in classes:
+                spots = (trainers.get(cls) or {}).get("spots") or []
+                if not spots:
+                    continue
+                # the trainer the text names, nearest the step
+                pick = [sp for sp in spots if len(sp[4]) > 3 and sp[4] in text]
+                if not pick and st.get("c"):
+                    # a written spot: the class's trainer standing there
+                    x, y, ui = st["c"][0][0], st["c"][0][1], zone_maps.get(st["c"][0][2])
+                    pick = [sp for sp in spots if sp[3] == ui and (sp[1] - x) ** 2 + (sp[2] - y) ** 2 <= 16]
+                if not pick and named_zone:
+                    pick = [sp for sp in spots if sp[3] == named_zone[1]]
+                    if not pick:
+                        continue    # the class has no trainer in the city the step names
+                if not pick and anchor and not st.get("c"):
+                    pick = [sp for sp in spots if sp[3] == anchor[2]]
+                if not pick:
+                    continue
+                if anchor and anchor[0] is not None:
+                    pick.sort(key=lambda sp: (sp[3] != anchor[2], (sp[1] - anchor[0]) ** 2 + (sp[2] - anchor[1]) ** 2))
+                nid, x, y, ui, _ = pick[0]
+                if zone_of.get(ui):
+                    tc[cls] = [x, y, zone_of[ui], nid]
+            st["tc"] = tc or None
 
 
 def norm_name(s):
@@ -1395,6 +1488,15 @@ def main():
             if st["k"] == "G" and d and norm_name(d) in npc_names and norm_name(d) not in zone_names:
                 st["dest"] = None
 
+    # Train steps: the class trainers QuestieDB knows. Each step gets, per class, the trainer it
+    # means (st.tc[class] = {x, y, zone, npc}): the one it names, else the class's trainer in the
+    # city it names or nearest the chapter's steps around it. The addon points there when the step
+    # has no written spot, targets the trainer, and checks the step off only at your class trainer.
+    trainers = {}
+    if args.questie:
+        trainers = class_trainers(qdb)
+        place_trainers(chapters_out, route_out + prep_out, trainers, zone_maps)
+
     # race -> quest ID, on a key whose steps stand for race-split instances with other IDs
     for key, sibs in race_siblings.items():
         by_race = {}
@@ -1508,6 +1610,8 @@ def main():
         loc = npc_name_lookup(l10n) if l10n.exists() else {}
         wanted = {n for q in quests.values() for ids in (q.get("tg") or []) for n in ids}
         wanted |= {n for q in quests.values() for f in ("gn", "fn") for n in (q.get(f) or [])}
+        wanted |= {t[3] for cid in route_out + prep_out for st in chapters_out[cid]["steps"]
+                   for t in (st.get("tc") or {}).values()}
         for nid in sorted(wanted):
             en = qdb.npcs[nid].get("name")
             npc_names["en"][nid] = en
@@ -1539,6 +1643,7 @@ def main():
         "  raceNames = %s," % lua_val({r: m.get("name") or r for r, m in route.get("races", {}).items()}),
         "  zoneMaps = %s," % lua_val({k: v for k, v in sorted(zone_maps.items()) if v}),
         "  npcNames = %s," % lua_val(npc_names),
+        "  trainers = %s," % lua_val({c: sorted(t["ids"]) for c, t in sorted(trainers.items())}),
         "  quests = {",
     ]
     for key, q in quests.items():
