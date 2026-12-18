@@ -156,6 +156,8 @@ local function overlay(i)
     local b = pool[i]
     if b then return b end
     b = newSecureButton("StepwiseTarget" .. i)
+    -- a drag that starts on a row moves the window, as on the rows without targets
+    if FG.PassDrag then FG.PassDrag(b) end
     b:SetScript("PostClick", overlayPostClick)
     b:SetScript("OnEnter", overlayEnter)
     b:SetScript("OnLeave", overlayLeave)
@@ -227,11 +229,13 @@ function FG:PlaceTargets()
         self:MarkItems()
         return
     end
+    -- the window is moving: the buttons wait for it to stop (one may be carrying the drag)
+    if self.targetsMoving then return end
     self.targetsDirty = nil
     self:HookTargetFrame()
     local f = self.frame
     local used, usedItems = 0, 0
-    if f and f:IsShown() and not self.targetsMoving then
+    if f and f:IsShown() then
         local ui = UIParent:GetEffectiveScale()
         for _, row in ipairs(f.rows) do
             local s = row:GetEffectiveScale() / ui
@@ -288,21 +292,18 @@ function FG:UpdateItemCooldowns()
     end
 end
 
--- The window moves: the buttons wait for it to stop (out of combat), then follow it.
+-- The window hides: the buttons go with it.
 function FG:HookTargetFrame()
     local f = self.frame
     if not f or f.targetHooked then return end
     f.targetHooked = true
-    f:HookScript("OnDragStart", function()
-        if InCombatLockdown() then return end
-        FG.targetsMoving = true
-        FG:PlaceTargets()
-    end)
-    f:HookScript("OnDragStop", function()
-        FG.targetsMoving = nil
-        FG:PlaceTargets()
-    end)
     f:HookScript("OnHide", function() FG:PlaceTargets() end)
+end
+
+-- The buttons stay put while the window moves (one may be carrying the drag), then follow it.
+function FG:OnWindowDrag(moving)
+    self.targetsMoving = moving or nil
+    if not moving then self:PlaceTargets() end
 end
 
 -- Names in the client's language: the guide has English, German and French ones; the others (and

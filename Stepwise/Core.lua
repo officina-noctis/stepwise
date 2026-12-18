@@ -1088,9 +1088,12 @@ end
 
 -- XP of a quest in the log: the game's own figure (GetQuestLogRewardXP, Forever 1.60.1), which
 -- already counts your level and any XP bonus. QuestieDB's table when the game gives nothing yet
--- (quest data not loaded) or the function isn't there.
+-- (quest data not loaded), the function isn't there, or the quest isn't in the log: the game
+-- says 0 for those, which isn't their XP.
 function FG:LogQuestXP(id)
-    if GetQuestLogRewardXP then
+    -- at the level cap no quest gives XP, known or not
+    if (UnitLevel("player") or 1) >= (self.MAX_LEVEL or 60) then return 0, "data" end
+    if GetQuestLogRewardXP and C_QuestLog.GetLogIndexForQuestID(id) then
         local ok, xp = pcall(GetQuestLogRewardXP, id)
         xp = ok and tonumber(xp)
         if xp and (xp > 0 or not (Data.questXP and Data.questXP[id])) then return xp, "game" end

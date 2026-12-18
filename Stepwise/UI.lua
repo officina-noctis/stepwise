@@ -385,9 +385,40 @@ local function skinRow(row, width)
     row.tag:SetWidth(row.textW)
 end
 
+-- Dragging the window: from its empty spots, and from the title and the rows, which pass the drag on.
+function FG:WindowDragStart()
+    local f = self.frame
+    if not f or self.DB.ui.locked or (self.TargetsLocked and self:TargetsLocked()) then return end
+    f:StartMoving()
+    self.windowDragging = true
+    if self.OnWindowDrag then self:OnWindowDrag(true) end
+    -- the release can reach a button that's gone: the mouse button decides when the drag ends
+    f:SetScript("OnUpdate", function()
+        if not IsMouseButtonDown("LeftButton") then FG:WindowDragStop() end
+    end)
+end
+
+function FG:WindowDragStop()
+    local f = self.frame
+    if not f or not self.windowDragging then return end
+    self.windowDragging = nil
+    f:SetScript("OnUpdate", nil)
+    f:StopMovingOrSizing()
+    local point, _, relPoint, x, y = f:GetPoint()
+    self.CDB.pos = { point, relPoint, x, y }
+    if self.OnWindowDrag then self:OnWindowDrag(false) end
+end
+
+function FG.PassDrag(b)
+    b:RegisterForDrag("LeftButton")
+    b:SetScript("OnDragStart", function() FG:WindowDragStart() end)
+    b:SetScript("OnDragStop", function() FG:WindowDragStop() end)
+end
+
 local function createRow(parent)
     local row = CreateFrame("Button", nil, parent)
     row:RegisterForClicks("LeftButtonUp", "RightButtonUp")
+    FG.PassDrag(row)
 
     row.bg = row:CreateTexture(nil, "BACKGROUND")
     row.bg:SetAllPoints()
@@ -502,15 +533,7 @@ function FG:CreateUI()
         f:SetMaxResize(FG.MAX_W, FG.MAX_H)
     end
     f:EnableMouse(true)
-    f:RegisterForDrag("LeftButton")
-    f:SetScript("OnDragStart", function(frame)
-        if not FG.DB.ui.locked and not (FG.TargetsLocked and FG:TargetsLocked()) then frame:StartMoving() end
-    end)
-    f:SetScript("OnDragStop", function(frame)
-        frame:StopMovingOrSizing()
-        local point, _, relPoint, x, y = frame:GetPoint()
-        FG.CDB.pos = { point, relPoint, x, y }
-    end)
+    FG.PassDrag(f)
     local pos = self.CDB.pos
     if pos then
         f:SetPoint(pos[1], UIParent, pos[2], pos[3], pos[4])
@@ -610,6 +633,7 @@ function FG:CreateUI()
     f.title:SetWordWrap(false)
     -- the chapter's title opens the list of chapters (the dungeon preps, in a prep)
     f.titleBtn = CreateFrame("Button", nil, f)
+    FG.PassDrag(f.titleBtn)
     f.titleBtn.hl = f.titleBtn:CreateTexture(nil, "HIGHLIGHT")
     f.titleBtn.hl:SetAllPoints()
     f.titleBtn.hl:SetColorTexture(1, 1, 1, 0.08)
@@ -1385,7 +1409,7 @@ function FG:CreateMinimapButton()
             "Drag: move this button" })
     end)
     b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    -- the only OnUpdate of the addon, while dragging
+    -- an OnUpdate only while dragging
     b:SetScript("OnDragStart", function(s)
         s:SetScript("OnUpdate", function()
             local mx, my = Minimap:GetCenter()
