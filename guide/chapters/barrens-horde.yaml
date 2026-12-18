@@ -783,34 +783,10 @@ sections:
     fr: '**Miner''s Fortune** auprès de Dizzywig : la Cats Eye Emerald est un drop rare qui peut demander plus de 25 kills. Ignore-la.'
   - id: cx102
     k: A
-    en: '**Southsea Freebooters** and **The Missing Shipment** from Gazlowe, on the top floor of his house @(62.7,36.2)'
-    it: '**Southsea Freebooters** e **The Missing Shipment** da Gazlowe, all''ultimo piano della sua casa @(62.7,36.2)'
-    de: '**Southsea Freebooters** und **The Missing Shipment** von Gazlowe, im obersten Stock seines Hauses @(62.7,36.2)'
-    fr: '**Southsea Freebooters** et **The Missing Shipment** auprès de Gazlowe, à l''étage supérieur de sa maison @(62.7,36.2)'
-  - id: cx103
-    k: T
-    en: '**The Missing Shipment** to Wharfmaster Dizzywig @(63.4,38.5)'
-    it: '**The Missing Shipment** a Wharfmaster Dizzywig @(63.4,38.5)'
-    de: '**The Missing Shipment** bei Wharfmaster Dizzywig abgeben @(63.4,38.5)'
-    fr: '**The Missing Shipment** à Wharfmaster Dizzywig @(63.4,38.5)'
-  - id: cx104
-    k: A
-    en: '**The Missing Shipment** from Wharfmaster Dizzywig'
-    it: '**The Missing Shipment** da Wharfmaster Dizzywig'
-    de: '**The Missing Shipment** von Wharfmaster Dizzywig'
-    fr: '**The Missing Shipment** auprès de Wharfmaster Dizzywig'
-  - id: cx105
-    k: T
-    en: '**The Missing Shipment** to Gazlowe @(62.7,36.2)'
-    it: '**The Missing Shipment** a Gazlowe @(62.7,36.2)'
-    de: '**The Missing Shipment** bei Gazlowe abgeben @(62.7,36.2)'
-    fr: '**The Missing Shipment** à Gazlowe @(62.7,36.2)'
-  - id: cx106
-    k: A
-    en: '**Stolen Booty** from Gazlowe'
-    it: '**Stolen Booty** da Gazlowe'
-    de: '**Stolen Booty** von Gazlowe'
-    fr: '**Stolen Booty** auprès de Gazlowe'
+    en: '**Southsea Freebooters** from Gazlowe, on the top floor of his house @(62.7,36.2)'
+    it: '**Southsea Freebooters** da Gazlowe, all''ultimo piano della sua casa @(62.7,36.2)'
+    de: '**Southsea Freebooters** von Gazlowe, im obersten Stock seines Hauses @(62.7,36.2)'
+    fr: '**Southsea Freebooters** auprès de Gazlowe, à l''étage supérieur de sa maison @(62.7,36.2)'
   - id: cx107
     k: A
     en: '**Parts and Pieces** from Wrenix the Wretched, beside the house @(63.1,36.3)'
@@ -871,12 +847,6 @@ sections:
     it: '**WANTED: Baron Longshore**: la sua testa da Baron Longshore, che si muove tra gli accampamenti @(63.3,49.0)'
     de: '**WANTED: Baron Longshore**: sein Kopf von Baron Longshore, der zwischen den Lagern läuft @(63.3,49.0)'
     fr: '**WANTED: Baron Longshore** : sa tête sur Baron Longshore, qui marche entre les camps @(63.3,49.0)'
-  - id: cx117
-    k: D
-    en: '**Stolen Booty**: the Shipment of Boots @(62.6,49.6) and the Telescopic Lens in the crate marked Fragile @(63.6,49.2)'
-    it: '**Stolen Booty**: la Shipment of Boots @(62.6,49.6) e la Telescopic Lens nella cassa con scritto Fragile @(63.6,49.2)'
-    de: '**Stolen Booty**: die Shipment of Boots @(62.6,49.6) und die Telescopic Lens in der Kiste mit der Aufschrift Fragile @(63.6,49.2)'
-    fr: '**Stolen Booty** : le Shipment of Boots @(62.6,49.6) et la Telescopic Lens dans la caisse marquée Fragile @(63.6,49.2)'
   - id: cx118
     k: D
     en: '**Stolen Silver**: the Stolen Silver, south-west along the coast @(58.0,53.9)'
@@ -885,16 +855,58 @@ sections:
     fr: '**Stolen Silver** : le Stolen Silver, vers le sud-ouest le long de la côte @(58.0,53.9)'
   - id: cx119
     k: T
-    en: '**Southsea Freebooters**, **WANTED: Baron Longshore** and **Stolen Booty** to Gazlowe @(62.7,36.2)'
-    it: '**Southsea Freebooters**, **WANTED: Baron Longshore** e **Stolen Booty** a Gazlowe @(62.7,36.2)'
-    de: '**Southsea Freebooters**, **WANTED: Baron Longshore** und **Stolen Booty** bei Gazlowe abgeben @(62.7,36.2)'
-    fr: '**Southsea Freebooters**, **WANTED: Baron Longshore** et **Stolen Booty** à Gazlowe @(62.7,36.2)'
+    en: '**Southsea Freebooters** and **WANTED: Baron Longshore** to Gazlowe @(62.7,36.2)'
+    it: '**Southsea Freebooters** e **WANTED: Baron Longshore** a Gazlowe @(62.7,36.2)'
+    de: '**Southsea Freebooters** und **WANTED: Baron Longshore** bei Gazlowe abgeben @(62.7,36.2)'
+    fr: '**Southsea Freebooters** et **WANTED: Baron Longshore** à Gazlowe @(62.7,36.2)'
   - id: cx120
     k: T
     en: '**Parts and Pieces** to Wrenix the Wretched @(63.1,36.3)'
     it: '**Parts and Pieces** a Wrenix the Wretched @(63.1,36.3)'
     de: '**Parts and Pieces** bei Wrenix the Wretched abgeben @(63.1,36.3)'
     fr: '**Parts and Pieces** à Wrenix the Wretched @(63.1,36.3)'
+  - id: cx225
+    k: A
+    en: '**The Missing Shipment** from Gazlowe @(62.7,36.2)'
+    it: '**The Missing Shipment** da Gazlowe @(62.7,36.2)'
+    de: '**The Missing Shipment** von Gazlowe @(62.7,36.2)'
+    fr: '**The Missing Shipment** auprès de Gazlowe @(62.7,36.2)'
+  - id: cx103
+    k: T
+    en: '**The Missing Shipment** to Wharfmaster Dizzywig @(63.4,38.5)'
+    it: '**The Missing Shipment** a Wharfmaster Dizzywig @(63.4,38.5)'
+    de: '**The Missing Shipment** bei Wharfmaster Dizzywig abgeben @(63.4,38.5)'
+    fr: '**The Missing Shipment** à Wharfmaster Dizzywig @(63.4,38.5)'
+  - id: cx104
+    k: A
+    en: '**The Missing Shipment** from Wharfmaster Dizzywig'
+    it: '**The Missing Shipment** da Wharfmaster Dizzywig'
+    de: '**The Missing Shipment** von Wharfmaster Dizzywig'
+    fr: '**The Missing Shipment** auprès de Wharfmaster Dizzywig'
+  - id: cx105
+    k: T
+    en: '**The Missing Shipment** to Gazlowe @(62.7,36.2)'
+    it: '**The Missing Shipment** a Gazlowe @(62.7,36.2)'
+    de: '**The Missing Shipment** bei Gazlowe abgeben @(62.7,36.2)'
+    fr: '**The Missing Shipment** à Gazlowe @(62.7,36.2)'
+  - id: cx106
+    k: A
+    en: '**Stolen Booty** from Gazlowe'
+    it: '**Stolen Booty** da Gazlowe'
+    de: '**Stolen Booty** von Gazlowe'
+    fr: '**Stolen Booty** auprès de Gazlowe'
+  - id: cx117
+    k: D
+    en: '**Stolen Booty**: back at the pirate camps, the Shipment of Boots @(62.6,49.6) and the Telescopic Lens in the crate marked Fragile @(63.6,49.2)'
+    it: '**Stolen Booty**: di nuovo negli accampamenti dei pirati, la Shipment of Boots @(62.6,49.6) e la Telescopic Lens nella cassa con scritto Fragile @(63.6,49.2)'
+    de: '**Stolen Booty**: zurück in den Piratenlagern, die Shipment of Boots @(62.6,49.6) und die Telescopic Lens in der Kiste mit der Aufschrift Fragile @(63.6,49.2)'
+    fr: '**Stolen Booty** : de retour dans les camps de pirates, le Shipment of Boots @(62.6,49.6) et la Telescopic Lens dans la caisse marquée Fragile @(63.6,49.2)'
+  - id: cx226
+    k: T
+    en: '**Stolen Booty** to Gazlowe @(62.7,36.2)'
+    it: '**Stolen Booty** a Gazlowe @(62.7,36.2)'
+    de: '**Stolen Booty** bei Gazlowe abgeben @(62.7,36.2)'
+    fr: '**Stolen Booty** à Gazlowe @(62.7,36.2)'
   - id: cx121
     k: G
     en: 'fly to the Crossroads from Bragok @(63.1,37.2)'

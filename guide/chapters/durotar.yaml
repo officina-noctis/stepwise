@@ -26,6 +26,49 @@ sections:
     it: '**Cutting Teeth** e **Wayward Weapons** da Gornek'
     de: '**Cutting Teeth** und **Wayward Weapons** von Gornek'
     fr: '**Cutting Teeth** et **Wayward Weapons** auprès de Gornek'
+  - id: du024
+    k: A
+    class: [warlock]
+    en: '**Vile Familiars** from Ruzan, outside the Den @(42.6,69.0)'
+    it: '**Vile Familiars** da Ruzan, fuori dalla Den @(42.6,69.0)'
+    de: '**Vile Familiars** von Ruzan, vor dem Den @(42.6,69.0)'
+    fr: '**Vile Familiars** auprès de Ruzan, devant le Den @(42.6,69.0)'
+  - id: du025
+    k: D
+    en: '**Cutting Teeth** and **Wayward Weapons**: 10 Mottled Boars, and the Abandoned Training Weapons on the ground, east of the Den @(44.2,64.8)'
+    it: '**Cutting Teeth** e **Wayward Weapons**: 10 Mottled Boar, e le Abandoned Training Weapon a terra, a est della Den @(44.2,64.8)'
+    de: '**Cutting Teeth** und **Wayward Weapons**: 10 Mottled Boars, und die Abandoned Training Weapons auf dem Boden, östlich des Den @(44.2,64.8)'
+    fr: '**Cutting Teeth** et **Wayward Weapons** : 10 Mottled Boars, et les Abandoned Training Weapons par terre, à l''est du Den @(44.2,64.8)'
+  - id: du026
+    k: A
+    en: '**Sarkoth** from Hana''zua, on the hill north-west of the Den @(40.6,62.6)'
+    it: '**Sarkoth** da Hana''zua, sulla collina a nord-ovest della Den @(40.6,62.6)'
+    de: '**Sarkoth** von Hana''zua, auf dem Hügel nordwestlich des Den @(40.6,62.6)'
+    fr: '**Sarkoth** auprès de Hana''zua, sur la colline au nord-ouest du Den @(40.6,62.6)'
+  - id: du027
+    k: D
+    en: '**Sarkoth**: Sarkoth''s Mangled Claw from Sarkoth, a big scorpid south of Hana''zua @(40.5,66.8)'
+    it: '**Sarkoth**: Sarkoth''s Mangled Claw da Sarkoth, uno scorpide grosso a sud di Hana''zua @(40.5,66.8)'
+    de: '**Sarkoth**: Sarkoth''s Mangled Claw von Sarkoth, einem großen Skorpid südlich von Hana''zua @(40.5,66.8)'
+    fr: '**Sarkoth** : la Sarkoth''s Mangled Claw sur Sarkoth, un gros scorpide au sud de Hana''zua @(40.5,66.8)'
+  - id: du028
+    k: T
+    en: '**Sarkoth** to Hana''zua'
+    it: '**Sarkoth** a Hana''zua'
+    de: '**Sarkoth** bei Hana''zua abgeben'
+    fr: '**Sarkoth** à Hana''zua'
+  - id: du029
+    k: A
+    en: '**Sarkoth** from Hana''zua: tell Gornek'
+    it: '**Sarkoth** da Hana''zua: avvisa Gornek'
+    de: '**Sarkoth** von Hana''zua: Sag es Gornek'
+    fr: '**Sarkoth** auprès de Hana''zua : préviens Gornek'
+  - id: du030
+    k: T
+    en: '**Cutting Teeth** and **Sarkoth** to Gornek'
+    it: '**Cutting Teeth** e **Sarkoth** a Gornek'
+    de: '**Cutting Teeth** und **Sarkoth** bei Gornek abgeben'
+    fr: '**Cutting Teeth** et **Sarkoth** à Gornek'
   - id: du004
     k: A
     class: [warrior]
@@ -179,49 +222,6 @@ sections:
     it: '**Simple Parchment** e **Simple Tablet** a Frang, fuori dalla Den @(42.9,69.4)'
     de: '**Simple Parchment** und **Simple Tablet** bei Frang abgeben, vor dem Den @(42.9,69.4)'
     fr: '**Simple Parchment** et **Simple Tablet** à Frang, devant le Den @(42.9,69.4)'
-  - id: du024
-    k: A
-    class: [warlock]
-    en: '**Vile Familiars** from Ruzan, outside the Den @(42.6,69.0)'
-    it: '**Vile Familiars** da Ruzan, fuori dalla Den @(42.6,69.0)'
-    de: '**Vile Familiars** von Ruzan, vor dem Den @(42.6,69.0)'
-    fr: '**Vile Familiars** auprès de Ruzan, devant le Den @(42.6,69.0)'
-  - id: du025
-    k: D
-    en: '**Cutting Teeth** and **Wayward Weapons**: 10 Mottled Boars, and the Abandoned Training Weapons on the ground, east of the Den @(44.2,64.8)'
-    it: '**Cutting Teeth** e **Wayward Weapons**: 10 Mottled Boar, e le Abandoned Training Weapon a terra, a est della Den @(44.2,64.8)'
-    de: '**Cutting Teeth** und **Wayward Weapons**: 10 Mottled Boars, und die Abandoned Training Weapons auf dem Boden, östlich des Den @(44.2,64.8)'
-    fr: '**Cutting Teeth** et **Wayward Weapons** : 10 Mottled Boars, et les Abandoned Training Weapons par terre, à l''est du Den @(44.2,64.8)'
-  - id: du026
-    k: A
-    en: '**Sarkoth** from Hana''zua, on the hill north-west of the Den @(40.6,62.6)'
-    it: '**Sarkoth** da Hana''zua, sulla collina a nord-ovest della Den @(40.6,62.6)'
-    de: '**Sarkoth** von Hana''zua, auf dem Hügel nordwestlich des Den @(40.6,62.6)'
-    fr: '**Sarkoth** auprès de Hana''zua, sur la colline au nord-ouest du Den @(40.6,62.6)'
-  - id: du027
-    k: D
-    en: '**Sarkoth**: Sarkoth''s Mangled Claw from Sarkoth, a big scorpid south of Hana''zua @(40.5,66.8)'
-    it: '**Sarkoth**: Sarkoth''s Mangled Claw da Sarkoth, uno scorpide grosso a sud di Hana''zua @(40.5,66.8)'
-    de: '**Sarkoth**: Sarkoth''s Mangled Claw von Sarkoth, einem großen Skorpid südlich von Hana''zua @(40.5,66.8)'
-    fr: '**Sarkoth** : la Sarkoth''s Mangled Claw sur Sarkoth, un gros scorpide au sud de Hana''zua @(40.5,66.8)'
-  - id: du028
-    k: T
-    en: '**Sarkoth** to Hana''zua'
-    it: '**Sarkoth** a Hana''zua'
-    de: '**Sarkoth** bei Hana''zua abgeben'
-    fr: '**Sarkoth** à Hana''zua'
-  - id: du029
-    k: A
-    en: '**Sarkoth** from Hana''zua: tell Gornek'
-    it: '**Sarkoth** da Hana''zua: avvisa Gornek'
-    de: '**Sarkoth** von Hana''zua: Sag es Gornek'
-    fr: '**Sarkoth** auprès de Hana''zua : préviens Gornek'
-  - id: du030
-    k: T
-    en: '**Cutting Teeth** and **Sarkoth** to Gornek'
-    it: '**Cutting Teeth** e **Sarkoth** a Gornek'
-    de: '**Cutting Teeth** und **Sarkoth** bei Gornek abgeben'
-    fr: '**Cutting Teeth** et **Sarkoth** à Gornek'
   - id: du031
     k: A
     en: '**Sting of the Scorpid** from Gornek'

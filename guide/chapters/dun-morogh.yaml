@@ -1401,16 +1401,28 @@ sections:
     fr: '**Dawn in the Mountains** à Father Gavin @(57.6,44.8)'
   - id: dm105
     k: A
-    en: '**Finding Warmth**, **Rime''s Wrath** and **Treacherous Cold** from Father Gavin'
-    it: '**Finding Warmth**, **Rime''s Wrath** e **Treacherous Cold** da Father Gavin'
-    de: '**Finding Warmth**, **Rime''s Wrath** und **Treacherous Cold** von Father Gavin'
-    fr: '**Finding Warmth**, **Rime''s Wrath** et **Treacherous Cold** auprès de Father Gavin'
+    en: '**Finding Warmth** from Father Gavin'
+    it: '**Finding Warmth** da Father Gavin'
+    de: '**Finding Warmth** von Father Gavin'
+    fr: '**Finding Warmth** auprès de Father Gavin'
   - id: dm106
     k: D
     en: '**Finding Warmth**: 14 pieces of firewood from the fallen white trunks south of the refuge'
     it: '**Finding Warmth**: 14 pezzi di firewood dai tronchi bianchi caduti a sud della refuge'
     de: '**Finding Warmth**: 14 Stück Feuerholz von den umgestürzten weißen Stämmen südlich des Refuge'
     fr: '**Finding Warmth** : 14 morceaux de bois de chauffage sur les troncs blancs tombés au sud du refuge'
+  - id: dm237
+    k: T
+    en: '**Finding Warmth** to Father Gavin'
+    it: '**Finding Warmth** a Father Gavin'
+    de: '**Finding Warmth** bei Father Gavin abgeben'
+    fr: '**Finding Warmth** à Father Gavin'
+  - id: dm238
+    k: A
+    en: '**Rime''s Wrath** and **Treacherous Cold** from Father Gavin'
+    it: '**Rime''s Wrath** e **Treacherous Cold** da Father Gavin'
+    de: '**Rime''s Wrath** und **Treacherous Cold** von Father Gavin'
+    fr: '**Rime''s Wrath** et **Treacherous Cold** auprès de Father Gavin'
   - id: dm107
     k: D
     en: '**Rime''s Wrath**: destroy 10 minor ice elementals'
@@ -1425,10 +1437,10 @@ sections:
     fr: '**Treacherous Cold** : récupère les fusils des montagnards tombés'
   - id: dm109
     k: T
-    en: '**Finding Warmth**, **Rime''s Wrath** and **Treacherous Cold** to Father Gavin'
-    it: '**Finding Warmth**, **Rime''s Wrath** e **Treacherous Cold** a Father Gavin'
-    de: '**Finding Warmth**, **Rime''s Wrath** und **Treacherous Cold** bei Father Gavin abgeben'
-    fr: '**Finding Warmth**, **Rime''s Wrath** et **Treacherous Cold** à Father Gavin'
+    en: '**Rime''s Wrath** and **Treacherous Cold** to Father Gavin'
+    it: '**Rime''s Wrath** e **Treacherous Cold** a Father Gavin'
+    de: '**Rime''s Wrath** und **Treacherous Cold** bei Father Gavin abgeben'
+    fr: '**Rime''s Wrath** et **Treacherous Cold** à Father Gavin'
   - id: dm110
     k: A
     en: 'the second **Rime''s Wrath** from Father Gavin: kill Avala and take its core. If you can''t finish it now, turn it in when you come back at 16.'
@@ -1526,15 +1538,33 @@ sections:
     fr: '**A Visitor to Dun Morogh** à Earthseer Farsen @(64.8,58.4)'
   - id: dm125
     k: A
-    en: '**Farsen''s Watch** and **Nip ''Em in the Bud** from Earthseer Farsen'
-    it: '**Farsen''s Watch** e **Nip ''Em in the Bud** da Earthseer Farsen'
-    de: '**Farsen''s Watch** und **Nip ''Em in the Bud** von Earthseer Farsen'
-    fr: '**Farsen''s Watch** et **Nip ''Em in the Bud** auprès d''Earthseer Farsen'
+    en: '**Farsen''s Watch** from Earthseer Farsen'
+    it: '**Farsen''s Watch** da Earthseer Farsen'
+    de: '**Farsen''s Watch** von Earthseer Farsen'
+    fr: '**Farsen''s Watch** auprès d''Earthseer Farsen'
+  - id: dm239
+    k: D
+    en: '**Farsen''s Watch**: ask Farsen for his far sight and watch the Dark Iron camp'
+    it: '**Farsen''s Watch**: chiedi a Farsen la sua far sight e osserva il campo Dark Iron'
+    de: '**Farsen''s Watch**: Bitte Farsen um seine Fernsicht und beobachte das Dark Iron-Lager'
+    fr: '**Farsen''s Watch** : demande à Farsen sa vision lointaine et observe le camp des Dark Iron'
+  - id: dm240
+    k: T
+    en: '**Farsen''s Watch** to Earthseer Farsen'
+    it: '**Farsen''s Watch** a Earthseer Farsen'
+    de: '**Farsen''s Watch** bei Earthseer Farsen abgeben'
+    fr: '**Farsen''s Watch** à Earthseer Farsen'
+  - id: dm241
+    k: A
+    en: '**Nip ''Em in the Bud** from Earthseer Farsen'
+    it: '**Nip ''Em in the Bud** da Earthseer Farsen'
+    de: '**Nip ''Em in the Bud** von Earthseer Farsen'
+    fr: '**Nip ''Em in the Bud** auprès d''Earthseer Farsen'
   - k: N
-    en: These are level 13 quests. If the Dark Iron Spies are too tough at 11, leave them for the *Dun Morogh II · Hall of Thanes* chapter. The spies drop the Underground Map (level 15), which starts the dungeon quest.
-    it: Sono quest di livello 13. Se all'11 i Dark Iron Spy sono troppo duri, lasciale per il capitolo *Dun Morogh II · Hall of Thanes*. Gli spy droppano l'Underground Map (livello 15), da cui parte la quest del dungeon.
-    de: 'Das sind Quests für Level 13. Wenn die Dark Iron Spies mit 11 zu zäh sind, heb sie für das Kapitel *Dun Morogh II · Hall of Thanes* auf. Die Spies droppen die Underground Map (Level 15), die die Dungeon-Quest startet.'
-    fr: 'Ce sont des quêtes de niveau 13. Si les Dark Iron Spies sont trop durs au niveau 11, laisse-les pour le chapitre *Dun Morogh II · Hall of Thanes*. Les spies lâchent la Underground Map (niveau 15), qui lance la quête de donjon.'
+    en: Nip 'Em in the Bud is a level 13 quest. If the Dark Iron Spies are too tough at 11, leave it for the *Dun Morogh II · Hall of Thanes* chapter. The spies drop the Underground Map (level 15), which starts the dungeon quest.
+    it: Nip 'Em in the Bud è una quest di livello 13. Se all'11 i Dark Iron Spy sono troppo duri, lasciala per il capitolo *Dun Morogh II · Hall of Thanes*. Gli spy droppano l'Underground Map (livello 15), da cui parte la quest del dungeon.
+    de: 'Nip ''Em in the Bud ist eine Quest für Level 13. Wenn die Dark Iron Spies mit 11 zu zäh sind, heb sie für das Kapitel *Dun Morogh II · Hall of Thanes* auf. Die Spies droppen die Underground Map (Level 15), die die Dungeon-Quest startet.'
+    fr: 'Nip ''Em in the Bud est une quête de niveau 13. Si les Dark Iron Spies sont trop durs au niveau 11, laisse-la pour le chapitre *Dun Morogh II · Hall of Thanes*. Les spies lâchent la Underground Map (niveau 15), qui lance la quête de donjon.'
   - id: dm126
     k: G
     en: 'North Gate Outpost @(83.9,39.2)'

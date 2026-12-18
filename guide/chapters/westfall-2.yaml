@@ -26,12 +26,6 @@ sections:
     it: 'la **The Defias Brotherhood** successiva da Gryan Stoutmantle: porta il biglietto a Master Mathias Shaw a Stormwind'
     de: 'das nächste **The Defias Brotherhood** von Gryan Stoutmantle: Bring die Notiz zu Master Mathias Shaw in Stormwind'
     fr: 'le **The Defias Brotherhood** suivant auprès de Gryan Stoutmantle : apporte la note à Master Mathias Shaw à Stormwind'
-  - id: w2004
-    k: A
-    en: '**Red Silk Bandanas** from Scout Riell, at the top of the tower @(56.7,47.4)'
-    it: '**Red Silk Bandanas** da Scout Riell, in cima alla torre @(56.7,47.4)'
-    de: '**Red Silk Bandanas** von Scout Riell, oben im Turm @(56.7,47.4)'
-    fr: '**Red Silk Bandanas** auprès de Scout Riell, en haut de la tour @(56.7,47.4)'
   - id: w2005
     k: G
     en: 'fly to Stormwind @(56.6,52.7)'
@@ -267,6 +261,12 @@ sections:
     it: '**The Defias Brotherhood** a Gryan Stoutmantle'
     de: '**The Defias Brotherhood** bei Gryan Stoutmantle abgeben'
     fr: '**The Defias Brotherhood** à Gryan Stoutmantle'
+  - id: w2004
+    k: A
+    en: '**Red Silk Bandanas** from Scout Riell, at the top of the tower @(56.7,47.4)'
+    it: '**Red Silk Bandanas** da Scout Riell, in cima alla torre @(56.7,47.4)'
+    de: '**Red Silk Bandanas** von Scout Riell, oben im Turm @(56.7,47.4)'
+    fr: '**Red Silk Bandanas** auprès de Scout Riell, en haut de la tour @(56.7,47.4)'
   - id: w2030
     k: A
     en: 'the last **The Defias Brotherhood** from Gryan Stoutmantle: kill Edwin VanCleef in the Deadmines'

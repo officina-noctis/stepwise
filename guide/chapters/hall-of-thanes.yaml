@@ -15,10 +15,10 @@ sections:
     fr: 'depuis Thelsamar, prends la route vers l''ouest par South Gate Pass pour retourner à Dun Morogh @(64.8,58.4)'
   - id: ht002
     k: A
-    en: '**Farsen''s Watch** and **Nip ''Em in the Bud** from Earthseer Farsen, on the hillside above Gol''Bolar Quarry, if you didn''t take them at 11 @(64.8,58.4)'
-    it: '**Farsen''s Watch** e **Nip ''Em in the Bud** da Earthseer Farsen, sulla collina sopra Gol''Bolar Quarry, se non le hai prese all''11 @(64.8,58.4)'
-    de: '**Farsen''s Watch** und **Nip ''Em in the Bud** von Earthseer Farsen, am Hang über Gol''Bolar Quarry, falls du sie nicht mit 11 genommen hast @(64.8,58.4)'
-    fr: '**Farsen''s Watch** et **Nip ''Em in the Bud** auprès d''Earthseer Farsen, sur le flanc de colline au-dessus de Gol''Bolar Quarry, si tu ne les as pas prises au niveau 11 @(64.8,58.4)'
+    en: '**Farsen''s Watch** from Earthseer Farsen, on the hillside above Gol''Bolar Quarry, if you didn''t do it at 11 @(64.8,58.4)'
+    it: '**Farsen''s Watch** da Earthseer Farsen, sulla collina sopra Gol''Bolar Quarry, se non l''hai fatta all''11 @(64.8,58.4)'
+    de: '**Farsen''s Watch** von Earthseer Farsen, am Hang über Gol''Bolar Quarry, falls du sie nicht mit 11 gemacht hast @(64.8,58.4)'
+    fr: '**Farsen''s Watch** auprès d''Earthseer Farsen, sur le flanc de colline au-dessus de Gol''Bolar Quarry, si tu ne l''as pas faite au niveau 11 @(64.8,58.4)'
   - id: ht003
     k: D
     en: '**Farsen''s Watch**: ask Farsen for his far sight and watch the Dark Iron camp'
@@ -31,6 +31,12 @@ sections:
     it: '**Farsen''s Watch** a Earthseer Farsen'
     de: '**Farsen''s Watch** bei Earthseer Farsen abgeben'
     fr: '**Farsen''s Watch** à Earthseer Farsen'
+  - id: ht051
+    k: A
+    en: '**Nip ''Em in the Bud** from Earthseer Farsen, if you didn''t take it at 11'
+    it: '**Nip ''Em in the Bud** da Earthseer Farsen, se non l''hai presa all''11'
+    de: '**Nip ''Em in the Bud** von Earthseer Farsen, falls du sie nicht mit 11 genommen hast'
+    fr: '**Nip ''Em in the Bud** auprès d''Earthseer Farsen, si tu ne l''as pas prise au niveau 11'
   - id: ht005
     k: D
     en: '**Nip ''Em in the Bud**: 10 Dark Iron Spies around Ironband''s Compound, in southeast Dun Morogh @(76.7,60.7)'
