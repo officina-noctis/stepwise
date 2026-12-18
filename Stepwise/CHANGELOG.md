@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.3](https://github.com/officina-noctis/stepwise/compare/v1.6.2...v1.6.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* train steps point to your class trainer and check off only after training there ([#101](https://github.com/officina-noctis/stepwise/issues/101)) ([74a79c3](https://github.com/officina-noctis/stepwise/commit/74a79c30c5bf4e46f7e489cf828161171a667165))
+
 ## [1.6.2](https://github.com/officina-noctis/stepwise/compare/v1.6.1...v1.6.2) (2026-12-18)
 
 
