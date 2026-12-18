@@ -15,13 +15,6 @@ sections:
     it: '**Our Man in Theramore** da Master Mathias Shaw, nello SI:7 a Old Town @(78.3,70.7|Stormwind City)'
     de: '**Our Man in Theramore** von Master Mathias Shaw, bei SI:7 in Old Town @(78.3,70.7|Stormwind City)'
     fr: '**Our Man in Theramore** auprès de Master Mathias Shaw, au SI:7 dans Old Town @(78.3,70.7|Stormwind City)'
-  - id: xap002
-    k: A
-    loc: out
-    en: '**State Secrets** from Renzik "The Shiv", beside him @(78.3,71.2|Stormwind City)'
-    it: '**State Secrets** da Renzik "The Shiv", accanto a lui @(78.3,71.2|Stormwind City)'
-    de: '**State Secrets** von Renzik "The Shiv", direkt daneben @(78.3,71.2|Stormwind City)'
-    fr: '**State Secrets** auprès de Renzik "The Shiv", à côté de lui @(78.3,71.2|Stormwind City)'
   - id: xap003
     k: G
     loc: out
@@ -117,13 +110,6 @@ sections:
     it: '**A Bit of Wet Work**: la Ca''zass''s Head, dalla Tidemistress Ca''zass'
     de: '**A Bit of Wet Work**: Ca''zass''s Head, von Tidemistress Ca''zass'
     fr: '**A Bit of Wet Work** : la Ca''zass''s Head, sur Tidemistress Ca''zass'
-  - id: xap016
-    k: D
-    loc: in
-    en: '**State Secrets**: the Document Box Renzik is after'
-    it: '**State Secrets**: la Document Box che cerca Renzik'
-    de: '**State Secrets**: die Document Box, hinter der Renzik her ist'
-    fr: '**State Secrets** : la Document Box que cherche Renzik'
   - id: xap017
     k: A
     loc: in
@@ -192,10 +178,24 @@ sections:
   - id: xap026
     k: G
     loc: out
-    en: 'boat from Theramore to Menethil Harbor @(71.5,55.5) and fly to Stormwind'
-    it: 'nave da Theramore a Menethil Harbor @(71.5,55.5) e volo per Stormwind'
-    de: 'Schiff von Theramore nach Menethil Harbor @(71.5,55.5) und flieg nach Stormwind'
-    fr: 'prends le bateau de Theramore jusqu''à Menethil Harbor @(71.5,55.5) et vole jusqu''à Stormwind'
+    en: 'boat from Theramore to Menethil Harbor @(71.5,55.5), then fly to Sentinel Hill and ride to Moonbrook'
+    it: 'nave da Theramore a Menethil Harbor @(71.5,55.5), poi volo per Sentinel Hill e vai a Moonbrook'
+    de: 'Schiff von Theramore nach Menethil Harbor @(71.5,55.5), dann flieg nach Sentinel Hill und reite nach Moonbrook'
+    fr: 'prends le bateau de Theramore jusqu''à Menethil Harbor @(71.5,55.5), puis vole jusqu''à Sentinel Hill et va à Moonbrook'
+  - id: xap030
+    k: T
+    loc: out
+    en: '**More Valuable Than Gold** at Connery''s Trunk, upstairs in the Moonbrook inn: it holds the Document Box @(43.4,67.9|Westfall)'
+    it: '**More Valuable Than Gold** al Connery''s Trunk, al piano di sopra della locanda di Moonbrook: contiene il Document Box @(43.4,67.9|Westfall)'
+    de: '**More Valuable Than Gold** an Connery''s Trunk, oben im Gasthaus von Moonbrook: Darin liegt die Document Box @(43.4,67.9|Westfall)'
+    fr: '**More Valuable Than Gold** à Connery''s Trunk, à l''étage de l''auberge de Moonbrook : il contient la Document Box @(43.4,67.9|Westfall)'
+  - id: xap029
+    k: G
+    loc: out
+    en: 'fly from Sentinel Hill to Stormwind @(56.6,52.7|Westfall)'
+    it: 'vola da Sentinel Hill a Stormwind @(56.6,52.7|Westfall)'
+    de: 'flieg von Sentinel Hill nach Stormwind @(56.6,52.7|Westfall)'
+    fr: 'vole de Sentinel Hill jusqu''à Stormwind @(56.6,52.7|Westfall)'
   - id: xap027
     k: T
     loc: out
@@ -203,6 +203,13 @@ sections:
     it: '**Shaw Needs To Know** a Master Mathias Shaw @(78.3,70.7|Stormwind City)'
     de: '**Shaw Needs To Know** bei Master Mathias Shaw abgeben @(78.3,70.7|Stormwind City)'
     fr: '**Shaw Needs To Know** à Master Mathias Shaw @(78.3,70.7|Stormwind City)'
+  - id: xap032
+    k: A
+    loc: out
+    en: '**State Secrets** from Renzik "The Shiv": show him the Document Box @(78.3,71.2|Stormwind City)'
+    it: '**State Secrets** da Renzik "The Shiv": mostragli il Document Box @(78.3,71.2|Stormwind City)'
+    de: '**State Secrets** von Renzik "The Shiv": Zeig ihm die Document Box @(78.3,71.2|Stormwind City)'
+    fr: '**State Secrets** auprès de Renzik "The Shiv" : montre-lui la Document Box @(78.3,71.2|Stormwind City)'
   - id: xap028
     k: T
     loc: out
@@ -210,20 +217,6 @@ sections:
     it: '**State Secrets** a Renzik "The Shiv" @(78.3,71.2|Stormwind City)'
     de: '**State Secrets** bei Renzik "The Shiv" abgeben @(78.3,71.2|Stormwind City)'
     fr: '**State Secrets** à Renzik "The Shiv" @(78.3,71.2|Stormwind City)'
-  - id: xap029
-    k: G
-    loc: out
-    en: 'fly to Sentinel Hill @(71.0,72.5|Stormwind City) and ride to Moonbrook'
-    it: 'vola a Sentinel Hill @(71.0,72.5|Stormwind City) e vai a Moonbrook'
-    de: 'flieg nach Sentinel Hill @(71.0,72.5|Stormwind City) und reite nach Moonbrook'
-    fr: 'vole jusqu''à Sentinel Hill @(71.0,72.5|Stormwind City) et va à Moonbrook'
-  - id: xap030
-    k: T
-    loc: out
-    en: '**More Valuable Than Gold** at Connery''s Trunk, in Moonbrook @(43.4,67.9|Westfall)'
-    it: '**More Valuable Than Gold** al Connery''s Trunk, a Moonbrook @(43.4,67.9|Westfall)'
-    de: '**More Valuable Than Gold** an Connery''s Trunk, in Moonbrook @(43.4,67.9|Westfall)'
-    fr: '**More Valuable Than Gold** à Connery''s Trunk, à Moonbrook @(43.4,67.9|Westfall)'
   - id: xap031
     k: T
     loc: out
