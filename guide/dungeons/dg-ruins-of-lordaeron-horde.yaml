@@ -39,10 +39,10 @@ sections:
   - id: yrl005
     k: A
     loc: out
-    en: '**The Wrath of Rath''mael** from Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Only if you brought Riptear''s Heart to Deathguard Linnea.'
-    it: '**The Wrath of Rath''mael** da Deathguard Kristof, a Brill @(65.3,60.2|Tirisfal Glades). Solo se hai portato il Riptear''s Heart a Deathguard Linnea.'
-    de: '**The Wrath of Rath''mael** von Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Nur wenn du Riptear''s Heart bei Deathguard Linnea abgegeben hast.'
-    fr: '**The Wrath of Rath''mael** auprès de Deathguard Kristof, à Brill @(65.3,60.2|Tirisfal Glades). Seulement si tu as apporté Riptear''s Heart à Deathguard Linnea.'
+    en: '**The Wrath of Rath''mael** from Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Only if you did the second Rear Guard Patrol, bringing Riptear''s Heart to Deathguard Linnea.'
+    it: '**The Wrath of Rath''mael** da Deathguard Kristof, a Brill @(65.3,60.2|Tirisfal Glades). Solo se hai fatto la seconda Rear Guard Patrol, portando il Riptear''s Heart a Deathguard Linnea.'
+    de: '**The Wrath of Rath''mael** von Deathguard Kristof, in Brill @(65.3,60.2|Tirisfal Glades). Nur wenn du das zweite Rear Guard Patrol gemacht und Riptear''s Heart bei Deathguard Linnea abgegeben hast.'
+    fr: '**The Wrath of Rath''mael** auprès de Deathguard Kristof, à Brill @(65.3,60.2|Tirisfal Glades). Seulement si tu as fait le second Rear Guard Patrol, en apportant Riptear''s Heart à Deathguard Linnea.'
   - id: yrl006
     k: G
     loc: out

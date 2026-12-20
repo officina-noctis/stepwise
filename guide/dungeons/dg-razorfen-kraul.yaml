@@ -70,10 +70,10 @@ sections:
     k: A
     class: [warrior]
     loc: out
-    en: '**Fire Hardened Mail** from Furen Longbeard in Stormwind''s Dwarven District, if you have Furen''s Favor. Besides Roogug''s vial it needs a Galvanized Horn and 12 Charred Horns from the chimaeras of Stonetalon Mountains and 50 Scorched Spider Fangs from the Wetlands spiders: plan those on your way.'
-    it: '**Fire Hardened Mail** da Furen Longbeard nel Dwarven District di Stormwind, se hai Furen''s Favor. Oltre alla fiala di Roogug servono un Galvanized Horn e 12 Charred Horn dalle chimere di Stonetalon Mountains e 50 Scorched Spider Fang dai ragni delle Wetlands: organizzali lungo la strada.'
-    de: '**Fire Hardened Mail** von Furen Longbeard im Dwarven District von Stormwind, wenn du Furen''s Favor hast. Außer Roogugs Fläschchen braucht sie ein Galvanized Horn und 12 Charred Horns von den Chimären der Stonetalon Mountains und 50 Scorched Spider Fangs von den Spinnen der Wetlands: Plane das auf deinem Weg ein.'
-    fr: '**Fire Hardened Mail** auprès de Furen Longbeard, dans le Dwarven District de Stormwind, si tu as Furen''s Favor. En plus de la fiole de Roogug, il faut une Galvanized Horn et 12 Charred Horns sur les chimères de Stonetalon Mountains et 50 Scorched Spider Fangs sur les araignées des Wetlands : prévois-les en chemin.'
+    en: '**Fire Hardened Mail** from Furen Longbeard in Stormwind''s Dwarven District, if you did The Shieldsmith, the quest that gives Furen''s Favor. Besides Roogug''s vial it needs a Galvanized Horn and 12 Charred Horns from the chimaeras of Stonetalon Mountains and 50 Scorched Spider Fangs from the Wetlands spiders: plan those on your way.'
+    it: '**Fire Hardened Mail** da Furen Longbeard nel Dwarven District di Stormwind, se hai fatto The Shieldsmith, la quest che dà Furen''s Favor. Oltre alla fiala di Roogug servono un Galvanized Horn e 12 Charred Horn dalle chimere di Stonetalon Mountains e 50 Scorched Spider Fang dai ragni delle Wetlands: organizzali lungo la strada.'
+    de: '**Fire Hardened Mail** von Furen Longbeard im Dwarven District von Stormwind, wenn du The Shieldsmith gemacht hast, die Quest, die Furen''s Favor gibt. Außer Roogugs Fläschchen braucht sie ein Galvanized Horn und 12 Charred Horns von den Chimären der Stonetalon Mountains und 50 Scorched Spider Fangs von den Spinnen der Wetlands: Plane das auf deinem Weg ein.'
+    fr: '**Fire Hardened Mail** auprès de Furen Longbeard, dans le Dwarven District de Stormwind, si tu as fait The Shieldsmith, la quête qui donne Furen''s Favor. En plus de la fiole de Roogug, il faut une Galvanized Horn et 12 Charred Horns sur les chimères de Stonetalon Mountains et 50 Scorched Spider Fangs sur les araignées des Wetlands : prévois-les en chemin.'
 - title: {en: 3 · Inside, it: 3 · Dentro, de: '3 · Drinnen', fr: '3 · À l''intérieur'}
   steps:
   - id: xrk010

@@ -74,10 +74,10 @@ sections:
   - id: xsr009
     k: A
     loc: out
-    en: '**Of Forgotten Memories** from Tirion Fordring, in his hut by the river @(5.2,35.6|Eastern Plaguelands)'
-    it: '**Of Forgotten Memories** da Tirion Fordring, nella sua capanna sul fiume @(5.2,35.6|Eastern Plaguelands)'
-    de: '**Of Forgotten Memories** von Tirion Fordring, in seiner Hütte am Fluss @(5.2,35.6|Eastern Plaguelands)'
-    fr: '**Of Forgotten Memories** auprès de Tirion Fordring, dans sa hutte près de la rivière @(5.2,35.6|Eastern Plaguelands)'
+    en: '**Of Forgotten Memories** from Tirion Fordring, in his hut by the river @(5.2,35.6|Eastern Plaguelands), only after his Redemption quest'
+    it: '**Of Forgotten Memories** da Tirion Fordring, nella sua capanna sul fiume @(5.2,35.6|Eastern Plaguelands), solo dopo la sua quest Redemption'
+    de: '**Of Forgotten Memories** von Tirion Fordring, in seiner Hütte am Fluss @(5.2,35.6|Eastern Plaguelands), erst nach seiner Quest Redemption'
+    fr: '**Of Forgotten Memories** auprès de Tirion Fordring, dans sa hutte près de la rivière @(5.2,35.6|Eastern Plaguelands), seulement après sa quête Redemption'
   - id: xsr010
     k: D
     loc: out

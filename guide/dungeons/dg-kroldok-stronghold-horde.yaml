@@ -32,10 +32,10 @@ sections:
   - id: yks004
     k: A
     loc: out
-    en: '**Tome of Twilight** from Tran''gul @(59.5,44.0|The Riverglades)'
-    it: '**Tome of Twilight** da Tran''gul @(59.5,44.0|The Riverglades)'
-    de: '**Tome of Twilight** von Tran''gul @(59.5,44.0|The Riverglades)'
-    fr: '**Tome of Twilight** auprès de Tran''gul @(59.5,44.0|The Riverglades)'
+    en: '**Tome of Twilight** from Tran''gul @(59.5,44.0|The Riverglades), after It Is Time, Brother...'
+    it: '**Tome of Twilight** da Tran''gul @(59.5,44.0|The Riverglades), dopo It Is Time, Brother...'
+    de: '**Tome of Twilight** von Tran''gul @(59.5,44.0|The Riverglades), nach It Is Time, Brother...'
+    fr: '**Tome of Twilight** auprès de Tran''gul @(59.5,44.0|The Riverglades), après It Is Time, Brother...'
   - id: yks005
     k: G
     loc: out
