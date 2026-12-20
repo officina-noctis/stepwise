@@ -26,6 +26,7 @@ import argparse
 import json
 import math
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -1039,6 +1040,99 @@ GENERIC_WORDS = {"mountaineer", "captain", "chief", "engineer", "pilot", "senato
                  "deputy", "marshal", "father", "brother", "sister", "high", "priestess", "priest"}
 
 
+def filters_meet(a, b):
+    """Whether a character can see both steps: their class and race filters overlap."""
+    for k in ("class", "race"):
+        x, y = (a or {}).get(k), (b or {}).get(k)
+        if x and y and not {s.strip() for s in x.split(",")} & {s.strip() for s in y.split(",")}:
+            return False
+    return True
+
+
+def objects(groups):
+    """The object IDs of a QuestieDB startedBy / finishedBy: {npcs, objects, items}."""
+    return set((groups or [])[1] or []) if len(groups or []) > 1 else set()
+
+
+def step_ids(q, f):
+    """A quest's IDs for the races a step is for: race-split quests have one per race
+    (To Valanaar: 92701 Alliance, 92579 Horde)."""
+    by_race = q.get("r") or {}
+    races = {r.strip() for r in ((f or {}).get("race") or "").split(",") if r.strip()}
+    if not races:
+        return {x for x in [q.get("id")] + list(by_race.values()) if x}
+    out = {by_race[r] for r in races if r in by_race}
+    if races - set(by_race) and q.get("id"):
+        out.add(q["id"])
+    return out
+
+
+def plain_words(text):
+    """Lowercase words between spaces, without the game's color codes, to look a title up."""
+    t = re.sub(r"\|c[0-9a-fA-F]{8}|\|r", " ", text or "")
+    return " %s " % " ".join(re.findall(r"[a-z0-9]+", t.lower()))
+
+
+def prereq_order(qdb, chapters_out, routes, prep_cids, quests, allowed):
+    """Accept steps offering a quest whose prerequisite the guide hasn't turned in by then.
+
+    A prerequisite counts as turned in when a Turn in step before it in the chapter has it, or,
+    for a chapter of the route, an earlier chapter of every route through it does. A prep guide
+    starts from nothing: it can be opened at any time. A step, its notes or its section that names
+    the prerequisite ("if you did For The Horde!") tells the player, and passes too."""
+    found = {}
+
+    def check(cid, before):
+        ch = chapters_out[cid]
+        steps = ch["steps"]
+        ids = [sorted({x for k in st.get("q") or () for x in step_ids(quests.get(k, {}), st.get("f"))})
+               for st in steps]
+        for i, st in enumerate(steps):
+            if st["k"] != "A" or st["id"] in allowed:
+                continue
+            sec = ch["sections"]["en"]
+            told = plain_words(" ".join([st["en"]] + (st.get("notes") or {}).get("en", [])
+                                        + [sec[st["sec"] - 1] if 0 < st["sec"] <= len(sec) else ""]))
+            for qid in ids[i]:
+                qq = qdb.quests.get(int(qid)) or {}
+                single = [p for p in as_list(qq.get("preQuestSingle"), 0) if isinstance(p, (int, float))]
+                group = [p for p in as_list(qq.get("preQuestGroup"), 0) if isinstance(p, (int, float))]
+
+                def met(p):
+                    pq = qdb.quests.get(int(p)) or {}
+                    name = plain_words(pq.get("name"))
+                    # the step's own title doesn't tell: "the next A Dark Threat Looms"
+                    if p in before or (name.strip() and name != plain_words(qq.get("name")) and name in told):
+                        return True
+                    # turned in at the object that offers this quest (Bitter Rivals at the barrel):
+                    # the steps before that take the player there are enough
+                    if objects(pq.get("finishedBy")) & objects(qq.get("startedBy")) and any(p in ids[j] for j in range(i)):
+                        return True
+                    return any(steps[j]["k"] == "T" and p in ids[j] and filters_meet(st.get("f"), steps[j].get("f"))
+                               for j in range(i))
+                # all of preQuestGroup, one of preQuestSingle
+                missing = [p for p in group if not met(p)]
+                if single and not any(met(p) for p in single):
+                    missing += single
+                if missing:
+                    def names(ps):
+                        return ["%s (%d)" % ((qdb.quests.get(int(p)) or {}).get("name") or p, p) for p in ps]
+                    parts = names(p for p in missing if p in group)
+                    if any(p not in group for p in missing):
+                        parts.append(" or ".join(names(p for p in missing if p not in group)))
+                    found.setdefault((st["id"], qid), "%s: %s (%d) needs %s turned in first, and the guide doesn't do it before" % (
+                        st["id"], qq.get("name") or qid, qid, " and ".join(parts)))
+        return {q for st, qs in zip(steps, ids) if st["k"] == "T" for q in qs}
+
+    for lst in routes.values():
+        before = set()
+        for cid in lst:
+            before = before | check(cid, before)
+    for cid in prep_cids:
+        check(cid, set())
+    return list(found.values())
+
+
 def after_word(text, word):
     """The part of a step after "from" / "to", where the guide names the NPC."""
     plain = BOLD_RE.sub(r"\1", text)
@@ -1095,9 +1189,11 @@ def main():
         known_ids = json.loads(Path(args.ids).read_text(encoding="utf-8"))
     overrides = {}
     coord_zones = {}   # step id -> zone of its written coordinates, when the guide doesn't name it
+    prereq_ok = {}     # step id -> why its quest may come before the prerequisite's turn-in
     if args.overrides and Path(args.overrides).exists():
         raw = json.loads(Path(args.overrides).read_text(encoding="utf-8"))
         coord_zones = raw.get("_coord_zones") or {}
+        prereq_ok = raw.get("_prereq_ok") or {}
         # quest key -> ID, where QuestieDB has several equal candidates the build can't tell apart
         known_ids.update({k: v for k, v in (raw.get("_ids") or {}).items() if not k.startswith("_")})
         overrides = {k: v for k, v in raw.items() if not k.startswith("_")}
@@ -1108,6 +1204,7 @@ def main():
     raw_text = {}
 
     problems = []
+    errors = []   # mistakes the game would show: the build fails on them
     route = load_yaml(guide / "route.yaml")
     global GUIDE_CLASSES, CLASS_RACES
     CLASS_RACES = {}
@@ -1533,6 +1630,8 @@ def main():
     for key in list(quests):
         if key in alias and key not in used_keys:
             del quests[key]
+    if args.questie:
+        errors += prereq_order(qdb, chapters_out, routes_out, prep_out, quests, prereq_ok)
 
     # A quest whose objectives the guide splits over several Do steps ("4 Kobold Diggers" here,
     # "6 Riverpaw Miners" there): each of those steps remembers the objectives it names, so it
@@ -1673,6 +1772,10 @@ def main():
     print("routes:", {n: len(l) for n, l in routes_out.items()})
     for p in problems:
         print("WARN", p)
+    for e in errors:
+        print("ERROR", e)
+    if errors:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

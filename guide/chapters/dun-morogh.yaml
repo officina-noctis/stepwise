@@ -1494,12 +1494,6 @@ sections:
     it: '**The Public Servant** da Senator Mehr Stonehallow'
     de: '**The Public Servant** von Senator Mehr Stonehallow'
     fr: '**The Public Servant** auprès de Senator Mehr Stonehallow'
-  - id: dm118
-    k: A
-    en: '**Stolen Blasting Powder** from Quarrymaster Thesten'
-    it: '**Stolen Blasting Powder** da Quarrymaster Thesten'
-    de: '**Stolen Blasting Powder** von Quarrymaster Thesten'
-    fr: '**Stolen Blasting Powder** auprès de Quarrymaster Thesten'
   - id: dm119
     k: D
     en: '**Those Blasted Troggs!**: 6 Rockjaw Skullthumpers at the quarry'
@@ -1512,18 +1506,36 @@ sections:
     it: '**The Public Servant**: 10 Rockjaw Bonesnapper nella miniera'
     de: '**The Public Servant**: 10 Rockjaw Bonesnappers in der Mine'
     fr: '**The Public Servant** : 10 Rockjaw Bonesnappers dans la mine'
-  - id: dm121
-    k: D
-    en: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder from the troggs east of Gol''Bolar'
-    it: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder dai trogg a est di Gol''Bolar'
-    de: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder von den Troggs östlich von Gol''Bolar'
-    fr: '**Stolen Blasting Powder** : 16 Stolen Blasting Powder sur les troggs à l''est de Gol''Bolar'
+  - id: dm118
+    k: A
+    en: '**Stolen Blasting Powder** from the Empty Powder Keg a quarry trogg drops: kill more troggs until you loot it'
+    it: '**Stolen Blasting Powder** dall''Empty Powder Keg che lascia un trogg della cava: uccidi altri trogg finché non lo trovi'
+    de: '**Stolen Blasting Powder** vom Empty Powder Keg, den ein Trogg im Steinbruch droppt: Töte weitere Troggs, bis du ihn hast'
+    fr: '**Stolen Blasting Powder** depuis l''Empty Powder Keg qu''un trogg de la carrière laisse tomber : tue d''autres troggs jusqu''à l''obtenir'
   - id: dm122
     k: T
     en: '**Those Blasted Troggs!**, **The Public Servant** and **Stolen Blasting Powder** at the quarry'
     it: '**Those Blasted Troggs!**, **The Public Servant** e **Stolen Blasting Powder** alla cava'
     de: '**Those Blasted Troggs!**, **The Public Servant** und **Stolen Blasting Powder** am Steinbruch abgeben'
     fr: '**Those Blasted Troggs!**, **The Public Servant** et **Stolen Blasting Powder** à la carrière'
+  - id: dm242
+    k: A
+    en: the next **Stolen Blasting Powder** from Quarrymaster Thesten
+    it: la **Stolen Blasting Powder** successiva da Quarrymaster Thesten
+    de: 'das nächste **Stolen Blasting Powder** von Quarrymaster Thesten'
+    fr: 'le **Stolen Blasting Powder** suivant auprès de Quarrymaster Thesten'
+  - id: dm121
+    k: D
+    en: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder from the troggs east of Gol''Bolar'
+    it: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder dai trogg a est di Gol''Bolar'
+    de: '**Stolen Blasting Powder**: 16 Stolen Blasting Powder von den Troggs östlich von Gol''Bolar'
+    fr: '**Stolen Blasting Powder** : 16 Stolen Blasting Powder sur les troggs à l''est de Gol''Bolar'
+  - id: dm243
+    k: T
+    en: '**Stolen Blasting Powder** to Quarrymaster Thesten'
+    it: '**Stolen Blasting Powder** a Quarrymaster Thesten'
+    de: '**Stolen Blasting Powder** bei Quarrymaster Thesten abgeben'
+    fr: '**Stolen Blasting Powder** à Quarrymaster Thesten'
   - id: dm123
     k: D
     en: '**A Visitor to Dun Morogh**: investigate the campsite overlooking Gol''Bolar Quarry'

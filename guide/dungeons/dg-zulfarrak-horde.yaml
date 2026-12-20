@@ -11,10 +11,10 @@ sections:
   - id: yzf001
     k: A
     loc: out
-    en: '**The Spider God** from Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), only if you did Apothecary Lydon''s venom sac chain in the Hinterlands'
-    it: '**The Spider God** dal Master Gadrin, a Sen''jin Village @(56.0,74.7|Durotar), solo se hai fatto la chain delle sacche di veleno dell''Apothecary Lydon nelle Hinterlands'
-    de: '**The Spider God** von Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), nur wenn du Apothecary Lydons Questreihe mit den Venom Sacs in den Hinterlands gemacht hast'
-    fr: '**The Spider God** auprès de Master Gadrin, à Sen''jin Village @(56.0,74.7|Durotar), seulement si tu as fait la chaîne des poches à venin d''Apothecary Lydon dans les Hinterlands'
+    en: '**The Spider God** from Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), only if you did Apothecary Lydon''s venom sac chain in the Hinterlands, up to Consult Master Gadrin'
+    it: '**The Spider God** dal Master Gadrin, a Sen''jin Village @(56.0,74.7|Durotar), solo se hai fatto la chain delle sacche di veleno dell''Apothecary Lydon nelle Hinterlands, fino a Consult Master Gadrin'
+    de: '**The Spider God** von Master Gadrin, in Sen''jin Village @(56.0,74.7|Durotar), nur wenn du Apothecary Lydons Questreihe mit den Venom Sacs in den Hinterlands bis Consult Master Gadrin gemacht hast'
+    fr: '**The Spider God** auprès de Master Gadrin, à Sen''jin Village @(56.0,74.7|Durotar), seulement si tu as fait la chaîne des poches à venin d''Apothecary Lydon dans les Hinterlands, jusqu''à Consult Master Gadrin'
   - id: yzf002
     k: A
     loc: out
