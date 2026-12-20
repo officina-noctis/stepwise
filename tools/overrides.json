@@ -66,6 +66,14 @@
   "ws092": "Un'Goro Crater",
   "ar024": "Hillsbrad Foothills"
  },
+ "_prereq_ok": {
+  "_why": "Accept steps the build lets come before the turn-in of their quest's prerequisite (it fails on any other): the guide says so, or QuestieDB's prerequisite is wrong",
+  "wo036": "Guarding Secrets has no prerequisite in QuestieDB's Lua database, the wiki or Wowhead: only the JSON export lists Wild Guardians",
+  "l2055": "the step before has the player read the Tome of Valor and give that quest (1649) straight back to Duthorian Rall",
+  "yrf003": "the step says it's the third Hidden Enemies, for players who did its first parts in Durotar",
+  "ysm004": "the step says it's only for players who did the Test of Lore chain from Thousand Needles and Stonetalon",
+  "ybd008": "the step says it's the next The Rise of the Machines, after its first part in the Burning Steppes chapter"
+ },
  "_ids": {
   "_why": "QuestieDB has the same title more than once and the score can't tell them apart: Contingency Plan once per trainer (the guide takes it from High Priestess Laurena, 376); Quel'ana's three Taming the Beast (94978 > 94979 > 94013); the Tome of Divinity started by the book (dwarf 1646, human 1642); The Binding at 10 after Surena Caledon (1689, not the level-20 Felsteed ones); Jarl Needs a Blade (1203 and Forever's 81570 complete together: 1203 has the item); A Cousin Abroad from Argent Officer Garush is the Horde's 97319 (92842 is Pureheart's); Ragefire Chasm's Hidden Enemies is the third part, 5728 (5726 and 5727 are Durotar's); Scarlet Monastery's Test of Lore steps are the chain's last two parts, 1160 and 6628; Razorfen Downs's An Unholy Alliance is the second part, 6521, for Malcin's head; both Sunken Temple guides take the first The Essence of Eranikus, 3373; Dire Maul's The Treasure of the Shen'dralar is the Alliance's 7462; Upper Blackrock Spire's Seal of Ascension is the second part, 4743, since the first is done in Lower Blackrock Spire; Shroud of the Winter Wilds is the first hand-in, 92859, with three potions (98462 is the repeat)",
   "yrf003:hidden-enemies": 5728,
