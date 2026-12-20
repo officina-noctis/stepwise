@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.5](https://github.com/officina-noctis/stepwise/compare/v1.6.4...v1.6.5) (2026-12-20)
+
+
+### Bug Fixes
+
+* offer quests only after the guide turns in their prerequisite ([#105](https://github.com/officina-noctis/stepwise/issues/105)) ([4eca3c4](https://github.com/officina-noctis/stepwise/commit/4eca3c45b43e8526c6a14a87439a575356729909))
+
 ## [1.6.4](https://github.com/officina-noctis/stepwise/compare/v1.6.3...v1.6.4) (2026-12-18)
 
 
