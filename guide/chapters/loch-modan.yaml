@@ -738,18 +738,6 @@ sections:
     it: Gli Young Threshadon (19–20) nuotano a sud e a ovest dell'isola, e sulla sponda est può esserci un rare, il Large Loch Crocolisk (22). Giraci intorno a nuoto.
     de: 'Young Threshadons (19–20) schwimmen südlich und westlich der Insel, und ein seltener Large Loch Crocolisk (22) kann am Ostufer liegen. Schwimm um sie herum.'
     fr: 'Des Young Threshadons (19–20) nagent au sud et à l''ouest de l''île, et un Large Loch Crocolisk (22) rare peut se trouver sur la rive est. Contourne-les à la nage.'
-  - id: lm064
-    k: D
-    en: '**Twisting the Knife**: take Marek''s Croc-Hunting Knife from Daggerfang (15), who roams the east shore @(62.0,44.0)'
-    it: '**Twisting the Knife**: prendi Marek''s Croc-Hunting Knife da Daggerfang (15), che gira sulla sponda est @(62.0,44.0)'
-    de: '**Twisting the Knife**: Nimm Marek''s Croc-Hunting Knife von Daggerfang (15), der am Ostufer umherstreift @(62.0,44.0)'
-    fr: '**Twisting the Knife** : prends le Marek''s Croc-Hunting Knife sur Daggerfang (15), qui rôde sur la rive est @(62.0,44.0)'
-  - id: lm065
-    k: T
-    en: '**Crocolisk Hunting** and **Twisting the Knife** to Marek Ironheart'
-    it: '**Crocolisk Hunting** e **Twisting the Knife** a Marek Ironheart'
-    de: '**Crocolisk Hunting** und **Twisting the Knife** bei Marek Ironheart abgeben'
-    fr: '**Crocolisk Hunting** et **Twisting the Knife** à Marek Ironheart'
   - id: lm066
     k: D
     en: '**Bingles'' Missing Supplies**: Screwdriver, Hammer, Blastencapper and Wrench at the Stonesplinter camp southeast of the dam @(48.4,20.5)'
@@ -761,12 +749,24 @@ sections:
     it: Stonesplinter Shaman e Bonesnapper (15–16) stanno intorno al Blastencapper. Puliscili uno alla volta.
     de: 'Stonesplinter Shamans und Bonesnappers (15–16) stehen rund um den Blastencapper. Räum sie einzeln.'
     fr: 'Des Stonesplinter Shamans et Bonesnappers (15–16) se tiennent autour du Blastencapper. Élimine-les un par un.'
+  - id: lm064
+    k: D
+    en: '**Twisting the Knife**: take Marek''s Croc-Hunting Knife from Daggerfang (15), who roams the east shore @(62.0,44.0)'
+    it: '**Twisting the Knife**: prendi Marek''s Croc-Hunting Knife da Daggerfang (15), che gira sulla sponda est @(62.0,44.0)'
+    de: '**Twisting the Knife**: Nimm Marek''s Croc-Hunting Knife von Daggerfang (15), der am Ostufer umherstreift @(62.0,44.0)'
+    fr: '**Twisting the Knife** : prends le Marek''s Croc-Hunting Knife sur Daggerfang (15), qui rôde sur la rive est @(62.0,44.0)'
   - id: lm067
     k: T
     en: '**Bingles'' Missing Supplies** to Bingles Blastenheimer'
     it: '**Bingles'' Missing Supplies** a Bingles Blastenheimer'
     de: '**Bingles'' Missing Supplies** bei Bingles Blastenheimer abgeben'
     fr: '**Bingles'' Missing Supplies** à Bingles Blastenheimer'
+  - id: lm065
+    k: T
+    en: '**Crocolisk Hunting** and **Twisting the Knife** to Marek Ironheart'
+    it: '**Crocolisk Hunting** e **Twisting the Knife** a Marek Ironheart'
+    de: '**Crocolisk Hunting** und **Twisting the Knife** bei Marek Ironheart abgeben'
+    fr: '**Crocolisk Hunting** et **Twisting the Knife** à Marek Ironheart'
   - id: lm068
     k: A
     en: '**Banner of the Fallen** from the body of Mountaineer Ylva in Stonesplinter Valley @(31.8,86.3). It is new in Forever.'
