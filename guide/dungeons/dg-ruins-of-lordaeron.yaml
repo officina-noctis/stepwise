@@ -11,10 +11,10 @@ sections:
   - id: xrl001
     k: G
     loc: out
-    en: 'take the boat from Menethil Harbor towards Auberdine and get off at Southshore, its first stop @(5.3,57.0|Wetlands)'
-    it: 'prendi la nave da Menethil Harbor verso Auberdine e scendi a Southshore, la prima fermata @(5.3,57.0|Wetlands)'
-    de: 'nimm das Schiff von Menethil Harbor Richtung Auberdine und steig in Southshore aus, dem ersten Halt @(5.3,57.0|Wetlands)'
-    fr: 'prends le bateau de Menethil Harbor vers Auberdine et descends à Southshore, la première escale @(5.3,57.0|Wetlands)'
+    en: 'take the boat from Menethil Harbor @(5.3,57.0|Wetlands) towards Auberdine and get off at Southshore, its first stop'
+    it: 'prendi la nave da Menethil Harbor @(5.3,57.0|Wetlands) verso Auberdine e scendi a Southshore, la prima fermata'
+    de: 'nimm das Schiff von Menethil Harbor @(5.3,57.0|Wetlands) Richtung Auberdine und steig in Southshore aus, dem ersten Halt'
+    fr: 'prends le bateau de Menethil Harbor @(5.3,57.0|Wetlands) vers Auberdine et descends à Southshore, la première escale'
   - id: xrl002
     k: G
     loc: out

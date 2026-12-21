@@ -674,6 +674,84 @@ def zone_maps_from_lua(path):
     return names, area_to_map
 
 
+def area_ids_from_lua(path):
+    """Zone and subzone name -> area IDs, from the same comments ("[271] = 1424, -- Southshore -> ...")."""
+    names = {}
+    if not path or not Path(path).exists():
+        return names
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\s*\[(\d+)\]\s*=\s*(\d+),\s*--\s*(.+)$", line)
+        if m and int(m.group(2)) and "Referenced" not in m.group(3) and "Synthetic" not in m.group(3):
+            names.setdefault(m.group(3).split("->")[0].strip(), []).append(int(m.group(1)))
+    return names
+
+
+def place_areas(name, area_ids):
+    """Area IDs of a place the guide names: the same name, else the shortest that starts with it
+    ("Grom'gol" -> Grom'gol Base Camp). The addon asks the game for their names in its language."""
+    p = place_norm(name)
+    if len(p) < 4:
+        return None
+    exact = [i for n, ids in area_ids.items() if place_norm(n) == p for i in ids]
+    if exact:
+        return sorted(exact)
+    pre = [(len(place_norm(n)), ids) for n, ids in area_ids.items()
+           if place_norm(n).startswith(p) or p.startswith(place_norm(n))]
+    if not pre:
+        return None
+    best = min(l for l, _ in pre)
+    return sorted(i for l, ids in pre if l == best for i in ids)
+
+
+def place_norm(s):
+    return norm_name(re.sub(r"^the\s+", "", (s or "").strip(), flags=re.I))
+
+
+# a clause that boards a flight, boat, zeppelin, tram or portal
+TRANSPORT_RE = re.compile(r"^(?:then\s+)?(?:fl(?:y|ies)\b|(?:take\s+)?(?:[\w']+\s+){0,3}flight\s+to\b"
+                          r"|(?:take\s+)?the\s+(?:[\w']+\s+)?(?:boat|zeppelin|tram|portal|skycutter)\b(?!\s+(?:is|lands)\b)"
+                          r"|boat\b|portal\s+(?:up|down|back)\b)", re.I)
+# a clause that moves on by other means: coordinates after it are where that leg ends
+MOVE_RE = re.compile(r"^(?:then\s+)?(?:ride|go|walk|run|get\s+off|follow|head|swim|cross|climb|enter|step|into|out|up|down"
+                     r"|through|north|south|east|west|back|past|along)\b", re.I)
+TRAVEL_TO_RE = re.compile(r"\bto\s+(?:the\s+)?([A-Z][\w']*(?:\s+(?:of\s+)?[A-Z][\w']*)*)")
+CLAUSE_SPLIT_RE = re.compile(r"[,;:]\s+|\s+and\s+|\s+then\s+")
+
+
+def travel_steps(all_steps, raw_text, area_ids):
+    """Go steps whose coordinates are where you board a flight, boat, zeppelin, tram or portal
+    (st.dep): done on arrival at the last stop the sentence names that the game knows as a zone or
+    subzone, else at the next step's place, never at the coordinates. Coordinates that come after
+    a leg on foot ("take the zeppelin, then get off at the tower @") are where the step ends."""
+    def is_place(name):
+        return bool(place_areas(name, area_ids))
+
+    for st in all_steps:
+        text = re.sub(r"\*\*?([^*]+)\*\*?", r"\1", raw_text.get(st["id"], ""))
+        at = text.find("@(")
+        if st["k"] != "G" or not st.get("c") or at < 0:
+            continue
+        start = max([m.end() for m in re.finditer(r"[.?](?:\s|$)", text[:at])] or [0])
+        end = re.search(r"[.?](?:\s|$)", text[at:])
+        sentence = text[start:at + end.start()] if end else text[start:]
+        clauses = [c.strip() for c in CLAUSE_SPLIT_RE.split(COORD_RE.sub("@", sentence))]
+        here = next(i for i, c in enumerate(clauses) if "@" in c)
+        rides = [i for i, c in enumerate(clauses) if TRANSPORT_RE.match(c)]
+        if not rides or (rides[-1] < here and any(MOVE_RE.match(c) for c in clauses[rides[-1] + 1:here + 1])):
+            continue
+        # each ride's "to X", and "get off at X" after a ride
+        legs = [TRAVEL_TO_RE.search(clauses[i]) for i in rides]
+        legs += [re.match(r"get\s+off\s+(?:at|in)\s+(?:the\s+)?([A-Z][\w']*(?:\s+[A-Z][\w']*)*)", c)
+                 for i, c in enumerate(clauses) if i > rides[0]]
+        stops = [m.group(1) for m in sorted((m for m in legs if m), key=lambda m: clauses.index(m.string))
+                 if is_place(m.group(1))]
+        dest = stops[-1] if stops else st.get("dest")
+        st["dest"], st["dep"] = dest if dest and is_place(dest) else None, True
+    for st in all_steps:
+        if st.get("dest"):
+            st["da"] = place_areas(st["dest"], area_ids)
+
+
 class Questie:
     def __init__(self, path):
         d = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -1031,6 +1109,8 @@ def match_quests(qdb, quests, key_steps, zone_maps, key_classes=None, key_races=
         # the NPCs that give and take the quest: a click on its Accept or Turn in step targets them
         q["gn"] = qdb.npc_ids(qq.get("startedBy")) or None
         q["fn"] = qdb.npc_ids(qq.get("finishedBy")) or None
+        # an optional lead-in: the game stops offering it once you have the quest it leads to
+        q["bc"] = qq.get("breadcrumbForQuestId") or None
     for q in quests.values():
         q.pop("qid", None)
     return report
@@ -1584,6 +1664,8 @@ def main():
             d = st.get("dest")
             if st["k"] == "G" and d and norm_name(d) in npc_names and norm_name(d) not in zone_names:
                 st["dest"] = None
+
+    travel_steps(all_steps, raw_text, area_ids_from_lua(args.zones))
 
     # Train steps: the class trainers QuestieDB knows. Each step gets, per class, the trainer it
     # means (st.tc[class] = {x, y, zone, npc}): the one it names, else the class's trainer in the

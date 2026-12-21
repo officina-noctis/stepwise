@@ -338,6 +338,7 @@ for id, row in pairs(db.quest) do
         objectives = qk.objectives, triggerEnd = qk.triggerEnd, preQuestSingle = qk.preQuestSingle,
         preQuestGroup = qk.preQuestGroup, nextQuestInChain = qk.nextQuestInChain, zoneOrSort = qk.zoneOrSort,
         exclusiveTo = qk.exclusiveTo, sourceItemId = qk.sourceItemId, objectivesText = qk.objectivesText,
+        breadcrumbForQuestId = qk.breadcrumbForQuestId, breadcrumbs = qk.breadcrumbs,
     })
 end
 for id, row in pairs(db.npc) do
