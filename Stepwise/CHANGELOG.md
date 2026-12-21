@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.6](https://github.com/officina-noctis/stepwise/compare/v1.6.5...v1.6.6) (2026-12-21)
+
+
+### Bug Fixes
+
+* check off travel steps on arrival and skip breadcrumbs the game no longer offers ([#107](https://github.com/officina-noctis/stepwise/issues/107)) ([9844046](https://github.com/officina-noctis/stepwise/commit/984404688490020cc2402498e73f69f129bf5eeb))
+
 ## [1.6.5](https://github.com/officina-noctis/stepwise/compare/v1.6.4...v1.6.5) (2026-12-20)
 
 
