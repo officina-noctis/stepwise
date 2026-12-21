@@ -520,10 +520,10 @@ sections:
     k: G
     class: [druid]
     race: [skyborne]
-    en: 'Silva Fil''naveth''s flight to Rut''theran Village, then the boat to Auberdine. Learn both flight paths on the way: you need them later. @(44.2,45.2|Moonglade)'
-    it: 'il volo di Silva Fil''naveth per Rut''theran Village, poi la nave per Auberdine. Impara i due flight path lungo la strada: ti serviranno. @(44.2,45.2|Moonglade)'
-    de: 'Silva Fil''naveths Flug nach Rut''theran Village, dann das Boot nach Auberdine. Lern unterwegs beide Flugpunkte: Du brauchst sie später. @(44.2,45.2|Moonglade)'
-    fr: 'le vol de Silva Fil''naveth jusqu''à Rut''theran Village, puis le bateau jusqu''à Auberdine. Apprends les deux points de vol en chemin : tu en auras besoin plus tard. @(44.2,45.2|Moonglade)'
+    en: 'Silva Fil''naveth''s flight to Rut''theran Village @(44.2,45.2|Moonglade), then the boat to Auberdine. Learn both flight paths on the way: you need them later.'
+    it: 'il volo di Silva Fil''naveth per Rut''theran Village @(44.2,45.2|Moonglade), poi la nave per Auberdine. Impara i due flight path lungo la strada: ti serviranno.'
+    de: 'Silva Fil''naveths Flug nach Rut''theran Village @(44.2,45.2|Moonglade), dann das Boot nach Auberdine. Lern unterwegs beide Flugpunkte: Du brauchst sie später.'
+    fr: 'le vol de Silva Fil''naveth jusqu''à Rut''theran Village @(44.2,45.2|Moonglade), puis le bateau jusqu''à Auberdine. Apprends les deux points de vol en chemin : tu en auras besoin plus tard.'
   - id: rr067
     k: G
     class: [druid]

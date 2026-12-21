@@ -420,6 +420,22 @@ do
     check(not FG:IsDone(FG.stepById["lm044"]), "early Accept ahead does not skip 'fly to Ironforge' (lm044)")
     check(FG:CurrentStep().id == "lm044", "current is lm044 (now " .. FG:CurrentStep().id .. ")")
     check(FG:IsDone(FG.stepById["lm007"]), "lm007 (first flight) still counts as done")
+    -- quests of the next sections turned in ahead: accepting Report to Ironforge brings catching up
+    -- past lm044, but the quest step after it (lm045) isn't turned in, so the flight is still ahead
+    for i = FG.stepById["lm049"].index, #lm.steps do
+        local st = lm.steps[i]
+        for _, key in ipairs(st.k == "T" and st.q or {}) do qdone[FG.idByKey[key]] = true end
+    end
+    FG.frontierCache = nil
+    FG:Refresh()
+    check(FG:Frontier(lm) > FG.stepById["lm044"].index, "catching up reaches past lm044")
+    check(not FG:IsDone(FG.stepById["lm044"]), "quests done ahead don't skip 'fly to Ironforge' before Report to Ironforge is turned in")
+    check(FG:CurrentStep().id == "lm044", "current is still lm044 (now " .. FG:CurrentStep().id .. ")")
+    qdone[FG.idByKey[FG.stepById["lm045"].q[1]]] = true
+    FG.frontierCache = nil
+    check(FG:IsDone(FG.stepById["lm044"]), "lm044 caught up once Report to Ironforge is turned in")
+    wipe(qdone)
+    FG.frontierCache = nil
     realprint("ALL OK early-accept")
 end
 
@@ -771,6 +787,95 @@ do
     zone, subzone = "Dun Morogh", "Coldridge Valley"
     wipe(FG.CDB.done)
     realprint("ALL OK go-and-kill")
+end
+
+-- A breadcrumb you never took is passed once the quest it leads to is in the log or turned in
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.frontierCache = nil
+    local a, t = FG.stepById["lm077"], FG.stepById["lm079"]
+    check(ns.Data.quests[a.q[1]].bc == 1681, "Tormus Deepforge leads to Ironband's Compound")
+    check(not FG:IsDone(a), "Tormus Deepforge: to accept")
+    qlog[1681] = { title = "Ironband's Compound", complete = false }; qorder[#qorder + 1] = 1681
+    check(FG:IsDone(a) and FG:IsDone(t), "Ironband's Compound in the log: Tormus Deepforge passed")
+    wipe(qlog) wipe(qorder)
+    qdone[1681], qdone[1682] = true, true
+    check(FG:IsDone(a) and FG:IsDone(t), "Ironband's Compound turned in: Tormus Deepforge passed")
+    wipe(qdone)
+    qlog[1680] = { title = "Tormus Deepforge", complete = false }; qorder[#qorder + 1] = 1680
+    qlog[1681] = { title = "Ironband's Compound", complete = false }; qorder[#qorder + 1] = 1681
+    check(FG:IsDone(a) and not FG:IsDone(t), "Tormus Deepforge taken: still to turn in")
+    wipe(qlog) wipe(qorder)
+    realprint("ALL OK breadcrumb")
+end
+
+-- Travel steps: their coordinates are where you board, they are done where they take you
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.frontierCache = nil
+    local function upTo(id)
+        wipe(FG.CDB.done)
+        local st = FG.stepById[id]
+        FG:SetChapter(st.chapter)
+        for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+        FG:Refresh()
+        return st
+    end
+    local function standAt(c)
+        local m = FG:MapIdFor(c[3])
+        C_Map.GetBestMapForUnit = function() return m end
+        C_Map.GetPlayerMapPosition = function() return { GetXY = function() return c[1] / 100, c[2] / 100 end } end
+    end
+    local flying = false
+    UnitOnTaxi = function() return flying end
+    local st = upTo("lm044")
+    check(FG:CurrentStep() == st and st.dep and st.dest == "Ironforge", "lm044 boards in Thelsamar and goes to Ironforge")
+    zone, subzone = "Loch Modan", "Thelsamar"
+    standAt(st.c[1])
+    FG:TickWaypoint()
+    fire("ZONE_CHANGED")
+    check(not FG:IsDone(st), "fly to Ironforge: not done at the flight master")
+    flying = true
+    zone, subzone = "Ironforge", "The Great Forge"
+    fire("ZONE_CHANGED_NEW_AREA")
+    check(not FG:IsDone(st), "not done while still on the gryphon")
+    flying = false
+    FG:TickWaypoint()
+    check(FG:IsDone(st), "done on landing in Ironforge")
+    -- a German client: the game's own name of the area
+    st = upTo("lm044")
+    zone, subzone = "Eisenschmiede", "Die Große Schmiede"
+    C_Map.GetAreaInfo = function(id) if id == st.da[1] then return "Eisenschmiede" end end
+    fire("ZONE_CHANGED_NEW_AREA")
+    check(FG:IsDone(st), "done in Eisenschmiede on a German client")
+    C_Map.GetAreaInfo = nil
+    -- "take the boat back to the Forgotten Coast": the game says "The Forgotten Coast"
+    st = upTo("fe020")
+    check(FG:CurrentStep() == st and st.dep and st.dest == "Forgotten Coast", "fe020 boats to the Forgotten Coast")
+    zone, subzone = "Feralas", "Sardor Isle"
+    standAt(st.c[1])
+    FG:TickWaypoint()
+    check(not FG:IsDone(st), "fe020: not done at the island's dock")
+    zone, subzone = "Feralas", "The Forgotten Coast"
+    fire("ZONE_CHANGED")
+    check(FG:IsDone(st), "fe020: done on the Forgotten Coast")
+    -- a Go step that isn't travel keeps its coordinates as the place to reach
+    st = upTo("hb067")
+    check(not st.dep, "hb067 (ride to Norric's hut) is not a travel step")
+    -- the Moonglade druid flight (a druid step): done in Rut'theran Village, not at Silva Fil'naveth
+    local found = {}
+    for _, ch in pairs(ns.Data.chapters) do
+        for _, s2 in ipairs(ch.steps) do found[s2.id] = s2 end
+    end
+    check(found.te218.dep and found.te218.dest == "Rut'theran Village", "te218 flies to Rut'theran Village")
+    check(found.hj064.dep and found.hj064.dest == "Moonglade", "hj064: boards at Bluebell, goes to Moonglade")
+    check(found.zi201.dep and not found.zi201.dest, "zi201: the skycutter leads to the next step's place")
+    UnitOnTaxi = nil
+    zone, subzone = "Dun Morogh", "Coldridge Valley"
+    C_Map.GetBestMapForUnit = function() return 1426 end
+    C_Map.GetPlayerMapPosition = function() return { GetXY = function() return 0.299, 0.712 end } end
+    wipe(FG.CDB.done)
+    realprint("ALL OK travel")
 end
 
 -- Flight paths: learned at the flight master even when the step isn't the current one

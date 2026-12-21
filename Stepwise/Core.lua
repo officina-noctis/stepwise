@@ -555,11 +555,22 @@ local function objectivesDone(self, step, key)
     return true
 end
 
+-- A breadcrumb you never took (Tormus Deepforge, which only sends you to Ironband's Compound):
+-- the game stops offering it once the quest it leads to is in your log or turned in.
+function FG:BreadcrumbPassed(key)
+    local q = Data.quests[key]
+    local to = q and q.bc
+    if not to then return false end
+    if self.CDB.turned[to] or C_QuestLog.IsQuestFlaggedCompleted(to) then return true end
+    return C_QuestLog.GetLogIndexForQuestID(to) ~= nil
+end
+
 function FG:AutoDone(step)
     local need = NEED[step.k]
     if not need or not step.q then return false end
     for _, key in ipairs(step.q) do
         local s = self:QuestState(key)
+        if s == 0 and self:BreadcrumbPassed(key) then s = 3 end
         if not s or s < need then
             if not (step.k == "C" and s == 1 and objectivesDone(self, step, key)) then return false end
         end
@@ -569,8 +580,9 @@ end
 
 -- Catching up (addon installed mid-route): Go / Hearth / Train / plain Do steps count as done
 -- when they come before a quest the game already shows as turned in, and the guide up to
--- that point is mostly done (3 quest steps out of 4). Quests picked up or done ahead of the
--- guide don't move it: an early Accept or a single quest done out of order skips nothing.
+-- that point is mostly done (3 quest steps out of 4), and the quest step right after them is
+-- done too. Quests picked up or done ahead of the guide don't move it: an early Accept or a
+-- few quests done out of order skip nothing.
 FG.FRONTIER_RATIO = 0.75
 
 function FG:Frontier(ch)
@@ -669,10 +681,25 @@ function FG:ImplicitDone(step)
                 local prev = self:PrevStep(step)
                 if prev and not self:IsDone(prev) then return false end
             end
+            -- "fly to Ironforge" before "Report to Ironforge" is still ahead while that quest isn't
+            -- turned in, whatever else is done further on
+            local nxt = self:NextQuestStep(step)
+            if nxt and not self:AutoDone(nxt) then return false end
             return true
         end
     end
     return false
+end
+
+-- The next quest step this character has to do, in the same chapter (nil at the end).
+function FG:NextQuestStep(step)
+    local ch = step.chapter and Data.chapters[step.chapter]
+    if not ch then return nil end
+    for i = step.index + 1, #ch.steps do
+        local st = ch.steps[i]
+        if st.q and NEED[st.k] and self:IsVisible(st) then return st end
+    end
+    return nil
 end
 
 -- The step before this one that the character has to do, in the same chapter (nil at the start).
@@ -1765,10 +1792,7 @@ function FG:TickWaypoint()
         self:LearnBindName(cur)
         if self:BindDone(cur) then self:Refresh() return end
     end
-    if cur and cur.k == "G" and (not cur.dest or cur.c) and self:AtStepCoords(cur) then
-        self:MarkDone(cur)
-        return
-    end
+    if cur and cur.k == "G" and self:CheckGoStep() then return end
     if self.manualStep or self.CDB.wp == "off" then return end
     local pts, step = self:TargetPoints()
     if not pts then return end
@@ -1804,6 +1828,32 @@ local function prefixMatch(a, b)
     return a:sub(1, #b) == b or b:sub(1, #a) == a
 end
 
+-- a place name without its leading "The" ("The Crossroads" and "Crossroads" match)
+local function placeNorm(s)
+    if type(s) ~= "string" then return "" end
+    return norm((s:gsub("^[Tt]he%s+", "")))
+end
+
+local function onTaxi()
+    if not UnitOnTaxi then return false end
+    local ok, v = pcall(UnitOnTaxi, "player")
+    return ok and safe(v) == true
+end
+
+-- The names a step's destination goes by: the guide's English one, and the game's own name of
+-- each area it stands for (step.da), in the client's language.
+function FG:DestNames(step)
+    local names = { placeNorm(step.dest) }
+    if step.da and C_Map and C_Map.GetAreaInfo then
+        for _, id in ipairs(step.da) do
+            local ok, n = pcall(C_Map.GetAreaInfo, id)
+            n = ok and safe(n)
+            if type(n) == "string" and n ~= "" then names[#names + 1] = placeNorm(n) end
+        end
+    end
+    return names
+end
+
 -- Go steps, and "hearth to X" steps: done on arrival at the destination.
 local function isArrivalStep(step)
     return step and step.dest and (step.k == "G" or (step.k == "H" and not step.set))
@@ -1819,9 +1869,10 @@ FG.ARRIVE_RADIUS = 1.5   -- map units around a Go step's coordinates that count 
 
 -- Where a Go step without a place name leads: its own coordinates, otherwise the point of the
 -- next step (the NPC you go to), as long as that is a single place and not a spread of spawns.
+-- A travel step's coordinates are where you board (step.dep): it leads to the next step's place.
 function FG:GoArrivalPoints(step)
     local pts = {}
-    if step.c then
+    if step.c and not step.dep then
         for _, c in ipairs(step.c) do
             local m = self:MapIdFor(c[3])
             if m then pts[#pts + 1] = { c[1], c[2], m } end
@@ -1852,26 +1903,33 @@ function FG:AtStepCoords(step)
     return false
 end
 
+-- Returns true when it checks the step off.
 function FG:CheckGoStep()
     local cur = self:CurrentStep()
-    if not cur then return end
+    if not cur then return false end
     -- Go to a dungeon: entering any instance completes it
     if cur.k == "G" and cur.inst and inInstance() then
         self:MarkDone(cur)
-        return
+        return true
     end
-    if cur.k == "G" and (not cur.dest or cur.c) and self:AtStepCoords(cur) then
+    -- a flight, boat, zeppelin, tram or portal: done where it takes you, never where you board,
+    -- and not while flying over the place
+    if cur.dep and onTaxi() then return false end
+    if cur.k == "G" and (not cur.dest or (cur.c and not cur.dep)) and self:AtStepCoords(cur) then
         self:MarkDone(cur)
-        return
+        return true
     end
-    if not isArrivalStep(cur) then return end
-    local dest = norm(cur.dest)
-    for _, z in ipairs({ safe(GetZoneText()), safe(GetSubZoneText()), safe(GetMinimapZoneText()) }) do
-        if prefixMatch(dest, norm(z)) then
-            self:MarkDone(cur)
-            return
+    if not isArrivalStep(cur) then return false end
+    local zones = { safe(GetZoneText()), safe(GetSubZoneText()), safe(GetMinimapZoneText()) }
+    for _, dest in ipairs(self:DestNames(cur)) do
+        for _, z in ipairs(zones) do
+            if prefixMatch(dest, placeNorm(z)) then
+                self:MarkDone(cur)
+                return true
+            end
         end
     end
+    return false
 end
 
 -- Do steps with no quest that name a boss ("defeat **Magmatus**"): done when it dies.
