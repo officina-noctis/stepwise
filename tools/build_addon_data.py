@@ -1270,10 +1270,12 @@ def main():
     overrides = {}
     coord_zones = {}   # step id -> zone of its written coordinates, when the guide doesn't name it
     prereq_ok = {}     # step id -> why its quest may come before the prerequisite's turn-in
+    objectives = {}    # quest ID -> objectives that replace QuestieDB's
     if args.overrides and Path(args.overrides).exists():
         raw = json.loads(Path(args.overrides).read_text(encoding="utf-8"))
         coord_zones = raw.get("_coord_zones") or {}
         prereq_ok = raw.get("_prereq_ok") or {}
+        objectives = {int(k): v for k, v in (raw.get("_objectives") or {}).items() if k.isdigit()}
         # quest key -> ID, where QuestieDB has several equal candidates the build can't tell apart
         known_ids.update({k: v for k, v in (raw.get("_ids") or {}).items() if not k.startswith("_")})
         overrides = {k: v for k, v in raw.items() if not k.startswith("_")}
@@ -1642,6 +1644,10 @@ def main():
     report = []
     if args.questie:
         qdb = Questie(args.questie)
+        for qid, obj in objectives.items():
+            if qid not in qdb.quests:
+                raise SystemExit("ERROR %s: _objectives of quest %d, which QuestieDB doesn't have" % (args.overrides, qid))
+            qdb.quests[qid]["objectives"] = obj
         kc = {k: sorted(v) for k, v in key_classes.items() if v}
         kr = {k: set(v) for k, v in key_races.items() if v}
         for k, v in key_scope.items():

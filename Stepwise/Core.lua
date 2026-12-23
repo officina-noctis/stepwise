@@ -461,8 +461,8 @@ end
 -- 1. its English name in the objective text ("Kobold Digger slain: 4/4"); when two names
 --    fit ("Black Ravager" is inside "Young Black Ravager") the longest one wins;
 -- 2. for items, the item's name in the client's language;
--- 3. the k-th objective of the same type (monster / object / item), when the counts agree;
--- 4. the n-th objective, when the number of objectives agrees.
+-- 3. of those no name matched, the k-th of the same type (monster / object / item), when the counts agree;
+-- 4. of those no name matched, the k-th, when the number of objectives agrees.
 function FG:GameObjective(key, n)
     local id = self.idByKey[key]
     local q = Data.quests[key]
@@ -490,21 +490,23 @@ function FG:GameObjective(key, n)
         if best and not taken[best] then owner[best], taken[best] = objs[i], true end
     end
     if owner[n] then return owner[n] end
-    -- 3: same type, same order
-    if q.ot and q.ot[n] then
-        local t = q.ot[n]
+    -- an objective matched by name can't stand for another one too
+    local claimed = {}
+    for _, o in pairs(owner) do claimed[o] = true end
+    local function byOrder(t)
         local mine, theirs = {}, {}
-        for m = 1, #q.on do if q.ot[m] == t then mine[#mine + 1] = m end end
-        for _, o in ipairs(objs) do if safe(o.type) == t then theirs[#theirs + 1] = o end end
-        if #mine == #theirs and #mine > 0 then
-            for k, m in ipairs(mine) do
-                if m == n then return theirs[k] end
-            end
+        for m = 1, #q.on do
+            if not owner[m] and (not t or q.ot[m] == t) then mine[#mine + 1] = m end
+        end
+        for _, o in ipairs(objs) do
+            if not claimed[o] and (not t or safe(o.type) == t) then theirs[#theirs + 1] = o end
+        end
+        if #mine ~= #theirs then return nil end
+        for k, m in ipairs(mine) do
+            if m == n then return theirs[k] end
         end
     end
-    -- 4: same position
-    if #objs == #q.on then return objs[n] end
-    return nil
+    return q.ot and q.ot[n] and byOrder(q.ot[n]) or byOrder()
 end
 
 -- Objective n done: true / false, nil when the game doesn't say.

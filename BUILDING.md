@@ -27,8 +27,8 @@ python3 -I tools/build_addon_data.py guide Stepwise/Data.lua \
 - `tools/talent_ranks.json` holds the game's talent trees (ranks, and points needed in the
   tree, per talent): the build numbers each talent point with it and checks the guide's talent
   plans (a `WARN` line for each problem).
-- `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, and the zones of a few
-  coordinates.
+- `tools/overrides.json` pins the quest IDs QuestieDB can't tell apart, the zones of a few
+  coordinates, and the objectives QuestieDB gets wrong (`_objectives`).
 - The build fails with an `ERROR` line when an Accept step offers a quest whose prerequisite (QuestieDB's `preQuestSingle` and `preQuestGroup`) the guide hasn't turned in by then: the game wouldn't offer it there. On the route, the prerequisite must be turned in earlier in the chapter or in an earlier chapter of every route through it. A prep guide can be opened at any time, so it starts from nothing: it turns the prerequisite in first, or the step, its notes or its section name it ("after Redemption"). Fix the guide, or list the step in `_prereq_ok` of `tools/overrides.json` with the reason.
 - A Go step whose coordinates come with a flight, boat, zeppelin, tram or portal ("fly to Ironforge @(33.9,50.8)", "back to Southshore @ and fly to Stormwind") marks where you board (`dep`): the addon checks it off where it takes you, the last stop in that sentence the game knows as a zone or subzone, never at the coordinates. Coordinates after a leg on foot ("take the zeppelin, then get off at the tower @") stay the place to reach. Each destination also gets its area IDs (`da`), so the addon matches the game's own place names in any client language.
 - A breadcrumb quest (QuestieDB's `breadcrumbForQuestId`) gets the ID of the quest it leads to (`bc`): the game stops offering it once that quest is in the log or turned in, so the addon then counts its steps as done if you never took it (Tormus Deepforge after Ironband's Compound).
