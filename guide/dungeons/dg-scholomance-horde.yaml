@@ -95,17 +95,17 @@ sections:
   - id: ysc013
     k: A
     loc: out
-    en: '**The Key to Scholomance** from High Executor Derrington, beside him @(83.1,68.9|Tirisfal Glades)'
-    it: '**The Key to Scholomance** dall''High Executor Derrington, accanto a lui @(83.1,68.9|Tirisfal Glades)'
-    de: '**The Key to Scholomance** von High Executor Derrington, direkt daneben @(83.1,68.9|Tirisfal Glades)'
-    fr: '**The Key to Scholomance** auprès de High Executor Derrington, à côté de lui @(83.1,68.9|Tirisfal Glades)'
+    en: '**The Key to Scholomance** from Apothecary Dithers'
+    it: '**The Key to Scholomance** da Apothecary Dithers'
+    de: '**The Key to Scholomance** von Apothecary Dithers'
+    fr: '**The Key to Scholomance** auprès d''Apothecary Dithers'
   - id: ysc014
     k: T
     loc: out
-    en: '**The Key to Scholomance** to High Executor Derrington: you get the Skeleton Key'
-    it: '**The Key to Scholomance** all''High Executor Derrington: ricevi la Skeleton Key'
-    de: '**The Key to Scholomance** bei High Executor Derrington abgeben: Du bekommst den Skeleton Key'
-    fr: '**The Key to Scholomance** à High Executor Derrington : tu reçois la Skeleton Key'
+    en: '**The Key to Scholomance** to Apothecary Dithers: you get the Skeleton Key'
+    it: '**The Key to Scholomance** ad Apothecary Dithers: ricevi la Skeleton Key'
+    de: '**The Key to Scholomance** bei Apothecary Dithers abgeben: Du bekommst den Skeleton Key'
+    fr: '**The Key to Scholomance** à Apothecary Dithers : tu reçois la Skeleton Key'
 - title: {en: 2 · The quests (52+), it: 2 · Le quest (52+), de: '2 · Die Quests (52+)', fr: '2 · Les quêtes (52+)'}
   steps:
   - id: ysc015

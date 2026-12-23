@@ -66,9 +66,12 @@
   "ws092": "Un'Goro Crater",
   "ar024": "Hillsbrad Foothills"
  },
+ "_objectives": {
+  "_why": "quest ID -> objectives as [[creatures], [objects], [items]], where QuestieDB merges or misnames them: the names must be the game's",
+  "93362": [[[254566], [254567], [254572]]]
+ },
  "_prereq_ok": {
   "_why": "Accept steps the build lets come before the turn-in of their quest's prerequisite (it fails on any other): the guide says so, or QuestieDB's prerequisite is wrong",
-  "wo036": "Guarding Secrets has no prerequisite in QuestieDB's Lua database, the wiki or Wowhead: only the JSON export lists Wild Guardians",
   "l2055": "the step before has the player read the Tome of Valor and give that quest (1649) straight back to Duthorian Rall",
   "yrf003": "the step says it's the third Hidden Enemies, for players who did its first parts in Durotar",
   "ysm004": "the step says it's only for players who did the Test of Lore chain from Thousand Needles and Stonetalon",

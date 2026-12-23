@@ -964,8 +964,8 @@ do
     local q = ns.Data.quests[key]
     local id = q.id
     local miners, diggers = FG.stepById["wf041"], FG.stepById["wf040"]
-    check(q.on and q.on[1] == "Riverpaw Miner" and q.on[2] == "Defias Smuggler", "objectives known: Riverpaw Miner, then the Jangolode kill credit")
-    check(miners.obj[key][1] == 1 and diggers.obj[key][1] == 2, "wf041 = Riverpaw Miners, wf040 = the Jangolode kills")
+    check(q.on and q.on[1] == "Kobold Digger" and q.on[2] == "Riverpaw Miner", "objectives known, in the game's order: Kobold Digger, Riverpaw Miner")
+    check(miners.obj[key][1] == 2 and diggers.obj[key][1] == 1, "wf041 = Riverpaw Miners, wf040 = Kobold Diggers")
     check(miners.index < diggers.index, "the guide now does the miners first")
     FG:SetChapter(miners.chapter)
     for _, s2 in ipairs(ns.Data.chapters[miners.chapter].steps) do if s2.index < miners.index then FG.CDB.done[s2.id] = true end end
@@ -975,8 +975,8 @@ do
     C_QuestLog.GetQuestObjectives = function(qid)
         if qid ~= id then return nil end
         return {
-            { text = (en and "Riverpaw Miner slain" or "Bergmann der Flusspfoten getötet") .. ": " .. min .. "/6", numFulfilled = min, numRequired = 6, finished = min >= 6 },
-            { text = (en and "Kobold Digger slain" or "Koboldbuddler getötet") .. ": " .. dig .. "/4", numFulfilled = dig, numRequired = 4, finished = dig >= 4 },
+            { type = "monster", text = (en and "Kobold Digger slain" or "Koboldbuddler getötet") .. ": " .. dig .. "/4", numFulfilled = dig, numRequired = 4, finished = dig >= 4 },
+            { type = "monster", text = (en and "Riverpaw Miner slain" or "Bergmann der Flusspfoten getötet") .. ": " .. min .. "/6", numFulfilled = min, numRequired = 6, finished = min >= 6 },
         }
     end
     FG:Refresh()
@@ -988,6 +988,13 @@ do
     FG.CDB.done[diggers.id] = nil
     fire("QUEST_LOG_UPDATE")
     check(FG:IsDone(miners) and not FG:IsDone(diggers), "6 miners: wf041 done, wf040 still open")
+    -- a name the game doesn't use, in another order: an objective matched by name isn't reused
+    if en then
+        local on = q.on
+        q.on = { "Riverpaw Miner", "Defias Smuggler" }
+        check(FG:ObjectiveDone(key, 1) == true and FG:ObjectiveDone(key, 2) == false, "unknown name: takes the objective left over, not the miners again")
+        q.on = on
+    end
     -- the whole-quest steps are unchanged
     check(not FG:IsDone(FG.stepById["wf046"]), "turn-in not done")
     -- points: a Do step about one objective only gets that objective's spawns
@@ -995,7 +1002,7 @@ do
     diggers.c = nil
     local pts = FG:StepPoints(diggers)
     local only1 = true
-    for _, p in ipairs(pts) do if p[4] ~= 2 then only1 = false end end
+    for _, p in ipairs(pts) do if p[4] ~= 1 then only1 = false end end
     check(#pts > 0 and only1, string.format("wf040 without text coordinates: %d Jangolode spawns only", #pts))
     diggers.c = saved
     -- Redridge Goulash: rr025 covers snouts and spider meat; once the snouts are done only the spiders are left
