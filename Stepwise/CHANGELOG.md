@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.7](https://github.com/officina-noctis/stepwise/compare/v1.6.6...v1.6.7) (2026-12-23)
+
+
+### Bug Fixes
+
+* collect Bingles' supplies right after the crocolisks in Loch Modan ([#109](https://github.com/officina-noctis/stepwise/issues/109)) ([8cf6333](https://github.com/officina-noctis/stepwise/commit/8cf6333cb9c37b9574e45263b007c73e0acc5a84))
+* match each quest objective once and refresh the QuestieDB data ([#111](https://github.com/officina-noctis/stepwise/issues/111)) ([e7052e0](https://github.com/officina-noctis/stepwise/commit/e7052e0a84cf5cb9dc1179fcc26b2c9b6eed2a6e))
+
 ## [1.6.6](https://github.com/officina-noctis/stepwise/compare/v1.6.5...v1.6.6) (2026-12-21)
 
 
