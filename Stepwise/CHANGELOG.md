@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.6.8](https://github.com/officina-noctis/stepwise/compare/v1.6.7...v1.6.8) (2026-12-28)
+
+
+### Bug Fixes
+
+* keep the arrow in one area for each objective ([#114](https://github.com/officina-noctis/stepwise/issues/114)) ([f37f8b4](https://github.com/officina-noctis/stepwise/commit/f37f8b4cd50f371c9bc0722be03d498e372a8c8a))
+* keep the arrow in one area for each objective and bring the list back to the current step ([f37f8b4](https://github.com/officina-noctis/stepwise/commit/f37f8b4cd50f371c9bc0722be03d498e372a8c8a))
+* track the right Treasure of the Shen'dralar quest in the Dire Maul guide ([#112](https://github.com/officina-noctis/stepwise/issues/112)) ([f528bbc](https://github.com/officina-noctis/stepwise/commit/f528bbc3ad00ba6e5ae5ceeaae998e04e1b6b002))
+
 ## [1.6.7](https://github.com/officina-noctis/stepwise/compare/v1.6.6...v1.6.7) (2026-12-23)
 
 
