@@ -1596,6 +1596,8 @@ do
         end
         check(turnin("winterspring", "ws007") == 3909 and turnin("winterspring-horde", "wh007") == 3909,
             "data: Donova takes her own The Videre Elixir (3909), not Gregan's, turned in before (4041)")
+        check(turnin("dg-dire-maul", "xdi019") == 7877 and turnin("dg-dire-maul-horde", "ydi019") == 7877,
+            "data: both factions turn in The Treasure of the Shen'dralar 7877, not its duplicate 7462")
         check(turnin("winterspring-2", "wn054") == 91952 and turnin("plaguelands", "pl158") == 92842
             and turnin("hyjal", "hj084") == 92842,
             "data: the Alliance takes The Source of the Corruption to Ketharas and A Cousin Abroad to Quintus Wainworth")

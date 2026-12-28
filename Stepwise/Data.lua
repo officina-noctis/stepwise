@@ -2464,7 +2464,7 @@ ns.Data = {
     ["xdi007:elven-legends"] = {title="Elven Legends",id=7482,src="db",g={{31.6,43.5,1444}},e={{31.6,43.5,1444}},lvl=60,gn={14374},fn={14374}},
     ["xdi009:pusillin-and-the-elder-azjtordin"] = {title="Pusillin and the Elder Azj'Tordin",id=7441,src="db",g={{76.9,37.4,1444}},e={{76.9,37.4,1444}},lvl=58,gn={14355},fn={14355}},
     ["xdi014:the-madness-within"] = {title="The Madness Within",id=7461,src="db",lvl=60,tg={{11496},{11486}},gn={14358},fn={14358}},
-    ["xdi018:the-treasure-of-the-shendralar"] = {title="The Treasure of the Shen'dralar",id=7462,src="data",lvl=60,gn={14358}},
+    ["xdi018:the-treasure-of-the-shendralar"] = {title="The Treasure of the Shen'dralar",id=7877,src="data",lvl=60,gn={14358}},
     ["xdi020:a-broken-trap"] = {title="A Broken Trap",id=1193,src="db",lvl=60},
     ["xdi022:the-gordok-ogre-suit"] = {title="The Gordok Ogre Suit",id=5518,src="db",lvl=60,gn={14338},fn={14338}},
     ["xdi025:unfinished-gordok-business"] = {title="Unfinished Gordok Business",id=7703,src="db",lvl=60,gn={14325},fn={14325}},
