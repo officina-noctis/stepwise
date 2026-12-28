@@ -182,10 +182,10 @@ sections:
     fr: '**Assessing the Threat** : 10 Redridge Mongrels et 6 Redridge Poachers @(10.7,63.2)'
   - id: rr024
     k: D
-    en: '**Show of Force**: 5 Spiked Collars from the Redridge Thrashers in the same area'
-    it: '**Show of Force**: 5 Spiked Collar dai Redridge Thrasher nella stessa zona'
-    de: '**Show of Force**: 5 Spiked Collars von den Redridge Thrashers im selben Gebiet'
-    fr: '**Show of Force** : 5 Spiked Collars sur les Redridge Thrashers de la même zone'
+    en: '**Show of Force**: 5 Spiked Collars from the Redridge Thrashers in the same area @(10.7,63.2)'
+    it: '**Show of Force**: 5 Spiked Collar dai Redridge Thrasher nella stessa zona @(10.7,63.2)'
+    de: '**Show of Force**: 5 Spiked Collars von den Redridge Thrashers im selben Gebiet @(10.7,63.2)'
+    fr: '**Show of Force** : 5 Spiked Collars sur les Redridge Thrashers de la même zone @(10.7,63.2)'
   - id: rr025
     k: D
     en: '**Redridge Goulash**: 5 Great Goretusk Snouts from Great Goretusks and 5 Crisp Spider Meat from Tarantulas and Greater Tarantulas @(10.8,53.0)'
@@ -288,10 +288,10 @@ sections:
     fr: '**Selling Fish** : 10 Spotted Sunfish sur les Murloc Tidecallers et Scouts de la rive sud @(43.9,70.0)'
   - id: rr033
     k: D
-    en: '**Murloc Poachers**: 8 Murloc Fins from the same murlocs'
-    it: '**Murloc Poachers**: 8 Murloc Fin dagli stessi murloc'
-    de: '**Murloc Poachers**: 8 Murloc Fins von denselben Murlocs'
-    fr: '**Murloc Poachers** : 8 Murloc Fins sur les mêmes murlocs'
+    en: '**Murloc Poachers**: 8 Murloc Fins from the same murlocs @(43.9,70.0)'
+    it: '**Murloc Poachers**: 8 Murloc Fin dagli stessi murloc @(43.9,70.0)'
+    de: '**Murloc Poachers**: 8 Murloc Fins von denselben Murlocs @(43.9,70.0)'
+    fr: '**Murloc Poachers** : 8 Murloc Fins sur les mêmes murlocs @(43.9,70.0)'
   - k: N
     en: These murlocs respawn very fast. Move away from the water before you sit down to drink.
     it: Questi murloc respawnano molto in fretta. Allontanati dall'acqua prima di sederti a bere.
@@ -311,10 +311,10 @@ sections:
     fr: '**Blackrock Blockade** : 8 Stolen Weapons et 10 Blackrock Supplies au camp Blackrock de Render''s Valley @(71.1,83.4)'
   - id: rr036
     k: D
-    en: '**Blackrock Menace**: 10 Battleworn Axes from the Blackrock Grunts and Outrunners in the same camp. If you are short, the Grunts outside the walls of Stonewatch Keep drop them too, but stay out of the keep: its orcs are elite.'
-    it: '**Blackrock Menace**: 10 Battleworn Axe dai Blackrock Grunt e Outrunner dello stesso campo. Se te ne mancano, li droppano anche i Grunt fuori dalle mura di Stonewatch Keep, ma non entrare nel forte: lì gli orchi sono elite.'
-    de: '**Blackrock Menace**: 10 Battleworn Axes von den Blackrock Grunts und Outrunners im selben Lager. Wenn dir welche fehlen, droppen sie auch die Grunts vor den Mauern von Stonewatch Keep, aber bleib aus der Festung heraus: Ihre Orcs sind Elites.'
-    fr: '**Blackrock Menace** : 10 Battleworn Axes sur les Blackrock Grunts et Outrunners du même camp. S''il t''en manque, les Grunts devant les murs de Stonewatch Keep en lâchent aussi, mais reste hors du fort : ses orcs sont élites.'
+    en: '**Blackrock Menace**: 10 Battleworn Axes from the Blackrock Grunts and Outrunners in the same camp @(71.1,83.4). If you are short, the Grunts outside the walls of Stonewatch Keep drop them too, but stay out of the keep: its orcs are elite.'
+    it: '**Blackrock Menace**: 10 Battleworn Axe dai Blackrock Grunt e Outrunner dello stesso campo @(71.1,83.4). Se te ne mancano, li droppano anche i Grunt fuori dalle mura di Stonewatch Keep, ma non entrare nel forte: lì gli orchi sono elite.'
+    de: '**Blackrock Menace**: 10 Battleworn Axes von den Blackrock Grunts und Outrunners im selben Lager @(71.1,83.4). Wenn dir welche fehlen, droppen sie auch die Grunts vor den Mauern von Stonewatch Keep, aber bleib aus der Festung heraus: Ihre Orcs sind Elites.'
+    fr: '**Blackrock Menace** : 10 Battleworn Axes sur les Blackrock Grunts et Outrunners du même camp @(71.1,83.4). S''il t''en manque, les Grunts devant les murs de Stonewatch Keep en lâchent aussi, mais reste hors du fort : ses orcs sont élites.'
   - id: rr037
     k: D
     en: '**WANTED: Incinerator Gar''im**: with your group, take the Broken Staff from Gar''im (23) in the cave at the back of Render''s Valley @(72.8,86.3). He fights with Shadowcasters.'

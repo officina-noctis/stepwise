@@ -100,10 +100,10 @@ sections:
     fr: '**Wastewander Justice** : 10 Wastewander Bandits et 10 Wastewander Thieves dans les dunes des Noonshade Ruins, en retournant vers l''ouest @(63.6,31.2) et @(60.3,23.6). Les Wastewander Rogues (43–44) se déplacent en furtivité.'
   - id: tn015
     k: D
-    en: '**Water Pouch Bounty**: 5 Wastewander Water Pouches, which any Wastewander can drop'
-    it: '**Water Pouch Bounty**: 5 Wastewander Water Pouch, che può lasciare qualsiasi Wastewander'
-    de: '**Water Pouch Bounty**: 5 Wastewander Water Pouches, die jeder Wastewander droppen kann'
-    fr: '**Water Pouch Bounty** : 5 Wastewander Water Pouches, que n''importe quel Wastewander peut lâcher'
+    en: '**Water Pouch Bounty**: 5 Wastewander Water Pouches, which any Wastewander can drop @(63.6,31.2)'
+    it: '**Water Pouch Bounty**: 5 Wastewander Water Pouch, che può lasciare qualsiasi Wastewander @(63.6,31.2)'
+    de: '**Water Pouch Bounty**: 5 Wastewander Water Pouches, die jeder Wastewander droppen kann @(63.6,31.2)'
+    fr: '**Water Pouch Bounty** : 5 Wastewander Water Pouches, que n''importe quel Wastewander peut lâcher @(63.6,31.2)'
   - id: tn016
     k: T
     en: '**Water Pouch Bounty** to Spigot Operator Luglunket, in Gadgetzan'

@@ -296,10 +296,10 @@ sections:
     fr: '**Battle of Hillsbrad** : 15 Hillsbrad Peasants dans les champs au sud des fermes @(34.7,45.4)'
   - id: hh039
     k: D
-    en: '**Souvenirs of Death**: 30 Hillsbrad Human Skulls from the peasants, farmers and farmhands'
-    it: '**Souvenirs of Death**: 30 Hillsbrad Human Skull da peasant, farmer e farmhand'
-    de: '**Souvenirs of Death**: 30 Hillsbrad Human Skulls von den Peasants, Farmers und Farmhands'
-    fr: '**Souvenirs of Death** : 30 Hillsbrad Human Skulls sur les paysans, fermiers et ouvriers agricoles'
+    en: '**Souvenirs of Death**: 30 Hillsbrad Human Skulls from the peasants, farmers and farmhands @(34.7,45.4)'
+    it: '**Souvenirs of Death**: 30 Hillsbrad Human Skull da peasant, farmer e farmhand @(34.7,45.4)'
+    de: '**Souvenirs of Death**: 30 Hillsbrad Human Skulls von den Peasants, Farmers und Farmhands @(34.7,45.4)'
+    fr: '**Souvenirs of Death** : 30 Hillsbrad Human Skulls sur les paysans, fermiers et ouvriers agricoles @(34.7,45.4)'
   - id: hh040
     k: D
     en: '**Elixir of Suffering**: the rest of the Gray Bear Tongues and the Creeper Ichor, on the way back to Tarren Mill @(60.9,33.1)'

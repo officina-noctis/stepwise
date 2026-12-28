@@ -83,10 +83,10 @@ sections:
     fr: '**Saltwater Savages** : 8 Murloc Warriors et 8 Murloc Oracles dans les camps de murlocs sur les plages au sud-ouest du port @(72.4,65.1)'
   - id: rv013
     k: D
-    en: '**A Taste of the Sea**: 12 Saltwater Murloc Eyes from the same murlocs'
-    it: '**A Taste of the Sea**: 12 Saltwater Murloc Eye dagli stessi murloc'
-    de: '**A Taste of the Sea**: 12 Saltwater Murloc Eyes von denselben Murlocs'
-    fr: '**A Taste of the Sea** : 12 Saltwater Murloc Eyes sur les mêmes murlocs'
+    en: '**A Taste of the Sea**: 12 Saltwater Murloc Eyes from the same murlocs @(72.4,65.1)'
+    it: '**A Taste of the Sea**: 12 Saltwater Murloc Eye dagli stessi murloc @(72.4,65.1)'
+    de: '**A Taste of the Sea**: 12 Saltwater Murloc Eyes von denselben Murlocs @(72.4,65.1)'
+    fr: '**A Taste of the Sea** : 12 Saltwater Murloc Eyes sur les mêmes murlocs @(72.4,65.1)'
   - id: rv014
     k: D
     en: '**WANTED: Old Rot-Chum**: the Rot-Covered Harpoon from Old Rot-Chum, with your group, further down the shore @(77.4,72.6)'
@@ -138,10 +138,10 @@ sections:
     fr: '**Unfriendly Competition** : 10 Eastsea Buccaneers et 10 Eastsea Musketeers au camp des pirates sur les falaises au nord-est du port @(86.4,38.5)'
   - id: rv021
     k: D
-    en: '**Smuggler''s Paradise**: 8 Smuggled Goods, which the buccaneers and musketeers carry'
-    it: '**Smuggler''s Paradise**: 8 Smuggled Goods, che hanno con sé buccaneer e musketeer'
-    de: '**Smuggler''s Paradise**: 8 Smuggled Goods, die die Buccaneers und Musketeers tragen'
-    fr: '**Smuggler''s Paradise** : 8 Smuggled Goods, que portent les buccaneers et les musketeers'
+    en: '**Smuggler''s Paradise**: 8 Smuggled Goods, which the buccaneers and musketeers carry @(86.4,38.5)'
+    it: '**Smuggler''s Paradise**: 8 Smuggled Goods, che hanno con sé buccaneer e musketeer @(86.4,38.5)'
+    de: '**Smuggler''s Paradise**: 8 Smuggled Goods, die die Buccaneers und Musketeers tragen @(86.4,38.5)'
+    fr: '**Smuggler''s Paradise** : 8 Smuggled Goods, que portent les buccaneers et les musketeers @(86.4,38.5)'
   - k: N
     en: 'Gul''gash, a rare elite (49), walks this coast and the pirates'' camp: keep an eye out for him.'
     it: 'Gul''gash, un rare elite (49), gira per questa costa e per il campo dei pirati: tienilo d''occhio.'

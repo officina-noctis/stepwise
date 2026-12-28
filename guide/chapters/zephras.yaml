@@ -291,10 +291,10 @@ sections:
   - id: zi282
     k: D
     class: [shaman]
-    en: '**Call of Earth**: a Signet of Akir from the Al''Aketh Converts'
-    it: '**Call of Earth**: un Signet of Akir dagli Al''Aketh Convert'
-    de: '**Call of Earth**: ein Signet of Akir von den Al''Aketh Converts'
-    fr: '**Call of Earth** : un Signet of Akir sur les Al''Aketh Converts'
+    en: '**Call of Earth**: a Signet of Akir from the Al''Aketh Converts @(47.4,21.7)'
+    it: '**Call of Earth**: un Signet of Akir dagli Al''Aketh Convert @(47.4,21.7)'
+    de: '**Call of Earth**: ein Signet of Akir von den Al''Aketh Converts @(47.4,21.7)'
+    fr: '**Call of Earth** : un Signet of Akir sur les Al''Aketh Converts @(47.4,21.7)'
   - id: zi026
     k: T
     en: '**Agitators** to Yala Windwatcher'
@@ -712,10 +712,10 @@ sections:
     fr: '**Restocking the Larders** : des Small Eggs et de la Strider Meat sur les Galestriders juste à l''ouest du village @(42.1,39.4)'
   - id: zi065
     k: D
-    en: '**The Problem With Prideclaws**: Prideclaw Pelts from the Prideclaws in the same grasslands'
-    it: '**The Problem With Prideclaws**: Prideclaw Pelt dai Prideclaw nelle stesse praterie'
-    de: '**The Problem With Prideclaws**: Prideclaw Pelts von den Prideclaws im selben Grasland'
-    fr: '**The Problem With Prideclaws** : des Prideclaw Pelts sur les Prideclaws des mêmes prairies'
+    en: '**The Problem With Prideclaws**: Prideclaw Pelts from the Prideclaws in the same grasslands @(42.1,39.4)'
+    it: '**The Problem With Prideclaws**: Prideclaw Pelt dai Prideclaw nelle stesse praterie @(42.1,39.4)'
+    de: '**The Problem With Prideclaws**: Prideclaw Pelts von den Prideclaws im selben Grasland @(42.1,39.4)'
+    fr: '**The Problem With Prideclaws** : des Prideclaw Pelts sur les Prideclaws des mêmes prairies @(42.1,39.4)'
   - id: zi066
     k: T
     en: '**Restocking the Larders** to Zerril Softbreeze'

@@ -379,10 +379,10 @@ sections:
     fr: '**Unfriendly Competition** : 10 Eastsea Buccaneers et 10 Eastsea Musketeers au camp des pirates sur les falaises au nord-est du port @(86.4,38.5)'
   - id: rj056
     k: D
-    en: '**Smuggler''s Paradise**: 8 Smuggled Goods, which the buccaneers and musketeers carry'
-    it: '**Smuggler''s Paradise**: 8 Smuggled Goods, che hanno i buccaneer e i musketeer'
-    de: '**Smuggler''s Paradise**: 8 Smuggled Goods, die die Buccaneers und Musketeers tragen'
-    fr: '**Smuggler''s Paradise** : 8 Smuggled Goods, que portent les buccaneers et les musketeers'
+    en: '**Smuggler''s Paradise**: 8 Smuggled Goods, which the buccaneers and musketeers carry @(86.4,38.5)'
+    it: '**Smuggler''s Paradise**: 8 Smuggled Goods, che hanno i buccaneer e i musketeer @(86.4,38.5)'
+    de: '**Smuggler''s Paradise**: 8 Smuggled Goods, die die Buccaneers und Musketeers tragen @(86.4,38.5)'
+    fr: '**Smuggler''s Paradise** : 8 Smuggled Goods, que portent les buccaneers et les musketeers @(86.4,38.5)'
   - k: N
     en: 'Gul''gash, a rare elite (49), walks this coast and the pirates'' camp: keep an eye out for him.'
     it: 'Gul''gash, un élite raro (49), gira su questa costa e nell''accampamento dei pirati: tienilo d''occhio.'

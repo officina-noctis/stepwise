@@ -1709,6 +1709,43 @@ function FG:NearestPoints(pts, n)
     return out
 end
 
+-- A Do step stays in the area where you started it: while a spawn around there isn't cleared, the
+-- arrow doesn't go to a nearer one outside. Moving well away from it starts a new area.
+FG.AREA_RADIUS = 8      -- map units around the first spawn you reach
+FG.AREA_LEAVE = 16      -- map units from it that count as gone elsewhere
+function FG:AreaPoints(step, pts)
+    if not step or step.k ~= "C" or #pts < 2 then return pts end
+    local map, px, py = playerPos()
+    if not map or not px then return pts end
+    local function around(a)
+        local out, fresh = {}, false
+        for _, p in ipairs(pts) do
+            local d = distance2(a[3], a[1], a[2], p)
+            if d and d <= self.AREA_RADIUS * self.AREA_RADIUS then
+                out[#out + 1] = p
+                fresh = fresh or not self:IsVisited(p)
+            end
+        end
+        return fresh and out or nil
+    end
+    local a = self.area
+    if a and a.step == step.id then
+        local d = distance2(map, px, py, a)
+        local near = d and d <= self.AREA_LEAVE * self.AREA_LEAVE and around(a)
+        if near then return near end
+    end
+    self.area = nil
+    local best, bestD
+    for _, p in ipairs(pts) do
+        local d = distance2(map, px, py, p)
+        if d and d <= self.CLEAR_RADIUS * self.CLEAR_RADIUS and (not bestD or d < bestD) then best, bestD = p, d end
+    end
+    local near = best and around(best)
+    if not near then return pts end
+    self.area = { best[1], best[2], best[3], step = step.id }
+    return near
+end
+
 -- force: set it again even when it's the spot already shown (a click on a step, after a loading
 -- screen).
 function FG:ShowPoints(pts, title, quiet, force)
@@ -1780,7 +1817,7 @@ function FG:UpdateWaypoint(force)
     self.manualStep = nil
     local pts, step = self:TargetPoints()
     if pts then
-        self:ShowPoints(pts, stepTitle(self, step), true, force)
+        self:ShowPoints(self:AreaPoints(step, pts), stepTitle(self, step), true, force)
     else
         self:ClearWaypoint()
     end
@@ -1818,7 +1855,7 @@ function FG:TickWaypoint()
             self.atTargetSince = nil
         end
     end
-    if #pts > 1 or not self.shownTarget then self:ShowPoints(pts, stepTitle(self, step), true) end
+    if #pts > 1 or not self.shownTarget then self:ShowPoints(self:AreaPoints(step, pts), stepTitle(self, step), true) end
 end
 
 -- ---------------------------------------------------------------------------
@@ -2383,7 +2420,7 @@ function handlers.PLAYER_LOGIN()
     FG:ScanQuestLog()
     FG:Refresh()
     if placed then FG:SayStart(placed, startStep) end
-    if C_Timer.NewTicker then C_Timer.NewTicker(4, function() FG:TickWaypoint() end) end
+    if C_Timer.NewTicker then C_Timer.NewTicker(4, function() FG:TickWaypoint() FG:TickScroll() end) end
     C_Timer.After(5, function() FG:SayUnspentTalents(UnitLevel("player")) end)
 end
 

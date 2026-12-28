@@ -207,10 +207,10 @@ sections:
   - id: lm085
     k: D
     class: [shaman]
-    en: '**Call of Fire**: the Fire Tar from the Tunnel Rat Geomancers (12–13) inside the mine. They cast Fire Blast behind a Fire Shield and run for help at low health.'
-    it: '**Call of Fire**: il Fire Tar dai Tunnel Rat Geomancer (12–13) dentro la miniera. Lanciano Fire Blast dietro un Fire Shield e scappano a chiamare aiuto con poca vita.'
-    de: '**Call of Fire**: der Fire Tar von den Tunnel Rat Geomancers (12–13) in der Mine. Sie wirken Fire Blast hinter einem Fire Shield und laufen bei wenig Gesundheit um Hilfe.'
-    fr: '**Call of Fire** : le Fire Tar sur les Tunnel Rat Geomancers (12–13) dans la mine. Ils lancent Fire Blast derrière un Fire Shield et s''enfuient chercher de l''aide à faible vie.'
+    en: '**Call of Fire**: the Fire Tar from the Tunnel Rat Geomancers (12–13) inside the mine @(35.9,22.6). They cast Fire Blast behind a Fire Shield and run for help at low health.'
+    it: '**Call of Fire**: il Fire Tar dai Tunnel Rat Geomancer (12–13) dentro la miniera @(35.9,22.6). Lanciano Fire Blast dietro un Fire Shield e scappano a chiamare aiuto con poca vita.'
+    de: '**Call of Fire**: der Fire Tar von den Tunnel Rat Geomancers (12–13) in der Mine @(35.9,22.6). Sie wirken Fire Blast hinter einem Fire Shield und laufen bei wenig Gesundheit um Hilfe.'
+    fr: '**Call of Fire** : le Fire Tar sur les Tunnel Rat Geomancers (12–13) dans la mine @(35.9,22.6). Ils lancent Fire Blast derrière un Fire Shield et s''enfuient chercher de l''aide à faible vie.'
   - id: lm026
     k: D
     en: '**Rat Catching**: 12 Tunnel Rat Ears from the kobolds in and around the mine @(25.1,30.2)'
@@ -256,10 +256,10 @@ sections:
     fr: '**In Defense of the King''s Lands** : 10 Stonesplinter Troggs et 10 Stonesplinter Scouts @(27.3,56.7)'
   - id: lm032
     k: D
-    en: '**The Trogg Threat**: 8 Trogg Stone Teeth from the same troggs'
-    it: '**The Trogg Threat**: 8 Trogg Stone Tooth dagli stessi trogg'
-    de: '**The Trogg Threat**: 8 Trogg Stone Teeth von denselben Troggs'
-    fr: '**The Trogg Threat** : 8 Trogg Stone Teeth sur les mêmes troggs'
+    en: '**The Trogg Threat**: 8 Trogg Stone Teeth from the same troggs @(27.3,56.7)'
+    it: '**The Trogg Threat**: 8 Trogg Stone Tooth dagli stessi trogg @(27.3,56.7)'
+    de: '**The Trogg Threat**: 8 Trogg Stone Teeth von denselben Troggs @(27.3,56.7)'
+    fr: '**The Trogg Threat** : 8 Trogg Stone Teeth sur les mêmes troggs @(27.3,56.7)'
   - k: N
     en: The troggs respawn around @(26.7,56.9). Rest and drink away from that spot.
     it: I trogg respawnano intorno a @(26.7,56.9). Riposa e bevi lontano da quel punto.
@@ -292,10 +292,10 @@ sections:
   - id: lm086
     k: D
     class: [shaman]
-    en: '**Call of Fire**: the Reagent Pouch from the same Stonesplinter Seers'
-    it: '**Call of Fire**: la Reagent Pouch dagli stessi Stonesplinter Seer'
-    de: '**Call of Fire**: das Reagent Pouch von denselben Stonesplinter Seers'
-    fr: '**Call of Fire** : la Reagent Pouch sur les mêmes Stonesplinter Seers'
+    en: '**Call of Fire**: the Reagent Pouch from the same Stonesplinter Seers @(32.9,85.0)'
+    it: '**Call of Fire**: la Reagent Pouch dagli stessi Stonesplinter Seer @(32.9,85.0)'
+    de: '**Call of Fire**: das Reagent Pouch von denselben Stonesplinter Seers @(32.9,85.0)'
+    fr: '**Call of Fire** : la Reagent Pouch sur les mêmes Stonesplinter Seers @(32.9,85.0)'
   - id: lm037
     k: T
     en: '**In Defense of the King''s Lands** to Mountaineer Gravelgaw'

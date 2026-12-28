@@ -1153,6 +1153,34 @@ def plain_words(text):
     return " %s " % " ".join(re.findall(r"[a-z0-9]+", t.lower()))
 
 
+def missing_spots(chapters_out, cids, quests, zone_maps, spread_ok):
+    """ERROR lines for Do steps with no coordinates whose mobs are at the previous Do step's spot
+    and also far from it: the arrow would follow them over the whole map."""
+    out = []
+    for cid in cids:
+        spot = None
+        for st in chapters_out[cid]["steps"]:
+            if st["k"] == "N":
+                continue
+            if st["k"] != "C":
+                spot = None
+                continue
+            if st.get("c"):
+                spot = st
+                continue
+            if not spot or not st.get("q") or st.get("loc") == "in" or st["id"] in spread_ok:
+                continue
+            for key in st["q"]:
+                near = far = 0     # a single stray spawn doesn't count
+                for p in quests.get(key, {}).get("o") or []:
+                    d = min((max(abs(p[0] - c[0]), abs(p[1] - c[1])) for c in spot["c"] if zone_maps.get(c[2]) == p[2]), default=99)
+                    near, far = near + (d <= 6), far + (d > 15)
+                if near > 1 and far > 1:
+                    out.append("%s: %s has no coordinates and its mobs are all over the map: write the spot (%s has %s,%s) "
+                               "or list it in _spread_ok" % (st["id"], key, spot["id"], spot["c"][0][0], spot["c"][0][1]))
+    return out
+
+
 def prereq_order(qdb, chapters_out, routes, prep_cids, quests, allowed):
     """Accept steps offering a quest whose prerequisite the guide hasn't turned in by then.
 
@@ -1270,11 +1298,13 @@ def main():
     overrides = {}
     coord_zones = {}   # step id -> zone of its written coordinates, when the guide doesn't name it
     prereq_ok = {}     # step id -> why its quest may come before the prerequisite's turn-in
+    spread_ok = {}     # step id -> why it has no coordinates although its mobs are all over the map
     objectives = {}    # quest ID -> objectives that replace QuestieDB's
     if args.overrides and Path(args.overrides).exists():
         raw = json.loads(Path(args.overrides).read_text(encoding="utf-8"))
         coord_zones = raw.get("_coord_zones") or {}
         prereq_ok = raw.get("_prereq_ok") or {}
+        spread_ok = raw.get("_spread_ok") or {}
         objectives = {int(k): v for k, v in (raw.get("_objectives") or {}).items() if k.isdigit()}
         # quest key -> ID, where QuestieDB has several equal candidates the build can't tell apart
         known_ids.update({k: v for k, v in (raw.get("_ids") or {}).items() if not k.startswith("_")})
@@ -1720,6 +1750,7 @@ def main():
             del quests[key]
     if args.questie:
         errors += prereq_order(qdb, chapters_out, routes_out, prep_out, quests, prereq_ok)
+        errors += missing_spots(chapters_out, route_out + prep_out, quests, zone_maps, spread_ok)
 
     # A quest whose objectives the guide splits over several Do steps ("4 Kobold Diggers" here,
     # "6 Riverpaw Miners" there): each of those steps remembers the objectives it names, so it

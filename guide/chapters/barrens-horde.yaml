@@ -257,10 +257,10 @@ sections:
     k: D
     class: [shaman]
     race: [orc, troll, tauren]
-    en: '**Call of Fire**: Fire Tar from the same Razormanes'
-    it: '**Call of Fire**: Fire Tar dagli stessi Razormane'
-    de: '**Call of Fire**: Fire Tar von denselben Razormanes'
-    fr: '**Call of Fire** : le Fire Tar sur les mêmes Razormanes'
+    en: '**Call of Fire**: Fire Tar from the same Razormanes @(55.0,26.4)'
+    it: '**Call of Fire**: Fire Tar dagli stessi Razormane @(55.0,26.4)'
+    de: '**Call of Fire**: Fire Tar von denselben Razormanes @(55.0,26.4)'
+    fr: '**Call of Fire** : le Fire Tar sur les mêmes Razormanes @(55.0,26.4)'
   - id: cx034
     k: A
     en: '**Chen''s Empty Keg**: loot the keg if it lies among the Razormane huts @(55.7,27.3)'
@@ -1001,10 +1001,10 @@ sections:
     fr: '**Bruised Pride and Lion Hides** : 6 Savannah Lion Hides sur les Savannah Patriarchs autour des pièges @(44.5,14.1)'
   - id: cx134
     k: D
-    en: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks from the same lions'
-    it: '**Chen''s Empty Keg**: 5 Savannah Lion Tusk dagli stessi leoni'
-    de: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks von denselben Löwen'
-    fr: '**Chen''s Empty Keg** : 5 Savannah Lion Tusks sur les mêmes lions'
+    en: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks from the same lions @(44.5,14.1)'
+    it: '**Chen''s Empty Keg**: 5 Savannah Lion Tusk dagli stessi leoni @(44.5,14.1)'
+    de: '**Chen''s Empty Keg**: 5 Savannah Lion Tusks von denselben Löwen @(44.5,14.1)'
+    fr: '**Chen''s Empty Keg** : 5 Savannah Lion Tusks sur les mêmes lions @(44.5,14.1)'
   - k: N
     en: 'Plainstrider Kidneys for the keg as you go: every plainstrider can drop them.'
     it: 'Plainstrider Kidney per il barile strada facendo: ogni plainstrider può lasciarli.'
@@ -1415,10 +1415,10 @@ sections:
     fr: '**The Angry Scytheclaws** : tue des Sunscale Scytheclaws, puis utilise leurs plumes sur les nids bleu, rouge et jaune @(52.5,46.3)'
   - id: cx197
     k: D
-    en: '**Raptor Horns**: 5 Intact Raptor Horns from the same Scytheclaws'
-    it: '**Raptor Horns**: 5 Intact Raptor Horn dagli stessi Scytheclaw'
-    de: '**Raptor Horns**: 5 Intact Raptor Horns von denselben Scytheclaws'
-    fr: '**Raptor Horns** : 5 Intact Raptor Horns sur les mêmes Scytheclaws'
+    en: '**Raptor Horns**: 5 Intact Raptor Horns from the same Scytheclaws @(52.5,46.3)'
+    it: '**Raptor Horns**: 5 Intact Raptor Horn dagli stessi Scytheclaw @(52.5,46.3)'
+    de: '**Raptor Horns**: 5 Intact Raptor Horns von denselben Scytheclaws @(52.5,46.3)'
+    fr: '**Raptor Horns** : 5 Intact Raptor Horns sur les mêmes Scytheclaws @(52.5,46.3)'
   - k: N
     en: 'The Scytheclaws Thrash and hit hard: fight one at a time, at full health.'
     it: 'Gli Scytheclaw usano Thrash e colpiscono forte: combattili uno alla volta, con la vita piena.'

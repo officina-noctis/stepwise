@@ -270,10 +270,10 @@ sections:
     fr: '**Taste of Ash** : 12 Ashen Acolytes au camp dans le nord de la cicatrice @(49.5,71.7). Des Awakened Fel Ash Slimes (élites, 58) suintent par là : éloigne les Acolytes d''eux.'
   - id: hx039
     k: D
-    en: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes from the same Acolytes. Not every one carries notes: keep going until you have twelve.'
-    it: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes dagli stessi Acolyte. Non tutti le hanno: continua finché non ne hai dodici.'
-    de: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes von denselben Acolytes. Nicht jeder trägt Notizen: Mach weiter, bis du zwölf hast.'
-    fr: '**Notation, Notation, Notation** : 12 Fel Ash Experimentation Notes sur les mêmes Acolytes. Tous n''ont pas de notes : continue jusqu''à en avoir douze.'
+    en: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes from the same Acolytes @(49.5,71.7). Not every one carries notes: keep going until you have twelve.'
+    it: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes dagli stessi Acolyte @(49.5,71.7). Non tutti le hanno: continua finché non ne hai dodici.'
+    de: '**Notation, Notation, Notation**: 12 Fel Ash Experimentation Notes von denselben Acolytes @(49.5,71.7). Nicht jeder trägt Notizen: Mach weiter, bis du zwölf hast.'
+    fr: '**Notation, Notation, Notation** : 12 Fel Ash Experimentation Notes sur les mêmes Acolytes @(49.5,71.7). Tous n''ont pas de notes : continue jusqu''à en avoir douze.'
   - id: hx040
     k: T
     en: '**Taste of Ash** to Felflick @(49.3,77.1)'

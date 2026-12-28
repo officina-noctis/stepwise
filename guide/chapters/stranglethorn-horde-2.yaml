@@ -127,10 +127,10 @@ sections:
     fr: '**Panther Mastery** : 10 Shadowmaw Panthers, à l''est du camp @(40.7,34.8)'
   - id: gg019
     k: D
-    en: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws from the same panthers, and a Pristine Tigress Fang from the Stranglethorn Tigresses among them'
-    it: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claw dalle stesse pantere, e una Pristine Tigress Fang dalle Stranglethorn Tigress tra loro'
-    de: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws von denselben Panthern und ein Pristine Tigress Fang von den Stranglethorn Tigresses unter ihnen'
-    fr: '**Mok''thardin''s Enchantment** : 8 Shadowmaw Claws sur les mêmes panthères, et une Pristine Tigress Fang sur les Stranglethorn Tigresses parmi elles'
+    en: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws from the same panthers, and a Pristine Tigress Fang from the Stranglethorn Tigresses among them @(40.7,34.8)'
+    it: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claw dalle stesse pantere, e una Pristine Tigress Fang dalle Stranglethorn Tigress tra loro @(40.7,34.8)'
+    de: '**Mok''thardin''s Enchantment**: 8 Shadowmaw Claws von denselben Panthern und ein Pristine Tigress Fang von den Stranglethorn Tigresses unter ihnen @(40.7,34.8)'
+    fr: '**Mok''thardin''s Enchantment** : 8 Shadowmaw Claws sur les mêmes panthères, et une Pristine Tigress Fang sur les Stranglethorn Tigresses parmi elles @(40.7,34.8)'
   - id: gg020
     k: D
     en: '**Hostile Takeover**: 8 Tumbled Crystals from the Venture Co. Geologists at the camp on Lake Nazferiti @(44.2,19.7)'

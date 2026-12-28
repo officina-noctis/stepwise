@@ -276,10 +276,10 @@ sections:
     fr: '**Harpies Threaten** : 7 Bloodfury Harpies, 7 Ambushers, 7 Slayers et 7 Roguefeathers, dans la Charred Vale au sud-ouest de Sun Rock @(31.6,63.0)'
   - id: sm037
     k: D
-    en: '**Bloodfury Trinkets**: 15 Glittering Sunstones from the same harpies'
-    it: '**Bloodfury Trinkets**: 15 Glittering Sunstone dalle stesse arpie'
-    de: '**Bloodfury Trinkets**: 15 Glittering Sunstones von denselben Harpyien'
-    fr: '**Bloodfury Trinkets** : 15 Glittering Sunstones sur les mêmes harpies'
+    en: '**Bloodfury Trinkets**: 15 Glittering Sunstones from the same harpies @(31.6,63.0)'
+    it: '**Bloodfury Trinkets**: 15 Glittering Sunstone dalle stesse arpie @(31.6,63.0)'
+    de: '**Bloodfury Trinkets**: 15 Glittering Sunstones von denselben Harpyien @(31.6,63.0)'
+    fr: '**Bloodfury Trinkets** : 15 Glittering Sunstones sur les mêmes harpies @(31.6,63.0)'
   - k: N
     en: 'The Slayers can execute you below 20% health and the Ambushers shock often: pull one at a time. Sister Riven, a level 28 rare elite, can be up at the south end.'
     it: 'Gli Slayer possono giustiziarti sotto il 20% di vita e gli Ambusher lanciano spesso uno shock: tirali uno alla volta. Sister Riven, un elite raro di livello 28, può trovarsi all''estremo sud.'
