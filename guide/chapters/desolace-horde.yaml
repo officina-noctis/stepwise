@@ -194,10 +194,10 @@ sections:
     fr: '**Other Fish to Fry** : 7 Slitherblade Naga, 5 Sorceresses et 7 Myrmidons, vers le nord le long de la côte @(36.7,23.1) jusqu''à @(32.1,14.7)'
   - id: dh024
     k: D
-    en: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key from the same naga'
-    it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Golden Key dagli stessi naga'
-    de: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key von denselben Naga'
-    fr: '**Claim Rackmore''s Treasure!** : la Rackmore''s Golden Key sur les mêmes nagas'
+    en: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key from the same naga @(36.7,23.1)'
+    it: '**Claim Rackmore''s Treasure!**: la Rackmore''s Golden Key dagli stessi naga @(36.7,23.1)'
+    de: '**Claim Rackmore''s Treasure!**: Rackmore''s Golden Key von denselben Naga @(36.7,23.1)'
+    fr: '**Claim Rackmore''s Treasure!** : la Rackmore''s Golden Key sur les mêmes nagas @(36.7,23.1)'
   - id: dh025
     k: T
     en: '**Claim Rackmore''s Treasure!**: swim north-west to Ranazjar Isle and open Rackmore''s Chest @(30.0,8.7)'

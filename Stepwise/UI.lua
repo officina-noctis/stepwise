@@ -693,6 +693,7 @@ function FG:CreateUI()
     f:SetScript("OnMouseWheel", function(_, delta)
         if FG.TargetsLocked and FG:TargetsLocked() then return end
         FG.scroll = (FG.scroll or 0) - delta
+        FG.scrolledAt = GetTime()
         FG:RenderUI()
     end)
 
@@ -1292,6 +1293,7 @@ function FG:ScrollTo(frac)
     local first = 1 + math.floor(frac * math.max(0, st.n - st.shown) + 0.5)
     if first - st.base ~= self.scroll then
         self.scroll = first - st.base
+        self.scrolledAt = GetTime()
         self:RenderUI()
     end
 end
@@ -1301,6 +1303,17 @@ function FG:ScrollPage(dir)
     local st = self.sbState
     if not st then return end
     self.scroll = (self.scroll or 0) + dir * math.max(1, st.shown - 1)
+    self.scrolledAt = GetTime()
+    self:RenderUI()
+end
+
+-- A list scrolled away, often by a stray mouse wheel, goes back to the current step.
+FG.SCROLL_BACK = 15     -- seconds after the last scroll, with the mouse off the window
+function FG:TickScroll()
+    if (self.scroll or 0) == 0 or not self.frame or not self.frame:IsShown() then return end
+    if self.frame:IsMouseOver() or (self.TargetsLocked and self:TargetsLocked()) then return end
+    if GetTime() - (self.scrolledAt or 0) < self.SCROLL_BACK then return end
+    self.scroll = 0
     self:RenderUI()
 end
 

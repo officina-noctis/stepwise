@@ -493,6 +493,78 @@ do
     realprint("ALL OK notes")
 end
 
+-- A turn-in still to do stays in view: a stray mouse wheel doesn't leave the list on the next step
+do
+    wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done)
+    FG.frontierCache = nil
+    local st = FG.stepById["rr041"]
+    FG:SetChapter(st.chapter)
+    for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do if s2.index < st.index then FG.CDB.done[s2.id] = true end end
+    FG:Refresh()
+    local f, over = FG.frame, true
+    local function shows(step)
+        for _, r in ipairs(f.rows) do if r:IsShown() and r.step == step then return true end end
+        return false
+    end
+    f.IsMouseOver = function() return over end
+    check(FG:CurrentStep() == st and shows(st), "Gar'im's turn-in is current and in view")
+    f:GetScript("OnMouseWheel")(f, -1) f:GetScript("OnMouseWheel")(f, -1)
+    check(not shows(st), "the mouse wheel moves past it")
+    for _ = 1, 400 do GetTime() end
+    FG:TickScroll()
+    check(not shows(st), "the list stays put while the mouse is on the window")
+    over = false
+    f:GetScript("OnMouseWheel")(f, -1)
+    FG:TickScroll()
+    check(not shows(st), "and for a few seconds after a scroll")
+    for _ = 1, 400 do GetTime() end
+    FG:TickScroll()
+    check(FG.scroll == 0 and shows(st), "then it goes back to the current step")
+    f.IsMouseOver = nil
+    -- Blackrock Menace: the arrow stays on the camp of Blackrock Blockade, wherever you stand
+    local c1, c2 = FG.stepById["rr035"].c[1], FG.stepById["rr036"].c[1]
+    check(c1[1] == c2[1] and c1[2] == c2[2], "Blackrock Blockade and Blackrock Menace share the camp's spot")
+    qlog[20] = { title = "Blackrock Menace", complete = false }; qorder[#qorder + 1] = 20
+    maps[1433] = { name = "Redridge Mountains", mapType = 3, parentMapID = 1415 }
+    local pts, src = FG:StepPoints(FG.stepById["rr036"])
+    check(src == "text" and #pts == 1 and pts[1][1] == 71.1, "Blackrock Menace leads to the camp only")
+    -- the same quest with no written spot: from the camp the arrow stays in the camp, kill after kill
+    do
+        local rr036, spot = FG.stepById["rr036"], FG.stepById["rr036"].c
+        rr036.c = nil
+        for _, s2 in ipairs(ns.Data.chapters[st.chapter].steps) do FG.CDB.done[s2.id] = s2.index < rr036.index or nil end
+        FG:Refresh()
+        local bestMap, position = C_Map.GetBestMapForUnit, C_Map.GetPlayerMapPosition
+        local x, y, far = 71.1, 83.4, 0
+        C_Map.GetBestMapForUnit = function() return 1433 end
+        C_Map.GetPlayerMapPosition = function() return { GetXY = function() return x / 100, y / 100 end } end
+        local wp = FG.CDB.wp
+        FG.CDB.wp, FG.visited, FG.area, FG.lastClearAt = "auto", {}, nil, nil
+        check(FG:CurrentStep() == rr036, "Blackrock Menace is current")
+        FG:UpdateWaypoint(true)
+        for _ = 1, 30 do      -- 30 kills, one every 20 seconds, each at the spot the arrow shows
+            local tx, ty = FG.shownTarget:match("^([%d.]+),([%d.]+),")
+            x, y = tonumber(tx), tonumber(ty)
+            far = math.max(far, math.sqrt((x - 71.1) ^ 2 + (y - 83.4) ^ 2))
+            for _ = 1, 400 do GetTime() end
+            FG:TickWaypoint()
+            FG:ClearNearbySpawns()
+        end
+        check(far <= 10, string.format("the arrow stays in the camp (went %.0f away)", far))
+        x, y = 23.5, 15.4     -- you leave for the camp in the north-west: the arrow follows you there
+        FG:TickWaypoint()
+        local tx, ty = FG.shownTarget:match("^([%d.]+),([%d.]+),")
+        check(math.abs(tx - x) < 8 and math.abs(ty - y) < 8, "gone elsewhere: the area is where you are now")
+        C_Map.GetBestMapForUnit, C_Map.GetPlayerMapPosition = bestMap, position
+        FG:ClearWaypoint()
+        rr036.c, FG.CDB.wp, FG.visited, FG.area, FG.lastClearAt = spot, wp, {}, nil, nil
+    end
+    maps[1433] = nil
+    wipe(qlog) wipe(qorder) wipe(FG.CDB.done)
+    FG:SetChapter("loch-modan")
+    realprint("ALL OK scroll back, shared camp")
+end
+
 -- quest log check against the route
 do
     local function clearLog() wipe(qlog) wipe(qorder) wipe(qdone) wipe(FG.CDB.turned) wipe(FG.CDB.done) end

@@ -45,10 +45,10 @@ sections:
     fr: '**Nature''s Call** : les Gnarlpine Totems dans les bois à l''ouest de l''arbre @(55.4,45.0)'
   - id: te007
     k: D
-    en: '**The Woodland Protector**: 8 Fel Moss from the Grells by the same totems'
-    it: '**The Woodland Protector**: 8 Fel Moss dai Grell vicino agli stessi totem'
-    de: '**The Woodland Protector**: 8 Fel Moss von den Grells bei denselben Totems'
-    fr: '**The Woodland Protector** : 8 Fel Moss sur les Grells près des mêmes totems'
+    en: '**The Woodland Protector**: 8 Fel Moss from the Grells by the same totems @(55.4,45.0)'
+    it: '**The Woodland Protector**: 8 Fel Moss dai Grell vicino agli stessi totem @(55.4,45.0)'
+    de: '**The Woodland Protector**: 8 Fel Moss von den Grells bei denselben Totems @(55.4,45.0)'
+    fr: '**The Woodland Protector** : 8 Fel Moss sur les Grells près des mêmes totems @(55.4,45.0)'
   - id: te008
     k: T
     en: '**The Woodland Protector** and **Nature''s Call** to Tarindrella'
@@ -270,10 +270,10 @@ sections:
     fr: '**Webwood Egg** : l''œuf au fond de Shadowthread Cave : prends le chemin du milieu, puis à gauche en montant jusqu''à la haute corniche @(56.7,31.3)'
   - id: te030
     k: D
-    en: '**Iverron''s Antidote**: 1 Webwood Ichor from the spiders in the cave'
-    it: '**Iverron''s Antidote**: 1 Webwood Ichor dai ragni della grotta'
-    de: '**Iverron''s Antidote**: 1 Webwood Ichor von den Spinnen in der Höhle'
-    fr: '**Iverron''s Antidote** : 1 Webwood Ichor sur les araignées de la grotte'
+    en: '**Iverron''s Antidote**: 1 Webwood Ichor from the spiders in the cave @(56.7,31.3)'
+    it: '**Iverron''s Antidote**: 1 Webwood Ichor dai ragni della grotta @(56.7,31.3)'
+    de: '**Iverron''s Antidote**: 1 Webwood Ichor von den Spinnen in der Höhle @(56.7,31.3)'
+    fr: '**Iverron''s Antidote** : 1 Webwood Ichor sur les araignées de la grotte @(56.7,31.3)'
   - id: te031
     k: A
     en: '**Fang of Githyiss** from the fang that Githyiss the Vile drops deep in the cave, if you get it. It is new in Forever.'

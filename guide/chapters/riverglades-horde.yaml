@@ -428,10 +428,10 @@ sections:
     fr: '**Gnoll Infestation** : 8 Redridge Mystics, 8 Redridge Trappers et 6 Redridge Brutes dans les camps de gnolls des Bristle Hills, loin au sud-ouest @(29.0,64.7)'
   - id: rh055
     k: D
-    en: '**Bristle Hills Bandits**: 40 Stolen Ore from the same gnolls'
-    it: '**Bristle Hills Bandits**: 40 Stolen Ore dagli stessi gnoll'
-    de: '**Bristle Hills Bandits**: 40 Stolen Ore von denselben Gnollen'
-    fr: '**Bristle Hills Bandits** : 40 Stolen Ore sur les mêmes gnolls'
+    en: '**Bristle Hills Bandits**: 40 Stolen Ore from the same gnolls @(29.0,64.7)'
+    it: '**Bristle Hills Bandits**: 40 Stolen Ore dagli stessi gnoll @(29.0,64.7)'
+    de: '**Bristle Hills Bandits**: 40 Stolen Ore von denselben Gnollen @(29.0,64.7)'
+    fr: '**Bristle Hills Bandits** : 40 Stolen Ore sur les mêmes gnolls @(29.0,64.7)'
   - id: rh056
     k: A
     en: '**Clear ''em Out** and **Proof of Profit** from Gelinda Coppergleam, the prospector camped south of the gnolls @(30.2,69.1)'
@@ -535,10 +535,10 @@ sections:
     fr: '**Twilight Missives** : 3 Twilight Missives sur les Twilight Shadowmancers @(47.2,47.8)'
   - id: rh070
     k: D
-    en: '**Biting the Hand**: 20 Twilight Finger Bones from the cultists'
-    it: '**Biting the Hand**: 20 Twilight Finger Bone dai cultisti'
-    de: '**Biting the Hand**: 20 Twilight Finger Bones von den Kultisten'
-    fr: '**Biting the Hand** : 20 Twilight Finger Bones sur les cultistes'
+    en: '**Biting the Hand**: 20 Twilight Finger Bones from the cultists @(47.2,47.8)'
+    it: '**Biting the Hand**: 20 Twilight Finger Bone dai cultisti @(47.2,47.8)'
+    de: '**Biting the Hand**: 20 Twilight Finger Bones von den Kultisten @(47.2,47.8)'
+    fr: '**Biting the Hand** : 20 Twilight Finger Bones sur les cultistes @(47.2,47.8)'
   - id: rh071
     k: T
     en: '**Encroaching Twilight** and **Twilight Missives** to Tran''gul, back in Rog''mar @(59.5,44.0)'

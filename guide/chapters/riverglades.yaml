@@ -521,10 +521,10 @@ sections:
     fr: '**Saving Sunnyglade** : 8 Twilight Raiders, 8 Twilight Shadowmancers et 8 Twilight Neophytes dans les rues et les champs @(48.0,48.5)'
   - id: rg076
     k: D
-    en: '**Scraps of Knowledge**, **Curious Trinkets** and **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms and 20 Twilight Finger Bones, which any cultist can drop'
-    it: '**Scraps of Knowledge**, **Curious Trinkets** e **Biting the Hand**: 5 Twilight Page, 25 Twilight Charm e 20 Twilight Finger Bone, che può lasciare qualsiasi cultista'
-    de: '**Scraps of Knowledge**, **Curious Trinkets** und **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms und 20 Twilight Finger Bones, die jeder Kultist droppen kann'
-    fr: '**Scraps of Knowledge**, **Curious Trinkets** et **Biting the Hand** : 5 Twilight Pages, 25 Twilight Charms et 20 Twilight Finger Bones, que n''importe quel cultiste peut lâcher'
+    en: '**Scraps of Knowledge**, **Curious Trinkets** and **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms and 20 Twilight Finger Bones, which any cultist can drop @(48.0,48.5)'
+    it: '**Scraps of Knowledge**, **Curious Trinkets** e **Biting the Hand**: 5 Twilight Page, 25 Twilight Charm e 20 Twilight Finger Bone, che può lasciare qualsiasi cultista @(48.0,48.5)'
+    de: '**Scraps of Knowledge**, **Curious Trinkets** und **Biting the Hand**: 5 Twilight Pages, 25 Twilight Charms und 20 Twilight Finger Bones, die jeder Kultist droppen kann @(48.0,48.5)'
+    fr: '**Scraps of Knowledge**, **Curious Trinkets** et **Biting the Hand** : 5 Twilight Pages, 25 Twilight Charms et 20 Twilight Finger Bones, que n''importe quel cultiste peut lâcher @(48.0,48.5)'
   - k: N
     en: 'The Twilight Raiders also drop Farmers'' Mementos (one for each of Elbrim''s graves) and, sometimes, a Field Marshal''s Log: if it drops, accept Field Marshal''s Log from it and keep it for Demar Brant.'
     it: 'I Twilight Raider lasciano anche i Farmers'' Mementos (uno per ogni tomba di Elbrim) e, a volte, un Field Marshal''s Log: se lo trovi, prendi da lì Field Marshal''s Log e tienila per Demar Brant.'

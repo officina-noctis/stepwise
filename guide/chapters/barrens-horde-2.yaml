@@ -369,10 +369,10 @@ sections:
     fr: '**Tribes at War** : 6 Bristleback Water Seekers, 12 Thornweavers et 12 Geomancers, dans les camps de sangliers au nord-est de Camp Taurajo @(50.8,52.2)'
   - id: st054
     k: D
-    en: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusks from the same quilboars'
-    it: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusk dagli stessi quilboar'
-    de: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusks von denselben Quilboar'
-    fr: '**Consumed by Hatred** : 60 Bristleback Quilboar Tusks sur les mêmes sangliers'
+    en: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusks from the same quilboars @(50.8,52.2)'
+    it: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusk dagli stessi quilboar @(50.8,52.2)'
+    de: '**Consumed by Hatred**: 60 Bristleback Quilboar Tusks von denselben Quilboar @(50.8,52.2)'
+    fr: '**Consumed by Hatred** : 60 Bristleback Quilboar Tusks sur les mêmes sangliers @(50.8,52.2)'
   - k: N
     en: 'Keep every Blood Shard the quilboars drop: Mangletooth trades them for buffs, and his next quest asks for one.'
     it: 'Tieni ogni Blood Shard che lasciano i quilboar: Mangletooth li scambia con dei buff, e la sua prossima quest ne chiede uno.'

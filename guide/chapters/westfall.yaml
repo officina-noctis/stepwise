@@ -331,10 +331,10 @@ sections:
     fr: '**The Killing Fields** : 20 Harvest Watchers dans les champs autour de la ferme de Saldean @(53.5,31.7)'
   - id: wf018
     k: D
-    en: '**Harvesting the Harvesters**: 14 Golem Isosprings and 5 Harvester Gyrostabilizers from Harvest Watchers and Harvest Golems'
-    it: '**Harvesting the Harvesters**: 14 Golem Isospring e 5 Harvester Gyrostabilizer da Harvest Watcher e Harvest Golem'
-    de: '**Harvesting the Harvesters**: 14 Golem Isosprings und 5 Harvester Gyrostabilizers von Harvest Watchers und Harvest Golems'
-    fr: '**Harvesting the Harvesters** : 14 Golem Isosprings et 5 Harvester Gyrostabilizers sur les Harvest Watchers et Harvest Golems'
+    en: '**Harvesting the Harvesters**: 14 Golem Isosprings and 5 Harvester Gyrostabilizers from Harvest Watchers and Harvest Golems @(53.5,31.7)'
+    it: '**Harvesting the Harvesters**: 14 Golem Isospring e 5 Harvester Gyrostabilizer da Harvest Watcher e Harvest Golem @(53.5,31.7)'
+    de: '**Harvesting the Harvesters**: 14 Golem Isosprings und 5 Harvester Gyrostabilizers von Harvest Watchers und Harvest Golems @(53.5,31.7)'
+    fr: '**Harvesting the Harvesters** : 14 Golem Isosprings et 5 Harvester Gyrostabilizers sur les Harvest Watchers et Harvest Golems @(53.5,31.7)'
   - k: N
     en: Both parts drop rarely. Loot every watcher, and if you are still short at the end of the chapter, check the Auction House or abandon the quest.
     it: Entrambi droppano raramente. Loota ogni watcher, e se alla fine del capitolo ti mancano ancora pezzi, guarda all'Auction House o abbandona la quest.
@@ -354,10 +354,10 @@ sections:
     fr: '**The People''s Militia** : 15 Defias Trappers et 15 Defias Smugglers autour de la ferme aux citrouilles et de Jangolode Mine @(48.7,20.8)'
   - id: wf021
     k: D
-    en: '**Red Leather Bandanas**: 15 Red Leather Bandanas from the same Defias'
-    it: '**Red Leather Bandanas**: 15 Red Leather Bandana dagli stessi Defias'
-    de: '**Red Leather Bandanas**: 15 Red Leather Bandanas von denselben Defias'
-    fr: '**Red Leather Bandanas** : 15 Red Leather Bandanas sur les mêmes Defias'
+    en: '**Red Leather Bandanas**: 15 Red Leather Bandanas from the same Defias @(48.7,20.8)'
+    it: '**Red Leather Bandanas**: 15 Red Leather Bandana dagli stessi Defias @(48.7,20.8)'
+    de: '**Red Leather Bandanas**: 15 Red Leather Bandanas von denselben Defias @(48.7,20.8)'
+    fr: '**Red Leather Bandanas** : 15 Red Leather Bandanas sur les mêmes Defias @(48.7,20.8)'
   - id: wf022
     k: D
     en: '**The Forgotten Heirloom**: Furlbrow''s Pocket Watch, in the wardrobe inside the pumpkin farmhouse @(49.3,19.3)'
@@ -395,10 +395,10 @@ sections:
     fr: '**Murloc Gills** : 7 Longshore Murloc Gills sur la côte nord @(56.4,9.4)'
   - id: wf027
     k: D
-    en: '**Westfall Stew**: 3 Murloc Eyes from the same murlocs. The vulture meat, goretusk snouts and okra drop as you go.'
-    it: '**Westfall Stew**: 3 Murloc Eye dagli stessi murloc. Vulture meat, goretusk snout e okra droppano lungo la strada.'
-    de: '**Westfall Stew**: 3 Murloc Eyes von denselben Murlocs. Das Geierfleisch, die Goretusk-Schnauzen und das Okra droppen nebenbei.'
-    fr: '**Westfall Stew** : 3 Murloc Eyes sur les mêmes murlocs. La viande de vautour, les groins de goretusk et l''okra tombent en chemin.'
+    en: '**Westfall Stew**: 3 Murloc Eyes from the same murlocs @(56.4,9.4). The vulture meat, goretusk snouts and okra drop as you go.'
+    it: '**Westfall Stew**: 3 Murloc Eye dagli stessi murloc @(56.4,9.4). Vulture meat, goretusk snout e okra droppano lungo la strada.'
+    de: '**Westfall Stew**: 3 Murloc Eyes von denselben Murlocs @(56.4,9.4). Das Geierfleisch, die Goretusk-Schnauzen und das Okra droppen nebenbei.'
+    fr: '**Westfall Stew** : 3 Murloc Eyes sur les mêmes murlocs @(56.4,9.4). La viande de vautour, les groins de goretusk et l''okra tombent en chemin.'
   - id: wf069
     k: A
     en: '**Captain Sander''s Hidden Treasure**: right-click Captain Sander''s Treasure Map, if one drops from these murlocs. Its four stops sit on the west loop, about 2,900 XP in all.'

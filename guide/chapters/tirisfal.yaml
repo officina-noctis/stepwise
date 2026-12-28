@@ -998,10 +998,10 @@ sections:
     fr: '**At War With The Scarlet Crusade** : Captain Perrine, 3 Scarlet Zealots et 3 Scarlet Missionaries, au camp Scarlet de Nightmare Vale @(50.5,67.0)'
   - id: tf143
     k: D
-    en: '**Proof of Demise**: 10 Scarlet Insignia Rings from the Scarlet Crusaders of the camp'
-    it: '**Proof of Demise**: 10 Scarlet Insignia Ring dagli Scarlet dell''accampamento'
-    de: '**Proof of Demise**: 10 Scarlet Insignia Rings von den Scarlet Crusaders des Lagers'
-    fr: '**Proof of Demise** : 10 Scarlet Insignia Rings sur les Scarlet Crusaders du camp'
+    en: '**Proof of Demise**: 10 Scarlet Insignia Rings from the Scarlet Crusaders of the camp @(50.5,67.0)'
+    it: '**Proof of Demise**: 10 Scarlet Insignia Ring dagli Scarlet dell''accampamento @(50.5,67.0)'
+    de: '**Proof of Demise**: 10 Scarlet Insignia Rings von den Scarlet Crusaders des Lagers @(50.5,67.0)'
+    fr: '**Proof of Demise** : 10 Scarlet Insignia Rings sur les Scarlet Crusaders du camp @(50.5,67.0)'
   - id: tf144
     k: D
     class: [warlock]
