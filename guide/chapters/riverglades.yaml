@@ -9,16 +9,24 @@ sections:
   steps:
   - id: rg122
     k: D
-    en: 'only if you plan to run Krol''dok Stronghold at 44: buy 4 Thick Leather and 12 Iron Bar at the Auction House in Ironforge before you leave. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them. The key it gives is only a shortcut for later runs.'
-    it: 'solo se pensi di fare Krol''dok Stronghold al 44: compra 4 Thick Leather e 12 Iron Bar alla Auction House di Ironforge prima di partire. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende. La chiave che ricevi è solo una scorciatoia per le run successive.'
-    de: 'nur wenn du Krol''dok Stronghold mit 44 laufen willst: Kauf 4 Thick Leather und 12 Iron Bar im Auktionshaus in Ironforge, bevor du losziehst. Sie sind für Key Ingredients (3.300 XP, plus 3.300 für die Quest davor), und kein Händler in den Riverglades verkauft sie. Der Schlüssel, den sie gibt, ist nur eine Abkürzung für spätere Runs.'
-    fr: 'seulement si tu comptes faire Krol''dok Stronghold au niveau 44 : achète 4 Thick Leather et 12 Iron Bar à l''hôtel des ventes d''Ironforge avant de partir. Ils servent pour Key Ingredients (3 300 XP, plus 3 300 pour la quête d''avant), et aucun vendeur des Riverglades ne les vend. La clé qu''elle donne n''est qu''un raccourci pour les runs suivants.'
+    en: 'only if you plan to run Krol''dok Stronghold at 44: buy 4 Thick Leather and 12 Iron Bar at the Auction House before you leave the city. They''re for Key Ingredients (3,300 XP, plus 3,300 for the quest before it), and no vendor in the Riverglades sells them. The key it gives is only a shortcut for later runs.'
+    it: 'solo se pensi di fare Krol''dok Stronghold al 44: compra 4 Thick Leather e 12 Iron Bar alla Auction House prima di lasciare la città. Servono per Key Ingredients (3.300 XP, più 3.300 della quest prima), e nelle Riverglades nessun vendor li vende. La chiave che ricevi è solo una scorciatoia per le run successive.'
+    de: 'nur wenn du Krol''dok Stronghold mit 44 laufen willst: Kauf 4 Thick Leather und 12 Iron Bar im Auktionshaus, bevor du die Stadt verlässt. Sie sind für Key Ingredients (3.300 XP, plus 3.300 für die Quest davor), und kein Händler in den Riverglades verkauft sie. Der Schlüssel, den sie gibt, ist nur eine Abkürzung für spätere Runs.'
+    fr: 'seulement si tu comptes faire Krol''dok Stronghold au niveau 44 : achète 4 Thick Leather et 12 Iron Bar à l''hôtel des ventes avant de quitter la ville. Ils servent pour Key Ingredients (3 300 XP, plus 3 300 pour la quête d''avant), et aucun vendeur des Riverglades ne les vend. La clé qu''elle donne n''est qu''un raccourci pour les runs suivants.'
   - id: rg001
     k: G
+    class: [priest, warrior, hunter, rogue, shaman, mage, warlock, paladin]
     en: fly from Ironforge to Lakeshire, then ride north out of town and up through Blackrock Pass @(44.8,8.9|Redridge Mountains). The road comes down into the western Riverglades.
     it: vola da Ironforge a Lakeshire, poi esci dal villaggio verso nord e sali per Blackrock Pass @(44.8,8.9|Redridge Mountains). La strada scende nella parte ovest delle Riverglades.
     de: 'flieg von Ironforge nach Lakeshire, dann reite nördlich aus der Stadt und hinauf durch den Blackrock Pass @(44.8,8.9|Redridge Mountains). Die Straße führt in die westlichen Riverglades hinunter.'
     fr: 'vole d''Ironforge jusqu''à Lakeshire, puis sors de la ville vers le nord et monte par Blackrock Pass @(44.8,8.9|Redridge Mountains). La route descend dans l''ouest des Riverglades.'
+  - id: rg124
+    k: G
+    class: [druid]
+    en: fly from Stormwind to Lakeshire, then ride north out of town and up through Blackrock Pass @(44.8,8.9|Redridge Mountains). The road comes down into the western Riverglades.
+    it: vola da Stormwind a Lakeshire, poi esci dal villaggio verso nord e sali per Blackrock Pass @(44.8,8.9|Redridge Mountains). La strada scende nella parte ovest delle Riverglades.
+    de: 'flieg von Stormwind nach Lakeshire, dann reite nördlich aus der Stadt und hinauf durch den Blackrock Pass @(44.8,8.9|Redridge Mountains). Die Straße führt in die westlichen Riverglades hinunter.'
+    fr: 'vole de Stormwind jusqu''à Lakeshire, puis sors de la ville vers le nord et monte par Blackrock Pass @(44.8,8.9|Redridge Mountains). La route descend dans l''ouest des Riverglades.'
   - id: rg002
     k: A
     en: '**The Lost Scout** from Scout Bolain, beside the road east of the pass @(23.7,67.8)'
