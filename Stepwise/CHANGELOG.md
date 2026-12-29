@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.9](https://github.com/officina-noctis/stepwise/compare/v1.6.8...v1.6.9) (2026-12-29)
+
+
+### Bug Fixes
+
+* start each chapter where the previous one ends ([#115](https://github.com/officina-noctis/stepwise/issues/115)) ([65b806b](https://github.com/officina-noctis/stepwise/commit/65b806be653614681d050b5225f8ff66001c289f))
+
 ## [1.6.8](https://github.com/officina-noctis/stepwise/compare/v1.6.7...v1.6.8) (2026-12-28)
 
 
