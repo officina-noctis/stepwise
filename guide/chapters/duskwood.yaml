@@ -614,16 +614,24 @@ sections:
   - id: dw095
     k: TR
     class: [shaman]
-    en: Magma Totem, Mana Spring Totem and Far Sight at 26, and Fire Resistance Totem, Flametongue Totem and Water Walking if you are 28, from Eldrun Stormbreaker @(47.1,13.8|Ironforge). The Crime and Punishment flight and the hearth work from Ironforge too.
-    it: Magma Totem, Mana Spring Totem e Far Sight al 26, e Fire Resistance Totem, Flametongue Totem e Water Walking se sei al 28, da Eldrun Stormbreaker @(47.1,13.8|Ironforge). Il volo per Crime and Punishment e la hearth funzionano anche da Ironforge.
-    de: 'Magma Totem, Mana Spring Totem und Far Sight auf 26, und Fire Resistance Totem, Flametongue Totem und Water Walking, wenn du 28 bist, bei Eldrun Stormbreaker @(47.1,13.8|Ironforge). Der Flug und der Ruhestein für Crime and Punishment gehen auch von Ironforge aus.'
-    fr: 'Magma Totem, Mana Spring Totem et Far Sight au niveau 26, et Fire Resistance Totem, Flametongue Totem et Water Walking si tu es niveau 28, auprès d''Eldrun Stormbreaker @(47.1,13.8|Ironforge). Le vol de Crime and Punishment et la pierre de foyer marchent aussi depuis Ironforge.'
+    en: Magma Totem, Mana Spring Totem and Far Sight at 26, and Fire Resistance Totem, Flametongue Totem and Water Walking if you are 28, from Eldrun Stormbreaker @(47.1,13.8|Ironforge).
+    it: Magma Totem, Mana Spring Totem e Far Sight al 26, e Fire Resistance Totem, Flametongue Totem e Water Walking se sei al 28, da Eldrun Stormbreaker @(47.1,13.8|Ironforge).
+    de: 'Magma Totem, Mana Spring Totem und Far Sight auf 26, und Fire Resistance Totem, Flametongue Totem und Water Walking, wenn du 28 bist, bei Eldrun Stormbreaker @(47.1,13.8|Ironforge).'
+    fr: 'Magma Totem, Mana Spring Totem et Far Sight au niveau 26, et Fire Resistance Totem, Flametongue Totem et Water Walking si tu es niveau 28, auprès d''Eldrun Stormbreaker @(47.1,13.8|Ironforge).'
   - id: dw082
     k: G
+    class: [priest, warrior, hunter, rogue, druid, mage, warlock, paladin]
     en: 'if you finished Crime and Punishment, fly back to Darkshire @(71.0,72.5|Stormwind City): it''s worth the short flight'
     it: 'se hai finito Crime and Punishment, vola di nuovo a Darkshire @(71.0,72.5|Stormwind City): il volo breve vale la consegna'
     de: 'wenn du Crime and Punishment beendet hast, flieg zurück nach Darkshire @(71.0,72.5|Stormwind City): Der kurze Flug lohnt sich'
     fr: 'si tu as fini Crime and Punishment, retourne en volant à Darkshire @(71.0,72.5|Stormwind City) : ça vaut le court vol'
+  - id: dw099
+    k: G
+    class: [shaman]
+    en: 'if you finished Crime and Punishment, fly back to Darkshire @(55.5,47.7|Ironforge): it''s worth the flight'
+    it: 'se hai finito Crime and Punishment, vola di nuovo a Darkshire @(55.5,47.7|Ironforge): la consegna vale il volo'
+    de: 'wenn du Crime and Punishment beendet hast, flieg zurück nach Darkshire @(55.5,47.7|Ironforge): Der Flug lohnt sich'
+    fr: 'si tu as fini Crime and Punishment, retourne en volant à Darkshire @(55.5,47.7|Ironforge) : ça vaut le vol'
   - id: dw083
     k: T
     en: '**Crime and Punishment** to Councilman Millstipe'

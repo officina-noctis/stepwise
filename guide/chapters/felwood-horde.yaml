@@ -10,10 +10,18 @@ sections:
   steps:
   - id: fh001
     k: G
+    race: [orc, troll, undead, windshaper]
     en: 'fly from Orgrimmar to Splintertree Post @(45.1,63.9|Orgrimmar)'
     it: 'vola da Orgrimmar a Splintertree Post @(45.1,63.9|Orgrimmar)'
     de: 'flieg von Orgrimmar nach Splintertree Post @(45.1,63.9|Orgrimmar)'
     fr: 'vole d''Orgrimmar jusqu''à Splintertree Post @(45.1,63.9|Orgrimmar)'
+  - id: fh056
+    k: G
+    race: [tauren]
+    en: 'fly from Thunder Bluff to Splintertree Post @(47.0,49.8|Thunder Bluff)'
+    it: 'vola da Thunder Bluff a Splintertree Post @(47.0,49.8|Thunder Bluff)'
+    de: 'flieg von Thunder Bluff nach Splintertree Post @(47.0,49.8|Thunder Bluff)'
+    fr: 'vole de Thunder Bluff jusqu''à Splintertree Post @(47.0,49.8|Thunder Bluff)'
   - id: fh002
     k: G
     en: 'ride west along the road out of Splintertree Post, then take the road north into Felwood. Grazle, a friendly furbolg, stands by the road just past the border @(50.9,85.0)'

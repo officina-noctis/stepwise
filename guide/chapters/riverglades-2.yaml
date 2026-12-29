@@ -711,10 +711,10 @@ sections:
     fr: '**Key Ingredients** auprès d''Alphonse Dumas'
   - id: rv110
     k: T
-    en: '**Key Ingredients** to Alphonse Dumas: 4 Thick Leather and 12 Iron Bar, bought at the Auction House in Ironforge before you came (see the first chapter). You get the Krol''dok Compound Key: on later runs it opens a shortcut past several bosses to Overlord Mugg. You don''t need it for this run.'
-    it: '**Key Ingredients** ad Alphonse Dumas: 4 Thick Leather e 12 Iron Bar, comprati alla Auction House di Ironforge prima di venire (vedi il primo capitolo). Ricevi la Krol''dok Compound Key: nelle run successive apre una scorciatoia che salta diversi boss fino a Overlord Mugg. Per questa run non serve.'
-    de: '**Key Ingredients** bei Alphonse Dumas abgeben: 4 Thick Leather und 12 Iron Bar, gekauft im Auktionshaus in Ironforge, bevor du hergekommen bist (siehe das erste Kapitel). Du bekommst den Krol''dok Compound Key: Bei späteren Runs öffnet er eine Abkürzung an mehreren Bossen vorbei zu Overlord Mugg. Für diesen Run brauchst du ihn nicht.'
-    fr: '**Key Ingredients** à Alphonse Dumas : 4 Thick Leather et 12 Iron Bar, achetés à l''hôtel des ventes d''Ironforge avant de venir (voir le premier chapitre). Tu reçois la Krol''dok Compound Key : lors des runs suivants, elle ouvre un raccourci devant plusieurs boss jusqu''à Overlord Mugg. Tu n''en as pas besoin pour ce run.'
+    en: '**Key Ingredients** to Alphonse Dumas: 4 Thick Leather and 12 Iron Bar, bought at the Auction House before you came (see the first chapter). You get the Krol''dok Compound Key: on later runs it opens a shortcut past several bosses to Overlord Mugg. You don''t need it for this run.'
+    it: '**Key Ingredients** ad Alphonse Dumas: 4 Thick Leather e 12 Iron Bar, comprati alla Auction House prima di venire (vedi il primo capitolo). Ricevi la Krol''dok Compound Key: nelle run successive apre una scorciatoia che salta diversi boss fino a Overlord Mugg. Per questa run non serve.'
+    de: '**Key Ingredients** bei Alphonse Dumas abgeben: 4 Thick Leather und 12 Iron Bar, gekauft im Auktionshaus, bevor du hergekommen bist (siehe das erste Kapitel). Du bekommst den Krol''dok Compound Key: Bei späteren Runs öffnet er eine Abkürzung an mehreren Bossen vorbei zu Overlord Mugg. Für diesen Run brauchst du ihn nicht.'
+    fr: '**Key Ingredients** à Alphonse Dumas : 4 Thick Leather et 12 Iron Bar, achetés à l''hôtel des ventes avant de venir (voir le premier chapitre). Tu reçois la Krol''dok Compound Key : lors des runs suivants, elle ouvre un raccourci devant plusieurs boss jusqu''à Overlord Mugg. Tu n''en as pas besoin pour ce run.'
 - title: 9 · Stormwind (45)
   steps:
   - id: rv111

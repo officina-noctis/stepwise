@@ -10,10 +10,18 @@ sections:
   steps:
   - id: wo001
     k: G
+    race: [orc, troll, undead, windshaper]
     en: 'fly from Orgrimmar to Splintertree Post, then ride west and north into Felwood to the Emerald Sanctuary @(51.1,81.8)'
     it: 'vola da Orgrimmar a Splintertree Post, poi cavalca a ovest e a nord verso Felwood fino all''Emerald Sanctuary @(51.1,81.8)'
     de: 'flieg von Orgrimmar nach Splintertree Post, dann reite westlich und nördlich nach Felwood zum Emerald Sanctuary @(51.1,81.8)'
     fr: 'vole d''Orgrimmar jusqu''à Splintertree Post, puis va vers l''ouest et le nord dans Felwood jusqu''à l''Emerald Sanctuary @(51.1,81.8)'
+  - id: wo045
+    k: G
+    race: [tauren]
+    en: 'fly from Thunder Bluff to Splintertree Post, then ride west and north into Felwood to the Emerald Sanctuary @(51.1,81.8)'
+    it: 'vola da Thunder Bluff a Splintertree Post, poi cavalca a ovest e a nord verso Felwood fino all''Emerald Sanctuary @(51.1,81.8)'
+    de: 'flieg von Thunder Bluff nach Splintertree Post, dann reite westlich und nördlich nach Felwood zum Emerald Sanctuary @(51.1,81.8)'
+    fr: 'vole de Thunder Bluff jusqu''à Splintertree Post, puis va vers l''ouest et le nord dans Felwood jusqu''à l''Emerald Sanctuary @(51.1,81.8)'
   - id: wo002
     k: T
     en: '**Linken''s Memory** to Eridan Bluewind, inside @(51.4,81.5)'

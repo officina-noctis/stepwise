@@ -408,12 +408,6 @@ sections:
     it: '**Un''Goro Soil** da Arch Druid Fandral Staghelm. La terra è a Un''Goro Crater: tienila.'
     de: '**Un''Goro Soil** von Arch Druid Fandral Staghelm. Die Soil ist im Un''Goro Crater: Heb sie auf.'
     fr: '**Un''Goro Soil** auprès d''Arch Druid Fandral Staghelm. La terre est à Un''Goro Crater : garde-la.'
-  - id: tn063
-    k: G
-    en: 'take the portal back to Rut''theran Village @(29.1,41.2|Darnassus), fly to Auberdine and take the boat to Southshore. It calls at Menethil Harbor first: stay on board.'
-    it: 'prendi il portale per tornare a Rut''theran Village @(29.1,41.2|Darnassus), vola ad Auberdine e prendi la nave per Southshore. Prima fa scalo a Menethil Harbor: resta a bordo.'
-    de: 'nimm das Portal zurück nach Rut''theran Village @(29.1,41.2|Darnassus), flieg nach Auberdine und nimm das Boot nach Southshore. Es hält zuerst in Menethil Harbor: Bleib an Bord.'
-    fr: 'prends le portail de retour pour Rut''theran Village @(29.1,41.2|Darnassus), vole jusqu''à Auberdine et prends le bateau pour Southshore. Il fait d''abord escale à Menethil Harbor : reste à bord.'
   - id: tn064
     k: TR
     class: [priest]
@@ -472,6 +466,12 @@ sections:
     it: 'Teleport: Darnassus da Elissa Dumas, il portal trainer: Darnassus non ha un mage trainer, ma lei insegna il teletrasporto (dal 30) @(40.6,82.2|Darnassus)'
     de: 'Teleport: Darnassus bei Elissa Dumas, der Portal-Lehrerin: Darnassus hat keinen Magier-Lehrer, aber sie bringt den Teleport bei (ab 30) @(40.6,82.2|Darnassus)'
     fr: 'Teleport: Darnassus auprès d''Elissa Dumas, le maître de portails : Darnassus n''a pas de maître mage, mais elle enseigne la téléportation (à partir du niveau 30) @(40.6,82.2|Darnassus)'
+  - id: tn063
+    k: G
+    en: 'take the portal back to Rut''theran Village @(29.1,41.2|Darnassus), fly to Auberdine and take the boat to Southshore. It calls at Menethil Harbor first: stay on board.'
+    it: 'prendi il portale per tornare a Rut''theran Village @(29.1,41.2|Darnassus), vola ad Auberdine e prendi la nave per Southshore. Prima fa scalo a Menethil Harbor: resta a bordo.'
+    de: 'nimm das Portal zurück nach Rut''theran Village @(29.1,41.2|Darnassus), flieg nach Auberdine und nimm das Boot nach Southshore. Es hält zuerst in Menethil Harbor: Bleib an Bord.'
+    fr: 'prends le portail de retour pour Rut''theran Village @(29.1,41.2|Darnassus), vole jusqu''à Auberdine et prends le bateau pour Southshore. Il fait d''abord escale à Menethil Harbor : reste à bord.'
   - k: N
     en: 'Next: the Hinterlands, from Southshore (chapter *The Hinterlands · Stranglethorn Vale*).'
     it: 'Prossima tappa: le Hinterlands, da Southshore (capitolo *The Hinterlands · Stranglethorn Vale*).'

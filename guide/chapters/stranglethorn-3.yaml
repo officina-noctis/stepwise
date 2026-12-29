@@ -470,10 +470,10 @@ sections:
   - id: s3063
     k: TR
     class: [druid]
-    en: Dire Bear Form, Hurricane, Feline Grace and Innervate at 40, plus the 38 ranks, from Sheldras Moontree @(35.9,67.4|Stormwind City). For the Riverglades, fly from Stormwind to Lakeshire instead of from Ironforge.
-    it: Dire Bear Form, Hurricane, Feline Grace e Innervate al 40, più i rank del 38, da Sheldras Moontree @(35.9,67.4|Stormwind City). Per le Riverglades vola da Stormwind a Lakeshire invece che da Ironforge.
-    de: 'Dire Bear Form, Hurricane, Feline Grace und Innervate auf 40, dazu die Ränge von 38, bei Sheldras Moontree @(35.9,67.4|Stormwind City). Für die Riverglades flieg von Stormwind nach Lakeshire statt von Ironforge.'
-    fr: 'Dire Bear Form, Hurricane, Feline Grace et Innervate au niveau 40, plus les rangs de niveau 38, auprès de Sheldras Moontree @(35.9,67.4|Stormwind City). Pour les Riverglades, vole de Stormwind jusqu''à Lakeshire plutôt que depuis Ironforge.'
+    en: Dire Bear Form, Hurricane, Feline Grace and Innervate at 40, plus the 38 ranks, from Sheldras Moontree @(35.9,67.4|Stormwind City).
+    it: Dire Bear Form, Hurricane, Feline Grace e Innervate al 40, più i rank del 38, da Sheldras Moontree @(35.9,67.4|Stormwind City).
+    de: 'Dire Bear Form, Hurricane, Feline Grace und Innervate auf 40, dazu die Ränge von 38, bei Sheldras Moontree @(35.9,67.4|Stormwind City).'
+    fr: 'Dire Bear Form, Hurricane, Feline Grace et Innervate au niveau 40, plus les rangs de niveau 38, auprès de Sheldras Moontree @(35.9,67.4|Stormwind City).'
   - k: N
     en: 'Level 40: the route goes on to the Riverglades (chapter *The Riverglades I*).'
     it: 'Livello 40: il percorso continua nelle Riverglades (capitolo *The Riverglades I*).'

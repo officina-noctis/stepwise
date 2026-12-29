@@ -9,10 +9,10 @@ sections:
   steps:
   - id: rr001
     k: G
-    en: 'from Stormwind, follow the road east through Elwynn Forest into Redridge @(10.4,71.3)'
-    it: 'da Stormwind segui la strada verso est attraverso Elwynn Forest fino a Redridge @(10.4,71.3)'
-    de: 'folge von Stormwind der Straße östlich durch Elwynn Forest nach Redridge @(10.4,71.3)'
-    fr: 'depuis Stormwind, suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge @(10.4,71.3)'
+    en: 'from Stormwind''s main gate, follow the road east through Elwynn Forest into Redridge @(10.4,71.3)'
+    it: 'dal cancello principale di Stormwind segui la strada verso est attraverso Elwynn Forest fino a Redridge @(10.4,71.3)'
+    de: 'folge vom Haupttor von Stormwind der Straße östlich durch Elwynn Forest nach Redridge @(10.4,71.3)'
+    fr: 'depuis la porte principale de Stormwind, suis la route vers l''est à travers Elwynn Forest jusqu''à Redridge @(10.4,71.3)'
   - id: rr002
     k: A
     en: '**Encroaching Gnolls** from Guard Parker, on the road at the west edge of Redridge @(10.4,71.3)'
